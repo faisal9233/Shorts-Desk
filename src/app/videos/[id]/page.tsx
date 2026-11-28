@@ -35,7 +35,9 @@ export default async function VideoPage({ params }: { params: Promise<{ id: stri
       ) : (
         <Card>
           <CardTitle>No file</CardTitle>
-          <CardDescription>{video.error || "Rendering did not produce a file."}</CardDescription>
+          <CardDescription>
+            {video.error || "The file is not on this host. The laptop worker keeps the durable copy and can send a preview on its next check-in."}
+          </CardDescription>
         </Card>
       )}
       <div className="grid gap-4 lg:grid-cols-2">

@@ -54,7 +54,7 @@ export default async function ChannelsPage({ searchParams }: { searchParams: Pro
                 <Item label="Subscribers" value={channel.subscriberCount == null ? "Unavailable" : String(channel.subscriberCount)} />
                 <Item label="Latest upload" value={latest?.uploadedAt ? formatSgt(latest.uploadedAt) : "None"} />
                 <Item label="Agent" value={channel.agentStatus} />
-                <Item label="Today" value={`${store.slotsUsed(channel.id)} / ${channel.dailyTarget}`} />
+                <Item label="Progress" value={`${store.slotsUsed(channel.id)} / ${channel.dailyTarget} today`} />
               </dl>
               <div className="mt-4 flex flex-wrap items-end justify-between gap-3">
                 <a className="text-sm text-accent underline-offset-4 hover:underline" href={`/api/youtube/oauth/start?channelId=${channel.id}`}>

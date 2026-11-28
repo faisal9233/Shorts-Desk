@@ -1,6 +1,14 @@
 import { DeskNav } from "./desk-nav";
 
-export function DeskShell({ children, viewerName }: { children: React.ReactNode; viewerName?: string }) {
+export function DeskShell({
+  children,
+  viewerName,
+  ephemeral = false,
+}: {
+  children: React.ReactNode;
+  viewerName?: string;
+  ephemeral?: boolean;
+}) {
   return (
     <div className="min-h-screen">
       <header className="border-b border-line">
@@ -17,7 +25,14 @@ export function DeskShell({ children, viewerName }: { children: React.ReactNode;
           <DeskNav />
         </div>
       </header>
-      <main className="mx-auto max-w-6xl px-4 py-8 md:px-6">{children}</main>
+      <main className="mx-auto max-w-6xl px-4 py-8 md:px-6">
+        {ephemeral ? (
+          <p className="mb-6 rounded-xl border border-line px-4 py-3 text-sm leading-6 text-muted">
+            This hosted copy uses ephemeral storage. Render can sleep, and a restart can drop the copy kept here. The laptop holds the durable database and video files. A job stays pending while the laptop is offline. If this service restarts before the worker checks in, queue the job again.
+          </p>
+        ) : null}
+        {children}
+      </main>
       <footer className="mx-auto max-w-6xl px-4 pb-10 text-xs leading-5 text-muted md:px-6">
         Automated checks do not guarantee YouTube approval, copyright clearance, or monetization. The laptop must stay on for a scheduled local run.
       </footer>

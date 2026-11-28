@@ -144,8 +144,9 @@ export type TopicJob = {
   topic: string;
   sourceNotes: string;
   angle: Angle | null;
-  status: "pending" | "done" | "failed";
+  status: "pending" | "claimed" | "done" | "failed";
   createdAt: string;
+  claimedAt: string | null;
 };
 
 export type MediaProbe = {

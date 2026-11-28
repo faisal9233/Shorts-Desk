@@ -127,6 +127,11 @@ export class ShortsStore {
     const db = new DatabaseSync(path);
     db.exec("PRAGMA journal_mode = WAL; PRAGMA busy_timeout = 5000;");
     db.exec(SCHEMA);
+    try {
+      db.exec("ALTER TABLE topic_queue ADD COLUMN claimed_at TEXT");
+    } catch {
+      // The column already exists on databases created after the worker queue.
+    }
     const store = new ShortsStore(db, tokenSecret);
     store.ensureSettings();
     return store;
@@ -386,6 +391,23 @@ export class ShortsStore {
     return id;
   }
 
+  claimNextTopic(now = new Date(), maxAgeMs = 20 * 60 * 1000) {
+    const cutoff = new Date(now.getTime() - maxAgeMs).toISOString();
+    this.db
+      .prepare("UPDATE topic_queue SET status = 'pending', claimed_at = NULL WHERE status = 'claimed' AND claimed_at IS NOT NULL AND claimed_at < ?")
+      .run(cutoff);
+    const row = this.db.prepare("SELECT id FROM topic_queue WHERE status = 'pending' ORDER BY created_at ASC LIMIT 1").get();
+    if (!row) return null;
+    const id = String(row.id);
+    this.db.prepare("UPDATE topic_queue SET status = 'claimed', claimed_at = ? WHERE id = ? AND status = 'pending'").run(now.toISOString(), id);
+    return this.topic(id);
+  }
+
+  topic(id: string) {
+    const row = this.db.prepare("SELECT * FROM topic_queue WHERE id = ?").get(id);
+    return row ? mapTopic(row) : null;
+  }
+
   nextTopic(channelId: string) {
     const row = this.db
       .prepare("SELECT * FROM topic_queue WHERE channel_id = ? AND status = 'pending' ORDER BY created_at ASC LIMIT 1")
@@ -534,5 +556,6 @@ function mapTopic(row: Record<string, unknown>): TopicJob {
     angle: row.angle ? (String(row.angle) as Angle) : null,
     status: String(row.status) as TopicJob["status"],
     createdAt: String(row.created_at),
+    claimedAt: row.claimed_at ? String(row.claimed_at) : null,
   };
 }

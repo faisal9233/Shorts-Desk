@@ -18,6 +18,8 @@ export type DashboardStats = {
   subscribersLabel: string;
   revenueLabel: string;
   estimatedRevenue: number | null;
+  activeChannels: number;
+  dailyUploadTarget: number;
 };
 
 export function summarize(input: { channels: Channel[]; videos: VideoRecord[]; queue: QueueItem[]; now: Date }): DashboardStats {
@@ -47,5 +49,9 @@ export function summarize(input: { channels: Channel[]; videos: VideoRecord[]; q
     revenueLabel: revenueKnown.length
       ? "Sum of official YouTube revenue figures already stored."
       : "Estimated revenue is hidden until the official YouTube API provides it.",
+    activeChannels: input.channels.filter((channel) => channel.activation === "pilot").length,
+    dailyUploadTarget: input.channels
+      .filter((channel) => channel.activation === "pilot")
+      .reduce((sum, channel) => sum + channel.dailyTarget, 0),
   };
 }

@@ -8,7 +8,13 @@ import { Textarea } from "@/components/ui/textarea";
 import { deskFetch } from "@/lib/desk-fetch";
 import { ANGLES, type Angle } from "@/lib/shorts/types";
 
-export function ProduceForm({ channels }: { channels: Array<{ id: string; name: string; activation: string }> }) {
+export function ProduceForm({
+  channels,
+  queueOnly = false,
+}: {
+  channels: Array<{ id: string; name: string; activation: string }>;
+  queueOnly?: boolean;
+}) {
   const router = useRouter();
   const pilot = channels.find((channel) => channel.activation === "pilot");
   const [channelId, setChannelId] = useState(pilot?.id || "");
@@ -21,7 +27,7 @@ export function ProduceForm({ channels }: { channels: Array<{ id: string; name: 
   async function onSubmit(event: React.FormEvent) {
     event.preventDefault();
     setPending(true);
-    setMessage("Rendering on this machine. A Short usually takes under a minute.");
+    setMessage(queueOnly ? "Sending the note to the laptop queue." : "Rendering on this machine. A Short usually takes under a minute.");
     const response = await deskFetch("/api/produce", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -79,7 +85,7 @@ export function ProduceForm({ channels }: { channels: Array<{ id: string; name: 
         </select>
       </label>
       <Button type="submit" disabled={pending || !channelId}>
-        {pending ? "Rendering…" : "Render Short"}
+        {pending ? (queueOnly ? "Queuing…" : "Rendering…") : queueOnly ? "Queue Short" : "Render Short"}
       </Button>
       {message ? <p className="text-sm leading-6 text-muted">{message}</p> : null}
     </form>

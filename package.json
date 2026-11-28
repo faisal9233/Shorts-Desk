@@ -2,10 +2,13 @@
   "name": "shorts-desk",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "dev": "next dev -p 4721",
     "build": "next build",
-    "start": "next start -p 4721",
+    "start": "node scripts/start.mjs",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",

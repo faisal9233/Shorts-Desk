@@ -2,11 +2,15 @@ import { Badge } from "@/components/ui/badge";
 import { Card, CardDescription, CardTitle } from "@/components/ui/card";
 import { DeskLocked } from "@/components/desk-locked";
 import { pageDesk } from "@/lib/shorts/access";
+import { toolHealth } from "@/lib/shorts/system";
 import { TOOL_INVENTORY } from "@/lib/shorts/tools";
+import { workerLink } from "@/lib/shorts/worker-link";
 
 export default async function ToolsPage() {
   const desk = await pageDesk();
   if (!desk) return <DeskLocked />;
+  const worker = workerLink(desk.store.setting("worker_last_seen") || null);
+  const localTools = toolHealth();
   return (
     <div className="space-y-6">
       <div>
@@ -15,6 +19,15 @@ export default async function ToolsPage() {
           The selected set is small on purpose. Heavy models stay uninstalled until the Windows laptop&apos;s GPU and free disk are known.
         </p>
       </div>
+      <Card>
+        <CardTitle>Local worker</CardTitle>
+        <CardDescription>
+          {worker.state === "online" ? "Connected." : "Not connected."} {worker.detail} FFmpeg on the worker is{" "}
+          {desk.store.setting("worker_ffmpeg") === "true" ? "reported installed" : "not reported"}. eSpeak NG on the worker is{" "}
+          {desk.store.setting("worker_espeak") === "true" ? "reported installed" : "not reported"}. On this host, FFmpeg is{" "}
+          {localTools.find((tool) => tool.name === "FFmpeg")?.installed ? "installed" : "not installed"}.
+        </CardDescription>
+      </Card>
       <div className="grid gap-4">
         {TOOL_INVENTORY.map((tool) => (
           <Card key={tool.name}>

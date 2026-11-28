@@ -1,54 +1,75 @@
 # Shorts Desk
 
-A local YouTube Shorts pilot for one channel and three videos a day. It writes scripts from your own notes, speaks them with espeak-ng, draws original frames with FFmpeg, and keeps the file in a publishing queue. It does not upload anything until you finish YouTube OAuth and explicitly arm uploads.
+Standalone YouTube Shorts desk. It is not part of NexaPilot-AI and does not import that project.
 
-Automated checks do not guarantee YouTube approval or monetization.
+The hosted site is the dashboard. The Windows laptop renders the video with FFmpeg and eSpeak NG. Uploads stay locked until you finish YouTube OAuth and type `ARM UPLOADS`. The desk never asks for a Google password.
 
-This workspace could not push to the private GitHub repository `faisal9233/NexaPilot-AI`. That repository's `main` branch was not modified. NexaPilot already renders product Shorts and can upload through the YouTube Data API. This desk is a separate local production system with the same RM 0 rules: no paid APIs, no Google password, no new database subscription.
+Automated checks do not guarantee YouTube approval or monetization. Additional spend is RM 0: no paid API, no paid database, and no paid Render plan.
 
-## Run it
+## What is stored where
+
+The laptop keeps the durable SQLite database and the video files.
+
+Render's free web service has ephemeral storage. It can sleep, and a restart or redeploy can erase the copy held there. The dashboard says this on every page while `SHORTS_RUNTIME=dashboard`. Pending jobs survive only until that restart unless the laptop worker has already picked them up. Queue a job again if the hosted copy was wiped. Do not treat the Render disk as a permanent archive.
+
+There is no free Render disk or database on this plan. A separate hosted database would be a new account, so it is not used.
+
+## Run the dashboard locally
 
 ```bash
 npm install
-python3 -m venv python/.venv
-python/.venv/bin/pip install -r python/requirements.txt
 npm run dev
 ```
 
-Open the desk at `http://127.0.0.1:4721`.
-
-The render worker uses system `python3`, `ffmpeg`, `ffprobe`, and `espeak-ng`. The virtualenv is only for the optional FastAPI listener and the Python tests.
+Open `http://127.0.0.1:4721`. Locally the desk can render on this machine when FFmpeg and eSpeak NG are installed.
 
 ```bash
 npm test
-npm run test:python
 npm run lint
 npm run typecheck
 npm run build
 ```
 
-On Windows, install FFmpeg and eSpeak NG, then use `py -3 -m venv python\.venv` and `python\.venv\Scripts\pip install -r python\requirements.txt`.
+## Laptop worker
 
-## Make a Short
+On the laptop, install FFmpeg and eSpeak NG. Copy `.env.example` to `.env` and set:
 
-1. Open Produce.
-2. Keep the pilot channel selected.
-3. Write a specific topic and at least 40 characters of something you observed or read.
-4. Render. The file is a private 1080×1920 MP4 with burned-in scene text, an SRT sidecar, and a thumbnail.
-5. Read the quality report. A failure stays out of the uploader until you correct it and recheck.
-6. Run the publishing gate. With uploads locked, the video becomes Paused and stays in the queue.
+- `DESK_URL` to the Render site address
+- `WORKER_TOKEN` to the value Render generated
+- `WORKER_LOOP=1` if the process should keep polling
 
-The scheduler does not invent topics. Queue a note, then run **Run due local job** on Monitor, or call `npm run worker` while the machine is awake.
+Then:
+
+```bash
+npm install
+npm run worker
+```
+
+The worker pulls one queued note, renders a 1080×1920 Short, and sends the report, thumbnail, and a small preview back to the dashboard. If the laptop is off, the job stays pending. The worker does not upload to YouTube.
+
+Windows Task Scheduler can call `npm run worker` without `WORKER_LOOP` for a single pass.
+
+## Render
+
+`render.yaml` describes one free web service in Singapore. It deploys `main` only after the GitHub Actions check passes. The check runs typecheck, lint, tests, and the production build. A failed check does not deploy.
+
+The service does not encode video. Produce queues a note for the laptop.
+
+Environment values generated on Render, and never committed:
+
+- `TOKEN_SECRET`
+- `DASHBOARD_TOKEN`
+- `WORKER_TOKEN`
+
+Sign in with `DASHBOARD_TOKEN`. Copy `WORKER_TOKEN` into the laptop `.env`. Add the Google OAuth values on Render only when you are ready to connect a channel. Set `YOUTUBE_REDIRECT_URI` to `https://<your-render-host>/api/youtube/oauth/callback`.
 
 ## YouTube
 
-Create a free Google Cloud OAuth client yourself. Put the id, secret, and redirect URI in `.env`. Use `.env.example` as the list. The Connect link sends you to Google. This app never asks for your Google password.
-
-Uploads stay off until you type `ARM UPLOADS` on Monitor. An armed upload is private, declares synthetic media, and costs 1,600 YouTube quota units. If the quota response says the quota is exhausted, publishing pauses.
+Create the OAuth client yourself in Google Cloud. The Connect link opens Google's screen. Uploads stay off until you type `ARM UPLOADS` on Monitor. An armed upload is private, marked as synthetic media, and costs 1,600 quota units. Quota exhaustion pauses publishing.
 
 ## Windows hardware check
 
-This cloud machine is not your laptop. Run this in PowerShell before installing Ollama, Piper, or ComfyUI:
+Run this in PowerShell before installing Ollama, Piper, or ComfyUI:
 
 ```powershell
 Get-ComputerInfo | Select-Object WindowsProductName, WindowsVersion, OsBuildNumber, CsTotalPhysicalMemory
@@ -59,17 +80,6 @@ node --version
 npm --version
 git --version
 ffmpeg -version
-ollama --version
 ```
 
-Do not pull a large model until that output shows enough free disk and a GPU you are willing to use. 16 GB of RAM without a known GPU is enough for this FFmpeg and espeak-ng path. It is tight for ComfyUI or a large Ollama model beside video encoding.
-
-## What is installed here
-
-Selected and used: FFmpeg, ffprobe, espeak-ng, Node.js SQLite, Next.js, and a Python renderer.
-
-Not installed: Ollama, Piper, Remotion, and ComfyUI. Reasons are on the Tools page.
-
-## License notes
-
-FFmpeg is called as a system program and is not redistributed. espeak-ng is GPL-3.0; the spoken audio is not treated as a copy of that program. Frames are generated on the machine. There is no music bed and no stock footage. Confirm Piper voice licenses and ComfyUI model licenses before using either.
+FFmpeg and eSpeak NG fit a 16 GB laptop. Large local models stay uninstalled until the GPU and free disk are known.

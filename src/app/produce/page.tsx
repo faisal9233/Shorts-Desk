@@ -2,6 +2,7 @@ import { Card, CardDescription, CardTitle } from "@/components/ui/card";
 import { ProduceForm, TopicQueueForm } from "@/components/produce-form";
 import { DeskLocked } from "@/components/desk-locked";
 import { pageDesk } from "@/lib/shorts/access";
+import { dashboardMode } from "@/lib/shorts/session";
 
 export default async function ProducePage() {
   const desk = await pageDesk();
@@ -10,18 +11,24 @@ export default async function ProducePage() {
   const channels = store.listChannels();
   const pilot = channels.find((channel) => channel.activation === "pilot");
   const used = pilot ? store.slotsUsed(pilot.id) : 0;
+  const queueOnly = dashboardMode();
 
   return (
     <div className="grid gap-6 lg:grid-cols-[1.3fr_0.7fr]">
       <Card>
         <CardTitle>Render one Short</CardTitle>
         <CardDescription>
-          {pilot
-            ? `${pilot.name} has used ${used} of ${pilot.dailyTarget} slots in this Singapore day.`
-            : "Add a pilot channel before rendering."}
+          {queueOnly
+            ? "The hosted desk queues the note. The laptop worker renders the 1080×1920 file when it is online."
+            : pilot
+              ? `${pilot.name} has used ${used} of ${pilot.dailyTarget} slots in this Singapore day.`
+              : "Add a pilot channel before rendering."}
         </CardDescription>
         <div className="mt-5">
-          <ProduceForm channels={channels.map((channel) => ({ id: channel.id, name: channel.name, activation: channel.activation }))} />
+          <ProduceForm
+            queueOnly={queueOnly}
+            channels={channels.map((channel) => ({ id: channel.id, name: channel.name, activation: channel.activation }))}
+          />
         </div>
       </Card>
       <Card>

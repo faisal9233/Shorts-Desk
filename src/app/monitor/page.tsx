@@ -1,10 +1,14 @@
+import { SignOutButton } from "@/components/login-form";
 import { ArmForm, SchedulerButton } from "@/components/video-actions";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardDescription, CardTitle } from "@/components/ui/card";
 import { DeskLocked } from "@/components/desk-locked";
 import { pageDesk } from "@/lib/shorts/access";
+import { oauthSetup } from "@/lib/shorts/oauth";
+import { dashboardMode } from "@/lib/shorts/session";
 import { monitorSnapshot } from "@/lib/shorts/system";
 import { formatSgt } from "@/lib/shorts/time";
+import { deploymentHealth, workerLink } from "@/lib/shorts/worker-link";
 
 export default async function MonitorPage() {
   const desk = await pageDesk();
@@ -19,13 +23,20 @@ export default async function MonitorPage() {
     uploadsArmed: store.uploadArmed(),
   });
   const diskGb = (bytes: number) => `${(bytes / 1024 ** 3).toFixed(1)} GB`;
+  const worker = workerLink(store.setting("worker_last_seen") || null);
+  const oauth = oauthSetup({
+    clientId: process.env.GOOGLE_CLIENT_ID,
+    clientSecret: process.env.GOOGLE_CLIENT_SECRET,
+    redirectUri: process.env.YOUTUBE_REDIRECT_URI,
+  });
+  const deployment = deploymentHealth();
 
   return (
     <div className="space-y-6">
       <div>
         <h1 className="text-3xl font-semibold tracking-tight">System</h1>
         <p className="mt-2 max-w-2xl text-sm leading-6 text-muted">
-          Agent health is {snapshot.agentHealth}. The worker is local. A sleeping free host is not part of the render path.
+          Agent health is {snapshot.agentHealth}. The laptop worker is {worker.state}. Rendering does not run on the hosted service.
         </p>
       </div>
       <div className="grid gap-4 md:grid-cols-2">
@@ -33,8 +44,14 @@ export default async function MonitorPage() {
           <CardTitle>Worker</CardTitle>
           <CardDescription>{snapshot.workerStatus}</CardDescription>
           <dl className="mt-4 space-y-2 text-sm">
+            <div>Worker: {worker.state}. {worker.detail}</div>
             <div>Queue waiting: {snapshot.queueWaiting}</div>
             <div>Rendering now: {snapshot.rendering}</div>
+            <div>YouTube API: {oauth.ready ? "OAuth client configured" : `Missing ${oauth.missing.join(", ") || "setup"}`}</div>
+            <div>Password stored: {oauth.passwordRequested ? "yes" : "no"}</div>
+            <div>Persistence: {deployment.persistence === "ephemeral" ? "ephemeral hosted copy" : "local SQLite"}</div>
+            <div>Deploy: {deployment.host}{deployment.commit ? ` · ${deployment.commit.slice(0, 7)}` : ""} · auto-deploy after checks pass</div>
+            <div>Last error: {snapshot.lastFailure?.error || "None yet"}</div>
             <div>Local model: {snapshot.ollama}</div>
             <div>Uploads: {snapshot.uploadsArmed ? "armed" : "locked"}</div>
             <div>
@@ -43,8 +60,9 @@ export default async function MonitorPage() {
             <div>Last success: {snapshot.lastSuccess ? `${snapshot.lastSuccess.task} · ${formatSgt(snapshot.lastSuccess.completedAt || snapshot.lastSuccess.startedAt)}` : "None yet"}</div>
             <div>Last failure: {snapshot.lastFailure ? `${snapshot.lastFailure.task} · ${snapshot.lastFailure.error}` : "None yet"}</div>
           </dl>
-          <div className="mt-4">
+          <div className="mt-4 flex flex-wrap gap-2">
             <SchedulerButton />
+            {dashboardMode() ? <SignOutButton /> : null}
           </div>
         </Card>
         <Card>

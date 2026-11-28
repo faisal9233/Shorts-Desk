@@ -5,6 +5,8 @@ import { STATUS_LABEL, statusTone } from "@/lib/shorts/labels";
 import { DeskLocked } from "@/components/desk-locked";
 import { pageDesk } from "@/lib/shorts/access";
 import { summarize } from "@/lib/shorts/stats";
+import { monitorSnapshot } from "@/lib/shorts/system";
+import { workerLink } from "@/lib/shorts/worker-link";
 import { formatSgt } from "@/lib/shorts/time";
 
 export default async function OverviewPage() {
@@ -15,17 +17,28 @@ export default async function OverviewPage() {
   const videos = store.listVideos();
   const queue = store.listQueue();
   const stats = summarize({ channels, videos, queue, now: new Date() });
+  const health = monitorSnapshot({
+    tasks: store.listTasks(),
+    queueWaiting: queue.filter((item) => item.state === "waiting_publish" || item.state === "waiting_quality").length,
+    rendering: videos.filter((video) => video.status === "rendering").length,
+    uploadsArmed: store.uploadArmed(),
+  });
+  const worker = workerLink(store.setting("worker_last_seen") || null);
   const recent = videos.slice(0, 5);
   const cards = [
-    ["Connected channels", String(stats.connectedChannels), `${stats.totalChannels} on the desk, 10 is the ceiling`],
+    ["Total channels", String(stats.totalChannels), "10 is the ceiling"],
+    ["Active channels", String(stats.activeChannels), "Only the pilot produces Shorts"],
+    ["Connected channels", String(stats.connectedChannels), "YouTube OAuth completed"],
     ["Videos generated", String(stats.videosGenerated), "Includes blocked attempts"],
     ["Videos uploaded", String(stats.videosUploaded), "Only after YouTube returns a video id"],
     ["Uploaded today", String(stats.uploadedToday), "Singapore calendar day"],
+    ["Daily upload progress", `${stats.uploadedToday} / ${stats.dailyUploadTarget}`, "Published today against the pilot target"],
     ["Uploaded this week", String(stats.uploadedThisWeek), "Week starts Monday, Singapore time"],
     ["Uploaded this month", String(stats.uploadedThisMonth), "Singapore calendar month"],
     ["Waiting for quality", String(stats.waitingQuality), "Still inside the check"],
-    ["Waiting to publish", String(stats.waitingPublishing), "Held. Not sent."],
-    ["Failed", String(stats.failed), "Publishing is blocked"],
+    ["Publishing queue", String(stats.waitingPublishing), "Held. Not sent."],
+    ["Failed videos", String(stats.failed), "Publishing is blocked"],
+    ["Agent health", health.agentHealth, worker.detail],
     ["Total views", stats.totalViews == null ? "Unavailable" : String(stats.totalViews), stats.viewsLabel],
     ["Subscribers", stats.totalSubscribers == null ? "Unavailable" : String(stats.totalSubscribers), stats.subscribersLabel],
     ["Estimated revenue", stats.estimatedRevenue == null ? "Not provided" : stats.estimatedRevenue.toFixed(2), stats.revenueLabel],
