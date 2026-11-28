@@ -1,4 +1,5 @@
 import { spawnSync } from "child_process";
+import { normalizeWorkerToken } from "./env-file";
 
 export type ToolReport = {
   ffmpeg: boolean;
@@ -18,8 +19,10 @@ export function validateDeskUrl(value: string) {
   if (url.username || url.password) return { ok: false as const, message: "Do not put a token in the dashboard address." };
   if (url.search || url.hash) return { ok: false as const, message: "Use the site address only, without a query or a token." };
   if (url.protocol !== "https:") return { ok: false as const, message: "The hosted dashboard must use https so the worker token is not sent in the clear." };
-  url.pathname = url.pathname.replace(/\/+$/, "");
-  return { ok: true as const, url: url.toString().replace(/\/$/, "") };
+  if (url.pathname !== "/" && url.pathname !== "") {
+    return { ok: false as const, message: "Use the service address only, such as https://your-service.onrender.com, with no page path." };
+  }
+  return { ok: true as const, url: url.origin };
 }
 
 export function localTools(): ToolReport {
@@ -61,8 +64,9 @@ export async function checkWorkerConnection(input: {
 }) {
   const validated = validateDeskUrl(input.deskUrl);
   if (!validated.ok) return validated;
-  if (input.token.trim().length < 16) {
-    return { ok: false as const, message: "The worker token is missing or too short. Copy WORKER_TOKEN from the Render Environment page into the local prompt." };
+  const token = normalizeWorkerToken(input.token, { allowAssignment: true });
+  if (token.length < 16) {
+    return { ok: false as const, message: "WORKER_TOKEN is missing or shorter than 16 characters. Copy the Render value named WORKER_TOKEN." };
   }
   const fetchImpl = input.fetchImpl || fetch;
   let last = "The hosted desk could not be reached.";
@@ -70,11 +74,18 @@ export async function checkWorkerConnection(input: {
     try {
       const response = await fetchImpl(`${validated.url}/api/worker/heartbeat`, {
         method: "POST",
-        headers: { authorization: `Bearer ${input.token.trim()}`, "content-type": "application/json" },
+        headers: { authorization: `Bearer ${token}`, "content-type": "application/json" },
         body: JSON.stringify({ label: input.label || "windows-laptop", ffmpeg: input.ffmpeg, espeak: input.espeak }),
       });
       if (response.status === 401 || response.status === 403) {
-        return { ok: false as const, message: "The dashboard refused the worker token. Copy WORKER_TOKEN again from Render. Nothing was printed." };
+        const body = (await response.text().catch(() => "")).slice(0, 500);
+        if (body.includes("The worker token was not accepted.")) {
+          return {
+            ok: false as const,
+            message: "The hosted desk rejected WORKER_TOKEN. Copy the Render value named WORKER_TOKEN. DASHBOARD_TOKEN and TOKEN_SECRET are different values. Nothing was printed.",
+          };
+        }
+        return { ok: false as const, message: "That address did not reach the Shorts Desk worker check. DESK_URL must be the https service address, with no page path." };
       }
       if (response.ok) return { ok: true as const, message: "The laptop worker reached the hosted dashboard over https.", url: validated.url };
       if (response.status === 502 || response.status === 503 || response.status === 504) {
@@ -85,7 +96,7 @@ export async function checkWorkerConnection(input: {
       return { ok: false as const, message: `The dashboard returned status ${response.status}. The worker token was not printed.` };
     } catch (error) {
       const reason = error instanceof Error ? error.message : "network error";
-      last = redactSecret(`The hosted desk could not be reached. ${reason}`, input.token.trim());
+      last = redactSecret(`The hosted desk could not be reached. ${reason}`, token);
       await delay(2000);
     }
   }
@@ -95,7 +106,7 @@ export async function checkWorkerConnection(input: {
 export function workerEnv(input: { template: string; existing: string | null; deskUrl: string; token: string; python: string | null }) {
   const values = { ...parseLoose(input.template), ...parseLoose(input.existing || "") };
   values.DESK_URL = input.deskUrl;
-  values.WORKER_TOKEN = input.token.trim();
+  values.WORKER_TOKEN = normalizeWorkerToken(input.token, { allowAssignment: true });
   values.WORKER_LABEL = values.WORKER_LABEL || "windows-laptop";
   values.WORKER_LOOP = "1";
   values.SHORTS_RUNTIME = "";

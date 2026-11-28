@@ -1,6 +1,7 @@
 import { timingSafeEqual } from "crypto";
 import { mkdirSync, writeFileSync } from "fs";
 import { join, resolve, sep } from "path";
+import { normalizeWorkerToken } from "./env-file";
 import type { ShortsStore } from "./db";
 import type { Angle, QualityReport, Scene, TopicJob, VideoRecord } from "./types";
 import { ANGLES, AI_DISCLOSURE } from "./types";
@@ -18,11 +19,13 @@ export function workerLink(lastSeen: string | null, now = Date.now()) {
 }
 
 export function workerAuthorized(header: string | null, expected: string | undefined) {
-  if (!expected || expected.length < 16) return false;
-  const token = header?.startsWith("Bearer ") ? header.slice("Bearer ".length) : "";
+  const secret = normalizeWorkerToken(expected || "");
+  if (secret.length < 16) return false;
+  const presented = /^Bearer\s+([\s\S]*)$/i.exec(header || "")?.[1] || "";
+  const token = normalizeWorkerToken(presented, { allowAssignment: true });
   if (!token) return false;
   const a = Buffer.from(token);
-  const b = Buffer.from(expected);
+  const b = Buffer.from(secret);
   if (a.length !== b.length) return false;
   return timingSafeEqual(a, b);
 }

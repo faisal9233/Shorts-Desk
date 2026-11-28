@@ -1,4 +1,5 @@
 import { spawnSync } from "child_process";
+import { normalizeWorkerToken } from "./env-file";
 import type { TopicJob } from "./types";
 
 export type PollResult = {
@@ -16,8 +17,10 @@ export async function pollDesk(input: {
   label?: string;
 }) {
   const fetchImpl = input.fetchImpl || fetch;
+  const token = normalizeWorkerToken(input.token, { allowAssignment: true });
+  if (token.length < 16) return { ok: false as const, message: "WORKER_TOKEN is missing or shorter than 16 characters." };
   const root = input.deskUrl.replace(/\/$/, "");
-  const headers = { authorization: `Bearer ${input.token}`, "content-type": "application/json" };
+  const headers = { authorization: `Bearer ${token}`, "content-type": "application/json" };
   const heartbeat = await fetchImpl(`${root}/api/worker/heartbeat`, {
     method: "POST",
     headers,

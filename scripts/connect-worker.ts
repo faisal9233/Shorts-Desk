@@ -1,6 +1,7 @@
 import { readFileSync } from "fs";
 import { createInterface } from "readline";
-import { parseEnv, serializeEnv, writeEnvFile } from "../src/lib/shorts/env-file";
+import { Writable } from "stream";
+import { normalizeWorkerToken, parseEnv, serializeEnv, writeEnvFile } from "../src/lib/shorts/env-file";
 import { checkWorkerConnection, localTools, toolGaps, validateDeskUrl, workerEnv } from "../src/lib/shorts/worker-setup";
 
 const envPath = ".env";
@@ -29,14 +30,18 @@ async function main() {
   const template = readFileSync(examplePath, "utf8");
   const existing = readOptional(envPath);
   const current = { ...parseEnv(template), ...parseEnv(existing || "") };
-  const deskUrl = await askValue("Render dashboard URL (https://....onrender.com). Do not paste it into chat: ", current.DESK_URL || "");
-  const validated = validateDeskUrl(deskUrl);
+  let validated = validateDeskUrl(current.DESK_URL || "");
+  if (!validated.ok) {
+    if ((current.DESK_URL || "").trim()) console.log(validated.message);
+    const deskUrl = await askValue("Render service address (https://....onrender.com). Do not paste it into chat: ");
+    validated = validateDeskUrl(deskUrl);
+  }
   if (!validated.ok) {
     console.log(validated.message);
     process.exitCode = 1;
     return;
   }
-  const token = await askHidden("WORKER_TOKEN from the Render Environment page. Typing stays hidden: ");
+  const token = normalizeWorkerToken(await askHidden("WORKER_TOKEN from the Render Environment page. Typing stays hidden: "), { allowAssignment: true });
   const values = workerEnv({ template, existing, deskUrl: validated.url, token, python: tools.python });
   writeEnvFile(envPath, serializeEnv(values, template));
   console.log("Saved .env on this computer. It is gitignored and was not printed.");
@@ -59,8 +64,7 @@ function readOptional(path: string) {
   }
 }
 
-function askValue(prompt: string, current: string) {
-  if (current.trim()) return Promise.resolve(current.trim());
+function askValue(prompt: string) {
   const rl = createInterface({ input: process.stdin, output: process.stdout });
   return new Promise<string>((resolve) => {
     rl.question(prompt, (answer) => {
@@ -72,35 +76,20 @@ function askValue(prompt: string, current: string) {
 
 function askHidden(prompt: string) {
   return new Promise<string>((resolve) => {
-    process.stdout.write(prompt);
-    const stdin = process.stdin;
-    const wasRaw = stdin.isTTY && stdin.isRaw;
-    stdin.setRawMode?.(true);
-    stdin.resume();
-    stdin.setEncoding("utf8");
-    let value = "";
-    const onData = (chunk: string) => {
-      for (const char of chunk) {
-        if (char === "\r" || char === "\n" || char === "\u0004") {
-          stdin.setRawMode?.(Boolean(wasRaw));
-          stdin.pause();
-          stdin.off("data", onData);
-          process.stdout.write("\n");
-          resolve(value.trim());
-          return;
-        }
-        if (char === "\u0003") {
-          process.stdout.write("\n");
-          process.exit(1);
-        }
-        if (char === "\u007f" || char === "\b") {
-          value = value.slice(0, -1);
-          continue;
-        }
-        value += char;
-      }
-    };
-    stdin.on("data", onData);
+    let muted = false;
+    const output = new Writable({
+      write(chunk, _encoding, callback) {
+        if (!muted) process.stdout.write(chunk);
+        callback();
+      },
+    });
+    const rl = createInterface({ input: process.stdin, output, terminal: true });
+    rl.question(prompt, (answer) => {
+      rl.close();
+      process.stdout.write("\n");
+      resolve(answer);
+    });
+    muted = true;
   });
 }
 

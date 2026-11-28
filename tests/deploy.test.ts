@@ -44,7 +44,11 @@ describe("worker connection", () => {
 
   it("rejects a missing or short worker token", () => {
     expect(workerAuthorized("Bearer desk-worker-token-ok", "desk-worker-token-ok")).toBe(true);
+    expect(workerAuthorized("Bearer desk-worker-token-ok", "\"desk-worker-token-ok\"\n")).toBe(true);
+    expect(workerAuthorized("Bearer WORKER_TOKEN=desk-worker-token-ok", "desk-worker-token-ok")).toBe(true);
+    expect(workerAuthorized("bearer desk-worker-token-ok", "desk-worker-token-ok")).toBe(true);
     expect(workerAuthorized("Bearer wrong-token-value", "desk-worker-token-ok")).toBe(false);
+    expect(workerAuthorized("Bearer dashboard-token-value", "desk-worker-token-ok")).toBe(false);
     expect(workerAuthorized(null, "short")).toBe(false);
   });
 

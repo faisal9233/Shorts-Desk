@@ -1,9 +1,10 @@
 import { readFile } from "fs/promises";
-import { loadEnvFile } from "./lib/shorts/env-file";
+import { loadEnvFile, normalizeWorkerToken } from "./lib/shorts/env-file";
 import { pollDesk } from "./lib/shorts/desk-poll";
 import { pythonEngine } from "./lib/shorts/engine";
 import { produceShort } from "./lib/shorts/pipeline";
 import { getStore, mediaDir } from "./lib/shorts/runtime";
+import { validateDeskUrl } from "./lib/shorts/worker-setup";
 import { runDueJobs } from "./lib/shorts/scheduler";
 import type { TopicJob, VideoRecord } from "./lib/shorts/types";
 
@@ -54,10 +55,21 @@ async function readMaybe(path: string | null, maxBytes: number) {
 async function main() {
   loadEnvFile();
   const desk = process.env.DESK_URL;
-  const token = process.env.WORKER_TOKEN;
-  if (desk && token) {
+  const token = normalizeWorkerToken(process.env.WORKER_TOKEN || "", { allowAssignment: true });
+  if (desk) {
+    if (token.length < 16) {
+      console.log("WORKER_TOKEN is missing or shorter than 16 characters. Copy the Render value named WORKER_TOKEN.");
+      process.exitCode = 1;
+      return;
+    }
+    const validated = validateDeskUrl(desk);
+    if (!validated.ok) {
+      console.log(validated.message);
+      process.exitCode = 1;
+      return;
+    }
     do {
-      const result = await pollDesk({ deskUrl: desk, token, renderJob: renderRemote, label: process.env.WORKER_LABEL || "windows-laptop" });
+      const result = await pollDesk({ deskUrl: validated.url, token, renderJob: renderRemote, label: process.env.WORKER_LABEL || "windows-laptop" });
       console.log(result.message);
       if (process.env.WORKER_LOOP !== "1") break;
       await new Promise((resolve) => setTimeout(resolve, 20_000));

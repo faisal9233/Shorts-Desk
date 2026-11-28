@@ -52,7 +52,15 @@ If winget cannot find eSpeak NG, use the Windows installer from https://github.c
 
 After the https check succeeds, the same script starts `npm run worker`. The worker polls the hosted desk and renders on the laptop. It does not upload to YouTube. Press Ctrl+C to stop it. Leave the laptop on while you want rendering to run.
 
-`npm run worker` reads `.env` itself. Uploads stay locked until you type `ARM UPLOADS` on the hosted Monitor page.
+`npm run worker` reads `.env` itself. The worker sends `WORKER_TOKEN`. `DASHBOARD_TOKEN` only signs you into the browser, and `TOKEN_SECRET` only signs the session. Uploads stay locked until you type `ARM UPLOADS` on the hosted Monitor page.
+
+To replace the saved worker token without printing it, run this in the project folder:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\scripts\update-worker-token.ps1
+```
+
+Asterisks hide the value. The command changes only the `WORKER_TOKEN` line in `.env`, checks `https://<service>/api/worker/heartbeat`, and leaves the Render value as it is. When the check succeeds, run `npm run worker`.
 
 ## Render
 
