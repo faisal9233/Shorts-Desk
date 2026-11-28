@@ -13,7 +13,8 @@ export function pythonEngine(python = process.env.SHORTS_PYTHON || "python3"): M
       await mkdir(outDir, { recursive: true });
       await writeFile(specPath, JSON.stringify(spec));
       const pythonPath = join(process.cwd(), "python");
-      const outcome = await run(python, ["-m", "shorts_worker.cli", "--spec", specPath, "--out", outDir], {
+      const command = python.split(/\s+/).filter(Boolean);
+      const outcome = await run(command[0] || "python3", [...command.slice(1), "-m", "shorts_worker.cli", "--spec", specPath, "--out", outDir], {
         PYTHONPATH: pythonPath,
       });
       try {

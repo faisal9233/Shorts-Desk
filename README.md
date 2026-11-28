@@ -32,22 +32,27 @@ npm run build
 
 ## Laptop worker
 
-On the laptop, install FFmpeg and eSpeak NG. Copy `.env.example` to `.env` and set:
+Clone the repository on the Windows laptop, then run this in PowerShell from the project folder:
 
-- `DESK_URL` to the Render site address
-- `WORKER_TOKEN` to the value Render generated
-- `WORKER_LOOP=1` if the process should keep polling
-
-Then:
-
-```bash
-npm install
-npm run worker
+```powershell
+powershell -ExecutionPolicy Bypass -File .\scripts\connect-worker.ps1
 ```
 
-The worker pulls one queued note, renders a 1080×1920 Short, and sends the report, thumbnail, and a small preview back to the dashboard. If the laptop is off, the job stays pending. The worker does not upload to YouTube.
+The script checks FFmpeg, ffprobe, eSpeak NG, and Python on that computer. It asks for the Render `https://` address and `WORKER_TOKEN` in that window. The token is hidden while you type. Both values are written to `.env`, which is gitignored. Do not paste the token or the dashboard token into chat.
 
-Windows Task Scheduler can call `npm run worker` without `WORKER_LOOP` for a single pass.
+If a tool is missing, install the free packages and open a new PowerShell window:
+
+```powershell
+winget install --id Gyan.FFmpeg -e
+winget install --id eSpeak-NG.eSpeak-NG -e
+winget install --id Python.Python.3.12 -e
+```
+
+If winget cannot find eSpeak NG, use the Windows installer from https://github.com/espeak-ng/espeak-ng/releases
+
+After the https check succeeds, the same script starts `npm run worker`. The worker polls the hosted desk and renders on the laptop. It does not upload to YouTube. Press Ctrl+C to stop it. Leave the laptop on while you want rendering to run.
+
+`npm run worker` reads `.env` itself. Uploads stay locked until you type `ARM UPLOADS` on the hosted Monitor page.
 
 ## Render
 

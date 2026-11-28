@@ -1,4 +1,5 @@
 import { readFile } from "fs/promises";
+import { loadEnvFile } from "./lib/shorts/env-file";
 import { pollDesk } from "./lib/shorts/desk-poll";
 import { pythonEngine } from "./lib/shorts/engine";
 import { produceShort } from "./lib/shorts/pipeline";
@@ -51,6 +52,7 @@ async function readMaybe(path: string | null, maxBytes: number) {
 }
 
 async function main() {
+  loadEnvFile();
   const desk = process.env.DESK_URL;
   const token = process.env.WORKER_TOKEN;
   if (desk && token) {
