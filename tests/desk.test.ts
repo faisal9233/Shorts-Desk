@@ -1,0 +1,345 @@
+import { mkdtempSync } from "fs";
+import { tmpdir } from "os";
+import { join } from "path";
+import { afterEach, describe, expect, it } from "vitest";
+import { planActivation, planChannel, slotsUsed } from "../src/lib/shorts/channels";
+import { decryptSecret, encryptSecret } from "../src/lib/shorts/crypto";
+import { ShortsStore } from "../src/lib/shorts/db";
+import { passingProbe } from "../src/lib/shorts/engine";
+import { oauthSetup, youtubeAuthUrl } from "../src/lib/shorts/oauth";
+import { advancePublishing, produceShort, type MediaEngine } from "../src/lib/shorts/pipeline";
+import { publishingDecision } from "../src/lib/shorts/publish";
+import { runQualityChecks } from "../src/lib/shorts/quality";
+import { buildReport } from "../src/lib/shorts/reports";
+import { composeScript } from "../src/lib/shorts/script";
+import { summarize } from "../src/lib/shorts/stats";
+import { assertTransition } from "../src/lib/shorts/transitions";
+import type { Channel } from "../src/lib/shorts/types";
+import { AI_DISCLOSURE } from "../src/lib/shorts/types";
+
+const stores: ShortsStore[] = [];
+
+function openStore() {
+  const dir = mkdtempSync(join(tmpdir(), "shorts-"));
+  const store = ShortsStore.open(join(dir, "desk.sqlite"), "test-secret");
+  stores.push(store);
+  return { store, dir };
+}
+
+afterEach(() => {
+  while (stores.length) stores.pop()?.close();
+});
+
+const note = "Steam lifts the loose lid a moment before the water looks violent in the glass kettle.";
+
+function engine(probe = passingProbe()): MediaEngine {
+  return {
+    async render(_spec, outDir) {
+      return {
+        ok: true,
+        videoPath: join(outDir, "video.mp4"),
+        thumbnailPath: join(outDir, "thumbnail.jpg"),
+        captionsPath: join(outDir, "captions.srt"),
+        probe,
+        tools: ["fake-renderer"],
+        assets: [
+          {
+            kind: "generated",
+            license: "original-generated",
+            commercialUse: true,
+            source: "FFmpeg frames drawn on this computer. No stock clips and no music bed.",
+          },
+        ],
+      };
+    },
+  };
+}
+
+describe("channels", () => {
+  it("keeps a single pilot and refuses a second active channel", () => {
+    const first = planChannel([], { name: "Pilot explainers", niche: "careful explanations" }, "2026-11-28T00:00:00.000Z", "a");
+    const second = planChannel(first.ok ? [first.channel] : [], { name: "Standby kitchen", niche: "home kitchens" }, "2026-11-28T00:00:00.000Z", "b");
+    expect(first.ok && first.channel.activation).toBe("pilot");
+    expect(second.ok && second.channel.activation).toBe("standby");
+    const channels = [first, second].flatMap((item) => (item.ok ? [item.channel] : []));
+    const blocked = planActivation(channels, "b", false);
+    expect(blocked.ok).toBe(false);
+    const replaced = planActivation(channels, "b", true);
+    expect(replaced.ok && replaced.demoteIds).toEqual(["a"]);
+  });
+
+  it("stops at 10 channels", () => {
+    const existing: Channel[] = Array.from({ length: 10 }, (_, index) => ({
+      id: String(index),
+      name: `Channel ${index}`,
+      youtubeChannelId: null,
+      niche: "niche",
+      connectionStatus: "not_connected",
+      dailyTarget: 3,
+      activation: index === 0 ? "pilot" : "standby",
+      agentStatus: "idle",
+      subscriberCount: null,
+      totalViews: null,
+      viewsSource: "none",
+      revenueMicros: null,
+      revenueSource: "none",
+      createdAt: "2026-11-28T00:00:00.000Z",
+    }));
+    const extra = planChannel(existing, { name: "Eleventh", niche: "extra" }, "2026-11-28T00:00:00.000Z", "x");
+    expect(extra.ok).toBe(false);
+  });
+
+  it("does not count failed videos against the daily slot", () => {
+    const used = slotsUsed(
+      [
+        { channelId: "a", status: "approved", createdAt: "2026-11-28T02:00:00.000Z" },
+        { channelId: "a", status: "failed", createdAt: "2026-11-28T03:00:00.000Z" },
+      ],
+      "a",
+      Date.parse("2026-11-27T16:00:00.000Z"),
+    );
+    expect(used).toBe(1);
+  });
+});
+
+describe("scripts and quality", () => {
+  it("rejects thin notes, prohibited topics, and clickbait", () => {
+    expect(composeScript({ topic: "kettles", niche: "home", sourceNotes: note }).ok).toBe(false);
+    expect(composeScript({ topic: "how a kettle lid rattles", niche: "home", sourceNotes: "too short" }).ok).toBe(false);
+    expect(composeScript({ topic: "how a child porn ring works", niche: "home", sourceNotes: note }).ok).toBe(false);
+    expect(composeScript({ topic: "you won't believe this kettle trick", niche: "home", sourceNotes: note }).ok).toBe(false);
+  });
+
+  it("builds an original script from the owner note and discloses AI", () => {
+    const composed = composeScript({ topic: "why a kettle lid rattles", niche: "home kitchens", sourceNotes: note, angle: "mechanism" });
+    expect(composed.ok).toBe(true);
+    if (!composed.ok) return;
+    expect(composed.narration).toContain("loose lid");
+    expect(composed.description).toContain(AI_DISCLOSURE);
+    expect(composed.narration).not.toMatch(/\d/);
+  });
+
+  it("blocks publishing when the picture is the wrong shape", () => {
+    const report = runQualityChecks({
+      probe: passingProbe({ width: 1920, height: 1080 }),
+      narration: `A careful note about kettles. ${AI_DISCLOSURE}`,
+      title: "How to examine kettle lids",
+      description: AI_DISCLOSURE,
+      disclosure: AI_DISCLOSURE,
+      assets: [{ kind: "generated", license: "original-generated", commercialUse: true, source: "local" }],
+      duplicate: false,
+      repetitive: false,
+      scriptAccepted: true,
+      hasMusic: false,
+    });
+    expect(report.passed).toBe(false);
+    expect(report.blockedPublish).toBe(true);
+    expect(report.checks.find((item) => item.id === "aspect_ratio")?.passed).toBe(false);
+  });
+});
+
+describe("publishing queue", () => {
+  it("refuses an upload without OAuth, without the arm switch, and when quota is gone", () => {
+    expect(publishingDecision({
+      qualityPassed: true,
+      oauthConnected: false,
+      uploadArmed: true,
+      quotaUsed: 0,
+      publishedToday: 0,
+      dailyTarget: 3,
+      channelActive: true,
+      fileReady: true,
+    }).allow).toBe(false);
+    expect(publishingDecision({
+      qualityPassed: true,
+      oauthConnected: true,
+      uploadArmed: false,
+      quotaUsed: 0,
+      publishedToday: 0,
+      dailyTarget: 3,
+      channelActive: true,
+      fileReady: true,
+    }).allow).toBe(false);
+    const quota = publishingDecision({
+      qualityPassed: true,
+      oauthConnected: true,
+      uploadArmed: true,
+      quotaUsed: 9000,
+      publishedToday: 0,
+      dailyTarget: 3,
+      channelActive: true,
+      fileReady: true,
+    });
+    expect(quota.allow).toBe(false);
+    if (!quota.allow) expect(quota.reason).toMatch(/quota/i);
+  });
+
+  it("does not call the uploader while uploads are locked", async () => {
+    const { store, dir } = openStore();
+    const created = store.createChannel({ name: "Pilot explainers", niche: "careful explanations" });
+    expect(created.ok).toBe(true);
+    if (!created.ok) return;
+    const produced = await produceShort(
+      store,
+      { channelId: created.channel.id, topic: "why a kettle lid rattles", sourceNotes: note, angle: "mechanism", outDir: dir },
+      engine(),
+      new Date("2026-11-28T02:00:00.000Z"),
+    );
+    expect(produced.ok).toBe(true);
+    if (!produced.ok) return;
+    let calls = 0;
+    const gated = await advancePublishing(store, produced.videoId, async () => {
+      calls += 1;
+      return { ok: true, videoId: "should-not-happen", url: "https://www.youtube.com/shorts/should-not-happen" };
+    });
+    expect(gated.ok).toBe(false);
+    expect(calls).toBe(0);
+    expect(store.getVideo(produced.videoId)?.status).toBe("paused");
+    expect(store.getVideo(produced.videoId)?.youtubeVideoId).toBeNull();
+    expect(store.queueFor(produced.videoId)?.state).toBe("waiting_publish");
+  });
+
+  it("keeps a failed quality check out of the uploader", async () => {
+    const { store, dir } = openStore();
+    const created = store.createChannel({ name: "Pilot explainers", niche: "careful explanations" });
+    if (!created.ok) return;
+    const produced = await produceShort(
+      store,
+      { channelId: created.channel.id, topic: "why a kettle lid rattles", sourceNotes: note, angle: "limitation", outDir: dir },
+      engine(passingProbe({ width: 640, height: 360, durationSec: 4 })),
+      new Date("2026-11-28T02:00:00.000Z"),
+    );
+    expect(produced.ok).toBe(false);
+    const video = store.getVideo(produced.videoId || "");
+    expect(video?.status).toBe("failed");
+    expect(store.queueFor(video?.id || "")?.state).toBe("blocked");
+    let calls = 0;
+    await advancePublishing(store, video!.id, async () => {
+      calls += 1;
+      return { ok: false, error: "should not run", quota: false };
+    });
+    expect(calls).toBe(0);
+  });
+});
+
+describe("reports and statistics", () => {
+  it("does not invent views or revenue", () => {
+    const now = new Date("2026-11-28T04:00:00.000Z");
+    const channel: Channel = {
+      id: "a",
+      name: "Pilot",
+      youtubeChannelId: null,
+      niche: "notes",
+      connectionStatus: "not_connected",
+      dailyTarget: 3,
+      activation: "pilot",
+      agentStatus: "idle",
+      subscriberCount: null,
+      totalViews: 999,
+      viewsSource: "none",
+      revenueMicros: 500,
+      revenueSource: "none",
+      createdAt: now.toISOString(),
+    };
+    const stats = summarize({ channels: [channel], videos: [], queue: [], now });
+    expect(stats.totalViews).toBeNull();
+    expect(stats.estimatedRevenue).toBeNull();
+    expect(stats.revenueLabel).toMatch(/official YouTube API/);
+  });
+
+  it("counts agent failures separately from uploads", () => {
+    const now = new Date("2026-11-28T04:00:00.000Z");
+    const report = buildReport({
+      now,
+      range: "day",
+      videos: [],
+      tasks: [
+        {
+          id: "1",
+          agent: "quality",
+          task: "Run policy and file checks",
+          channelId: "a",
+          videoId: "v",
+          startedAt: now.toISOString(),
+          completedAt: now.toISOString(),
+          tools: [],
+          success: false,
+          error: "duration",
+          nextAction: "recheck",
+        },
+        {
+          id: "2",
+          agent: "publishing",
+          task: "Hold for publishing",
+          channelId: "a",
+          videoId: "v",
+          startedAt: now.toISOString(),
+          completedAt: now.toISOString(),
+          tools: ["queue"],
+          success: true,
+          error: null,
+          nextAction: "wait",
+        },
+      ],
+    });
+    const quality = report.rollups.find((item) => item.agent === "quality");
+    const publishing = report.rollups.find((item) => item.agent === "publishing");
+    expect(quality?.failed).toBe(1);
+    expect(quality?.checked).toBe(1);
+    expect(publishing?.uploaded).toBe(0);
+  });
+});
+
+describe("status transitions and oauth", () => {
+  it("rejects a jump from draft to published", () => {
+    expect(() => assertTransition("draft", "published")).toThrow(/Cannot move/);
+  });
+
+  it("stores tokens encrypted and builds an OAuth URL without a password", () => {
+    const payload = encryptSecret(JSON.stringify({ accessToken: "ya29.example" }), "test-secret");
+    expect(payload).not.toContain("ya29.example");
+    expect(decryptSecret(payload, "test-secret")).toContain("ya29.example");
+    const url = youtubeAuthUrl({ clientId: "client", redirectUri: "http://127.0.0.1:4721/api/youtube/oauth/callback", state: "abc" });
+    expect(url).toContain("accounts.google.com");
+    expect(url.toLowerCase()).not.toContain("password");
+    expect(oauthSetup({}).ready).toBe(false);
+    expect(oauthSetup({}).passwordRequested).toBe(false);
+  });
+});
+
+describe("pipeline slots", () => {
+  it("stops the fourth Short on the same Singapore day", async () => {
+    const { store, dir } = openStore();
+    const created = store.createChannel({ name: "Pilot explainers", niche: "careful explanations" });
+    if (!created.ok) return;
+    const now = new Date("2026-11-28T02:00:00.000Z");
+    const notes = [
+      "The hinge on this kettle was loose, and steam moved the lid before the water rolled.",
+      "A quiet spout beside a rattling lid means the seal is uneven on the left side only.",
+      "Holding the handle still did not stop the lid, so the vibration comes from the rim.",
+    ];
+    for (const [index, sourceNotes] of notes.entries()) {
+      const result = await produceShort(
+        store,
+        {
+          channelId: created.channel.id,
+          topic: `why kettle example ${index} behaves`,
+          sourceNotes,
+          angle: "worked_example",
+          outDir: dir,
+        },
+        engine(),
+        now,
+      );
+      expect(result.ok, result.message).toBe(true);
+    }
+    const fourth = await produceShort(
+      store,
+      { channelId: created.channel.id, topic: "why a fourth kettle short is too many", sourceNotes: note, outDir: dir },
+      engine(),
+      now,
+    );
+    expect(fourth.ok).toBe(false);
+    expect(fourth.message).toMatch(/3 of 3/);
+  });
+});

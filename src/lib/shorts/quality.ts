@@ -1,0 +1,103 @@
+import { AI_DISCLOSURE, type MediaProbe, type QualityReport, type VisualAsset } from "./types";
+
+export type QualityInput = {
+  probe: MediaProbe | null;
+  narration: string;
+  title: string;
+  description: string;
+  disclosure: string;
+  assets: VisualAsset[];
+  duplicate: boolean;
+  repetitive: boolean;
+  scriptAccepted: boolean;
+  scriptReason?: string;
+  hasMusic: boolean;
+};
+
+const ALLOWED_LICENSES = new Set(["original-generated", "cc0", "public-domain"]);
+
+export function runQualityChecks(input: QualityInput): QualityReport {
+  const probe = input.probe;
+  const ratio = probe && probe.width > 0 ? probe.height / probe.width : 0;
+  const checks = [
+    check("file_exists", "Video file exists", Boolean(probe?.exists), probe?.exists ? "The file is on disk." : "No video file was found."),
+    check("playable", "File is playable", Boolean(probe?.playable), probe?.playable ? "ffprobe read a video stream." : "ffprobe could not read a playable video stream."),
+    check(
+      "aspect_ratio",
+      "Vertical 9:16 aspect ratio",
+      ratio > 1.7 && ratio < 1.85,
+      ratio ? `Height ÷ width is ${ratio.toFixed(3)}.` : "Aspect ratio is unknown.",
+    ),
+    check(
+      "resolution",
+      "1080×1920 resolution",
+      probe?.width === 1080 && probe?.height === 1920,
+      probe ? `${probe.width}×${probe.height}.` : "Resolution is unknown.",
+    ),
+    check(
+      "duration",
+      "Duration inside the Shorts target",
+      Boolean(probe && probe.durationSec >= 15 && probe.durationSec <= 60),
+      probe ? `${probe.durationSec.toFixed(1)} seconds. Target is 15 to 60.` : "Duration is unknown.",
+    ),
+    check("audio_present", "Narration audio is present", Boolean(probe?.hasAudio && (probe.meanVolumeDb ?? -99) > -40), probe?.hasAudio ? "An audio stream is present." : "No audio stream."),
+    check(
+      "loudness",
+      "Audio is not excessively loud",
+      probe?.maxVolumeDb != null && probe.maxVolumeDb <= -1 && (probe.meanVolumeDb ?? -99) <= -8,
+      probe?.maxVolumeDb == null ? "Loudness was not measured." : `Peak ${probe.maxVolumeDb.toFixed(1)} dB, mean ${probe.meanVolumeDb?.toFixed(1) ?? "unknown"} dB.`,
+    ),
+    check(
+      "captions_sync",
+      "Captions cover the narration",
+      Boolean(probe && probe.captionCueCount >= 4 && Math.abs(probe.captionEndSec - probe.durationSec) <= 0.45),
+      probe ? `${probe.captionCueCount} cues, ending at ${probe.captionEndSec.toFixed(2)}s.` : "No caption timing.",
+    ),
+    check("script_original", "Script is specific to the supplied note", input.scriptAccepted, input.scriptReason || "The script was built from the owner note and adds no statistics."),
+    check(
+      "visual_rights",
+      "Visuals have an acceptable license",
+      input.assets.length > 0 && input.assets.every((asset) => asset.commercialUse && ALLOWED_LICENSES.has(asset.license)),
+      input.assets.length ? input.assets.map((asset) => asset.license).join(", ") : "No visual asset record.",
+    ),
+    check("no_music", "No copyrighted music or third-party clips", !input.hasMusic, input.hasMusic ? "A music bed was declared." : "The timeline has voice and generated frames only."),
+    check("not_duplicate", "Not a duplicate or near-duplicate", !input.duplicate && !input.repetitive, input.duplicate ? "This script identity already exists." : input.repetitive ? "The wording is too close to an existing Short." : "No close match in the library."),
+    check("title", "Title is plain and on-topic", titleIsHonest(input.title, input.narration), `Title: ${input.title}`),
+    check("safety", "No prohibited claim in the package", input.scriptAccepted && !/miracle cure|guaranteed income/i.test(input.description), "Policy screen ran on the topic, note, and description."),
+    check("disclosure", "AI disclosure is present", input.description.includes(AI_DISCLOSURE) && input.disclosure === AI_DISCLOSURE && input.narration.includes("AI-assisted"), "Disclosure is in the narration, description, and final scene."),
+  ];
+  const passed = checks.every((item) => item.passed);
+  return {
+    passed,
+    checks,
+    blockedPublish: !passed,
+    summary: passed
+      ? "All local checks passed. This does not guarantee YouTube approval or monetization."
+      : `Blocked: ${checks.filter((item) => !item.passed).map((item) => item.label).join(", ")}.`,
+  };
+}
+
+function check(id: string, label: string, passed: boolean, detail: string) {
+  return { id, label, passed, detail };
+}
+
+function titleIsHonest(title: string, narration: string) {
+  if (/you won'?t believe|shocking|guaranteed|100%/i.test(title)) return false;
+  const words = title
+    .toLowerCase()
+    .replace(/[^a-z0-9\s]/g, " ")
+    .split(/\s+/)
+    .filter((word) => word.length > 4);
+  if (words.length === 0) return false;
+  const haystack = narration.toLowerCase();
+  return words.some((word) => haystack.includes(word));
+}
+
+export function parseSrtEnd(srt: string) {
+  const matches = [...srt.matchAll(/(\d{2}):(\d{2}):(\d{2}),(\d{3})/g)];
+  if (matches.length < 2) return { cues: 0, endSec: 0 };
+  const last = matches[matches.length - 1];
+  if (!last) return { cues: 0, endSec: 0 };
+  const endSec = Number(last[1]) * 3600 + Number(last[2]) * 60 + Number(last[3]) + Number(last[4]) / 1000;
+  return { cues: Math.floor(matches.length / 2), endSec };
+}
