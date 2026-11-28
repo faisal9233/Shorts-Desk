@@ -1,15 +1,15 @@
 @import "tailwindcss";
 
 :root {
-  --background: #14120e;
-  --foreground: #f4efe6;
-  --card: #1e1b16;
-  --muted: #b7ad9e;
-  --line: #3a342c;
-  --accent: #e2a13a;
-  --good: #8fbf8a;
-  --bad: #e07a62;
-  color-scheme: dark;
+  --background: #f6f5f2;
+  --foreground: #1c1917;
+  --card: #ffffff;
+  --muted: #615c56;
+  --line: #e6e2da;
+  --accent: #1c1917;
+  --good: #157a45;
+  --bad: #b42318;
+  color-scheme: light;
 }
 
 @theme inline {

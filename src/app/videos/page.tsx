@@ -16,13 +16,13 @@ export default async function VideosPage() {
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="text-3xl font-semibold tracking-tight">Video library</h1>
-        <p className="mt-2 text-sm text-muted">Draft through Published, including Failed and Paused. A missing file is never treated as ready.</p>
+        <h1 className="text-3xl font-semibold tracking-tight">Videos</h1>
+        <p className="mt-2 text-sm text-muted">Finished Shorts stay here. A missing file is not marked ready.</p>
       </div>
       {videos.length === 0 ? (
         <Card>
           <CardTitle>No Shorts yet</CardTitle>
-          <CardDescription>Render the first one from Produce. The library stays empty until a real attempt is saved.</CardDescription>
+          <CardDescription>Generate a Short from the home page. Nothing is listed until a real attempt is saved.</CardDescription>
         </Card>
       ) : (
         <div className="grid gap-4">

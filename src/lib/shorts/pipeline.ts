@@ -4,7 +4,7 @@ import { randomUUID } from "crypto";
 import type { ShortsStore } from "./db";
 import { publishingDecision, quotaFailure } from "./publish";
 import { runQualityChecks } from "./quality";
-import { composeScript, repetitiveAgainst } from "./script";
+import { composeScript, isAutomaticNote, repetitiveAgainst } from "./script";
 import type { AgentName, Angle, MediaProbe, Scene, VideoRecord, VisualAsset } from "./types";
 import { AI_DISCLOSURE, DEFAULT_DAILY_QUOTA } from "./types";
 import { sgtDayKey } from "./time";
@@ -83,11 +83,12 @@ export async function produceShort(
 
   const library = store.listVideos().filter((video) => video.status !== "failed");
   if (library.some((video) => video.contentIdentity === composed.contentIdentity)) {
-    return failEarly(store, channel.id, input, composed, now, "This exact script already exists. Change the note or the angle.");
+    return failEarly(store, channel.id, input, composed, now, "This exact script already exists. Change the topic or the angle.");
   }
+  const automatic = isAutomaticNote(input.topic, input.sourceNotes);
   const similar = repetitiveAgainst(
-    input.sourceNotes,
-    library.map((video) => video.brief?.sourceNote || video.script),
+    automatic ? input.topic : input.sourceNotes,
+    library.map((video) => (automatic ? video.topic : video.brief?.sourceNote || video.script)),
   );
   if (similar.repetitive) {
     return failEarly(

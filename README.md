@@ -66,7 +66,7 @@ Asterisks hide the value. The command changes only the `WORKER_TOKEN` line in `.
 
 `render.yaml` describes one free web service in Singapore. It deploys `main` only after the GitHub Actions check passes. The check runs typecheck, lint, tests, and the production build. A failed check does not deploy.
 
-The service does not encode video. Produce queues a note for the laptop.
+The service does not encode video. A topic from the home page is queued, and the laptop renders it.
 
 Environment values generated on Render, and never committed:
 

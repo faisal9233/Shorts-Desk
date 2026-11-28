@@ -126,6 +126,7 @@ export function acceptWorkerResult(store: ShortsStore, mediaRoot: string, result
     uploadedAt: null,
   };
   if (!store.getVideo(videoId)) store.insertVideo(record);
+  store.attachTopicResult(job.id, videoId);
   store.finishTopic(job.id, passed ? "done" : "failed");
   store.enqueue(videoId, passed ? "waiting_publish" : "blocked", passed ? "The laptop worker passed the file to the queue. Nothing was uploaded." : result.message, now);
   store.addTask({

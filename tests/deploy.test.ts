@@ -96,6 +96,7 @@ describe("worker connection", () => {
     expect(video?.youtubeVideoId).toBeNull();
     expect(store.queueFor("video-from-laptop")?.state).toBe("waiting_publish");
     expect(video?.thumbnailPath).toBeTruthy();
+    expect(store.topic(queued.jobId)?.resultVideoId).toBe("video-from-laptop");
   });
 
   it("polls one job and posts the result", async () => {
@@ -109,6 +110,7 @@ describe("worker connection", () => {
       status: "claimed",
       createdAt: "2026-11-28T02:00:00.000Z",
       claimedAt: "2026-11-28T02:00:00.000Z",
+      resultVideoId: null,
     };
     const result = await pollDesk({
       deskUrl: "https://desk.example",

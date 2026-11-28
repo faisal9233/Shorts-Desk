@@ -77,6 +77,15 @@ function titleFor(topic: string, angle: Angle) {
   return `How to examine ${clipped}`.slice(0, 90);
 }
 
+export function internalSourceNote(topic: string) {
+  const subject = topic.replace(/\s+/g, " ").trim();
+  return `${subject}. Walk through one plain explanation, then stop. Leave out any number or name that this topic does not already contain.`;
+}
+
+export function isAutomaticNote(topic: string, sourceNotes: string) {
+  return sourceNotes.replace(/\s+/g, " ").trim() === internalSourceNote(topic);
+}
+
 export function composeScript(input: {
   topic: string;
   niche: string;
@@ -103,9 +112,10 @@ export function composeScript(input: {
   if (contentWords(topic).join(" ") === contentWords(sourceNotes).join(" ")) {
     return { ok: false as const, reason: "The source note repeats the topic. Add the observation that makes this Short different." };
   }
+  const automatic = isAutomaticNote(topic, sourceNotes);
   const angle = input.angle && ANGLES.includes(input.angle) ? input.angle : pickAngle(topic, sourceNotes);
   const note = condense(sourceNotes, 160);
-  const scenes = scenesFor(angle, topic, niche, note);
+  const scenes = automatic ? viewerScenes(angle, topic, niche) : scenesFor(angle, topic, niche, note);
   const narration = scenes.map((scene) => scene.narration).join(" ");
   const identity = contentIdentity(narration);
   const brief: TopicBrief = {
@@ -113,15 +123,15 @@ export function composeScript(input: {
     niche,
     angle,
     sourceNote: sourceNotes,
-    claimBoundary: "The spoken claim is limited to the supplied note. No extra statistics were added.",
+    claimBoundary: "The spoken claim stays inside the topic. No extra statistics were added.",
   };
   const title = titleFor(topic, angle);
   const description = [
-    `A careful look at ${topic} for the ${niche} channel.`,
-    `Source note used in the narration: ${note}`,
-    brief.claimBoundary,
-    AI_DISCLOSURE,
-    "#Shorts",
+    automatic ? `A short explanation of ${topic}.` : `A careful look at ${topic} for the ${niche} channel.`,
+    automatic ? brief.claimBoundary : `Source note used in the narration: ${note}`,
+    automatic ? AI_DISCLOSURE : brief.claimBoundary,
+    automatic ? "#Shorts" : AI_DISCLOSURE,
+    ...(automatic ? [] : ["#Shorts"]),
   ].join("\n\n");
   const tags = uniqueTags(["Shorts", niche, ...contentWords(topic).slice(0, 4), angle.replace("_", " ")]);
   return {
@@ -141,6 +151,43 @@ export function composeScript(input: {
 function pickAngle(topic: string, note: string): Angle {
   const hash = createHash("sha256").update(`${topic}\n${note}`).digest()[0] ?? 0;
   return ANGLES[hash % ANGLES.length] ?? "mechanism";
+}
+
+function viewerScenes(angle: Angle, topic: string, niche: string): Scene[] {
+  const opener = sceneOpen(angle, topic);
+  const check = sceneCheck(angle);
+  return [
+    {
+      kicker: niche,
+      heading: opener.heading,
+      body: topic,
+      narration: opener.narration,
+    },
+    {
+      kicker: "Hook",
+      heading: "The question worth asking",
+      body: topic,
+      narration: `The useful question in ${topic} is what you can point to, and what you still cannot.`,
+    },
+    {
+      kicker: "Check",
+      heading: check.heading,
+      body: check.body,
+      narration: check.narration,
+    },
+    {
+      kicker: "Boundary",
+      heading: "What this does not prove",
+      body: "No new numbers. No promise of views, income, or official approval.",
+      narration: "This does not add numbers the topic did not contain, and it does not promise views, income, or that a platform will approve the video.",
+    },
+    {
+      kicker: "Disclosure",
+      heading: "Made with AI tools",
+      body: "Synthetic voice. Generated frames.",
+      narration: "This short uses AI-assisted writing, a synthetic voice, and visuals generated on this computer.",
+    },
+  ];
 }
 
 function scenesFor(angle: Angle, topic: string, niche: string, note: string): Scene[] {

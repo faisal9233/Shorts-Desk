@@ -83,7 +83,7 @@ export function ArmForm({ armed }: { armed: boolean }) {
         Uploads are {armed ? "armed" : "locked"}. Arming still requires a completed YouTube OAuth token. A future upload is private and is marked as synthetic media.
       </p>
       <input
-        className="h-10 w-full rounded-xl border border-line bg-[#14120e] px-3 text-sm"
+        className="h-10 w-full rounded-xl border border-line bg-white px-3 text-sm"
         value={confirm}
         onChange={(event) => setConfirm(event.target.value)}
         placeholder={armed ? "Type LOCK UPLOADS" : "Type ARM UPLOADS"}

@@ -147,6 +147,7 @@ export type TopicJob = {
   status: "pending" | "claimed" | "done" | "failed";
   createdAt: string;
   claimedAt: string | null;
+  resultVideoId: string | null;
 };
 
 export type MediaProbe = {

@@ -5,19 +5,15 @@ import { usePathname } from "next/navigation";
 import { cn } from "@/lib/utils";
 
 const LINKS = [
-  ["/", "Overview"],
-  ["/produce", "Produce"],
-  ["/channels", "Channels"],
+  ["/", "Home"],
   ["/videos", "Videos"],
-  ["/reports", "Reports"],
-  ["/monitor", "Monitor"],
-  ["/tools", "Tools"],
+  ["/advanced", "Advanced"],
 ];
 
 export function DeskNav() {
   const pathname = usePathname();
   return (
-    <nav className="flex gap-1 overflow-x-auto px-4 pb-3 md:px-0">
+    <nav className="flex gap-1">
       {LINKS.map(([href, label]) => {
         const active = href === "/" ? pathname === "/" : pathname.startsWith(href);
         return (
@@ -25,8 +21,8 @@ export function DeskNav() {
             key={href}
             href={href}
             className={cn(
-              "shrink-0 rounded-full px-3 py-1.5 text-sm",
-              active ? "bg-accent text-black" : "text-muted hover:text-foreground",
+              "rounded-full px-3 py-1.5 text-sm",
+              active ? "bg-foreground text-white" : "text-muted hover:text-foreground",
             )}
           >
             {label}

@@ -132,6 +132,11 @@ export class ShortsStore {
     } catch {
       // The column already exists on databases created after the worker queue.
     }
+    try {
+      db.exec("ALTER TABLE topic_queue ADD COLUMN result_video_id TEXT");
+    } catch {
+      // The column already exists on databases created after job results were linked.
+    }
     const store = new ShortsStore(db, tokenSecret);
     store.ensureSettings();
     return store;
@@ -419,6 +424,10 @@ export class ShortsStore {
     this.db.prepare("UPDATE topic_queue SET status = ? WHERE id = ?").run(status, id);
   }
 
+  attachTopicResult(id: string, videoId: string) {
+    this.db.prepare("UPDATE topic_queue SET result_video_id = ? WHERE id = ?").run(videoId, id);
+  }
+
   listTopics() {
     return this.db.prepare("SELECT * FROM topic_queue ORDER BY created_at DESC").all().map(mapTopic);
   }
@@ -557,5 +566,6 @@ function mapTopic(row: Record<string, unknown>): TopicJob {
     status: String(row.status) as TopicJob["status"],
     createdAt: String(row.created_at),
     claimedAt: row.claimed_at ? String(row.claimed_at) : null,
+    resultVideoId: row.result_video_id ? String(row.result_video_id) : null,
   };
 }
