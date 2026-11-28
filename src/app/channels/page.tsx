@@ -1,12 +1,15 @@
 import { ActivateButton, ChannelForm } from "@/components/channel-form";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardDescription, CardTitle } from "@/components/ui/card";
-import { getStore } from "@/lib/shorts/runtime";
+import { DeskLocked } from "@/components/desk-locked";
+import { pageDesk } from "@/lib/shorts/access";
 import { formatSgt } from "@/lib/shorts/time";
 
 export default async function ChannelsPage({ searchParams }: { searchParams: Promise<{ oauth?: string }> }) {
   const query = await searchParams;
-  const store = getStore();
+  const desk = await pageDesk();
+  if (!desk) return <DeskLocked />;
+  const store = desk.store;
   const channels = store.listChannels();
   const videos = store.listVideos();
   const oauthNote =

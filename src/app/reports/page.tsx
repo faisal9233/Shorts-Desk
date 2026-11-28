@@ -2,13 +2,16 @@ import Link from "next/link";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardDescription, CardTitle } from "@/components/ui/card";
 import { buildReport } from "@/lib/shorts/reports";
-import { getStore } from "@/lib/shorts/runtime";
+import { DeskLocked } from "@/components/desk-locked";
+import { pageDesk } from "@/lib/shorts/access";
 import { formatSgt } from "@/lib/shorts/time";
 
 export default async function ReportsPage({ searchParams }: { searchParams: Promise<{ range?: string }> }) {
   const query = await searchParams;
   const range = query.range === "week" || query.range === "month" ? query.range : "day";
-  const store = getStore();
+  const desk = await pageDesk();
+  if (!desk) return <DeskLocked />;
+  const store = desk.store;
   const report = buildReport({ tasks: store.listTasks(), videos: store.listVideos(), range, now: new Date() });
   const channels = new Map(store.listChannels().map((channel) => [channel.id, channel.name]));
 

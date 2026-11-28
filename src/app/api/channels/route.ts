@@ -1,19 +1,20 @@
-import { NextResponse } from "next/server";
 import { z } from "zod";
-import { getStore } from "@/lib/shorts/runtime";
+import { deskJson, guardAction } from "@/lib/shorts/access";
 
 const bodySchema = z.object({
-  name: z.string().min(1),
-  niche: z.string().min(1),
-  dailyTarget: z.number().optional(),
+  name: z.string().min(1).max(80),
+  niche: z.string().min(1).max(80),
+  dailyTarget: z.number().int().min(1).max(3).optional(),
 });
 
 export async function POST(request: Request) {
+  const access = await guardAction(request);
+  if (access instanceof Response) return access;
   const parsed = bodySchema.safeParse(await request.json().catch(() => null));
-  if (!parsed.success) return NextResponse.json({ ok: false, message: "Name and niche are required." }, { status: 400 });
-  const result = getStore().createChannel(parsed.data);
-  return NextResponse.json(
+  if (!parsed.success) return deskJson({ ok: false, message: "Name and niche are required." }, 400);
+  const result = access.store.createChannel(parsed.data);
+  return deskJson(
     { ok: result.ok, message: result.ok ? `${result.channel.name} was added as ${result.channel.activation}.` : result.reason },
-    { status: result.ok ? 200 : 422 },
+    result.ok ? 200 : 422,
   );
 }

@@ -1,11 +1,13 @@
 import { NextResponse } from "next/server";
+import { guardNavigation } from "@/lib/shorts/access";
 import { newOauthState, oauthSetup, youtubeAuthUrl } from "@/lib/shorts/oauth";
-import { getStore } from "@/lib/shorts/runtime";
 
 export async function GET(request: Request) {
+  const access = await guardNavigation(request);
+  if (access instanceof Response) return access;
   const url = new URL(request.url);
   const channelId = url.searchParams.get("channelId") || "";
-  const store = getStore();
+  const store = access.store;
   const channel = store.getChannel(channelId);
   const origin = `${url.protocol}//${url.host}`;
   if (!channel) return NextResponse.redirect(new URL("/channels?oauth=error", origin));

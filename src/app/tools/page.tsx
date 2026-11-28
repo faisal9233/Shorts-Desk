@@ -1,8 +1,12 @@
 import { Badge } from "@/components/ui/badge";
 import { Card, CardDescription, CardTitle } from "@/components/ui/card";
+import { DeskLocked } from "@/components/desk-locked";
+import { pageDesk } from "@/lib/shorts/access";
 import { TOOL_INVENTORY } from "@/lib/shorts/tools";
 
-export default function ToolsPage() {
+export default async function ToolsPage() {
+  const desk = await pageDesk();
+  if (!desk) return <DeskLocked />;
   return (
     <div className="space-y-6">
       <div>

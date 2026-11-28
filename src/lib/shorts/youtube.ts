@@ -1,6 +1,19 @@
 import { readFile } from "fs/promises";
 import type { VideoRecord } from "./types";
 
+function allowedUploadUrl(value: string) {
+  try {
+    const url = new URL(value);
+    const host = url.hostname;
+    return (
+      url.protocol === "https:" &&
+      (host === "www.googleapis.com" || host.endsWith(".googleapis.com") || host.endsWith(".googlevideo.com"))
+    );
+  } catch {
+    return false;
+  }
+}
+
 export async function uploadYoutubeShort(video: VideoRecord, accessToken: string, fetchImpl: typeof fetch = fetch) {
   if (!accessToken) return { ok: false as const, error: "No OAuth access token is stored. YouTube was not called.", quota: false };
   if (!video.filePath || !video.quality?.passed) {
@@ -27,7 +40,7 @@ export async function uploadYoutubeShort(video: VideoRecord, accessToken: string
     body: JSON.stringify(metadata),
   });
   const uploadUrl = start.headers.get("location");
-  if (!start.ok || !uploadUrl) {
+  if (!start.ok || !uploadUrl || !allowedUploadUrl(uploadUrl)) {
     const body = (await start.json().catch(() => ({}))) as { error?: { message?: string } };
     const error = body.error?.message || "YouTube did not open an upload session.";
     return { ok: false as const, error, quota: /quota|rateLimitExceeded|uploadLimitExceeded/i.test(error) };

@@ -1,12 +1,14 @@
 import { NextResponse } from "next/server";
-import { getStore } from "@/lib/shorts/runtime";
+import { guardRead } from "@/lib/shorts/access";
 
 export async function GET(request: Request) {
   const url = new URL(request.url);
   const origin = `${url.protocol}//${url.host}`;
+  const access = await guardRead(request);
+  if (access instanceof Response) return NextResponse.redirect(new URL("/channels?oauth=error", origin));
   const code = url.searchParams.get("code");
   const state = url.searchParams.get("state");
-  const store = getStore();
+  const store = access.store;
   const channelId = state ? store.takeOauthState(state) : null;
   if (!code || !channelId || !process.env.GOOGLE_CLIENT_ID || !process.env.GOOGLE_CLIENT_SECRET || !process.env.YOUTUBE_REDIRECT_URI) {
     return NextResponse.redirect(new URL("/channels?oauth=error", origin));

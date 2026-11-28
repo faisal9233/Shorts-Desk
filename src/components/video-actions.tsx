@@ -3,6 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
+import { deskFetch } from "@/lib/desk-fetch";
 
 export function VideoActions({ videoId }: { videoId: string }) {
   const router = useRouter();
@@ -11,7 +12,7 @@ export function VideoActions({ videoId }: { videoId: string }) {
 
   async function run(path: string, key: "recheck" | "publish") {
     setPending(key);
-    const response = await fetch(path, { method: "POST" });
+    const response = await deskFetch(path, { method: "POST" });
     const body = (await response.json()) as { message: string };
     setMessage(body.message);
     setPending(null);
@@ -41,7 +42,7 @@ export function SchedulerButton() {
   async function run() {
     setPending(true);
     setMessage("Looking for one queued topic. This can take a minute if a Short is rendered.");
-    const response = await fetch("/api/scheduler/tick", { method: "POST" });
+    const response = await deskFetch("/api/scheduler/tick", { method: "POST" });
     const body = (await response.json()) as { message: string };
     setMessage(body.message);
     setPending(false);
@@ -65,7 +66,7 @@ export function ArmForm({ armed }: { armed: boolean }) {
 
   async function onSubmit(event: React.FormEvent) {
     event.preventDefault();
-    const response = await fetch("/api/settings/uploads", {
+    const response = await deskFetch("/api/settings/uploads", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ confirm }),

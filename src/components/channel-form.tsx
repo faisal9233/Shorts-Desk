@@ -4,6 +4,7 @@ import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { deskFetch } from "@/lib/desk-fetch";
 
 export function ChannelForm() {
   const router = useRouter();
@@ -13,7 +14,7 @@ export function ChannelForm() {
 
   async function onSubmit(event: React.FormEvent) {
     event.preventDefault();
-    const response = await fetch("/api/channels", {
+    const response = await deskFetch("/api/channels", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ name, niche }),
@@ -41,7 +42,7 @@ export function ActivateButton({ channelId, disabled }: { channelId: string; dis
   const [message, setMessage] = useState("");
 
   async function activate() {
-    const response = await fetch(`/api/channels/${channelId}/activate`, {
+    const response = await deskFetch(`/api/channels/${channelId}/activate`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ replacePilot }),

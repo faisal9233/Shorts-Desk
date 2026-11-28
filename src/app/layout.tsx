@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { DeskLocked } from "@/components/desk-locked";
 import { DeskShell } from "@/components/desk-shell";
+import { pageDesk } from "@/lib/shorts/access";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -20,11 +22,12 @@ export const metadata: Metadata = {
 
 export const dynamic = "force-dynamic";
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default async function RootLayout({ children }: LayoutProps<"/">) {
+  const desk = await pageDesk();
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
       <body className="min-h-full">
-        <DeskShell>{children}</DeskShell>
+        {desk ? <DeskShell viewerName={desk.name}>{children}</DeskShell> : <DeskLocked />}
       </body>
     </html>
   );

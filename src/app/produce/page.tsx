@@ -1,9 +1,12 @@
 import { Card, CardDescription, CardTitle } from "@/components/ui/card";
 import { ProduceForm, TopicQueueForm } from "@/components/produce-form";
-import { getStore } from "@/lib/shorts/runtime";
+import { DeskLocked } from "@/components/desk-locked";
+import { pageDesk } from "@/lib/shorts/access";
 
-export default function ProducePage() {
-  const store = getStore();
+export default async function ProducePage() {
+  const desk = await pageDesk();
+  if (!desk) return <DeskLocked />;
+  const store = desk.store;
   const channels = store.listChannels();
   const pilot = channels.find((channel) => channel.activation === "pilot");
   const used = pilot ? store.slotsUsed(pilot.id) : 0;

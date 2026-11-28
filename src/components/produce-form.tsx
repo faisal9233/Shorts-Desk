@@ -5,6 +5,7 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
+import { deskFetch } from "@/lib/desk-fetch";
 import { ANGLES, type Angle } from "@/lib/shorts/types";
 
 export function ProduceForm({ channels }: { channels: Array<{ id: string; name: string; activation: string }> }) {
@@ -21,7 +22,7 @@ export function ProduceForm({ channels }: { channels: Array<{ id: string; name: 
     event.preventDefault();
     setPending(true);
     setMessage("Rendering on this machine. A Short usually takes under a minute.");
-    const response = await fetch("/api/produce", {
+    const response = await deskFetch("/api/produce", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ channelId, topic, sourceNotes, angle: angle || undefined }),
@@ -93,7 +94,7 @@ export function TopicQueueForm({ channelId }: { channelId: string }) {
 
   async function onSubmit(event: React.FormEvent) {
     event.preventDefault();
-    const response = await fetch("/api/topics", {
+    const response = await deskFetch("/api/topics", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ channelId, topic, sourceNotes }),

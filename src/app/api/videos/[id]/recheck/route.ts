@@ -1,9 +1,10 @@
-import { NextResponse } from "next/server";
+import { deskJson, guardAction } from "@/lib/shorts/access";
 import { recheckShort } from "@/lib/shorts/recheck";
-import { getStore } from "@/lib/shorts/runtime";
 
-export async function POST(_request: Request, context: { params: Promise<{ id: string }> }) {
+export async function POST(request: Request, context: { params: Promise<{ id: string }> }) {
+  const access = await guardAction(request);
+  if (access instanceof Response) return access;
   const { id } = await context.params;
-  const result = await recheckShort(getStore(), id);
-  return NextResponse.json(result, { status: result.ok ? 200 : 422 });
+  const result = await recheckShort(access.store, id);
+  return deskJson(result, result.ok ? 200 : 422);
 }

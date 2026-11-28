@@ -1,6 +1,6 @@
 import { DeskNav } from "./desk-nav";
 
-export function DeskShell({ children }: { children: React.ReactNode }) {
+export function DeskShell({ children, viewerName }: { children: React.ReactNode; viewerName?: string }) {
   return (
     <div className="min-h-screen">
       <header className="border-b border-line">
@@ -11,7 +11,7 @@ export function DeskShell({ children }: { children: React.ReactNode }) {
               <p className="mt-1 text-2xl font-semibold tracking-tight">Shorts Desk</p>
             </div>
             <p className="max-w-sm text-sm leading-6 text-muted">
-              One channel, three Shorts a day. Uploads stay locked until you connect YouTube yourself.
+              {viewerName ? `${viewerName} · ` : ""}One channel, three Shorts a day. Uploads stay locked until you connect YouTube yourself.
             </p>
           </div>
           <DeskNav />

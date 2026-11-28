@@ -2,11 +2,14 @@ import Link from "next/link";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardDescription, CardTitle } from "@/components/ui/card";
 import { STATUS_LABEL, statusTone } from "@/lib/shorts/labels";
-import { getStore } from "@/lib/shorts/runtime";
+import { DeskLocked } from "@/components/desk-locked";
+import { pageDesk } from "@/lib/shorts/access";
 import { formatSgt } from "@/lib/shorts/time";
 
-export default function VideosPage() {
-  const store = getStore();
+export default async function VideosPage() {
+  const desk = await pageDesk();
+  if (!desk) return <DeskLocked />;
+  const store = desk.store;
   const videos = store.listVideos();
   const channels = new Map(store.listChannels().map((channel) => [channel.id, channel.name]));
 

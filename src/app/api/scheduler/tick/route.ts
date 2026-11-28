@@ -1,9 +1,16 @@
-import { NextResponse } from "next/server";
+import { deskJson, guardAction } from "@/lib/shorts/access";
 import { pythonEngine } from "@/lib/shorts/engine";
-import { getStore, mediaDir } from "@/lib/shorts/runtime";
+import { beginRender, finishRender } from "@/lib/shorts/runtime";
 import { runDueJobs } from "@/lib/shorts/scheduler";
 
-export async function POST() {
-  const result = await runDueJobs(getStore(), pythonEngine(), mediaDir());
-  return NextResponse.json(result);
+export async function POST(request: Request) {
+  const access = await guardAction(request);
+  if (access instanceof Response) return access;
+  if (!beginRender()) return deskJson({ ran: false, message: "A render is already running on this machine." }, 429);
+  try {
+    const result = await runDueJobs(access.store, pythonEngine(), access.media);
+    return deskJson(result);
+  } finally {
+    finishRender();
+  }
 }

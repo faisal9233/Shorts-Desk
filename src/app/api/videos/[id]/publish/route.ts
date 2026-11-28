@@ -1,10 +1,11 @@
-import { NextResponse } from "next/server";
+import { deskJson, guardAction } from "@/lib/shorts/access";
 import { advancePublishing } from "@/lib/shorts/pipeline";
-import { getStore } from "@/lib/shorts/runtime";
 import { uploadYoutubeShort } from "@/lib/shorts/youtube";
 
-export async function POST(_request: Request, context: { params: Promise<{ id: string }> }) {
+export async function POST(request: Request, context: { params: Promise<{ id: string }> }) {
+  const access = await guardAction(request);
+  if (access instanceof Response) return access;
   const { id } = await context.params;
-  const result = await advancePublishing(getStore(), id, uploadYoutubeShort);
-  return NextResponse.json(result, { status: result.ok ? 200 : 422 });
+  const result = await advancePublishing(access.store, id, uploadYoutubeShort);
+  return deskJson(result, result.ok ? 200 : 422);
 }

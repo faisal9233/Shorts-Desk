@@ -1,23 +1,23 @@
-import { NextResponse } from "next/server";
 import { z } from "zod";
-import { getStore } from "@/lib/shorts/runtime";
+import { deskJson, guardAction } from "@/lib/shorts/access";
 
 const bodySchema = z.object({
-  channelId: z.string().min(1),
-  topic: z.string().min(12),
-  sourceNotes: z.string().min(40),
+  channelId: z.string().min(1).max(80),
+  topic: z.string().min(12).max(180),
+  sourceNotes: z.string().min(40).max(4000),
 });
 
 export async function POST(request: Request) {
+  const access = await guardAction(request);
+  if (access instanceof Response) return access;
   const parsed = bodySchema.safeParse(await request.json().catch(() => null));
   if (!parsed.success) {
-    return NextResponse.json({ ok: false, message: "Queue a specific topic and a note of at least 40 characters." }, { status: 400 });
+    return deskJson({ ok: false, message: "Queue a specific topic and a note of at least 40 characters." }, 400);
   }
-  const store = getStore();
-  const channel = store.getChannel(parsed.data.channelId);
+  const channel = access.store.getChannel(parsed.data.channelId);
   if (!channel || channel.activation !== "pilot") {
-    return NextResponse.json({ ok: false, message: "Only the pilot channel accepts a queued topic." }, { status: 422 });
+    return deskJson({ ok: false, message: "Only the pilot channel accepts a queued topic." }, 422);
   }
-  store.addTopic(parsed.data);
-  return NextResponse.json({ ok: true, message: "Queued. The scheduler will not run until you start it." });
+  access.store.addTopic(parsed.data);
+  return deskJson({ ok: true, message: "Queued. The scheduler will not run until you start it." });
 }

@@ -2,12 +2,15 @@ import Link from "next/link";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardDescription, CardTitle } from "@/components/ui/card";
 import { STATUS_LABEL, statusTone } from "@/lib/shorts/labels";
-import { getStore } from "@/lib/shorts/runtime";
+import { DeskLocked } from "@/components/desk-locked";
+import { pageDesk } from "@/lib/shorts/access";
 import { summarize } from "@/lib/shorts/stats";
 import { formatSgt } from "@/lib/shorts/time";
 
-export default function OverviewPage() {
-  const store = getStore();
+export default async function OverviewPage() {
+  const desk = await pageDesk();
+  if (!desk) return <DeskLocked />;
+  const store = desk.store;
   const channels = store.listChannels();
   const videos = store.listVideos();
   const queue = store.listQueue();

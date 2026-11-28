@@ -1,12 +1,15 @@
 import { ArmForm, SchedulerButton } from "@/components/video-actions";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardDescription, CardTitle } from "@/components/ui/card";
-import { getStore } from "@/lib/shorts/runtime";
+import { DeskLocked } from "@/components/desk-locked";
+import { pageDesk } from "@/lib/shorts/access";
 import { monitorSnapshot } from "@/lib/shorts/system";
 import { formatSgt } from "@/lib/shorts/time";
 
-export default function MonitorPage() {
-  const store = getStore();
+export default async function MonitorPage() {
+  const desk = await pageDesk();
+  if (!desk) return <DeskLocked />;
+  const store = desk.store;
   const tasks = store.listTasks();
   const videos = store.listVideos();
   const snapshot = monitorSnapshot({
