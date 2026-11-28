@@ -25,7 +25,7 @@ export const metadata: Metadata = {
 
 export const dynamic = "force-dynamic";
 
-export default async function RootLayout({ children }: LayoutProps<"/">) {
+export default async function RootLayout({ children }: { children: ReactNode }) {
   const hosted = dashboardMode();
   const configured = Boolean(process.env.DASHBOARD_TOKEN && (process.env.TOKEN_SECRET || "").length >= 16);
   const desk = hosted && !configured ? null : await pageDesk();
