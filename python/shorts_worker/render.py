@@ -162,7 +162,7 @@ def render_short(spec: dict, outdir: Path) -> dict:
             "-vf",
             ",".join(filters),
             "-af",
-            "loudnorm=I=-16:TP=-1.5:LRA=11",
+            "loudnorm=I=-18:TP=-2:LRA=11,alimiter=limit=0.71:level=disabled",
             "-c:v",
             "libx264",
             "-preset",
