@@ -137,6 +137,18 @@ export class ShortsStore {
     } catch {
       // The column already exists on databases created after job results were linked.
     }
+    try {
+      db.exec("ALTER TABLE topic_queue ADD COLUMN batch_id TEXT");
+    } catch {
+      // The column already exists on databases created after daily runs.
+    }
+    db.exec(`CREATE TABLE IF NOT EXISTS daily_batches (
+      id TEXT PRIMARY KEY,
+      channel_id TEXT NOT NULL,
+      day_key TEXT NOT NULL,
+      created_at TEXT NOT NULL,
+      UNIQUE(channel_id, day_key)
+    );`);
     const store = new ShortsStore(db, tokenSecret);
     store.ensureSettings();
     return store;
@@ -388,12 +400,32 @@ export class ShortsStore {
     return row ? mapQueue(row) : null;
   }
 
-  addTopic(input: { channelId: string; topic: string; sourceNotes: string; angle?: Angle | null }, now = new Date()) {
+  addTopic(input: { channelId: string; topic: string; sourceNotes: string; angle?: Angle | null; batchId?: string | null }, now = new Date()) {
     const id = randomUUID();
     this.db
-      .prepare("INSERT INTO topic_queue (id, channel_id, topic, source_notes, angle, status, created_at) VALUES (?, ?, ?, ?, ?, 'pending', ?)")
-      .run(id, input.channelId, input.topic, input.sourceNotes, input.angle ?? null, now.toISOString());
+      .prepare("INSERT INTO topic_queue (id, channel_id, topic, source_notes, angle, status, created_at, batch_id) VALUES (?, ?, ?, ?, ?, 'pending', ?, ?)")
+      .run(id, input.channelId, input.topic, input.sourceNotes, input.angle ?? null, now.toISOString(), input.batchId ?? null);
     return id;
+  }
+
+  insertDailyBatch(input: { channelId: string; dayKey: string }, now = new Date()) {
+    const id = randomUUID();
+    this.db
+      .prepare("INSERT INTO daily_batches (id, channel_id, day_key, created_at) VALUES (?, ?, ?, ?)")
+      .run(id, input.channelId, input.dayKey, now.toISOString());
+    return id;
+  }
+
+  dailyBatch(channelId: string, dayKey: string) {
+    const row = this.db.prepare("SELECT * FROM daily_batches WHERE channel_id = ? AND day_key = ?").get(channelId, dayKey) as
+      | { id: string; channel_id: string; day_key: string; created_at: string }
+      | undefined;
+    if (!row) return null;
+    return { id: String(row.id), channelId: String(row.channel_id), dayKey: String(row.day_key), createdAt: String(row.created_at) };
+  }
+
+  topicsInBatch(batchId: string) {
+    return this.db.prepare("SELECT * FROM topic_queue WHERE batch_id = ? ORDER BY created_at ASC").all(batchId).map(mapTopic);
   }
 
   claimNextTopic(now = new Date(), maxAgeMs = 20 * 60 * 1000) {
@@ -444,7 +476,9 @@ export class ShortsStore {
   }
 
   saveToken(channelId: string, token: { accessToken: string; refreshToken?: string; expiry?: string; scope: string }, now = new Date()) {
-    const payload = encryptSecret(JSON.stringify({ accessToken: token.accessToken, refreshToken: token.refreshToken || "" }), this.tokenSecret);
+    const existing = this.readToken(channelId);
+    const refreshToken = token.refreshToken || existing?.refreshToken || "";
+    const payload = encryptSecret(JSON.stringify({ accessToken: token.accessToken, refreshToken }), this.tokenSecret);
     this.db
       .prepare(
         `INSERT INTO oauth_tokens (channel_id, payload, expiry, scope, updated_at) VALUES (?, ?, ?, ?, ?)
@@ -567,5 +601,6 @@ function mapTopic(row: Record<string, unknown>): TopicJob {
     createdAt: String(row.created_at),
     claimedAt: row.claimed_at ? String(row.claimed_at) : null,
     resultVideoId: row.result_video_id ? String(row.result_video_id) : null,
+    batchId: row.batch_id ? String(row.batch_id) : null,
   };
 }

@@ -22,7 +22,7 @@ export default async function VideosPage() {
       {videos.length === 0 ? (
         <Card>
           <CardTitle>No Shorts yet</CardTitle>
-          <CardDescription>Generate a Short from the home page. Nothing is listed until a real attempt is saved.</CardDescription>
+          <CardDescription>Start the daily run from the home page. Nothing is listed until a real attempt is saved.</CardDescription>
         </Card>
       ) : (
         <div className="grid gap-4">

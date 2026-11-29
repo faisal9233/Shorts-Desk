@@ -148,6 +148,7 @@ export type TopicJob = {
   createdAt: string;
   claimedAt: string | null;
   resultVideoId: string | null;
+  batchId: string | null;
 };
 
 export type MediaProbe = {

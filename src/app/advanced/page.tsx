@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GenerateForm } from "@/components/generate-form";
 import { DeskLocked } from "@/components/desk-locked";
 import { pageDesk } from "@/lib/shorts/access";
 
@@ -18,7 +19,7 @@ export default async function AdvancedPage() {
     <div className="mx-auto max-w-2xl space-y-6">
       <div>
         <h1 className="text-3xl font-semibold tracking-tight">Advanced settings</h1>
-        <p className="mt-2 text-sm leading-6 text-muted">The main page only needs a topic. These pages keep the channel, worker, and upload controls.</p>
+        <p className="mt-2 text-sm leading-6 text-muted">The home page starts the daily run. These pages keep the channel, worker, upload lock, and a single manual topic.</p>
       </div>
       <ul className="divide-y divide-line rounded-2xl border border-line bg-white">
         {LINKS.map(([href, label, detail]) => (
@@ -30,6 +31,7 @@ export default async function AdvancedPage() {
           </li>
         ))}
       </ul>
+      <GenerateForm />
     </div>
   );
 }

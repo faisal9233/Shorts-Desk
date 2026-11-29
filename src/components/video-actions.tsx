@@ -80,7 +80,7 @@ export function ArmForm({ armed }: { armed: boolean }) {
   return (
     <form onSubmit={onSubmit} className="space-y-3">
       <p className="text-sm leading-6 text-muted">
-        Uploads are {armed ? "armed" : "locked"}. Arming still requires a completed YouTube OAuth token. A future upload is private and is marked as synthetic media.
+        Auto-publishing is {armed ? "on" : "off"}. It stays off until you connect the YouTube channel once and type the confirmation. An upload is private and marked as synthetic media. The daily run does not ask you to authorize again.
       </p>
       <input
         className="h-10 w-full rounded-xl border border-line bg-white px-3 text-sm"

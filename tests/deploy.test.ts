@@ -111,6 +111,7 @@ describe("worker connection", () => {
       createdAt: "2026-11-28T02:00:00.000Z",
       claimedAt: "2026-11-28T02:00:00.000Z",
       resultVideoId: null,
+      batchId: null,
     };
     const result = await pollDesk({
       deskUrl: "https://desk.example",

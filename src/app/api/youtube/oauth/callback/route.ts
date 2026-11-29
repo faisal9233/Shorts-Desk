@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { guardRead } from "@/lib/shorts/access";
+import { fetchMineChannel } from "@/lib/shorts/youtube";
 
 export async function GET(request: Request) {
   const url = new URL(request.url);
@@ -35,5 +36,7 @@ export async function GET(request: Request) {
     expiry,
     scope: token.scope || "youtube",
   });
+  const mine = await fetchMineChannel(token.access_token).catch(() => null);
+  if (mine) store.setConnection(channelId, "connected", mine);
   return NextResponse.redirect(new URL("/channels?oauth=connected", origin));
 }

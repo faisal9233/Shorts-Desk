@@ -14,6 +14,7 @@ export async function pollDesk(input: {
   token: string;
   fetchImpl?: typeof fetch;
   renderJob: (job: TopicJob) => Promise<PollResult>;
+  uploadLocal?: (upload: { videoId: string; accessToken: string }) => Promise<{ ok: boolean; youtubeVideoId?: string; url?: string; error?: string; quota?: boolean }>;
   label?: string;
 }) {
   const fetchImpl = input.fetchImpl || fetch;
@@ -43,7 +44,37 @@ export async function pollDesk(input: {
     body: JSON.stringify({ jobId: job.id, ok: rendered.ok, message: rendered.message, videoId: rendered.videoId, ...(rendered.report || {}) }),
   });
   if (!reported.ok) return { ok: false as const, message: "The render finished locally, but the desk did not accept the report." };
-  return { ok: rendered.ok, message: rendered.message, videoId: rendered.videoId };
+  if (!rendered.ok || !rendered.videoId || !input.uploadLocal) return { ok: rendered.ok, message: rendered.message, videoId: rendered.videoId };
+  const decisionResponse = await fetchImpl(`${root}/api/worker/publish`, {
+    method: "POST",
+    headers,
+    body: JSON.stringify({ videoId: rendered.videoId }),
+  });
+  const decision = (await decisionResponse.json().catch(() => null)) as { upload?: boolean; accessToken?: string; message?: string } | null;
+  if (!decision?.upload || !decision.accessToken) {
+    return { ok: rendered.ok, message: [rendered.message, decision?.message].filter(Boolean).join(" "), videoId: rendered.videoId };
+  }
+  let uploaded: { ok: boolean; youtubeVideoId?: string; url?: string; error?: string; quota?: boolean };
+  try {
+    uploaded = await input.uploadLocal({ videoId: rendered.videoId, accessToken: decision.accessToken });
+  } catch (error) {
+    const reason = error instanceof Error ? error.message : "The upload stopped.";
+    uploaded = { ok: false, error: reason.split(decision.accessToken).join("[redacted]") };
+  }
+  await fetchImpl(`${root}/api/worker/published`, {
+    method: "POST",
+    headers,
+    body: JSON.stringify({
+      videoId: rendered.videoId,
+      ok: uploaded.ok,
+      youtubeVideoId: uploaded.youtubeVideoId,
+      url: uploaded.url,
+      error: uploaded.error,
+      quota: uploaded.quota,
+    }),
+  });
+  const uploadMessage = uploaded.ok ? "Uploaded." : uploaded.error || "The Short was not uploaded.";
+  return { ok: uploaded.ok, message: `${rendered.message} ${uploadMessage}`.split(decision.accessToken).join("[redacted]"), videoId: rendered.videoId };
 }
 
 function commandOk(bin: string, args: string[]) {

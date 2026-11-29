@@ -14,6 +14,15 @@ function allowedUploadUrl(value: string) {
   }
 }
 
+export async function fetchMineChannel(accessToken: string, fetchImpl: typeof fetch = fetch) {
+  const response = await fetchImpl("https://www.googleapis.com/youtube/v3/channels?part=id&mine=true", {
+    headers: { Authorization: `Bearer ${accessToken}` },
+  });
+  if (!response.ok) return null;
+  const body = (await response.json().catch(() => null)) as { items?: Array<{ id?: string }> } | null;
+  return body?.items?.[0]?.id || null;
+}
+
 export async function uploadYoutubeShort(video: VideoRecord, accessToken: string, fetchImpl: typeof fetch = fetch) {
   if (!accessToken) return { ok: false as const, error: "No OAuth access token is stored. YouTube was not called.", quota: false };
   if (!video.filePath || !video.quality?.passed) {

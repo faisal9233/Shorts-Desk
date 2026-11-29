@@ -7,6 +7,7 @@ import { getStore, mediaDir } from "./lib/shorts/runtime";
 import { validateDeskUrl } from "./lib/shorts/worker-setup";
 import { runDueJobs } from "./lib/shorts/scheduler";
 import type { TopicJob, VideoRecord } from "./lib/shorts/types";
+import { uploadYoutubeShort } from "./lib/shorts/youtube";
 
 async function renderRemote(job: TopicJob) {
   const store = getStore();
@@ -41,6 +42,14 @@ async function reportOf(video: VideoRecord) {
   };
 }
 
+async function uploadLocal(input: { videoId: string; accessToken: string }) {
+  const video = getStore().getVideo(input.videoId);
+  if (!video) return { ok: false as const, error: "The rendered file is not on this laptop." };
+  const uploaded = await uploadYoutubeShort(video, input.accessToken);
+  if (!uploaded.ok) return { ok: false as const, error: uploaded.error, quota: uploaded.quota };
+  return { ok: true as const, youtubeVideoId: uploaded.videoId, url: uploaded.url };
+}
+
 async function readMaybe(path: string | null, maxBytes: number) {
   if (!path) return undefined;
   try {
@@ -69,7 +78,13 @@ async function main() {
       return;
     }
     do {
-      const result = await pollDesk({ deskUrl: validated.url, token, renderJob: renderRemote, label: process.env.WORKER_LABEL || "windows-laptop" });
+      const result = await pollDesk({
+        deskUrl: validated.url,
+        token,
+        renderJob: renderRemote,
+        uploadLocal,
+        label: process.env.WORKER_LABEL || "windows-laptop",
+      });
       console.log(result.message);
       if (process.env.WORKER_LOOP !== "1") break;
       await new Promise((resolve) => setTimeout(resolve, 20_000));
