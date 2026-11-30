@@ -89,27 +89,70 @@ function Test-DeskTaskRegistered([string]$Name) {
   }
 }
 
-function New-StartWorkerScript([string]$Root, [string]$NodePath) {
-  $scripts = Join-Path $Root "scripts"
-  if (-not (Test-Path -LiteralPath $scripts)) { New-Item -ItemType Directory -Force -Path $scripts | Out-Null }
-  $path = Join-Path $scripts "start-worker.ps1"
-  $tsx = Join-Path $Root "node_modules\tsx\dist\cli.mjs"
-  $supervisor = Join-Path $Root "src\worker-supervisor.ts"
-  $quote = {
-    param([string]$Value)
-    "'" + ($Value -replace "'", "''") + "'"
+function Test-NodeBinary([string]$Path) {
+  if (-not $Path -or $Path -match "\\WindowsApps\\") { return $false }
+  if (-not (Test-Path -LiteralPath $Path)) { return $false }
+  try {
+    $item = Get-Item -LiteralPath $Path -Force
+    if ($item.PSIsContainer -or $item.Length -lt 1024) { return $false }
+  } catch {
+    return $false
   }
-  $content = @(
-    '$ErrorActionPreference = "Continue"'
-    "Set-Location -LiteralPath $(& $quote $Root)"
-    'New-Item -ItemType Directory -Force -Path (Join-Path (Get-Location) "data") | Out-Null'
-    'Add-Content -LiteralPath (Join-Path (Get-Location) "data\worker.log") -Value ((Get-Date -Format o) + " Worker supervisor starting.")'
-    "& $(& $quote $NodePath) $(& $quote $tsx) $(& $quote $supervisor)"
-    'exit $LASTEXITCODE'
-  ) -join "`r`n"
-  $utf8 = New-Object System.Text.UTF8Encoding $true
-  [IO.File]::WriteAllText($path, $content + "`r`n", $utf8)
-  return $path
+  return $true
+}
+
+function Resolve-NodeExecutable([string]$Preferred) {
+  $candidates = New-Object System.Collections.Generic.List[string]
+  if ($Preferred) { $candidates.Add($Preferred) }
+  if ($env:ProgramFiles) { $candidates.Add((Join-Path $env:ProgramFiles "nodejs\node.exe")) }
+  $command = Get-Command node -ErrorAction SilentlyContinue
+  if ($command -and $command.Source) { $candidates.Add($command.Source) }
+  $where = Get-Command where.exe -ErrorAction SilentlyContinue
+  if ($where) {
+    $previous = $ErrorActionPreference
+    $ErrorActionPreference = "Continue"
+    try {
+      foreach ($found in @(& where.exe node 2>$null)) {
+        if ($found) { $candidates.Add([string]$found) }
+      }
+    } catch {} finally { $ErrorActionPreference = $previous }
+  }
+  foreach ($candidate in $candidates) {
+    if (Test-NodeBinary $candidate) { return $candidate }
+  }
+  return $null
+}
+
+function New-WorkerLaunchScript([string]$Root, [string]$NodePath) {
+  $quote = { param([string]$Value) $Value -replace "'", "''" }
+  $rootQ = & $quote $Root
+  $nodeQ = & $quote $NodePath
+  $tsxQ = & $quote (Join-Path $Root "node_modules\tsx\dist\cli.mjs")
+  $supervisorQ = & $quote (Join-Path $Root "src\worker-supervisor.ts")
+  $logQ = & $quote (Join-Path $Root "data\worker.log")
+  $dirQ = & $quote (Join-Path $Root "data")
+  return @"
+`$ErrorActionPreference = 'Continue'
+`$PSNativeCommandUseErrorActionPreference = `$false
+New-Item -ItemType Directory -Force -Path '$dirQ' | Out-Null
+function Write-WorkerLog([string]`$Line) { Add-Content -LiteralPath '$logQ' -Value ((Get-Date -Format o) + ' ' + `$Line) }
+Set-Location -LiteralPath '$rootQ'
+`$env:SHORTS_DESK_ROOT = '$rootQ'
+if (-not (Test-Path -LiteralPath '$nodeQ')) { Write-WorkerLog 'Node.js was not found at the installed path.'; exit 2 }
+if (-not (Test-Path -LiteralPath '$tsxQ')) { Write-WorkerLog 'The worker program is not installed.'; exit 2 }
+Write-WorkerLog 'Worker supervisor starting.'
+& '$nodeQ' '$tsxQ' '$supervisorQ' *>> '$logQ'
+`$code = `$LASTEXITCODE
+if (`$null -eq `$code) { `$code = 1 }
+Write-WorkerLog ('Worker process stopped with code ' + `$code + '.')
+exit `$code
+"@
+}
+
+function New-WorkerTaskArguments([string]$Root, [string]$NodePath) {
+  $script = New-WorkerLaunchScript $Root $NodePath
+  $encoded = [Convert]::ToBase64String([Text.Encoding]::Unicode.GetBytes($script))
+  return "-NoProfile -NonInteractive -ExecutionPolicy Bypass -EncodedCommand $encoded"
 }
 
 function New-DeskTaskXml([string]$Powershell, [string]$Arguments, [string]$Root) {
@@ -181,56 +224,59 @@ function Register-DeskTask([string]$Root, [string]$NodePath) {
     Write-TaskFailure @{ Command = "powershell.exe"; Code = 2; Text = "ERROR: The system cannot find the file specified." }
     return $false
   }
-  $launcher = New-StartWorkerScript $Root $NodePath
-  if (-not (Test-Path -LiteralPath $launcher)) {
-    Write-TaskFailure @{ Command = $launcher; Code = 2; Text = "ERROR: The system cannot find the file specified." }
+  $node = Resolve-NodeExecutable $NodePath
+  if (-not $node) {
+    Write-TaskFailure @{ Command = $(if ($NodePath) { $NodePath } else { "node.exe" }); Code = 2; Text = "ERROR: The system cannot find the file specified." }
     return $false
   }
-  $arguments = "-NoProfile -WindowStyle Hidden -ExecutionPolicy Bypass -File `"$launcher`""
-  $sid = Get-DeskSid
+  $tsx = Join-Path $Root "node_modules\tsx\dist\cli.mjs"
+  if (-not (Test-Path -LiteralPath $tsx)) {
+    Write-TaskFailure @{ Command = $tsx; Code = 2; Text = "ERROR: The system cannot find the file specified." }
+    return $false
+  }
+  $arguments = New-WorkerTaskArguments $Root $node
+  if ($arguments -notmatch " -EncodedCommand \S+$") {
+    Write-TaskFailure @{ Command = "powershell.exe -EncodedCommand"; Code = 1; Text = "The worker launch command could not be prepared." }
+    return $false
+  }
   $account = Get-DeskAccount
   $failures = @()
-  foreach ($userId in @($sid, "", $account)) {
-    if ($userId -eq "" -and $failures.Count -eq 0) { continue }
+  foreach ($userId in @("", $account)) {
+    if ($userId -match "@|MicrosoftAccount|AzureAD") { continue }
     $previous = $ErrorActionPreference
     $ErrorActionPreference = "Stop"
+    $updated = $false
     try {
       Register-DeskTaskCom $name $powershell $arguments $Root $userId
+      $updated = $true
     } catch {
       $hr = $_.Exception.HResult
       $failures += @{ Command = "Schedule.Service.RegisterTaskDefinition $name"; Code = $hr; Text = $_.Exception.Message }
     } finally {
       $ErrorActionPreference = $previous
     }
-    if (Test-DeskTaskRegistered $name) { return $true }
+    if ($updated -and (Test-DeskTaskRegistered $name)) { return $true }
   }
-  $tr = "`"$powershell`" -NoProfile -WindowStyle Hidden -ExecutionPolicy Bypass -File `"$launcher`""
   $xmlPath = Join-Path ([IO.Path]::GetTempPath()) "shorts-desk-task.xml"
   $xml = New-DeskTaskXml $powershell $arguments $Root
   $utf16 = New-Object System.Text.UnicodeEncoding $false, $true
   [IO.File]::WriteAllText($xmlPath, $xml, $utf16)
-  foreach ($attempt in @(
-    @("/Create", "/F", "/TN", $name, "/XML", $xmlPath),
-    @("/Create", "/F", "/TN", $name, "/SC", "ONLOGON", "/RL", "LIMITED", "/DELAY", "0000:30", "/TR", $tr),
-    @("/Create", "/F", "/TN", $name, "/SC", "ONLOGON", "/RL", "LIMITED", "/TR", $tr)
-  )) {
-    $result = Invoke-Schtasks $attempt
-    if (Test-DeskTaskRegistered $name) { return $true }
-    $failures += $result
-  }
-  if ((Get-Command New-ScheduledTaskAction -ErrorAction SilentlyContinue) -and -not (Test-DeskTaskRegistered $name)) {
+  $result = Invoke-Schtasks @("/Create", "/F", "/TN", $name, "/XML", $xmlPath)
+  if ($result.Code -eq 0 -and (Test-DeskTaskRegistered $name)) { return $true }
+  $failures += $result
+  if (Get-Command New-ScheduledTaskAction -ErrorAction SilentlyContinue) {
     try {
       $action = New-ScheduledTaskAction -Execute $powershell -Argument $arguments -WorkingDirectory $Root
-      $trigger = New-ScheduledTaskTrigger -AtLogOn -User $(if ($sid) { $sid } else { $account })
+      $trigger = New-ScheduledTaskTrigger -AtLogOn -User $account
       $trigger.Delay = New-TimeSpan -Seconds 30
       $settings = New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -StartWhenAvailable -MultipleInstances IgnoreNew -RestartCount 3 -RestartInterval (New-TimeSpan -Minutes 1) -ExecutionTimeLimit ([TimeSpan]::Zero)
-      $principal = New-ScheduledTaskPrincipal -UserId $(if ($sid) { $sid } else { $account }) -LogonType Interactive -RunLevel Limited
+      $principal = New-ScheduledTaskPrincipal -UserId $account -LogonType Interactive -RunLevel Limited
       Register-ScheduledTask -TaskName $name -TaskPath "\" -Action $action -Trigger $trigger -Settings $settings -Principal $principal -Force | Out-Null
+      if (Test-DeskTaskRegistered $name) { return $true }
     } catch {
       $failures += @{ Command = "Register-ScheduledTask $name -AtLogOn"; Code = $_.Exception.HResult; Text = $_.Exception.Message }
     }
   }
-  if (Test-DeskTaskRegistered $name) { return $true }
   foreach ($failure in $failures) { Write-TaskFailure $failure }
   return $false
 }
@@ -269,6 +315,12 @@ function Test-WorkerProcess {
   }
 }
 
+function Test-DeskTaskRunning([string]$Name) {
+  $result = Invoke-Schtasks @("/Query", "/TN", "\$Name", "/FO", "LIST")
+  if ($result.Code -ne 0) { $result = Invoke-Schtasks @("/Query", "/TN", $Name, "/FO", "LIST") }
+  return $result.Text -match "Status:\s+Running"
+}
+
 function Test-FreshWorkerLog([string]$Path, [datetime]$Since) {
   if (-not (Test-Path -LiteralPath $Path)) { return $false }
   $started = $false
@@ -282,9 +334,36 @@ function Test-FreshWorkerLog([string]$Path, [datetime]$Since) {
     if ($line -match "Worker process stopped") { $stopped = $true }
   }
   if (-not $started -or $stopped) { return $false }
+  if (Test-DeskTaskRunning "ShortsDeskWorker") { return $true }
   $running = Test-WorkerProcess
   if ($null -eq $running) { return $true }
   return $running
+}
+
+function Write-WorkerStartFailure([string]$Root) {
+  $log = Join-Path $Root "data\worker.log"
+  $code = $null
+  if (Test-Path -LiteralPath $log) {
+    foreach ($line in @(Get-Content -LiteralPath $log -Tail 20 -ErrorAction SilentlyContinue)) {
+      if ($line -match "WORKER_TOKEN|DESK_URL=|TOKEN_SECRET|DASHBOARD_TOKEN") { continue }
+      if ($line -match "Worker process stopped with code (\d+)") { $code = [int]$Matches[1] }
+      Write-Host $line
+    }
+  }
+  $result = Invoke-Schtasks @("/Query", "/TN", "\ShortsDeskWorker", "/V", "/FO", "LIST")
+  $last = $null
+  if ($result.Text -match "Last Result:\s+(\S+)") { $last = $Matches[1] }
+  if ($null -ne $code) {
+    Write-Host "Command: powershell.exe -EncodedCommand <worker launch>"
+    Write-Host "Windows error code: $code"
+    return
+  }
+  if ($last -and $last -ne "267009") {
+    Write-Host "Command: schtasks.exe /Run /TN \ShortsDeskWorker"
+    Write-Host "Windows error code: $last"
+    return
+  }
+  Write-Host "The worker log has no startup line. The task action exited before Node started."
 }
 
 function Wait-DeskWorker([string]$Root, [datetime]$Since) {

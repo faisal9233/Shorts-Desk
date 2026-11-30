@@ -109,7 +109,9 @@ describe("worker startup", () => {
     expect(install).toContain("AllowStartIfOnBatteries");
     expect(install).toContain("DontStopIfGoingOnBatteries");
     expect(install).toContain("ExecutionTimeLimit");
-    expect(install).toContain("WindowStyle Hidden");
+    expect(install).toContain("EncodedCommand");
+    expect(install).toContain("Worker process stopped with code");
+    expect(install).not.toContain("-WindowStyle Hidden");
     expect(install).toContain('"/Query"');
     expect(startup).toContain("The startup task ShortsDeskWorker was not registered");
     expect(startup).toContain("confirm-update-source.ts");

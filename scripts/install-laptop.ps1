@@ -245,7 +245,7 @@ function Update-ApprovedRepo([string]$Root) {
 
 if ($MyInvocation.InvocationName -ne '.') {
 
-Write-Host "Shorts Desk installer 6"
+Write-Host "Shorts Desk installer 7"
 Ensure-Command "git" "Git.Git" -Required
 Ensure-Command "node" "OpenJS.NodeJS.22" -Required
 if (-not (Test-Node22)) {
@@ -324,6 +324,7 @@ if (-not (Test-DeskTaskRegistered "ShortsDeskWorker")) {
 }
 Start-DeskTask "ShortsDeskWorker"
 if (-not (Wait-DeskWorker $root $since)) {
+  Write-WorkerStartFailure $root
   Write-Host "The startup task is registered, but the worker did not stay running."
   exit 1
 }

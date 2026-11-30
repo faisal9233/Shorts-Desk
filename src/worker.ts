@@ -8,7 +8,6 @@ import { validateDeskUrl } from "./lib/shorts/worker-setup";
 import { writeWorkerActivity, workerActivityPath } from "./lib/shorts/worker-activity";
 import { acquireWorkerLock } from "./lib/shorts/worker-lock";
 import { runDeskLoop } from "./lib/shorts/worker-loop";
-import { runDueJobs } from "./lib/shorts/scheduler";
 import type { TopicJob, VideoRecord } from "./lib/shorts/types";
 import { uploadYoutubeShort } from "./lib/shorts/youtube";
 
@@ -65,7 +64,9 @@ async function readMaybe(path: string | null, maxBytes: number) {
 }
 
 async function main() {
-  loadEnvFile();
+  const root = process.env.SHORTS_DESK_ROOT || process.cwd();
+  if (root !== process.cwd()) process.chdir(root);
+  loadEnvFile(join(root, ".env"));
   const supervised = process.env.SHORTS_WORKER_SUPERVISED === "1";
   const lock = supervised ? null : acquireWorkerLock(process.env.SHORTS_WORKER_LOCK || join(process.cwd(), "data", "worker.lock"));
   if (lock && "busy" in lock) {
@@ -107,8 +108,8 @@ async function main() {
     });
     return;
   }
-  const result = await runDueJobs(getStore(), pythonEngine(), mediaDir());
-  console.log(result.message);
+  console.log("DESK_URL was not loaded from .env. The worker will try again.");
+  process.exitCode = 1;
 }
 
 main().catch((error: unknown) => {

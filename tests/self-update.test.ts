@@ -213,5 +213,6 @@ describe("automatic Shorts Desk updates", () => {
     expect(workerCanUpdate(path, Date.now() + 10 * 60 * 1000)).toBe(false);
     expect(decideAfterExit({ code: 1, uptimeMs: 100, justUpdated: true, graceMs: 20_000 })).toBe("rollback");
     expect(decideAfterExit({ code: 1, uptimeMs: 100, justUpdated: false, graceMs: 20_000 })).toBe("restart");
+    expect(decideAfterExit({ code: 0, uptimeMs: 100, justUpdated: false, graceMs: 20_000 })).toBe("restart");
   });
 });

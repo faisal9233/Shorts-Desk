@@ -11,7 +11,6 @@ export type WorkerHandle = {
 
 export function decideAfterExit(input: { code: number; uptimeMs: number; justUpdated: boolean; graceMs: number }) {
   if (input.justUpdated && input.code !== 0 && input.uptimeMs < input.graceMs) return "rollback" as const;
-  if (input.code === 0 && input.uptimeMs < 3000) return "stop" as const;
   return "restart" as const;
 }
 
@@ -112,7 +111,6 @@ export async function runWorkerSupervisor(input: {
         verify = false;
         continue;
       }
-      if (decision === "stop") return;
       verify = false;
       crashes = result.uptimeMs < graceMs ? crashes + 1 : 0;
       const restartMs = input.restartMs ?? 5_000;
@@ -144,7 +142,7 @@ function spawnDeskWorker(cwd: string): WorkerHandle {
   const started = Date.now();
   const child: ChildProcess = spawn(process.execPath, [join(cwd, "node_modules", "tsx", "dist", "cli.mjs"), join(cwd, "src", "worker.ts")], {
     cwd,
-    env: { ...process.env, WORKER_LOOP: "1", SHORTS_WORKER_SUPERVISED: "1" },
+    env: { ...process.env, WORKER_LOOP: "1", SHORTS_WORKER_SUPERVISED: "1", SHORTS_DESK_ROOT: cwd },
     windowsHide: true,
     stdio: "inherit",
   });
