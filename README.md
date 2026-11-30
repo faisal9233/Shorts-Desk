@@ -50,9 +50,17 @@ winget install --id Python.Python.3.12 -e
 
 If winget cannot find eSpeak NG, use the Windows installer from https://github.com/espeak-ng/espeak-ng/releases
 
-After the https check succeeds, the same script starts `npm run worker`. The worker polls the hosted desk and renders on the laptop. It does not upload to YouTube. Press Ctrl+C to stop it. Leave the laptop on while you want rendering to run.
+After the https check succeeds, register the worker once. This creates a Windows sign-in task named `ShortsDeskWorker`. The task starts one hidden worker, waits through network loss, and does not upload.
 
-`npm run worker` reads `.env` itself. The worker sends `WORKER_TOKEN`. `DASHBOARD_TOKEN` only signs you into the browser, and `TOKEN_SECRET` only signs the session. Uploads stay locked until you type `ARM UPLOADS` on the hosted Monitor page.
+```powershell
+powershell -ExecutionPolicy Bypass -File .\scripts\install-worker-startup.ps1
+```
+
+The installer starts the worker for the current session. Restart Windows once after that and confirm the dashboard shows the laptop worker as running. The checks in this repository do not restart a Windows computer, so that restart is still the confirmation step.
+
+After that, the daily steps are: turn on the laptop, sign in, open the dashboard, and click Start Daily AI Run. The browser can be closed. A second worker is not started. Uploads stay off until the channel is connected and you type `ARM UPLOADS` on Monitor.
+
+`WORKER_TOKEN` stays in the gitignored `.env`. The worker sends it to the hosted desk. `DASHBOARD_TOKEN` only signs you into the browser, and `TOKEN_SECRET` only signs the session. The startup scripts do not print the token.
 
 To replace the saved worker token without printing it, run this in the project folder:
 
@@ -60,7 +68,11 @@ To replace the saved worker token without printing it, run this in the project f
 powershell -ExecutionPolicy Bypass -File .\scripts\update-worker-token.ps1
 ```
 
-Asterisks hide the value. The command changes only the `WORKER_TOKEN` line in `.env`, checks `https://<service>/api/worker/heartbeat`, and leaves the Render value as it is. When the check succeeds, run `npm run worker`.
+Asterisks hide the value. The command changes only the `WORKER_TOKEN` line in `.env`, checks `https://<service>/api/worker/heartbeat`, and leaves the Render value as it is. When the check succeeds, restart the background worker once:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\scripts\install-worker-startup.ps1 -Restart
+```
 
 ## Render
 

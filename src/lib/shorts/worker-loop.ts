@@ -1,0 +1,47 @@
+import { pollDesk, type PollResult } from "./desk-poll";
+import { redactSecret } from "./worker-setup";
+import type { TopicJob } from "./types";
+
+const FIRST_WAIT_MS = 20_000;
+const MAX_WAIT_MS = 120_000;
+
+export async function runDeskLoop(input: {
+  deskUrl: string;
+  token: string;
+  renderJob: (job: TopicJob) => Promise<PollResult>;
+  uploadLocal?: (upload: { videoId: string; accessToken: string }) => Promise<{ ok: boolean; youtubeVideoId?: string; url?: string; error?: string; quota?: boolean }>;
+  label?: string;
+  poll?: typeof pollDesk;
+  sleep?: (ms: number) => Promise<void>;
+  continueLoop?: () => boolean;
+  onMessage?: (message: string) => void;
+  maxCycles?: number;
+}) {
+  const poll = input.poll || pollDesk;
+  const sleep = input.sleep || ((ms: number) => new Promise((resolve) => setTimeout(resolve, ms)));
+  const say = input.onMessage || ((message: string) => console.log(message));
+  const again = input.continueLoop || (() => process.env.WORKER_LOOP === "1");
+  let wait = FIRST_WAIT_MS;
+  let cycles = 0;
+  do {
+    try {
+      const result = await poll({
+        deskUrl: input.deskUrl,
+        token: input.token,
+        renderJob: input.renderJob,
+        uploadLocal: input.uploadLocal,
+        label: input.label,
+      });
+      wait = FIRST_WAIT_MS;
+      say(redactSecret(result.message, input.token));
+    } catch (error) {
+      const reason = error instanceof Error ? error.message : "network error";
+      say(redactSecret(`The hosted desk could not be reached. The worker will try again. ${reason}`, input.token));
+      wait = Math.min(wait * 2, MAX_WAIT_MS);
+    }
+    cycles += 1;
+    if (input.maxCycles && cycles >= input.maxCycles) return;
+    if (!again()) return;
+    await sleep(wait);
+  } while (again());
+}

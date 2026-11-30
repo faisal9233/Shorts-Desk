@@ -1,0 +1,118 @@
+import { spawn } from "child_process";
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "fs";
+import { tmpdir } from "os";
+import { join } from "path";
+import { afterEach, describe, expect, it } from "vitest";
+import { acquireWorkerLock } from "../src/lib/shorts/worker-lock";
+import { runDeskLoop } from "../src/lib/shorts/worker-loop";
+
+const dirs: string[] = [];
+
+function tempDir() {
+  const dir = mkdtempSync(join(tmpdir(), "shorts-worker-"));
+  dirs.push(dir);
+  return dir;
+}
+
+afterEach(() => {
+  while (dirs.length) rmSync(dirs.pop() as string, { recursive: true, force: true });
+});
+
+describe("worker startup", () => {
+  it("refuses a second copy and reclaims a lock after the owner exits", async () => {
+    const dir = tempDir();
+    const path = join(dir, "worker.lock");
+    const first = acquireWorkerLock(path);
+    const second = acquireWorkerLock(path);
+    expect(second).toEqual({ busy: true });
+    if ("release" in first) first.release();
+    const third = acquireWorkerLock(path);
+    expect("release" in third).toBe(true);
+    if ("release" in third) third.release();
+
+    const child = spawn(process.execPath, ["-e", "setInterval(() => {}, 1000)"], { stdio: "ignore" });
+    await new Promise<void>((resolve) => child.once("spawn", resolve));
+    writeFileSync(path, String(child.pid));
+    expect(acquireWorkerLock(path)).toEqual({ busy: true });
+    child.kill();
+    await new Promise<void>((resolve) => child.once("exit", resolve));
+    const reclaimed = acquireWorkerLock(path);
+    expect("release" in reclaimed).toBe(true);
+    if ("release" in reclaimed) reclaimed.release();
+  });
+
+  it("keeps polling when the desk cannot be reached and does not upload or print the token", async () => {
+    const token = "desk-worker-token-ok";
+    const messages: string[] = [];
+    const waits: number[] = [];
+    let uploads = 0;
+    let calls = 0;
+    await runDeskLoop({
+      deskUrl: "https://shorts-desk.example",
+      token,
+      continueLoop: () => true,
+      maxCycles: 3,
+      sleep: async (ms) => {
+        waits.push(ms);
+      },
+      onMessage: (message) => messages.push(message),
+      uploadLocal: async () => {
+        uploads += 1;
+        return { ok: false, error: "should not upload" };
+      },
+      poll: async () => {
+        calls += 1;
+        if (calls < 3) throw new Error(`connect ECONNREFUSED ${token}`);
+        return { ok: true, message: "No job is waiting. The worker stayed idle." };
+      },
+      renderJob: async () => ({ ok: true, message: "unused" }),
+    });
+    expect(calls).toBe(3);
+    expect(uploads).toBe(0);
+    expect(waits).toEqual([40_000, 80_000]);
+    expect(messages.join("\n")).not.toContain(token);
+    expect(messages.at(-1)).toContain("No job is waiting");
+  });
+
+  it("stops a second worker process before it contacts the desk", async () => {
+    const dir = tempDir();
+    const lock = join(dir, "worker.lock");
+    const holder = spawn(process.execPath, ["-e", "setInterval(() => {}, 1000)"], { stdio: "ignore" });
+    await new Promise<void>((resolve) => holder.once("spawn", resolve));
+    writeFileSync(lock, String(holder.pid));
+    const token = "desk-worker-token-ok";
+    const worker = spawn(process.execPath, [join("node_modules", "tsx", "dist", "cli.mjs"), "src/worker.ts"], {
+      env: { ...process.env, DESK_URL: "https://shorts-desk.example", WORKER_TOKEN: token, WORKER_LOOP: "1", SHORTS_WORKER_LOCK: lock },
+      stdio: ["ignore", "pipe", "pipe"],
+    });
+    let output = "";
+    worker.stdout?.on("data", (chunk) => {
+      output += String(chunk);
+    });
+    worker.stderr?.on("data", (chunk) => {
+      output += String(chunk);
+    });
+    const code = await new Promise<number | null>((resolve) => worker.once("exit", resolve));
+    holder.kill();
+    expect(code).toBe(0);
+    expect(output).toContain("A second copy was not started.");
+    expect(output).not.toContain(token);
+  });
+
+  it("registers one hidden logon task and does not print the token", () => {
+    const install = readFileSync("scripts/install-worker-startup.ps1", "utf8");
+    const service = readFileSync("scripts/worker-service.ps1", "utf8");
+    expect(install).toContain("-AtLogOn");
+    expect(install).toContain("IgnoreNew");
+    expect(install).toContain("AllowStartIfOnBatteries");
+    expect(install).toContain("DontStopIfGoingOnBatteries");
+    expect(install).toContain("ExecutionTimeLimit");
+    expect(install).toContain("WindowStyle Hidden");
+    expect(install).toContain("^https://[^/\\s@?#]+/?$");
+    expect(install).not.toContain("Write-Host $token");
+    expect(install).not.toContain("Write-Host $desk");
+    expect(install).not.toContain("upload_armed");
+    expect(service).not.toContain("WORKER_TOKEN");
+    expect(service).toContain("worker.log");
+  });
+});

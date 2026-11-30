@@ -42,7 +42,8 @@ async function main() {
     process.exitCode = 1;
     return;
   }
-  console.log("Next command: npm run worker");
+  console.log("Restart the background worker once so it reads the new value:");
+  console.log("  powershell -ExecutionPolicy Bypass -File .\\scripts\\install-worker-startup.ps1 -Restart");
 }
 
 main().catch(() => {
