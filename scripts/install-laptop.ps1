@@ -296,9 +296,12 @@ $npmExit = $LASTEXITCODE
 $ErrorActionPreference = $previous
 if ($npmExit -ne 0) { exit $npmExit }
 & (Join-Path $root "scripts\install-worker-startup.ps1")
-if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-Write-Host "The laptop worker is installed. It starts when you sign in, and later updates do not need a command."
-Write-Host "Close this window, open Shorts Desk, and click Start Daily AI Run."
+if (-not $?) {
+  Write-Host "The installer did not finish because the startup task or the worker did not start."
+  exit 1
+}
+Write-Host "The startup task is registered and the worker is running."
+Write-Host "Open Shorts Desk. The laptop worker should show Running within two minutes."
 Write-Host "Press Enter to close."
 Read-Host | Out-Null
 

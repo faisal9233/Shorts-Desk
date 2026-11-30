@@ -82,7 +82,7 @@ export function DailyRun({ initial }: { initial: DailyRunView }) {
         <a className="font-medium underline" href="/api/worker/installer">
           Download the laptop installer
         </a>
-        <p className="mt-1 text-muted">Open that file once. If Windows asks, choose Keep. After it finishes, later worker updates do not need a command.</p>
+        <p className="mt-1 text-muted">Open that file once. If Windows asks, choose Keep. It confirms the startup task and the worker before it finishes.</p>
       </div>
       {run.total > 0 ? (
         <section className="space-y-3">

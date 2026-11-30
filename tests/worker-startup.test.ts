@@ -102,12 +102,16 @@ describe("worker startup", () => {
   it("registers one hidden logon task and does not print the token", () => {
     const install = readFileSync("scripts/install-worker-startup.ps1", "utf8");
     const service = readFileSync("scripts/worker-service.ps1", "utf8");
+    expect(install).toContain("LogonTrigger");
     expect(install).toContain("-AtLogOn");
     expect(install).toContain("IgnoreNew");
     expect(install).toContain("AllowStartIfOnBatteries");
     expect(install).toContain("DontStopIfGoingOnBatteries");
     expect(install).toContain("ExecutionTimeLimit");
     expect(install).toContain("WindowStyle Hidden");
+    expect(install).toContain("schtasks.exe /Query");
+    expect(install).toContain("The startup task ShortsDeskWorker was not registered");
+    expect(install.indexOf("The startup task ShortsDeskWorker is registered.")).toBeGreaterThan(install.indexOf("schtasks.exe /Query"));
     expect(install).toContain("^https://[^/\\s@?#]+/?$");
     expect(install).not.toContain("Write-Host $token");
     expect(install).not.toContain("Write-Host $desk");

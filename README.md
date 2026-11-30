@@ -34,11 +34,11 @@ npm run build
 
 Open Shorts Desk and click **Download the laptop installer**. Open the downloaded `Install-Shorts-Desk.cmd` file. If Windows asks, choose Keep. That is the one-time setup. A website cannot install a program on Windows without that file being opened.
 
-The file downloads Shorts Desk only from `faisal9233/Shorts-Desk`. It uses the newest `main` commit whose GitHub check passed. It leaves an existing `.env`, worker token, YouTube credentials, and `data` videos in place. It registers the sign-in task, starts one worker, and turns on later automatic updates. It does not change NexaPilot-AI.
+The file downloads Shorts Desk only from `faisal9233/Shorts-Desk`. It uses the newest `main` commit whose GitHub check passed. It leaves an existing `.env`, worker token, YouTube credentials, and `data` videos in place. It registers `ShortsDeskWorker`, checks that the task is present, starts one worker, and only then says setup finished. It does not change NexaPilot-AI.
 
 The download does not use GitHub CLI or a GitHub login. If this laptop has no `.env` yet, the installer asks for the Render `WORKER_TOKEN` and hides it while you type. It does not print the token.
 
-Restart Windows once after the installer finishes and confirm the dashboard shows the laptop worker as running. This repository cannot restart a Windows computer.
+When the installer finishes, the dashboard should show the laptop worker as Running within two minutes. A later Windows sign-in starts that same task again.
 
 After that, the daily steps are: turn on the laptop, sign in, open the dashboard, and click Start Daily AI Run. The browser can be closed. Later worker updates do not need `git pull` or PowerShell. A second worker is not started. Uploads stay off until the channel is connected and you type `ARM UPLOADS` on Monitor. The website updates itself when `main` passes the GitHub check. No approval click is required for a normal update.
 

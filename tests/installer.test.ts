@@ -17,6 +17,8 @@ describe("one-click laptop installer", () => {
     expect(cmd).not.toContain("credential fill");
     expect(cmd).toContain("Tls12");
     expect(cmd).toContain("credential.helper");
+    expect(cmd).toContain("if (-not $?) { exit 1 }");
+    expect(cmd).toContain("The installer did not finish because the startup task or the worker did not start.");
     expect(cmd).not.toContain("Write-Host $token");
     expect(cmd).not.toContain("Write-Host $secret");
     expect(buildInstallerCmd("http://evil.example", script)).toBeNull();
