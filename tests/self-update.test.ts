@@ -101,6 +101,16 @@ describe("automatic Shorts Desk updates", () => {
     expect(hidden).toBe("unavailable");
   });
 
+  it("keeps running when the public check cannot be read", async () => {
+    const { work, other } = pair();
+    publish(other, "2");
+    const plan = await planDeskUpdate(work, async () => "unavailable", { allowLocal: true });
+    expect(plan.action).toBe("wait");
+    expect(plan.message).toContain("could not be read");
+    expect(plan.message.toLowerCase()).not.toContain("sign-in");
+    expect(readFileSync(join(work, "version.txt"), "utf8")).toBe("1\n");
+  });
+
   it("fast-forwards an approved update and restores the previous version without touching local files", async () => {
     const { work, other } = pair();
     mkdirSync(join(work, "data"), { recursive: true });

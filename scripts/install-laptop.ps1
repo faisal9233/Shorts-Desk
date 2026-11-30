@@ -4,6 +4,7 @@ param(
 
 $ErrorActionPreference = "Stop"
 $PSNativeCommandUseErrorActionPreference = $false
+try { [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12 } catch {}
 $RepoUrl = "https://github.com/faisal9233/Shorts-Desk.git"
 $RepoName = "faisal9233/Shorts-Desk"
 
@@ -86,7 +87,43 @@ function Find-DeskRepo {
 }
 
 function Invoke-PublicGit {
-  & git -c credential.helper= @args
+  $previous = $ErrorActionPreference
+  $ErrorActionPreference = "Continue"
+  $PSNativeCommandUseErrorActionPreference = $false
+  $env:GIT_TERMINAL_PROMPT = "0"
+  $env:GCM_INTERACTIVE = "Never"
+  $script:GitExit = 1
+  try {
+    $output = & git -c credential.helper= @args 2>&1
+    if ($null -ne $LASTEXITCODE) { $script:GitExit = $LASTEXITCODE }
+    $lines = New-Object System.Collections.Generic.List[string]
+    foreach ($line in @($output)) {
+      if ($line -is [System.Management.Automation.ErrorRecord]) { continue }
+      $text = [string]$line
+      if ($text) { $lines.Add($text) }
+    }
+    return $lines.ToArray()
+  } catch {
+    $script:GitExit = 1
+    return @()
+  } finally {
+    $ErrorActionPreference = $previous
+  }
+}
+
+function Test-Node22 {
+  if (-not (Get-Command node -ErrorAction SilentlyContinue)) { return $false }
+  $previous = $ErrorActionPreference
+  $ErrorActionPreference = "Continue"
+  $PSNativeCommandUseErrorActionPreference = $false
+  try {
+    $raw = & node -p "process.versions.node" 2>$null
+  } catch {
+    $raw = ""
+  } finally {
+    $ErrorActionPreference = $previous
+  }
+  return $raw -match "^(\d+)\." -and [int]$Matches[1] -ge 22
 }
 
 function Get-CheckState([string]$Sha) {
@@ -152,8 +189,8 @@ function Stop-DeskWorker([string]$Root) {
 function Update-ApprovedRepo([string]$Root) {
   $env:GIT_TERMINAL_PROMPT = "0"
   $env:GCM_INTERACTIVE = "Never"
-  Invoke-PublicGit -C $Root fetch $RepoUrl "+main:refs/remotes/shorts-desk-public/main"
-  if ($LASTEXITCODE -ne 0) {
+  Invoke-PublicGit -C $Root fetch $RepoUrl "+main:refs/remotes/shorts-desk-public/main" | Out-Null
+  if ($script:GitExit -ne 0) {
     Write-Host "The public Shorts Desk repository could not be downloaded. The current files were left in place."
     return
   }
@@ -166,7 +203,7 @@ function Update-ApprovedRepo([string]$Root) {
     Write-Host "No Shorts Desk commit on main has passed the GitHub check yet. The current files were left in place."
     return
   }
-  $status = @(& git -C $Root status --porcelain)
+  $status = @(Invoke-PublicGit -C $Root status --porcelain)
   $tracked = @($status | Where-Object { $_ -and -not $_.StartsWith("??") })
   if ($tracked.Count -gt 0) {
     Write-Host "Local edits were left in place. Settings and videos were not replaced."
@@ -178,11 +215,14 @@ function Update-ApprovedRepo([string]$Root) {
     Write-Host "Shorts Desk is already on the approved update."
     return
   }
-  Invoke-PublicGit -C $Root checkout main
-  Invoke-PublicGit -C $Root merge-base --is-ancestor HEAD $green
-  if ($LASTEXITCODE -eq 0) {
-    Invoke-PublicGit -C $Root merge --ff-only $green
-    if ($LASTEXITCODE -ne 0) { throw "The approved update was not a straight fast-forward." }
+  Invoke-PublicGit -C $Root checkout main | Out-Null
+  Invoke-PublicGit -C $Root merge-base --is-ancestor HEAD $green | Out-Null
+  if ($script:GitExit -eq 0) {
+    Invoke-PublicGit -C $Root merge --ff-only $green | Out-Null
+    if ($script:GitExit -ne 0) {
+      Write-Host "The approved update was not a straight fast-forward. The current files were left in place."
+      return
+    }
     Write-Host "Updated to the approved Shorts Desk version."
     return
   }
@@ -199,6 +239,21 @@ if ($MyInvocation.InvocationName -ne '.') {
 
 Ensure-Command "git" "Git.Git" -Required
 Ensure-Command "node" "OpenJS.NodeJS.22" -Required
+if (-not (Test-Node22)) {
+  $winget = Get-Command winget -ErrorAction SilentlyContinue
+  if ($winget) {
+    Write-Host "Installing Node.js 22. Windows may ask you to allow it."
+    $previous = $ErrorActionPreference
+    $ErrorActionPreference = "Continue"
+    & winget install --id OpenJS.NodeJS.22 -e --accept-package-agreements --accept-source-agreements
+    $ErrorActionPreference = $previous
+    Refresh-Path
+  }
+  if (-not (Test-Node22)) {
+    Write-Host "Node.js 22 is required. Settings and videos were not changed."
+    exit 1
+  }
+}
 Ensure-Command "ffmpeg" "Gyan.FFmpeg"
 Ensure-Command "espeak-ng" "eSpeak-NG.eSpeak-NG"
 Ensure-Command "python" "Python.Python.3.12"
@@ -213,8 +268,8 @@ if (-not $root) {
   Write-Host "Downloading the public Shorts Desk repository. No GitHub login is required."
   $env:GIT_TERMINAL_PROMPT = "0"
   $env:GCM_INTERACTIVE = "Never"
-  Invoke-PublicGit clone --branch main $RepoUrl $root
-  if ($LASTEXITCODE -ne 0 -or -not (Test-DeskRepo $root)) {
+  Invoke-PublicGit clone --branch main $RepoUrl $root | Out-Null
+  if ($script:GitExit -ne 0 -or -not (Test-DeskRepo $root)) {
     Write-Host "Shorts Desk was not downloaded."
     exit 1
   }
@@ -229,12 +284,17 @@ Set-Location $root
 Stop-DeskWorker $root
 Save-EnvIfMissing $root $dashboardUrl.AbsoluteUri.TrimEnd("/")
 Update-ApprovedRepo $root
+$previous = $ErrorActionPreference
+$ErrorActionPreference = "Continue"
+$PSNativeCommandUseErrorActionPreference = $false
 if (Test-Path -LiteralPath (Join-Path $root "package-lock.json")) {
   & npm ci --include=dev
 } else {
   & npm install
 }
-if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+$npmExit = $LASTEXITCODE
+$ErrorActionPreference = $previous
+if ($npmExit -ne 0) { exit $npmExit }
 & (Join-Path $root "scripts\install-worker-startup.ps1")
 if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 Write-Host "The laptop worker is installed. It starts when you sign in, and later updates do not need a command."

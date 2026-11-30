@@ -8,8 +8,8 @@ async function main() {
     process.exitCode = 1;
     return;
   }
-  if (plan.action === "wait" && plan.message.includes("could not be reached")) {
-    console.log("The public Shorts Desk repository could not be read. The current files were left in place.");
+  if (plan.action === "wait" && (plan.message.includes("could not be reached") || plan.message.includes("could not be read"))) {
+    console.log("The current files were left in place.");
   }
 }
 

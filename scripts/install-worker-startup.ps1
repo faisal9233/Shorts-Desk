@@ -4,6 +4,8 @@ param(
 )
 
 $ErrorActionPreference = "Stop"
+$PSNativeCommandUseErrorActionPreference = $false
+try { [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12 } catch {}
 $root = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
 Set-Location $root
 $taskName = "ShortsDeskWorker"
@@ -81,8 +83,12 @@ if (-not $saved.TokenOk) {
   exit 1
 }
 
-npx tsx scripts/confirm-update-source.ts
-if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+$previous = $ErrorActionPreference
+$ErrorActionPreference = "Continue"
+& npx tsx scripts/confirm-update-source.ts
+$updateCode = $LASTEXITCODE
+$ErrorActionPreference = $previous
+if ($updateCode -ne 0) { exit $updateCode }
 Stop-ScheduledTask -TaskName $taskName -ErrorAction SilentlyContinue
 Start-Sleep -Seconds 2
 

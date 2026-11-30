@@ -19,11 +19,11 @@ type UpdateRecord = { backup: string; target: string; install: boolean; phase: "
 
 const CURRENT = "Shorts Desk is already on the approved update.";
 const WAITING = "The latest Shorts Desk update is waiting for the GitHub check. The current worker stays running.";
-const UNAVAILABLE = "GitHub sign-in is not available yet. The current worker stays running.";
+const UNAVAILABLE = "The public Shorts Desk check could not be read. The current worker stays running.";
 const OFFLINE = "GitHub could not be reached. The current worker stays running.";
 const WRONG_REPO = "This folder is not the Shorts Desk repository. No update was downloaded.";
 const OTHER_PROJECT = "Another project was left unchanged. No update was downloaded.";
-const EMBEDDED = "The GitHub address has a saved token in it. Sign in through Git instead. No update was downloaded.";
+const EMBEDDED = "The GitHub address has a saved token in it. No update was downloaded.";
 const DIRTY = "Local edits to Shorts Desk files were left in place. No update was downloaded.";
 const DIVERGED = "The local Shorts Desk history is not a straight update from GitHub. No update was downloaded.";
 const PROTECTED = "The update would replace local settings or saved videos. No update was downloaded.";
