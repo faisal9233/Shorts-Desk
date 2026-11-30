@@ -8,9 +8,8 @@ async function main() {
     process.exitCode = 1;
     return;
   }
-  if (plan.action === "wait" && (plan.message.includes("could not be reached") || plan.message.includes("sign-in"))) {
-    console.log("Sign in to GitHub once on this laptop so later updates can download. Do not paste a token into chat.");
-    console.log("  gh auth login");
+  if (plan.action === "wait" && plan.message.includes("could not be reached")) {
+    console.log("The public Shorts Desk repository could not be read. The current files were left in place.");
   }
 }
 

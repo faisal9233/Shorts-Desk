@@ -36,7 +36,7 @@ Open Shorts Desk and click **Download the laptop installer**. Open the downloade
 
 The file downloads Shorts Desk only from `faisal9233/Shorts-Desk`. It uses the newest `main` commit whose GitHub check passed. It leaves an existing `.env`, worker token, YouTube credentials, and `data` videos in place. It registers the sign-in task, starts one worker, and turns on later automatic updates. It does not change NexaPilot-AI.
 
-If GitHub asks you to sign in, that window is once. Do not paste a token into chat. If this laptop has no `.env` yet, the installer asks for the Render `WORKER_TOKEN` and hides it while you type. It does not print the token.
+The download does not use GitHub CLI or a GitHub login. If this laptop has no `.env` yet, the installer asks for the Render `WORKER_TOKEN` and hides it while you type. It does not print the token.
 
 Restart Windows once after the installer finishes and confirm the dashboard shows the laptop worker as running. This repository cannot restart a Windows computer.
 

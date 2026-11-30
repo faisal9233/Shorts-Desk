@@ -91,8 +91,9 @@ export function deskRemote(remoteList: string, accept: (url: string) => boolean 
 }
 
 export function runGit(cwd: string, args: string[]) {
+  const publicArgs = args[0] === "fetch" || args[0] === "clone" ? ["-c", "credential.helper=", ...args] : args;
   return new Promise<GitResult>((resolve) => {
-    const child = spawn("git", args, {
+    const child = spawn("git", publicArgs, {
       cwd,
       env: { ...process.env, GIT_TERMINAL_PROMPT: "0", GCM_INTERACTIVE: "Never" },
       windowsHide: true,
@@ -216,18 +217,15 @@ export function npmCi(cwd: string) {
   });
 }
 
-export async function approvedCheckState(sha: string, fetchImpl: typeof fetch = fetch, token = ""): Promise<CheckState> {
-  const auth = token || (await githubToken());
-  if (!auth) return "unavailable";
+export async function approvedCheckState(sha: string, fetchImpl: typeof fetch = fetch, token?: string): Promise<CheckState> {
+  const headers: Record<string, string> = {
+    Accept: "application/vnd.github+json",
+    "User-Agent": "shorts-desk",
+    "X-GitHub-Api-Version": "2022-11-28",
+  };
+  if (token) headers.Authorization = `Bearer ${token}`;
   try {
-    const response = await fetchImpl(`https://api.github.com/repos/${DESK_REPO}/commits/${sha}/check-runs?per_page=20`, {
-      headers: {
-        Authorization: `Bearer ${auth}`,
-        Accept: "application/vnd.github+json",
-        "User-Agent": "shorts-desk",
-        "X-GitHub-Api-Version": "2022-11-28",
-      },
-    });
+    const response = await fetchImpl(`https://api.github.com/repos/${DESK_REPO}/commits/${sha}/check-runs?per_page=20`, { headers });
     if (response.status === 401 || response.status === 403 || response.status === 404) return "unavailable";
     if (!response.ok) return "pending";
     const body = (await response.json()) as { check_runs?: Array<{ name?: string; status?: string; conclusion?: string | null; started_at?: string }> };
@@ -235,41 +233,6 @@ export async function approvedCheckState(sha: string, fetchImpl: typeof fetch = 
   } catch {
     return "unavailable";
   }
-}
-
-async function githubToken() {
-  const gh = await commandOutput("gh", ["auth", "token"]);
-  if (gh) return gh;
-  const filled = await commandOutput("git", ["credential", "fill"], "protocol=https\nhost=github.com\n\n");
-  const password = filled?.split(/\r?\n/).find((line) => line.startsWith("password="));
-  return password ? password.slice("password=".length).trim() : "";
-}
-
-function commandOutput(command: string, args: string[], input = "") {
-  return new Promise<string>((resolve) => {
-    const child = spawn(command, args, {
-      windowsHide: true,
-      stdio: ["pipe", "pipe", "ignore"],
-      env: { ...process.env, GIT_TERMINAL_PROMPT: "0", GCM_INTERACTIVE: "Never" },
-    });
-    let stdout = "";
-    const timer = setTimeout(() => {
-      child.kill();
-      resolve("");
-    }, 10_000);
-    child.stdout.on("data", (chunk) => {
-      stdout += String(chunk);
-    });
-    child.on("error", () => {
-      clearTimeout(timer);
-      resolve("");
-    });
-    child.on("close", (code) => {
-      clearTimeout(timer);
-      resolve(code === 0 ? stdout.trim() : "");
-    });
-    child.stdin.end(input);
-  });
 }
 
 function remoteAccepted(url: string, allowLocal: boolean) {

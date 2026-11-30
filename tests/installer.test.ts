@@ -13,6 +13,8 @@ describe("one-click laptop installer", () => {
     expect(cmd).toContain("The existing .env file was left unchanged.");
     expect(cmd).toContain("NexaPilot");
     expect(cmd).not.toContain("git clean");
+    expect(cmd).not.toContain("gh auth");
+    expect(cmd).not.toContain("credential fill");
     expect(cmd).not.toContain("Write-Host $token");
     expect(cmd).not.toContain("Write-Host $secret");
     expect(buildInstallerCmd("http://evil.example", script)).toBeNull();

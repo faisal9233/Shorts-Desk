@@ -3,6 +3,7 @@ param(
 )
 
 $ErrorActionPreference = "Stop"
+$PSNativeCommandUseErrorActionPreference = $false
 $RepoUrl = "https://github.com/faisal9233/Shorts-Desk.git"
 $RepoName = "faisal9233/Shorts-Desk"
 
@@ -84,24 +85,13 @@ function Find-DeskRepo {
   return $null
 }
 
-function Get-GithubToken {
-  $gh = Get-Command gh -ErrorAction SilentlyContinue
-  if ($gh) {
-    $value = & gh auth token 2>$null
-    if ($value -and $value.Trim().Length -gt 10) { return $value.Trim() }
-  }
-  $filled = "protocol=https`nhost=github.com`n`n" | & git credential fill 2>$null
-  foreach ($line in @($filled)) {
-    if ($line.StartsWith("password=")) { return $line.Substring("password=".Length).Trim() }
-  }
-  return ""
+function Invoke-PublicGit {
+  & git -c credential.helper= @args
 }
 
-function Get-CheckState([string]$Sha, [string]$Token) {
-  if (-not $Token) { return "unavailable" }
+function Get-CheckState([string]$Sha) {
   try {
     $headers = @{
-      Authorization = "Bearer $Token"
       Accept = "application/vnd.github+json"
       "User-Agent" = "shorts-desk"
       "X-GitHub-Api-Version" = "2022-11-28"
@@ -162,18 +152,16 @@ function Stop-DeskWorker([string]$Root) {
 function Update-ApprovedRepo([string]$Root) {
   $env:GIT_TERMINAL_PROMPT = "0"
   $env:GCM_INTERACTIVE = "Never"
-  & git -C $Root fetch origin main
+  Invoke-PublicGit -C $Root fetch $RepoUrl "+main:refs/remotes/shorts-desk-public/main"
   if ($LASTEXITCODE -ne 0) {
-    Write-Host "GitHub could not be reached. The current files were left in place."
+    Write-Host "The public Shorts Desk repository could not be downloaded. The current files were left in place."
     return
   }
-  $token = Get-GithubToken
-  $history = @(& git -C $Root rev-list origin/main -n 20)
+  $history = @(Invoke-PublicGit -C $Root rev-list shorts-desk-public/main -n 20)
   $green = $null
   foreach ($sha in $history) {
-    if ((Get-CheckState $sha $token) -eq "success") { $green = $sha.Trim(); break }
+    if ((Get-CheckState $sha.Trim()) -eq "success") { $green = $sha.Trim(); break }
   }
-  $token = $null
   if (-not $green) {
     Write-Host "No Shorts Desk commit on main has passed the GitHub check yet. The current files were left in place."
     return
@@ -184,28 +172,30 @@ function Update-ApprovedRepo([string]$Root) {
     Write-Host "Local edits were left in place. Settings and videos were not replaced."
     return
   }
-  & git -C $Root branch -f worker-last-good HEAD | Out-Null
-  $head = (& git -C $Root rev-parse HEAD).Trim()
+  Invoke-PublicGit -C $Root branch -f worker-last-good HEAD | Out-Null
+  $head = (Invoke-PublicGit -C $Root rev-parse HEAD).Trim()
   if ($head -eq $green) {
     Write-Host "Shorts Desk is already on the approved update."
     return
   }
-  & git -C $Root checkout main
-  & git -C $Root merge-base --is-ancestor HEAD $green
+  Invoke-PublicGit -C $Root checkout main
+  Invoke-PublicGit -C $Root merge-base --is-ancestor HEAD $green
   if ($LASTEXITCODE -eq 0) {
-    & git -C $Root merge --ff-only $green
+    Invoke-PublicGit -C $Root merge --ff-only $green
     if ($LASTEXITCODE -ne 0) { throw "The approved update was not a straight fast-forward." }
     Write-Host "Updated to the approved Shorts Desk version."
     return
   }
-  $origin = (& git -C $Root rev-parse origin/main).Trim()
+  $origin = (Invoke-PublicGit -C $Root rev-parse shorts-desk-public/main).Trim()
   if ($head -eq $origin) {
-    & git -C $Root reset --hard $green
+    Invoke-PublicGit -C $Root reset --hard $green
     Write-Host "Moved back to the latest Shorts Desk version that passed the GitHub check."
     return
   }
   Write-Host "The local history was left unchanged."
 }
+
+if ($MyInvocation.InvocationName -ne '.') {
 
 Ensure-Command "git" "Git.Git" -Required
 Ensure-Command "node" "OpenJS.NodeJS.22" -Required
@@ -220,9 +210,10 @@ if (-not $root) {
     Write-Host "The Shorts-Desk folder is already there and it is not this repository. It was not changed."
     exit 1
   }
-  Write-Host "Downloading Shorts Desk. If GitHub asks you to sign in, that window is once. Do not paste a token into chat."
-  $env:GIT_TERMINAL_PROMPT = "1"
-  & git clone --branch main $RepoUrl $root
+  Write-Host "Downloading the public Shorts Desk repository. No GitHub login is required."
+  $env:GIT_TERMINAL_PROMPT = "0"
+  $env:GCM_INTERACTIVE = "Never"
+  Invoke-PublicGit clone --branch main $RepoUrl $root
   if ($LASTEXITCODE -ne 0 -or -not (Test-DeskRepo $root)) {
     Write-Host "Shorts Desk was not downloaded."
     exit 1
@@ -250,3 +241,5 @@ Write-Host "The laptop worker is installed. It starts when you sign in, and late
 Write-Host "Close this window, open Shorts Desk, and click Start Daily AI Run."
 Write-Host "Press Enter to close."
 Read-Host | Out-Null
+
+}

@@ -90,6 +90,15 @@ describe("automatic Shorts Desk updates", () => {
     expect(state).toBe("success");
     expect(header).toBe(`Bearer ${token}`);
     expect(state).not.toContain(token);
+    let authorization: string | null = "unset";
+    const publicState = await approvedCheckState("abc123", async (_url, init) => {
+      authorization = new Headers(init?.headers).get("authorization");
+      return new Response(JSON.stringify({ check_runs: [{ name: "check", status: "completed", conclusion: "success", started_at: "2026-11-30T00:00:00Z" }] }), { status: 200 });
+    });
+    expect(authorization).toBeNull();
+    expect(publicState).toBe("success");
+    const hidden = await approvedCheckState("abc123", async () => new Response(JSON.stringify({ message: "Not Found" }), { status: 404 }));
+    expect(hidden).toBe("unavailable");
   });
 
   it("fast-forwards an approved update and restores the previous version without touching local files", async () => {
