@@ -32,7 +32,7 @@ npm run build
 
 ## Laptop worker
 
-Open Shorts Desk and click **Download the laptop installer**. Open the downloaded `Install-Shorts-Desk.cmd` file. If Windows asks, choose Keep. That is the one-time setup. A website cannot install a program on Windows without that file being opened.
+Open Shorts Desk and click **Download installer 6**. Open the downloaded `Install-Shorts-Desk-6.cmd` file. The window starts with `Shorts Desk installer 6`. If Windows asks, choose Keep. An older installer file is not this version. A website cannot install a program on Windows without that file being opened.
 
 The file downloads Shorts Desk only from `faisal9233/Shorts-Desk`. It uses the newest `main` commit whose GitHub check passed. It leaves an existing `.env`, worker token, YouTube credentials, and `data` videos in place. It registers `ShortsDeskWorker`, checks that the task is present, starts one worker, and only then says setup finished. It does not change NexaPilot-AI.
 

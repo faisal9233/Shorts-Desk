@@ -1,6 +1,6 @@
 import { readFileSync } from "fs";
 import { join } from "path";
-import { buildInstallerCmd, buildInstallerScript } from "@/lib/shorts/installer";
+import { buildInstallerCmd, buildInstallerScript, INSTALLER_VERSION } from "@/lib/shorts/installer";
 
 export async function GET(request: Request) {
   const task = readFileSync(join(process.cwd(), "scripts", "register-worker-task.ps1"), "utf8");
@@ -16,7 +16,7 @@ export async function GET(request: Request) {
   return new Response(body, {
     headers: {
       "content-type": "application/octet-stream",
-      "content-disposition": 'attachment; filename="Install-Shorts-Desk.cmd"',
+      "content-disposition": `attachment; filename="Install-Shorts-Desk-${INSTALLER_VERSION}.cmd"`,
       "cache-control": "no-store",
     },
   });

@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { deskFetch } from "@/lib/desk-fetch";
+import { INSTALLER_VERSION } from "@/lib/shorts/installer";
 
 export type DailyRunView = {
   dayKey: string;
@@ -80,9 +81,9 @@ export function DailyRun({ initial }: { initial: DailyRunView }) {
       </div>
       <div className="rounded-2xl border border-line bg-white px-4 py-4 text-sm leading-6">
         <a className="font-medium underline" href="/api/worker/installer">
-          Download the laptop installer
+          Download installer {INSTALLER_VERSION}
         </a>
-        <p className="mt-1 text-muted">Open that file once. If Windows asks, choose Keep. It confirms the startup task and the worker before it finishes.</p>
+        <p className="mt-1 text-muted">Open Install-Shorts-Desk-{INSTALLER_VERSION}.cmd once. If Windows asks, choose Keep. The window starts with “Shorts Desk installer {INSTALLER_VERSION}”.</p>
       </div>
       {run.total > 0 ? (
         <section className="space-y-3">

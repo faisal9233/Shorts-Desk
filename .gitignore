@@ -42,6 +42,9 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
+# generated on the laptop by the installer
+scripts/start-worker.ps1
+
 # local production data
 /data/
 python/.venv/

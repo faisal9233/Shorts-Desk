@@ -1,6 +1,6 @@
 import { readFileSync } from "fs";
 import { describe, expect, it } from "vitest";
-import { buildInstallerCmd, buildInstallerScript, newestApprovedCommit } from "../src/lib/shorts/installer";
+import { buildInstallerCmd, buildInstallerScript, INSTALLER_VERSION, newestApprovedCommit } from "../src/lib/shorts/installer";
 
 const script = buildInstallerScript(readFileSync("scripts/install-laptop.ps1", "utf8"), readFileSync("scripts/register-worker-task.ps1", "utf8"));
 
@@ -21,7 +21,10 @@ describe("one-click laptop installer", () => {
     expect(script.startsWith("param(")).toBe(true);
     expect(cmd).toContain("Register-DeskTask");
     expect(cmd).not.toContain("install-worker-startup.ps1");
+    expect(cmd).toContain(`Shorts Desk installer ${INSTALLER_VERSION}`);
+    expect(cmd).toContain("Windows error code:");
     expect(cmd).toContain("The startup task ShortsDeskWorker was not registered");
+    expect(readFileSync("src/app/api/worker/installer/route.ts", "utf8")).toContain("Install-Shorts-Desk-${INSTALLER_VERSION}.cmd");
     expect(cmd).not.toContain("Write-Host $token");
     expect(cmd).not.toContain("Write-Host $secret");
     expect(buildInstallerCmd("http://evil.example", script)).toBeNull();

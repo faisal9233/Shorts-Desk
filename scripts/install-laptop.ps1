@@ -245,6 +245,7 @@ function Update-ApprovedRepo([string]$Root) {
 
 if ($MyInvocation.InvocationName -ne '.') {
 
+Write-Host "Shorts Desk installer 6"
 Ensure-Command "git" "Git.Git" -Required
 Ensure-Command "node" "OpenJS.NodeJS.22" -Required
 if (-not (Test-Node22)) {

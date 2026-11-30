@@ -1,4 +1,5 @@
 const MARKER = "### SHORTS-DESK-INSTALL";
+export const INSTALLER_VERSION = "6";
 
 export function newestApprovedCommit(states: Array<"success" | "pending" | "failure" | "missing" | "unavailable">) {
   const index = states.indexOf("success");

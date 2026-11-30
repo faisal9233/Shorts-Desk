@@ -1,16 +1,14 @@
-function Escape-XmlText([string]$Value) {
-  return [System.Security.SecurityElement]::Escape($Value)
-}
-
 function Get-DeskAccount {
   try {
     $identity = [Security.Principal.WindowsIdentity]::GetCurrent()
     $name = [string]$identity.Name
     if ($name) { return $name }
-    $sid = [string]$identity.User.Value
-    if ($sid) { return $sid }
   } catch {}
   return [string]$env:USERNAME
+}
+
+function Get-DeskSid {
+  try { return [string][Security.Principal.WindowsIdentity]::GetCurrent().User.Value } catch { return "" }
 }
 
 function Get-SchtasksPath {
@@ -23,26 +21,60 @@ function Get-SchtasksPath {
   return $null
 }
 
+function Get-PowershellPath {
+  if ($env:SystemRoot) {
+    $candidate = Join-Path $env:SystemRoot "System32\WindowsPowerShell\v1.0\powershell.exe"
+    if (Test-Path -LiteralPath $candidate) { return $candidate }
+  }
+  $cmd = Get-Command powershell.exe -ErrorAction SilentlyContinue
+  if ($cmd) { return $cmd.Source }
+  return $null
+}
+
 function Invoke-Schtasks([string[]]$ArgumentList) {
   $exe = Get-SchtasksPath
-  if (-not $exe) { return 1 }
+  $shown = if ($exe) { $exe } else { "schtasks.exe" }
+  $command = "$shown $($ArgumentList -join ' ')"
+  if (-not $exe) {
+    return @{ Code = 2; Command = $command; Text = "ERROR: The system cannot find the file specified." }
+  }
   $previous = $ErrorActionPreference
   $ErrorActionPreference = "Continue"
   $PSNativeCommandUseErrorActionPreference = $false
+  $code = 1
+  $text = ""
   try {
-    & $exe @ArgumentList > $null
-    if ($null -eq $LASTEXITCODE) { return 1 }
-    return $LASTEXITCODE
+    $output = & $exe @ArgumentList 2>&1
+    if ($null -ne $LASTEXITCODE) { $code = [int]$LASTEXITCODE }
+    $text = (@($output) | ForEach-Object { "$_" }) -join "`n"
   } catch {
-    return 1
+    $text = $_.Exception.Message
+    $code = 1
   } finally {
     $ErrorActionPreference = $previous
   }
+  return @{ Code = $code; Command = $command; Text = $text }
+}
+
+function Get-WindowsErrorCode($Result) {
+  if ($Result.Text -match "cannot find the file specified") { return 2 }
+  if ($Result.Text -match "0x8007([0-9A-Fa-f]{4})") { return [Convert]::ToInt32($Matches[1], 16) }
+  $code = [int]$Result.Code
+  if ($code -band 0xFFFF0000) { return ($code -band 0xFFFF) }
+  return $code
+}
+
+function Write-TaskFailure($Result) {
+  Write-Host "Command: $($Result.Command)"
+  Write-Host "Windows error code: $(Get-WindowsErrorCode $Result)"
+  if ($Result.Text -and $Result.Text.Trim()) { Write-Host $Result.Text.Trim() }
 }
 
 function Test-DeskTaskRegistered([string]$Name) {
-  if ((Invoke-Schtasks @("/Query", "/TN", "\$Name", "/FO", "LIST")) -eq 0) { return $true }
-  if (-not (Get-Command New-Object -ErrorAction SilentlyContinue)) { return $false }
+  $rooted = Invoke-Schtasks @("/Query", "/TN", "\$Name", "/FO", "LIST")
+  if ($rooted.Code -eq 0) { return $true }
+  $plain = Invoke-Schtasks @("/Query", "/TN", $Name, "/FO", "LIST")
+  if ($plain.Code -eq 0) { return $true }
   $previous = $ErrorActionPreference
   $ErrorActionPreference = "Continue"
   try {
@@ -55,6 +87,60 @@ function Test-DeskTaskRegistered([string]$Name) {
   } finally {
     $ErrorActionPreference = $previous
   }
+}
+
+function New-StartWorkerScript([string]$Root, [string]$NodePath) {
+  $scripts = Join-Path $Root "scripts"
+  if (-not (Test-Path -LiteralPath $scripts)) { New-Item -ItemType Directory -Force -Path $scripts | Out-Null }
+  $path = Join-Path $scripts "start-worker.ps1"
+  $tsx = Join-Path $Root "node_modules\tsx\dist\cli.mjs"
+  $supervisor = Join-Path $Root "src\worker-supervisor.ts"
+  $quote = {
+    param([string]$Value)
+    "'" + ($Value -replace "'", "''") + "'"
+  }
+  $content = @(
+    '$ErrorActionPreference = "Continue"'
+    "Set-Location -LiteralPath $(& $quote $Root)"
+    'New-Item -ItemType Directory -Force -Path (Join-Path (Get-Location) "data") | Out-Null'
+    'Add-Content -LiteralPath (Join-Path (Get-Location) "data\worker.log") -Value ((Get-Date -Format o) + " Worker supervisor starting.")'
+    "& $(& $quote $NodePath) $(& $quote $tsx) $(& $quote $supervisor)"
+    'exit $LASTEXITCODE'
+  ) -join "`r`n"
+  $utf8 = New-Object System.Text.UTF8Encoding $true
+  [IO.File]::WriteAllText($path, $content + "`r`n", $utf8)
+  return $path
+}
+
+function New-DeskTaskXml([string]$Powershell, [string]$Arguments, [string]$Root) {
+  $escape = {
+    param([string]$Value)
+    return ($Value -replace '&', '&amp;' -replace '<', '&lt;' -replace '>', '&gt;' -replace '"', '&quot;')
+  }
+  return @"
+<?xml version="1.0" encoding="UTF-16"?>
+<Task version="1.2" xmlns="http://schemas.microsoft.com/windows/2004/02/mit/task">
+  <RegistrationInfo><Description>Shorts Desk laptop worker.</Description></RegistrationInfo>
+  <Principals><Principal id="Author"><LogonType>InteractiveToken</LogonType><RunLevel>LeastPrivilege</RunLevel></Principal></Principals>
+  <Settings>
+    <MultipleInstancesPolicy>IgnoreNew</MultipleInstancesPolicy>
+    <DisallowStartIfOnBatteries>false</DisallowStartIfOnBatteries>
+    <StopIfGoingOnBatteries>false</StopIfGoingOnBatteries>
+    <AllowStartOnDemand>true</AllowStartOnDemand>
+    <StartWhenAvailable>true</StartWhenAvailable>
+    <Enabled>true</Enabled>
+    <Hidden>false</Hidden>
+    <ExecutionTimeLimit>PT0S</ExecutionTimeLimit>
+    <RestartOnFailure><Count>3</Count><Interval>PT1M</Interval></RestartOnFailure>
+  </Settings>
+  <Triggers><LogonTrigger><Enabled>true</Enabled><Delay>PT30S</Delay></LogonTrigger></Triggers>
+  <Actions Context="Author"><Exec>
+    <Command>$(& $escape $Powershell)</Command>
+    <Arguments>$(& $escape $Arguments)</Arguments>
+    <WorkingDirectory>$(& $escape $Root)</WorkingDirectory>
+  </Exec></Actions>
+</Task>
+"@
 }
 
 function Register-DeskTaskCom([string]$Name, [string]$Powershell, [string]$Arguments, [string]$Root, [string]$UserId) {
@@ -72,13 +158,15 @@ function Register-DeskTaskCom([string]$Name, [string]$Powershell, [string]$Argum
   $def.Settings.MultipleInstances = 2
   $def.Settings.RestartCount = 3
   $def.Settings.RestartInterval = "PT1M"
-  $def.Principal.UserId = $UserId
+  $def.Settings.ExecutionTimeLimit = "PT0S"
   $def.Principal.LogonType = 3
   $def.Principal.RunLevel = 0
-  $trigger = $def.Triggers.Create(9)
+  if ($UserId) { $def.Principal.UserId = $UserId }
+  $LogonTrigger = 9
+  $trigger = $def.Triggers.Create($LogonTrigger)
   $trigger.Enabled = $true
   $trigger.Delay = "PT30S"
-  $trigger.UserId = $UserId
+  if ($UserId) { $trigger.UserId = $UserId }
   $action = $def.Actions.Create(0)
   $action.Path = $Powershell
   $action.Arguments = $Arguments
@@ -88,92 +176,70 @@ function Register-DeskTaskCom([string]$Name, [string]$Powershell, [string]$Argum
 
 function Register-DeskTask([string]$Root, [string]$NodePath) {
   $name = "ShortsDeskWorker"
-  $launcher = Join-Path $Root "scripts\worker-service.ps1"
-  if (-not (Test-Path -LiteralPath $launcher)) { return $false }
-  $powershell = "powershell.exe"
-  if ($env:SystemRoot) {
-    $candidate = Join-Path $env:SystemRoot "System32\WindowsPowerShell\v1.0\powershell.exe"
-    if (Test-Path -LiteralPath $candidate) { $powershell = $candidate }
+  $powershell = Get-PowershellPath
+  if (-not $powershell) {
+    Write-TaskFailure @{ Command = "powershell.exe"; Code = 2; Text = "ERROR: The system cannot find the file specified." }
+    return $false
   }
-  $arguments = "-NoProfile -WindowStyle Hidden -ExecutionPolicy Bypass -File `"$launcher`" -NodePath `"$NodePath`""
-  $userId = Get-DeskAccount
-  $xml = @"
-<?xml version="1.0" encoding="UTF-16"?>
-<Task version="1.2" xmlns="http://schemas.microsoft.com/windows/2004/02/mit/task">
-  <RegistrationInfo>
-    <Description>Shorts Desk laptop worker. Uploads stay off until the channel is connected and auto-publishing is armed on the dashboard.</Description>
-  </RegistrationInfo>
-  <Triggers>
-    <LogonTrigger>
-      <Enabled>true</Enabled>
-      <UserId>$(Escape-XmlText $userId)</UserId>
-      <Delay>PT30S</Delay>
-    </LogonTrigger>
-  </Triggers>
-  <Principals>
-    <Principal>
-      <UserId>$(Escape-XmlText $userId)</UserId>
-      <LogonType>InteractiveToken</LogonType>
-      <RunLevel>LeastPrivilege</RunLevel>
-    </Principal>
-  </Principals>
-  <Settings>
-    <MultipleInstancesPolicy>IgnoreNew</MultipleInstancesPolicy>
-    <DisallowStartIfOnBatteries>false</DisallowStartIfOnBatteries>
-    <StopIfGoingOnBatteries>false</StopIfGoingOnBatteries>
-    <AllowHardTerminate>true</AllowHardTerminate>
-    <StartWhenAvailable>true</StartWhenAvailable>
-    <AllowDemandStart>true</AllowDemandStart>
-    <Enabled>true</Enabled>
-    <Hidden>false</Hidden>
-    <ExecutionTimeLimit>PT0S</ExecutionTimeLimit>
-    <RestartOnFailure>
-      <Interval>PT1M</Interval>
-      <Count>3</Count>
-    </RestartOnFailure>
-  </Settings>
-  <Actions>
-    <Exec>
-      <Command>$(Escape-XmlText $powershell)</Command>
-      <Arguments>$(Escape-XmlText $arguments)</Arguments>
-      <WorkingDirectory>$(Escape-XmlText $Root)</WorkingDirectory>
-    </Exec>
-  </Actions>
-</Task>
-"@
-  $previous = $ErrorActionPreference
-  $ErrorActionPreference = "Continue"
-  $PSNativeCommandUseErrorActionPreference = $false
+  $launcher = New-StartWorkerScript $Root $NodePath
+  if (-not (Test-Path -LiteralPath $launcher)) {
+    Write-TaskFailure @{ Command = $launcher; Code = 2; Text = "ERROR: The system cannot find the file specified." }
+    return $false
+  }
+  $arguments = "-NoProfile -WindowStyle Hidden -ExecutionPolicy Bypass -File `"$launcher`""
+  $sid = Get-DeskSid
+  $account = Get-DeskAccount
+  $failures = @()
+  foreach ($userId in @($sid, "", $account)) {
+    if ($userId -eq "" -and $failures.Count -eq 0) { continue }
+    $previous = $ErrorActionPreference
+    $ErrorActionPreference = "Stop"
+    try {
+      Register-DeskTaskCom $name $powershell $arguments $Root $userId
+    } catch {
+      $hr = $_.Exception.HResult
+      $failures += @{ Command = "Schedule.Service.RegisterTaskDefinition $name"; Code = $hr; Text = $_.Exception.Message }
+    } finally {
+      $ErrorActionPreference = $previous
+    }
+    if (Test-DeskTaskRegistered $name) { return $true }
+  }
+  $tr = "`"$powershell`" -NoProfile -WindowStyle Hidden -ExecutionPolicy Bypass -File `"$launcher`""
   $xmlPath = Join-Path ([IO.Path]::GetTempPath()) "shorts-desk-task.xml"
-  try {
-    $utf16 = New-Object System.Text.UnicodeEncoding $false, $true
-    [IO.File]::WriteAllText($xmlPath, $xml, $utf16)
-    Invoke-Schtasks @("/Delete", "/TN", "\$name", "/F") | Out-Null
-    Invoke-Schtasks @("/Create", "/F", "/TN", "\$name", "/XML", $xmlPath) | Out-Null
-    if (-not (Test-DeskTaskRegistered $name)) {
-      Invoke-Schtasks @("/Create", "/F", "/TN", "\$name", "/SC", "ONLOGON", "/RL", "LIMITED", "/DELAY", "0000:30", "/TR", "`"$powershell`" $arguments") | Out-Null
-    }
-    if (-not (Test-DeskTaskRegistered $name)) {
-      try { Register-DeskTaskCom $name $powershell $arguments $Root $userId } catch {}
-    }
-    if (-not (Test-DeskTaskRegistered $name) -and (Get-Command New-ScheduledTaskAction -ErrorAction SilentlyContinue)) {
+  $xml = New-DeskTaskXml $powershell $arguments $Root
+  $utf16 = New-Object System.Text.UnicodeEncoding $false, $true
+  [IO.File]::WriteAllText($xmlPath, $xml, $utf16)
+  foreach ($attempt in @(
+    @("/Create", "/F", "/TN", $name, "/XML", $xmlPath),
+    @("/Create", "/F", "/TN", $name, "/SC", "ONLOGON", "/RL", "LIMITED", "/DELAY", "0000:30", "/TR", $tr),
+    @("/Create", "/F", "/TN", $name, "/SC", "ONLOGON", "/RL", "LIMITED", "/TR", $tr)
+  )) {
+    $result = Invoke-Schtasks $attempt
+    if (Test-DeskTaskRegistered $name) { return $true }
+    $failures += $result
+  }
+  if ((Get-Command New-ScheduledTaskAction -ErrorAction SilentlyContinue) -and -not (Test-DeskTaskRegistered $name)) {
+    try {
       $action = New-ScheduledTaskAction -Execute $powershell -Argument $arguments -WorkingDirectory $Root
-      $trigger = New-ScheduledTaskTrigger -AtLogOn -User $userId
+      $trigger = New-ScheduledTaskTrigger -AtLogOn -User $(if ($sid) { $sid } else { $account })
       $trigger.Delay = New-TimeSpan -Seconds 30
       $settings = New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -StartWhenAvailable -MultipleInstances IgnoreNew -RestartCount 3 -RestartInterval (New-TimeSpan -Minutes 1) -ExecutionTimeLimit ([TimeSpan]::Zero)
-      $principal = New-ScheduledTaskPrincipal -UserId $userId -LogonType Interactive -RunLevel Limited
+      $principal = New-ScheduledTaskPrincipal -UserId $(if ($sid) { $sid } else { $account }) -LogonType Interactive -RunLevel Limited
       Register-ScheduledTask -TaskName $name -TaskPath "\" -Action $action -Trigger $trigger -Settings $settings -Principal $principal -Force | Out-Null
+    } catch {
+      $failures += @{ Command = "Register-ScheduledTask $name -AtLogOn"; Code = $_.Exception.HResult; Text = $_.Exception.Message }
     }
-  } catch {
-  } finally {
-    $ErrorActionPreference = $previous
-    if ($xmlPath) { Remove-Item -LiteralPath $xmlPath -ErrorAction SilentlyContinue }
   }
-  return Test-DeskTaskRegistered $name
+  if (Test-DeskTaskRegistered $name) { return $true }
+  foreach ($failure in $failures) { Write-TaskFailure $failure }
+  return $false
 }
 
 function Start-DeskTask([string]$Name) {
-  if ((Invoke-Schtasks @("/Run", "/TN", "\$Name")) -eq 0) { return }
+  $ran = Invoke-Schtasks @("/Run", "/TN", "\$Name")
+  if ($ran.Code -eq 0) { return }
+  $plain = Invoke-Schtasks @("/Run", "/TN", $Name)
+  if ($plain.Code -eq 0) { return }
   $previous = $ErrorActionPreference
   $ErrorActionPreference = "Continue"
   try {

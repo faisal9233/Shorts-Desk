@@ -42,8 +42,10 @@ if (Test-Path -LiteralPath $taskLib) { . $taskLib }
 if ($MyInvocation.InvocationName -ne '.') {
 
 if ($Uninstall) {
-  Invoke-Schtasks @("/End", "/TN", "\$taskName") | Out-Null
-  Invoke-Schtasks @("/Delete", "/TN", "\$taskName", "/F") | Out-Null
+  if (Test-DeskTaskRegistered $taskName) {
+    Invoke-Schtasks @("/End", "/TN", "\$taskName") | Out-Null
+    Invoke-Schtasks @("/Delete", "/TN", "\$taskName", "/F") | Out-Null
+  }
   Write-Host "Removed the Shorts Desk logon task. The worker token was not printed."
   exit 0
 }
