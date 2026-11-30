@@ -32,50 +32,17 @@ npm run build
 
 ## Laptop worker
 
-Clone the repository on the Windows laptop, then run this in PowerShell from the project folder:
+Open Shorts Desk and click **Download the laptop installer**. Open the downloaded `Install-Shorts-Desk.cmd` file. If Windows asks, choose Keep. That is the one-time setup. A website cannot install a program on Windows without that file being opened.
 
-```powershell
-powershell -ExecutionPolicy Bypass -File .\scripts\connect-worker.ps1
-```
+The file downloads Shorts Desk only from `faisal9233/Shorts-Desk`. It uses the newest `main` commit whose GitHub check passed. It leaves an existing `.env`, worker token, YouTube credentials, and `data` videos in place. It registers the sign-in task, starts one worker, and turns on later automatic updates. It does not change NexaPilot-AI.
 
-The script checks FFmpeg, ffprobe, eSpeak NG, and Python on that computer. It asks for the Render `https://` address and `WORKER_TOKEN` in that window. The token is hidden while you type. Both values are written to `.env`, which is gitignored. Do not paste the token or the dashboard token into chat.
+If GitHub asks you to sign in, that window is once. Do not paste a token into chat. If this laptop has no `.env` yet, the installer asks for the Render `WORKER_TOKEN` and hides it while you type. It does not print the token.
 
-If a tool is missing, install the free packages and open a new PowerShell window:
+Restart Windows once after the installer finishes and confirm the dashboard shows the laptop worker as running. This repository cannot restart a Windows computer.
 
-```powershell
-winget install --id Gyan.FFmpeg -e
-winget install --id eSpeak-NG.eSpeak-NG -e
-winget install --id Python.Python.3.12 -e
-```
+After that, the daily steps are: turn on the laptop, sign in, open the dashboard, and click Start Daily AI Run. The browser can be closed. Later worker updates do not need `git pull` or PowerShell. A second worker is not started. Uploads stay off until the channel is connected and you type `ARM UPLOADS` on Monitor. The website updates itself when `main` passes the GitHub check. No approval click is required for a normal update.
 
-If winget cannot find eSpeak NG, use the Windows installer from https://github.com/espeak-ng/espeak-ng/releases
-
-After the https check succeeds, register the worker once. This is the last manual update step. It creates a Windows sign-in task named `ShortsDeskWorker`, starts one hidden worker, and teaches that worker to download later approved updates from this Shorts Desk repository.
-
-```powershell
-git pull
-powershell -ExecutionPolicy Bypass -File .\scripts\install-worker-startup.ps1
-```
-
-If GitHub asks you to sign in, that prompt is once. Do not paste a token into chat. After the installer finishes, do not run `git pull` for later code updates. The worker fast-forwards `main` only after the GitHub check passes, restarts itself, and restores the previous version if the new one stops immediately. It does not change `.env`, the worker token, YouTube credentials, or files under `data/`. It does not update any other repository.
-
-The installer starts the worker for the current session. Restart Windows once after that and confirm the dashboard shows the laptop worker as running. The checks in this repository do not restart a Windows computer, so that restart is still the confirmation step.
-
-After that, the daily steps are: turn on the laptop, sign in, open the dashboard, and click Start Daily AI Run. The browser can be closed. A second worker is not started. Uploads stay off until the channel is connected and you type `ARM UPLOADS` on Monitor. The website updates itself when `main` passes the GitHub check. No approval click is required for a normal update.
-
-`WORKER_TOKEN` stays in the gitignored `.env`. The worker sends it to the hosted desk. `DASHBOARD_TOKEN` only signs you into the browser, and `TOKEN_SECRET` only signs the session. The startup scripts do not print the token.
-
-To replace the saved worker token without printing it, run this in the project folder:
-
-```powershell
-powershell -ExecutionPolicy Bypass -File .\scripts\update-worker-token.ps1
-```
-
-Asterisks hide the value. The command changes only the `WORKER_TOKEN` line in `.env`, checks `https://<service>/api/worker/heartbeat`, and leaves the Render value as it is. When the check succeeds, restart the background worker once:
-
-```powershell
-powershell -ExecutionPolicy Bypass -File .\scripts\install-worker-startup.ps1 -Restart
-```
+`WORKER_TOKEN` stays in the gitignored `.env`. The worker sends it to the hosted desk. `DASHBOARD_TOKEN` only signs you into the browser, and `TOKEN_SECRET` only signs the session.
 
 ## Render
 

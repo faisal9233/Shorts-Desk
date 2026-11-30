@@ -1,0 +1,24 @@
+import { readFileSync } from "fs";
+import { describe, expect, it } from "vitest";
+import { buildInstallerCmd, newestApprovedCommit } from "../src/lib/shorts/installer";
+
+const script = readFileSync("scripts/install-laptop.ps1", "utf8");
+
+describe("one-click laptop installer", () => {
+  it("downloads only an approved Shorts Desk commit and keeps local files", () => {
+    const cmd = buildInstallerCmd("https://shorts-desk.onrender.com", script);
+    expect(cmd).toContain('set "DASHBOARD=https://shorts-desk.onrender.com"');
+    expect(cmd).toContain("### SHORTS-DESK-INSTALL");
+    expect(cmd).toContain("https://github.com/faisal9233/Shorts-Desk.git");
+    expect(cmd).toContain("The existing .env file was left unchanged.");
+    expect(cmd).toContain("NexaPilot");
+    expect(cmd).not.toContain("git clean");
+    expect(cmd).not.toContain("Write-Host $token");
+    expect(cmd).not.toContain("Write-Host $secret");
+    expect(buildInstallerCmd("http://evil.example", script)).toBeNull();
+    expect(buildInstallerCmd("https://user:token@shorts-desk.onrender.com", script)).toBeNull();
+    expect(buildInstallerCmd("http://127.0.0.1:4721", script)).toContain("http://127.0.0.1:4721");
+    expect(newestApprovedCommit(["failure", "pending", "success", "success"])).toBe(2);
+    expect(newestApprovedCommit(["failure", "pending"])).toBeNull();
+  });
+});

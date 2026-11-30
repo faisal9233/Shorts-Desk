@@ -78,6 +78,12 @@ export function DailyRun({ initial }: { initial: DailyRunView }) {
         <Status label="Auto-publishing" value={run.autoPublish ? "On" : "Off"} href="/monitor" />
         <Status label="Laptop worker" value={run.workerOnline ? "Running" : "Waiting"} href="/monitor" />
       </div>
+      <div className="rounded-2xl border border-line bg-white px-4 py-4 text-sm leading-6">
+        <a className="font-medium underline" href="/api/worker/installer">
+          Download the laptop installer
+        </a>
+        <p className="mt-1 text-muted">Open that file once. If Windows asks, choose Keep. After it finishes, later worker updates do not need a command.</p>
+      </div>
       {run.total > 0 ? (
         <section className="space-y-3">
           <div className="flex items-center justify-between text-sm">
