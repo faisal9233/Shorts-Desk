@@ -15,6 +15,7 @@ export async function runDeskLoop(input: {
   sleep?: (ms: number) => Promise<void>;
   continueLoop?: () => boolean;
   onMessage?: (message: string) => void;
+  onActivity?: (state: "idle" | "busy") => void;
   maxCycles?: number;
 }) {
   const poll = input.poll || pollDesk;
@@ -24,6 +25,7 @@ export async function runDeskLoop(input: {
   let wait = FIRST_WAIT_MS;
   let cycles = 0;
   do {
+    input.onActivity?.("busy");
     try {
       const result = await poll({
         deskUrl: input.deskUrl,
@@ -33,9 +35,11 @@ export async function runDeskLoop(input: {
         label: input.label,
       });
       wait = FIRST_WAIT_MS;
+      input.onActivity?.("idle");
       say(redactSecret(result.message, input.token));
     } catch (error) {
       const reason = error instanceof Error ? error.message : "network error";
+      input.onActivity?.("idle");
       say(redactSecret(`The hosted desk could not be reached. The worker will try again. ${reason}`, input.token));
       wait = Math.min(wait * 2, MAX_WAIT_MS);
     }

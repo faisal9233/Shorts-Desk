@@ -50,15 +50,18 @@ winget install --id Python.Python.3.12 -e
 
 If winget cannot find eSpeak NG, use the Windows installer from https://github.com/espeak-ng/espeak-ng/releases
 
-After the https check succeeds, register the worker once. This creates a Windows sign-in task named `ShortsDeskWorker`. The task starts one hidden worker, waits through network loss, and does not upload.
+After the https check succeeds, register the worker once. This is the last manual update step. It creates a Windows sign-in task named `ShortsDeskWorker`, starts one hidden worker, and teaches that worker to download later approved updates from this Shorts Desk repository.
 
 ```powershell
+git pull
 powershell -ExecutionPolicy Bypass -File .\scripts\install-worker-startup.ps1
 ```
 
+If GitHub asks you to sign in, that prompt is once. Do not paste a token into chat. After the installer finishes, do not run `git pull` for later code updates. The worker fast-forwards `main` only after the GitHub check passes, restarts itself, and restores the previous version if the new one stops immediately. It does not change `.env`, the worker token, YouTube credentials, or files under `data/`. It does not update any other repository.
+
 The installer starts the worker for the current session. Restart Windows once after that and confirm the dashboard shows the laptop worker as running. The checks in this repository do not restart a Windows computer, so that restart is still the confirmation step.
 
-After that, the daily steps are: turn on the laptop, sign in, open the dashboard, and click Start Daily AI Run. The browser can be closed. A second worker is not started. Uploads stay off until the channel is connected and you type `ARM UPLOADS` on Monitor.
+After that, the daily steps are: turn on the laptop, sign in, open the dashboard, and click Start Daily AI Run. The browser can be closed. A second worker is not started. Uploads stay off until the channel is connected and you type `ARM UPLOADS` on Monitor. The website updates itself when `main` passes the GitHub check. No approval click is required for a normal update.
 
 `WORKER_TOKEN` stays in the gitignored `.env`. The worker sends it to the hosted desk. `DASHBOARD_TOKEN` only signs you into the browser, and `TOKEN_SECRET` only signs the session. The startup scripts do not print the token.
 
@@ -76,7 +79,7 @@ powershell -ExecutionPolicy Bypass -File .\scripts\install-worker-startup.ps1 -R
 
 ## Render
 
-`render.yaml` describes one free web service in Singapore. It deploys `main` only after the GitHub Actions check passes. The check runs typecheck, lint, tests, and the production build. A failed check does not deploy.
+`render.yaml` describes one free web service in Singapore. It deploys `main` only after the GitHub Actions check passes. The check runs typecheck, lint, tests, and the production build. A failed check does not deploy. A normal update does not ask for approval.
 
 The service does not encode video. Start Daily AI Run queues three Shorts. The laptop worker renders them after the browser is closed, and uploads only when the channel is connected and auto-publishing is on.
 

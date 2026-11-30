@@ -114,5 +114,7 @@ describe("worker startup", () => {
     expect(install).not.toContain("upload_armed");
     expect(service).not.toContain("WORKER_TOKEN");
     expect(service).toContain("worker.log");
+    expect(service).toContain("worker-supervisor.ts");
+    expect(install).toContain("confirm-update-source.ts");
   });
 });

@@ -31,8 +31,8 @@ if (-not (Test-Path -LiteralPath $tsx)) {
   exit 1
 }
 
-Write-WorkerLog "Worker process starting."
-& $node $tsx (Join-Path $root "src\worker.ts") *>> $log
+Write-WorkerLog "Worker supervisor starting."
+& $node $tsx (Join-Path $root "src\worker-supervisor.ts") *>> $log
 $code = $LASTEXITCODE
 if ($null -eq $code) { $code = 0 }
 Write-WorkerLog "Worker process stopped with code $code."

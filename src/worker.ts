@@ -5,6 +5,7 @@ import { pythonEngine } from "./lib/shorts/engine";
 import { produceShort } from "./lib/shorts/pipeline";
 import { getStore, mediaDir } from "./lib/shorts/runtime";
 import { validateDeskUrl } from "./lib/shorts/worker-setup";
+import { writeWorkerActivity, workerActivityPath } from "./lib/shorts/worker-activity";
 import { acquireWorkerLock } from "./lib/shorts/worker-lock";
 import { runDeskLoop } from "./lib/shorts/worker-loop";
 import { runDueJobs } from "./lib/shorts/scheduler";
@@ -65,20 +66,23 @@ async function readMaybe(path: string | null, maxBytes: number) {
 
 async function main() {
   loadEnvFile();
-  const lock = acquireWorkerLock(process.env.SHORTS_WORKER_LOCK || join(process.cwd(), "data", "worker.lock"));
-  if ("busy" in lock) {
+  const supervised = process.env.SHORTS_WORKER_SUPERVISED === "1";
+  const lock = supervised ? null : acquireWorkerLock(process.env.SHORTS_WORKER_LOCK || join(process.cwd(), "data", "worker.lock"));
+  if (lock && "busy" in lock) {
     console.log("The Shorts Desk worker is already running. A second copy was not started.");
     return;
   }
-  process.on("exit", () => lock.release());
-  process.on("SIGINT", () => {
-    lock.release();
-    process.exit(0);
-  });
-  process.on("SIGTERM", () => {
-    lock.release();
-    process.exit(0);
-  });
+  if (lock) {
+    process.on("exit", () => lock.release());
+    process.on("SIGINT", () => {
+      lock.release();
+      process.exit(0);
+    });
+    process.on("SIGTERM", () => {
+      lock.release();
+      process.exit(0);
+    });
+  }
   const desk = process.env.DESK_URL;
   const token = normalizeWorkerToken(process.env.WORKER_TOKEN || "", { allowAssignment: true });
   if (desk) {
@@ -99,6 +103,7 @@ async function main() {
       renderJob: renderRemote,
       uploadLocal,
       label: process.env.WORKER_LABEL || "windows-laptop",
+      onActivity: (state) => writeWorkerActivity(workerActivityPath(), state),
     });
     return;
   }
