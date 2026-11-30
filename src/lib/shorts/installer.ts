@@ -5,6 +5,12 @@ export function newestApprovedCommit(states: Array<"success" | "pending" | "fail
   return index === -1 ? null : index;
 }
 
+export function buildInstallerScript(install: string, library: string) {
+  const marker = "# task-library";
+  if (!install.includes(marker)) return `${library.trim()}\n${install}`;
+  return install.replace(marker, library.trim());
+}
+
 export function buildInstallerCmd(origin: string, script: string) {
   if (script.includes(MARKER)) return null;
   let url: URL;

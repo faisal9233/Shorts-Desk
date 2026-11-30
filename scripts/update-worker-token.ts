@@ -15,7 +15,7 @@ async function main() {
   try {
     existing = readFileSync(".env", "utf8");
   } catch {
-    console.log("No .env file was found in this folder. Run .\\scripts\\connect-worker.ps1 once so the service address can be saved.");
+    console.log("No .env file was found in this folder. WORKER_TOKEN was not changed.");
     process.exitCode = 1;
     return;
   }
@@ -40,10 +40,7 @@ async function main() {
   console.log(check.message);
   if (!check.ok) {
     process.exitCode = 1;
-    return;
   }
-  console.log("Restart the background worker once so it reads the new value:");
-  console.log("  powershell -ExecutionPolicy Bypass -File .\\scripts\\install-worker-startup.ps1 -Restart");
 }
 
 main().catch(() => {

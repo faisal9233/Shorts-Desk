@@ -1,8 +1,8 @@
 import { readFileSync } from "fs";
 import { describe, expect, it } from "vitest";
-import { buildInstallerCmd, newestApprovedCommit } from "../src/lib/shorts/installer";
+import { buildInstallerCmd, buildInstallerScript, newestApprovedCommit } from "../src/lib/shorts/installer";
 
-const script = readFileSync("scripts/install-laptop.ps1", "utf8");
+const script = buildInstallerScript(readFileSync("scripts/install-laptop.ps1", "utf8"), readFileSync("scripts/register-worker-task.ps1", "utf8"));
 
 describe("one-click laptop installer", () => {
   it("downloads only an approved Shorts Desk commit and keeps local files", () => {
@@ -18,7 +18,10 @@ describe("one-click laptop installer", () => {
     expect(cmd).toContain("Tls12");
     expect(cmd).toContain("credential.helper");
     expect(cmd).toContain("if (-not $?) { exit 1 }");
-    expect(cmd).toContain("The installer did not finish because the startup task or the worker did not start.");
+    expect(script.startsWith("param(")).toBe(true);
+    expect(cmd).toContain("Register-DeskTask");
+    expect(cmd).not.toContain("install-worker-startup.ps1");
+    expect(cmd).toContain("The startup task ShortsDeskWorker was not registered");
     expect(cmd).not.toContain("Write-Host $token");
     expect(cmd).not.toContain("Write-Host $secret");
     expect(buildInstallerCmd("http://evil.example", script)).toBeNull();

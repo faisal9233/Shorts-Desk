@@ -100,7 +100,8 @@ describe("worker startup", () => {
   });
 
   it("registers one hidden logon task and does not print the token", () => {
-    const install = readFileSync("scripts/install-worker-startup.ps1", "utf8");
+    const install = readFileSync("scripts/register-worker-task.ps1", "utf8");
+    const startup = readFileSync("scripts/install-worker-startup.ps1", "utf8");
     const service = readFileSync("scripts/worker-service.ps1", "utf8");
     expect(install).toContain("LogonTrigger");
     expect(install).toContain("-AtLogOn");
@@ -109,16 +110,17 @@ describe("worker startup", () => {
     expect(install).toContain("DontStopIfGoingOnBatteries");
     expect(install).toContain("ExecutionTimeLimit");
     expect(install).toContain("WindowStyle Hidden");
-    expect(install).toContain("schtasks.exe /Query");
-    expect(install).toContain("The startup task ShortsDeskWorker was not registered");
-    expect(install.indexOf("The startup task ShortsDeskWorker is registered.")).toBeGreaterThan(install.indexOf("schtasks.exe /Query"));
-    expect(install).toContain("^https://[^/\\s@?#]+/?$");
+    expect(install).toContain('"/Query"');
+    expect(startup).toContain("The startup task ShortsDeskWorker was not registered");
+    expect(startup).toContain("confirm-update-source.ts");
+    expect(startup).not.toContain("& npx");
+    expect(readFileSync("scripts/install-laptop.ps1", "utf8")).not.toContain("install-worker-startup.ps1");
+    expect(startup).toContain("^https://[^/\\s@?#]+/?$");
     expect(install).not.toContain("Write-Host $token");
     expect(install).not.toContain("Write-Host $desk");
     expect(install).not.toContain("upload_armed");
     expect(service).not.toContain("WORKER_TOKEN");
     expect(service).toContain("worker.log");
     expect(service).toContain("worker-supervisor.ts");
-    expect(install).toContain("confirm-update-source.ts");
   });
 });

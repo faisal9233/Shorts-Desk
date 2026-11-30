@@ -15,5 +15,3 @@ npx tsx scripts/connect-worker.ts
 if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
 Write-Host "The connection check finished. The token was not printed."
-Write-Host "Register the worker so it starts when you sign in:"
-Write-Host "  powershell -ExecutionPolicy Bypass -File .\scripts\install-worker-startup.ps1"

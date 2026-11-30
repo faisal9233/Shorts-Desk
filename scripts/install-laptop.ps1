@@ -2,6 +2,8 @@ param(
   [Parameter(Mandatory = $true)][string]$Dashboard
 )
 
+# task-library
+
 $ErrorActionPreference = "Stop"
 $PSNativeCommandUseErrorActionPreference = $false
 try { [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12 } catch {}
@@ -26,7 +28,9 @@ if ($dashboardUrl.UserInfo -or $dashboardUrl.Query -or ($dashboardUrl.Scheme -ne
 function Refresh-Path {
   $machine = [Environment]::GetEnvironmentVariable("Path", "Machine")
   $user = [Environment]::GetEnvironmentVariable("Path", "User")
-  $env:Path = "$machine;$user"
+  $system = ""
+  if ($env:SystemRoot) { $system = Join-Path $env:SystemRoot "System32" }
+  $env:Path = (@($system, $machine, $user, $env:Path) | Where-Object { $_ }) -join ";"
 }
 
 function Ensure-Command([string]$Name, [string]$WingetId, [switch]$Required) {
@@ -172,12 +176,16 @@ function Save-EnvIfMissing([string]$Root, [string]$Desk) {
 }
 
 function Stop-DeskWorker([string]$Root) {
-  Stop-ScheduledTask -TaskName "ShortsDeskWorker" -ErrorAction SilentlyContinue
+  if (Get-Command Invoke-Schtasks -ErrorAction SilentlyContinue) {
+    Invoke-Schtasks @("/End", "/TN", "\ShortsDeskWorker") | Out-Null
+  }
   $lockPath = Join-Path $Root "data\worker.lock"
   if (-not (Test-Path -LiteralPath $lockPath)) { return }
   $ownerId = (Get-Content -LiteralPath $lockPath -ErrorAction SilentlyContinue | Select-Object -First 1)
   if (-not $ownerId) { return }
-  $proc = Get-CimInstance Win32_Process -Filter "ProcessId=$ownerId" -ErrorAction SilentlyContinue
+  if (-not (Get-Command Get-CimInstance -ErrorAction SilentlyContinue)) { return }
+  $proc = $null
+  try { $proc = Get-CimInstance Win32_Process -Filter "ProcessId=$ownerId" -ErrorAction SilentlyContinue } catch { return }
   if (-not $proc) { return }
   $line = [string]$proc.CommandLine
   if ($line -match "worker-supervisor|\\src\\worker\.ts") {
@@ -295,9 +303,27 @@ if (Test-Path -LiteralPath (Join-Path $root "package-lock.json")) {
 $npmExit = $LASTEXITCODE
 $ErrorActionPreference = $previous
 if ($npmExit -ne 0) { exit $npmExit }
-& (Join-Path $root "scripts\install-worker-startup.ps1")
-if (-not $?) {
-  Write-Host "The installer did not finish because the startup task or the worker did not start."
+if (-not (Get-Command Register-DeskTask -ErrorAction SilentlyContinue)) {
+  $taskLib = Join-Path $root "scripts\register-worker-task.ps1"
+  if (Test-Path -LiteralPath $taskLib) { . $taskLib }
+}
+if (-not (Get-Command Register-DeskTask -ErrorAction SilentlyContinue)) {
+  Write-Host "The startup task could not be prepared. Settings and videos were left unchanged."
+  exit 1
+}
+$node = (Get-Command node -ErrorAction SilentlyContinue).Source
+$since = Get-Date
+if (-not $node -or -not (Register-DeskTask $root $node)) {
+  Write-Host "The startup task ShortsDeskWorker was not registered. Settings and videos were left unchanged."
+  exit 1
+}
+if (-not (Test-DeskTaskRegistered "ShortsDeskWorker")) {
+  Write-Host "The startup task ShortsDeskWorker was not found after registration. Settings and videos were left unchanged."
+  exit 1
+}
+Start-DeskTask "ShortsDeskWorker"
+if (-not (Wait-DeskWorker $root $since)) {
+  Write-Host "The startup task is registered, but the worker did not stay running."
   exit 1
 }
 Write-Host "The startup task is registered and the worker is running."
