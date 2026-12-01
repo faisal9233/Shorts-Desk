@@ -1,5 +1,6 @@
-import { spawn } from "child_process";
-import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "fs";
+import { spawn, spawnSync } from "child_process";
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from "fs";
+import { createServer } from "https";
 import { tmpdir } from "os";
 import { join } from "path";
 import { afterEach, describe, expect, it } from "vitest";
@@ -96,6 +97,83 @@ describe("worker startup", () => {
     holder.kill();
     expect(code).toBe(0);
     expect(output).toContain("A second copy was not started.");
+    expect(output).not.toContain(token);
+  });
+
+  it("names a missing entry file instead of reporting a generic module error", async () => {
+    const dir = tempDir();
+    const child = spawn(process.execPath, [join("scripts", "run-worker.mjs")], {
+      env: { ...process.env, SHORTS_DESK_ROOT: dir },
+      stdio: ["ignore", "pipe", "pipe"],
+    });
+    let output = "";
+    child.stdout?.on("data", (chunk) => {
+      output += String(chunk);
+    });
+    child.stderr?.on("data", (chunk) => {
+      output += String(chunk);
+    });
+    const code = await new Promise<number | null>((resolve) => child.once("exit", resolve));
+    expect(code).toBe(2);
+    expect(output).toContain("ERR_MODULE_NOT_FOUND src/worker-supervisor.ts");
+    expect(output).toContain(join(dir, "src", "worker-supervisor.ts"));
+  });
+
+  it("starts from a folder path with spaces and checks in", async () => {
+    const parent = tempDir();
+    const root = join(parent, "Shorts Desk");
+    mkdirSync(root);
+    for (const name of ["src", "scripts", "node_modules", "package.json", "tsconfig.json"]) {
+      symlinkSync(join(process.cwd(), name), join(root, name));
+    }
+    const certDir = join(parent, "cert");
+    mkdirSync(certDir);
+    const key = join(certDir, "key.pem");
+    const cert = join(certDir, "cert.pem");
+    const issued = spawnSync("openssl", ["req", "-x509", "-newkey", "rsa:2048", "-keyout", key, "-out", cert, "-days", "1", "-nodes", "-subj", "/CN=127.0.0.1"], { encoding: "utf8" });
+    expect(issued.status).toBe(0);
+    const requests: string[] = [];
+    const server = createServer({ key: readFileSync(key), cert: readFileSync(cert) }, (request, response) => {
+      requests.push(request.url || "");
+      response.writeHead(200, { "content-type": "application/json" });
+      response.end(JSON.stringify({ ok: true, jobs: [] }));
+    });
+    await new Promise<void>((resolve) => server.listen(0, "127.0.0.1", () => resolve()));
+    const address = server.address();
+    if (!address || typeof address === "string") throw new Error("The check-in server did not bind.");
+    const token = "desk-worker-token-ok";
+    const child = spawn(process.execPath, [join(root, "scripts", "run-worker.mjs")], {
+      cwd: root,
+      env: {
+        ...process.env,
+        SHORTS_DESK_ROOT: root,
+        DESK_URL: `https://127.0.0.1:${address.port}`,
+        WORKER_TOKEN: token,
+        WORKER_LOOP: "1",
+        NODE_TLS_REJECT_UNAUTHORIZED: "0",
+      },
+      stdio: ["ignore", "pipe", "pipe"],
+    });
+    let output = "";
+    const exited = new Promise<number | null>((resolve) => child.once("exit", resolve));
+    child.stdout?.on("data", (chunk) => {
+      output += String(chunk);
+    });
+    child.stderr?.on("data", (chunk) => {
+      output += String(chunk);
+    });
+    const deadline = Date.now() + 20_000;
+    while (Date.now() < deadline && !requests.includes("/api/worker/heartbeat") && child.exitCode === null) {
+      await new Promise((resolve) => setTimeout(resolve, 200));
+    }
+    const running = child.exitCode === null;
+    if (running) child.kill("SIGTERM");
+    await Promise.race([exited, new Promise((resolve) => setTimeout(resolve, 5_000))]);
+    await new Promise<void>((resolve) => server.close(() => resolve()));
+    expect(running).toBe(true);
+    expect(requests).toContain("/api/worker/heartbeat");
+    expect(requests).toContain("/api/worker/jobs");
+    expect(output).not.toContain("ERR_MODULE_NOT_FOUND");
     expect(output).not.toContain(token);
   });
 

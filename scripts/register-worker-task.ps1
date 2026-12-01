@@ -127,8 +127,8 @@ function New-WorkerLaunchScript([string]$Root, [string]$NodePath) {
   $quote = { param([string]$Value) $Value -replace "'", "''" }
   $rootQ = & $quote $Root
   $nodeQ = & $quote $NodePath
-  $tsxQ = & $quote (Join-Path $Root "node_modules\tsx\dist\cli.mjs")
-  $supervisorQ = & $quote (Join-Path $Root "src\worker-supervisor.ts")
+  $runnerQ = & $quote (Join-Path $Root "scripts\run-worker.mjs")
+  $entryQ = & $quote (Join-Path $Root "src\worker-supervisor.ts")
   $logQ = & $quote (Join-Path $Root "data\worker.log")
   $dirQ = & $quote (Join-Path $Root "data")
   return @"
@@ -139,9 +139,10 @@ function Write-WorkerLog([string]`$Line) { Add-Content -LiteralPath '$logQ' -Val
 Set-Location -LiteralPath '$rootQ'
 `$env:SHORTS_DESK_ROOT = '$rootQ'
 if (-not (Test-Path -LiteralPath '$nodeQ')) { Write-WorkerLog 'Node.js was not found at the installed path.'; exit 2 }
-if (-not (Test-Path -LiteralPath '$tsxQ')) { Write-WorkerLog 'The worker program is not installed.'; exit 2 }
+if (-not (Test-Path -LiteralPath '$entryQ')) { Write-WorkerLog 'Missing source file src/worker-supervisor.ts'; exit 2 }
+if (-not (Test-Path -LiteralPath '$runnerQ')) { Write-WorkerLog 'Missing source file scripts/run-worker.mjs'; exit 2 }
 Write-WorkerLog 'Worker supervisor starting.'
-& '$nodeQ' '$tsxQ' '$supervisorQ' *>> '$logQ'
+& '$nodeQ' '$runnerQ' *>> '$logQ'
 `$code = `$LASTEXITCODE
 if (`$null -eq `$code) { `$code = 1 }
 Write-WorkerLog ('Worker process stopped with code ' + `$code + '.')
@@ -229,10 +230,12 @@ function Register-DeskTask([string]$Root, [string]$NodePath) {
     Write-TaskFailure @{ Command = $(if ($NodePath) { $NodePath } else { "node.exe" }); Code = 2; Text = "ERROR: The system cannot find the file specified." }
     return $false
   }
-  $tsx = Join-Path $Root "node_modules\tsx\dist\cli.mjs"
-  if (-not (Test-Path -LiteralPath $tsx)) {
-    Write-TaskFailure @{ Command = $tsx; Code = 2; Text = "ERROR: The system cannot find the file specified." }
-    return $false
+  foreach ($relative in @("src\worker-supervisor.ts", "src\worker.ts", "src\lib\shorts\worker-supervisor.ts", "scripts\run-worker.mjs", "node_modules\tsx\dist\cli.mjs")) {
+    $required = Join-Path $Root $relative
+    if (-not (Test-Path -LiteralPath $required)) {
+      Write-TaskFailure @{ Command = $required; Code = 2; Text = "ERROR: The system cannot find the file specified." }
+      return $false
+    }
   }
   $arguments = New-WorkerTaskArguments $Root $node
   if ($arguments -notmatch " -EncodedCommand \S+$") {

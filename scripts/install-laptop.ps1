@@ -194,6 +194,46 @@ function Stop-DeskWorker([string]$Root) {
   }
 }
 
+function Restore-RequiredSource([string]$Root) {
+  $required = @(
+    "src/worker-supervisor.ts",
+    "src/worker.ts",
+    "src/lib/shorts/worker-supervisor.ts",
+    "src/lib/shorts/env-file.ts",
+    "scripts/run-worker.mjs",
+    "package.json",
+    "package-lock.json"
+  )
+  $missing = @()
+  foreach ($name in $required) {
+    $path = $Root
+    foreach ($part in ($name -split "/")) { $path = Join-Path $path $part }
+    if (-not (Test-Path -LiteralPath $path)) { $missing += $name }
+  }
+  if ($missing.Count -eq 0) { return }
+  $public = ""
+  try { $public = [string](Invoke-PublicGit -C $Root rev-parse --verify "shorts-desk-public/main") } catch { $public = "" }
+  $ref = ""
+  if ($script:GitExit -eq 0 -and $public.Trim()) { $ref = $public.Trim() }
+  if (-not $ref) {
+    try { $ref = [string](Invoke-PublicGit -C $Root rev-parse HEAD) } catch { $ref = "" }
+    $ref = $ref.Trim()
+  }
+  if (-not $ref) { $ref = "HEAD" }
+  foreach ($name in $missing) {
+    Invoke-PublicGit -C $Root checkout $ref -- $name | Out-Null
+  }
+  foreach ($name in $missing) {
+    $path = $Root
+    foreach ($part in ($name -split "/")) { $path = Join-Path $path $part }
+    if (-not (Test-Path -LiteralPath $path)) {
+      Write-Host "Missing source file $name. Settings and videos were left unchanged."
+      exit 1
+    }
+  }
+  Write-Host "Restored missing Shorts Desk source files. Settings and videos were left unchanged."
+}
+
 function Update-ApprovedRepo([string]$Root) {
   $env:GIT_TERMINAL_PROMPT = "0"
   $env:GCM_INTERACTIVE = "Never"
@@ -245,7 +285,7 @@ function Update-ApprovedRepo([string]$Root) {
 
 if ($MyInvocation.InvocationName -ne '.') {
 
-Write-Host "Shorts Desk installer 7"
+Write-Host "Shorts Desk installer 8"
 Ensure-Command "git" "Git.Git" -Required
 Ensure-Command "node" "OpenJS.NodeJS.22" -Required
 if (-not (Test-Node22)) {
@@ -293,6 +333,7 @@ Set-Location $root
 Stop-DeskWorker $root
 Save-EnvIfMissing $root $dashboardUrl.AbsoluteUri.TrimEnd("/")
 Update-ApprovedRepo $root
+Restore-RequiredSource $root
 $previous = $ErrorActionPreference
 $ErrorActionPreference = "Continue"
 $PSNativeCommandUseErrorActionPreference = $false
