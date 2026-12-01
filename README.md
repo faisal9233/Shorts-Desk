@@ -32,7 +32,7 @@ npm run build
 
 ## Laptop worker
 
-Open Shorts Desk and click **Download installer 8**. Open the downloaded `Install-Shorts-Desk-8.cmd` file. The window starts with `Shorts Desk installer 8`. If Windows asks, choose Keep. Installer 7 started Node before `src/worker-supervisor.ts` was in the folder, so that file should not be opened again. A website cannot install a program on Windows without that file being opened.
+Open Shorts Desk and click **Download installer 9**. Open the downloaded `Install-Shorts-Desk-9.cmd` file. The window starts with `Shorts Desk installer 9`. If Windows asks, choose Keep. Installer 8 left out `src/lib/shorts/self-update.ts`, so the worker still exited. Do not open that file again. A website cannot install a program on Windows without that file being opened.
 
 The file downloads Shorts Desk only from `faisal9233/Shorts-Desk`. It uses the newest `main` commit whose GitHub check passed. It leaves an existing `.env`, worker token, YouTube credentials, and `data` videos in place. It registers `ShortsDeskWorker`, checks that the task is present, starts one worker, and only then says setup finished. It does not change NexaPilot-AI.
 

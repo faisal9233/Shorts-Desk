@@ -194,23 +194,13 @@ function Stop-DeskWorker([string]$Root) {
   }
 }
 
+function Get-RepoPath([string]$Root, [string]$Name) {
+  $path = $Root
+  foreach ($part in ($Name -split "/")) { $path = Join-Path $path $part }
+  return $path
+}
+
 function Restore-RequiredSource([string]$Root) {
-  $required = @(
-    "src/worker-supervisor.ts",
-    "src/worker.ts",
-    "src/lib/shorts/worker-supervisor.ts",
-    "src/lib/shorts/env-file.ts",
-    "scripts/run-worker.mjs",
-    "package.json",
-    "package-lock.json"
-  )
-  $missing = @()
-  foreach ($name in $required) {
-    $path = $Root
-    foreach ($part in ($name -split "/")) { $path = Join-Path $path $part }
-    if (-not (Test-Path -LiteralPath $path)) { $missing += $name }
-  }
-  if ($missing.Count -eq 0) { return }
   $public = ""
   try { $public = [string](Invoke-PublicGit -C $Root rev-parse --verify "shorts-desk-public/main") } catch { $public = "" }
   $ref = ""
@@ -220,18 +210,43 @@ function Restore-RequiredSource([string]$Root) {
     $ref = $ref.Trim()
   }
   if (-not $ref) { $ref = "HEAD" }
-  foreach ($name in $missing) {
-    Invoke-PublicGit -C $Root checkout $ref -- $name | Out-Null
+  $names = @(Invoke-PublicGit -C $Root ls-tree -r --name-only $ref)
+  if ($script:GitExit -ne 0) {
+    Write-Host "The approved Shorts Desk source list could not be read. Settings and videos were left unchanged."
+    exit 1
   }
-  foreach ($name in $missing) {
-    $path = $Root
-    foreach ($part in ($name -split "/")) { $path = Join-Path $path $part }
-    if (-not (Test-Path -LiteralPath $path)) {
-      Write-Host "Missing source file $name. Settings and videos were left unchanged."
+  $missing = @()
+  foreach ($name in $names) {
+    $rel = ([string]$name).Trim()
+    if (-not $rel) { continue }
+    if ($rel -match '(^|/)\.env($|[.])' -or $rel -match '^data/' -or $rel -match '\.(mp4|wav)$') { continue }
+    if (Test-Path -LiteralPath (Get-RepoPath $Root $rel)) { continue }
+    $missing += $rel
+  }
+  for ($i = 0; $i -lt $missing.Count; $i += 40) {
+    $last = [Math]::Min($i + 39, $missing.Count - 1)
+    $batch = @($missing[$i..$last])
+    Invoke-PublicGit -C $Root checkout $ref -- @batch | Out-Null
+  }
+  foreach ($rel in @(
+    "src/worker-supervisor.ts",
+    "src/worker.ts",
+    "src/lib/shorts/worker-supervisor.ts",
+    "src/lib/shorts/self-update.ts",
+    "src/lib/shorts/worker-activity.ts",
+    "src/lib/shorts/worker-lock.ts",
+    "src/lib/shorts/env-file.ts",
+    "src/lib/shorts/worker-loop.ts",
+    "scripts/run-worker.mjs"
+  )) {
+    if (-not (Test-Path -LiteralPath (Get-RepoPath $Root $rel))) {
+      Write-Host "Missing source file $rel. Settings and videos were left unchanged."
       exit 1
     }
   }
-  Write-Host "Restored missing Shorts Desk source files. Settings and videos were left unchanged."
+  if ($missing.Count -gt 0) {
+    Write-Host "Restored missing Shorts Desk source files. Settings and videos were left unchanged."
+  }
 }
 
 function Update-ApprovedRepo([string]$Root) {
@@ -285,7 +300,7 @@ function Update-ApprovedRepo([string]$Root) {
 
 if ($MyInvocation.InvocationName -ne '.') {
 
-Write-Host "Shorts Desk installer 8"
+Write-Host "Shorts Desk installer 9"
 Ensure-Command "git" "Git.Git" -Required
 Ensure-Command "node" "OpenJS.NodeJS.22" -Required
 if (-not (Test-Node22)) {

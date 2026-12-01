@@ -230,7 +230,7 @@ function Register-DeskTask([string]$Root, [string]$NodePath) {
     Write-TaskFailure @{ Command = $(if ($NodePath) { $NodePath } else { "node.exe" }); Code = 2; Text = "ERROR: The system cannot find the file specified." }
     return $false
   }
-  foreach ($relative in @("src\worker-supervisor.ts", "src\worker.ts", "src\lib\shorts\worker-supervisor.ts", "scripts\run-worker.mjs", "node_modules\tsx\dist\cli.mjs")) {
+  foreach ($relative in @("src\worker-supervisor.ts", "src\worker.ts", "src\lib\shorts\worker-supervisor.ts", "src\lib\shorts\self-update.ts", "src\lib\shorts\worker-activity.ts", "src\lib\shorts\worker-lock.ts", "src\lib\shorts\worker-loop.ts", "scripts\run-worker.mjs", "node_modules\tsx\dist\cli.mjs")) {
     $required = Join-Path $Root $relative
     if (-not (Test-Path -LiteralPath $required)) {
       Write-TaskFailure @{ Command = $required; Code = 2; Text = "ERROR: The system cannot find the file specified." }

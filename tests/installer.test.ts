@@ -11,6 +11,8 @@ describe("one-click laptop installer", () => {
     expect(cmd).toContain("### SHORTS-DESK-INSTALL");
     expect(cmd).toContain("https://github.com/faisal9233/Shorts-Desk.git");
     expect(cmd).toContain("The existing .env file was left unchanged.");
+    expect(cmd).toContain("ls-tree -r --name-only");
+    expect(cmd).toContain("src/lib/shorts/self-update.ts");
     expect(cmd).toContain("NexaPilot");
     expect(cmd).not.toContain("git clean");
     expect(cmd).not.toContain("gh auth");

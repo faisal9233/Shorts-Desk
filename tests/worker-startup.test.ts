@@ -1,5 +1,5 @@
 import { spawn, spawnSync } from "child_process";
-import { mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from "fs";
+import { copyFileSync, mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from "fs";
 import { createServer } from "https";
 import { tmpdir } from "os";
 import { join } from "path";
@@ -98,6 +98,34 @@ describe("worker startup", () => {
     expect(code).toBe(0);
     expect(output).toContain("A second copy was not started.");
     expect(output).not.toContain(token);
+  });
+
+  it("names the missing self-update module imported by the supervisor", async () => {
+    const root = tempDir();
+    mkdirSync(join(root, "src", "lib", "shorts"), { recursive: true });
+    copyFileSync("src/worker-supervisor.ts", join(root, "src", "worker-supervisor.ts"));
+    copyFileSync("src/lib/shorts/worker-supervisor.ts", join(root, "src", "lib", "shorts", "worker-supervisor.ts"));
+    copyFileSync("src/lib/shorts/env-file.ts", join(root, "src", "lib", "shorts", "env-file.ts"));
+    symlinkSync(join(process.cwd(), "node_modules"), join(root, "node_modules"));
+    symlinkSync(join(process.cwd(), "package.json"), join(root, "package.json"));
+    const child = spawn(process.execPath, [join(root, "node_modules", "tsx", "dist", "cli.mjs"), join(root, "src", "worker-supervisor.ts")], {
+      cwd: root,
+      env: { ...process.env, SHORTS_DESK_ROOT: root },
+      stdio: ["ignore", "pipe", "pipe"],
+    });
+    let output = "";
+    child.stdout?.on("data", (chunk) => {
+      output += String(chunk);
+    });
+    child.stderr?.on("data", (chunk) => {
+      output += String(chunk);
+    });
+    const code = await new Promise<number | null>((resolve) => child.once("exit", resolve));
+    expect(code).toBe(1);
+    expect(output).toContain("Cannot find module './self-update'");
+    expect(output).toContain("MODULE_NOT_FOUND");
+    expect(output).toContain(join("src", "lib", "shorts", "worker-supervisor.ts"));
+    expect(output).toContain(join("src", "worker-supervisor.ts"));
   });
 
   it("names a missing entry file instead of reporting a generic module error", async () => {
