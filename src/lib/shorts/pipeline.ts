@@ -1,13 +1,14 @@
 import { mkdirSync, writeFileSync } from "fs";
 import { join } from "path";
 import { randomUUID } from "crypto";
+import { dailyLimitMessage } from "./channels";
 import type { ShortsStore } from "./db";
 import { publishingDecision, quotaFailure } from "./publish";
 import { runQualityChecks, type NarrationVoice } from "./quality";
 import { composeScript, isAutomaticNote, repetitiveAgainst } from "./script";
 import type { AgentName, Angle, MediaProbe, Scene, VideoRecord, VisualAsset } from "./types";
 import { AI_DISCLOSURE, DEFAULT_DAILY_QUOTA } from "./types";
-import { sgtDayKey } from "./time";
+import { sgtDayKey, startOfSgtDay } from "./time";
 
 export type RenderResult =
   | {
@@ -39,7 +40,7 @@ const ORIGINAL_ASSET: VisualAsset = {
 
 export async function produceShort(
   store: ShortsStore,
-  input: { channelId: string; topic: string; sourceNotes: string; angle?: Angle | null; outDir: string },
+  input: { channelId: string; topic: string; sourceNotes: string; angle?: Angle | null; outDir: string; deskQueued?: boolean },
   engine: MediaEngine,
   now = new Date(),
 ) {
@@ -48,10 +49,19 @@ export async function produceShort(
   if (channel.activation !== "pilot") {
     return { ok: false as const, message: "Only the pilot channel can produce Shorts. Standby channels stay off until you replace the pilot." };
   }
-  const used = store.slotsUsed(channel.id, now);
-  if (used >= channel.dailyTarget) {
-    return { ok: false as const, message: `The pilot channel already used ${used} of ${channel.dailyTarget} Shorts for this Singapore day.` };
+  const kept = store.slotsUsed(channel.id, now);
+  if (!input.deskQueued && kept >= channel.dailyTarget) {
+    return {
+      ok: false as const,
+      message: dailyLimitMessage({ name: channel.name, kept, published: store.publishedToday(channel.id, now), target: channel.dailyTarget }),
+    };
   }
+  const today = store.listVideos().filter((video) => video.channelId === channel.id && sameTopic(video.topic, input.topic) && new Date(video.createdAt).getTime() >= startOfSgtDay(now).getTime());
+  const existing = today.find((video) => video.status !== "failed" && video.status !== "draft");
+  if (existing) {
+    return { ok: true as const, videoId: existing.id, message: "This topic already has a Short for this Singapore day. A second copy was not created." };
+  }
+  const reuseId = today.find((video) => video.status === "failed")?.id;
 
   store.setAgentStatus(channel.id, "working");
   const started = now.toISOString();
@@ -72,6 +82,7 @@ export async function produceShort(
       script: "",
       description: "",
       now,
+      reuseId,
     });
     store.transition(video.id, "failed", { error: composed.reason });
     task(store, "research", "Prepare topic brief", channel.id, video.id, started, false, composed.reason, "Rewrite the topic and note.");
@@ -84,7 +95,7 @@ export async function produceShort(
 
   const library = store.listVideos().filter((video) => video.status !== "failed");
   if (library.some((video) => video.contentIdentity === composed.contentIdentity)) {
-    return failEarly(store, channel.id, input, composed, now, "This exact script already exists. Change the topic or the angle.");
+    return failEarly(store, channel.id, input, composed, now, "This exact script already exists. Change the topic or the angle.", reuseId);
   }
   const automatic = isAutomaticNote(input.topic, input.sourceNotes);
   const similar = repetitiveAgainst(
@@ -99,6 +110,7 @@ export async function produceShort(
       composed,
       now,
       `The wording is too close to an existing Short (overlap ${similar.score.toFixed(2)}).`,
+      reuseId,
     );
   }
 
@@ -114,6 +126,7 @@ export async function produceShort(
     brief: composed.brief,
     scenes: composed.scenes,
     identity: composed.contentIdentity,
+    reuseId,
   });
   task(store, "manager", "Assign production", channel.id, video.id, started, true, null, "Research, script, picture, voice, edit, then check.");
   task(store, "research", "Prepare topic brief", channel.id, video.id, started, true, null, "Write the script from the brief.", ["local-brief"]);
@@ -247,8 +260,7 @@ export function gateFor(store: ShortsStore, videoId: string, now = new Date()) {
     channelActive: false,
     fileReady: false,
   });
-  const day = startMs(now);
-  const publishedToday = store.listVideos().filter((item) => item.channelId === channel.id && item.status === "published" && item.uploadedAt && new Date(item.uploadedAt).getTime() >= day).length;
+  const publishedToday = store.publishedToday(channel.id, now);
   return publishingDecision({
     qualityPassed: Boolean(video.quality?.passed),
     oauthConnected: store.hasToken(channel.id),
@@ -261,12 +273,6 @@ export function gateFor(store: ShortsStore, videoId: string, now = new Date()) {
   });
 }
 
-function startMs(now: Date) {
-  const key = sgtDayKey(now);
-  const [year, month, day] = key.split("-").map(Number);
-  return Date.UTC(year, (month || 1) - 1, day || 1, -8, 0, 0);
-}
-
 function failEarly(
   store: ShortsStore,
   channelId: string,
@@ -274,6 +280,7 @@ function failEarly(
   composed: { title: string; angle: Angle; narration: string; description: string; tags: string[]; brief: VideoRecord["brief"]; scenes: Scene[]; contentIdentity: string },
   now: Date,
   reason: string,
+  reuseId?: string,
 ) {
   const video = blankVideo(store, {
     channelId,
@@ -287,6 +294,7 @@ function failEarly(
     brief: composed.brief,
     scenes: composed.scenes,
     identity: composed.contentIdentity,
+    reuseId,
   });
   store.transition(video.id, "failed", { error: reason });
   task(store, "script", "Reject repetitive script", channelId, video.id, now.toISOString(), false, reason, "Use a different note or angle.");
@@ -310,10 +318,11 @@ function blankVideo(
     brief?: VideoRecord["brief"];
     scenes?: Scene[];
     identity?: string;
+    reuseId?: string;
   },
 ) {
   const video: VideoRecord = {
-    id: randomUUID(),
+    id: input.reuseId || randomUUID(),
     channelId: input.channelId,
     title: input.title,
     topic: input.topic,
@@ -339,8 +348,17 @@ function blankVideo(
     createdAt: input.now.toISOString(),
     uploadedAt: null,
   };
+  if (input.reuseId) {
+    const reused = store.rewriteFailedVideo(input.reuseId, video, "draft");
+    if (reused) return reused;
+    video.id = randomUUID();
+  }
   store.insertVideo(video);
   return video;
+}
+
+function sameTopic(left: string, right: string) {
+  return left.trim().toLowerCase() === right.trim().toLowerCase();
 }
 
 function task(

@@ -11,6 +11,7 @@ export async function runDeskLoop(input: {
   renderJob: (job: TopicJob) => Promise<PollResult>;
   uploadLocal?: (upload: { videoId: string; accessToken: string }) => Promise<{ ok: boolean; youtubeVideoId?: string; url?: string; error?: string; quota?: boolean }>;
   label?: string;
+  onHeartbeat?: (body: { dailyTarget?: number }) => void;
   poll?: typeof pollDesk;
   sleep?: (ms: number) => Promise<void>;
   continueLoop?: () => boolean;
@@ -33,6 +34,7 @@ export async function runDeskLoop(input: {
         renderJob: input.renderJob,
         uploadLocal: input.uploadLocal,
         label: input.label,
+        onHeartbeat: input.onHeartbeat,
       });
       wait = FIRST_WAIT_MS;
       input.onActivity?.("idle");

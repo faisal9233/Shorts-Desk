@@ -48,7 +48,7 @@ After that, the daily steps are: turn on the laptop, sign in, open the dashboard
 
 `render.yaml` describes one free web service in Singapore. It deploys `main` only after the GitHub Actions check passes. The check runs typecheck, lint, tests, and the production build. A failed check does not deploy. A normal update does not ask for approval.
 
-The service does not encode video. Start Daily AI Run queues three Shorts. The laptop worker renders them after the browser is closed, and uploads only when the channel is connected and auto-publishing is on.
+The service does not encode video. Start Daily AI Run queues the channel's daily target, which defaults to 3 Shorts and can be changed on the Channels page. The laptop worker renders them after the browser is closed, and uploads only when the channel is connected and auto-publishing is on. The encrypted YouTube refresh token is copied to the laptop's `data/oauth-backup.json` so a Render restart can restore it. That file is not committed.
 
 Environment values generated on Render, and never committed:
 

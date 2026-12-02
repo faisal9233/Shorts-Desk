@@ -20,7 +20,9 @@ export function publishingDecision(input: PublishGateInput) {
   if (!input.qualityPassed) return block("Quality checks have not passed. Publishing stays blocked.");
   if (!input.oauthConnected) return block("YouTube OAuth is not complete. No upload was attempted and no password is stored.");
   if (!input.uploadArmed) return block("Uploads are locked. Arm publishing only after you have reviewed a passed Short.");
-  if (input.publishedToday >= input.dailyTarget) return block("Today's publishing target is already met.");
+  if (input.publishedToday >= input.dailyTarget) {
+    return block(`Daily target reached. ${input.publishedToday} of ${input.dailyTarget} Shorts were published for this Singapore day. The count resets at midnight Singapore time.`);
+  }
   if (remaining < UPLOAD_QUOTA_COST) {
     return block(`YouTube quota has ${remaining} units left. An upload costs ${UPLOAD_QUOTA_COST}. Publishing is paused.`);
   }

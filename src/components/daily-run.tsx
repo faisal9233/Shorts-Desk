@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
+import { DailyTargetForm } from "@/components/channel-form";
 import { Button } from "@/components/ui/button";
 import { deskFetch } from "@/lib/desk-fetch";
 import { INSTALLER_VERSION } from "@/lib/shorts/installer";
@@ -10,7 +11,13 @@ import { INSTALLER_VERSION } from "@/lib/shorts/installer";
 export type DailyRunView = {
   dayKey: string;
   batchId: string | null;
+  channelId: string | null;
   channelName: string | null;
+  dailyTarget: number;
+  publishedToday: number;
+  keptToday: number;
+  targetReached: boolean;
+  targetNote: string;
   status: "idle" | "queued" | "creating" | "finished";
   total: number;
   done: number;
@@ -74,6 +81,16 @@ export function DailyRun({ initial }: { initial: DailyRunView }) {
       <p className="text-sm leading-6 text-muted" role="status">
         {notice || run.message}
       </p>
+      {run.channelId ? (
+        <div className="rounded-2xl border border-line bg-white px-4 py-4">
+          <DailyTargetForm channelId={run.channelId} target={run.dailyTarget} />
+          <p className="mt-2 text-xs leading-5 text-muted">
+            {run.targetReached
+              ? "Daily target reached. Failed videos and uploads that did not succeed are not included. The count resets at midnight Singapore time."
+              : `${run.publishedToday} of ${run.dailyTarget} published today. Waiting for review does not count as published.`}
+          </p>
+        </div>
+      ) : null}
       <div className="grid gap-3 text-sm sm:grid-cols-3">
         <Status label="YouTube" value={run.youtubeConnected ? "Connected" : "Connect once"} href="/channels" />
         <Status label="Auto-publishing" value={run.autoPublish ? "On" : "Off"} href="/monitor" />

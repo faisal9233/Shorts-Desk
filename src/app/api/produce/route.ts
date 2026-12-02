@@ -1,5 +1,6 @@
 import { z } from "zod";
 import { deskJson, guardAction } from "@/lib/shorts/access";
+import { dailyLimitMessage } from "@/lib/shorts/channels";
 import { pythonEngine } from "@/lib/shorts/engine";
 import { productionRequest } from "@/lib/shorts/production";
 import { produceShort } from "@/lib/shorts/pipeline";
@@ -29,7 +30,18 @@ export async function POST(request: Request) {
     if (!channel || channel.activation !== "pilot") return deskJson({ ok: false, message: "Only the pilot channel can generate a Short." }, 422);
     const used = access.store.slotsUsed(channel.id);
     if (used >= channel.dailyTarget) {
-      return deskJson({ ok: false, message: `The pilot channel already used ${used} of ${channel.dailyTarget} Shorts for this Singapore day.` }, 422);
+      return deskJson(
+        {
+          ok: false,
+          message: dailyLimitMessage({
+            name: channel.name,
+            kept: used,
+            published: access.store.publishedToday(channel.id),
+            target: channel.dailyTarget,
+          }),
+        },
+        422,
+      );
     }
     const queued = queueRemoteJob(access.store, requestInput);
     return deskJson(queued, queued.ok ? 200 : 422);

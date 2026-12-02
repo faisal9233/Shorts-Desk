@@ -1,6 +1,7 @@
 import { spawnSync } from "child_process";
 import { inspectEspeak } from "./espeak";
 import { normalizeWorkerToken } from "./env-file";
+import { mergeOauthBackup, parseOauthBackup, readOauthBackup, writeOauthBackup } from "./oauth-backup";
 import type { TopicJob } from "./types";
 
 export type PollResult = {
@@ -17,6 +18,7 @@ export async function pollDesk(input: {
   renderJob: (job: TopicJob) => Promise<PollResult>;
   uploadLocal?: (upload: { videoId: string; accessToken: string }) => Promise<{ ok: boolean; youtubeVideoId?: string; url?: string; error?: string; quota?: boolean }>;
   label?: string;
+  onHeartbeat?: (body: { dailyTarget?: number }) => void;
 }) {
   const fetchImpl = input.fetchImpl || fetch;
   const token = normalizeWorkerToken(input.token, { allowAssignment: true });
@@ -24,6 +26,8 @@ export async function pollDesk(input: {
   const root = input.deskUrl.replace(/\/$/, "");
   const headers = { authorization: `Bearer ${token}`, "content-type": "application/json" };
   const speech = inspectEspeak();
+  const deskRoot = process.env.SHORTS_DESK_ROOT || process.cwd();
+  const savedBackup = readOauthBackup(deskRoot);
   const heartbeat = await fetchImpl(`${root}/api/worker/heartbeat`, {
     method: "POST",
     headers,
@@ -35,9 +39,14 @@ export async function pollDesk(input: {
       espeakVoice: speech.voice || undefined,
       espeakGender: speech.gender || undefined,
       espeakDetail: speech.detail,
+      oauthBackup: savedBackup.length ? savedBackup : undefined,
     }),
   });
   if (!heartbeat.ok) return { ok: false as const, message: "The desk refused the worker heartbeat." };
+  const heartbeatBody = (await heartbeat.json().catch(() => null)) as { oauthMirror?: unknown; dailyTarget?: number } | null;
+  const mirror = parseOauthBackup(heartbeatBody?.oauthMirror);
+  if (mirror.length) writeOauthBackup(deskRoot, mergeOauthBackup(savedBackup, mirror));
+  if (typeof heartbeatBody?.dailyTarget === "number") input.onHeartbeat?.({ dailyTarget: heartbeatBody.dailyTarget });
   const jobsResponse = await fetchImpl(`${root}/api/worker/jobs`, { headers });
   if (!jobsResponse.ok) return { ok: false as const, message: "The desk did not hand over a job." };
   const body = (await jobsResponse.json()) as { jobs?: TopicJob[] };

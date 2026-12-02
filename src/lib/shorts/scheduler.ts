@@ -13,7 +13,7 @@ export async function runDueJobs(store: ShortsStore, engine: MediaEngine, outDir
     engine,
     now,
   );
-  if (result.message.includes("already used")) return { ran: false as const, message: result.message };
+  if (/today's target|already used/i.test(result.message)) return { ran: false as const, message: result.message };
   store.finishTopic(topic.id, result.ok ? "done" : "failed");
   return { ran: true as const, ...result };
 }

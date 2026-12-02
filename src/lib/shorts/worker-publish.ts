@@ -1,14 +1,14 @@
 import type { ShortsStore } from "./db";
 import { refreshGoogleAccess } from "./google-auth";
 import { publishingDecision } from "./publish";
-import { sgtDayKey, startOfSgtDay } from "./time";
+import { sgtDayKey } from "./time";
 import { UPLOAD_QUOTA_COST } from "./types";
 
 export async function workerUploadInstruction(store: ShortsStore, videoId: string, env: { clientId?: string; clientSecret?: string }, now = new Date(), fetchImpl?: typeof fetch) {
   const video = store.getVideo(videoId);
   const channel = video ? store.getChannel(video.channelId) : null;
   if (!video || !channel) return { upload: false as const, message: "That Short is not on the desk." };
-  const publishedToday = store.listVideos().filter((item) => item.channelId === channel.id && item.status === "published" && item.uploadedAt && new Date(item.uploadedAt).getTime() >= startOfSgtDay(now).getTime()).length;
+  const publishedToday = store.publishedToday(channel.id, now);
   const decision = publishingDecision({
     qualityPassed: Boolean(video.quality?.passed),
     oauthConnected: store.hasToken(channel.id),

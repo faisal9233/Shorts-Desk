@@ -72,6 +72,7 @@ describe("automatic Shorts Desk updates", () => {
     expect(canonicalRepo("https://user:token@github.com/faisal9233/Shorts-Desk.git")).toBeNull();
     expect(protectedUpdatePath(".env")).toBe(true);
     expect(protectedUpdatePath("data/shorts.sqlite")).toBe(true);
+    expect(protectedUpdatePath("data/oauth-backup.json")).toBe(true);
     expect(protectedUpdatePath("src/lib/shorts/oauth.ts")).toBe(false);
     expect(conclusionForCheck([
       { name: "check", status: "completed", conclusion: "failure", started_at: "2026-11-30T00:00:00Z" },

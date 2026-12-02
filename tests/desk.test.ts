@@ -8,6 +8,8 @@ import { ShortsStore } from "../src/lib/shorts/db";
 import { passingProbe } from "../src/lib/shorts/engine";
 import { oauthSetup, youtubeAuthUrl } from "../src/lib/shorts/oauth";
 import { advancePublishing, produceShort, type MediaEngine } from "../src/lib/shorts/pipeline";
+import { recordWorkerUpload } from "../src/lib/shorts/worker-publish";
+import { sgtDayKey } from "../src/lib/shorts/time";
 import { publishingDecision } from "../src/lib/shorts/publish";
 import { runQualityChecks } from "../src/lib/shorts/quality";
 import { buildReport } from "../src/lib/shorts/reports";
@@ -95,11 +97,22 @@ describe("channels", () => {
       [
         { channelId: "a", status: "approved", createdAt: "2026-11-28T02:00:00.000Z" },
         { channelId: "a", status: "failed", createdAt: "2026-11-28T03:00:00.000Z" },
+        { channelId: "a", status: "paused", createdAt: "2026-11-28T04:00:00.000Z" },
+        { channelId: "a", status: "draft", createdAt: "2026-11-28T05:00:00.000Z" },
       ],
       "a",
       Date.parse("2026-11-27T16:00:00.000Z"),
     );
     expect(used).toBe(1);
+  });
+
+  it("keeps the default target at 3 and allows a higher saved target", () => {
+    const created = planChannel([], { name: "Everyday Why", niche: "science" }, "2026-11-28T00:00:00.000Z", "pilot");
+    expect(created.ok && created.channel.dailyTarget).toBe(3);
+    const raised = planChannel([], { name: "Everyday Why", niche: "science", dailyTarget: 6 }, "2026-11-28T00:00:00.000Z", "pilot");
+    expect(raised.ok && raised.channel.dailyTarget).toBe(6);
+    const capped = planChannel([], { name: "Everyday Why", niche: "science", dailyTarget: 40 }, "2026-11-28T00:00:00.000Z", "pilot");
+    expect(capped.ok && capped.channel.dailyTarget).toBe(10);
   });
 });
 
@@ -365,6 +378,97 @@ describe("pipeline slots", () => {
       now,
     );
     expect(fourth.ok).toBe(false);
-    expect(fourth.message).toMatch(/3 of 3/);
+    expect(fourth.message).toMatch(/target of 3/);
+    expect(fourth.message).toMatch(/midnight Singapore time/);
+    const fromDesk = await produceShort(
+      store,
+      { channelId: created.channel.id, topic: "why a desk queued kettle is still rendered", sourceNotes: note, outDir: dir, deskQueued: true },
+      engine(),
+      now,
+    );
+    expect(fromDesk.ok, fromDesk.message).toBe(true);
+  });
+
+  it("lets a higher daily target through and resets the count at Singapore midnight", async () => {
+    const { store, dir } = openStore();
+    const created = store.createChannel({ name: "Pilot explainers", niche: "careful explanations" });
+    if (!created.ok) return;
+    store.setConnection(created.channel.id, "connected", "UC-everyday-why");
+    const saved = store.setDailyTarget(created.channel.id, 4);
+    expect(saved.ok && saved.dailyTarget).toBe(4);
+    expect(store.getChannel(created.channel.id)?.youtubeChannelId).toBe("UC-everyday-why");
+    expect(store.uploadArmed()).toBe(false);
+    const now = new Date("2026-11-28T02:00:00.000Z");
+    const samples = [
+      { topic: "why a cold glass fogs on the outside", sourceNotes: "The outside of the glass turned cloudy while the drink inside stayed clear." },
+      { topic: "why a metal spoon feels colder than wood", sourceNotes: "The spoon and the table were in the same room, but the spoon felt colder to the hand." },
+      { topic: "why a shadow grows when the lamp drops", sourceNotes: "Moving the lamp lower made the shadow of the cup reach farther across the table." },
+      { topic: "why a wet road shines after the rain", sourceNotes: "The road still reflected the street light after the rain had stopped falling." },
+    ];
+    for (const sample of samples) {
+      const result = await produceShort(
+        store,
+        { channelId: created.channel.id, topic: sample.topic, sourceNotes: sample.sourceNotes, outDir: dir },
+        engine(),
+        now,
+      );
+      expect(result.ok, result.message).toBe(true);
+    }
+    const afterMidnight = new Date("2026-11-28T16:30:00.000Z");
+    expect(store.slotsUsed(created.channel.id, afterMidnight)).toBe(0);
+    expect(store.publishedToday(created.channel.id, afterMidnight)).toBe(0);
+    const next = await produceShort(
+      store,
+      { channelId: created.channel.id, topic: "why the next Singapore day starts over", sourceNotes: note, outDir: dir },
+      engine(),
+      afterMidnight,
+    );
+    expect(next.ok, next.message).toBe(true);
+  });
+
+  it("does not count a failed upload as a published Short and does not create a second copy", async () => {
+    const { store, dir } = openStore();
+    const created = store.createChannel({ name: "Pilot explainers", niche: "careful explanations" });
+    if (!created.ok) return;
+    const now = new Date("2026-11-28T02:00:00.000Z");
+    const first = await produceShort(
+      store,
+      { channelId: created.channel.id, topic: "why a kettle lid rattles", sourceNotes: note, outDir: dir },
+      engine(passingProbe({ width: 640, height: 360, durationSec: 4 })),
+      now,
+    );
+    expect(first.ok).toBe(false);
+    const retry = await produceShort(
+      store,
+      { channelId: created.channel.id, topic: "why a kettle lid rattles", sourceNotes: note, angle: "mechanism", outDir: dir },
+      engine(),
+      now,
+    );
+    expect(retry.ok, retry.message).toBe(true);
+    expect(retry.videoId).toBe(first.videoId);
+    expect(store.listVideos().filter((video) => video.channelId === created.channel.id)).toHaveLength(1);
+    const uploaded = recordWorkerUpload(store, { videoId: retry.videoId || "", ok: false, error: "The upload was rejected." }, now);
+    expect(uploaded.ok).toBe(false);
+    expect(store.getVideo(retry.videoId || "")?.status).toBe("failed");
+    expect(store.publishedToday(created.channel.id, now)).toBe(0);
+    expect(store.slotsUsed(created.channel.id, now)).toBe(0);
+    expect(store.quotaUsed(sgtDayKey(now))).toBe(0);
+    const again = await produceShort(
+      store,
+      { channelId: created.channel.id, topic: "why a kettle lid rattles", sourceNotes: note, angle: "mechanism", outDir: dir },
+      engine(),
+      now,
+    );
+    expect(again.videoId).toBe(first.videoId);
+    expect(store.listVideos().filter((video) => video.channelId === created.channel.id)).toHaveLength(1);
+    expect(store.getVideo(again.videoId || "")?.status).toBe("approved");
+    const published = recordWorkerUpload(
+      store,
+      { videoId: again.videoId || "", ok: true, youtubeVideoId: "yt-everyday", url: "https://www.youtube.com/shorts/yt-everyday" },
+      now,
+    );
+    expect(published.ok).toBe(true);
+    expect(store.publishedToday(created.channel.id, now)).toBe(1);
+    expect(store.quotaUsed(sgtDayKey(now))).toBe(1600);
   });
 });

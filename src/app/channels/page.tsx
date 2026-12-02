@@ -1,4 +1,4 @@
-import { ActivateButton, ChannelForm } from "@/components/channel-form";
+import { ActivateButton, ChannelForm, DailyTargetForm } from "@/components/channel-form";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardDescription, CardTitle } from "@/components/ui/card";
 import { DeskLocked } from "@/components/desk-locked";
@@ -35,6 +35,10 @@ export default async function ChannelsPage({ searchParams }: { searchParams: Pro
           const mine = videos.filter((video) => video.channelId === channel.id);
           const uploaded = mine.filter((video) => video.status === "published");
           const latest = uploaded[0];
+          const publishedToday = store.publishedToday(channel.id);
+          const keptToday = store.slotsUsed(channel.id);
+          const waiting = Math.max(0, keptToday - publishedToday);
+          const reached = keptToday >= channel.dailyTarget || publishedToday >= channel.dailyTarget;
           return (
             <Card key={channel.id}>
               <div className="flex flex-wrap items-start justify-between gap-4">
@@ -47,15 +51,28 @@ export default async function ChannelsPage({ searchParams }: { searchParams: Pro
               <dl className="mt-4 grid gap-3 text-sm sm:grid-cols-2 lg:grid-cols-3">
                 <Item label="Channel ID" value={channel.youtubeChannelId || "Not connected"} />
                 <Item label="Connection" value={channel.connectionStatus.replaceAll("_", " ")} />
-                <Item label="Daily target" value={String(channel.dailyTarget)} />
+                <Item label="Daily target" value={`${channel.dailyTarget} per Singapore day`} />
                 <Item label="Generated" value={String(mine.length)} />
                 <Item label="Uploaded" value={String(uploaded.length)} />
                 <Item label="Views" value={channel.viewsSource === "youtube_api" && channel.totalViews != null ? String(channel.totalViews) : "Unavailable"} />
                 <Item label="Subscribers" value={channel.subscriberCount == null ? "Unavailable" : String(channel.subscriberCount)} />
                 <Item label="Latest upload" value={latest?.uploadedAt ? formatSgt(latest.uploadedAt) : "None"} />
                 <Item label="Agent" value={channel.agentStatus} />
-                <Item label="Progress" value={`${store.slotsUsed(channel.id)} / ${channel.dailyTarget} today`} />
+                <Item
+                  label="Today"
+                  value={
+                    reached
+                      ? `Daily target reached. ${publishedToday} published, ${waiting} waiting for review. Resets at midnight Singapore time.`
+                      : `${publishedToday} of ${channel.dailyTarget} published. ${waiting} waiting for review.`
+                  }
+                />
               </dl>
+              <div className="mt-4">
+                <DailyTargetForm channelId={channel.id} target={channel.dailyTarget} />
+                <p className="mt-2 max-w-xl text-xs leading-5 text-muted">
+                  Published counts only Shorts YouTube accepted today. Failed, cancelled, and unuploaded videos are not counted as published. Raising the target does not raise YouTube&apos;s own upload quota.
+                </p>
+              </div>
               <div className="mt-4 flex flex-wrap items-end justify-between gap-3">
                 <a className="text-sm text-accent underline-offset-4 hover:underline" href={`/api/youtube/oauth/start?channelId=${channel.id}`}>
                   Connect with YouTube OAuth

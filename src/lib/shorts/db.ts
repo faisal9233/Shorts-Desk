@@ -2,7 +2,8 @@ import { mkdirSync } from "fs";
 import { dirname } from "path";
 import { DatabaseSync } from "node:sqlite";
 import { randomUUID } from "crypto";
-import { planActivation, planChannel, slotsUsed } from "./channels";
+import { clampDailyTarget, planActivation, planChannel, slotsUsed } from "./channels";
+import type { OauthMirror } from "./oauth-backup";
 import { decryptSecret, encryptSecret } from "./crypto";
 import type {
   AgentName,
@@ -240,6 +241,15 @@ export class ShortsStore {
       .run(status, youtubeChannelId ?? null, channelId);
   }
 
+  setDailyTarget(channelId: string, value: number) {
+    const channel = this.getChannel(channelId);
+    if (!channel) return { ok: false as const, reason: "Channel not found." };
+    const dailyTarget = clampDailyTarget(value);
+    this.db.prepare("UPDATE channels SET daily_target = ? WHERE id = ?").run(dailyTarget, channelId);
+    const next = this.getChannel(channelId);
+    return { ok: true as const, channel: next!, dailyTarget };
+  }
+
   slotsUsed(channelId: string, now = new Date()) {
     const videos = this.listVideos().map((video) => ({
       channelId: video.channelId,
@@ -247,6 +257,14 @@ export class ShortsStore {
       createdAt: video.createdAt,
     }));
     return slotsUsed(videos, channelId, startOfSgtDay(now).getTime());
+  }
+
+  publishedToday(channelId: string, now = new Date()) {
+    const start = startOfSgtDay(now).getTime();
+    return this.listVideos().filter((video) => {
+      if (video.channelId !== channelId || video.status !== "published" || !video.uploadedAt) return false;
+      return new Date(video.uploadedAt).getTime() >= start;
+    }).length;
   }
 
   listVideos() {
@@ -456,6 +474,12 @@ export class ShortsStore {
     this.db.prepare("UPDATE topic_queue SET status = ? WHERE id = ?").run(status, id);
   }
 
+  releaseTopic(id: string) {
+    this.db
+      .prepare("UPDATE topic_queue SET status = 'pending', claimed_at = NULL WHERE id = ? AND status IN ('claimed', 'pending')")
+      .run(id);
+  }
+
   attachTopicResult(id: string, videoId: string) {
     this.db.prepare("UPDATE topic_queue SET result_video_id = ? WHERE id = ?").run(videoId, id);
   }
@@ -486,6 +510,104 @@ export class ShortsStore {
       )
       .run(channelId, payload, token.expiry ?? null, token.scope, now.toISOString());
     this.setConnection(channelId, "connected");
+  }
+
+  listTokenMirrors(): OauthMirror[] {
+    const rows = this.db
+      .prepare(
+        `SELECT t.channel_id, t.payload, t.expiry, t.scope, t.updated_at, c.youtube_channel_id, c.daily_target
+         FROM oauth_tokens t JOIN channels c ON c.id = t.channel_id`,
+      )
+      .all() as Array<Record<string, unknown>>;
+    return rows.map((row) => ({
+      deskChannelId: String(row.channel_id),
+      youtubeChannelId: row.youtube_channel_id ? String(row.youtube_channel_id) : null,
+      payload: String(row.payload),
+      expiry: row.expiry ? String(row.expiry) : null,
+      scope: String(row.scope),
+      updatedAt: String(row.updated_at),
+      dailyTarget: Number(row.daily_target),
+    }));
+  }
+
+  restoreTokenMirror(item: OauthMirror, now = new Date()) {
+    let decoded: { refreshToken?: string };
+    try {
+      decoded = JSON.parse(decryptSecret(item.payload, this.tokenSecret)) as { refreshToken?: string };
+    } catch {
+      return { restored: false as const, reason: "The saved YouTube connection could not be read. Nothing was changed." };
+    }
+    if (!decoded.refreshToken) {
+      return { restored: false as const, reason: "The saved YouTube connection has no refresh token. Nothing was changed." };
+    }
+    const channels = this.listChannels();
+    const byDesk = channels.find((channel) => channel.id === item.deskChannelId);
+    const byYoutube = item.youtubeChannelId ? channels.find((channel) => channel.youtubeChannelId === item.youtubeChannelId) : undefined;
+    if (byDesk && byYoutube && byDesk.id !== byYoutube.id) {
+      return { restored: false as const, reason: "The saved YouTube channel does not match this channel. Nothing was changed." };
+    }
+    const pilot = channels.find((channel) => channel.activation === "pilot");
+    const channel = byDesk || byYoutube || (pilot && !pilot.youtubeChannelId ? pilot : undefined);
+    if (!channel) {
+      return { restored: false as const, reason: "No matching channel was available. Nothing was changed." };
+    }
+    if (channel.youtubeChannelId && item.youtubeChannelId && channel.youtubeChannelId !== item.youtubeChannelId) {
+      return { restored: false as const, reason: "The saved YouTube channel does not match this channel. Nothing was changed." };
+    }
+    if (this.hasToken(channel.id)) {
+      return { restored: false as const, reason: "A YouTube connection is already stored. It was not replaced." };
+    }
+    if (!channel.youtubeChannelId && item.youtubeChannelId) {
+      this.db
+        .prepare("UPDATE channels SET youtube_channel_id = ? WHERE id = ? AND youtube_channel_id IS NULL")
+        .run(item.youtubeChannelId, channel.id);
+    }
+    const updatedAt = /^\d{4}-\d{2}-\d{2}T/.test(item.updatedAt) ? item.updatedAt : now.toISOString();
+    this.db
+      .prepare(
+        `INSERT INTO oauth_tokens (channel_id, payload, expiry, scope, updated_at) VALUES (?, ?, ?, ?, ?)
+         ON CONFLICT(channel_id) DO NOTHING`,
+      )
+      .run(channel.id, item.payload, item.expiry, item.scope || "youtube", updatedAt);
+    this.setConnection(channel.id, "connected");
+    if (item.dailyTarget != null) this.setDailyTarget(channel.id, item.dailyTarget);
+    return { restored: true as const, reason: "The saved YouTube connection was restored." };
+  }
+
+  rewriteFailedVideo(id: string, video: VideoRecord, status: VideoStatus) {
+    const current = this.getVideo(id);
+    if (!current || current.status !== "failed" || current.channelId !== video.channelId) return null;
+    if (status === "published") return null;
+    this.db
+      .prepare(
+        `UPDATE videos SET title = ?, topic = ?, angle = ?, status = ?, script = ?, description = ?, tags_json = ?, brief_json = ?,
+         scenes_json = ?, content_identity = ?, quality_json = ?, error = ?, file_path = ?, thumbnail_path = ?, captions_path = ?,
+         youtube_video_id = NULL, youtube_url = NULL, duration_sec = ?, width = ?, height = ?, disclosure = ?, uploaded_at = NULL
+         WHERE id = ? AND status = 'failed'`,
+      )
+      .run(
+        video.title,
+        video.topic,
+        video.angle,
+        status,
+        video.script,
+        video.description,
+        JSON.stringify(video.tags),
+        video.brief ? JSON.stringify(video.brief) : null,
+        JSON.stringify(video.scenes),
+        video.contentIdentity,
+        video.quality ? JSON.stringify(video.quality) : null,
+        video.error,
+        video.filePath,
+        video.thumbnailPath,
+        video.captionsPath,
+        video.durationSec,
+        video.width,
+        video.height,
+        video.disclosure,
+        id,
+      );
+    return this.getVideo(id);
   }
 
   hasToken(channelId: string) {

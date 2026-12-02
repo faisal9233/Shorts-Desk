@@ -1,8 +1,10 @@
 import { timingSafeEqual } from "crypto";
 import { mkdirSync, writeFileSync } from "fs";
 import { join, resolve, sep } from "path";
+import { dailyLimitMessage } from "./channels";
 import { normalizeWorkerToken } from "./env-file";
 import type { ShortsStore } from "./db";
+import { startOfSgtDay } from "./time";
 import type { Angle, QualityReport, Scene, TopicJob, VideoRecord } from "./types";
 import { ANGLES, AI_DISCLOSURE } from "./types";
 
@@ -39,6 +41,14 @@ export function queueRemoteJob(
   if (!channel) return { ok: false as const, message: "Channel not found." };
   if (channel.activation !== "pilot") {
     return { ok: false as const, message: "Only the pilot channel can queue a Short." };
+  }
+  const kept = store.slotsUsed(channel.id, now);
+  if (kept >= channel.dailyTarget) {
+    return { ok: false as const, message: dailyLimitMessage({ name: channel.name, kept, published: store.publishedToday(channel.id, now), target: channel.dailyTarget }) };
+  }
+  const queued = store.listTopics().find((job) => job.channelId === channel.id && sameTopic(job.topic, input.topic) && (job.status === "pending" || job.status === "claimed"));
+  if (queued) {
+    return { ok: true as const, jobId: queued.id, message: "This topic is already queued. A second copy was not created." };
   }
   const jobId = store.addTopic(input, now);
   store.addTask({
@@ -86,6 +96,10 @@ export function acceptWorkerResult(store: ShortsStore, mediaRoot: string, result
   if (!job || (job.status !== "claimed" && job.status !== "pending")) {
     return { ok: false as const, message: "That job is not waiting for a result." };
   }
+  if (!result.ok && /today's target/i.test(result.message)) {
+    store.releaseTopic(job.id);
+    return { ok: false as const, message: result.message };
+  }
   const videoId = safeId(result.videoId || result.jobId);
   const dir = join(mediaRoot, videoId);
   mkdirSync(dir, { recursive: true });
@@ -125,15 +139,29 @@ export function acceptWorkerResult(store: ShortsStore, mediaRoot: string, result
     createdAt: now.toISOString(),
     uploadedAt: null,
   };
-  if (!store.getVideo(videoId)) store.insertVideo(record);
-  store.attachTopicResult(job.id, videoId);
+  const start = startOfSgtDay(now).getTime();
+  const today = store.listVideos().filter((video) => video.channelId === job.channelId && sameTopic(video.topic, record.topic) && new Date(video.createdAt).getTime() >= start);
+  const keptVideo = today.find((video) => video.status !== "failed" && video.status !== "draft");
+  if (keptVideo) {
+    store.attachTopicResult(job.id, keptVideo.id);
+    store.finishTopic(job.id, "done");
+    return { ok: true as const, videoId: keptVideo.id, message: "This topic already has a Short for this Singapore day. A second copy was not created." };
+  }
+  const failedVideo = today.find((video) => video.status === "failed");
+  if (failedVideo) {
+    record.id = failedVideo.id;
+    record.createdAt = failedVideo.createdAt;
+    store.rewriteFailedVideo(failedVideo.id, record, status);
+  } else if (!store.getVideo(record.id)) store.insertVideo(record);
+  const savedId = record.id;
+  store.attachTopicResult(job.id, savedId);
   store.finishTopic(job.id, passed ? "done" : "failed");
-  store.enqueue(videoId, passed ? "waiting_publish" : "blocked", passed ? "The laptop worker passed the file to the queue. Nothing was uploaded." : result.message, now);
+  store.enqueue(savedId, passed ? "waiting_publish" : "blocked", passed ? "The laptop worker passed the file to the queue. Nothing was uploaded." : result.message, now);
   store.addTask({
     agent: passed ? "quality" : "editor",
     task: passed ? "Accept a laptop render" : "Record a failed laptop render",
     channelId: job.channelId,
-    videoId,
+    videoId: savedId,
     startedAt: now.toISOString(),
     completedAt: now.toISOString(),
     tools: ["ffmpeg", "espeak-ng"],
@@ -143,7 +171,7 @@ export function acceptWorkerResult(store: ShortsStore, mediaRoot: string, result
   });
   return {
     ok: true as const,
-    videoId,
+    videoId: savedId,
     message: passed ? "The Short is in the publishing queue. YouTube was not called." : "The failure is saved. YouTube was not called.",
   };
 }
@@ -162,6 +190,10 @@ export function deploymentHealth() {
 
 function dashboardModeFromEnv() {
   return process.env.SHORTS_RUNTIME === "dashboard";
+}
+
+function sameTopic(left: string, right: string) {
+  return left.trim().toLowerCase() === right.trim().toLowerCase();
 }
 
 function safeId(value: string) {

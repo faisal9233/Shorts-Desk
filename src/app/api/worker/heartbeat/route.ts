@@ -1,5 +1,6 @@
 import { z } from "zod";
 import { deskJson } from "@/lib/shorts/access";
+import { parseOauthBackup } from "@/lib/shorts/oauth-backup";
 import { getStore } from "@/lib/shorts/runtime";
 import { workerAuthorized } from "@/lib/shorts/worker-link";
 
@@ -17,9 +18,12 @@ export async function POST(request: Request) {
   if (!workerAuthorized(request.headers.get("authorization"), process.env.WORKER_TOKEN)) {
     return deskJson({ ok: false, message: "The worker token was not accepted." }, 401);
   }
-  const parsed = bodySchema.safeParse(await request.json().catch(() => null));
+  const body = await request.json().catch(() => null);
+  const parsed = bodySchema.safeParse(body);
   if (!parsed.success) return deskJson({ ok: false, message: "Heartbeat needs a label and tool flags." }, 400);
   const store = getStore();
+  const backup = parseOauthBackup(body && typeof body === "object" ? (body as { oauthBackup?: unknown }).oauthBackup : undefined);
+  for (const item of backup) store.restoreTokenMirror(item);
   const now = new Date().toISOString();
   store.setSetting("worker_last_seen", now);
   store.setSetting("worker_label", parsed.data.label.slice(0, 80));
@@ -31,5 +35,12 @@ export async function POST(request: Request) {
   if (parsed.data.espeakVoice) store.setSetting("worker_espeak_voice", parsed.data.espeakVoice.slice(0, 80));
   if (parsed.data.espeakGender) store.setSetting("worker_espeak_gender", parsed.data.espeakGender.slice(0, 8));
   if (parsed.data.espeakDetail) store.setSetting("worker_espeak_detail", parsed.data.espeakDetail.slice(0, 400));
-  return deskJson({ ok: true, message: "Heartbeat stored.", seenAt: now });
+  const pilot = store.listChannels().find((channel) => channel.activation === "pilot");
+  return deskJson({
+    ok: true,
+    message: "Heartbeat stored.",
+    seenAt: now,
+    dailyTarget: pilot?.dailyTarget ?? 3,
+    oauthMirror: store.listTokenMirrors(),
+  });
 }

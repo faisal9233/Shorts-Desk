@@ -11,7 +11,7 @@ export default async function OverviewPage() {
   return (
     <div className="mx-auto max-w-2xl space-y-8">
       <div className="space-y-3 text-center">
-        <h1 className="text-4xl font-semibold tracking-tight text-balance sm:text-5xl">Today’s three Shorts</h1>
+        <h1 className="text-4xl font-semibold tracking-tight text-balance sm:text-5xl">Today’s {run.dailyTarget} Shorts</h1>
         <p className="text-base leading-7 text-muted">
           Turn on the laptop, then start the run once. The worker writes, renders, and, when you have allowed it, uploads. This page does not need to stay open.
         </p>

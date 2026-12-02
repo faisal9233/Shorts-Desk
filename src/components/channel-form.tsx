@@ -36,6 +36,37 @@ export function ChannelForm() {
   );
 }
 
+export function DailyTargetForm({ channelId, target }: { channelId: string; target: number }) {
+  const router = useRouter();
+  const [value, setValue] = useState(String(target));
+  const [message, setMessage] = useState("");
+
+  async function onSubmit(event: React.FormEvent) {
+    event.preventDefault();
+    const response = await deskFetch(`/api/channels/${channelId}/target`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ dailyTarget: Number(value) }),
+    });
+    const body = (await response.json()) as { message: string };
+    setMessage(body.message);
+    router.refresh();
+  }
+
+  return (
+    <form onSubmit={onSubmit} className="flex flex-wrap items-end gap-2">
+      <label className="text-xs text-muted">
+        Shorts per Singapore day
+        <Input className="mt-1 w-24" type="number" min={1} max={10} step={1} value={value} onChange={(event) => setValue(event.target.value)} required />
+      </label>
+      <Button type="submit" variant="secondary" size="sm">
+        Save target
+      </Button>
+      {message ? <p className="w-full text-xs text-muted">{message}</p> : null}
+    </form>
+  );
+}
+
 export function ActivateButton({ channelId, disabled }: { channelId: string; disabled: boolean }) {
   const router = useRouter();
   const [replacePilot, setReplacePilot] = useState(false);
