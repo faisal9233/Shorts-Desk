@@ -1,3 +1,4 @@
+import { headers } from "next/headers";
 import { SignOutButton } from "@/components/login-form";
 import { ArmForm, SchedulerButton } from "@/components/video-actions";
 import { Badge } from "@/components/ui/badge";
@@ -5,6 +6,7 @@ import { Card, CardDescription, CardTitle } from "@/components/ui/card";
 import { DeskLocked } from "@/components/desk-locked";
 import { pageDesk } from "@/lib/shorts/access";
 import { oauthSetup } from "@/lib/shorts/oauth";
+import { oauthCallbackUri, publicDeskOrigin } from "@/lib/shorts/public-origin";
 import { dashboardMode } from "@/lib/shorts/session";
 import { monitorSnapshot } from "@/lib/shorts/system";
 import { formatSgt } from "@/lib/shorts/time";
@@ -24,10 +26,17 @@ export default async function MonitorPage() {
   });
   const diskGb = (bytes: number) => `${(bytes / 1024 ** 3).toFixed(1)} GB`;
   const worker = workerLink(store.setting("worker_last_seen") || null);
+  const headerList = await headers();
+  const origin = publicDeskOrigin({
+    forwardedHost: headerList.get("x-forwarded-host"),
+    forwardedProto: headerList.get("x-forwarded-proto"),
+    host: headerList.get("host"),
+    renderExternalUrl: process.env.RENDER_EXTERNAL_URL,
+  });
   const oauth = oauthSetup({
     clientId: process.env.GOOGLE_CLIENT_ID,
     clientSecret: process.env.GOOGLE_CLIENT_SECRET,
-    redirectUri: process.env.YOUTUBE_REDIRECT_URI,
+    redirectUri: origin ? oauthCallbackUri(origin, process.env.YOUTUBE_REDIRECT_URI) : undefined,
   });
   const deployment = deploymentHealth();
 

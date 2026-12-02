@@ -14,7 +14,7 @@ export default async function ChannelsPage({ searchParams }: { searchParams: Pro
   const videos = store.listVideos();
   const oauthNote =
     query.oauth === "missing"
-      ? "YouTube OAuth needs GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, and YOUTUBE_REDIRECT_URI. No password was requested."
+      ? "YouTube OAuth needs GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET on the host. No password was requested."
       : query.oauth === "connected"
         ? "YouTube authorized this channel. Uploads stay locked until you arm them."
         : query.oauth === "error"

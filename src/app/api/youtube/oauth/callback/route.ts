@@ -1,17 +1,20 @@
 import { NextResponse } from "next/server";
 import { guardRead } from "@/lib/shorts/access";
+import { deskOriginFromRequest, oauthCallbackUri } from "@/lib/shorts/public-origin";
 import { fetchMineChannel } from "@/lib/shorts/youtube";
 
 export async function GET(request: Request) {
   const url = new URL(request.url);
-  const origin = `${url.protocol}//${url.host}`;
+  const origin = deskOriginFromRequest(request);
+  if (!origin) return NextResponse.json({ ok: false, message: "The public dashboard address is not available." }, { status: 500 });
   const access = await guardRead(request);
   if (access instanceof Response) return NextResponse.redirect(new URL("/channels?oauth=error", origin));
   const code = url.searchParams.get("code");
   const state = url.searchParams.get("state");
   const store = access.store;
   const channelId = state ? store.takeOauthState(state) : null;
-  if (!code || !channelId || !process.env.GOOGLE_CLIENT_ID || !process.env.GOOGLE_CLIENT_SECRET || !process.env.YOUTUBE_REDIRECT_URI) {
+  const redirectUri = oauthCallbackUri(origin, process.env.YOUTUBE_REDIRECT_URI);
+  if (!code || !channelId || !process.env.GOOGLE_CLIENT_ID || !process.env.GOOGLE_CLIENT_SECRET) {
     return NextResponse.redirect(new URL("/channels?oauth=error", origin));
   }
   const tokenResponse = await fetch("https://oauth2.googleapis.com/token", {
@@ -21,7 +24,7 @@ export async function GET(request: Request) {
       code,
       client_id: process.env.GOOGLE_CLIENT_ID,
       client_secret: process.env.GOOGLE_CLIENT_SECRET,
-      redirect_uri: process.env.YOUTUBE_REDIRECT_URI,
+      redirect_uri: redirectUri,
       grant_type: "authorization_code",
     }),
   });

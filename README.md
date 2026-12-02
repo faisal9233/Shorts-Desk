@@ -56,7 +56,7 @@ Environment values generated on Render, and never committed:
 - `DASHBOARD_TOKEN`
 - `WORKER_TOKEN`
 
-Sign in with `DASHBOARD_TOKEN`. Copy `WORKER_TOKEN` into the laptop `.env`. Add the Google OAuth values on Render only when you are ready to connect a channel. Set `YOUTUBE_REDIRECT_URI` to `https://<your-render-host>/api/youtube/oauth/callback`.
+Sign in with `DASHBOARD_TOKEN`. Copy `WORKER_TOKEN` into the laptop `.env`. Add `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET` on Render only when you are ready to connect a channel. In Google Cloud, the authorized redirect URI is `https://shorts-desk-k1s9.onrender.com/api/youtube/oauth/callback`.
 
 ## YouTube
 

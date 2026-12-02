@@ -1,12 +1,14 @@
 import { readFileSync } from "fs";
 import { join } from "path";
 import { buildInstallerCmd, buildInstallerScript, INSTALLER_VERSION } from "@/lib/shorts/installer";
+import { deskOriginFromRequest } from "@/lib/shorts/public-origin";
 
 export async function GET(request: Request) {
   const task = readFileSync(join(process.cwd(), "scripts", "register-worker-task.ps1"), "utf8");
   const install = readFileSync(join(process.cwd(), "scripts", "install-laptop.ps1"), "utf8");
   const script = buildInstallerScript(install, task);
-  const body = buildInstallerCmd(new URL(request.url).origin, script);
+  const origin = deskOriginFromRequest(request);
+  const body = origin ? buildInstallerCmd(origin, script) : null;
   if (!body) {
     return new Response("The installer is only available from the Shorts Desk dashboard.", {
       status: 400,
