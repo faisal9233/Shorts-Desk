@@ -1,5 +1,12 @@
 import { AI_DISCLOSURE, type MediaProbe, type QualityReport, type VisualAsset } from "./types";
 
+export type NarrationVoice = {
+  id: string;
+  name: string;
+  gender: string;
+  language: string;
+};
+
 export type QualityInput = {
   probe: MediaProbe | null;
   narration: string;
@@ -12,6 +19,7 @@ export type QualityInput = {
   scriptAccepted: boolean;
   scriptReason?: string;
   hasMusic: boolean;
+  voice?: NarrationVoice | null;
 };
 
 const ALLOWED_LICENSES = new Set(["original-generated", "cc0", "public-domain"]);
@@ -41,6 +49,12 @@ export function runQualityChecks(input: QualityInput): QualityReport {
       probe ? `${probe.durationSec.toFixed(1)} seconds. Target is 15 to 60.` : "Duration is unknown.",
     ),
     check("audio_present", "Narration audio is present", Boolean(probe?.hasAudio && (probe.meanVolumeDb ?? -99) > -40), probe?.hasAudio ? "An audio stream is present." : "No audio stream."),
+    check(
+      "female_voice",
+      "Narration voice is female English",
+      femaleVoice(input.voice),
+      femaleVoice(input.voice) ? `Voice ${input.voice?.name} (${input.voice?.id}).` : "A female English voice was not confirmed. The video is not ready.",
+    ),
     check(
       "loudness",
       "Audio is not excessively loud",
@@ -90,6 +104,13 @@ export function runQualityChecks(input: QualityInput): QualityReport {
 
 function check(id: string, label: string, passed: boolean, detail: string) {
   return { id, label, passed, detail };
+}
+
+function femaleVoice(voice: NarrationVoice | null | undefined) {
+  if (!voice) return false;
+  const name = voice.name.toLowerCase();
+  if (name.startsWith("male")) return false;
+  return voice.gender === "F" && voice.language.startsWith("en") && voice.id.length > 0;
 }
 
 function audienceNarration(narration: string) {

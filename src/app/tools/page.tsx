@@ -24,7 +24,8 @@ export default async function ToolsPage() {
         <CardDescription>
           {worker.state === "online" ? "Connected." : "Not connected."} {worker.detail} FFmpeg on the worker is{" "}
           {desk.store.setting("worker_ffmpeg") === "true" ? "reported installed" : "not reported"}. eSpeak NG on the worker is{" "}
-          {desk.store.setting("worker_espeak") === "true" ? "reported installed" : "not reported"}. On this host, FFmpeg is{" "}
+          {desk.store.setting("worker_espeak") === "true" ? "reported installed" : "not reported"}.{" "}
+          {desk.store.setting("worker_espeak_detail") || "The laptop looks for espeak-ng on PATH and in C:\\Program Files\\eSpeak NG."} On this host, FFmpeg is{" "}
           {localTools.find((tool) => tool.name === "FFmpeg")?.installed ? "installed" : "not installed"}.
         </CardDescription>
       </Card>

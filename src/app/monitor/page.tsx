@@ -39,6 +39,20 @@ export default async function MonitorPage() {
     redirectUri: origin ? oauthCallbackUri(origin, process.env.YOUTUBE_REDIRECT_URI) : undefined,
   });
   const deployment = deploymentHealth();
+  const workerGender = store.setting("worker_espeak_gender");
+  const workerDetail = store.setting("worker_espeak_detail");
+  const tools = snapshot.tools.map((tool) => {
+    if (tool.name !== "espeak-ng" || deployment.host !== "render") return tool;
+    if (store.setting("worker_espeak") === "true" && workerGender === "F") {
+      return { ...tool, installed: true, detail: workerDetail || "The laptop reported a female English voice." };
+    }
+    if (workerDetail) return { ...tool, installed: false, detail: workerDetail };
+    return {
+      ...tool,
+      installed: false,
+      detail: "This hosted page does not render video. eSpeak NG is checked on the laptop, including C:\\Program Files\\eSpeak NG, not only this server's PATH.",
+    };
+  });
 
   return (
     <div className="space-y-6">
@@ -82,7 +96,7 @@ export default async function MonitorPage() {
       <Card>
         <CardTitle>Local tools</CardTitle>
         <ul className="mt-4 space-y-3">
-          {snapshot.tools.map((tool) => (
+          {tools.map((tool) => (
             <li key={tool.name} className="flex items-start justify-between gap-3 text-sm">
               <span>
                 {tool.name}

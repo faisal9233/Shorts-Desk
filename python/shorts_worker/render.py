@@ -1,8 +1,9 @@
 import json
 import math
-import shutil
 import subprocess
 from pathlib import Path
+
+from shorts_worker.voice import SelectedVoice, select_female_english
 
 FONT_CANDIDATES = [
     Path("/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf"),
@@ -81,7 +82,6 @@ def probe_duration(path: Path) -> float:
     return float(json.loads(completed.stdout)["format"]["duration"])
 
 
-FEMALE_VOICE = "en-us+f3"
 BRAND = "EVERYDAY WHY"
 MOTIFS = {
     "heat": ("0x1A120E", "0xE25822", "0xE2A13A"),
@@ -213,7 +213,7 @@ def _ring(buf: bytearray, width: int, height: int, cx: float, cy: float, radius:
 def _paint_subject(buf: bytearray, motif: str, index: int, palette: dict) -> None:
     width, height = PLATE_W, PLATE_H
     glow, accent, ink = palette["glow"], palette["accent"], palette["ink"]
-    cx, cy = 640, 980 + (index % 3) * 24
+    cx, cy = 640, 760 + (index % 3) * 28
     if motif == "heat":
         lift = 120 if index % 5 == 3 else 0
         body = (186, 104, 52)
@@ -270,12 +270,17 @@ def write_plate(path: Path, motif: str, index: int) -> None:
     path.write_bytes(f"P6\n{PLATE_W} {PLATE_H}\n255\n".encode("ascii") + buf)
 
 
-def synthesize(text: str, wav: Path) -> None:
-    if not shutil.which("espeak-ng"):
-        raise RuntimeError("espeak-ng is not installed. Narration was not created and no video was rendered.")
-    if FEMALE_VOICE != "en-us+f3":
-        raise RuntimeError("Narration must use the one female English voice. No video was rendered.")
-    run(["espeak-ng", "-v", FEMALE_VOICE, "-s", "148", "-p", "38", "-w", str(wav), text])
+def synthesize(text: str, wav: Path, voice: SelectedVoice) -> None:
+    if voice.gender != "F" or not voice.language.startswith("en"):
+        raise RuntimeError("Narration requires a female English voice. Rendering stopped. A male voice was not used.")
+    completed = subprocess.run(
+        [voice.binary, "-v", voice.voice_id, "-s", "148", "-w", str(wav), text],
+        capture_output=True,
+        text=True,
+    )
+    if completed.returncode != 0 or not wav.exists() or wav.stat().st_size < 1000:
+        tail = (completed.stderr or completed.stdout or "The female voice did not speak.").strip()
+        raise RuntimeError(f"The female voice {voice.voice_id} did not speak. {tail} Rendering stopped.")
 
 
 def fit_audio(wav: Path, outdir: Path) -> Path:
@@ -297,6 +302,47 @@ def fit_audio(wav: Path, outdir: Path) -> Path:
     return wav
 
 
+def crossfade(clips: list[Path], durations: list[float], destination: Path) -> None:
+    fade = 0.28
+    if len(clips) < 2 or any(item <= fade + 0.25 for item in durations):
+        playlist = destination.with_name("clips.txt")
+        playlist.write_text("".join(f"file '{str(clip).replace(chr(92), '/')}'\n" for clip in clips), encoding="utf-8")
+        run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(playlist), "-c", "copy", str(destination)])
+        return
+    args = ["ffmpeg", "-y"]
+    for clip in clips:
+        args.extend(["-i", str(clip)])
+    filters: list[str] = []
+    offset = durations[0] - fade
+    previous = "[0:v]"
+    for index in range(1, len(clips)):
+        label = "[vout]" if index == len(clips) - 1 else f"[v{index}]"
+        filters.append(
+            f"{previous}[{index}:v]xfade=transition=fade:duration={fade:.3f}:offset={max(offset, 0):.3f}{label}"
+        )
+        previous = label
+        offset += durations[index] - fade
+    missing = fade * (len(clips) - 1)
+    filters.append(f"[vout]tpad=stop_mode=clone:stop_duration={missing:.3f}[padded]")
+    args.extend(
+        [
+            "-filter_complex",
+            ";".join(filters),
+            "-map",
+            "[padded]",
+            "-an",
+            "-c:v",
+            "libx264",
+            "-preset",
+            "ultrafast",
+            "-pix_fmt",
+            "yuv420p",
+            str(destination),
+        ]
+    )
+    run(args)
+
+
 def render_short(spec: dict, outdir: Path) -> dict:
     outdir.mkdir(parents=True, exist_ok=True)
     scenes = spec.get("scenes") or []
@@ -305,8 +351,10 @@ def render_short(spec: dict, outdir: Path) -> dict:
     narration = " ".join((scene.get("narration") or "").strip() for scene in scenes).strip()
     if len(narration) < 40:
         raise RuntimeError("Narration is too short to be a meaningful Short.")
+    voice = select_female_english()
     wav = outdir / "narration.wav"
-    synthesize(narration, wav)
+    synthesize(narration, wav, voice)
+    (outdir / "voice.json").write_text(json.dumps(voice.as_dict()), encoding="utf-8")
     fitted = fit_audio(wav, outdir)
     duration = probe_duration(fitted)
     captions = outdir / "captions.srt"
@@ -322,6 +370,7 @@ def render_short(spec: dict, outdir: Path) -> dict:
         f"drawtext=fontfile='{font}':textfile='{ffmpeg_path(brand_file)}':fontsize=28:fontcolor=0xE2A13A@0.9:x=72:y=86"
     )
     clips: list[Path] = []
+    clip_durations: list[float] = []
     for index, scene in enumerate(scenes):
         end = duration if index == len(scenes) - 1 else cursor + duration * (weights[index] / total)
         enable = f"between(t\\,{cursor:.3f}\\,{end:.3f})"
@@ -352,6 +401,7 @@ def render_short(spec: dict, outdir: Path) -> dict:
             ]
         )
         clips.append(clip)
+        clip_durations.append(max(end - cursor, 0.4))
         caption_filters.append(f"drawbox=x=64:y=1420:w=952:h=390:color=0x12141C@0.62:t=fill:enable='{enable}'")
         word_file = outdir / f"word-{index}.txt"
         caption_file = outdir / f"caption-{index}.txt"
@@ -365,10 +415,8 @@ def render_short(spec: dict, outdir: Path) -> dict:
             f"drawtext={common}:textfile='{ffmpeg_path(caption_file)}':fontsize=40:fontcolor=0xF6F1E8:x=96:y=1550:line_spacing=10"
         )
         cursor = end
-    playlist = outdir / "clips.txt"
-    playlist.write_text("".join(f"file '{str(clip).replace(chr(92), '/')}'\n" for clip in clips), encoding="utf-8")
     joined = outdir / "joined.mp4"
-    run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(playlist), "-c", "copy", str(joined)])
+    crossfade(clips, clip_durations, joined)
     video = outdir / "video.mp4"
     run(
         [
@@ -408,7 +456,8 @@ def render_short(spec: dict, outdir: Path) -> dict:
         "thumbnailPath": str(thumb),
         "captionsPath": str(captions),
         "probe": probe_video(video),
-        "tools": ["ffmpeg", "ffprobe", "espeak-ng"],
+        "tools": ["ffmpeg", "ffprobe", f"espeak-ng:{voice.voice_id}"],
+        "voice": voice.as_dict(),
         "assets": [
             {
                 "kind": "generated",

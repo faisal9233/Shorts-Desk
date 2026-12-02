@@ -1,5 +1,6 @@
 import { spawnSync } from "child_process";
 import { statfsSync } from "fs";
+import { findEspeakBinary } from "./espeak-path";
 import type { AgentTask } from "./types";
 
 export type ToolHealth = {
@@ -13,7 +14,7 @@ export function toolHealth(): ToolHealth[] {
   return [
     command("FFmpeg", "ffmpeg", ["-version"], true),
     command("ffprobe", "ffprobe", ["-version"], true),
-    command("espeak-ng", "espeak-ng", ["--version"], true),
+    espeakHealth(),
     command("Ollama", "ollama", ["--version"], false),
     command("Piper", "piper", ["--version"], false),
   ];
@@ -50,6 +51,24 @@ export function monitorSnapshot(input: { tasks: AgentTask[]; queueWaiting: numbe
     lastFailure,
     uploadsArmed: input.uploadsArmed,
   };
+}
+
+function espeakHealth(): ToolHealth {
+  const binary = findEspeakBinary();
+  if (!binary) {
+    return {
+      name: "espeak-ng",
+      installed: false,
+      required: true,
+      detail: "Not found on PATH or in C:\\Program Files\\eSpeak NG. Video is rendered on the laptop, not on this hosted page.",
+    };
+  }
+  const version = spawnSync(binary, ["--version"], { encoding: "utf8", windowsHide: true });
+  if (version.error || version.status !== 0) {
+    return { name: "espeak-ng", installed: false, required: true, detail: `Found ${binary}, but it did not start.` };
+  }
+  const line = (version.stdout || version.stderr || "").split("\n")[0]?.trim() || "available";
+  return { name: "espeak-ng", installed: true, required: true, detail: `${line}. Binary: ${binary}` };
 }
 
 function command(name: string, bin: string, args: string[], required: boolean): ToolHealth {

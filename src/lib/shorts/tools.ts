@@ -30,10 +30,10 @@ export const TOOL_INVENTORY: ToolRecord[] = [
     url: "https://github.com/espeak-ng/espeak-ng",
     license: "GPL-3.0 for the program.",
     commercial: "Speech you generate is not a copy of the GPL source. If you redistribute the espeak-ng program, follow GPL-3.0. The Short itself is not licensed as GPL by this use.",
-    requirements: "espeak-ng on PATH. English voice data ships with the package.",
+    requirements: "espeak-ng on PATH, or C:\\Program Files\\eSpeak NG\\espeak-ng.exe. A female English voice must be in its voice list.",
     hardware: "Negligible RAM. No GPU. No voice-model download.",
-    status: "Selected. Every Short uses the same female English voice, en-us+f3. Piper is not installed, so no neural voice was added.",
-    agentUse: "Yes. The voice agent calls en-us+f3 and keeps the wav beside the mp4.",
+    status: "Selected. The renderer reads espeak-ng --voices and uses one female English voice. It stops if that voice cannot speak. Piper is not installed.",
+    agentUse: "Yes. The voice agent keeps the wav and voice.json beside the mp4.",
     selected: true,
   },
   {

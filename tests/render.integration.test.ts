@@ -32,6 +32,7 @@ describe("local renderer", () => {
     if (!result.videoId) return;
     const video = store.getVideo(result.videoId);
     expect(video?.status).toBe("approved");
+    expect(video?.quality?.checks.find((item) => item.id === "female_voice")?.passed).toBe(true);
     expect(video?.width).toBe(1080);
     expect(video?.height).toBe(1920);
     expect(video?.youtubeVideoId).toBeNull();

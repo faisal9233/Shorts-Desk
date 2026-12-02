@@ -7,6 +7,10 @@ const bodySchema = z.object({
   label: z.string().min(1).max(80),
   ffmpeg: z.boolean(),
   espeak: z.boolean(),
+  espeakPath: z.string().max(300).optional(),
+  espeakVoice: z.string().max(80).optional(),
+  espeakGender: z.string().max(8).optional(),
+  espeakDetail: z.string().max(400).optional(),
 });
 
 export async function POST(request: Request) {
@@ -20,6 +24,12 @@ export async function POST(request: Request) {
   store.setSetting("worker_last_seen", now);
   store.setSetting("worker_label", parsed.data.label.slice(0, 80));
   store.setSetting("worker_ffmpeg", parsed.data.ffmpeg ? "true" : "false");
-  store.setSetting("worker_espeak", parsed.data.espeak ? "true" : "false");
+  const reportedFemale = parsed.data.espeak && parsed.data.espeakGender === "F" && Boolean(parsed.data.espeakVoice);
+  const legacyReport = parsed.data.espeak && !parsed.data.espeakGender;
+  store.setSetting("worker_espeak", reportedFemale || legacyReport ? "true" : "false");
+  if (parsed.data.espeakPath) store.setSetting("worker_espeak_path", parsed.data.espeakPath.slice(0, 300));
+  if (parsed.data.espeakVoice) store.setSetting("worker_espeak_voice", parsed.data.espeakVoice.slice(0, 80));
+  if (parsed.data.espeakGender) store.setSetting("worker_espeak_gender", parsed.data.espeakGender.slice(0, 8));
+  if (parsed.data.espeakDetail) store.setSetting("worker_espeak_detail", parsed.data.espeakDetail.slice(0, 400));
   return deskJson({ ok: true, message: "Heartbeat stored.", seenAt: now });
 }

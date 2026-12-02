@@ -42,6 +42,7 @@ function engine(probe = passingProbe()): MediaEngine {
         captionsPath: join(outDir, "captions.srt"),
         probe,
         tools: ["fake-renderer"],
+        voice: { id: "en-us+female2", name: "female2", gender: "F", language: "en-us" },
         assets: [
           {
             kind: "generated",
@@ -135,6 +136,30 @@ describe("scripts and quality", () => {
     expect(report.passed).toBe(false);
     expect(report.blockedPublish).toBe(true);
     expect(report.checks.find((item) => item.id === "aspect_ratio")?.passed).toBe(false);
+  });
+
+  it("does not pass a male voice or a missing voice", () => {
+    const base = {
+      probe: passingProbe(),
+      narration: "A careful note about kettles and the steam under the lid.",
+      title: "Why a kettle lid rattles",
+      description: AI_DISCLOSURE,
+      disclosure: AI_DISCLOSURE,
+      assets: [{ kind: "generated" as const, license: "original-generated" as const, commercialUse: true as const, source: "local" }],
+      duplicate: false,
+      repetitive: false,
+      scriptAccepted: true,
+      hasMusic: false,
+    };
+    const male = runQualityChecks({ ...base, voice: { id: "en-us", name: "English_(America)", gender: "M", language: "en-us" } });
+    expect(male.passed).toBe(false);
+    expect(male.checks.find((item) => item.id === "female_voice")?.passed).toBe(false);
+    const missing = runQualityChecks({ ...base, voice: null });
+    expect(missing.passed).toBe(false);
+    expect(missing.checks.find((item) => item.id === "female_voice")?.passed).toBe(false);
+    const female = runQualityChecks({ ...base, voice: { id: "en-us+female2", name: "female2", gender: "F", language: "en-us" } });
+    expect(female.checks.find((item) => item.id === "female_voice")?.passed).toBe(true);
+    expect(female.passed).toBe(true);
   });
 });
 

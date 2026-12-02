@@ -1,4 +1,5 @@
 import { spawnSync } from "child_process";
+import { findEspeakBinary } from "./espeak-path";
 import { normalizeWorkerToken } from "./env-file";
 
 export type ToolReport = {
@@ -35,7 +36,7 @@ export function localTools(): ToolReport {
   return {
     ffmpeg: commandOk("ffmpeg", ["-version"]),
     ffprobe: commandOk("ffprobe", ["-version"]),
-    espeak: commandOk("espeak-ng", ["--version"]),
+    espeak: Boolean(findEspeakBinary()),
     python,
   };
 }
@@ -44,7 +45,7 @@ export function toolGaps(tools: ToolReport) {
   const gaps: string[] = [];
   if (!tools.ffmpeg) gaps.push("FFmpeg is not on PATH.");
   if (!tools.ffprobe) gaps.push("ffprobe is not on PATH. It is installed with FFmpeg.");
-  if (!tools.espeak) gaps.push("eSpeak NG is not on PATH.");
+  if (!tools.espeak) gaps.push("eSpeak NG was not found on PATH or in C:\\Program Files\\eSpeak NG.");
   if (!tools.python) gaps.push("Python 3 is not on PATH.");
   return gaps;
 }

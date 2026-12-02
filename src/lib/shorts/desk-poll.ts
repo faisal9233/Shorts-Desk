@@ -1,4 +1,5 @@
 import { spawnSync } from "child_process";
+import { inspectEspeak } from "./espeak";
 import { normalizeWorkerToken } from "./env-file";
 import type { TopicJob } from "./types";
 
@@ -22,13 +23,18 @@ export async function pollDesk(input: {
   if (token.length < 16) return { ok: false as const, message: "WORKER_TOKEN is missing or shorter than 16 characters." };
   const root = input.deskUrl.replace(/\/$/, "");
   const headers = { authorization: `Bearer ${token}`, "content-type": "application/json" };
+  const speech = inspectEspeak();
   const heartbeat = await fetchImpl(`${root}/api/worker/heartbeat`, {
     method: "POST",
     headers,
     body: JSON.stringify({
       label: input.label || "laptop",
       ffmpeg: commandOk("ffmpeg", ["-version"]),
-      espeak: commandOk("espeak-ng", ["--version"]),
+      espeak: speech.ok,
+      espeakPath: speech.binary || undefined,
+      espeakVoice: speech.voice || undefined,
+      espeakGender: speech.gender || undefined,
+      espeakDetail: speech.detail,
     }),
   });
   if (!heartbeat.ok) return { ok: false as const, message: "The desk refused the worker heartbeat." };

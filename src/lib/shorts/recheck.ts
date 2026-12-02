@@ -1,5 +1,7 @@
+import { readFileSync } from "fs";
+import { dirname, join } from "path";
 import { probeRendered } from "./probe";
-import { runQualityChecks } from "./quality";
+import { runQualityChecks, type NarrationVoice } from "./quality";
 import type { ShortsStore } from "./db";
 
 export async function recheckShort(store: ShortsStore, videoId: string, now = new Date()) {
@@ -26,6 +28,7 @@ export async function recheckShort(store: ShortsStore, videoId: string, now = ne
     scriptAccepted: video.script.length > 40,
     scriptReason: video.script.length > 40 ? undefined : "The stored script is too thin.",
     hasMusic: false,
+    voice: storedVoice(video.filePath),
   });
   let status = video.status;
   if (status === "failed") {
@@ -69,4 +72,14 @@ export async function recheckShort(store: ShortsStore, videoId: string, now = ne
     nextAction: "Review the queue. Nothing was uploaded.",
   });
   return { ok: true as const, message: quality.summary };
+}
+
+function storedVoice(filePath: string): NarrationVoice | null {
+  try {
+    const parsed = JSON.parse(readFileSync(join(dirname(filePath), "voice.json"), "utf8")) as Partial<NarrationVoice>;
+    if (!parsed.id || !parsed.gender || !parsed.language) return null;
+    return { id: parsed.id, name: parsed.name || parsed.id, gender: parsed.gender, language: parsed.language };
+  } catch {
+    return null;
+  }
 }

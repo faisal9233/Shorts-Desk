@@ -3,7 +3,7 @@ import { join } from "path";
 import { randomUUID } from "crypto";
 import type { ShortsStore } from "./db";
 import { publishingDecision, quotaFailure } from "./publish";
-import { runQualityChecks } from "./quality";
+import { runQualityChecks, type NarrationVoice } from "./quality";
 import { composeScript, isAutomaticNote, repetitiveAgainst } from "./script";
 import type { AgentName, Angle, MediaProbe, Scene, VideoRecord, VisualAsset } from "./types";
 import { AI_DISCLOSURE, DEFAULT_DAILY_QUOTA } from "./types";
@@ -18,6 +18,7 @@ export type RenderResult =
       probe: MediaProbe;
       tools: string[];
       assets: VisualAsset[];
+      voice: NarrationVoice;
     }
   | { ok: false; error: string; tools: string[] };
 
@@ -160,6 +161,7 @@ export async function produceShort(
     repetitive: false,
     scriptAccepted: true,
     hasMusic: false,
+    voice: rendered.voice,
   });
   writeReport(dir, video.id, quality);
   if (!quality.passed) {
