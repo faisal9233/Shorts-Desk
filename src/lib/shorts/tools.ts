@@ -32,8 +32,8 @@ export const TOOL_INVENTORY: ToolRecord[] = [
     commercial: "Speech you generate is not a copy of the GPL source. If you redistribute the espeak-ng program, follow GPL-3.0. The Short itself is not licensed as GPL by this use.",
     requirements: "espeak-ng on PATH. English voice data ships with the package.",
     hardware: "Negligible RAM. No GPU. No voice-model download.",
-    status: "Selected as the small local TTS engine. Installed here (1.51). Piper is the later upgrade, not installed yet.",
-    agentUse: "Yes. The voice agent calls it and keeps the wav beside the mp4.",
+    status: "Selected. Every Short uses the same female English voice, en-us+f3. Piper is not installed, so no neural voice was added.",
+    agentUse: "Yes. The voice agent calls en-us+f3 and keeps the wav beside the mp4.",
     selected: true,
   },
   {

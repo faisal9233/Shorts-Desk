@@ -122,7 +122,7 @@ describe("scripts and quality", () => {
   it("blocks publishing when the picture is the wrong shape", () => {
     const report = runQualityChecks({
       probe: passingProbe({ width: 1920, height: 1080 }),
-      narration: `A careful note about kettles. ${AI_DISCLOSURE}`,
+      narration: "A careful note about kettles and the steam under the lid.",
       title: "How to examine kettle lids",
       description: AI_DISCLOSURE,
       disclosure: AI_DISCLOSURE,

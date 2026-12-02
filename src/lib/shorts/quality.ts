@@ -64,7 +64,18 @@ export function runQualityChecks(input: QualityInput): QualityReport {
     check("not_duplicate", "Not a duplicate or near-duplicate", !input.duplicate && !input.repetitive, input.duplicate ? "This script identity already exists." : input.repetitive ? "The wording is too close to an existing Short." : "No close match in the library."),
     check("title", "Title is plain and on-topic", titleIsHonest(input.title, input.narration), `Title: ${input.title}`),
     check("safety", "No prohibited claim in the package", input.scriptAccepted && !/miracle cure|guaranteed income/i.test(input.description), "Policy screen ran on the topic, note, and description."),
-    check("disclosure", "AI disclosure is present", input.description.includes(AI_DISCLOSURE) && input.disclosure === AI_DISCLOSURE && input.narration.includes("AI-assisted"), "Disclosure is in the narration, description, and final scene."),
+    check(
+      "audience_script",
+      "Narration is for the audience",
+      audienceNarration(input.narration),
+      audienceNarration(input.narration) ? "The spoken script does not read production instructions." : "The narration includes an internal instruction or a spoken AI disclaimer.",
+    ),
+    check(
+      "disclosure",
+      "AI disclosure is in the upload package",
+      input.description.includes(AI_DISCLOSURE) && input.disclosure === AI_DISCLOSURE && !/ai-assisted|synthetic voice/i.test(input.narration),
+      "Disclosure stays in the description and upload metadata. It is not spoken over the hook.",
+    ),
   ];
   const passed = checks.every((item) => item.passed);
   return {
@@ -79,6 +90,12 @@ export function runQualityChecks(input: QualityInput): QualityReport {
 
 function check(id: string, label: string, passed: boolean, detail: string) {
   return { id, label, passed, detail };
+}
+
+function audienceNarration(narration: string) {
+  return !/your note says|only what you supplied|walk through the observation|leave out any number|only what you can point to|ai-assisted|synthetic voice|this short uses/i.test(
+    narration,
+  );
 }
 
 function titleIsHonest(title: string, narration: string) {

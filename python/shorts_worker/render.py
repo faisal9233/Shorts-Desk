@@ -1,4 +1,5 @@
 import json
+import math
 import shutil
 import subprocess
 from pathlib import Path
@@ -80,10 +81,201 @@ def probe_duration(path: Path) -> float:
     return float(json.loads(completed.stdout)["format"]["duration"])
 
 
+FEMALE_VOICE = "en-us+f3"
+BRAND = "EVERYDAY WHY"
+MOTIFS = {
+    "heat": ("0x1A120E", "0xE25822", "0xE2A13A"),
+    "water": ("0x0E1A22", "0x2E8C9A", "0x7ED0D8"),
+    "sky": ("0x10182A", "0x3A6FE0", "0xD6E4FF"),
+    "light": ("0x1A160E", "0xF0C14A", "0xFFF4D0"),
+    "plant": ("0x10180F", "0x3E8F4A", "0xC6E6A8"),
+    "sound": ("0x161222", "0x8A6AD8", "0xE4D8FF"),
+    "body": ("0x1A1216", "0xC46A7A", "0xF3D0D4"),
+    "earth": ("0x16140F", "0x8A6A3A", "0xE6D2A8"),
+    "motion": ("0x12141C", "0x4C6FA8", "0xE2A13A"),
+}
+MOTIF_WORDS = {
+    "heat": ("steam", "heat", "kettle", "boil", "fire", "warm", "hot"),
+    "water": ("water", "ice", "rain", "float", "liquid", "wave", "ocean"),
+    "sky": ("sky", "cloud", "air", "blue", "wind"),
+    "light": ("light", "mirror", "sun", "color", "shadow", "reflect"),
+    "plant": ("plant", "leaf", "tree", "green", "seed"),
+    "sound": ("sound", "rattle", "noise", "echo", "hear"),
+    "body": ("body", "breath", "heart", "skin", "eye"),
+    "earth": ("rock", "soil", "metal", "ground", "earth"),
+}
+
+
+def motif_for(scene: dict) -> str:
+    named = str(scene.get("kicker") or "").strip().lower()
+    if named in MOTIFS:
+        return named
+    text = str(scene.get("narration") or "").lower()
+    for name, words in MOTIF_WORDS.items():
+        if any(word in text for word in words):
+            return name
+    return "motion"
+
+
+def emphasis(text: str) -> str:
+    words = [word.strip(".,!?;:\"'") for word in text.split()]
+    long = [word for word in words if len(word) > 4]
+    return (long[0] if long else (words[0] if words else "Why")).upper()
+
+
+PLATE_W = 1280
+PLATE_H = 2160
+PLATES = {
+    "heat": {"top": (32, 16, 12), "bottom": (86, 32, 16), "glow": (226, 96, 36), "accent": (242, 186, 78), "ink": (64, 28, 18)},
+    "water": {"top": (8, 28, 42), "bottom": (10, 72, 86), "glow": (46, 150, 166), "accent": (150, 220, 224), "ink": (18, 48, 62)},
+    "sky": {"top": (10, 18, 48), "bottom": (36, 78, 150), "glow": (246, 214, 140), "accent": (214, 228, 255), "ink": (20, 36, 78)},
+    "light": {"top": (22, 16, 10), "bottom": (48, 32, 14), "glow": (255, 214, 110), "accent": (255, 244, 210), "ink": (72, 48, 18)},
+    "plant": {"top": (10, 24, 14), "bottom": (18, 58, 28), "glow": (70, 150, 72), "accent": (198, 230, 150), "ink": (16, 42, 22)},
+    "sound": {"top": (18, 14, 34), "bottom": (36, 24, 64), "glow": (150, 110, 220), "accent": (228, 214, 255), "ink": (36, 24, 58)},
+    "body": {"top": (32, 16, 22), "bottom": (64, 28, 40), "glow": (210, 110, 124), "accent": (255, 214, 214), "ink": (72, 32, 42)},
+    "earth": {"top": (22, 18, 12), "bottom": (58, 42, 24), "glow": (150, 110, 58), "accent": (230, 206, 150), "ink": (48, 34, 20)},
+    "motion": {"top": (14, 16, 28), "bottom": (24, 32, 52), "glow": (70, 110, 170), "accent": (226, 168, 64), "ink": (24, 32, 52)},
+}
+
+
+def _gradient(width: int, height: int, top: tuple[int, int, int], bottom: tuple[int, int, int]) -> bytearray:
+    buf = bytearray(width * height * 3)
+    span = max(height - 1, 1)
+    for y in range(height):
+        mix = y / span
+        color = bytes(int(top[channel] * (1 - mix) + bottom[channel] * mix) for channel in range(3))
+        start = y * width * 3
+        buf[start : start + width * 3] = color * width
+    return buf
+
+
+def _blend_disk(buf: bytearray, width: int, height: int, cx: float, cy: float, radius: float, color: tuple[int, int, int], strength: float) -> None:
+    if radius <= 1 or strength <= 0:
+        return
+    radius_sq = radius * radius
+    x0 = max(0, int(cx - radius))
+    x1 = min(width, int(cx + radius) + 1)
+    y0 = max(0, int(cy - radius))
+    y1 = min(height, int(cy + radius) + 1)
+    red, green, blue = color
+    for y in range(y0, y1):
+        dy = y - cy
+        dy2 = dy * dy
+        row = y * width
+        for x in range(x0, x1):
+            dx = x - cx
+            dist = dy2 + dx * dx
+            if dist >= radius_sq:
+                continue
+            fade = 1 - dist / radius_sq
+            alpha = strength * fade * fade
+            index = (row + x) * 3
+            keep = 1 - alpha
+            buf[index] = int(buf[index] * keep + red * alpha)
+            buf[index + 1] = int(buf[index + 1] * keep + green * alpha)
+            buf[index + 2] = int(buf[index + 2] * keep + blue * alpha)
+
+
+def _solid_disk(buf: bytearray, width: int, height: int, cx: float, cy: float, radius: float, color: tuple[int, int, int]) -> None:
+    _blend_disk(buf, width, height, cx, cy, radius, color, 1)
+    inner = radius * 0.86
+    radius_sq = inner * inner
+    x0 = max(0, int(cx - inner))
+    x1 = min(width, int(cx + inner) + 1)
+    y0 = max(0, int(cy - inner))
+    y1 = min(height, int(cy + inner) + 1)
+    red, green, blue = color
+    for y in range(y0, y1):
+        dy2 = (y - cy) * (y - cy)
+        row = y * width
+        for x in range(x0, x1):
+            if dy2 + (x - cx) * (x - cx) > radius_sq:
+                continue
+            index = (row + x) * 3
+            buf[index] = red
+            buf[index + 1] = green
+            buf[index + 2] = blue
+
+
+def _thick_line(buf: bytearray, width: int, height: int, x0: float, y0: float, x1: float, y1: float, color: tuple[int, int, int], thickness: int) -> None:
+    steps = max(int(((x1 - x0) ** 2 + (y1 - y0) ** 2) ** 0.5) // 5, 1)
+    for step in range(steps + 1):
+        mix = step / steps
+        _blend_disk(buf, width, height, x0 + (x1 - x0) * mix, y0 + (y1 - y0) * mix, thickness, color, 0.95)
+
+
+def _ring(buf: bytearray, width: int, height: int, cx: float, cy: float, radius: float, color: tuple[int, int, int]) -> None:
+    for step in range(72):
+        angle = step / 72 * 6.28318
+        _blend_disk(buf, width, height, cx + radius * math.cos(angle), cy + radius * math.sin(angle), 7, color, 0.8)
+
+
+def _paint_subject(buf: bytearray, motif: str, index: int, palette: dict) -> None:
+    width, height = PLATE_W, PLATE_H
+    glow, accent, ink = palette["glow"], palette["accent"], palette["ink"]
+    cx, cy = 640, 980 + (index % 3) * 24
+    if motif == "heat":
+        lift = 120 if index % 5 == 3 else 0
+        body = (186, 104, 52)
+        lid = (228, 164, 86)
+        _solid_disk(buf, width, height, cx, cy + 80, 150, body)
+        _solid_disk(buf, width, height, cx, cy + 96, 62, (96, 48, 24))
+        _solid_disk(buf, width, height, cx, cy - 150 - lift, 78, lid)
+        _solid_disk(buf, width, height, cx, cy - 224 - lift, 16, accent)
+        _thick_line(buf, width, height, cx + 120, cy + 10, cx + 290, cy - 80, body, 16)
+        _solid_disk(buf, width, height, cx - 200, cy + 24, 30, body)
+        if index % 5 != 1:
+            for puff in range(6):
+                _blend_disk(buf, width, height, cx + (puff % 2) * 22 - 10, cy - 250 - lift - puff * 52, 22 - puff * 2, accent, 0.42)
+        return
+    if motif == "water":
+        _thick_line(buf, width, height, 180, cy + 80, width - 180, cy + 80, accent, 8)
+        _blend_disk(buf, width, height, cx, cy - 40 - (index % 4) * 18, 110, glow, 0.9)
+        _blend_disk(buf, width, height, cx, cy - 40 - (index % 4) * 18, 48, accent, 0.55)
+        for step in range(14):
+            _blend_disk(buf, width, height, 200 + step * 64, cy + 150 + (step % 3) * 16, 10, accent, 0.45)
+        return
+    if motif == "sky":
+        _blend_disk(buf, width, height, 860, 620, 120, glow, 0.95)
+        for speck in range(18):
+            _blend_disk(buf, width, height, 160 + (speck * 67) % 980, 480 + (speck * 53) % 700, 4, accent, 0.8)
+        return
+    if motif == "light":
+        _blend_disk(buf, width, height, cx, cy, 90, glow, 1)
+        for spoke in range(8):
+            angle = spoke / 8 * 6.28318
+            _thick_line(buf, width, height, cx + 120 * math.cos(angle), cy + 120 * math.sin(angle), cx + 280 * math.cos(angle), cy + 280 * math.sin(angle), accent, 6)
+        return
+    if motif == "sound":
+        for ring in range(4):
+            _ring(buf, width, height, cx, cy, 90 + ring * 78 + index * 6, accent)
+        _blend_disk(buf, width, height, cx, cy, 28, glow, 1)
+        return
+    if motif == "plant":
+        _thick_line(buf, width, height, cx, cy + 220, cx, cy - 180, ink, 10)
+        _blend_disk(buf, width, height, cx - 70, cy - 20, 70, glow, 0.9)
+        _blend_disk(buf, width, height, cx + 74, cy - 90, 64, glow, 0.85)
+        _blend_disk(buf, width, height, cx, cy - 210, 36, accent, 0.9)
+        return
+    _blend_disk(buf, width, height, cx, cy, 210, glow, 0.82)
+    _blend_disk(buf, width, height, cx + 190, cy + 120, 84, accent, 0.75)
+    _ring(buf, width, height, cx, cy, 300, accent)
+
+
+def write_plate(path: Path, motif: str, index: int) -> None:
+    palette = PLATES.get(motif) or PLATES["motion"]
+    buf = _gradient(PLATE_W, PLATE_H, palette["top"], palette["bottom"])
+    _blend_disk(buf, PLATE_W, PLATE_H, 640, 980, 460, palette["glow"], 0.2)
+    _paint_subject(buf, motif, index, palette)
+    path.write_bytes(f"P6\n{PLATE_W} {PLATE_H}\n255\n".encode("ascii") + buf)
+
+
 def synthesize(text: str, wav: Path) -> None:
     if not shutil.which("espeak-ng"):
         raise RuntimeError("espeak-ng is not installed. Narration was not created and no video was rendered.")
-    run(["espeak-ng", "-v", "en", "-s", "168", "-w", str(wav), text])
+    if FEMALE_VOICE != "en-us+f3":
+        raise RuntimeError("Narration must use the one female English voice. No video was rendered.")
+    run(["espeak-ng", "-v", FEMALE_VOICE, "-s", "148", "-p", "38", "-w", str(wav), text])
 
 
 def fit_audio(wav: Path, outdir: Path) -> Path:
@@ -120,49 +312,80 @@ def render_short(spec: dict, outdir: Path) -> dict:
     captions = outdir / "captions.srt"
     write_srt(scenes, duration, captions)
     font = ffmpeg_path(find_font())
-    filters: list[str] = []
+    caption_filters: list[str] = []
     weights = [max(len(scene.get("narration") or ""), 1) for scene in scenes]
     total = sum(weights)
     cursor = 0.0
-    colors = ["0x1c1915", "0x241f18", "0x1a2220", "0x221c18", "0x181c22"]
+    brand_file = outdir / "brand.txt"
+    brand_file.write_text(BRAND, encoding="utf-8")
+    caption_filters.append(
+        f"drawtext=fontfile='{font}':textfile='{ffmpeg_path(brand_file)}':fontsize=28:fontcolor=0xE2A13A@0.9:x=72:y=86"
+    )
+    clips: list[Path] = []
     for index, scene in enumerate(scenes):
         end = duration if index == len(scenes) - 1 else cursor + duration * (weights[index] / total)
         enable = f"between(t\\,{cursor:.3f}\\,{end:.3f})"
-        filters.append(
-            f"drawbox=x=0:y=0:w=iw:h=ih:color={colors[index % len(colors)]}:t=fill:enable='{enable}'"
+        plate = outdir / f"plate-{index}.ppm"
+        write_plate(plate, motif_for(scene), index)
+        clip = outdir / f"clip-{index}.mp4"
+        phase = index * 0.9
+        run(
+            [
+                "ffmpeg",
+                "-y",
+                "-loop",
+                "1",
+                "-i",
+                str(plate),
+                "-vf",
+                f"crop=1080:1920:x='70+50*sin(t/2.6+{phase:.2f})':y='90+40*sin(t/3.2+{phase:.2f})',fps=30,vignette=PI/5",
+                "-t",
+                f"{max(end - cursor, 0.4):.3f}",
+                "-an",
+                "-c:v",
+                "libx264",
+                "-preset",
+                "ultrafast",
+                "-pix_fmt",
+                "yuv420p",
+                str(clip),
+            ]
         )
-        kicker_file = outdir / f"kicker-{index}.txt"
-        head_file = outdir / f"head-{index}.txt"
-        body_file = outdir / f"body-{index}.txt"
-        kicker_file.write_text((scene.get("kicker") or "")[:48], encoding="utf-8")
-        head_file.write_text(wrap_lines(scene.get("heading") or "", 18, 3), encoding="utf-8")
-        body_file.write_text(wrap_lines(scene.get("body") or "", 28, 8), encoding="utf-8")
+        clips.append(clip)
+        caption_filters.append(f"drawbox=x=64:y=1420:w=952:h=390:color=0x12141C@0.62:t=fill:enable='{enable}'")
+        word_file = outdir / f"word-{index}.txt"
+        caption_file = outdir / f"caption-{index}.txt"
+        word_file.write_text(emphasis(scene.get("narration") or ""), encoding="utf-8")
+        caption_file.write_text(wrap_lines(scene.get("narration") or "", 28, 4), encoding="utf-8")
         common = f"fontfile='{font}':enable='{enable}'"
-        filters.append(
-            f"drawtext={common}:textfile='{ffmpeg_path(kicker_file)}':fontsize=34:fontcolor=0xE2A13A:x=96:y=240"
+        caption_filters.append(
+            f"drawtext={common}:textfile='{ffmpeg_path(word_file)}':fontsize=54:fontcolor=0xE2A13A:x=96:y=1460"
         )
-        filters.append(
-            f"drawtext={common}:textfile='{ffmpeg_path(head_file)}':fontsize=64:fontcolor=0xF4EFE6:x=96:y=320:line_spacing=8"
-        )
-        filters.append(
-            f"drawtext={common}:textfile='{ffmpeg_path(body_file)}':fontsize=40:fontcolor=0xE4DCCC:x=96:y=640:line_spacing=12"
+        caption_filters.append(
+            f"drawtext={common}:textfile='{ffmpeg_path(caption_file)}':fontsize=40:fontcolor=0xF6F1E8:x=96:y=1550:line_spacing=10"
         )
         cursor = end
+    playlist = outdir / "clips.txt"
+    playlist.write_text("".join(f"file '{str(clip).replace(chr(92), '/')}'\n" for clip in clips), encoding="utf-8")
+    joined = outdir / "joined.mp4"
+    run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(playlist), "-c", "copy", str(joined)])
     video = outdir / "video.mp4"
     run(
         [
             "ffmpeg",
             "-y",
-            "-f",
-            "lavfi",
             "-i",
-            f"color=c=0x14120e:s=1080x1920:r=30:d={duration:.3f}",
+            str(joined),
             "-i",
             str(fitted),
+            "-map",
+            "0:v:0",
+            "-map",
+            "1:a:0",
             "-vf",
-            ",".join(filters),
+            ",".join(caption_filters),
             "-af",
-            "loudnorm=I=-18:TP=-2:LRA=11,alimiter=limit=0.71:level=disabled",
+            "loudnorm=I=-16:TP=-2:LRA=11,alimiter=limit=0.79:level=disabled",
             "-c:v",
             "libx264",
             "-preset",
@@ -191,7 +414,7 @@ def render_short(spec: dict, outdir: Path) -> dict:
                 "kind": "generated",
                 "license": "original-generated",
                 "commercialUse": True,
-                "source": "FFmpeg frames drawn on this computer. No stock clips and no music bed.",
+                "source": "FFmpeg frames and one female espeak-ng voice, generated on this computer. No stock clips and no music bed.",
             }
         ],
     }

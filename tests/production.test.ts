@@ -40,7 +40,9 @@ describe("topic-only production", () => {
     if (!composed.ok) return;
     expect(composed.narration).not.toContain("Your note says");
     expect(composed.narration).not.toContain("Leave out any number");
-    expect(composed.narration).toContain("AI-assisted");
+    expect(composed.narration).not.toMatch(/ai-assisted|synthetic voice/i);
+    expect(composed.description).toContain("AI-assisted");
+    expect(composed.narration.toLowerCase()).toContain("why");
     expect(composed.scenes.length).toBeGreaterThanOrEqual(4);
     expect(composed.title.length).toBeGreaterThan(0);
   });

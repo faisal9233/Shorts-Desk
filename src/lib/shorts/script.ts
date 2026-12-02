@@ -67,14 +67,10 @@ function condense(note: string, max = 320) {
   return `${(end > 80 ? sliced.slice(0, end) : sliced).trim()}.`;
 }
 
-function titleFor(topic: string, angle: Angle) {
+function titleFor(topic: string) {
   const compact = topic.replace(/\s+/g, " ").trim();
-  const clipped = compact.length > 62 ? `${compact.slice(0, 61).trim()}…` : compact;
-  if (angle === "misconception") return `Check the claim: ${clipped}`.slice(0, 90);
-  if (angle === "limitation") return `What ${clipped} does not prove`.slice(0, 90);
-  if (angle === "comparison") return `${clipped}: source versus recap`.slice(0, 90);
-  if (angle === "worked_example") return `One check for ${clipped}`.slice(0, 90);
-  return `How to examine ${clipped}`.slice(0, 90);
+  const clipped = compact.length > 78 ? `${compact.slice(0, 77).trim()}…` : compact;
+  return clipped.charAt(0).toUpperCase() + clipped.slice(1);
 }
 
 export function internalSourceNote(topic: string) {
@@ -114,8 +110,8 @@ export function composeScript(input: {
   }
   const automatic = isAutomaticNote(topic, sourceNotes);
   const angle = input.angle && ANGLES.includes(input.angle) ? input.angle : pickAngle(topic, sourceNotes);
-  const note = condense(sourceNotes, 160);
-  const scenes = automatic ? viewerScenes(angle, topic, niche) : scenesFor(angle, topic, niche, note);
+  const observation = automatic ? null : audienceObservation(sourceNotes);
+  const scenes = everydayScenes(topic, observation);
   const narration = scenes.map((scene) => scene.narration).join(" ");
   const identity = contentIdentity(narration);
   const brief: TopicBrief = {
@@ -123,16 +119,10 @@ export function composeScript(input: {
     niche,
     angle,
     sourceNote: sourceNotes,
-    claimBoundary: "The spoken claim stays inside the topic. No extra statistics were added.",
+    claimBoundary: "The spoken claim stays inside established everyday science. No extra statistics were added.",
   };
-  const title = titleFor(topic, angle);
-  const description = [
-    automatic ? `A short explanation of ${topic}.` : `A careful look at ${topic} for the ${niche} channel.`,
-    automatic ? brief.claimBoundary : `Source note used in the narration: ${note}`,
-    automatic ? AI_DISCLOSURE : brief.claimBoundary,
-    automatic ? "#Shorts" : AI_DISCLOSURE,
-    ...(automatic ? [] : ["#Shorts"]),
-  ].join("\n\n");
+  const title = titleFor(topic);
+  const description = [`Everyday Why. ${title}`, scenes[0]?.narration || title, brief.claimBoundary, AI_DISCLOSURE, "#Shorts"].join("\n\n");
   const tags = uniqueTags(["Shorts", niche, ...contentWords(topic).slice(0, 4), angle.replace("_", " ")]);
   return {
     ok: true as const,
@@ -153,145 +143,121 @@ function pickAngle(topic: string, note: string): Angle {
   return ANGLES[hash % ANGLES.length] ?? "mechanism";
 }
 
-function viewerScenes(angle: Angle, topic: string, niche: string): Scene[] {
-  const opener = sceneOpen(angle, topic);
-  const check = sceneCheck(angle);
+const INSTRUCTION = /your note says|only what you supplied|walk through|leave out any number|this short uses ai-assisted|made with ai tools|do not narrate|production instruction/i;
+
+function audienceObservation(note: string) {
+  const clean = condense(note, 160);
+  if (clean.length < 40 || INSTRUCTION.test(clean)) return null;
+  return /[.!?]$/.test(clean) ? clean : `${clean}.`;
+}
+
+function scene(motif: string, heading: string, narration: string): Scene {
+  return { kicker: motif, heading, body: heading, narration };
+}
+
+function everydayScenes(topic: string, observation: string | null): Scene[] {
+  const known = knownScience(topic);
+  if (known) {
+    if (!observation) return known;
+    const next = known.slice();
+    next[3] = scene(known[3]?.kicker || "motion", "What you can see", observation);
+    return next;
+  }
+  return conservativeScenes(topic, observation);
+}
+
+function questionLine(topic: string) {
+  const compact = topic.replace(/\s+/g, " ").trim().replace(/[.?!]+$/, "");
+  return `${compact.charAt(0).toUpperCase()}${compact.slice(1)}?`;
+}
+
+function knownScience(topic: string): Scene[] | null {
+  const text = topic.toLowerCase();
+  const question = questionLine(topic);
+  if (/\bkettle\b|\blid\b/.test(text) && /rattl|boil|steam/.test(text)) {
+    return [
+      scene("heat", "Steam", "That rattle is steam looking for a way out."),
+      scene("heat", "The question", question),
+      scene("water", "Steam needs room", "As water becomes steam, the vapor needs more room than the liquid did."),
+      scene("heat", "The loose lid", "The steam presses on the loose lid until a gap opens and some vapor escapes."),
+      scene("heat", "The payoff", "Each rattle is the lid lifting and settling as that steam gets out."),
+    ];
+  }
+  if (/sky/.test(text) && /blue/.test(text)) {
+    return [
+      scene("sky", "Not a paint", "The sky is not blue because space is painted blue."),
+      scene("sky", "The question", question),
+      scene("light", "Scattering", "Sunlight is a mix of colors, and air scatters the shorter blue light more than the longer red light."),
+      scene("sky", "What reaches you", "When you look away from the sun, you mostly see that scattered blue light."),
+      scene("light", "The payoff", "The blue is the sunlight the air has spread across the sky."),
+    ];
+  }
+  if (/\bice\b/.test(text) && /float/.test(text)) {
+    return [
+      scene("water", "It stays up", "Ice stays on top of water, and that is a clue about its shape."),
+      scene("water", "The question", question),
+      scene("water", "More room", "When water freezes, its molecules lock into an open structure that takes up more room."),
+      scene("water", "Lighter for its size", "The same amount of water is lighter for its size as ice than as liquid, so the solid rises."),
+      scene("water", "The payoff", "Ice floats because the frozen structure is less dense than the water around it."),
+    ];
+  }
+  if (/mirror|reflection/.test(text)) {
+    return [
+      scene("light", "The bounce", "A mirror does not store your face. It sends the light back."),
+      scene("light", "The question", question),
+      scene("light", "Smooth metal", "The backing is smooth enough that incoming light bounces off at an even angle instead of scattering."),
+      scene("light", "Your eyes", "Those bounced rays enter your eyes, and your brain reads them as a scene in front of you."),
+      scene("light", "The payoff", "The reflection is redirected light, not a picture stored in the glass."),
+    ];
+  }
+  if (/thunder|lightning/.test(text)) {
+    return [
+      scene("light", "The flash", "The flash and the rumble leave at the same moment, but they do not arrive together."),
+      scene("light", "The question", question),
+      scene("light", "Light first", "Light crosses the air far faster than sound does, so you see the lightning first."),
+      scene("sound", "Sound later", "The thunder is the sound of that same discharge, reaching you after the flash."),
+      scene("sound", "The payoff", "A longer wait means the storm is farther away. The flash and the rumble are one event."),
+    ];
+  }
+  if (/rainbow/.test(text)) {
+    return [
+      scene("light", "The arc", "A rainbow is sunlight being sorted into colors."),
+      scene("light", "The question", question),
+      scene("water", "The drops", "Sunlight enters water drops in the air, bends, and reflects inside them."),
+      scene("light", "The colors", "Different colors bend by different amounts, so they leave the drop in a spread."),
+      scene("light", "The payoff", "You see the arc where those spread colors reach your eyes."),
+    ];
+  }
+  if (/breath/.test(text) && /cold|winter|see|visible|fog/.test(text)) {
+    return [
+      scene("body", "The cloud", "That little cloud in front of your face is water, not smoke."),
+      scene("body", "The question", question),
+      scene("body", "Warm air", "The air you breathe out is warm and carries invisible water vapor."),
+      scene("water", "It cools", "Cold air cools that vapor until some of it becomes tiny liquid droplets."),
+      scene("water", "The payoff", "Those droplets scatter light, so your breath becomes visible."),
+    ];
+  }
+  if (/metal/.test(text) && /cold|colder|cool/.test(text)) {
+    return [
+      scene("earth", "The surprise", "The metal and the room can be the same temperature while the metal feels colder."),
+      scene("earth", "The question", question),
+      scene("heat", "Heat leaves", "Your skin is warmer than the room, and heat flows from your skin into whatever you touch."),
+      scene("earth", "Metal conducts", "Metal carries that heat away faster than wood, cloth, or air."),
+      scene("heat", "The payoff", "The metal feels colder because it pulls heat from your hand more quickly."),
+    ];
+  }
+  return null;
+}
+
+function conservativeScenes(topic: string, observation: string | null): Scene[] {
+  const question = /^why\b/i.test(topic) ? topic.charAt(0).toUpperCase() + topic.slice(1) : `What is actually going on with ${topic}?`;
   return [
-    {
-      kicker: niche,
-      heading: opener.heading,
-      body: topic,
-      narration: opener.narration,
-    },
-    {
-      kicker: "Hook",
-      heading: "The question worth asking",
-      body: topic,
-      narration: `The useful question in ${topic} is what you can point to, and what you still cannot.`,
-    },
-    {
-      kicker: "Check",
-      heading: check.heading,
-      body: check.body,
-      narration: check.narration,
-    },
-    {
-      kicker: "Boundary",
-      heading: "What this does not prove",
-      body: "No new numbers. No promise of views, income, or official approval.",
-      narration: "This does not add numbers the topic did not contain, and it does not promise views, income, or that a platform will approve the video.",
-    },
-    {
-      kicker: "Disclosure",
-      heading: "Made with AI tools",
-      body: "Synthetic voice. Generated frames.",
-      narration: "This short uses AI-assisted writing, a synthetic voice, and visuals generated on this computer.",
-    },
+    scene("motion", "Look closer", "There is a real cause here, and it is smaller than the mystery first sounds."),
+    scene("motion", "The question", `${question.replace(/[.?!]$/, "")}.`),
+    scene("earth", "The visible part", observation || "Start with the part you can see or feel. That observation is the clue."),
+    scene("motion", "The change", "The cause is the physical change that produces what you notice. Where that cause is not settled, this short stops."),
+    scene("light", "The payoff", "Keep the part you can check. A tidy ending is not a reason to add a cause."),
   ];
-}
-
-function scenesFor(angle: Angle, topic: string, niche: string, note: string): Scene[] {
-  const opener = sceneOpen(angle, topic);
-  return [
-    {
-      kicker: niche,
-      heading: opener.heading,
-      body: topic,
-      narration: opener.narration,
-    },
-    {
-      kicker: "Your note",
-      heading: "Only what you supplied",
-      body: note,
-      narration: `Your note says: ${note}`,
-    },
-    {
-      kicker: "Check",
-      heading: sceneCheck(angle).heading,
-      body: sceneCheck(angle).body,
-      narration: sceneCheck(angle).narration,
-    },
-    {
-      kicker: "Boundary",
-      heading: "What this does not prove",
-      body: "No new numbers. No promise of views, income, or official approval.",
-      narration:
-        "This does not add numbers you did not supply, and it does not promise views, income, or that a platform will approve the video.",
-    },
-    {
-      kicker: "Disclosure",
-      heading: "Made with AI tools",
-      body: "Synthetic voice. Generated frames. Owner-supplied note.",
-      narration: "This short uses AI-assisted writing, a synthetic voice, and visuals generated on this computer.",
-    },
-  ];
-}
-
-function sceneOpen(angle: Angle, topic: string) {
-  if (angle === "misconception") {
-    return {
-      heading: "Do not stop at the headline",
-      narration: `The headline version of ${topic} is not the check. Separate the claim you can point to from the slogan around it.`,
-    };
-  }
-  if (angle === "worked_example") {
-    return {
-      heading: "One case, checked slowly",
-      narration: `Take one case of ${topic}. Walk the observation once before you turn it into a general rule.`,
-    };
-  }
-  if (angle === "limitation") {
-    return {
-      heading: "Name the limit first",
-      narration: `Start ${topic} by saying what a single observation cannot settle.`,
-    };
-  }
-  if (angle === "comparison") {
-    return {
-      heading: "Source beside the recap",
-      narration: `Put the original source for ${topic} next to the recap, and keep only the words that survive both.`,
-    };
-  }
-  return {
-    heading: "Name the mechanism",
-    narration: `For ${topic}, name the input, the constraint, and the output before you give advice.`,
-  };
-}
-
-function sceneCheck(angle: Angle) {
-  if (angle === "misconception") {
-    return {
-      heading: "What would change your mind",
-      body: "Write the observation that would make the headline false.",
-      narration: "Write down the observation that would make the headline false. If you cannot, the Short is not ready.",
-    };
-  }
-  if (angle === "worked_example") {
-    return {
-      heading: "Trace one step",
-      body: "Say what you looked at, what you expected, and what the note actually shows.",
-      narration: "Say what you looked at, what you expected, and what the note actually shows. Leave every missing fact unknown.",
-    };
-  }
-  if (angle === "limitation") {
-    return {
-      heading: "Keep the claim small",
-      body: "A note about one case does not become a rule for every case.",
-      narration: "A note about one case does not become a rule for every case. Say the limit out loud.",
-    };
-  }
-  if (angle === "comparison") {
-    return {
-      heading: "Keep the overlap",
-      body: "If the recap adds a number the source does not have, drop the number.",
-      narration: "If a recap adds a number the source does not have, drop the number and say it is unknown.",
-    };
-  }
-  return {
-    heading: "Three parts",
-    body: "Input, constraint, output. If the constraint is missing, stop.",
-    narration: "If you cannot name the constraint, you do not have the mechanism yet. Stop there instead of filling the gap.",
-  };
 }
 
 function uniqueTags(values: string[]) {
