@@ -17,11 +17,36 @@ import threading
 from dataclasses import dataclass
 from pathlib import Path
 
+
+def trace(message: str) -> None:
+    """Append one line beside this file. This does not use stdout."""
+    path = Path(__file__).resolve().with_name("shadow-sample-run.log")
+    line = message.replace("\n", " ") + "\n"
+    fd = os.open(path, os.O_WRONLY | os.O_CREAT | os.O_APPEND, 0o644)
+    try:
+        os.write(fd, line.encode("utf-8", "replace"))
+        os.fsync(fd)
+    finally:
+        os.close(fd)
+
+
+trace(
+    "MODULE_START file="
+    + str(Path(__file__).resolve())
+    + " cwd="
+    + os.getcwd()
+    + " argv="
+    + repr(sys.argv)
+    + " path0="
+    + repr(sys.path[0] if sys.path else "")
+)
+
 try:
     sys.stdout.reconfigure(line_buffering=True)
     sys.stderr.reconfigure(line_buffering=True)
 except (AttributeError, OSError):
     pass
+trace("AFTER_RECONFIGURE")
 
 
 SENTENCES = (
@@ -552,13 +577,18 @@ def probe_female2() -> int:
 
 
 def main() -> int:
+    trace("BEFORE_PARSE")
     parser = argparse.ArgumentParser()
     parser.add_argument("--out", default=None)
     parser.add_argument("--voice-only", action="store_true")
     parser.add_argument("--probe-female2", action="store_true")
     args = parser.parse_args()
+    trace("AFTER_PARSE probe=" + str(args.probe_female2))
     if args.probe_female2:
-        return probe_female2()
+        trace("BEFORE_PROBE")
+        result = probe_female2()
+        trace("AFTER_PROBE result=" + str(result))
+        return result
     note("Sample: starting the 3D shadow short")
     folder = sample_dir(args.out)
     final = folder / "why-shadows-grow.mp4"
