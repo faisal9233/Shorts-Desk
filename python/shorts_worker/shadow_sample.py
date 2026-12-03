@@ -5,7 +5,6 @@ data/samples/shadow-3d/why-shadows-grow.mp4.
 """
 
 import argparse
-import importlib
 import json
 import os
 import re
@@ -13,6 +12,8 @@ import shutil
 import struct
 import subprocess
 import sys
+import tempfile
+from dataclasses import dataclass
 from pathlib import Path
 
 
@@ -113,79 +114,158 @@ def fit_sentence(source: Path, destination: Path) -> None:
     run(["ffmpeg", "-y", "-i", str(source), "-ar", "22050", "-ac", "1", "-af", f"apad=whole_dur={WINDOW:.3f},atrim=0:{WINDOW:.3f}", str(destination)])
 
 
-def espeak_binary() -> str:
+# Same voice table and selection as python/shorts_worker/voice.py.
+# render.py calls select_female_english(), then:
+# espeak-ng -v <voice_id> -s 148 -w <wav> <text>
+VOICE_ROW = re.compile(r"^\s*(\d+)\s+(\S+)\s+(?:(\d+)|--)\/([MF])\s+(\S+)\s+(\S+)")
+
+
+@dataclass(frozen=True)
+class VoiceRow:
+    priority: int
+    language: str
+    age: int | None
+    gender: str
+    name: str
+    file: str
+
+
+@dataclass(frozen=True)
+class SelectedVoice:
+    binary: str
+    voice_id: str
+    name: str
+    gender: str
+    language: str
+    file: str
+
+
+def find_espeak() -> str | None:
     found = shutil.which("espeak-ng")
     if found:
         return found
+    candidates: list[Path] = []
     if os.name == "nt":
         for key in ("ProgramW6432", "ProgramFiles", "ProgramFiles(x86)"):
             root = os.environ.get(key)
             if root:
-                candidate = Path(root) / "eSpeak NG" / "espeak-ng.exe"
-                if candidate.is_file():
-                    return str(candidate)
+                candidates.append(Path(root) / "eSpeak NG" / "espeak-ng.exe")
         local = os.environ.get("LOCALAPPDATA")
         if local:
             packages = Path(local) / "Microsoft" / "WinGet" / "Packages"
             if packages.is_dir():
                 for entry in packages.iterdir():
-                    if not entry.name.startswith("eSpeak-NG.eSpeak-NG"):
-                        continue
-                    for candidate in (entry / "espeak-ng.exe", entry / "eSpeak NG" / "espeak-ng.exe"):
-                        if candidate.is_file():
-                            return str(candidate)
-    raise SystemExit("eSpeak NG was not found. No video was made. A male voice was not used.")
+                    if entry.name.startswith("eSpeak-NG.eSpeak-NG"):
+                        candidates.append(entry / "espeak-ng.exe")
+                        candidates.append(entry / "eSpeak NG" / "espeak-ng.exe")
+    else:
+        candidates.extend([Path("/usr/bin/espeak-ng"), Path("/usr/local/bin/espeak-ng")])
+    for path in candidates:
+        if path.is_file():
+            return str(path)
+    return None
 
 
-def female_voice() -> dict:
-    """Use voice.py when this laptop has it. Otherwise read FEMALE_VOICE from render.py.
-
-    render.py is not imported, so the flat renderer never runs.
-    """
-    voice_py = Path(__file__).with_name("voice.py")
-    if voice_py.is_file():
-        selected = importlib.import_module("shorts_worker.voice").select_female_english()
-        if selected.gender != "F" or not str(selected.language).startswith("en"):
-            raise SystemExit("The voice selector did not return a female English voice. No video was made.")
-        return {"binary": selected.binary, "id": selected.voice_id, "language": selected.language, "name": selected.name, "pitch": None}
-    render_py = Path(__file__).with_name("render.py")
-    if not render_py.is_file():
-        raise SystemExit("No female English voice implementation was found. No video was made.")
-    match = re.search(r'^FEMALE_VOICE\s*=\s*"([^"]+)"', render_py.read_text(encoding="utf-8"), re.M)
-    if not match:
-        raise SystemExit("render.py has no FEMALE_VOICE setting, and voice.py is absent. No video was made. A male voice was not used.")
-    voice_id = match.group(1)
-    if not voice_id.startswith("en") or "+f" not in voice_id:
-        raise SystemExit(f"The renderer voice {voice_id} is not female English. No video was made.")
-    binary = espeak_binary()
-    variant = voice_id.split("+", 1)[1]
-    listed = subprocess.run([binary, "--voices=variant"], capture_output=True, text=True)
-    if listed.returncode != 0:
-        raise SystemExit("eSpeak NG could not list voices. No video was made.")
-    female = False
-    for line in listed.stdout.splitlines():
-        parts = line.split()
-        if len(parts) >= 4 and parts[1] == "variant" and parts[3] == variant and parts[2].endswith("/F"):
-            female = True
-            break
-    if not female:
-        raise SystemExit(f"eSpeak NG did not list {voice_id} as a female voice. No video was made.")
-    return {"binary": binary, "id": voice_id, "language": voice_id.split("+", 1)[0], "name": voice_id, "pitch": "38"}
+def parse_voice_table(text: str) -> list[VoiceRow]:
+    rows: list[VoiceRow] = []
+    for line in text.splitlines():
+        match = VOICE_ROW.match(line)
+        if not match:
+            continue
+        rows.append(
+            VoiceRow(
+                priority=int(match.group(1)),
+                language=match.group(2),
+                age=int(match.group(3)) if match.group(3) else None,
+                gender=match.group(4),
+                name=match.group(5),
+                file=match.group(6),
+            )
+        )
+    return rows
 
 
-def narrate(folder: Path, voice: dict) -> Path:
+def _voices(binary: str, kind: str) -> list[VoiceRow]:
+    completed = subprocess.run([binary, f"--voices={kind}"], capture_output=True, text=True)
+    if completed.returncode != 0:
+        raise SystemExit((completed.stderr or completed.stdout or "espeak-ng could not list voices.").strip())
+    return parse_voice_table(completed.stdout)
+
+
+def _speaks(binary: str, voice_id: str) -> bool:
+    handle = tempfile.NamedTemporaryFile(suffix=".wav", delete=False)
+    handle.close()
+    path = Path(handle.name)
+    try:
+        completed = subprocess.run(
+            [binary, "-v", voice_id, "-s", "148", "-w", str(path), "A clear English sentence."],
+            capture_output=True,
+            text=True,
+        )
+        return completed.returncode == 0 and path.exists() and path.stat().st_size > 1000
+    finally:
+        path.unlink(missing_ok=True)
+
+
+def select_female_english() -> SelectedVoice:
+    program = find_espeak()
+    if not program:
+        raise SystemExit(
+            "eSpeak NG was not found on PATH or in C:\\Program Files\\eSpeak NG. "
+            "No video was made. A male voice was not used."
+        )
+    english = _voices(program, "en")
+    variants = _voices(program, "variant")
+    native = [
+        row
+        for row in english
+        if row.gender == "F" and row.language.startswith("en") and row.file.startswith("gmw/")
+    ]
+    native.sort(key=lambda row: (0 if row.language == "en-us" else 1, row.priority, row.name))
+    for row in native:
+        if _speaks(program, row.language):
+            return SelectedVoice(program, row.language, row.name, "F", row.language, row.file)
+    bases = [row for row in english if row.language in {"en-us", "en-gb", "en"} and row.file.startswith("gmw/")]
+    bases.sort(key=lambda row: (0 if row.language == "en-us" else 1 if row.language == "en-gb" else 2, row.priority))
+    base = bases[0] if bases else None
+    females = [
+        row
+        for row in variants
+        if row.gender == "F" and row.language == "variant" and row.name.lower().startswith("female") and (row.age is None or row.age < 60)
+    ]
+    females.sort(key=lambda row: row.name.lower())
+    if base:
+        for row in females:
+            voice_id = f"{base.language}+{row.name}"
+            if _speaks(program, voice_id):
+                return SelectedVoice(program, voice_id, row.name, "F", base.language, row.file)
+    tried = ", ".join(row.name for row in females) or "none"
+    raise SystemExit(
+        f"eSpeak NG is at {program}, but no female English voice from its voice list could speak. "
+        f"Female variants checked: {tried}. No video was made. A male voice was not used."
+    )
+
+
+def female_voice() -> SelectedVoice:
+    selected = select_female_english()
+    if selected.gender != "F" or not selected.language.startswith("en"):
+        raise SystemExit("Narration requires a female English voice. No video was made. A male voice was not used.")
+    return selected
+
+
+def narrate(folder: Path, voice: SelectedVoice) -> Path:
     pieces: list[Path] = []
     cues: list[str] = []
     for index, sentence in enumerate(SENTENCES):
         raw = folder / f"line-{index}.wav"
         fitted = folder / f"line-{index}-fit.wav"
-        command = [voice["binary"], "-v", voice["id"], "-s", "148"]
-        if voice["pitch"]:
-            command.extend(["-p", voice["pitch"]])
-        command.extend(["-w", str(raw), sentence])
-        completed = subprocess.run(command, capture_output=True, text=True)
+        completed = subprocess.run(
+            [voice.binary, "-v", voice.voice_id, "-s", "148", "-w", str(raw), sentence],
+            capture_output=True,
+            text=True,
+        )
         if completed.returncode != 0 or not wav_is_speech(raw):
-            raise SystemExit(f"The female English voice {voice['id']} did not speak. No video was made.")
+            raise SystemExit(f"The female English voice {voice.voice_id} did not speak. No video was made. A male voice was not used.")
         fit_sentence(raw, fitted)
         pieces.append(fitted)
         start = index * WINDOW
@@ -198,7 +278,7 @@ def narrate(folder: Path, voice: dict) -> Path:
         raise SystemExit("The joined narration is silent. No video was made.")
     (folder / "captions.srt").write_text("\n".join(cues), encoding="utf-8")
     (folder / "voice.json").write_text(
-        json.dumps({"gender": "F", "language": voice["language"], "id": voice["id"], "name": voice["name"]}),
+        json.dumps({"gender": voice.gender, "language": voice.language, "id": voice.voice_id, "name": voice.name, "file": voice.file}),
         encoding="utf-8",
     )
     return narration
