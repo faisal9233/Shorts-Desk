@@ -1,7 +1,6 @@
 import { timingSafeEqual } from "crypto";
 import { mkdirSync, writeFileSync } from "fs";
 import { join, resolve, sep } from "path";
-import { dailyLimitMessage } from "./channels";
 import { normalizeWorkerToken } from "./env-file";
 import type { ShortsStore } from "./db";
 import { startOfSgtDay } from "./time";
@@ -41,10 +40,6 @@ export function queueRemoteJob(
   if (!channel) return { ok: false as const, message: "Channel not found." };
   if (channel.activation !== "pilot") {
     return { ok: false as const, message: "Only the pilot channel can queue a Short." };
-  }
-  const kept = store.generationUsed(channel.id, now);
-  if (kept >= channel.dailyTarget) {
-    return { ok: false as const, message: dailyLimitMessage({ name: channel.name, kept, published: store.publishedToday(channel.id, now), target: channel.dailyTarget }) };
   }
   const queued = store.listTopics().find((job) => job.channelId === channel.id && sameTopic(job.topic, input.topic) && (job.status === "pending" || job.status === "claimed"));
   if (queued) {

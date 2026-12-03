@@ -143,9 +143,7 @@ export function describeDailyRun(store: ShortsStore, now = new Date()) {
   const status: "idle" | "queued" | "creating" | "finished" = !batch ? "idle" : creating ? (items.some((item) => item.jobStatus === "claimed") ? "creating" : "queued") : "finished";
   const targetNote = !channel
     ? ""
-    : targetReached
-      ? dailyLimitMessage({ name: channel.name, kept: keptToday, published: publishedToday, target: dailyTarget })
-      : `${keptToday} of ${dailyTarget} generated today. ${publishedToday} uploaded. The generation count resets at midnight Singapore time. YouTube's upload quota is counted separately.`;
+    : `${keptToday} generated today. ${publishedToday} uploaded. Create Video is not stopped by the daily count. YouTube's upload quota is counted separately.`;
   const failedVideos = videos.filter((video) => video.status === "failed");
   const failedTopics = topics.filter((job) => job.status === "failed" && !failedVideos.some((video) => video.id === job.resultVideoId));
   return {

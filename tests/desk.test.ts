@@ -377,7 +377,7 @@ describe("status transitions and oauth", () => {
 });
 
 describe("pipeline slots", () => {
-  it("stops the fourth Short on the same Singapore day", async () => {
+  it("allows another Short after the daily count on the same Singapore day", async () => {
     const { store, dir } = openStore();
     const created = store.createChannel({ name: "Pilot explainers", niche: "careful explanations" });
     if (!created.ok) return;
@@ -404,13 +404,12 @@ describe("pipeline slots", () => {
     }
     const fourth = await produceShort(
       store,
-      { channelId: created.channel.id, topic: "why a fourth kettle short is too many", sourceNotes: note, outDir: dir },
+      { channelId: created.channel.id, topic: "how a loose window rattles when the wind changes", sourceNotes: note, outDir: dir },
       engine(),
       now,
     );
-    expect(fourth.ok).toBe(false);
-    expect(fourth.message).toMatch(/target of 3/);
-    expect(fourth.message).toMatch(/midnight Singapore time/);
+    expect(fourth.ok, fourth.message).toBe(true);
+    expect(store.uploadArmed()).toBe(false);
     const fromDesk = await produceShort(
       store,
       { channelId: created.channel.id, topic: "how a shadow gets longer when the light moves lower", sourceNotes: note, outDir: dir, deskQueued: true },

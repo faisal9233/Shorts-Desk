@@ -1,7 +1,6 @@
 import { mkdirSync, writeFileSync } from "fs";
 import { join } from "path";
 import { randomUUID } from "crypto";
-import { dailyLimitMessage } from "./channels";
 import type { ShortsStore } from "./db";
 import { publishingDecision, quotaFailure } from "./publish";
 import { runQualityChecks, type NarrationVoice } from "./quality";
@@ -48,13 +47,6 @@ export async function produceShort(
   if (!channel) return { ok: false as const, message: "Channel not found." };
   if (channel.activation !== "pilot") {
     return { ok: false as const, message: "Only the pilot channel can produce Shorts. Standby channels stay off until you replace the pilot." };
-  }
-  const kept = store.generationUsed(channel.id, now);
-  if (!input.deskQueued && kept >= channel.dailyTarget) {
-    return {
-      ok: false as const,
-      message: dailyLimitMessage({ name: channel.name, kept, published: store.publishedToday(channel.id, now), target: channel.dailyTarget }),
-    };
   }
   const today = store.listVideos().filter((video) => video.channelId === channel.id && sameTopic(video.topic, input.topic) && new Date(video.createdAt).getTime() >= startOfSgtDay(now).getTime());
   const existing = today.find((video) => video.status !== "failed" && video.status !== "draft");
