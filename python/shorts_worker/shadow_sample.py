@@ -17,6 +17,12 @@ import threading
 from dataclasses import dataclass
 from pathlib import Path
 
+try:
+    sys.stdout.reconfigure(line_buffering=True)
+    sys.stderr.reconfigure(line_buffering=True)
+except (AttributeError, OSError):
+    pass
+
 
 SENTENCES = (
     "When the light is high above the post, the shadow on the ground stays short.",
@@ -489,11 +495,70 @@ def accept(path: Path) -> None:
         raise SystemExit("The finished narration is too quiet. The file was removed.")
 
 
+def probe_female2() -> int:
+    """Speak one sentence with the installed Windows eSpeak and en-us+female2.
+
+    This does not list other voices, does not choose a male voice, and does not start Blender.
+    """
+    print("Probe: starting", flush=True)
+    exe = Path(r"C:\Program Files\eSpeak NG\espeak-ng.EXE")
+    voice_id = "en-us+female2"
+    sentence = "A short shadow."
+    print(f"Probe: executable {exe}", flush=True)
+    print(f"Probe: executable_exists {exe.is_file()}", flush=True)
+    if not exe.is_file():
+        print("Probe: stopped because that executable is missing. No other voice was tried. Blender was not started.", flush=True)
+        return 1
+    wav = repo_root() / "data" / "samples" / "shadow-3d" / "female2-probe.wav"
+    print(f"Probe: wav {wav}", flush=True)
+    wav.parent.mkdir(parents=True, exist_ok=True)
+    wav.unlink(missing_ok=True)
+    command = [str(exe), "-v", voice_id, "-s", "148", "-w", str(wav), sentence]
+    print("Probe: command " + subprocess.list2cmdline(command), flush=True)
+    print("Probe: launching, limit 15 seconds", flush=True)
+    process = subprocess.Popen(
+        command,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+        stdin=subprocess.DEVNULL,
+        text=True,
+        errors="replace",
+    )
+    print(f"Probe: pid {process.pid}", flush=True)
+    timed_out = False
+    try:
+        stdout, stderr = process.communicate(timeout=15)
+    except subprocess.TimeoutExpired:
+        timed_out = True
+        print("Probe: timed out, stopping the process", flush=True)
+        process.kill()
+        stdout, stderr = process.communicate()
+    code = process.returncode
+    exists = wav.is_file()
+    size = wav.stat().st_size if exists else 0
+    print("--- stdout ---", flush=True)
+    print(stdout if stdout else "(empty)", flush=True)
+    print("--- stderr ---", flush=True)
+    print(stderr if stderr else "(empty)", flush=True)
+    print(f"Probe: exit_code {code}", flush=True)
+    print(f"Probe: timed_out {timed_out}", flush=True)
+    print(f"Probe: wav_exists {exists}", flush=True)
+    print(f"Probe: wav_bytes {size}", flush=True)
+    print(f"Probe: voice {voice_id}", flush=True)
+    print("Probe: finished. Blender was not started. No male voice was used.", flush=True)
+    if timed_out or not exists or size <= 0:
+        return 1
+    return 0
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--out", default=None)
     parser.add_argument("--voice-only", action="store_true")
+    parser.add_argument("--probe-female2", action="store_true")
     args = parser.parse_args()
+    if args.probe_female2:
+        return probe_female2()
     note("Sample: starting the 3D shadow short")
     folder = sample_dir(args.out)
     final = folder / "why-shadows-grow.mp4"
