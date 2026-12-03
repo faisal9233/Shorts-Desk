@@ -17,6 +17,10 @@ SUN_MID = 0.72
 SUN_LOW = 1.22
 
 
+def say(message: str) -> None:
+    print(message, flush=True)
+
+
 def arguments() -> Path:
     raw = sys.argv[sys.argv.index("--") + 1 :] if "--" in sys.argv else []
     if len(raw) != 2 or raw[0] != "--out":
@@ -81,10 +85,16 @@ def ease(obj: bpy.types.Object) -> None:
             point.easing = "EASE_IN_OUT"
 
 
+def report_frame(scene, *_args) -> None:
+    say(f"Blender scene: frame {scene.frame_current} of {FRAMES}")
+
+
 def build(destination: Path) -> None:
+    say(f"Blender scene: building {destination}")
     clear_scene()
     scene = bpy.context.scene
     engine = use_eevee(scene)
+    say(f"Blender scene: engine {engine}, {FRAMES} frames at 1080x1920")
     scene.render.resolution_x = 1080
     scene.render.resolution_y = 1920
     scene.render.resolution_percentage = 100
@@ -161,11 +171,16 @@ def build(destination: Path) -> None:
             pass
     scene.render.filepath = str(destination)
     scene.render.use_file_extension = False
+    handlers = getattr(bpy.app, "handlers", None)
+    if handlers is not None and hasattr(handlers, "render_pre"):
+        handlers.render_pre.append(report_frame)
+    say("Blender scene: rendering the animation")
     bpy.ops.render.render(animation=True)
     if not destination.is_file() or destination.stat().st_size < 100_000:
         raise SystemExit("Blender finished without a 3D movie. No flat picture was made.")
-    print("SHADOW_SAMPLE_JSON:" + json.dumps({"ok": True, "engine": engine, "frames": FRAMES, "silent": str(destination)}))
+    say("SHADOW_SAMPLE_JSON:" + json.dumps({"ok": True, "engine": engine, "frames": FRAMES, "silent": str(destination)}))
 
 
 if __name__ == "__main__":
     build(arguments())
+    sys.exit(0)

@@ -13,6 +13,7 @@ import struct
 import subprocess
 import sys
 import tempfile
+import threading
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -25,6 +26,13 @@ SENTENCES = (
 )
 WINDOW = 6.0
 BLENDER_PATH = Path(r"C:\Program Files\Blender Foundation\Blender 5.3\blender.exe")
+VOICE_LIST_TIMEOUT = 30
+VOICE_PROBE_TIMEOUT = 20
+SPEAK_TIMEOUT = 30
+BLENDER_VERSION_TIMEOUT = 90
+BLENDER_RENDER_TIMEOUT = 20 * 60
+FFMPEG_TIMEOUT = 180
+PROBE_TIMEOUT = 30
 
 
 def repo_root() -> Path:
@@ -42,41 +50,115 @@ def sample_dir(requested: str | None) -> Path:
     return required
 
 
-def run(args: list[str]) -> subprocess.CompletedProcess[str]:
-    completed = subprocess.run(args, capture_output=True, text=True)
+def note(message: str) -> None:
+    print(message, flush=True)
+
+
+def _tail(text: str | None) -> str:
+    return (text or "").strip()[-1800:]
+
+
+def run(args: list[str], stage: str, timeout: float) -> subprocess.CompletedProcess[str]:
+    note(f"{stage}: starting")
+    try:
+        completed = subprocess.run(
+            args,
+            capture_output=True,
+            text=True,
+            timeout=timeout,
+            stdin=subprocess.DEVNULL,
+            errors="replace",
+        )
+    except subprocess.TimeoutExpired as exc:
+        detail = _tail(exc.stderr if isinstance(exc.stderr, str) else None) or _tail(exc.stdout if isinstance(exc.stdout, str) else None)
+        if detail:
+            note(detail)
+        raise SystemExit(f"{stage} timed out after {int(timeout)} seconds.") from exc
     if completed.returncode != 0:
-        tail = (completed.stderr or completed.stdout or "command failed")[-1800:]
-        raise RuntimeError(tail)
+        detail = _tail(completed.stderr) or _tail(completed.stdout) or "command failed"
+        note(detail)
+        raise SystemExit(f"{stage} failed.")
+    note(f"{stage}: finished")
     return completed
+
+
+def run_visible(args: list[str], stage: str, timeout: float, log_path: Path) -> str:
+    note(f"{stage}: starting (stops after {int(timeout)} seconds)")
+    process = subprocess.Popen(
+        args,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.STDOUT,
+        stdin=subprocess.DEVNULL,
+        text=True,
+        errors="replace",
+        bufsize=1,
+    )
+    lines: list[str] = []
+
+    def reader() -> None:
+        if process.stdout is None:
+            return
+        for line in process.stdout:
+            lines.append(line)
+            print(line, end="", flush=True)
+
+    thread = threading.Thread(target=reader, daemon=True)
+    thread.start()
+    timed_out = False
+    try:
+        code = process.wait(timeout=timeout)
+    except subprocess.TimeoutExpired:
+        timed_out = True
+        process.kill()
+        try:
+            process.wait(timeout=20)
+        except subprocess.TimeoutExpired:
+            pass
+        code = process.returncode if process.returncode is not None else 1
+    thread.join(timeout=5)
+    output = "".join(lines)
+    log_path.write_text(output, encoding="utf-8")
+    note(f"{stage}: output saved to {log_path}")
+    if timed_out:
+        raise SystemExit(f"{stage} timed out after {int(timeout)} seconds. Output is above and in {log_path}.")
+    if code != 0:
+        raise SystemExit(f"{stage} failed with exit code {code}. Output is above and in {log_path}.")
+    note(f"{stage}: finished")
+    return output
 
 
 def blender_executable() -> Path:
     raw = os.environ.get("BLENDER_EXE") or str(BLENDER_PATH)
     path = Path(raw)
+    note(f"Blender check: looking for {path}")
     if not path.is_file():
         raise SystemExit(f"Blender 5.3 was not found at {path}. No video was made.")
-    completed = subprocess.run([str(path), "--version"], capture_output=True, text=True)
+    completed = run([str(path), "--version"], "Blender check", BLENDER_VERSION_TIMEOUT)
     report = f"{completed.stdout}\n{completed.stderr}"
-    if completed.returncode != 0 or "Blender 5.3" not in report:
+    if "Blender 5.3" not in report:
+        note(report.strip())
         raise SystemExit("The Blender program is not version 5.3. No video was made.")
+    note(next((line.strip() for line in report.splitlines() if "Blender 5.3" in line), "Blender 5.3"))
     return path
 
 
 def render_scene(blender: Path, silent: Path) -> None:
     script = Path(__file__).with_name("blender_shadow.py")
-    completed = subprocess.run(
+    log_path = silent.with_name("blender.log")
+    output = run_visible(
         [str(blender), "--background", "--python", str(script), "--", "--out", str(silent)],
-        capture_output=True,
-        text=True,
+        "Blender render",
+        BLENDER_RENDER_TIMEOUT,
+        log_path,
     )
     marker = "SHADOW_SAMPLE_JSON:"
-    payload = next((line[len(marker) :] for line in completed.stdout.splitlines() if line.startswith(marker)), "")
-    if completed.returncode != 0 or not payload or not silent.is_file():
-        tail = (completed.stderr or completed.stdout or "Blender did not render.")[-1800:]
-        raise SystemExit(f"Blender did not render the 3D scene. The flat renderer was not used. {tail}")
+    payload = next((line[len(marker) :] for line in output.splitlines() if line.startswith(marker)), "")
+    if not payload or not silent.is_file():
+        raise SystemExit(f"Blender did not render the 3D scene. The flat renderer was not used. See {log_path}.")
     parsed = json.loads(payload)
     if not parsed.get("ok"):
         raise SystemExit("Blender did not confirm the 3D scene. The flat renderer was not used.")
+    note(f"Blender render: wrote {silent}")
 
 
 def wav_is_speech(path: Path) -> bool:
@@ -101,17 +183,18 @@ def stamp(seconds: float) -> str:
 
 
 def probe_duration(path: Path) -> float:
-    completed = run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "json", str(path)])
+    completed = run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "json", str(path)], f"Measure {path.name}", PROBE_TIMEOUT)
     return float(json.loads(completed.stdout)["format"]["duration"])
 
 
 def fit_sentence(source: Path, destination: Path) -> None:
     duration = probe_duration(source)
+    stage = f"Fit {source.name}"
     if duration > WINDOW + 0.05:
         tempo = min(duration / WINDOW, 1.8)
-        run(["ffmpeg", "-y", "-i", str(source), "-ar", "22050", "-ac", "1", "-af", f"atempo={tempo:.4f},apad=whole_dur={WINDOW:.3f},atrim=0:{WINDOW:.3f}", str(destination)])
+        run(["ffmpeg", "-y", "-i", str(source), "-ar", "22050", "-ac", "1", "-af", f"atempo={tempo:.4f},apad=whole_dur={WINDOW:.3f},atrim=0:{WINDOW:.3f}", str(destination)], stage, FFMPEG_TIMEOUT)
         return
-    run(["ffmpeg", "-y", "-i", str(source), "-ar", "22050", "-ac", "1", "-af", f"apad=whole_dur={WINDOW:.3f},atrim=0:{WINDOW:.3f}", str(destination)])
+    run(["ffmpeg", "-y", "-i", str(source), "-ar", "22050", "-ac", "1", "-af", f"apad=whole_dur={WINDOW:.3f},atrim=0:{WINDOW:.3f}", str(destination)], stage, FFMPEG_TIMEOUT)
 
 
 # Same voice table and selection as python/shorts_worker/voice.py.
@@ -143,7 +226,9 @@ class SelectedVoice:
 def find_espeak() -> str | None:
     found = shutil.which("espeak-ng")
     if found:
+        note(f"Voice: eSpeak NG at {found}")
         return found
+    note("Voice: eSpeak NG is not on PATH. Checking the usual Windows locations.")
     candidates: list[Path] = []
     if os.name == "nt":
         for key in ("ProgramW6432", "ProgramFiles", "ProgramFiles(x86)"):
@@ -186,28 +271,35 @@ def parse_voice_table(text: str) -> list[VoiceRow]:
 
 
 def _voices(binary: str, kind: str) -> list[VoiceRow]:
-    completed = subprocess.run([binary, f"--voices={kind}"], capture_output=True, text=True)
-    if completed.returncode != 0:
-        raise SystemExit((completed.stderr or completed.stdout or "espeak-ng could not list voices.").strip())
+    completed = run([binary, f"--voices={kind}"], f"Voice list {kind}", VOICE_LIST_TIMEOUT)
     return parse_voice_table(completed.stdout)
 
 
 def _speaks(binary: str, voice_id: str) -> bool:
+    note(f"Voice test: {voice_id}")
     handle = tempfile.NamedTemporaryFile(suffix=".wav", delete=False)
     handle.close()
     path = Path(handle.name)
     try:
-        completed = subprocess.run(
-            [binary, "-v", voice_id, "-s", "148", "-w", str(path), "A clear English sentence."],
-            capture_output=True,
-            text=True,
-        )
+        try:
+            completed = subprocess.run(
+                [binary, "-v", voice_id, "-s", "148", "-w", str(path), "A clear English sentence."],
+                capture_output=True,
+                text=True,
+                timeout=VOICE_PROBE_TIMEOUT,
+                stdin=subprocess.DEVNULL,
+                errors="replace",
+            )
+        except subprocess.TimeoutExpired:
+            note(f"Voice test: {voice_id} produced no speech within {VOICE_PROBE_TIMEOUT} seconds. A male voice was not used.")
+            return False
         return completed.returncode == 0 and path.exists() and path.stat().st_size > 1000
     finally:
         path.unlink(missing_ok=True)
 
 
 def select_female_english() -> SelectedVoice:
+    note("Voice: looking for eSpeak NG")
     program = find_espeak()
     if not program:
         raise SystemExit(
@@ -256,13 +348,15 @@ def female_voice() -> SelectedVoice:
 def narrate(folder: Path, voice: SelectedVoice) -> Path:
     pieces: list[Path] = []
     cues: list[str] = []
+    note(f"Narration: female English voice {voice.voice_id}")
     for index, sentence in enumerate(SENTENCES):
         raw = folder / f"line-{index}.wav"
         fitted = folder / f"line-{index}-fit.wav"
-        completed = subprocess.run(
+        note(f"Narration: sentence {index + 1} of {len(SENTENCES)}")
+        completed = run(
             [voice.binary, "-v", voice.voice_id, "-s", "148", "-w", str(raw), sentence],
-            capture_output=True,
-            text=True,
+            f"Narration sentence {index + 1}",
+            SPEAK_TIMEOUT,
         )
         if completed.returncode != 0 or not wav_is_speech(raw):
             raise SystemExit(f"The female English voice {voice.voice_id} did not speak. No video was made. A male voice was not used.")
@@ -273,7 +367,7 @@ def narrate(folder: Path, voice: SelectedVoice) -> Path:
     listing = folder / "lines.txt"
     listing.write_text("".join(f"file '{path.as_posix()}'\n" for path in pieces), encoding="utf-8")
     narration = folder / "narration.wav"
-    run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(listing), "-c", "copy", str(narration)])
+    run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(listing), "-c", "copy", str(narration)], "Join narration", FFMPEG_TIMEOUT)
     if not wav_is_speech(narration):
         raise SystemExit("The joined narration is silent. No video was made.")
     (folder / "captions.srt").write_text("\n".join(cues), encoding="utf-8")
@@ -294,7 +388,7 @@ def font_file() -> Path:
             return candidate
     found = shutil.which("fc-list")
     if found:
-        listed = subprocess.run([found, ":file"], capture_output=True, text=True).stdout
+        listed = run([found, ":file"], "Find a font", PROBE_TIMEOUT).stdout
         for line in listed.splitlines():
             candidate = Path(line.split(":", 1)[0].strip())
             if candidate.suffix.lower() == ".ttf" and candidate.is_file():
@@ -334,12 +428,14 @@ def assemble(folder: Path, silent: Path, narration: Path, destination: Path) -> 
             "-t",
             "24",
             str(destination),
-        ]
+        ],
+        "Assemble movie",
+        FFMPEG_TIMEOUT,
     )
 
 
 def accept(path: Path) -> None:
-    probe = json.loads(run(["ffprobe", "-v", "error", "-show_streams", "-show_format", "-of", "json", str(path)]).stdout)
+    probe = json.loads(run(["ffprobe", "-v", "error", "-show_streams", "-show_format", "-of", "json", str(path)], "Check movie", PROBE_TIMEOUT).stdout)
     video = next(stream for stream in probe["streams"] if stream.get("codec_type") == "video")
     audio = next((stream for stream in probe["streams"] if stream.get("codec_type") == "audio"), None)
     duration = float(probe["format"]["duration"])
@@ -348,7 +444,7 @@ def accept(path: Path) -> None:
     if audio is None or width != 1080 or height != 1920 or not 20 <= duration <= 30:
         path.unlink(missing_ok=True)
         raise SystemExit("The finished file is not a 20 to 30 second 1080x1920 movie with audio. It was removed.")
-    volume = subprocess.run(["ffmpeg", "-i", str(path), "-af", "volumedetect", "-f", "null", "-"], capture_output=True, text=True)
+    volume = run(["ffmpeg", "-i", str(path), "-af", "volumedetect", "-f", "null", "-"], "Measure loudness", FFMPEG_TIMEOUT)
     if volume.returncode != 0:
         path.unlink(missing_ok=True)
         raise SystemExit("The finished audio could not be measured. The file was removed.")
@@ -366,15 +462,20 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--out", default=None)
     args = parser.parse_args()
+    note("Sample: starting the 3D shadow short")
     folder = sample_dir(args.out)
     final = folder / "why-shadows-grow.mp4"
     silent = folder / "silent.mp4"
+    note(f"Sample: output folder {folder}")
     voice = female_voice()
+    note(f"Sample: voice confirmed {voice.voice_id} ({voice.gender}, {voice.language})")
     render_scene(blender_executable(), silent)
     narration = narrate(folder, voice)
+    note("Sample: assembling picture, captions, and narration")
     assemble(folder, silent, narration, final)
+    note("Sample: checking the finished movie")
     accept(final)
-    print(json.dumps({"ok": True, "video": str(final), "sentences": len(SENTENCES)}))
+    note(json.dumps({"ok": True, "video": str(final), "sentences": len(SENTENCES)}))
     return 0
 
 
