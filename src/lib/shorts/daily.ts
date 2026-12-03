@@ -1,5 +1,4 @@
 import { createHash } from "crypto";
-import { dailyLimitMessage } from "./channels";
 import { storageWarning, workerPresence, youtubeConnectionLabel } from "./connection-status";
 import type { ShortsStore } from "./db";
 import { internalSourceNote } from "./script";
@@ -49,7 +48,7 @@ export function startDailyRun(store: ShortsStore, now = new Date()) {
       ok: true as const,
       created: false,
       batchId: existing?.id || "",
-      message: dailyLimitMessage({ name: channel.name, kept, published, target: channel.dailyTarget }),
+      message: `${channel.name} already has ${kept} generated and ${published} uploaded today. Create Video can still make another Short. Nothing was uploaded.`,
     };
   }
   const used = [

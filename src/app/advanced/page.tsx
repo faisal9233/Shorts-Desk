@@ -4,7 +4,7 @@ import { DeskLocked } from "@/components/desk-locked";
 import { pageDesk } from "@/lib/shorts/access";
 
 const LINKS = [
-  ["/channels", "Channels", "Pilot channel, daily limit, and YouTube connection."],
+  ["/channels", "Channels", "Pilot channel and YouTube connection."],
   ["/videos", "Videos", "Rendered Shorts and their review status."],
   ["/reports", "Reports", "A plain record of what was made."],
   ["/monitor", "Monitor", "Worker check-in and the upload lock."],

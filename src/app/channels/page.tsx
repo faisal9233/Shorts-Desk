@@ -42,7 +42,6 @@ export default async function ChannelsPage({ searchParams }: { searchParams: Pro
           const keptToday = store.slotsUsed(channel.id);
           const waiting = Math.max(0, keptToday - publishedToday);
           const youtube = youtubeConnectionLabel({ hasToken: store.hasToken(channel.id), connectionStatus: channel.connectionStatus });
-          const reached = keptToday >= channel.dailyTarget;
           return (
             <Card key={channel.id}>
               <div className="flex flex-wrap items-start justify-between gap-4">
@@ -64,11 +63,7 @@ export default async function ChannelsPage({ searchParams }: { searchParams: Pro
                 <Item label="Agent" value={channel.agentStatus} />
                 <Item
                   label="Today"
-                  value={
-                    reached
-                      ? `Daily Video Target reached. ${keptToday} generated, ${publishedToday} uploaded. Resets at midnight Singapore time.`
-                      : `${keptToday} of ${channel.dailyTarget} generated today. ${publishedToday} uploaded. ${waiting} waiting for review.`
-                  }
+                  value={`${keptToday} generated today. ${publishedToday} uploaded. ${waiting} waiting for review. Create Video is not stopped by this count.`}
                 />
               </dl>
               <div className="mt-4">
