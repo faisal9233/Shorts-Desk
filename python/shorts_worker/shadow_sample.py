@@ -270,6 +270,11 @@ def parse_voice_table(text: str) -> list[VoiceRow]:
     return rows
 
 
+def is_gmw(path: str) -> bool:
+    """Windows eSpeak prints gmw\\en-US. Linux prints gmw/en-US."""
+    return path.replace("\\", "/").startswith("gmw/")
+
+
 def _voices(binary: str, kind: str) -> list[VoiceRow]:
     completed = run([binary, f"--voices={kind}"], f"Voice list {kind}", VOICE_LIST_TIMEOUT)
     return parse_voice_table(completed.stdout)
@@ -293,7 +298,12 @@ def _speaks(binary: str, voice_id: str) -> bool:
         except subprocess.TimeoutExpired:
             note(f"Voice test: {voice_id} produced no speech within {VOICE_PROBE_TIMEOUT} seconds. A male voice was not used.")
             return False
-        return completed.returncode == 0 and path.exists() and path.stat().st_size > 1000
+        size = path.stat().st_size if path.exists() else 0
+        if completed.returncode == 0 and size > 1000:
+            return True
+        detail = (completed.stderr or completed.stdout or "").strip().replace("\n", " ")[:240]
+        note(f"Voice test: {voice_id} did not speak (exit {completed.returncode}, {size} bytes). {detail}".rstrip())
+        return False
     finally:
         path.unlink(missing_ok=True)
 
@@ -311,14 +321,14 @@ def select_female_english() -> SelectedVoice:
     native = [
         row
         for row in english
-        if row.gender == "F" and row.language.startswith("en") and row.file.startswith("gmw/")
+        if row.gender == "F" and row.language.lower().startswith("en") and is_gmw(row.file)
     ]
-    native.sort(key=lambda row: (0 if row.language == "en-us" else 1, row.priority, row.name))
+    native.sort(key=lambda row: (0 if row.language.lower() == "en-us" else 1, row.priority, row.name))
     for row in native:
         if _speaks(program, row.language):
             return SelectedVoice(program, row.language, row.name, "F", row.language, row.file)
-    bases = [row for row in english if row.language in {"en-us", "en-gb", "en"} and row.file.startswith("gmw/")]
-    bases.sort(key=lambda row: (0 if row.language == "en-us" else 1 if row.language == "en-gb" else 2, row.priority))
+    bases = [row for row in english if row.language.lower() in {"en-us", "en-gb", "en"} and is_gmw(row.file)]
+    bases.sort(key=lambda row: (0 if row.language.lower() == "en-us" else 1 if row.language.lower() == "en-gb" else 2, row.priority))
     base = bases[0] if bases else None
     females = [
         row
@@ -326,23 +336,44 @@ def select_female_english() -> SelectedVoice:
         if row.gender == "F" and row.language == "variant" and row.name.lower().startswith("female") and (row.age is None or row.age < 60)
     ]
     females.sort(key=lambda row: row.name.lower())
-    if base:
-        for row in females:
-            voice_id = f"{base.language}+{row.name}"
-            if _speaks(program, voice_id):
-                return SelectedVoice(program, voice_id, row.name, "F", base.language, row.file)
-    tried = ", ".join(row.name for row in females) or "none"
+    if base is None:
+        seen = ", ".join(f"{row.language} {row.file}" for row in english[:8]) or "none"
+        raise SystemExit(
+            "No English gmw voice was found to carry a female variant. "
+            f"English rows: {seen}. No video was made. A male voice was not used."
+        )
+    tried: list[str] = []
+    for row in females:
+        voice_id = f"{base.language}+{row.name}"
+        tried.append(voice_id)
+        if row.gender != "F":
+            continue
+        if _speaks(program, voice_id):
+            return SelectedVoice(program, voice_id, row.name, "F", base.language, row.file)
     raise SystemExit(
         f"eSpeak NG is at {program}, but no female English voice from its voice list could speak. "
-        f"Female variants checked: {tried}. No video was made. A male voice was not used."
+        f"Voice ids checked: {', '.join(tried) or 'none'}. No video was made. A male voice was not used."
     )
 
 
 def female_voice() -> SelectedVoice:
     selected = select_female_english()
-    if selected.gender != "F" or not selected.language.startswith("en"):
+    if selected.gender != "F" or not selected.language.lower().startswith("en"):
         raise SystemExit("Narration requires a female English voice. No video was made. A male voice was not used.")
     return selected
+
+
+def prove_voice(folder: Path, voice: SelectedVoice) -> None:
+    wav = folder / "voice-check.wav"
+    run(
+        [voice.binary, "-v", voice.voice_id, "-s", "148", "-w", str(wav), SENTENCES[0]],
+        "Voice proof",
+        SPEAK_TIMEOUT,
+    )
+    if not wav_is_speech(wav):
+        wav.unlink(missing_ok=True)
+        raise SystemExit(f"The female English voice {voice.voice_id} did not produce speech. The check recording was removed. A male voice was not used.")
+    note(json.dumps({"ok": True, "voiceOnly": True, "gender": voice.gender, "language": voice.language, "id": voice.voice_id, "name": voice.name, "file": voice.file, "wav": str(wav), "bytes": wav.stat().st_size}))
 
 
 def narrate(folder: Path, voice: SelectedVoice) -> Path:
@@ -461,6 +492,7 @@ def accept(path: Path) -> None:
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--out", default=None)
+    parser.add_argument("--voice-only", action="store_true")
     args = parser.parse_args()
     note("Sample: starting the 3D shadow short")
     folder = sample_dir(args.out)
@@ -469,6 +501,9 @@ def main() -> int:
     note(f"Sample: output folder {folder}")
     voice = female_voice()
     note(f"Sample: voice confirmed {voice.voice_id} ({voice.gender}, {voice.language})")
+    if args.voice_only:
+        prove_voice(folder, voice)
+        return 0
     render_scene(blender_executable(), silent)
     narration = narrate(folder, voice)
     note("Sample: assembling picture, captions, and narration")
