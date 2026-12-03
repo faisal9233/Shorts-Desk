@@ -113,7 +113,7 @@ export function GenerateForm() {
         />
       </label>
       <Button type="submit" disabled={pending} className="h-12 w-full text-base sm:w-auto sm:px-8">
-        {pending ? "Generating…" : "Generate Short"}
+        {pending ? "Creating…" : "Create Video"}
       </Button>
       <details className="rounded-2xl border border-line bg-white px-4 py-3">
         <summary className="cursor-pointer text-sm text-muted">Advanced settings</summary>

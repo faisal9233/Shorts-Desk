@@ -42,7 +42,7 @@ export function describeProduction(input: { job: TopicJob | null; video: VideoRe
       title,
       videoId,
       playable: false,
-      message: "Creating the script, narration, captions, and vertical video.",
+      message: "Creating the 3D scene, female narration, captions, music, and vertical video.",
     };
   }
   if (job?.status === "failed" || video?.status === "failed") {

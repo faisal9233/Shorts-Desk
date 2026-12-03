@@ -47,6 +47,7 @@ scripts/start-worker.ps1
 
 # local production data
 /data/
+/tools/
 python/.venv/
 **/__pycache__/
 .pytest_cache/

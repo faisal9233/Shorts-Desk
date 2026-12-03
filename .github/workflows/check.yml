@@ -12,8 +12,13 @@ jobs:
         with:
           node-version: 22
           cache: npm
-      - name: Install FFmpeg and eSpeak NG
-        run: sudo apt-get update && sudo apt-get install -y ffmpeg espeak-ng
+      - name: Install FFmpeg, eSpeak NG, and the female Piper voice
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg espeak-ng
+          python3 -m pip install piper-tts
+          mkdir -p data/voices
+          curl -fsSL -o data/voices/en_US-lessac-medium.onnx.json https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/lessac/medium/en_US-lessac-medium.onnx.json
+          curl -fL --retry 3 -o data/voices/en_US-lessac-medium.onnx https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/lessac/medium/en_US-lessac-medium.onnx
       - run: npm ci
       - run: npm run typecheck
       - run: npm run lint

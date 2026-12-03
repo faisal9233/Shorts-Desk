@@ -40,6 +40,8 @@ The download does not use GitHub CLI or a GitHub login. If this laptop has no `.
 
 When the installer finishes, the dashboard should show the laptop worker as Running within two minutes. A later Windows sign-in starts that same task again.
 
+One video, after the studio branch is on the laptop: open the dashboard, enter a topic, and click Create Video. The browser can be closed. The one-time laptop command is `powershell -ExecutionPolicy Bypass -File .\scripts\setup-studio.ps1` from the Shorts Desk folder. It does not replace installer 9, does not read `.env`, and does not upload. The laptop stays on that branch, so a later main update does not replace it until you approve the merge. The hosted site keeps its current button until that publish.
+
 After that, the daily steps are: turn on the laptop, sign in, open the dashboard, and click Start Daily AI Run. The browser can be closed. Later worker updates do not need `git pull` or PowerShell. A second worker is not started. Uploads stay off until the channel is connected and you type `ARM UPLOADS` on Monitor. The website updates itself when `main` passes the GitHub check. No approval click is required for a normal update.
 
 `WORKER_TOKEN` stays in the gitignored `.env`. The worker sends it to the hosted desk. `DASHBOARD_TOKEN` only signs you into the browser, and `TOKEN_SECRET` only signs the session.

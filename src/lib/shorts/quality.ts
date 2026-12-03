@@ -76,7 +76,7 @@ export function runQualityChecks(input: QualityInput): QualityReport {
       input.assets.length > 0 && input.assets.every((asset) => asset.commercialUse && ALLOWED_LICENSES.has(asset.license)),
       input.assets.length ? input.assets.map((asset) => asset.license).join(", ") : "No visual asset record.",
     ),
-    check("no_music", "No copyrighted music or third-party clips", !input.hasMusic, input.hasMusic ? "A music bed was declared." : "The timeline has voice and generated frames only."),
+    check("no_music", "No copyrighted music or third-party clips", !input.hasMusic, input.hasMusic ? "A copyrighted music bed was declared." : "Any music or effects in the timeline were generated on this computer."),
     check("not_duplicate", "Not a duplicate or near-duplicate", !input.duplicate && !input.repetitive, input.duplicate ? "This script identity already exists." : input.repetitive ? "The wording is too close to an existing Short." : "No close match in the library."),
     check("title", "Title is plain and on-topic", titleIsHonest(input.title, input.narration), `Title: ${input.title}`),
     check("safety", "No prohibited claim in the package", input.scriptAccepted && !/miracle cure|guaranteed income/i.test(input.description), "Policy screen ran on the topic, note, and description."),

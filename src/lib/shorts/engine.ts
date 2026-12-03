@@ -18,7 +18,8 @@ export function pythonEngine(python = process.env.SHORTS_PYTHON || "python3"): M
         PYTHONPATH: pythonPath,
       });
       try {
-        const parsed = JSON.parse(outcome.stdout) as RenderResult;
+        const line = outcome.stdout.trim().split(/\r?\n/).filter(Boolean).at(-1) || "";
+        const parsed = JSON.parse(line) as RenderResult;
         if (parsed.ok) {
           const srt = await readFile(parsed.captionsPath, "utf8");
           const timing = parseSrtEnd(srt);
@@ -26,7 +27,13 @@ export function pythonEngine(python = process.env.SHORTS_PYTHON || "python3"): M
         }
         return parsed;
       } catch {
-        return { ok: false, error: "The render worker did not return JSON.", tools: ["python"] };
+        const detail = outcome.stderr
+          .trim()
+          .split(/\r?\n/)
+          .filter(Boolean)
+          .slice(-6)
+          .join(" ");
+        return { ok: false, error: detail || "The render worker did not return JSON.", tools: ["python"] };
       }
     },
   };

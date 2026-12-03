@@ -9,13 +9,17 @@ import { produceShort } from "../src/lib/shorts/pipeline";
 const dir = mkdtempSync(join(tmpdir(), "shorts-render-"));
 const store = ShortsStore.open(join(dir, "desk.sqlite"), "test-secret");
 
-afterAll(() => store.close());
+afterAll(() => {
+  store.close();
+  delete process.env.SHORTS_STUDIO_FIXTURE;
+});
 
 describe("local renderer", () => {
   it("renders a 1080x1920 Short and holds it unpublished", async () => {
     const created = store.createChannel({ name: "Pilot explainers", niche: "careful explanations" });
     expect(created.ok).toBe(true);
     if (!created.ok) return;
+    process.env.SHORTS_STUDIO_FIXTURE = "1";
     const result = await produceShort(
       store,
       {

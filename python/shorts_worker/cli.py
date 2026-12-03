@@ -5,7 +5,7 @@ import json
 import sys
 from pathlib import Path
 
-from shorts_worker.render import render_short
+from shorts_worker.studio import render_studio
 
 
 def main() -> int:
@@ -15,9 +15,9 @@ def main() -> int:
     args = parser.parse_args()
     try:
         spec = json.loads(Path(args.spec).read_text(encoding="utf-8"))
-        result = render_short(spec, Path(args.out))
+        result = render_studio(spec, Path(args.out))
     except Exception as exc:
-        print(json.dumps({"ok": False, "error": str(exc), "tools": ["ffmpeg", "espeak-ng"]}))
+        print(json.dumps({"ok": False, "error": str(exc), "tools": ["blender", "piper", "ffmpeg"]}))
         return 1
     print(json.dumps(result))
     return 0
