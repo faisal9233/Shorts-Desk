@@ -173,8 +173,7 @@ def female_voice() -> dict:
     return {"binary": binary, "id": voice_id, "language": voice_id.split("+", 1)[0], "name": voice_id, "pitch": "38"}
 
 
-def narrate(folder: Path) -> Path:
-    voice = female_voice()
+def narrate(folder: Path, voice: dict) -> Path:
     pieces: list[Path] = []
     cues: list[str] = []
     for index, sentence in enumerate(SENTENCES):
@@ -290,8 +289,9 @@ def main() -> int:
     folder = sample_dir(args.out)
     final = folder / "why-shadows-grow.mp4"
     silent = folder / "silent.mp4"
+    voice = female_voice()
     render_scene(blender_executable(), silent)
-    narration = narrate(folder)
+    narration = narrate(folder, voice)
     assemble(folder, silent, narration, final)
     accept(final)
     print(json.dumps({"ok": True, "video": str(final), "sentences": len(SENTENCES)}))
