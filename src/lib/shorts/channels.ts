@@ -2,6 +2,17 @@ import { MAX_CHANNELS, MAX_DAILY_TARGET, PILOT_DAILY_TARGET, type Channel } from
 
 const KEPT_STATUSES = new Set(["script_ready", "production", "rendering", "quality_check", "approved", "publishing", "published"]);
 
+export function readDailyTarget(value?: number) {
+  if (value == null) return { ok: true as const, value: PILOT_DAILY_TARGET };
+  if (!Number.isInteger(value) || value < 1 || value > MAX_DAILY_TARGET) {
+    return {
+      ok: false as const,
+      message: `Daily Video Target must be a whole number from 1 to ${MAX_DAILY_TARGET}. ${String(value)} was not saved, and the current target was not reduced.`,
+    };
+  }
+  return { ok: true as const, value };
+}
+
 export function planChannel(
   existing: Channel[],
   input: { name: string; niche: string; dailyTarget?: number },
@@ -16,7 +27,9 @@ export function planChannel(
   if (existing.some((channel) => channel.name.toLowerCase() === name.toLowerCase())) {
     return { ok: false as const, reason: "A channel with that name already exists." };
   }
-  const dailyTarget = clampDailyTarget(input.dailyTarget);
+  const parsedTarget = readDailyTarget(input.dailyTarget);
+  if (!parsedTarget.ok) return { ok: false as const, reason: parsedTarget.message };
+  const dailyTarget = parsedTarget.value;
   const hasPilot = existing.some((channel) => channel.activation === "pilot");
   const channel: Channel = {
     id,
@@ -64,8 +77,23 @@ export function slotsUsed(
 }
 
 export function clampDailyTarget(value?: number) {
-  if (value == null || !Number.isFinite(value)) return PILOT_DAILY_TARGET;
-  return Math.min(MAX_DAILY_TARGET, Math.max(1, Math.round(value)));
+  const parsed = readDailyTarget(value);
+  return parsed.ok ? parsed.value : PILOT_DAILY_TARGET;
+}
+
+export function generationCommitments(
+  videos: Array<{ channelId: string; status: string; createdAt: string }>,
+  jobs: Array<{ channelId: string; status: string; createdAt: string; resultVideoId?: string | null }>,
+  channelId: string,
+  dayStartMs: number,
+) {
+  const kept = slotsUsed(videos, channelId, dayStartMs);
+  const inflight = jobs.filter((job) => {
+    if (job.channelId !== channelId || job.resultVideoId) return false;
+    if (job.status !== "pending" && job.status !== "claimed") return false;
+    return new Date(job.createdAt).getTime() >= dayStartMs;
+  }).length;
+  return kept + inflight;
 }
 
 export function dailyLimitMessage(input: { name: string; kept: number; published: number; target: number }) {

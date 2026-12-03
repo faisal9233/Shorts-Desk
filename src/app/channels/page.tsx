@@ -38,7 +38,7 @@ export default async function ChannelsPage({ searchParams }: { searchParams: Pro
           const publishedToday = store.publishedToday(channel.id);
           const keptToday = store.slotsUsed(channel.id);
           const waiting = Math.max(0, keptToday - publishedToday);
-          const reached = keptToday >= channel.dailyTarget || publishedToday >= channel.dailyTarget;
+          const reached = keptToday >= channel.dailyTarget;
           return (
             <Card key={channel.id}>
               <div className="flex flex-wrap items-start justify-between gap-4">
@@ -51,7 +51,7 @@ export default async function ChannelsPage({ searchParams }: { searchParams: Pro
               <dl className="mt-4 grid gap-3 text-sm sm:grid-cols-2 lg:grid-cols-3">
                 <Item label="Channel ID" value={channel.youtubeChannelId || "Not connected"} />
                 <Item label="Connection" value={channel.connectionStatus.replaceAll("_", " ")} />
-                <Item label="Daily target" value={`${channel.dailyTarget} per Singapore day`} />
+                <Item label="Daily Video Target" value={`${channel.dailyTarget} generated per Singapore day`} />
                 <Item label="Generated" value={String(mine.length)} />
                 <Item label="Uploaded" value={String(uploaded.length)} />
                 <Item label="Views" value={channel.viewsSource === "youtube_api" && channel.totalViews != null ? String(channel.totalViews) : "Unavailable"} />
@@ -62,15 +62,15 @@ export default async function ChannelsPage({ searchParams }: { searchParams: Pro
                   label="Today"
                   value={
                     reached
-                      ? `Daily target reached. ${publishedToday} published, ${waiting} waiting for review. Resets at midnight Singapore time.`
-                      : `${publishedToday} of ${channel.dailyTarget} published. ${waiting} waiting for review.`
+                      ? `Daily Video Target reached. ${keptToday} generated, ${publishedToday} uploaded. Resets at midnight Singapore time.`
+                      : `${keptToday} of ${channel.dailyTarget} generated today. ${publishedToday} uploaded. ${waiting} waiting for review.`
                   }
                 />
               </dl>
               <div className="mt-4">
                 <DailyTargetForm channelId={channel.id} target={channel.dailyTarget} />
                 <p className="mt-2 max-w-xl text-xs leading-5 text-muted">
-                  Published counts only Shorts YouTube accepted today. Failed, cancelled, and unuploaded videos are not counted as published. Raising the target does not raise YouTube&apos;s own upload quota.
+                  Daily Video Target counts videos generated today. Failed and cancelled videos are not included. Uploaded videos are counted separately, and YouTube&apos;s own quota still limits publishing.
                 </p>
               </div>
               <div className="mt-4 flex flex-wrap items-end justify-between gap-3">

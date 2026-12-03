@@ -5,6 +5,7 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { deskFetch } from "@/lib/desk-fetch";
+import { MAX_DAILY_TARGET } from "@/lib/shorts/types";
 
 export function ChannelForm() {
   const router = useRouter();
@@ -56,8 +57,8 @@ export function DailyTargetForm({ channelId, target }: { channelId: string; targ
   return (
     <form onSubmit={onSubmit} className="flex flex-wrap items-end gap-2">
       <label className="text-xs text-muted">
-        Shorts per Singapore day
-        <Input className="mt-1 w-24" type="number" min={1} max={10} step={1} value={value} onChange={(event) => setValue(event.target.value)} required />
+        Daily Video Target
+        <Input className="mt-1 w-24" type="number" min={1} max={MAX_DAILY_TARGET} step={1} value={value} onChange={(event) => setValue(event.target.value)} required />
       </label>
       <Button type="submit" variant="secondary" size="sm">
         Save target

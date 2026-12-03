@@ -4,7 +4,8 @@ import { loadEnvFile, normalizeWorkerToken } from "./lib/shorts/env-file";
 import { pythonEngine } from "./lib/shorts/engine";
 import { produceShort } from "./lib/shorts/pipeline";
 import { getStore, mediaDir } from "./lib/shorts/runtime";
-import { clampDailyTarget } from "./lib/shorts/channels";
+import { readDailyTarget } from "./lib/shorts/channels";
+import { resetGeneratedWork } from "./lib/shorts/reset-videos";
 import { validateDeskUrl } from "./lib/shorts/worker-setup";
 import { writeWorkerActivity, workerActivityPath } from "./lib/shorts/worker-activity";
 import { acquireWorkerLock } from "./lib/shorts/worker-lock";
@@ -99,15 +100,28 @@ async function main() {
       process.exitCode = 1;
       return;
     }
+    let resetAck: { id: string; failures: string[] } | null = null;
     await runDeskLoop({
       deskUrl: validated.url,
       token,
       renderJob: renderRemote,
       uploadLocal,
       label: process.env.WORKER_LABEL || "windows-laptop",
+      resetAck: () => resetAck,
       onHeartbeat: (body) => {
         const pilot = getStore().listChannels().find((channel) => channel.activation === "pilot");
-        if (pilot && typeof body.dailyTarget === "number") getStore().setDailyTarget(pilot.id, clampDailyTarget(body.dailyTarget));
+        if (pilot && typeof body.dailyTarget === "number") {
+          const parsed = readDailyTarget(body.dailyTarget);
+          if (parsed.ok) getStore().setDailyTarget(pilot.id, parsed.value);
+        }
+        if (body.resetGeneration && resetAck?.id !== body.resetGeneration) {
+          try {
+            const report = resetGeneratedWork(getStore(), mediaDir());
+            resetAck = { id: body.resetGeneration, failures: report.filesFailed };
+          } catch (error) {
+            resetAck = { id: body.resetGeneration, failures: [error instanceof Error ? error.message : "The laptop could not clear its video files."] };
+          }
+        }
       },
       onActivity: (state) => writeWorkerActivity(workerActivityPath(), state),
     });

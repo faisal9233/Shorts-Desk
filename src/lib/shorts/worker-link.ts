@@ -42,7 +42,7 @@ export function queueRemoteJob(
   if (channel.activation !== "pilot") {
     return { ok: false as const, message: "Only the pilot channel can queue a Short." };
   }
-  const kept = store.slotsUsed(channel.id, now);
+  const kept = store.generationUsed(channel.id, now);
   if (kept >= channel.dailyTarget) {
     return { ok: false as const, message: dailyLimitMessage({ name: channel.name, kept, published: store.publishedToday(channel.id, now), target: channel.dailyTarget }) };
   }

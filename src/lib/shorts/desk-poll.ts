@@ -18,7 +18,8 @@ export async function pollDesk(input: {
   renderJob: (job: TopicJob) => Promise<PollResult>;
   uploadLocal?: (upload: { videoId: string; accessToken: string }) => Promise<{ ok: boolean; youtubeVideoId?: string; url?: string; error?: string; quota?: boolean }>;
   label?: string;
-  onHeartbeat?: (body: { dailyTarget?: number }) => void;
+  onHeartbeat?: (body: { dailyTarget?: number; resetGeneration?: string | null }) => void;
+  resetAck?: () => { id: string; failures: string[] } | null;
 }) {
   const fetchImpl = input.fetchImpl || fetch;
   const token = normalizeWorkerToken(input.token, { allowAssignment: true });
@@ -28,6 +29,7 @@ export async function pollDesk(input: {
   const speech = inspectEspeak();
   const deskRoot = process.env.SHORTS_DESK_ROOT || process.cwd();
   const savedBackup = readOauthBackup(deskRoot);
+  const ack = input.resetAck?.() || null;
   const heartbeat = await fetchImpl(`${root}/api/worker/heartbeat`, {
     method: "POST",
     headers,
@@ -40,10 +42,11 @@ export async function pollDesk(input: {
       espeakGender: speech.gender || undefined,
       espeakDetail: speech.detail,
       oauthBackup: savedBackup.length ? savedBackup : undefined,
+      ...(ack ? { resetAck: ack.id, resetFailures: ack.failures } : {}),
     }),
   });
   if (!heartbeat.ok) return { ok: false as const, message: "The desk refused the worker heartbeat." };
-  const heartbeatBody = (await heartbeat.json().catch(() => null)) as { oauthMirror?: unknown; dailyTarget?: number } | null;
+  const heartbeatBody = (await heartbeat.json().catch(() => null)) as { oauthMirror?: unknown; dailyTarget?: number; resetGeneration?: string | null } | null;
   const mirror = parseOauthBackup(heartbeatBody?.oauthMirror);
   if (mirror.length) writeOauthBackup(deskRoot, mergeOauthBackup(savedBackup, mirror));
   if (typeof heartbeatBody?.dailyTarget === "number") input.onHeartbeat?.({ dailyTarget: heartbeatBody.dailyTarget });

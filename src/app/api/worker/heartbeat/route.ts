@@ -12,6 +12,8 @@ const bodySchema = z.object({
   espeakVoice: z.string().max(80).optional(),
   espeakGender: z.string().max(8).optional(),
   espeakDetail: z.string().max(400).optional(),
+  resetAck: z.string().max(80).optional(),
+  resetFailures: z.array(z.string().max(300)).max(20).optional(),
 });
 
 export async function POST(request: Request) {
@@ -35,12 +37,19 @@ export async function POST(request: Request) {
   if (parsed.data.espeakVoice) store.setSetting("worker_espeak_voice", parsed.data.espeakVoice.slice(0, 80));
   if (parsed.data.espeakGender) store.setSetting("worker_espeak_gender", parsed.data.espeakGender.slice(0, 8));
   if (parsed.data.espeakDetail) store.setSetting("worker_espeak_detail", parsed.data.espeakDetail.slice(0, 400));
+  const resetId = store.setting("generation_reset_id") || "";
+  if (parsed.data.resetAck && parsed.data.resetAck === resetId) {
+    store.setSetting("generation_reset_acked", parsed.data.resetAck);
+    store.setSetting("generation_reset_failures", JSON.stringify(parsed.data.resetFailures || []));
+  }
   const pilot = store.listChannels().find((channel) => channel.activation === "pilot");
+  const acked = store.setting("generation_reset_acked") || "";
   return deskJson({
     ok: true,
     message: "Heartbeat stored.",
     seenAt: now,
     dailyTarget: pilot?.dailyTarget ?? 3,
     oauthMirror: store.listTokenMirrors(),
+    resetGeneration: resetId && resetId !== acked ? resetId : null,
   });
 }

@@ -21,14 +21,15 @@ const CATALOG: Array<{ topic: string; angle: Angle }> = [
   { topic: "how a bicycle pump warms the air it compresses", angle: "worked_example" },
 ];
 
+export const LESSON_COUNT = CATALOG.length;
+
 export function selectDailyTopics(dayKey: string, usedTopics: string[] = [], count = 3) {
-  const wanted = Math.max(1, Math.min(count, CATALOG.length));
+  const wanted = Math.max(0, count);
   const unused = CATALOG.filter((item) => !usedTopics.includes(item.topic));
-  const pool = unused.length >= wanted ? unused : CATALOG;
   const start = createHash("sha256").update(dayKey).digest()[0] ?? 0;
   const picked: Array<{ topic: string; angle: Angle }> = [];
-  for (let offset = 0; picked.length < wanted && offset < pool.length; offset += 1) {
-    const item = pool[(start + offset) % pool.length];
+  for (let offset = 0; picked.length < wanted && offset < unused.length; offset += 1) {
+    const item = unused[(start + offset) % unused.length];
     if (!item || picked.some((chosen) => chosen.topic === item.topic)) continue;
     picked.push(item);
   }
@@ -40,36 +41,50 @@ export function startDailyRun(store: ShortsStore, now = new Date()) {
   if (!channel) return { ok: false as const, message: "Add a pilot channel before starting a daily run." };
   const dayKey = sgtDayKey(now);
   const existing = store.dailyBatch(channel.id, dayKey);
-  if (existing) {
-    return { ok: true as const, created: false, batchId: existing.id, message: "Today's run is already active. No second batch was created." };
-  }
   const kept = store.slotsUsed(channel.id, now);
   const published = store.publishedToday(channel.id, now);
-  const room = channel.dailyTarget - kept;
+  const room = channel.dailyTarget - store.generationUsed(channel.id, now);
   if (room <= 0) {
     return {
       ok: true as const,
       created: false,
-      batchId: "",
+      batchId: existing?.id || "",
       message: dailyLimitMessage({ name: channel.name, kept, published, target: channel.dailyTarget }),
     };
   }
-  let batchId: string;
-  try {
-    batchId = store.insertDailyBatch({ channelId: channel.id, dayKey }, now);
-  } catch (error) {
-    const again = store.dailyBatch(channel.id, dayKey);
-    if (again) return { ok: true as const, created: false, batchId: again.id, message: "Today's run is already active. No second batch was created." };
-    throw error;
-  }
-  const used = store.listVideos().filter((video) => video.status !== "failed" && video.status !== "draft").map((video) => video.topic);
+  const used = [
+    ...store.listVideos().filter((video) => video.status !== "failed" && video.status !== "draft" && video.status !== "paused").map((video) => video.topic),
+    ...store.listTopics().filter((job) => job.status === "pending" || job.status === "claimed" || job.status === "done").map((job) => job.topic),
+  ];
   const picked = selectDailyTopics(dayKey, used, room);
+  if (picked.length === 0) {
+    return {
+      ok: true as const,
+      created: false,
+      batchId: existing?.id || "",
+      message: `Daily Video Target stays ${channel.dailyTarget}. Every illustrated lesson is already queued or finished, so nothing new was added and the target was not reduced.`,
+    };
+  }
+  let batchId = existing?.id;
+  if (!batchId) {
+    try {
+      batchId = store.insertDailyBatch({ channelId: channel.id, dayKey }, now);
+    } catch (error) {
+      const again = store.dailyBatch(channel.id, dayKey);
+      if (!again) throw error;
+      batchId = again.id;
+    }
+  }
   for (const item of picked) {
     store.addTopic(
       { channelId: channel.id, topic: item.topic, sourceNotes: internalSourceNote(item.topic), angle: item.angle, batchId },
       now,
     );
   }
+  const shortfall =
+    picked.length < room
+      ? ` Daily Video Target stays ${channel.dailyTarget}. ${picked.length} of ${room} were queued because only ${LESSON_COUNT} distinct illustrated lessons exist. The target was not reduced.`
+      : "";
   store.addTask({
     agent: "manager",
     task: "Start the daily run",
@@ -82,7 +97,12 @@ export function startDailyRun(store: ShortsStore, now = new Date()) {
     error: null,
     nextAction: `The laptop worker renders ${picked.length} Shorts. The browser does not need to stay open.`,
   });
-  return { ok: true as const, created: true, batchId, message: `Today's ${picked.length} Shorts are queued. You can close this page.` };
+  return {
+    ok: true as const,
+    created: !existing,
+    batchId,
+    message: `${existing ? `Added ${picked.length} more Shorts to today's run.` : `Today's ${picked.length} Shorts are queued. You can close this page.`}${shortfall}`,
+  };
 }
 
 export type DailyItem = {
@@ -109,16 +129,20 @@ export function describeDailyRun(store: ShortsStore, now = new Date()) {
   const workerOnline = workerLink(store.setting("worker_last_seen") || null).state === "online";
   const youtubeConnected = Boolean(channel && store.hasToken(channel.id));
   const autoPublish = store.uploadArmed();
+  const videos = store.listVideos();
+  const topics = store.listTopics();
   const dailyTarget = channel?.dailyTarget ?? 3;
   const publishedToday = channel ? store.publishedToday(channel.id, now) : 0;
   const keptToday = channel ? store.slotsUsed(channel.id, now) : 0;
-  const targetReached = Boolean(channel && (keptToday >= dailyTarget || publishedToday >= dailyTarget));
+  const targetReached = Boolean(channel && store.generationUsed(channel.id, now) >= dailyTarget);
   const status: "idle" | "queued" | "creating" | "finished" = !batch ? "idle" : creating ? (items.some((item) => item.jobStatus === "claimed") ? "creating" : "queued") : "finished";
   const targetNote = !channel
     ? ""
     : targetReached
       ? dailyLimitMessage({ name: channel.name, kept: keptToday, published: publishedToday, target: dailyTarget })
-      : `${publishedToday} of ${dailyTarget} Shorts published today. The count resets at midnight Singapore time.`;
+      : `${keptToday} of ${dailyTarget} generated today. ${publishedToday} uploaded. The generation count resets at midnight Singapore time. YouTube's upload quota is counted separately.`;
+  const failedVideos = videos.filter((video) => video.status === "failed");
+  const failedTopics = topics.filter((job) => job.status === "failed" && !failedVideos.some((video) => video.id === job.resultVideoId));
   return {
     dayKey,
     batchId: batch?.id || null,
@@ -134,6 +158,11 @@ export function describeDailyRun(store: ShortsStore, now = new Date()) {
     done,
     failed,
     uploaded,
+    generatedToday: keptToday,
+    ready: videos.filter((video) => video.status === "approved").length,
+    queued: topics.filter((job) => job.status === "pending" || job.status === "claimed").length,
+    failedCount: failedVideos.length + failedTopics.length,
+    uploadedTotal: videos.filter((video) => video.status === "published").length,
     workerOnline,
     youtubeConnected,
     autoPublish,

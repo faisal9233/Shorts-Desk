@@ -28,7 +28,7 @@ export async function POST(request: Request) {
   if (dashboardMode()) {
     const channel = access.store.getChannel(channelId);
     if (!channel || channel.activation !== "pilot") return deskJson({ ok: false, message: "Only the pilot channel can generate a Short." }, 422);
-    const used = access.store.slotsUsed(channel.id);
+    const used = access.store.generationUsed(channel.id);
     if (used >= channel.dailyTarget) {
       return deskJson(
         {

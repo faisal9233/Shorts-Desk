@@ -111,8 +111,11 @@ describe("channels", () => {
     expect(created.ok && created.channel.dailyTarget).toBe(3);
     const raised = planChannel([], { name: "Everyday Why", niche: "science", dailyTarget: 6 }, "2026-11-28T00:00:00.000Z", "pilot");
     expect(raised.ok && raised.channel.dailyTarget).toBe(6);
+    const fifteen = planChannel([], { name: "Everyday Why", niche: "science", dailyTarget: 15 }, "2026-11-28T00:00:00.000Z", "pilot");
+    expect(fifteen.ok && fifteen.channel.dailyTarget).toBe(15);
     const capped = planChannel([], { name: "Everyday Why", niche: "science", dailyTarget: 40 }, "2026-11-28T00:00:00.000Z", "pilot");
-    expect(capped.ok && capped.channel.dailyTarget).toBe(10);
+    expect(capped.ok).toBe(false);
+    if (!capped.ok) expect(capped.reason).toMatch(/not reduced/);
   });
 });
 
@@ -227,6 +230,17 @@ describe("publishing queue", () => {
     });
     expect(quota.allow).toBe(false);
     if (!quota.allow) expect(quota.reason).toMatch(/quota/i);
+    const generationIsSeparate = publishingDecision({
+      qualityPassed: true,
+      oauthConnected: true,
+      uploadArmed: true,
+      quotaUsed: 0,
+      publishedToday: 15,
+      dailyTarget: 3,
+      channelActive: true,
+      fileReady: true,
+    });
+    expect(generationIsSeparate.allow).toBe(true);
   });
 
   it("does not call the uploader while uploads are locked", async () => {

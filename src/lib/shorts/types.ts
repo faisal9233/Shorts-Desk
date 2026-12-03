@@ -178,6 +178,6 @@ export const AI_DISCLOSURE =
 
 export const MAX_CHANNELS = 10;
 export const PILOT_DAILY_TARGET = 3;
-export const MAX_DAILY_TARGET = 10;
+export const MAX_DAILY_TARGET = 30;
 export const UPLOAD_QUOTA_COST = 1600;
 export const DEFAULT_DAILY_QUOTA = 10000;

@@ -49,7 +49,7 @@ export async function produceShort(
   if (channel.activation !== "pilot") {
     return { ok: false as const, message: "Only the pilot channel can produce Shorts. Standby channels stay off until you replace the pilot." };
   }
-  const kept = store.slotsUsed(channel.id, now);
+  const kept = store.generationUsed(channel.id, now);
   if (!input.deskQueued && kept >= channel.dailyTarget) {
     return {
       ok: false as const,

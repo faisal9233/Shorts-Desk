@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { DailyTargetForm } from "@/components/channel-form";
+import { ResetVideosButton } from "@/components/reset-videos";
 import { Button } from "@/components/ui/button";
 import { deskFetch } from "@/lib/desk-fetch";
 import { INSTALLER_VERSION } from "@/lib/shorts/installer";
@@ -23,6 +24,11 @@ export type DailyRunView = {
   done: number;
   failed: number;
   uploaded: number;
+  generatedToday: number;
+  ready: number;
+  queued: number;
+  failedCount: number;
+  uploadedTotal: number;
   workerOnline: boolean;
   youtubeConnected: boolean;
   autoPublish: boolean;
@@ -85,12 +91,19 @@ export function DailyRun({ initial }: { initial: DailyRunView }) {
         <div className="rounded-2xl border border-line bg-white px-4 py-4">
           <DailyTargetForm channelId={run.channelId} target={run.dailyTarget} />
           <p className="mt-2 text-xs leading-5 text-muted">
-            {run.targetReached
-              ? "Daily target reached. Failed videos and uploads that did not succeed are not included. The count resets at midnight Singapore time."
-              : `${run.publishedToday} of ${run.dailyTarget} published today. Waiting for review does not count as published.`}
+            {run.targetNote} Failed and cancelled videos are not counted as generated. Changing this number does not publish anything and does not raise YouTube&apos;s upload quota.
           </p>
         </div>
       ) : null}
+      <div className="grid gap-3 text-sm sm:grid-cols-3">
+        <Count label="Daily Video Target" value={String(run.dailyTarget)} />
+        <Count label="Generated today" value={String(run.generatedToday)} />
+        <Count label="Videos ready" value={String(run.ready)} />
+        <Count label="Videos queued" value={String(run.queued)} />
+        <Count label="Failed jobs" value={String(run.failedCount)} />
+        <Count label="Uploaded videos" value={String(run.uploadedTotal)} />
+      </div>
+      <ResetVideosButton />
       <div className="grid gap-3 text-sm sm:grid-cols-3">
         <Status label="YouTube" value={run.youtubeConnected ? "Connected" : "Connect once"} href="/channels" />
         <Status label="Auto-publishing" value={run.autoPublish ? "On" : "Off"} href="/monitor" />
@@ -132,6 +145,15 @@ export function DailyRun({ initial }: { initial: DailyRunView }) {
           </ul>
         </section>
       ) : null}
+    </div>
+  );
+}
+
+function Count({ label, value }: { label: string; value: string }) {
+  return (
+    <div className="rounded-2xl border border-line bg-white px-4 py-3">
+      <span className="block text-xs uppercase tracking-[0.14em] text-muted">{label}</span>
+      <span className="mt-1 block text-lg font-medium">{value}</span>
     </div>
   );
 }

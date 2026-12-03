@@ -2,7 +2,7 @@ import { mkdirSync } from "fs";
 import { dirname } from "path";
 import { DatabaseSync } from "node:sqlite";
 import { randomUUID } from "crypto";
-import { clampDailyTarget, planActivation, planChannel, slotsUsed } from "./channels";
+import { generationCommitments, planActivation, planChannel, readDailyTarget, slotsUsed } from "./channels";
 import type { OauthMirror } from "./oauth-backup";
 import { decryptSecret, encryptSecret } from "./crypto";
 import type {
@@ -244,10 +244,25 @@ export class ShortsStore {
   setDailyTarget(channelId: string, value: number) {
     const channel = this.getChannel(channelId);
     if (!channel) return { ok: false as const, reason: "Channel not found." };
-    const dailyTarget = clampDailyTarget(value);
-    this.db.prepare("UPDATE channels SET daily_target = ? WHERE id = ?").run(dailyTarget, channelId);
+    const parsed = readDailyTarget(value);
+    if (!parsed.ok) return { ok: false as const, reason: parsed.message, dailyTarget: channel.dailyTarget };
+    this.db.prepare("UPDATE channels SET daily_target = ? WHERE id = ?").run(parsed.value, channelId);
     const next = this.getChannel(channelId);
-    return { ok: true as const, channel: next!, dailyTarget };
+    return { ok: true as const, channel: next!, dailyTarget: parsed.value };
+  }
+
+  generationUsed(channelId: string, now = new Date()) {
+    return generationCommitments(
+      this.listVideos().map((video) => ({ channelId: video.channelId, status: video.status, createdAt: video.createdAt })),
+      this.listTopics().map((job) => ({
+        channelId: job.channelId,
+        status: job.status,
+        createdAt: job.createdAt,
+        resultVideoId: job.resultVideoId,
+      })),
+      channelId,
+      startOfSgtDay(now).getTime(),
+    );
   }
 
   slotsUsed(channelId: string, now = new Date()) {
@@ -624,6 +639,13 @@ export class ShortsStore {
   quotaUsed(day: string) {
     const row = this.db.prepare("SELECT units_used FROM quota_days WHERE day = ?").get(day);
     return row ? Number(row.units_used) : 0;
+  }
+
+  clearGeneratedRecords() {
+    const videos = this.listVideos().length;
+    const jobs = this.listTopics().length;
+    this.db.exec("DELETE FROM publish_queue; DELETE FROM topic_queue; DELETE FROM daily_batches; DELETE FROM agent_tasks; DELETE FROM videos;");
+    return { videos, jobs };
   }
 
   addQuota(day: string, units: number) {
