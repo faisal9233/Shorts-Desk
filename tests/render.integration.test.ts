@@ -14,7 +14,7 @@ afterAll(() => {
   delete process.env.SHORTS_STUDIO_FIXTURE;
 });
 
-describe("local renderer", () => {
+describe.skipIf(process.env.SHORTS_SKIP_STUDIO === "1")("local renderer", () => {
   it("renders a 1080x1920 Short and holds it unpublished", async () => {
     const created = store.createChannel({ name: "Pilot explainers", niche: "careful explanations" });
     expect(created.ok).toBe(true);

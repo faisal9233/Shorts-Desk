@@ -155,7 +155,7 @@ describe("deployment health", () => {
   it("names local SQLite when the desk is not in dashboard mode", () => {
     const health = deploymentHealth();
     expect(health.persistence).toBe("local-sqlite");
-    expect(health.autoDeploy).toBe("checksPass");
+    expect(health.autoDeploy).toBe("commit");
     expect(health.url).toBeNull();
   });
 });

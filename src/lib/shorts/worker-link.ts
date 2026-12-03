@@ -179,7 +179,7 @@ export function deploymentHealth() {
     commit: process.env.RENDER_GIT_COMMIT || null,
     service: process.env.RENDER_SERVICE_NAME || null,
     persistence: hosted && process.env.SHORTS_RUNTIME === "dashboard" ? ("ephemeral" as const) : ("local-sqlite" as const),
-    autoDeploy: "checksPass" as const,
+    autoDeploy: "commit" as const,
   };
 }
 
