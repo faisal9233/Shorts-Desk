@@ -143,6 +143,11 @@ export class ShortsStore {
     } catch {
       // The column already exists on databases created after daily runs.
     }
+    db.exec(`CREATE TABLE IF NOT EXISTS oauth_mirror (
+      id INTEGER PRIMARY KEY CHECK (id = 1),
+      payload TEXT NOT NULL,
+      updated_at TEXT NOT NULL
+    );`);
     db.exec(`CREATE TABLE IF NOT EXISTS daily_batches (
       id TEXT PRIMARY KEY,
       channel_id TEXT NOT NULL,
@@ -639,6 +644,25 @@ export class ShortsStore {
   quotaUsed(day: string) {
     const row = this.db.prepare("SELECT units_used FROM quota_days WHERE day = ?").get(day);
     return row ? Number(row.units_used) : 0;
+  }
+
+  readOauthMirror() {
+    const row = this.db.prepare("SELECT payload FROM oauth_mirror WHERE id = 1").get() as { payload?: string } | undefined;
+    if (!row?.payload) return [];
+    try {
+      return JSON.parse(row.payload) as unknown;
+    } catch {
+      return [];
+    }
+  }
+
+  saveOauthMirror(payload: string, now = new Date()) {
+    this.db
+      .prepare(
+        `INSERT INTO oauth_mirror (id, payload, updated_at) VALUES (1, ?, ?)
+         ON CONFLICT(id) DO UPDATE SET payload = excluded.payload, updated_at = excluded.updated_at`,
+      )
+      .run(payload, now.toISOString());
   }
 
   clearGeneratedRecords() {

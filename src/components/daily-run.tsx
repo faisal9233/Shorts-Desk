@@ -30,7 +30,12 @@ export type DailyRunView = {
   failedCount: number;
   uploadedTotal: number;
   workerOnline: boolean;
+  workerLabel: "Running" | "Reconnecting" | "Offline";
+  workerDetail: string;
   youtubeConnected: boolean;
+  youtubeLabel: "Connected" | "Reauthorization required" | "Not connected yet";
+  youtubeDetail: string;
+  storageWarning: string;
   autoPublish: boolean;
   message: string;
   items: Array<{
@@ -104,11 +109,13 @@ export function DailyRun({ initial }: { initial: DailyRunView }) {
         <Count label="Uploaded videos" value={String(run.uploadedTotal)} />
       </div>
       <ResetVideosButton />
+      {run.storageWarning ? <p className="rounded-2xl border border-bad bg-white px-4 py-3 text-sm leading-6 text-bad">{run.storageWarning}</p> : null}
       <div className="grid gap-3 text-sm sm:grid-cols-3">
-        <Status label="YouTube" value={run.youtubeConnected ? "Connected" : "Connect once"} href="/channels" />
+        <Status label="YouTube connection" value={run.youtubeLabel} href="/channels" />
+        <Status label="Laptop worker" value={run.workerLabel} href="/monitor" />
         <Status label="Auto-publishing" value={run.autoPublish ? "On" : "Off"} href="/monitor" />
-        <Status label="Laptop worker" value={run.workerOnline ? "Running" : "Waiting"} href="/monitor" />
       </div>
+      <p className="text-xs leading-5 text-muted">{run.youtubeDetail} {run.workerDetail}</p>
       <div className="rounded-2xl border border-line bg-white px-4 py-4 text-sm leading-6">
         <a className="font-medium underline" href="/api/worker/installer">
           Download installer {INSTALLER_VERSION}

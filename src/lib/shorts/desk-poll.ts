@@ -1,5 +1,6 @@
 import { spawnSync } from "child_process";
 import { inspectEspeak } from "./espeak";
+import { diskUsage } from "./system";
 import { normalizeWorkerToken } from "./env-file";
 import { mergeOauthBackup, parseOauthBackup, readOauthBackup, writeOauthBackup } from "./oauth-backup";
 import type { TopicJob } from "./types";
@@ -20,6 +21,8 @@ export async function pollDesk(input: {
   label?: string;
   onHeartbeat?: (body: { dailyTarget?: number; resetGeneration?: string | null }) => void;
   resetAck?: () => { id: string; failures: string[] } | null;
+  readMirror?: () => unknown;
+  writeMirror?: (payload: string) => void;
 }) {
   const fetchImpl = input.fetchImpl || fetch;
   const token = normalizeWorkerToken(input.token, { allowAssignment: true });
@@ -28,7 +31,8 @@ export async function pollDesk(input: {
   const headers = { authorization: `Bearer ${token}`, "content-type": "application/json" };
   const speech = inspectEspeak();
   const deskRoot = process.env.SHORTS_DESK_ROOT || process.cwd();
-  const savedBackup = readOauthBackup(deskRoot);
+  const savedBackup = mergeOauthBackup(readOauthBackup(deskRoot), parseOauthBackup(input.readMirror?.()));
+  const disk = diskUsage(deskRoot);
   const ack = input.resetAck?.() || null;
   const heartbeat = await fetchImpl(`${root}/api/worker/heartbeat`, {
     method: "POST",
@@ -43,12 +47,21 @@ export async function pollDesk(input: {
       espeakDetail: speech.detail,
       oauthBackup: savedBackup.length ? savedBackup : undefined,
       ...(ack ? { resetAck: ack.id, resetFailures: ack.failures } : {}),
+      diskFreeBytes: Math.max(0, Math.floor(disk.freeBytes)),
+      diskTotalBytes: Math.max(0, Math.floor(disk.totalBytes)),
     }),
   });
   if (!heartbeat.ok) return { ok: false as const, message: "The desk refused the worker heartbeat." };
   const heartbeatBody = (await heartbeat.json().catch(() => null)) as { oauthMirror?: unknown; dailyTarget?: number; resetGeneration?: string | null } | null;
   const mirror = parseOauthBackup(heartbeatBody?.oauthMirror);
-  if (mirror.length) writeOauthBackup(deskRoot, mergeOauthBackup(savedBackup, mirror));
+  if (mirror.length) {
+    const merged = mergeOauthBackup(savedBackup, mirror);
+    writeOauthBackup(deskRoot, merged);
+    input.writeMirror?.(JSON.stringify(merged));
+  } else if (savedBackup.length) {
+    writeOauthBackup(deskRoot, savedBackup);
+    input.writeMirror?.(JSON.stringify(savedBackup));
+  }
   if (typeof heartbeatBody?.dailyTarget === "number") input.onHeartbeat?.({ dailyTarget: heartbeatBody.dailyTarget });
   const jobsResponse = await fetchImpl(`${root}/api/worker/jobs`, { headers });
   if (!jobsResponse.ok) return { ok: false as const, message: "The desk did not hand over a job." };

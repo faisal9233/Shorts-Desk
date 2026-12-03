@@ -3,6 +3,7 @@ import { Badge } from "@/components/ui/badge";
 import { Card, CardDescription, CardTitle } from "@/components/ui/card";
 import { DeskLocked } from "@/components/desk-locked";
 import { pageDesk } from "@/lib/shorts/access";
+import { workerPresence, youtubeConnectionLabel } from "@/lib/shorts/connection-status";
 import { formatSgt } from "@/lib/shorts/time";
 
 export default async function ChannelsPage({ searchParams }: { searchParams: Promise<{ oauth?: string }> }) {
@@ -12,6 +13,7 @@ export default async function ChannelsPage({ searchParams }: { searchParams: Pro
   const store = desk.store;
   const channels = store.listChannels();
   const videos = store.listVideos();
+  const worker = workerPresence(store.setting("worker_last_seen") || null);
   const oauthNote =
     query.oauth === "missing"
       ? "YouTube OAuth needs GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET on the host. No password was requested."
@@ -29,6 +31,7 @@ export default async function ChannelsPage({ searchParams }: { searchParams: Pro
           Ten is the maximum. Only one channel is the pilot. Connecting YouTube uses Google&apos;s OAuth screen. This desk never asks for your Google password.
         </p>
         {oauthNote ? <p className="mt-3 text-sm text-accent">{oauthNote}</p> : null}
+        <p className="mt-3 text-sm text-muted">Laptop worker: {worker.label}. {worker.detail}</p>
       </div>
       <div className="grid gap-4">
         {channels.map((channel) => {
@@ -38,6 +41,7 @@ export default async function ChannelsPage({ searchParams }: { searchParams: Pro
           const publishedToday = store.publishedToday(channel.id);
           const keptToday = store.slotsUsed(channel.id);
           const waiting = Math.max(0, keptToday - publishedToday);
+          const youtube = youtubeConnectionLabel({ hasToken: store.hasToken(channel.id), connectionStatus: channel.connectionStatus });
           const reached = keptToday >= channel.dailyTarget;
           return (
             <Card key={channel.id}>
@@ -50,7 +54,7 @@ export default async function ChannelsPage({ searchParams }: { searchParams: Pro
               </div>
               <dl className="mt-4 grid gap-3 text-sm sm:grid-cols-2 lg:grid-cols-3">
                 <Item label="Channel ID" value={channel.youtubeChannelId || "Not connected"} />
-                <Item label="Connection" value={channel.connectionStatus.replaceAll("_", " ")} />
+                <Item label="YouTube connection" value={youtube.label} />
                 <Item label="Daily Video Target" value={`${channel.dailyTarget} generated per Singapore day`} />
                 <Item label="Generated" value={String(mine.length)} />
                 <Item label="Uploaded" value={String(uploaded.length)} />

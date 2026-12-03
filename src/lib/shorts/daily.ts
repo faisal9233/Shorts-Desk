@@ -1,10 +1,10 @@
 import { createHash } from "crypto";
 import { dailyLimitMessage } from "./channels";
+import { storageWarning, workerPresence, youtubeConnectionLabel } from "./connection-status";
 import type { ShortsStore } from "./db";
 import { internalSourceNote } from "./script";
 import { sgtDayKey } from "./time";
 import type { Angle, TopicJob, VideoRecord } from "./types";
-import { workerLink } from "./worker-link";
 
 const CATALOG: Array<{ topic: string; angle: Angle }> = [
   { topic: "why a kettle lid rattles before the water boils", angle: "mechanism" },
@@ -126,8 +126,13 @@ export function describeDailyRun(store: ShortsStore, now = new Date()) {
   const failed = items.filter((item) => item.jobStatus === "failed" || item.videoStatus === "failed").length;
   const uploaded = items.filter((item) => item.videoStatus === "published").length;
   const creating = items.some((item) => item.jobStatus === "claimed" || item.jobStatus === "pending");
-  const workerOnline = workerLink(store.setting("worker_last_seen") || null).state === "online";
-  const youtubeConnected = Boolean(channel && store.hasToken(channel.id));
+  const presence = workerPresence(store.setting("worker_last_seen") || null, now.getTime());
+  const workerOnline = presence.label === "Running";
+  const hasToken = Boolean(channel && store.hasToken(channel.id));
+  const youtube = youtubeConnectionLabel({ hasToken, connectionStatus: channel?.connectionStatus || null });
+  const youtubeConnected = youtube.label === "Connected";
+  const freeRaw = store.setting("worker_disk_free");
+  const storageNote = storageWarning(freeRaw ? Number(freeRaw) : null);
   const autoPublish = store.uploadArmed();
   const videos = store.listVideos();
   const topics = store.listTopics();
@@ -164,7 +169,12 @@ export function describeDailyRun(store: ShortsStore, now = new Date()) {
     failedCount: failedVideos.length + failedTopics.length,
     uploadedTotal: videos.filter((video) => video.status === "published").length,
     workerOnline,
+    workerLabel: presence.label,
+    workerDetail: presence.detail,
     youtubeConnected,
+    youtubeLabel: youtube.label,
+    youtubeDetail: youtube.detail,
+    storageWarning: storageNote,
     autoPublish,
     items,
     message: runMessage({ status, workerOnline, youtubeConnected, autoPublish, done, total: items.length }),

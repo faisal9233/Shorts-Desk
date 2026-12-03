@@ -1,6 +1,7 @@
 import type { ShortsStore } from "./db";
 import { refreshGoogleAccess } from "./google-auth";
 import { publishingDecision } from "./publish";
+import { youtubeRevoked } from "./connection-status";
 import { sgtDayKey } from "./time";
 import { UPLOAD_QUOTA_COST } from "./types";
 
@@ -52,7 +53,7 @@ export function recordWorkerUpload(
   if (video.status === "published") return { ok: true as const, message: "This Short is already published.", url: video.youtubeUrl };
   if (!input.ok) {
     const reason = (input.error || "YouTube did not accept the Short.").slice(0, 500);
-    if (/invalid_grant|authError|Invalid Credentials|unauthorized/i.test(reason)) store.setConnection(channel.id, "needs_setup");
+    if (youtubeRevoked(reason)) store.setConnection(channel.id, "needs_setup");
     if (video.status === "approved" || video.status === "paused" || video.status === "publishing") {
       store.transition(input.videoId, input.quota ? "paused" : "failed", { error: reason });
     } else store.saveFields(input.videoId, { error: reason });

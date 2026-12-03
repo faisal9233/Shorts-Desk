@@ -13,6 +13,8 @@ export async function runDeskLoop(input: {
   label?: string;
   onHeartbeat?: (body: { dailyTarget?: number; resetGeneration?: string | null }) => void;
   resetAck?: () => { id: string; failures: string[] } | null;
+  readMirror?: () => unknown;
+  writeMirror?: (payload: string) => void;
   poll?: typeof pollDesk;
   sleep?: (ms: number) => Promise<void>;
   continueLoop?: () => boolean;
@@ -37,6 +39,8 @@ export async function runDeskLoop(input: {
         label: input.label,
         onHeartbeat: input.onHeartbeat,
         resetAck: input.resetAck,
+        readMirror: input.readMirror,
+        writeMirror: input.writeMirror,
       });
       wait = FIRST_WAIT_MS;
       input.onActivity?.("idle");

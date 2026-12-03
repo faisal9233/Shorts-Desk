@@ -108,6 +108,8 @@ async function main() {
       uploadLocal,
       label: process.env.WORKER_LABEL || "windows-laptop",
       resetAck: () => resetAck,
+      readMirror: () => getStore().readOauthMirror(),
+      writeMirror: (payload) => getStore().saveOauthMirror(payload),
       onHeartbeat: (body) => {
         const pilot = getStore().listChannels().find((channel) => channel.activation === "pilot");
         if (pilot && typeof body.dailyTarget === "number") {

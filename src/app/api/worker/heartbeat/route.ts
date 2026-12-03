@@ -14,6 +14,8 @@ const bodySchema = z.object({
   espeakDetail: z.string().max(400).optional(),
   resetAck: z.string().max(80).optional(),
   resetFailures: z.array(z.string().max(300)).max(20).optional(),
+  diskFreeBytes: z.number().int().min(0).max(1e15).optional(),
+  diskTotalBytes: z.number().int().min(0).max(1e15).optional(),
 });
 
 export async function POST(request: Request) {
@@ -37,6 +39,8 @@ export async function POST(request: Request) {
   if (parsed.data.espeakVoice) store.setSetting("worker_espeak_voice", parsed.data.espeakVoice.slice(0, 80));
   if (parsed.data.espeakGender) store.setSetting("worker_espeak_gender", parsed.data.espeakGender.slice(0, 8));
   if (parsed.data.espeakDetail) store.setSetting("worker_espeak_detail", parsed.data.espeakDetail.slice(0, 400));
+  if (parsed.data.diskFreeBytes != null) store.setSetting("worker_disk_free", String(parsed.data.diskFreeBytes));
+  if (parsed.data.diskTotalBytes != null) store.setSetting("worker_disk_total", String(parsed.data.diskTotalBytes));
   const resetId = store.setting("generation_reset_id") || "";
   if (parsed.data.resetAck && parsed.data.resetAck === resetId) {
     store.setSetting("generation_reset_acked", parsed.data.resetAck);

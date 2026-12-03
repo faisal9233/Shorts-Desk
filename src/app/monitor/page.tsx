@@ -10,7 +10,8 @@ import { oauthCallbackUri, publicDeskOrigin } from "@/lib/shorts/public-origin";
 import { dashboardMode } from "@/lib/shorts/session";
 import { monitorSnapshot } from "@/lib/shorts/system";
 import { formatSgt } from "@/lib/shorts/time";
-import { deploymentHealth, workerLink } from "@/lib/shorts/worker-link";
+import { workerPresence, youtubeConnectionLabel } from "@/lib/shorts/connection-status";
+import { deploymentHealth } from "@/lib/shorts/worker-link";
 
 export default async function MonitorPage() {
   const desk = await pageDesk();
@@ -25,7 +26,9 @@ export default async function MonitorPage() {
     uploadsArmed: store.uploadArmed(),
   });
   const diskGb = (bytes: number) => `${(bytes / 1024 ** 3).toFixed(1)} GB`;
-  const worker = workerLink(store.setting("worker_last_seen") || null);
+  const presence = workerPresence(store.setting("worker_last_seen") || null);
+  const pilot = store.listChannels().find((channel) => channel.activation === "pilot");
+  const youtube = youtubeConnectionLabel({ hasToken: Boolean(pilot && store.hasToken(pilot.id)), connectionStatus: pilot?.connectionStatus || null });
   const headerList = await headers();
   const origin = publicDeskOrigin({
     forwardedHost: headerList.get("x-forwarded-host"),
@@ -59,7 +62,7 @@ export default async function MonitorPage() {
       <div>
         <h1 className="text-3xl font-semibold tracking-tight">System</h1>
         <p className="mt-2 max-w-2xl text-sm leading-6 text-muted">
-          Agent health is {snapshot.agentHealth}. The laptop worker is {worker.state}. Rendering does not run on the hosted service.
+          Agent health is {snapshot.agentHealth}. Laptop worker: {presence.label}. YouTube connection: {youtube.label}. Rendering does not run on the hosted service.
         </p>
       </div>
       <div className="grid gap-4 md:grid-cols-2">
@@ -67,7 +70,8 @@ export default async function MonitorPage() {
           <CardTitle>Worker</CardTitle>
           <CardDescription>{snapshot.workerStatus}</CardDescription>
           <dl className="mt-4 space-y-2 text-sm">
-            <div>Worker: {worker.state}. {worker.detail}</div>
+            <div>Worker: {presence.label}. {presence.detail}</div>
+            <div>YouTube: {youtube.label}. {youtube.detail}</div>
             <div>Queue waiting: {snapshot.queueWaiting}</div>
             <div>Rendering now: {snapshot.rendering}</div>
             <div>YouTube API: {oauth.ready ? "OAuth client configured" : `Missing ${oauth.missing.join(", ") || "setup"}`}</div>
