@@ -1,5 +1,6 @@
 import { createHash } from "crypto";
 import { storageWarning, workerPresence, youtubeConnectionLabel } from "./connection-status";
+import { reopenGenerationCaps } from "./generation-cap";
 import type { ShortsStore } from "./db";
 import { internalSourceNote } from "./script";
 import { sgtDayKey } from "./time";
@@ -101,6 +102,7 @@ export type DailyItem = {
 };
 
 export function describeDailyRun(store: ShortsStore, now = new Date()) {
+  reopenGenerationCaps(store);
   const channel = connectedPilot(store) || store.listChannels().find((item) => item.activation === "pilot");
   const dayKey = sgtDayKey(now);
   const batch = channel ? store.dailyBatch(channel.id, dayKey) : null;

@@ -2,6 +2,7 @@ import { timingSafeEqual } from "crypto";
 import { mkdirSync, writeFileSync } from "fs";
 import { join, resolve, sep } from "path";
 import { normalizeWorkerToken } from "./env-file";
+import { isGenerationCapMessage, reopenGenerationCaps } from "./generation-cap";
 import type { ShortsStore } from "./db";
 import { startOfSgtDay } from "./time";
 import type { Angle, QualityReport, Scene, TopicJob, VideoRecord } from "./types";
@@ -86,6 +87,11 @@ export function acceptWorkerResult(store: ShortsStore, mediaRoot: string, result
   const job = store.topic(result.jobId);
   if (!job || (job.status !== "claimed" && job.status !== "pending")) {
     return { ok: false as const, message: "That job is not waiting for a result." };
+  }
+  if (isGenerationCapMessage(result.message)) {
+    store.reopenTopic(job.id);
+    reopenGenerationCaps(store);
+    return { ok: true as const, message: "This Short stays queued. A daily count was not applied. Nothing was uploaded." };
   }
   const videoId = safeId(result.videoId || result.jobId);
   const dir = join(mediaRoot, videoId);

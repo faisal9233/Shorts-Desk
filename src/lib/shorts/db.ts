@@ -500,6 +500,10 @@ export class ShortsStore {
       .run(id);
   }
 
+  reopenTopic(id: string) {
+    this.db.prepare("UPDATE topic_queue SET status = 'pending', claimed_at = NULL WHERE id = ?").run(id);
+  }
+
   attachTopicResult(id: string, videoId: string) {
     this.db.prepare("UPDATE topic_queue SET result_video_id = ? WHERE id = ?").run(videoId, id);
   }

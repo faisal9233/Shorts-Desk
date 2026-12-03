@@ -5,6 +5,7 @@ import { productionRequest } from "@/lib/shorts/production";
 import { produceShort } from "@/lib/shorts/pipeline";
 import { beginRender, finishRender } from "@/lib/shorts/runtime";
 import { dashboardMode } from "@/lib/shorts/session";
+import { reopenGenerationCaps } from "@/lib/shorts/generation-cap";
 import { queueRemoteJob } from "@/lib/shorts/worker-link";
 
 const bodySchema = z.object({
@@ -24,6 +25,7 @@ export async function POST(request: Request) {
   const channelId = parsed.data.channelId || access.store.listChannels().find((channel) => channel.activation === "pilot")?.id;
   if (!channelId) return deskJson({ ok: false, message: "Add a pilot channel before generating a Short." }, 422);
   const requestInput = { channelId, topic: prepared.topic, sourceNotes: prepared.sourceNotes, angle: prepared.angle };
+  reopenGenerationCaps(access.store);
   if (dashboardMode()) {
     const channel = access.store.getChannel(channelId);
     if (!channel || channel.activation !== "pilot") return deskJson({ ok: false, message: "Only the pilot channel can generate a Short." }, 422);

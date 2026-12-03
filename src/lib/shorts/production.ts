@@ -2,6 +2,7 @@ import type { ShortsStore } from "./db";
 import { internalSourceNote } from "./script";
 import type { Angle, TopicJob, VideoRecord } from "./types";
 import { ANGLES } from "./types";
+import { reopenGenerationCaps } from "./generation-cap";
 import { workerLink } from "./worker-link";
 
 export function productionRequest(input: { topic: string; sourceNotes?: string | null; angle?: string | null }) {
@@ -82,6 +83,7 @@ export function describeProduction(input: { job: TopicJob | null; video: VideoRe
 }
 
 export function loadProduction(store: ShortsStore, id: string) {
+  reopenGenerationCaps(store);
   const job = store.topic(id);
   const linked = job?.resultVideoId ? store.getVideo(job.resultVideoId) : null;
   const video = linked || store.getVideo(id);
