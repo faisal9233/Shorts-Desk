@@ -1,7 +1,5 @@
 import { mkdirSync, readFileSync, renameSync, writeFileSync } from "fs";
 import { join } from "path";
-import { MAX_DAILY_TARGET } from "./types";
-
 export type OauthMirror = {
   deskChannelId: string;
   youtubeChannelId: string | null;
@@ -28,7 +26,7 @@ export function parseOauthBackup(value: unknown): OauthMirror[] {
     const updatedAt = typeof row.updatedAt === "string" ? row.updatedAt.slice(0, 40) : "";
     const youtubeChannelId = typeof row.youtubeChannelId === "string" && row.youtubeChannelId ? row.youtubeChannelId.slice(0, 80) : null;
     const expiry = typeof row.expiry === "string" && row.expiry ? row.expiry.slice(0, 40) : null;
-    const dailyTarget = typeof row.dailyTarget === "number" && Number.isInteger(row.dailyTarget) && row.dailyTarget >= 1 && row.dailyTarget <= MAX_DAILY_TARGET ? row.dailyTarget : undefined;
+    const dailyTarget = typeof row.dailyTarget === "number" && Number.isInteger(row.dailyTarget) && row.dailyTarget >= 1 ? row.dailyTarget : undefined;
     if (deskChannelId.length < 8 || payload.length < 16 || payload.length > 8000 || updatedAt.length < 10) continue;
     items.push({ deskChannelId, youtubeChannelId, payload, expiry, scope, updatedAt, dailyTarget });
     if (items.length === 5) break;

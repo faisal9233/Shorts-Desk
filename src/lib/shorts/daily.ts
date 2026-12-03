@@ -40,28 +40,17 @@ export function startDailyRun(store: ShortsStore, now = new Date()) {
   if (!channel) return { ok: false as const, message: "Add a pilot channel before starting a daily run." };
   const dayKey = sgtDayKey(now);
   const existing = store.dailyBatch(channel.id, dayKey);
-  const kept = store.slotsUsed(channel.id, now);
-  const published = store.publishedToday(channel.id, now);
-  const room = channel.dailyTarget - store.generationUsed(channel.id, now);
-  if (room <= 0) {
-    return {
-      ok: true as const,
-      created: false,
-      batchId: existing?.id || "",
-      message: `${channel.name} already has ${kept} generated and ${published} uploaded today. Create Video can still make another Short. Nothing was uploaded.`,
-    };
-  }
-  const used = [
-    ...store.listVideos().filter((video) => video.status !== "failed" && video.status !== "draft" && video.status !== "paused").map((video) => video.topic),
-    ...store.listTopics().filter((job) => job.status === "pending" || job.status === "claimed" || job.status === "done").map((job) => job.topic),
-  ];
-  const picked = selectDailyTopics(dayKey, used, room);
+  const inflight = store
+    .listTopics()
+    .filter((job) => job.channelId === channel.id && (job.status === "pending" || job.status === "claimed"))
+    .map((job) => job.topic);
+  const picked = selectDailyTopics(dayKey, inflight, LESSON_COUNT);
   if (picked.length === 0) {
     return {
       ok: true as const,
       created: false,
       batchId: existing?.id || "",
-      message: `Daily Video Target stays ${channel.dailyTarget}. Every illustrated lesson is already queued or finished, so nothing new was added and the target was not reduced.`,
+      message: "Those lessons are already queued. Create Video can add any other topic. Nothing was uploaded.",
     };
   }
   let batchId = existing?.id;
@@ -80,10 +69,6 @@ export function startDailyRun(store: ShortsStore, now = new Date()) {
       now,
     );
   }
-  const shortfall =
-    picked.length < room
-      ? ` Daily Video Target stays ${channel.dailyTarget}. ${picked.length} of ${room} were queued because only ${LESSON_COUNT} distinct illustrated lessons exist. The target was not reduced.`
-      : "";
   store.addTask({
     agent: "manager",
     task: "Start the daily run",
@@ -98,9 +83,9 @@ export function startDailyRun(store: ShortsStore, now = new Date()) {
   });
   return {
     ok: true as const,
-    created: !existing,
+    created: true,
     batchId,
-    message: `${existing ? `Added ${picked.length} more Shorts to today's run.` : `Today's ${picked.length} Shorts are queued. You can close this page.`}${shortfall}`,
+    message: `${picked.length} Shorts are queued. You can close this page. Nothing is uploaded.`,
   };
 }
 
@@ -135,14 +120,12 @@ export function describeDailyRun(store: ShortsStore, now = new Date()) {
   const autoPublish = store.uploadArmed();
   const videos = store.listVideos();
   const topics = store.listTopics();
-  const dailyTarget = channel?.dailyTarget ?? 3;
   const publishedToday = channel ? store.publishedToday(channel.id, now) : 0;
   const keptToday = channel ? store.slotsUsed(channel.id, now) : 0;
-  const targetReached = Boolean(channel && store.generationUsed(channel.id, now) >= dailyTarget);
   const status: "idle" | "queued" | "creating" | "finished" = !batch ? "idle" : creating ? (items.some((item) => item.jobStatus === "claimed") ? "creating" : "queued") : "finished";
   const targetNote = !channel
     ? ""
-    : `${keptToday} generated today. ${publishedToday} uploaded. Create Video is not stopped by the daily count. YouTube's upload quota is counted separately.`;
+    : "There is no daily, weekly, or monthly video limit. Create Video and Daily AI Run can queue as many Shorts as you want. Nothing is uploaded while auto-publishing is off.";
   const failedVideos = videos.filter((video) => video.status === "failed");
   const failedTopics = topics.filter((job) => job.status === "failed" && !failedVideos.some((video) => video.id === job.resultVideoId));
   return {
@@ -150,10 +133,9 @@ export function describeDailyRun(store: ShortsStore, now = new Date()) {
     batchId: batch?.id || null,
     channelId: channel?.id || null,
     channelName: channel?.name || null,
-    dailyTarget,
     publishedToday,
     keptToday,
-    targetReached,
+    made: videos.length,
     targetNote,
     status,
     total: items.length,

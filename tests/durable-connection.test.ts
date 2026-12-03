@@ -3,7 +3,7 @@ import { tmpdir } from "os";
 import { join } from "path";
 import { afterEach, describe, expect, it } from "vitest";
 import { POST as heartbeat } from "../src/app/api/worker/heartbeat/route";
-import { describeDailyRun, startDailyRun } from "../src/lib/shorts/daily";
+import { describeDailyRun, LESSON_COUNT, startDailyRun } from "../src/lib/shorts/daily";
 import { ShortsStore } from "../src/lib/shorts/db";
 import { refreshGoogleAccess } from "../src/lib/shorts/google-auth";
 import { writeOauthBackup } from "../src/lib/shorts/oauth-backup";
@@ -26,8 +26,8 @@ afterEach(() => {
 });
 
 describe("durable YouTube connection and daily target", () => {
-  it("queues 3, 5, and 10 videos without duplicates and resets the count at Singapore midnight", () => {
-    for (const target of [3, 5, 10]) {
+  it("queues the full lesson list for any saved count and resets the display count at Singapore midnight", () => {
+    for (const target of [3, 5, 10, 40]) {
       const { store, channel } = openStore(target);
       const now = new Date("2026-11-30T02:00:00.000Z");
       const first = startDailyRun(store, now);
@@ -36,8 +36,8 @@ describe("durable YouTube connection and daily target", () => {
       expect(second.ok && second.created).toBe(false);
       if (!first.ok) continue;
       const jobs = store.topicsInBatch(first.batchId);
-      expect(jobs).toHaveLength(target);
-      expect(new Set(jobs.map((job) => job.topic)).size).toBe(target);
+      expect(jobs).toHaveLength(LESSON_COUNT);
+      expect(new Set(jobs.map((job) => job.topic)).size).toBe(LESSON_COUNT);
       expect(store.getChannel(channel.id)?.dailyTarget).toBe(target);
     }
     const { store, channel } = openStore(5);

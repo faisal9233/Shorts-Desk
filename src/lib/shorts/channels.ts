@@ -1,14 +1,11 @@
-import { MAX_CHANNELS, MAX_DAILY_TARGET, PILOT_DAILY_TARGET, type Channel } from "./types";
+import { MAX_CHANNELS, PILOT_DAILY_TARGET, type Channel } from "./types";
 
 const KEPT_STATUSES = new Set(["script_ready", "production", "rendering", "quality_check", "approved", "publishing", "published"]);
 
 export function readDailyTarget(value?: number) {
   if (value == null) return { ok: true as const, value: PILOT_DAILY_TARGET };
-  if (!Number.isInteger(value) || value < 1 || value > MAX_DAILY_TARGET) {
-    return {
-      ok: false as const,
-      message: `Daily Video Target must be a whole number from 1 to ${MAX_DAILY_TARGET}. ${String(value)} was not saved, and the current target was not reduced.`,
-    };
+  if (!Number.isInteger(value) || value < 1) {
+    return { ok: false as const, message: "That video count was not saved. Generation is not limited." };
   }
   return { ok: true as const, value };
 }
@@ -96,7 +93,3 @@ export function generationCommitments(
   return kept + inflight;
 }
 
-export function dailyLimitMessage(input: { name: string; kept: number; published: number; target: number }) {
-  const waiting = Math.max(0, input.kept - input.published);
-  return `${input.name} has reached today's target of ${input.target} Shorts for this Singapore day. ${input.published} published and ${waiting} waiting for review. Failed videos and uploads that did not succeed are not counted. The count resets at midnight Singapore time.`;
-}

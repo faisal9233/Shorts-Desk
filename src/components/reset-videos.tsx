@@ -74,7 +74,7 @@ export function ResetVideosButton() {
               <li>{preview.files} generated files, captions, and thumbnails recorded by this desk</li>
               <li>{preview.youtubeRecords} records that point at YouTube, removed here only</li>
             </ul>
-            <p className="text-sm leading-6">The YouTube connection, Everyday Why channel, Daily Video Target, and worker stay in place.</p>
+            <p className="text-sm leading-6">The YouTube connection, Everyday Why channel, and worker stay in place.</p>
             <label className="block text-sm">
               Type RESET VIDEOS to confirm
               <Input className="mt-1" value={phrase} onChange={(event) => setPhrase(event.target.value)} autoComplete="off" />

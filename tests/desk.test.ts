@@ -8,6 +8,7 @@ import { ShortsStore } from "../src/lib/shorts/db";
 import { passingProbe } from "../src/lib/shorts/engine";
 import { oauthSetup, youtubeAuthUrl } from "../src/lib/shorts/oauth";
 import { advancePublishing, produceShort, type MediaEngine } from "../src/lib/shorts/pipeline";
+import { queueRemoteJob } from "../src/lib/shorts/worker-link";
 import { recordWorkerUpload } from "../src/lib/shorts/worker-publish";
 import { sgtDayKey } from "../src/lib/shorts/time";
 import { publishingDecision } from "../src/lib/shorts/publish";
@@ -113,9 +114,8 @@ describe("channels", () => {
     expect(raised.ok && raised.channel.dailyTarget).toBe(6);
     const fifteen = planChannel([], { name: "Everyday Why", niche: "science", dailyTarget: 15 }, "2026-11-28T00:00:00.000Z", "pilot");
     expect(fifteen.ok && fifteen.channel.dailyTarget).toBe(15);
-    const capped = planChannel([], { name: "Everyday Why", niche: "science", dailyTarget: 40 }, "2026-11-28T00:00:00.000Z", "pilot");
-    expect(capped.ok).toBe(false);
-    if (!capped.ok) expect(capped.reason).toMatch(/not reduced/);
+    const uncapped = planChannel([], { name: "Everyday Why", niche: "science", dailyTarget: 40 }, "2026-11-28T00:00:00.000Z", "pilot");
+    expect(uncapped.ok && uncapped.channel.dailyTarget).toBe(40);
   });
 });
 
@@ -377,7 +377,7 @@ describe("status transitions and oauth", () => {
 });
 
 describe("pipeline slots", () => {
-  it("allows another Short after the daily count on the same Singapore day", async () => {
+  it("does not block the 4th, 5th, 10th, or a later Short on the same Singapore day", async () => {
     const { store, dir } = openStore();
     const created = store.createChannel({ name: "Pilot explainers", niche: "careful explanations" });
     if (!created.ok) return;
@@ -386,37 +386,50 @@ describe("pipeline slots", () => {
       "why a kettle lid rattles before the water boils",
       "why a metal spoon feels colder than a wooden one",
       "why a cold glass fogs on the outside of a warm room",
+      "how a loose window rattles when the wind changes",
+      "how a shadow gets longer when the light moves lower",
+      "why a wet road shines after the rain",
+      "how a bicycle pump warms the air it compresses",
+      "why the sky scatters blue sunlight",
+      "why ice floats on a pond",
+      "why a mirror shows a reflection",
+      "why thunder follows lightning",
     ];
+    const results = [];
     for (const [index, topic] of topics.entries()) {
       const result = await produceShort(
         store,
         {
           channelId: created.channel.id,
           topic,
-          sourceNotes: `Observation ${index} stays in the notes and is not spoken: steam, metal, and a cold glass are separate lessons.`,
+          sourceNotes: `Observation ${index} stays in the notes and is not spoken: steam, metal, glass, a window, and a shadow are separate lessons.`,
           angle: "worked_example",
           outDir: dir,
         },
         engine(),
         now,
       );
+      results.push(result);
       expect(result.ok, result.message).toBe(true);
+      expect(result.message).not.toMatch(/target of|daily limit|already used/i);
     }
-    const fourth = await produceShort(
-      store,
-      { channelId: created.channel.id, topic: "how a loose window rattles when the wind changes", sourceNotes: note, outDir: dir },
-      engine(),
-      now,
-    );
-    expect(fourth.ok, fourth.message).toBe(true);
+    expect(results[3]?.ok).toBe(true);
+    expect(results[4]?.ok).toBe(true);
+    expect(results[9]?.ok).toBe(true);
+    expect(results[10]?.ok).toBe(true);
+    expect(store.listVideos().filter((video) => video.channelId === created.channel.id)).toHaveLength(11);
     expect(store.uploadArmed()).toBe(false);
-    const fromDesk = await produceShort(
-      store,
-      { channelId: created.channel.id, topic: "how a shadow gets longer when the light moves lower", sourceNotes: note, outDir: dir, deskQueued: true },
-      engine(),
-      now,
-    );
-    expect(fromDesk.ok, fromDesk.message).toBe(true);
+    const queuedIds: string[] = [];
+    for (let count = 0; count < 10; count += 1) {
+      const queued = queueRemoteJob(store, {
+        channelId: created.channel.id,
+        topic: `why breath fogs on a cold morning ${count + 1}`,
+        sourceNotes: note,
+      });
+      expect(queued.ok, queued.message).toBe(true);
+      if (queued.ok) queuedIds.push(queued.jobId);
+    }
+    expect(new Set(queuedIds).size).toBe(10);
   });
 
   it("lets a higher daily target through and resets the count at Singapore midnight", async () => {

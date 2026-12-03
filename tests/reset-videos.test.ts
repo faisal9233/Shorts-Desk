@@ -20,19 +20,17 @@ afterEach(() => {
 });
 
 describe("daily video target and reset", () => {
-  it("saves 15, refuses 40 without lowering the saved target, and does not duplicate a full queue", () => {
+  it("does not let a saved count limit the queue, and does not duplicate a full queue", () => {
     const { store, channel } = openStore();
     const saved = store.setDailyTarget(channel.id, 15);
     expect(saved.ok && saved.dailyTarget).toBe(15);
-    const refused = store.setDailyTarget(channel.id, 40);
-    expect(refused.ok).toBe(false);
-    expect(store.getChannel(channel.id)?.dailyTarget).toBe(15);
+    const raised = store.setDailyTarget(channel.id, 40);
+    expect(raised.ok && raised.dailyTarget).toBe(40);
     const now = new Date("2026-11-30T02:00:00.000Z");
     const first = startDailyRun(store, now);
     expect(first.ok && first.created).toBe(true);
     if (!first.ok) return;
-    expect(first.message).toMatch(/stays 15/);
-    expect(first.message).toMatch(/not reduced/);
+    expect(first.message).not.toMatch(/target of|not reduced/);
     const jobs = store.topicsInBatch(first.batchId);
     expect(jobs).toHaveLength(LESSON_COUNT);
     expect(new Set(jobs.map((job) => job.topic)).size).toBe(LESSON_COUNT);

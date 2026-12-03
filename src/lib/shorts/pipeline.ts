@@ -49,10 +49,6 @@ export async function produceShort(
     return { ok: false as const, message: "Only the pilot channel can produce Shorts. Standby channels stay off until you replace the pilot." };
   }
   const today = store.listVideos().filter((video) => video.channelId === channel.id && sameTopic(video.topic, input.topic) && new Date(video.createdAt).getTime() >= startOfSgtDay(now).getTime());
-  const existing = today.find((video) => video.status !== "failed" && video.status !== "draft");
-  if (existing) {
-    return { ok: true as const, videoId: existing.id, message: "This topic already has a Short for this Singapore day. A second copy was not created." };
-  }
   const reuseId = today.find((video) => video.status === "failed")?.id;
 
   store.setAgentStatus(channel.id, "working");

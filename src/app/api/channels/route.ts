@@ -1,11 +1,10 @@
 import { z } from "zod";
 import { deskJson, guardAction } from "@/lib/shorts/access";
-import { MAX_DAILY_TARGET } from "@/lib/shorts/types";
 
 const bodySchema = z.object({
   name: z.string().min(1).max(80),
   niche: z.string().min(1).max(80),
-  dailyTarget: z.number().int().min(1).max(MAX_DAILY_TARGET).optional(),
+  dailyTarget: z.number().int().min(1).optional(),
 });
 
 export async function POST(request: Request) {

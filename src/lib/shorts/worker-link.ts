@@ -41,10 +41,6 @@ export function queueRemoteJob(
   if (channel.activation !== "pilot") {
     return { ok: false as const, message: "Only the pilot channel can queue a Short." };
   }
-  const queued = store.listTopics().find((job) => job.channelId === channel.id && sameTopic(job.topic, input.topic) && (job.status === "pending" || job.status === "claimed"));
-  if (queued) {
-    return { ok: true as const, jobId: queued.id, message: "This topic is already queued. A second copy was not created." };
-  }
   const jobId = store.addTopic(input, now);
   store.addTask({
     agent: "manager",
@@ -91,10 +87,6 @@ export function acceptWorkerResult(store: ShortsStore, mediaRoot: string, result
   if (!job || (job.status !== "claimed" && job.status !== "pending")) {
     return { ok: false as const, message: "That job is not waiting for a result." };
   }
-  if (!result.ok && /today's target/i.test(result.message)) {
-    store.releaseTopic(job.id);
-    return { ok: false as const, message: result.message };
-  }
   const videoId = safeId(result.videoId || result.jobId);
   const dir = join(mediaRoot, videoId);
   mkdirSync(dir, { recursive: true });
@@ -136,12 +128,6 @@ export function acceptWorkerResult(store: ShortsStore, mediaRoot: string, result
   };
   const start = startOfSgtDay(now).getTime();
   const today = store.listVideos().filter((video) => video.channelId === job.channelId && sameTopic(video.topic, record.topic) && new Date(video.createdAt).getTime() >= start);
-  const keptVideo = today.find((video) => video.status !== "failed" && video.status !== "draft");
-  if (keptVideo) {
-    store.attachTopicResult(job.id, keptVideo.id);
-    store.finishTopic(job.id, "done");
-    return { ok: true as const, videoId: keptVideo.id, message: "This topic already has a Short for this Singapore day. A second copy was not created." };
-  }
   const failedVideo = today.find((video) => video.status === "failed");
   if (failedVideo) {
     record.id = failedVideo.id;

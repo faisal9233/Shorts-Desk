@@ -1,4 +1,4 @@
-import { ActivateButton, ChannelForm, DailyTargetForm } from "@/components/channel-form";
+import { ActivateButton, ChannelForm } from "@/components/channel-form";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardDescription, CardTitle } from "@/components/ui/card";
 import { DeskLocked } from "@/components/desk-locked";
@@ -54,7 +54,7 @@ export default async function ChannelsPage({ searchParams }: { searchParams: Pro
               <dl className="mt-4 grid gap-3 text-sm sm:grid-cols-2 lg:grid-cols-3">
                 <Item label="Channel ID" value={channel.youtubeChannelId || "Not connected"} />
                 <Item label="YouTube connection" value={youtube.label} />
-                <Item label="Daily Video Target" value={`${channel.dailyTarget} generated per Singapore day`} />
+                <Item label="Generation" value="No daily limit" />
                 <Item label="Generated" value={String(mine.length)} />
                 <Item label="Uploaded" value={String(uploaded.length)} />
                 <Item label="Views" value={channel.viewsSource === "youtube_api" && channel.totalViews != null ? String(channel.totalViews) : "Unavailable"} />
@@ -63,15 +63,12 @@ export default async function ChannelsPage({ searchParams }: { searchParams: Pro
                 <Item label="Agent" value={channel.agentStatus} />
                 <Item
                   label="Today"
-                  value={`${keptToday} generated today. ${publishedToday} uploaded. ${waiting} waiting for review. Create Video is not stopped by this count.`}
+                  value={`${keptToday} made since midnight Singapore time. ${publishedToday} uploaded. ${waiting} waiting for review. Another video can be created now.`}
                 />
               </dl>
-              <div className="mt-4">
-                <DailyTargetForm channelId={channel.id} target={channel.dailyTarget} />
-                <p className="mt-2 max-w-xl text-xs leading-5 text-muted">
-                  Daily Video Target counts videos generated today. Failed and cancelled videos are not included. Uploaded videos are counted separately, and YouTube&apos;s own quota still limits publishing.
-                </p>
-              </div>
+              <p className="mt-4 max-w-xl text-xs leading-5 text-muted">
+                Create Video can queue as many Shorts as you want. This count does not stop the next one. Auto-publishing stays off.
+              </p>
               <div className="mt-4 flex flex-wrap items-end justify-between gap-3">
                 <a className="text-sm text-accent underline-offset-4 hover:underline" href={`/api/youtube/oauth/start?channelId=${channel.id}`}>
                   Connect with YouTube OAuth

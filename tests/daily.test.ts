@@ -3,7 +3,7 @@ import { tmpdir } from "os";
 import { join } from "path";
 import { afterEach, describe, expect, it } from "vitest";
 import { ShortsStore } from "../src/lib/shorts/db";
-import { describeDailyRun, selectDailyTopics, startDailyRun } from "../src/lib/shorts/daily";
+import { describeDailyRun, LESSON_COUNT, selectDailyTopics, startDailyRun } from "../src/lib/shorts/daily";
 import { pollDesk } from "../src/lib/shorts/desk-poll";
 import { refreshGoogleAccess } from "../src/lib/shorts/google-auth";
 import type { TopicJob, VideoRecord } from "../src/lib/shorts/types";
@@ -25,18 +25,24 @@ afterEach(() => {
 });
 
 describe("daily run", () => {
-  it("queues three shorts and ignores a second click", () => {
+  it("queues the full lesson list and can run again the same day", () => {
     const { store } = openStore();
     const first = startDailyRun(store, new Date("2026-11-30T00:00:00.000Z"));
     const second = startDailyRun(store, new Date("2026-11-30T02:00:00.000Z"));
     expect(first.ok && first.created).toBe(true);
     expect(second.ok && second.created).toBe(false);
-    if (!first.ok) return;
+    if (!first.ok || !second.ok) return;
+    expect(second.message).not.toMatch(/target of|daily limit|Singapore day/i);
     const jobs = store.topicsInBatch(first.batchId);
-    expect(jobs).toHaveLength(3);
-    expect(new Set(jobs.map((job) => job.topic)).size).toBe(3);
+    expect(jobs).toHaveLength(LESSON_COUNT);
+    expect(new Set(jobs.map((job) => job.topic)).size).toBe(LESSON_COUNT);
     expect(jobs.every((job) => job.status === "pending")).toBe(true);
     expect(describeDailyRun(store, new Date("2026-11-30T02:00:00.000Z")).status).toBe("queued");
+    expect(describeDailyRun(store, new Date("2026-11-30T02:00:00.000Z")).targetNote).toMatch(/no daily/i);
+    for (const job of jobs) store.finishTopic(job.id, "done");
+    const third = startDailyRun(store, new Date("2026-11-30T04:00:00.000Z"));
+    expect(third.ok && third.created).toBe(true);
+    expect(store.listTopics().filter((job) => job.status === "pending")).toHaveLength(LESSON_COUNT);
   });
 
   it("picks three different topics", () => {

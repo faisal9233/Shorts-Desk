@@ -3,7 +3,6 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
-import { DailyTargetForm } from "@/components/channel-form";
 import { ResetVideosButton } from "@/components/reset-videos";
 import { Button } from "@/components/ui/button";
 import { deskFetch } from "@/lib/desk-fetch";
@@ -14,10 +13,9 @@ export type DailyRunView = {
   batchId: string | null;
   channelId: string | null;
   channelName: string | null;
-  dailyTarget: number;
   publishedToday: number;
   keptToday: number;
-  targetReached: boolean;
+  made: number;
   targetNote: string;
   status: "idle" | "queued" | "creating" | "finished";
   total: number;
@@ -82,27 +80,18 @@ export function DailyRun({ initial }: { initial: DailyRunView }) {
     router.refresh();
   }
 
-  const active = run.status === "queued" || run.status === "creating";
-
   return (
     <div className="space-y-6">
-      <Button type="button" className="h-12 w-full text-base sm:w-auto sm:px-8" disabled={pending || active || run.status === "finished"} onClick={start}>
-        {pending ? "Starting…" : run.status === "finished" ? "Today's run is done" : active ? "Today's run is active" : "Start Daily AI Run"}
+      <Button type="button" className="h-12 w-full text-base sm:w-auto sm:px-8" disabled={pending} onClick={start}>
+        {pending ? "Starting…" : "Start Daily AI Run"}
       </Button>
       <p className="text-sm leading-6 text-muted" role="status">
         {notice || run.message}
       </p>
-      {run.channelId ? (
-        <div className="rounded-2xl border border-line bg-white px-4 py-4">
-          <DailyTargetForm channelId={run.channelId} target={run.dailyTarget} />
-          <p className="mt-2 text-xs leading-5 text-muted">
-            {run.targetNote} Failed and cancelled videos are not counted as generated. Changing this number does not publish anything and does not raise YouTube&apos;s upload quota.
-          </p>
-        </div>
-      ) : null}
+      {run.channelId ? <p className="text-sm leading-6 text-muted">{run.targetNote}</p> : null}
       <div className="grid gap-3 text-sm sm:grid-cols-3">
-        <Count label="Daily Video Target" value={String(run.dailyTarget)} />
-        <Count label="Generated today" value={String(run.generatedToday)} />
+        <Count label="Videos made" value={String(run.made)} />
+        <Count label="Made since midnight" value={String(run.generatedToday)} />
         <Count label="Videos ready" value={String(run.ready)} />
         <Count label="Videos queued" value={String(run.queued)} />
         <Count label="Failed jobs" value={String(run.failedCount)} />
