@@ -1,5 +1,5 @@
-import { spawnSync } from "child_process";
 import { inspectEspeak } from "./espeak";
+import { inspectStudioTools } from "./studio-tools";
 import { diskUsage } from "./system";
 import { normalizeWorkerToken } from "./env-file";
 import { mergeOauthBackup, parseOauthBackup, readOauthBackup, writeOauthBackup } from "./oauth-backup";
@@ -31,6 +31,7 @@ export async function pollDesk(input: {
   const headers = { authorization: `Bearer ${token}`, "content-type": "application/json" };
   const speech = inspectEspeak();
   const deskRoot = process.env.SHORTS_DESK_ROOT || process.cwd();
+  const studio = inspectStudioTools(deskRoot);
   const savedBackup = mergeOauthBackup(readOauthBackup(deskRoot), parseOauthBackup(input.readMirror?.()));
   const disk = diskUsage(deskRoot);
   const ack = input.resetAck?.() || null;
@@ -39,7 +40,13 @@ export async function pollDesk(input: {
     headers,
     body: JSON.stringify({
       label: input.label || "laptop",
-      ffmpeg: commandOk("ffmpeg", ["-version"]),
+      ffmpeg: studio.ffmpeg,
+      ffprobe: studio.ffprobe,
+      piper: studio.piperReady,
+      piperVoice: studio.voiceId || undefined,
+      piperDetail: studio.piperDetail,
+      blender: studio.blender,
+      blenderPath: studio.blenderPath || undefined,
       espeak: speech.ok,
       espeakPath: speech.binary || undefined,
       espeakVoice: speech.voice || undefined,
@@ -106,9 +113,4 @@ export async function pollDesk(input: {
   });
   const uploadMessage = uploaded.ok ? "Uploaded." : uploaded.error || "The Short was not uploaded.";
   return { ok: uploaded.ok, message: `${rendered.message} ${uploadMessage}`.split(decision.accessToken).join("[redacted]"), videoId: rendered.videoId };
-}
-
-function commandOk(bin: string, args: string[]) {
-  const result = spawnSync(bin, args, { encoding: "utf8" });
-  return !result.error && result.status === 0;
 }

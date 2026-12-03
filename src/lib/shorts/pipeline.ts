@@ -131,7 +131,7 @@ export async function produceShort(
   }
   if (!rendered.ok) {
     store.transition(video.id, "failed", { error: rendered.error });
-    task(store, "voice", "Synthesize narration", channel.id, video.id, started, false, rendered.error, "Install espeak-ng and FFmpeg, then recheck.", rendered.tools);
+    task(store, "voice", "Synthesize narration", channel.id, video.id, started, false, rendered.error, "Confirm FFmpeg, Piper Lessac, and Blender 5.3, then recheck.", rendered.tools);
     task(store, "editor", "Assemble vertical Short", channel.id, video.id, started, false, rendered.error, "Retry rendering after the tool error is fixed.", rendered.tools);
     store.enqueue(video.id, "blocked", rendered.error, now);
     store.setAgentStatus(channel.id, "blocked");

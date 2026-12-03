@@ -11,18 +11,17 @@ async function main() {
   const tools = localTools();
   console.log(`FFmpeg: ${tools.ffmpeg ? "found" : "missing"}`);
   console.log(`ffprobe: ${tools.ffprobe ? "found" : "missing"}`);
-  console.log(`eSpeak NG: ${tools.espeak ? "found" : "missing"}`);
+  console.log(`Piper Lessac: ${tools.piper ? "found" : "missing"}`);
+  console.log(`Blender 5.3: ${tools.blender ? "found" : "missing"}`);
   console.log(`Python: ${tools.python ? `found (${tools.python})` : "missing"}`);
   const gaps = toolGaps(tools);
-  if (gaps.length) {
-    console.log("");
-    for (const gap of gaps) console.log(gap);
+  for (const gap of gaps) console.log(gap);
+  const blocking = gaps.filter((gap) => gap.startsWith("FFmpeg") || gap.startsWith("ffprobe") || gap.startsWith("Python"));
+  if (blocking.length) {
     console.log("");
     console.log("Install the missing free tools, open a new PowerShell window, and run this command again:");
     console.log("  winget install --id Gyan.FFmpeg -e");
-    console.log("  winget install --id eSpeak-NG.eSpeak-NG -e");
     console.log("  winget install --id Python.Python.3.12 -e");
-    console.log("If winget cannot find eSpeak NG, use the Windows installer from https://github.com/espeak-ng/espeak-ng/releases");
     process.exitCode = 1;
     return;
   }

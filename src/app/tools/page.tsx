@@ -23,9 +23,11 @@ export default async function ToolsPage() {
         <CardTitle>Local worker</CardTitle>
         <CardDescription>
           {worker.state === "online" ? "Connected." : "Not connected."} {worker.detail} FFmpeg on the worker is{" "}
-          {desk.store.setting("worker_ffmpeg") === "true" ? "reported installed" : "not reported"}. eSpeak NG on the worker is{" "}
-          {desk.store.setting("worker_espeak") === "true" ? "reported installed" : "not reported"}.{" "}
-          {desk.store.setting("worker_espeak_detail") || "The laptop looks for espeak-ng on PATH and in C:\\Program Files\\eSpeak NG."} On this host, FFmpeg is{" "}
+          {desk.store.setting("worker_ffmpeg") === "true" ? "reported installed" : "not reported"}. ffprobe is{" "}
+          {desk.store.setting("worker_ffprobe") === "true" ? "reported installed" : "not reported"}. Piper Lessac is{" "}
+          {desk.store.setting("worker_piper") === "true" ? "reported installed" : "not reported"}. Blender 5.3 is{" "}
+          {desk.store.setting("worker_blender") === "true" ? `reported at ${desk.store.setting("worker_blender_path") || "the laptop"}` : "not reported"}.{" "}
+          {desk.store.setting("worker_piper_detail") || "Narration uses the free en_US-lessac-medium female voice."} On this host, FFmpeg is{" "}
           {localTools.find((tool) => tool.name === "FFmpeg")?.installed ? "installed" : "not installed"}.
         </CardDescription>
       </Card>

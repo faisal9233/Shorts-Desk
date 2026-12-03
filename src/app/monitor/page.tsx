@@ -8,7 +8,7 @@ import { pageDesk } from "@/lib/shorts/access";
 import { oauthSetup } from "@/lib/shorts/oauth";
 import { oauthCallbackUri, publicDeskOrigin } from "@/lib/shorts/public-origin";
 import { dashboardMode } from "@/lib/shorts/session";
-import { monitorSnapshot } from "@/lib/shorts/system";
+import { healthFromTools, hostedToolHealth, monitorSnapshot } from "@/lib/shorts/system";
 import { formatSgt } from "@/lib/shorts/time";
 import { workerPresence, youtubeConnectionLabel } from "@/lib/shorts/connection-status";
 import { deploymentHealth } from "@/lib/shorts/worker-link";
@@ -19,6 +19,9 @@ export default async function MonitorPage() {
   const store = desk.store;
   const tasks = store.listTasks();
   const videos = store.listVideos();
+  const topics = store.listTopics();
+  const renderWaiting = topics.filter((topic) => topic.status === "pending").length;
+  const renderClaimed = topics.filter((topic) => topic.status === "claimed").length;
   const snapshot = monitorSnapshot({
     tasks,
     queueWaiting: store.listQueue().filter((item) => item.state === "waiting_publish" || item.state === "waiting_quality").length,
@@ -42,42 +45,44 @@ export default async function MonitorPage() {
     redirectUri: origin ? oauthCallbackUri(origin, process.env.YOUTUBE_REDIRECT_URI) : undefined,
   });
   const deployment = deploymentHealth();
-  const workerGender = store.setting("worker_espeak_gender");
-  const workerDetail = store.setting("worker_espeak_detail");
-  const tools = snapshot.tools.map((tool) => {
-    if (tool.name !== "espeak-ng" || deployment.host !== "render") return tool;
-    if (store.setting("worker_espeak") === "true" && workerGender === "F") {
-      return { ...tool, installed: true, detail: workerDetail || "The laptop reported a female English voice." };
-    }
-    if (workerDetail) return { ...tool, installed: false, detail: workerDetail };
-    return {
-      ...tool,
-      installed: false,
-      detail: "This hosted page does not render video. eSpeak NG is checked on the laptop, including C:\\Program Files\\eSpeak NG, not only this server's PATH.",
-    };
-  });
+  const tools = deployment.host === "render"
+    ? hostedToolHealth({
+        ffmpeg: store.setting("worker_ffmpeg") ?? null,
+        ffprobe: store.setting("worker_ffprobe") ?? null,
+        piper: store.setting("worker_piper") ?? null,
+        piperVoice: store.setting("worker_piper_voice") ?? null,
+        piperDetail: store.setting("worker_piper_detail") ?? null,
+        blender: store.setting("worker_blender") ?? null,
+        blenderPath: store.setting("worker_blender_path") ?? null,
+        espeak: store.setting("worker_espeak") ?? null,
+        espeakDetail: store.setting("worker_espeak_detail") ?? null,
+      })
+    : snapshot.tools;
+  const health = healthFromTools(tools);
 
   return (
     <div className="space-y-6">
       <div>
         <h1 className="text-3xl font-semibold tracking-tight">System</h1>
         <p className="mt-2 max-w-2xl text-sm leading-6 text-muted">
-          Agent health is {snapshot.agentHealth}. Laptop worker: {presence.label}. YouTube connection: {youtube.label}. Rendering does not run on the hosted service.
+          Agent health is {health.agentHealth}. Laptop worker: {presence.label}. YouTube connection: {youtube.label}. Rendering does not run on the hosted service.
         </p>
       </div>
       <div className="grid gap-4 md:grid-cols-2">
         <Card>
           <CardTitle>Worker</CardTitle>
-          <CardDescription>{snapshot.workerStatus}</CardDescription>
+          <CardDescription>{health.workerStatus}</CardDescription>
           <dl className="mt-4 space-y-2 text-sm">
             <div>Worker: {presence.label}. {presence.detail}</div>
             <div>YouTube: {youtube.label}. {youtube.detail}</div>
+            <div>Render jobs waiting: {renderWaiting}</div>
+            <div>Render jobs claimed: {renderClaimed}</div>
             <div>Queue waiting: {snapshot.queueWaiting}</div>
             <div>Rendering now: {snapshot.rendering}</div>
             <div>YouTube API: {oauth.ready ? "OAuth client configured" : `Missing ${oauth.missing.join(", ") || "setup"}`}</div>
             <div>Password stored: {oauth.passwordRequested ? "yes" : "no"}</div>
             <div>Persistence: {deployment.persistence === "ephemeral" ? "ephemeral hosted copy" : "local SQLite"}</div>
-            <div>Deploy: {deployment.host}{deployment.commit ? ` · ${deployment.commit.slice(0, 7)}` : ""} · auto-deploy after checks pass</div>
+            <div>Deploy: {deployment.host}{deployment.commit ? ` · ${deployment.commit.slice(0, 7)}` : ""} · auto-deploy on push to main</div>
             <div>Last error: {snapshot.lastFailure?.error || "None yet"}</div>
             <div>Local model: {snapshot.ollama}</div>
             <div>Uploads: {snapshot.uploadsArmed ? "armed" : "locked"}</div>

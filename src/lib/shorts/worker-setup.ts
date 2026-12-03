@@ -1,11 +1,14 @@
 import { spawnSync } from "child_process";
 import { findEspeakBinary } from "./espeak-path";
 import { normalizeWorkerToken } from "./env-file";
+import { BLENDER_53, inspectStudioTools } from "./studio-tools";
 
 export type ToolReport = {
   ffmpeg: boolean;
   ffprobe: boolean;
   espeak: boolean;
+  piper: boolean;
+  blender: boolean;
   python: string | null;
 };
 
@@ -33,10 +36,13 @@ export function localTools(): ToolReport {
     ["python", ["--version"]],
     ["python3", ["--version"]],
   ]);
+  const studio = inspectStudioTools();
   return {
-    ffmpeg: commandOk("ffmpeg", ["-version"]),
-    ffprobe: commandOk("ffprobe", ["-version"]),
+    ffmpeg: studio.ffmpeg,
+    ffprobe: studio.ffprobe,
     espeak: Boolean(findEspeakBinary()),
+    piper: studio.piperReady,
+    blender: studio.blender,
     python,
   };
 }
@@ -45,7 +51,8 @@ export function toolGaps(tools: ToolReport) {
   const gaps: string[] = [];
   if (!tools.ffmpeg) gaps.push("FFmpeg is not on PATH.");
   if (!tools.ffprobe) gaps.push("ffprobe is not on PATH. It is installed with FFmpeg.");
-  if (!tools.espeak) gaps.push("eSpeak NG was not found on PATH or in C:\\Program Files\\eSpeak NG.");
+  if (!tools.piper) gaps.push("Piper with the free en_US-lessac-medium female voice was not found. The worker downloads it into tools\\piper and data\\voices.");
+  if (!tools.blender) gaps.push(`Blender 5.3 was not found at ${BLENDER_53}.`);
   if (!tools.python) gaps.push("Python 3 is not on PATH.");
   return gaps;
 }

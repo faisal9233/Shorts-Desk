@@ -7,6 +7,12 @@ import { workerAuthorized } from "@/lib/shorts/worker-link";
 const bodySchema = z.object({
   label: z.string().min(1).max(80),
   ffmpeg: z.boolean(),
+  ffprobe: z.boolean().optional(),
+  piper: z.boolean().optional(),
+  piperVoice: z.string().max(80).optional(),
+  piperDetail: z.string().max(400).optional(),
+  blender: z.boolean().optional(),
+  blenderPath: z.string().max(300).optional(),
   espeak: z.boolean(),
   espeakPath: z.string().max(300).optional(),
   espeakVoice: z.string().max(80).optional(),
@@ -32,6 +38,17 @@ export async function POST(request: Request) {
   store.setSetting("worker_last_seen", now);
   store.setSetting("worker_label", parsed.data.label.slice(0, 80));
   store.setSetting("worker_ffmpeg", parsed.data.ffmpeg ? "true" : "false");
+  if (parsed.data.ffprobe != null) store.setSetting("worker_ffprobe", parsed.data.ffprobe ? "true" : "false");
+  if (parsed.data.piper != null) {
+    const lessac = parsed.data.piper && parsed.data.piperVoice === "en_US-lessac-medium";
+    store.setSetting("worker_piper", lessac ? "true" : "false");
+    if (parsed.data.piperVoice) store.setSetting("worker_piper_voice", parsed.data.piperVoice.slice(0, 80));
+    if (parsed.data.piperDetail) store.setSetting("worker_piper_detail", parsed.data.piperDetail.slice(0, 400));
+  }
+  if (parsed.data.blender != null) {
+    store.setSetting("worker_blender", parsed.data.blender && parsed.data.blenderPath?.includes("Blender 5.3") ? "true" : "false");
+    if (parsed.data.blenderPath) store.setSetting("worker_blender_path", parsed.data.blenderPath.slice(0, 300));
+  }
   const reportedFemale = parsed.data.espeak && parsed.data.espeakGender === "F" && Boolean(parsed.data.espeakVoice);
   const legacyReport = parsed.data.espeak && !parsed.data.espeakGender;
   store.setSetting("worker_espeak", reportedFemale || legacyReport ? "true" : "false");

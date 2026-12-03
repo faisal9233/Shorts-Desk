@@ -6,6 +6,7 @@ import { produceShort } from "./lib/shorts/pipeline";
 import { getStore, mediaDir } from "./lib/shorts/runtime";
 import { readDailyTarget } from "./lib/shorts/channels";
 import { resetGeneratedWork } from "./lib/shorts/reset-videos";
+import { ensureWindowsStudio } from "./lib/shorts/ensure-studio";
 import { validateDeskUrl } from "./lib/shorts/worker-setup";
 import { writeWorkerActivity, workerActivityPath } from "./lib/shorts/worker-activity";
 import { acquireWorkerLock } from "./lib/shorts/worker-lock";
@@ -101,6 +102,9 @@ async function main() {
       return;
     }
     let resetAck: { id: string; failures: string[] } | null = null;
+    const studio = await ensureWindowsStudio(process.cwd());
+    console.log(studio.piperDetail);
+    console.log(studio.blenderDetail);
     await runDeskLoop({
       deskUrl: validated.url,
       token,

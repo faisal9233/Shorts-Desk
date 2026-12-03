@@ -151,7 +151,7 @@ export function acceptWorkerResult(store: ShortsStore, mediaRoot: string, result
     videoId: savedId,
     startedAt: now.toISOString(),
     completedAt: now.toISOString(),
-    tools: ["ffmpeg", "espeak-ng"],
+    tools: ["ffmpeg", "piper", "blender"],
     success: passed,
     error: passed ? null : result.message.slice(0, 500),
     nextAction: passed ? "Hold the file until YouTube OAuth is connected and uploads are armed." : "Correct the note and queue it again.",
