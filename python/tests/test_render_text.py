@@ -11,7 +11,7 @@ def test_wrap_limits_lines():
 
 def test_plate_is_a_generated_portrait(tmp_path: Path):
     target = tmp_path / "plate.ppm"
-    write_plate(target, "heat", 0)
+    write_plate(target, "kettle", 0)
     data = target.read_bytes()
     assert data.startswith(b"P6\n1280 2160\n255\n")
     assert len(data) > 1280 * 2160 * 3

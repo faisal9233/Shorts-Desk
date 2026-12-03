@@ -191,7 +191,7 @@ describe("worker startup", () => {
       output += String(chunk);
     });
     const deadline = Date.now() + 20_000;
-    while (Date.now() < deadline && !requests.includes("/api/worker/heartbeat") && child.exitCode === null) {
+    while (Date.now() < deadline && !(requests.includes("/api/worker/heartbeat") && requests.includes("/api/worker/jobs")) && child.exitCode === null) {
       await new Promise((resolve) => setTimeout(resolve, 200));
     }
     const running = child.exitCode === null;

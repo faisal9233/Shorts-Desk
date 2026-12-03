@@ -63,6 +63,8 @@ export type Scene = {
   heading: string;
   body: string;
   narration: string;
+  visual?: string;
+  stage?: number;
 };
 
 export type TopicBrief = {

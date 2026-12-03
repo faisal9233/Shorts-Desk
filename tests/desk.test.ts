@@ -128,9 +128,14 @@ describe("scripts and quality", () => {
     const composed = composeScript({ topic: "why a kettle lid rattles", niche: "home kitchens", sourceNotes: note, angle: "mechanism" });
     expect(composed.ok).toBe(true);
     if (!composed.ok) return;
-    expect(composed.narration).toContain("loose lid");
+    expect(composed.narration.toLowerCase()).toContain("steam");
+    expect(composed.narration.toLowerCase()).toContain("lid");
+    expect(composed.narration).not.toContain(note);
+    expect(composed.narration).not.toContain("Walk through");
+    expect(composed.narration).not.toContain("Leave out any number");
     expect(composed.description).toContain(AI_DISCLOSURE);
     expect(composed.narration).not.toMatch(/\d/);
+    expect(new Set(composed.scenes.map((scene) => `${scene.visual}:${scene.stage}`)).size).toBeGreaterThanOrEqual(4);
   });
 
   it("blocks publishing when the picture is the wrong shape", () => {
@@ -163,6 +168,12 @@ describe("scripts and quality", () => {
       repetitive: false,
       scriptAccepted: true,
       hasMusic: false,
+      scenes: [
+        { kicker: "light", heading: "A high sun", body: "A high sun", narration: "The sun is high.", visual: "shadow", stage: 0 },
+        { kicker: "light", heading: "A short shadow", body: "A short shadow", narration: "The shadow is short.", visual: "shadow", stage: 1 },
+        { kicker: "light", heading: "The sun drops", body: "The sun drops", narration: "The sun moves lower.", visual: "shadow", stage: 2 },
+        { kicker: "light", heading: "The shadow stretches", body: "The shadow stretches", narration: "The shadow grows longer.", visual: "shadow", stage: 3 },
+      ],
     };
     const male = runQualityChecks({ ...base, voice: { id: "en-us", name: "English_(America)", gender: "M", language: "en-us" } });
     expect(male.passed).toBe(false);
@@ -173,6 +184,12 @@ describe("scripts and quality", () => {
     const female = runQualityChecks({ ...base, voice: { id: "en-us+female2", name: "female2", gender: "F", language: "en-us" } });
     expect(female.checks.find((item) => item.id === "female_voice")?.passed).toBe(true);
     expect(female.passed).toBe(true);
+    const leaked = runQualityChecks({ ...base, narration: "Walk through one plain explanation, then stop. Leave out any number or name." });
+    expect(leaked.checks.find((item) => item.id === "audience_script")?.passed).toBe(false);
+    expect(leaked.passed).toBe(false);
+    const card = runQualityChecks({ ...base, scenes: base.scenes.map((scene) => ({ ...scene, visual: "card", stage: 0 })) });
+    expect(card.checks.find((item) => item.id === "topic_visuals")?.passed).toBe(false);
+    expect(card.passed).toBe(false);
   });
 });
 
@@ -351,18 +368,18 @@ describe("pipeline slots", () => {
     const created = store.createChannel({ name: "Pilot explainers", niche: "careful explanations" });
     if (!created.ok) return;
     const now = new Date("2026-11-28T02:00:00.000Z");
-    const notes = [
-      "The hinge on this kettle was loose, and steam moved the lid before the water rolled.",
-      "A quiet spout beside a rattling lid means the seal is uneven on the left side only.",
-      "Holding the handle still did not stop the lid, so the vibration comes from the rim.",
+    const topics = [
+      "why a kettle lid rattles before the water boils",
+      "why a metal spoon feels colder than a wooden one",
+      "why a cold glass fogs on the outside of a warm room",
     ];
-    for (const [index, sourceNotes] of notes.entries()) {
+    for (const [index, topic] of topics.entries()) {
       const result = await produceShort(
         store,
         {
           channelId: created.channel.id,
-          topic: `why kettle example ${index} behaves`,
-          sourceNotes,
+          topic,
+          sourceNotes: `Observation ${index} stays in the notes and is not spoken: steam, metal, and a cold glass are separate lessons.`,
           angle: "worked_example",
           outDir: dir,
         },
@@ -382,7 +399,7 @@ describe("pipeline slots", () => {
     expect(fourth.message).toMatch(/midnight Singapore time/);
     const fromDesk = await produceShort(
       store,
-      { channelId: created.channel.id, topic: "why a desk queued kettle is still rendered", sourceNotes: note, outDir: dir, deskQueued: true },
+      { channelId: created.channel.id, topic: "how a shadow gets longer when the light moves lower", sourceNotes: note, outDir: dir, deskQueued: true },
       engine(),
       now,
     );
@@ -419,7 +436,7 @@ describe("pipeline slots", () => {
     expect(store.publishedToday(created.channel.id, afterMidnight)).toBe(0);
     const next = await produceShort(
       store,
-      { channelId: created.channel.id, topic: "why the next Singapore day starts over", sourceNotes: note, outDir: dir },
+      { channelId: created.channel.id, topic: "why ice floats on a pond", sourceNotes: note, outDir: dir },
       engine(),
       afterMidnight,
     );

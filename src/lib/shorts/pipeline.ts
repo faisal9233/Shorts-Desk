@@ -5,7 +5,7 @@ import { dailyLimitMessage } from "./channels";
 import type { ShortsStore } from "./db";
 import { publishingDecision, quotaFailure } from "./publish";
 import { runQualityChecks, type NarrationVoice } from "./quality";
-import { composeScript, isAutomaticNote, repetitiveAgainst } from "./script";
+import { composeScript, repetitiveAgainst } from "./script";
 import type { AgentName, Angle, MediaProbe, Scene, VideoRecord, VisualAsset } from "./types";
 import { AI_DISCLOSURE, DEFAULT_DAILY_QUOTA } from "./types";
 import { sgtDayKey, startOfSgtDay } from "./time";
@@ -97,10 +97,9 @@ export async function produceShort(
   if (library.some((video) => video.contentIdentity === composed.contentIdentity)) {
     return failEarly(store, channel.id, input, composed, now, "This exact script already exists. Change the topic or the angle.", reuseId);
   }
-  const automatic = isAutomaticNote(input.topic, input.sourceNotes);
   const similar = repetitiveAgainst(
-    automatic ? input.topic : input.sourceNotes,
-    library.map((video) => (automatic ? video.topic : video.brief?.sourceNote || video.script)),
+    composed.narration,
+    library.map((video) => video.script),
   );
   if (similar.repetitive) {
     return failEarly(
@@ -175,6 +174,7 @@ export async function produceShort(
     scriptAccepted: true,
     hasMusic: false,
     voice: rendered.voice,
+    scenes: composed.scenes,
   });
   writeReport(dir, video.id, quality);
   if (!quality.passed) {

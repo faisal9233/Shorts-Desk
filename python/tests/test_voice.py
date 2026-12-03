@@ -25,4 +25,4 @@ def test_installed_voice_is_female_english():
     assert selected.language.startswith("en")
     assert selected.name.lower().startswith("female") or selected.file.startswith("gmw/")
     assert "+" in selected.voice_id or selected.file.startswith("gmw/")
-    assert "male" not in selected.name.lower()
+    assert not selected.name.lower().startswith("male")

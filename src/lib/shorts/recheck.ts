@@ -29,6 +29,7 @@ export async function recheckShort(store: ShortsStore, videoId: string, now = ne
     scriptReason: video.script.length > 40 ? undefined : "The stored script is too thin.",
     hasMusic: false,
     voice: storedVoice(video.filePath),
+    scenes: video.scenes,
   });
   let status = video.status;
   if (status === "failed") {

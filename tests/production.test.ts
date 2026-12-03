@@ -40,9 +40,25 @@ describe("topic-only production", () => {
     if (!composed.ok) return;
     expect(composed.narration).not.toContain("Your note says");
     expect(composed.narration).not.toContain("Leave out any number");
+    expect(composed.narration).not.toContain("Walk through");
     expect(composed.narration).not.toMatch(/ai-assisted|synthetic voice/i);
     expect(composed.description).toContain("AI-assisted");
-    expect(composed.narration.toLowerCase()).toContain("why");
+    expect(composed.narration.toLowerCase()).toContain("steam");
+    const shadow = composeScript({
+      topic: "How does a shadow get longer when the Sun moves lower?",
+      niche: "everyday science",
+      sourceNotes: "How does a shadow get longer when the Sun moves lower? Walk through one plain explanation, then stop. Leave out any number or name that this topic does not already contain. Only what you supplied.",
+    });
+    expect(shadow.ok).toBe(true);
+    if (!shadow.ok) return;
+    expect(shadow.narration.toLowerCase()).toContain("shadow");
+    expect(shadow.narration.toLowerCase()).toContain("angle");
+    expect(shadow.narration).not.toContain("Only what you supplied");
+    expect(shadow.narration).not.toContain("Walk through");
+    expect(shadow.narration).not.toContain("Leave out any number");
+    expect(shadow.scenes.map((scene) => scene.visual)).toEqual(["shadow", "shadow", "shadow", "shadow", "shadow"]);
+    expect(new Set(shadow.scenes.map((scene) => scene.stage)).size).toBeGreaterThanOrEqual(4);
+    expect(composeScript({ topic: "why a made-up gadget hums", niche: "home", sourceNotes: internalSourceNote("why a made-up gadget hums") }).ok).toBe(false);
     expect(composed.scenes.length).toBeGreaterThanOrEqual(4);
     expect(composed.title.length).toBeGreaterThan(0);
   });

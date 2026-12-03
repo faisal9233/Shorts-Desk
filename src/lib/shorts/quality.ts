@@ -1,4 +1,5 @@
-import { AI_DISCLOSURE, type MediaProbe, type QualityReport, type VisualAsset } from "./types";
+import { instructionLeak } from "./lessons";
+import { AI_DISCLOSURE, type MediaProbe, type QualityReport, type Scene, type VisualAsset } from "./types";
 
 export type NarrationVoice = {
   id: string;
@@ -20,6 +21,7 @@ export type QualityInput = {
   scriptReason?: string;
   hasMusic: boolean;
   voice?: NarrationVoice | null;
+  scenes?: Scene[];
 };
 
 const ALLOWED_LICENSES = new Set(["original-generated", "cc0", "public-domain"]);
@@ -81,8 +83,16 @@ export function runQualityChecks(input: QualityInput): QualityReport {
     check(
       "audience_script",
       "Narration is for the audience",
-      audienceNarration(input.narration),
-      audienceNarration(input.narration) ? "The spoken script does not read production instructions." : "The narration includes an internal instruction or a spoken AI disclaimer.",
+      audienceNarration(shownText(input)),
+      audienceNarration(shownText(input)) ? "The spoken script and captions do not read production instructions." : "The narration or captions include an internal instruction.",
+    ),
+    check(
+      "topic_visuals",
+      "Scenes are illustrated and distinct",
+      illustrated(input.scenes),
+      illustrated(input.scenes)
+        ? "Each scene has its own illustrated stage."
+        : "The video is missing topic-specific pictures, or the scenes repeat one card.",
     ),
     check(
       "disclosure",
@@ -113,10 +123,20 @@ function femaleVoice(voice: NarrationVoice | null | undefined) {
   return voice.gender === "F" && voice.language.startsWith("en") && voice.id.length > 0;
 }
 
+function shownText(input: QualityInput) {
+  const scenes = input.scenes || [];
+  return [input.narration, ...scenes.map((scene) => `${scene.heading} ${scene.body} ${scene.narration}`)].join(" ");
+}
+
 function audienceNarration(narration: string) {
-  return !/your note says|only what you supplied|walk through the observation|leave out any number|only what you can point to|ai-assisted|synthetic voice|this short uses/i.test(
-    narration,
-  );
+  return !instructionLeak(narration) && !/ai-assisted|synthetic voice|this short uses/i.test(narration);
+}
+
+function illustrated(scenes: Scene[] | undefined) {
+  if (!scenes || scenes.length < 4) return false;
+  const keys = scenes.map((scene) => `${scene.visual || ""}:${scene.stage ?? ""}`);
+  if (scenes.some((scene) => !scene.visual || /card|generic|text|instruction/i.test(scene.visual))) return false;
+  return new Set(keys).size >= 4;
 }
 
 function titleIsHonest(title: string, narration: string) {

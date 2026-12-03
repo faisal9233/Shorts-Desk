@@ -8,6 +8,8 @@ const sceneSchema = z.object({
   heading: z.string().max(180),
   body: z.string().max(800),
   narration: z.string().max(800),
+  visual: z.string().max(40).optional(),
+  stage: z.number().int().min(0).max(8).optional(),
 });
 
 const bodySchema = z.object({
