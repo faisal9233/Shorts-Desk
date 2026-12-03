@@ -576,14 +576,47 @@ def probe_female2() -> int:
     return 0
 
 
+def accept_visual(path: Path) -> None:
+    probe = json.loads(
+        run(
+            ["ffprobe", "-v", "error", "-show_streams", "-show_format", "-of", "json", str(path)],
+            "Check visual movie",
+            PROBE_TIMEOUT,
+        ).stdout
+    )
+    video = next(stream for stream in probe["streams"] if stream.get("codec_type") == "video")
+    width = int(video["width"])
+    height = int(video["height"])
+    duration = float(probe["format"]["duration"])
+    if width != 1080 or height != 1920 or not 20 <= duration <= 30:
+        path.unlink(missing_ok=True)
+        raise SystemExit("The visual file is not a 20 to 30 second 1080x1920 movie. It was removed.")
+
+
+def render_visual(requested: str | None) -> int:
+    note("Visual: starting the 3D shadow animation. Voice and eSpeak are not used.")
+    folder = sample_dir(requested)
+    silent = folder / "silent.mp4"
+    final = folder / "why-shadows-grow-visual.mp4"
+    note(f"Visual: Blender will write {final}")
+    render_scene(blender_executable(), silent)
+    shutil.copyfile(silent, final)
+    accept_visual(final)
+    note(json.dumps({"ok": True, "visualOnly": True, "video": str(final), "audio": False, "voice": None}))
+    return 0
+
+
 def main() -> int:
     trace("BEFORE_PARSE")
     parser = argparse.ArgumentParser()
     parser.add_argument("--out", default=None)
     parser.add_argument("--voice-only", action="store_true")
     parser.add_argument("--probe-female2", action="store_true")
+    parser.add_argument("--visual-only", action="store_true")
     args = parser.parse_args()
-    trace("AFTER_PARSE probe=" + str(args.probe_female2))
+    trace("AFTER_PARSE probe=" + str(args.probe_female2) + " visual=" + str(args.visual_only))
+    if args.visual_only:
+        return render_visual(args.out)
     if args.probe_female2:
         trace("BEFORE_PROBE")
         result = probe_female2()
