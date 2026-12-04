@@ -14,6 +14,10 @@ import json
 import sys
 from pathlib import Path
 
+_PACKAGE_ROOT = Path(__file__).resolve().parents[2]
+if str(_PACKAGE_ROOT) not in sys.path:
+    sys.path.insert(0, str(_PACKAGE_ROOT))
+
 from shorts_worker.kids.resume import protected_frames
 
 try:
@@ -37,10 +41,11 @@ POSES = (
 )
 
 CAMERA_SHOTS = (
-    (1, (5.6, -5.4, 2.8), (0.0, 0.4, 0.9)),
-    (240, (3.4, -0.2, 1.7), (0.0, 1.2, 0.9)),
-    (480, (1.8, 1.2, 1.35), (0.0, 2.2, 1.15)),
-    (720, (4.8, -1.5, 2.2), (0.0, 2.2, 0.7)),
+    (1, (2.3, 6.1, 1.9), (0.0, 0.15, 0.95)),
+    (48, (1.55, 5.05, 1.55), (0.0, 0.2, 1.05)),
+    (240, (1.7, 5.4, 1.55), (0.0, 1.1, 0.95)),
+    (480, (0.9, 5.15, 1.3), (0.0, 2.2, 1.15)),
+    (720, (2.2, 6.2, 1.85), (0.0, 2.2, 0.75)),
 )
 
 
@@ -124,6 +129,8 @@ def set_input(shader: bpy.types.Node, name: str, value) -> None:
 
 
 def enable_nodes(owner) -> None:
+    if getattr(owner, "node_tree", None) is not None:
+        return
     if not hasattr(owner, "use_nodes"):
         return
     try:
@@ -147,6 +154,10 @@ def new_object(kind: str, name: str, **kwargs) -> bpy.types.Object:
     getattr(bpy.ops.mesh, kind)(**kwargs)
     obj = bpy.context.active_object
     obj.name = name
+    mesh = obj.data
+    if mesh is not None and hasattr(mesh, "polygons"):
+        for polygon in mesh.polygons:
+            polygon.use_smooth = True
     return obj
 
 
@@ -219,7 +230,7 @@ def build_benny(plan: dict) -> tuple[bpy.types.Object, bpy.types.Object, bpy.typ
         part("primitive_uv_sphere_add", f"BennyPupil{side}", pupil, head, radius=0.035, location=(x * 0.38, 0.48, 1.47))
         part("primitive_cylinder_add", f"BennyLeg{side}Front", skin, root, radius=0.11, depth=0.46, location=(x * 0.48, 0.22, 0.28))
         part("primitive_cylinder_add", f"BennyLeg{side}Back", skin, root, radius=0.12, depth=0.46, location=(x * 0.48, -0.24, 0.28))
-    radii = (0.09, 0.075, 0.06, 0.045)
+    radii = (0.12, 0.10, 0.08, 0.06)
     for index, radius in enumerate(radii):
         part(
             "primitive_uv_sphere_add",
@@ -227,7 +238,7 @@ def build_benny(plan: dict) -> tuple[bpy.types.Object, bpy.types.Object, bpy.typ
             skin,
             trunk,
             radius=radius,
-            location=(0.0, 0.42 + index * 0.11, 1.12 - index * 0.12),
+            location=(0.0, 0.52 + index * 0.08, 1.08 - index * 0.08),
         )
     part("primitive_cylinder_add", "BennyTail", skin, root, radius=0.035, depth=0.28, location=(0.0, -0.48, 0.78))
     parent_keep(trunk, root)
@@ -246,13 +257,13 @@ def build_garden(plan: dict) -> None:
     path = new_object("primitive_cube_add", "GardenPath", size=1, location=(0, 2.2, 0.02))
     path.scale = (1.3, 7.5, 0.03)
     path.data.materials.append(path_color)
-    for index, (x, y) in enumerate(((-4.2, 3.0), (3.6, 4.4), (-2.4, 6.2))):
+    for index, (x, y) in enumerate(((-3.6, -2.4), (3.5, -1.2), (0.4, -4.2))):
         trunk = new_object("primitive_cylinder_add", f"GardenTrunk{index + 1}", radius=0.16, depth=1.6, location=(x, y, 0.8))
         trunk.data.materials.append(bark)
         canopy = new_object("primitive_uv_sphere_add", f"GardenCanopy{index + 1}", radius=0.85, location=(x, y, 1.85))
         canopy.scale = (1.15, 1.15, 0.85)
         canopy.data.materials.append(leaf)
-    for index, (x, y) in enumerate(((2.2, 1.1), (-1.6, 2.8))):
+    for index, (x, y) in enumerate(((2.5, 0.2), (-2.3, 0.5))):
         bush = new_object("primitive_uv_sphere_add", f"GardenBush{index + 1}", radius=0.38, location=(x, y, 0.28))
         bush.scale = (1.2, 1.2, 0.75)
         bush.data.materials.append(leaf)

@@ -105,8 +105,8 @@ describe("kids episode desk", () => {
     const script = readFileSync("python/shorts_worker/kids/run-garden-test.ps1", "utf8");
     expect(script).toContain("[PSCustomObject]@{ Start = $start; End = $end }");
     expect(script).toContain("return ,$ranges.ToArray()");
-    expect(script).toContain("$Range.Start");
-    expect(script).toContain("$Range.End");
+    expect(script).toContain("Read-FrameBound");
+    expect(script).toContain("Refusing split frame number");
     expect(script).not.toContain("$Range[0]");
     expect(script).not.toContain("??");
     expect(script).not.toContain("utf8NoBOM");

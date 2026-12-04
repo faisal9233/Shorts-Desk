@@ -47,6 +47,7 @@ scripts/start-worker.ps1
 
 # local production data
 /data/
+/kids-animation-test/
 /tools/
 python/.venv/
 **/__pycache__/

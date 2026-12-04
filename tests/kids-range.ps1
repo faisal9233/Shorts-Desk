@@ -126,4 +126,25 @@ Render-Range ([PSCustomObject]@{ Start = $($Range.Start); End = $($Range.End) })
 
 Refuse-Range ([PSCustomObject]@{ Start = 1; End = 0 })
 Refuse-Range ([PSCustomObject]@{ Start = 1; End = 49 })
+
+Remove-Item -LiteralPath $log -ErrorAction SilentlyContinue
+$split = Join-Path $work "refuse-split.ps1"
+$scriptPath = Join-Path (Join-Path (Join-Path (Join-Path $Root "python") "shorts_worker") "kids") "run-garden-test.ps1"
+@"
+`$ErrorActionPreference = 'Stop'
+. '$scriptPath'
+`$Stage = 'Preview'
+`$PreviewFrames = 48
+`$FullFrames = 720
+`$Blender = '$fake'
+`$Scene = 'benny_scene.py'
+`$PlanPath = 'plan.json'
+`$Frames = '$empty'
+Render-Range 1
+"@ | Set-Content -LiteralPath $split -Encoding ascii
+$splitOutput = & pwsh -NoProfile -File $split 2>&1 | Out-String
+if ($LASTEXITCODE -eq 0) { throw "A split frame number was accepted." }
+if ($splitOutput -notmatch "Blender was not started") { throw $splitOutput }
+if (Test-Path -LiteralPath $log) { throw "BLENDER_WAS_STARTED_FOR_INVALID" }
+Write-Host "SPLIT_NUMBER_REFUSED"
 Write-Host "RANGE_CASES_OK"

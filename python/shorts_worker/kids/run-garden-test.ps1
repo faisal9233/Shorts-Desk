@@ -46,11 +46,22 @@ function Get-Ranges([int]$Total) {
   return ,$ranges.ToArray()
 }
 
+function Read-FrameBound($Range, [string]$Name) {
+  if ($Range -is [int] -or $Range -is [long] -or $Range -is [string]) {
+    Fail "Refusing split frame number $Range. Blender was not started."
+  }
+  $value = $Range.$Name
+  if ($null -eq $value -or "$value" -notmatch '^\d+$') {
+    Fail "Refusing a frame range with no $Name. Blender was not started."
+  }
+  return [int]$value
+}
+
 function Render-Range($Range) {
   $maxFrame = $FullFrames
   if ($Stage -eq "Preview") { $maxFrame = $PreviewFrames }
-  $start = [int]$Range.Start
-  $end = [int]$Range.End
+  $start = Read-FrameBound $Range "Start"
+  $end = Read-FrameBound $Range "End"
   if ($start -lt 1 -or $end -lt $start -or $end -gt $maxFrame) {
     Fail "Refusing to render frames $start to $end. Blender was not started."
   }
