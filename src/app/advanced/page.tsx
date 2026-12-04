@@ -19,7 +19,7 @@ export default async function AdvancedPage() {
     <div className="mx-auto max-w-2xl space-y-6">
       <div>
         <h1 className="text-3xl font-semibold tracking-tight">Advanced settings</h1>
-        <p className="mt-2 text-sm leading-6 text-muted">The home page creates one video. These pages keep the channel, worker, upload lock, and the same topic form.</p>
+        <p className="mt-2 text-sm leading-6 text-muted">The home page prepares the daily kids episode. These pages keep the channel, worker, upload lock, and the earlier Shorts form.</p>
       </div>
       <ul className="divide-y divide-line rounded-2xl border border-line bg-white">
         {LINKS.map(([href, label, detail]) => (

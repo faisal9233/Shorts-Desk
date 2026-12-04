@@ -1,8 +1,9 @@
 import { DailyRun } from "@/components/daily-run";
 import { DeskLocked } from "@/components/desk-locked";
-import { GenerateForm } from "@/components/generate-form";
+import { KidsEpisode } from "@/components/kids-episode";
 import { pageDesk } from "@/lib/shorts/access";
 import { describeDailyRun } from "@/lib/shorts/daily";
+import { episodeView, readToday } from "@/lib/shorts/kids/service";
 
 export default async function OverviewPage() {
   const desk = await pageDesk();
@@ -12,13 +13,18 @@ export default async function OverviewPage() {
   return (
     <div className="mx-auto max-w-2xl space-y-8">
       <div className="space-y-3 text-center">
-        <h1 className="text-4xl font-semibold tracking-tight text-balance sm:text-5xl">Everyday Why</h1>
+        <h1 className="text-4xl font-semibold tracking-tight text-balance sm:text-5xl">Kids episodes</h1>
         <p className="text-base leading-7 text-muted">
-          Enter one topic and click Create Video. There is no daily limit, so you can queue as many as you want. The laptop builds the 3D scene, narration, captions, and music after you close this page. Nothing is uploaded while auto-publishing is off.
+          Make one original landscape episode for the garden. Benny leads, with Pip, Momo, and Lulu. The preview is checked before a longer episode starts. YouTube stays off.
         </p>
       </div>
-      <GenerateForm />
-      <DailyRun initial={run} />
+      <KidsEpisode initial={episodeView(readToday())} />
+      <details className="rounded-2xl border border-line bg-white px-4 py-3">
+        <summary className="cursor-pointer text-sm text-muted">Earlier Shorts tools</summary>
+        <div className="mt-4">
+          <DailyRun initial={run} />
+        </div>
+      </details>
     </div>
   );
 }

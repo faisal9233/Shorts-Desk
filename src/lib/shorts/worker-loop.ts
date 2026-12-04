@@ -1,4 +1,5 @@
 import { pollDesk, type PollResult } from "./desk-poll";
+import type { KidsEpisodePlan } from "./kids/compose";
 import { redactSecret } from "./worker-setup";
 import type { TopicJob } from "./types";
 
@@ -9,6 +10,7 @@ export async function runDeskLoop(input: {
   deskUrl: string;
   token: string;
   renderJob: (job: TopicJob) => Promise<PollResult>;
+  prepareKids?: (episode: KidsEpisodePlan) => Promise<PollResult>;
   uploadLocal?: (upload: { videoId: string; accessToken: string }) => Promise<{ ok: boolean; youtubeVideoId?: string; url?: string; error?: string; quota?: boolean }>;
   label?: string;
   onHeartbeat?: (body: { dailyTarget?: number; resetGeneration?: string | null }) => void;
@@ -35,6 +37,7 @@ export async function runDeskLoop(input: {
         deskUrl: input.deskUrl,
         token: input.token,
         renderJob: input.renderJob,
+        prepareKids: input.prepareKids,
         uploadLocal: input.uploadLocal,
         label: input.label,
         onHeartbeat: input.onHeartbeat,
