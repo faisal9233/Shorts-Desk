@@ -72,4 +72,50 @@ print(json.dumps(missing_ranges([1, 3], 5)))
       cwd: process.cwd(),
     });
   });
+
+  it("finds missing frames after an interrupted render and leaves finished frames untouched", () => {
+    const dir = mkdtempSync(join(tmpdir(), "kids-resume-"));
+    const frames = join(dir, "frames");
+    const absent = join(dir, "not-created");
+    const report = run(`
+import json
+from pathlib import Path
+from shorts_worker.kids.resume import completed_frames, missing_ranges
+empty = Path(${JSON.stringify(frames)})
+empty.mkdir()
+absent = Path(${JSON.stringify(absent)})
+before = {
+    "empty": completed_frames(empty, 720),
+    "missingWhenEmpty": missing_ranges([], 720),
+    "absent": completed_frames(absent, 48),
+    "absentStillMissing": absent.exists(),
+}
+finished = {1, 2, 3, 10}
+partial = 4
+for index in finished:
+    (empty / f"frame_{index:04d}.png").write_bytes(b"png" * 400)
+(empty / f"frame_{partial:04d}.png").write_bytes(b"short")
+(empty / "notes.txt").write_text("leave me", encoding="utf-8")
+snapshot = {path.name: path.read_bytes() for path in empty.iterdir()}
+done = completed_frames(empty, 12)
+ranges = missing_ranges(done, 12)
+after = {path.name: path.read_bytes() for path in empty.iterdir()}
+print(json.dumps({
+    "before": before,
+    "done": done,
+    "ranges": ranges,
+    "unchanged": snapshot == after,
+    "names": sorted(after),
+}))
+`);
+    const parsed = JSON.parse(report);
+    expect(parsed.before.empty).toEqual([]);
+    expect(parsed.before.missingWhenEmpty).toEqual([[1, 720]]);
+    expect(parsed.before.absent).toEqual([]);
+    expect(parsed.before.absentStillMissing).toBe(false);
+    expect(parsed.done).toEqual([1, 2, 3, 10]);
+    expect(parsed.ranges).toEqual([[4, 9], [11, 12]]);
+    expect(parsed.unchanged).toBe(true);
+    expect(parsed.names).toEqual(["frame_0001.png", "frame_0002.png", "frame_0003.png", "frame_0004.png", "frame_0010.png", "notes.txt"]);
+  });
 });
