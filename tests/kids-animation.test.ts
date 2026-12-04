@@ -62,6 +62,12 @@ again.close()
     expect(lines[1]).toMatch(/will not open/);
     expect(lines[2]).toBe("720");
     expect(readFileSync(protectedDb, "utf8")).toBe("keep-the-shorts-database");
+    const ranges = run(`
+import json
+from shorts_worker.kids.resume import missing_ranges
+print(json.dumps(missing_ranges([1, 3], 5)))
+`);
+    expect(JSON.parse(ranges)).toEqual([[2, 2], [4, 5]]);
     execFileSync("python3", ["-m", "py_compile", "python/shorts_worker/kids/plan.py", "python/shorts_worker/kids/resume.py", "python/shorts_worker/kids/store.py", "python/shorts_worker/kids/benny_scene.py"], {
       cwd: process.cwd(),
     });

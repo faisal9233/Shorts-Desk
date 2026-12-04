@@ -27,14 +27,27 @@ def completed_frames(folder: Path, total: int, min_bytes: int = MIN_FRAME_BYTES)
 
 
 def next_range(done: list[int], total: int) -> tuple[int, int] | None:
+    ranges = missing_ranges(done, total)
+    return ranges[0] if ranges else None
+
+
+def missing_ranges(done: list[int], total: int, first: int = 1, last: int | None = None) -> list[tuple[int, int]]:
+    end_at = total if last is None else last
+    if first < 1 or end_at > total or first > end_at:
+        raise RuntimeError("The frame range is outside the episode.")
     have = set(done)
-    start = next((index for index in range(1, total + 1) if index not in have), None)
-    if start is None:
-        return None
-    end = start
-    while end < total and (end + 1) not in have:
-        end += 1
-    return start, end
+    ranges: list[tuple[int, int]] = []
+    cursor = first
+    while cursor <= end_at:
+        if cursor in have:
+            cursor += 1
+            continue
+        range_end = cursor
+        while range_end < end_at and (range_end + 1) not in have:
+            range_end += 1
+        ranges.append((cursor, range_end))
+        cursor = range_end + 1
+    return ranges
 
 
 def resume_report(folder: Path, total: int) -> dict:
