@@ -1,4 +1,4 @@
-import { execFileSync } from "child_process";
+import { execFileSync, spawnSync } from "child_process";
 import { mkdtempSync, readFileSync, writeFileSync } from "fs";
 import { tmpdir } from "os";
 import { join } from "path";
@@ -68,7 +68,7 @@ from shorts_worker.kids.resume import missing_ranges
 print(json.dumps(missing_ranges([1, 3], 5)))
 `);
     expect(JSON.parse(ranges)).toEqual([[2, 2], [4, 5]]);
-    execFileSync("python3", ["-m", "py_compile", "python/shorts_worker/kids/plan.py", "python/shorts_worker/kids/resume.py", "python/shorts_worker/kids/store.py", "python/shorts_worker/kids/benny_scene.py"], {
+    execFileSync("python3", ["-m", "py_compile", "python/shorts_worker/kids/plan.py", "python/shorts_worker/kids/resume.py", "python/shorts_worker/kids/store.py", "python/shorts_worker/kids/media.py", "python/shorts_worker/kids/benny_scene.py"], {
       cwd: process.cwd(),
     });
   });
@@ -117,5 +117,114 @@ print(json.dumps({
     expect(parsed.ranges).toEqual([[4, 9], [11, 12]]);
     expect(parsed.unchanged).toBe(true);
     expect(parsed.names).toEqual(["frame_0001.png", "frame_0002.png", "frame_0003.png", "frame_0004.png", "frame_0010.png", "notes.txt"]);
+  });
+
+  it("rejects a 1 to 0 range, moves Benny during the preview, and checks the MP4", () => {
+    const dir = mkdtempSync(join(tmpdir(), "kids-media-"));
+    const report = run(`
+import json
+from pathlib import Path
+from shorts_worker.kids.benny_scene import camera_motion, parse_arguments, root_motion, sample_vector
+from shorts_worker.kids.media import assemble_mp4, validate_probe
+from shorts_worker.kids.plan import benny_garden_test
+from shorts_worker.kids.resume import missing_ranges, protected_frames
+root = Path(${JSON.stringify(dir)})
+spec = root / "plan.json"
+spec.write_text(json.dumps(benny_garden_test()), encoding="utf-8")
+frames = root / "frames"
+bad = None
+try:
+    parse_arguments(["--", "--spec", str(spec), "--frames-dir", str(frames), "--start", "1", "--end", "0"])
+except SystemExit as exc:
+    bad = str(exc)
+good_dir, start, end, plan = parse_arguments(["--", "--spec", str(spec), "--frames-dir", str(frames), "--start", "1", "--end", "48"])
+(frames / "frame_0002.png").write_bytes(b"x" * 2048)
+kept = protected_frames(frames, 1, 48)
+(frames / "frame_0002.png").write_bytes(b"x" * 2048)
+print(json.dumps({
+    "bad": bad,
+    "start": start,
+    "end": end,
+    "upload": plan["upload"],
+    "preview": missing_ranges([], 48),
+    "afterPreview": missing_ranges(list(range(1, 49)), 720),
+    "kept": kept,
+    "rootMoved": sample_vector(root_motion(), 1) != sample_vector(root_motion(), 48),
+    "cameraMoved": sample_vector(camera_motion(), 1) != sample_vector(camera_motion(), 48),
+    "walked": sample_vector(root_motion(), 240)[1] > sample_vector(root_motion(), 120)[1],
+    "sat": sample_vector(root_motion(), 720)[2] < sample_vector(root_motion(), 600)[2],
+    "sameFrame": (frames / "frame_0002.png").read_bytes() == b"x" * 2048,
+}))
+`);
+    const parsed = JSON.parse(report);
+    expect(parsed.bad).toMatch(/1 to 0/);
+    expect(parsed.start).toBe(1);
+    expect(parsed.end).toBe(48);
+    expect(parsed.upload).toBe(false);
+    expect(parsed.preview).toEqual([[1, 48]]);
+    expect(parsed.afterPreview).toEqual([[49, 720]]);
+    expect(parsed.kept).toEqual([2]);
+    expect(parsed.rootMoved).toBe(true);
+    expect(parsed.cameraMoved).toBe(true);
+    expect(parsed.walked).toBe(true);
+    expect(parsed.sat).toBe(true);
+    expect(parsed.sameFrame).toBe(true);
+
+    const probe = {
+      streams: [{ codec_type: "video", width: 1920, height: 1080, avg_frame_rate: "24/1", nb_frames: "48", duration: "2.0" }],
+      format: { duration: "2.0" },
+    };
+    const summary = JSON.parse(run(`
+import json
+from shorts_worker.kids.media import validate_probe
+print(json.dumps(validate_probe(${JSON.stringify(probe)}, 48)))
+`));
+    expect(summary).toMatchObject({ width: 1920, height: 1080, frames: 48, audioStreams: 0 });
+    const rejected = run(`
+from shorts_worker.kids.media import validate_probe
+try:
+    validate_probe({"streams": [{"codec_type": "video", "width": 1280, "height": 720, "avg_frame_rate": "24/1"}], "format": {"duration": "2"}}, 48)
+    print("ACCEPTED")
+except RuntimeError as exc:
+    print(exc)
+`);
+    expect(rejected).toMatch(/1280x720/);
+
+    const picture = join(dir, "picture");
+    const output = join(dir, "preview.mp4");
+    const probePath = join(dir, "probe.json");
+    const encoded = run(`
+import json, subprocess
+from pathlib import Path
+from shorts_worker.kids.media import assemble_mp4
+folder = Path(${JSON.stringify(picture)})
+folder.mkdir()
+made = subprocess.run(["ffmpeg", "-y", "-f", "lavfi", "-i", "color=c=0x336699:s=1920x1080:r=24", "-frames:v", "48", str(folder / "frame_%04d.png")], capture_output=True, text=True)
+if made.returncode != 0:
+    raise SystemExit(made.stderr)
+before = {path.name: path.stat().st_size for path in folder.glob("frame_*.png")}
+summary = assemble_mp4(folder, Path(${JSON.stringify(output)}), 48, Path(${JSON.stringify(probePath)}))
+after = {path.name: path.stat().st_size for path in folder.glob("frame_*.png")}
+summary["framesKept"] = before == after and len(before) == 48
+print(json.dumps(summary))
+`);
+    const movie = JSON.parse(encoded);
+    expect(movie).toMatchObject({ width: 1920, height: 1080, frames: 48, audioStreams: 0 });
+    expect(movie.duration).toBeGreaterThan(1.9);
+    expect(movie.duration).toBeLessThan(2.1);
+    expect(movie.framesKept).toBe(true);
+  });
+
+  const pwsh = spawnSync("pwsh", ["-NoProfile", "-Command", "Write-Output ok"], { encoding: "utf8" });
+
+  it.skipIf(pwsh.status !== 0)("gives Blender one preview range from an empty folder", () => {
+    const output = execFileSync("pwsh", ["-NoProfile", "-File", "tests/kids-range.ps1"], {
+      cwd: process.cwd(),
+      encoding: "utf8",
+    });
+    expect(output).toContain("RANGE_CASES_OK");
+    expect(output).toContain("BLENDER_START=1");
+    expect(output).toContain("BLENDER_END=48");
+    expect(output).not.toContain("BLENDER_WAS_STARTED_FOR_INVALID");
   });
 });

@@ -50,6 +50,13 @@ def missing_ranges(done: list[int], total: int, first: int = 1, last: int | None
     return ranges
 
 
+def protected_frames(folder: Path, start: int, end: int) -> list[int]:
+    if start < 1 or end < start:
+        raise RuntimeError("The frame range is outside the episode.")
+    done = set(completed_frames(folder, end))
+    return [index for index in range(start, end + 1) if index in done]
+
+
 def resume_report(folder: Path, total: int) -> dict:
     done = completed_frames(folder, total)
     pending = next_range(done, total)

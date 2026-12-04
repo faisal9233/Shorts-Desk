@@ -14,16 +14,63 @@ import json
 import sys
 from pathlib import Path
 
-import bpy
-from mathutils import Vector
+from shorts_worker.kids.resume import protected_frames
+
+try:
+    import bpy
+    from mathutils import Vector
+except ImportError:  # The argument and motion checks run without Blender.
+    bpy = None
+    Vector = None
+
+# frame, body location, trunk rotation, head rotation
+POSES = (
+    (1, (0.0, 0.0, 0.0), (0.0, 0.0, 0.0), (0.05, 0.0, 0.0)),
+    (24, (0.0, 0.0, 0.08), (0.45, 0.0, 0.25), (-0.12, 0.0, 0.2)),
+    (48, (0.0, 0.06, 0.0), (-0.28, 0.0, -0.22), (0.1, 0.0, -0.18)),
+    (120, (0.0, 0.0, 0.03), (0.15, 0.0, 0.0), (-0.05, 0.0, 0.0)),
+    (240, (0.0, 1.0, 0.04), (0.2, 0.0, 0.0), (0.0, 0.0, 0.0)),
+    (360, (0.0, 2.2, 0.0), (0.05, 0.0, 0.0), (0.0, 0.0, 0.0)),
+    (480, (0.0, 2.2, 0.0), (0.7, 0.0, 0.0), (0.0, 0.0, 0.35)),
+    (600, (0.0, 2.2, 0.0), (0.15, 0.0, 0.0), (0.0, 0.0, 0.0)),
+    (720, (0.0, 2.2, -0.16), (0.1, 0.0, 0.0), (0.0, 0.0, -0.05)),
+)
+
+CAMERA_SHOTS = (
+    (1, (5.6, -5.4, 2.8), (0.0, 0.4, 0.9)),
+    (240, (3.4, -0.2, 1.7), (0.0, 1.2, 0.9)),
+    (480, (1.8, 1.2, 1.35), (0.0, 2.2, 1.15)),
+    (720, (4.8, -1.5, 2.2), (0.0, 2.2, 0.7)),
+)
 
 
 def say(message: str) -> None:
     print(message, flush=True)
 
 
-def arguments() -> tuple[Path, int, int, dict]:
-    raw = sys.argv[sys.argv.index("--") + 1 :] if "--" in sys.argv else []
+def sample_vector(keys: tuple[tuple[int, tuple[float, float, float]], ...], frame: int) -> tuple[float, float, float]:
+    if frame <= keys[0][0]:
+        return keys[0][1]
+    if frame >= keys[-1][0]:
+        return keys[-1][1]
+    for earlier, later in zip(keys, keys[1:]):
+        if earlier[0] <= frame <= later[0]:
+            span = later[0] - earlier[0]
+            blend = 0.0 if span == 0 else (frame - earlier[0]) / span
+            return tuple(earlier[1][index] + (later[1][index] - earlier[1][index]) * blend for index in range(3))
+    raise RuntimeError("That frame is outside Benny's animation.")
+
+
+def root_motion() -> tuple[tuple[int, tuple[float, float, float]], ...]:
+    return tuple((frame, location) for frame, location, _trunk, _head in POSES)
+
+
+def camera_motion() -> tuple[tuple[int, tuple[float, float, float]], ...]:
+    return tuple((frame, location) for frame, location, _target in CAMERA_SHOTS)
+
+
+def parse_arguments(argv: list[str]) -> tuple[Path, int, int, dict]:
+    raw = argv[argv.index("--") + 1 :] if "--" in argv else []
     values: dict[str, str] = {}
     cursor = 0
     while cursor < len(raw):
@@ -38,7 +85,7 @@ def arguments() -> tuple[Path, int, int, dict]:
     start = int(values["--start"])
     end = int(values["--end"])
     if start < 1 or end > 720 or end < start:
-        raise SystemExit("The frame range must stay inside 1 to 720. No picture was rendered.")
+        raise SystemExit(f"Refusing frames {start} to {end}. The range must stay inside 1 to 720. No picture was rendered.")
     plan = json.loads(Path(values["--spec"]).read_text(encoding="utf-8"))
     if plan.get("format") != "landscape" or plan.get("width") != 1920 or plan.get("height") != 1080:
         raise SystemExit("This test is 1920x1080 landscape. A vertical Short was not rendered.")
@@ -50,6 +97,10 @@ def arguments() -> tuple[Path, int, int, dict]:
         raise SystemExit("This test does not upload. Nothing was rendered.")
     frames_dir.mkdir(parents=True, exist_ok=True)
     return frames_dir, start, end, plan
+
+
+def arguments() -> tuple[Path, int, int, dict]:
+    return parse_arguments(sys.argv)
 
 
 def clear_scene() -> None:
@@ -72,9 +123,18 @@ def set_input(shader: bpy.types.Node, name: str, value) -> None:
         socket.default_value = value
 
 
+def enable_nodes(owner) -> None:
+    if not hasattr(owner, "use_nodes"):
+        return
+    try:
+        owner.use_nodes = True
+    except (TypeError, AttributeError):
+        pass
+
+
 def principled(name: str, color: tuple[float, float, float, float], roughness: float) -> bpy.types.Material:
     material = bpy.data.materials.new(name)
-    material.use_nodes = True
+    enable_nodes(material)
     shader = material.node_tree.nodes.get("Principled BSDF")
     if shader is None:
         raise SystemExit(f"Material {name} has no surface shader. No picture was rendered.")
@@ -213,16 +273,7 @@ def key_pose(obj: bpy.types.Object, frame: int, location=None, rotation=None) ->
 
 
 def animate(root: bpy.types.Object, trunk: bpy.types.Object, head: bpy.types.Object) -> None:
-    poses = (
-        (1, (0.0, 0.0, 0.0), (0.0, 0.0, 0.0), (0.05, 0.0, 0.0)),
-        (120, (0.0, 0.0, 0.03), (0.15, 0.0, 0.0), (-0.05, 0.0, 0.0)),
-        (240, (0.0, 1.0, 0.04), (0.2, 0.0, 0.0), (0.0, 0.0, 0.0)),
-        (360, (0.0, 2.2, 0.0), (0.05, 0.0, 0.0), (0.0, 0.0, 0.0)),
-        (480, (0.0, 2.2, 0.0), (0.7, 0.0, 0.0), (0.0, 0.0, 0.35)),
-        (600, (0.0, 2.2, 0.0), (0.15, 0.0, 0.0), (0.0, 0.0, 0.0)),
-        (720, (0.0, 2.2, -0.16), (0.1, 0.0, 0.0), (0.0, 0.0, -0.05)),
-    )
-    for frame, location, trunk_rotation, head_rotation in poses:
+    for frame, location, trunk_rotation, head_rotation in POSES:
         key_pose(root, frame, location=location)
         key_pose(trunk, frame, rotation=trunk_rotation)
         key_pose(head, frame, rotation=head_rotation)
@@ -232,6 +283,11 @@ def animate(root: bpy.types.Object, trunk: bpy.types.Object, head: bpy.types.Obj
 
 
 def build(frames_dir: Path, start: int, end: int, plan: dict) -> None:
+    if bpy is None or Vector is None:
+        raise SystemExit("Benny's scene runs inside Blender. No picture was rendered.")
+    kept = protected_frames(frames_dir, start, end)
+    if kept:
+        raise SystemExit(f"Finished frames {kept} are already in {start}-{end}. They were not replaced.")
     say("Episode test: building Benny and the garden")
     clear_scene()
     scene = bpy.context.scene
@@ -256,7 +312,7 @@ def build(frames_dir: Path, start: int, end: int, plan: dict) -> None:
 
     world = bpy.data.worlds.new("GardenSky")
     scene.world = world
-    world.use_nodes = True
+    enable_nodes(world)
     background = world.node_tree.nodes.get("Background")
     if background is not None:
         background.inputs[0].default_value = color_of(plan, "environment", "sky")
@@ -285,13 +341,7 @@ def build(frames_dir: Path, start: int, end: int, plan: dict) -> None:
     camera.data.lens = 35
     camera.data.sensor_fit = "HORIZONTAL"
     scene.camera = camera
-    shots = (
-        (1, (5.6, -5.4, 2.8), (0.0, 0.4, 0.9)),
-        (240, (3.4, -0.2, 1.7), (0.0, 1.2, 0.9)),
-        (480, (1.8, 1.2, 1.35), (0.0, 2.2, 1.15)),
-        (720, (4.8, -1.5, 2.2), (0.0, 2.2, 0.7)),
-    )
-    for frame, location, target in shots:
+    for frame, location, target in CAMERA_SHOTS:
         scene.frame_set(frame)
         camera.location = location
         aim(camera, target)

@@ -16,16 +16,25 @@ function Fail([string]$Message) {
   exit 1
 }
 
+function Invoke-KidsPython([string]$Code) {
+  if ($python -eq "py") {
+    & py -3 -c $Code
+  } else {
+    & $python -c $Code
+  }
+}
+
 function Get-Ranges([int]$Total) {
   if ($Total -lt 1) { Fail "The frame total must be at least 1. Blender was not started." }
   $env:KIDS_FRAMES = $Frames
   $env:KIDS_TOTAL = "$Total"
-  $lines = @(& $python -c "import os; from pathlib import Path; from shorts_worker.kids.resume import completed_frames, missing_ranges; folder=Path(os.environ['KIDS_FRAMES']); total=int(os.environ['KIDS_TOTAL']);
+  $lines = @(Invoke-KidsPython "import os; from pathlib import Path; from shorts_worker.kids.resume import completed_frames, missing_ranges; folder=Path(os.environ['KIDS_FRAMES']); total=int(os.environ['KIDS_TOTAL']);
 [print(f'{start},{end}') for start, end in missing_ranges(completed_frames(folder, total), total)]")
   if ($LASTEXITCODE -ne 0) { Fail "The finished frames could not be counted. No finished frame was deleted." }
   $ranges = New-Object System.Collections.Generic.List[object]
   foreach ($line in @($lines)) {
-    if ($line -notmatch '^(\d+),(\d+)$') { continue }
+    $trimmed = "$line".Trim()
+    if ($trimmed -notmatch '^(\d+),(\d+)$') { continue }
     $start = [int]$Matches[1]
     $end = [int]$Matches[2]
     if ($start -lt 1 -or $end -lt $start -or $end -gt $Total) {
@@ -85,11 +94,8 @@ if (-not $python) { Fail "Python was not found. Nothing was rendered." }
 New-Item -ItemType Directory -Force -Path $Frames | Out-Null
 $env:PYTHONPATH = Join-Path $Root "python"
 $env:KIDS_PLAN_PATH = $PlanPath
-& $python -3 -c "import json,os; from pathlib import Path; from shorts_worker.kids.plan import benny_garden_test, validate_episode_plan; plan=benny_garden_test(); validate_episode_plan(plan); Path(os.environ['KIDS_PLAN_PATH']).write_text(json.dumps(plan), encoding='utf-8')"
-if ($LASTEXITCODE -ne 0) {
-  & $python -c "import json,os; from pathlib import Path; from shorts_worker.kids.plan import benny_garden_test, validate_episode_plan; plan=benny_garden_test(); validate_episode_plan(plan); Path(os.environ['KIDS_PLAN_PATH']).write_text(json.dumps(plan), encoding='utf-8')"
-  if ($LASTEXITCODE -ne 0) { Fail "The garden plan could not be written. Nothing was rendered." }
-}
+Invoke-KidsPython "import json,os; from pathlib import Path; from shorts_worker.kids.plan import benny_garden_test, validate_episode_plan; plan=benny_garden_test(); validate_episode_plan(plan); Path(os.environ['KIDS_PLAN_PATH']).write_text(json.dumps(plan), encoding='utf-8')"
+if ($LASTEXITCODE -ne 0) { Fail "The garden plan could not be written. Nothing was rendered." }
 
 $limit = $FullFrames
 if ($Stage -eq "Preview") { $limit = $PreviewFrames }
@@ -105,11 +111,13 @@ if ($left.Count -gt 0) { Fail "Frames are still missing. The MP4 was not written
 
 $output = Join-Path $TestRoot "benny-garden-test.mp4"
 if ($Stage -eq "Preview") { $output = Join-Path $TestRoot "benny-garden-preview.mp4" }
-& ffmpeg -y -framerate 24 -start_number 1 -i (Join-Path $Frames "frame_%04d.png") -frames:v $limit -c:v libx264 -pix_fmt yuv420p -r 24 $output
-if ($LASTEXITCODE -ne 0 -or -not (Test-Path -LiteralPath $output)) { Fail "FFmpeg did not write the MP4." }
-
-$probe = & ffprobe -v error -print_format json -show_streams -show_format $output
-$probe | Set-Content -LiteralPath (Join-Path $TestRoot "probe-$Stage.json") -Encoding utf8
+$probePath = Join-Path $TestRoot "probe-$Stage.json"
+$env:KIDS_FRAMES = $Frames
+$env:KIDS_OUTPUT = $output
+$env:KIDS_FRAMES_EXPECTED = "$limit"
+$env:KIDS_PROBE = $probePath
+$checked = Invoke-KidsPython "from shorts_worker.kids.media import main; raise SystemExit(main())"
+if ($LASTEXITCODE -ne 0 -or -not (Test-Path -LiteralPath $output)) { Fail "The MP4 check failed. Finished frames were not deleted." }
 Write-Host "MP4 written: $output"
-Write-Host "ffprobe JSON is beside it. This picture test has no narration and no music."
-Write-Host $probe
+Write-Host "Picture check: 1920x1080, 24 fps, $limit frames, no audio stream."
+Write-Host $checked
