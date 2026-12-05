@@ -16,7 +16,7 @@ BENNY = {
     "id": "benny",
     "name": "Benny",
     "kind": "baby elephant",
-    "appearance": "The same grey-blue body, pink inner ears, and four-part trunk in every episode.",
+    "appearance": "The same grey-blue body, pink inner ears, and smooth tapering trunk in every episode.",
     "colors": {
         "skin": (0.63, 0.70, 0.76, 1.0),
         "inner_ear": (0.86, 0.62, 0.66, 1.0),
@@ -47,6 +47,18 @@ SHOTS = (
     {"start": 25.0, "end": 30.0, "action": "sit", "camera": "wide", "emotion": "happy"},
 )
 
+STORY = {
+    "title": "Benny and the Yellow Flower",
+    "summary": "Benny wakes in the garden, walks the path, waves hello, looks at a yellow flower, and sits beside it.",
+    "lines": (
+        "Benny wakes up in the sunny garden.",
+        "He walks along the little path.",
+        "He waves hello with his trunk.",
+        "He looks at a yellow flower.",
+        "Benny sits down and smiles.",
+    ),
+}
+
 
 def benny_garden_test() -> dict:
     return {
@@ -62,6 +74,9 @@ def benny_garden_test() -> dict:
         "character": BENNY,
         "environment": GARDEN,
         "shots": [dict(shot) for shot in SHOTS],
+        "title": STORY["title"],
+        "summary": STORY["summary"],
+        "narration": list(STORY["lines"]),
         "rendered": False,
         "requiresLaptop": True,
         "audio": "none",

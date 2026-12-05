@@ -118,6 +118,73 @@ def assemble_mp4(folder: Path, output: Path, frames: int, probe_path: Path, fps:
     return validate_probe(json.loads(probed.stdout), frames, fps)
 
 
+def validate_episode(probe: dict, frames: int, fps: int = FPS) -> dict:
+    streams = probe.get("streams") or []
+    video = [stream for stream in streams if stream.get("codec_type") == "video"]
+    audio = [stream for stream in streams if stream.get("codec_type") == "audio"]
+    if len(audio) != 1:
+        raise RuntimeError("The episode needs exactly one audio stream.")
+    summary = validate_probe({"streams": video, "format": probe.get("format") or {}}, frames, fps)
+    summary["audioStreams"] = 1
+    return summary
+
+
+def assemble_episode(folder: Path, output: Path, frames: int, probe_path: Path, audio: Path, fps: int = FPS) -> dict:
+    pending = missing_ranges(completed_frames(folder, frames), frames)
+    if pending:
+        raise RuntimeError("Frames are still missing. The MP4 was not written.")
+    if not audio.is_file() or audio.stat().st_size < 44:
+        raise RuntimeError("The episode soundtrack is missing. The MP4 was not written.")
+    before = snapshot(folder)
+    command = [
+        "ffmpeg",
+        "-y",
+        "-framerate",
+        str(fps),
+        "-start_number",
+        "1",
+        "-i",
+        str(folder / "frame_%04d.png"),
+        "-i",
+        str(audio),
+        "-map",
+        "0:v:0",
+        "-map",
+        "1:a:0",
+        "-frames:v",
+        str(frames),
+        "-t",
+        f"{frames / fps:.3f}",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "160k",
+        "-r",
+        str(fps),
+        str(output),
+    ]
+    result = subprocess.run(command, check=False, capture_output=True, text=True)
+    if snapshot(folder) != before:
+        raise RuntimeError("FFmpeg changed a finished frame.")
+    if result.returncode != 0 or not output.is_file():
+        detail = (result.stderr or "").strip()
+        raise RuntimeError(detail or "FFmpeg did not write the episode.")
+    probed = subprocess.run(
+        ["ffprobe", "-v", "error", "-print_format", "json", "-show_streams", "-show_format", str(output)],
+        check=False,
+        capture_output=True,
+        text=True,
+    )
+    if probed.returncode != 0:
+        raise RuntimeError("ffprobe could not read the episode.")
+    probe_path.write_text(probed.stdout, encoding="utf-8")
+    return validate_episode(json.loads(probed.stdout), frames, fps)
+
+
 def assemble_from_env() -> int:
     summary = assemble_mp4(
         Path(os.environ["KIDS_FRAMES"]),
