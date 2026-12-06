@@ -250,11 +250,16 @@ def build_momo() -> dict:
         part("primitive_uv_sphere_add", f"MomoPatch{side}", patch, root, segments=12, ring_count=8, radius=0.08, location=_shift(origin, (sign * 0.1, 0.32, 1.1)))
         part("primitive_uv_sphere_add", f"MomoEye{side}", material(f"MomoEye{side}", MOMO["eye"], 0.2), root, segments=10, ring_count=6, radius=0.03, location=_shift(origin, (sign * 0.1, 0.38, 1.12)))
         part("primitive_uv_sphere_add", f"MomoLeg{side}", patch, root, segments=12, ring_count=8, radius=0.1, location=_shift(origin, (sign * 0.18, 0.05, 0.16)))
-    paw = empty("MomoPaw", _shift(origin, (0.34, 0.12, 0.72)))
-    parent_keep(paw, root)
-    arm = part("primitive_uv_sphere_add", "MomoArm", patch, paw, segments=12, ring_count=8, radius=0.08, location=_shift(origin, (0.34, 0.16, 0.58)))
-    arm.scale = (0.85, 0.7, 1.15)
-    return {"root": root, "paw": paw}
+    paws = []
+    for side, sign in (("L", -1.0), ("R", 1.0)):
+        at = _shift(origin, (sign * 0.38, 0.1, 0.64))
+        paw = empty(f"MomoPaw{side}", at)
+        parent_keep(paw, root)
+        arm = part("primitive_uv_sphere_add", f"MomoArm{side}", patch, paw, segments=12, ring_count=8, radius=0.08, location=at)
+        arm.scale = (0.62, 0.5, 1.28)
+        arm.location = (0.0, 0.04, -0.14)
+        paws.append(paw)
+    return {"root": root, "paw": paws[1], "paws": tuple(paws)}
 
 
 def build_lulu() -> dict:

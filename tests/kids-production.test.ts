@@ -42,6 +42,46 @@ print(json.dumps({
     expect(parsed.unique).toBe(true);
   });
 
+  it("builds a 180-second picnic and refuses to call it complete without a picture and soundtrack", () => {
+    const report = execFileSync("python3", ["-c", `
+import json, tempfile
+from pathlib import Path
+from shorts_worker.kids.friends import chapter_story, validate_friends
+from shorts_worker.kids.jobs import mark_complete
+plan = chapter_story()
+validate_friends(plan)
+missing = False
+try:
+    mark_complete(Path(tempfile.mkdtemp()), frames=plan["frames"])
+except RuntimeError as exc:
+    missing = "MP4 is missing" in str(exc)
+print(json.dumps({
+    "seconds": plan["seconds"],
+    "frames": plan["frames"],
+    "title": plan["title"],
+    "lines": len(plan["lines"]),
+    "shots": len(plan["shots"]),
+    "upload": plan["upload"],
+    "chapter": plan["chapter"],
+    "last": plan["lines"][-1]["start"],
+    "missing": missing,
+}))
+`], { cwd: join(process.cwd(), "python"), encoding: "utf8" });
+    const parsed = JSON.parse(report);
+    expect(parsed.seconds).toBe(180);
+    expect(parsed.frames).toBe(4320);
+    expect(parsed.title).toBe("The Yellow Flower Picnic");
+    expect(parsed.lines).toBe(12);
+    expect(parsed.shots).toBeGreaterThanOrEqual(6);
+    expect(parsed.upload).toBe(false);
+    expect(parsed.chapter).toBe(true);
+    expect(parsed.last).toBeGreaterThan(160);
+    expect(parsed.missing).toBe(true);
+    const script = readFileSync("python/shorts_worker/kids/render-episode.ps1", "utf8");
+    expect(script).toContain("mark_complete");
+    expect(script).toContain("was not marked complete");
+  });
+
   it("turns a desk package into a friends render and refuses a second live render", () => {
     const report = execFileSync("python3", ["-c", `
 import json, os, tempfile

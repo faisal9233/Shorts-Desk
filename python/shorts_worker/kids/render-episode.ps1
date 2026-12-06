@@ -93,11 +93,26 @@ foreach ($candidate in @("py", "python")) {
 }
 if (-not $python) { Fail "Python was not found. Nothing was rendered." }
 $env:PYTHONPATH = Join-Path $Root "python"
+function Complete-IfReady {
+  $env:KIDS_EPISODE = $EpisodeDir
+  $mark = "import json, os, sys; from pathlib import Path; from shorts_worker.kids.jobs import mark_complete
+try:
+    print(json.dumps(mark_complete(Path(os.environ['KIDS_EPISODE']))))
+except RuntimeError as exc:
+    print(str(exc), file=sys.stderr)
+    raise SystemExit(1)"
+  if ($python -eq "py") { py -3 -c $mark } else { & $python -c $mark }
+  return $LASTEXITCODE
+}
+
 $ranges = Get-Ranges $Total
-if ($ranges.Count -eq 0 -and (Test-Path -LiteralPath $Output)) {
-  Write-ProgressFile $Total $Total "complete"
-  Write-Host "The episode is already complete. Blender was not started."
-  exit 0
+if ($ranges.Count -eq 0) {
+  Complete-IfReady
+  if ($LASTEXITCODE -eq 0) {
+    Write-Host "The episode is already complete. Blender was not started."
+    exit 0
+  }
+  Write-Host "Frames are present, but the episode is not complete until the MP4 and soundtrack both check out."
 }
 if (-not (Test-Path -LiteralPath $Blender)) { Fail "Blender 5.3 was not found. Nothing was rendered." }
 $version = & $Blender --version 2>&1 | Out-String
@@ -131,8 +146,9 @@ try {
   } else {
     & $python -c "import os; from pathlib import Path; from shorts_worker.kids.media import assemble_episode; print(assemble_episode(Path(os.environ['KIDS_FRAMES']), Path(os.environ['KIDS_OUTPUT']), int(os.environ['KIDS_FRAMES_EXPECTED']), Path(os.environ['KIDS_PROBE']), Path(os.environ['KIDS_AUDIO'])))"
   }
-  if ($LASTEXITCODE -ne 0) { Fail "The MP4 check failed. Finished frames were not deleted." }
-  Write-ProgressFile $Total $Total "complete"
+  if ($LASTEXITCODE -ne 0) { Fail "The MP4 check failed. Finished frames were not deleted. The episode was not marked complete." }
+  Complete-IfReady
+  if ($LASTEXITCODE -ne 0) { Fail "The episode was not marked complete. The MP4 or the soundtrack is missing or the wrong length." }
   Write-Host "Episode saved: $Output"
 } finally {
   if ((Test-Path -LiteralPath $Lock) -and ((Get-Content -LiteralPath $Lock -Raw).Trim() -eq "$PID")) {

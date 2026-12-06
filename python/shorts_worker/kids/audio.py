@@ -98,6 +98,36 @@ def effect_samples(seconds: int = SECONDS) -> list[float]:
     return samples
 
 
+def timed_effects(seconds: int, events: list[dict]) -> list[float]:
+    count = seconds * RATE
+    samples = _silence(count)
+
+    def add(start: float, length: float, frequency: float, amount: float, noise: float) -> None:
+        begin = int(start * RATE)
+        total = int(length * RATE)
+        for offset in range(total):
+            position = begin + offset
+            if position < 0 or position >= count:
+                continue
+            fade = 1.0 - offset / total
+            body = math.sin(math.tau * frequency * offset / RATE) * fade
+            grit = math.sin(offset * 12.9898) * noise * fade
+            samples[position] += (body + grit) * amount
+
+    for event in events:
+        start = float(event.get("time") or 0)
+        kind = str(event.get("kind") or "step")
+        if kind == "whoosh":
+            add(start, 0.45, 480.0, 0.07, 0.16)
+        elif kind == "hop":
+            add(start, 0.16, 110.0, 0.2, 0.06)
+        elif kind == "sit":
+            add(start, 0.28, 70.0, 0.28, 0.05)
+        else:
+            add(start, 0.12, 95.0, 0.18, 0.07)
+    return samples
+
+
 def _piper(model: Path, text: str, output: Path) -> None:
     piper = shutil.which("piper")
     if piper is None:
@@ -199,8 +229,13 @@ def narrate_episode(plan: dict, folder: Path) -> dict:
     fps = int(plan["fps"])
     lines = [line for line in _spoken_lines(plan) if float(line["start"]) < seconds]
     _write_wav(folder / "music.wav", music_samples(seconds))
-    if seconds == 30:
-        _write_wav(folder / "effects.wav", effect_samples(seconds))
+    effects_path = folder / "effects.wav"
+    if plan.get("effects"):
+        _write_wav(effects_path, timed_effects(seconds, list(plan["effects"])))
+    elif seconds == 30:
+        _write_wav(effects_path, effect_samples(seconds))
+    elif effects_path.is_file():
+        effects_path.unlink()
     model = _voice_model()
     spoken: list[tuple[float, Path]] = []
     keys: list[dict] = []

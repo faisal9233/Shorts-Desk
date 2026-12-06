@@ -24,9 +24,78 @@ BEATS = (
 )
 
 
+def chapter_story() -> dict:
+    """An original 180-second picnic. It is not a stretched 30-second film."""
+    seconds = 180
+    beats = (
+        {"action": "wake", "who": "benny", "start": 0.0, "end": 28.0},
+        {"action": "arrive", "who": "pip", "start": 28.0, "end": 58.0},
+        {"action": "walk", "who": "benny", "start": 58.0, "end": 92.0},
+        {"action": "wave", "who": "momo", "start": 92.0, "end": 124.0},
+        {"action": "hop", "who": "lulu", "start": 124.0, "end": 156.0},
+        {"action": "sit", "who": "all", "start": 156.0, "end": 180.0},
+    )
+    lines = (
+        {"start": 1.2, "text": "Benny wakes up in the sunny garden."},
+        {"start": 14.0, "text": "He looks at the yellow flower beside the path."},
+        {"start": 29.2, "text": "Pip flies down through the bright morning air."},
+        {"start": 46.0, "text": "He folds his wings and sits beside Benny."},
+        {"start": 60.5, "text": "Benny takes small steps along the garden path."},
+        {"start": 76.0, "text": "Pip rides along and watches the trees."},
+        {"start": 94.0, "text": "Momo walks over from the shady trees."},
+        {"start": 110.0, "text": "His paws stay close, and he waves hello."},
+        {"start": 126.5, "text": "Lulu hops across the soft green grass."},
+        {"start": 144.0, "text": "She lands, steadies her ears, and smiles."},
+        {"start": 158.0, "text": "The four friends sit together by the flower."},
+        {"start": 170.5, "text": "Benny smiles, and the garden feels like home."},
+    )
+    shots = (
+        {"start": 0.0, "lens": 32, "camera": [0.08, 7.45, 2.02], "target": [0.0, 0.15, 0.95]},
+        {"start": 12.5, "lens": 38, "camera": [0.08, 6.15, 1.78], "target": [0.0, 0.22, 1.15]},
+        {"start": 28.0, "lens": 32, "camera": [-0.45, 6.85, 2.28], "target": [-1.2, 0.1, 1.7]},
+        {"start": 46.0, "lens": 36, "camera": [0.02, 6.35, 1.84], "target": [-0.28, 0.42, 1.05]},
+        {"start": 58.0, "lens": 34, "camera": [2.25, 5.55, 1.7], "target": [0.1, 0.45, 0.9]},
+        {"start": 92.0, "lens": 32, "camera": [1.85, 6.75, 1.76], "target": [0.5, 0.5, 0.88]},
+        {"start": 124.0, "lens": 26, "camera": [-0.1, 7.9, 2.05], "target": [-0.85, 0.75, 0.72]},
+        {"start": 156.0, "lens": 28, "camera": [0.04, 8.3, 2.32], "target": [0.0, 0.55, 0.78]},
+    )
+    effects = [{"time": 30.4, "kind": "whoosh"}, {"time": 40.5, "kind": "whoosh"}, {"time": 162.2, "kind": "sit"}]
+    step = 60.2
+    while step < 89.0:
+        effects.append({"time": round(step, 3), "kind": "step"})
+        step += 0.5
+    hop = 126.4
+    while hop < 152.0:
+        effects.append({"time": round(hop, 3), "kind": "hop"})
+        hop += 0.75
+    return {
+        "id": "picnic-garden-180",
+        "module": "kids",
+        "title": "The Yellow Flower Picnic",
+        "summary": "Benny wakes in the garden. Pip flies down, they walk the path, Momo waves, Lulu hops over, and the friends sit by the flower.",
+        "format": "landscape",
+        "width": 1920,
+        "height": 1080,
+        "fps": FPS,
+        "seconds": seconds,
+        "frames": FPS * seconds,
+        "upload": False,
+        "chapter": True,
+        "characters": ["benny", "pip", "momo", "lulu"],
+        "environment": {"id": "garden"},
+        "beats": [dict(beat) for beat in beats],
+        "lines": [dict(line) for line in lines],
+        "shots": [dict(shot) for shot in shots],
+        "effects": effects,
+        "outputName": "picnic-180.mp4",
+    }
+
+
 def friends_episode(seconds: int = 30) -> dict:
     if seconds not in (30, 180, 300):
         raise RuntimeError("Prepared episodes are 30 seconds, 3 minutes, or 5 minutes.")
+    if seconds == 180:
+        return chapter_story()
     scale = 1.0 if seconds == 30 else None
     if scale is None:
         beats = []

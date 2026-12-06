@@ -36,11 +36,12 @@ function pidAlive(pid: number) {
 }
 
 export function startLocalKidsRender(folder: string, platform: NodeJS.Platform = process.platform) {
-  const pidPath = join(folder, "render.pid");
   let alreadyRunning = false;
-  if (existsSync(pidPath)) {
+  for (const name of ["render.lock", "render.pid"]) {
+    const pidPath = join(folder, name);
+    if (!existsSync(pidPath)) continue;
     const pid = Number(readFileSync(pidPath, "utf8").trim());
-    alreadyRunning = pidAlive(pid);
+    if (pidAlive(pid)) alreadyRunning = true;
   }
   const plan = kidsRenderPlan(platform, folder, alreadyRunning);
   if (!plan.spawn || !plan.args) return plan;
@@ -50,7 +51,8 @@ export function startLocalKidsRender(folder: string, platform: NodeJS.Platform =
     stdio: "ignore",
     windowsHide: true,
   });
-  if (child.pid) writeFileSync(pidPath, String(child.pid));
+  const pidFile = join(folder, "render.pid");
+  if (child.pid) writeFileSync(pidFile, String(child.pid));
   child.unref();
   return plan;
 }
