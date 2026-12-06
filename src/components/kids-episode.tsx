@@ -47,7 +47,7 @@ export function KidsEpisode({ initial }: { initial: KidsEpisodeCard }) {
         <p className="text-sm text-muted">{episode.dayKey}</p>
         <h2 className="text-2xl font-semibold tracking-tight">{episode.ready ? episode.title : "Today's garden episode"}</h2>
         <p className="text-sm leading-6 text-muted">
-          {episode.ready ? episode.summary : "One original story, with Benny in the garden. The preview comes before any longer episode."}
+          {episode.ready ? episode.summary : "One original story, with Bunny in the garden. The preview comes before any longer episode."}
         </p>
       </div>
       <Button type="button" className="h-12 w-full text-base sm:w-auto sm:px-8" disabled={pending || episode.duplicate} onClick={prepare}>

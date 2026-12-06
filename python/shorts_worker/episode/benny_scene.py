@@ -1,8 +1,8 @@
-"""Benny in the garden, 30 seconds, 1920x1080.
+"""Bunny in the garden, 30 seconds, 1920x1080.
 
 Run on the Windows laptop, where Blender 5.3 is installed:
 
-blender.exe --background --python python/shorts_worker/episode/benny_scene.py -- --spec benny-garden-test.json --out C:\\Users\\faisa\\Shorts-Desk\\data\\media\\benny-garden-test.mp4
+blender.exe --background --python python/shorts_worker/episode/benny_scene.py -- --spec bunny-garden-test.json --out C:\\Users\\faisa\\Shorts-Desk\\data\\media\\bunny-garden-test.mp4
 
 The spec comes from ``python -m shorts_worker.episode.plan``. This file is not
 the Shorts renderer. It refuses a vertical frame.
@@ -13,6 +13,10 @@ from __future__ import annotations
 import json
 import sys
 from pathlib import Path
+
+_PACKAGE_ROOT = Path(__file__).resolve().parents[2]
+if str(_PACKAGE_ROOT) not in sys.path:
+    sys.path.insert(0, str(_PACKAGE_ROOT))
 
 import bpy
 from mathutils import Vector
@@ -35,15 +39,15 @@ def arguments() -> tuple[Path, dict]:
     if not {"--spec", "--out"} <= set(values):
         raise SystemExit("Blender needs --spec and --out. No picture was rendered.")
     destination = Path(values["--out"])
-    if destination.name != "benny-garden-test.mp4":
-        raise SystemExit("This test can write only benny-garden-test.mp4. A Short was not rendered.")
+    if destination.name != "bunny-garden-test.mp4":
+        raise SystemExit("This test can write only bunny-garden-test.mp4. A Short was not rendered.")
     plan = json.loads(Path(values["--spec"]).read_text(encoding="utf-8"))
     if plan.get("format") != "landscape" or plan.get("width") != 1920 or plan.get("height") != 1080:
         raise SystemExit("This test is 1920x1080 landscape. A vertical Short was not rendered.")
     if plan.get("frames") != 720 or plan.get("fps") != 24 or plan.get("seconds") != 30:
         raise SystemExit("This test is 30 seconds at 24 fps. Nothing was rendered.")
-    if (plan.get("character") or {}).get("id") != "benny" or (plan.get("environment") or {}).get("id") != "garden":
-        raise SystemExit("This test is Benny in the garden. Nothing else was rendered.")
+    if (plan.get("character") or {}).get("id") != "bunny" or (plan.get("environment") or {}).get("id") != "garden":
+        raise SystemExit("This test is Bunny in the garden. Nothing else was rendered.")
     destination.parent.mkdir(parents=True, exist_ok=True)
     return destination, plan
 
@@ -129,46 +133,11 @@ def color_of(plan: dict, group: str, name: str) -> tuple[float, float, float, fl
     return tuple(float(channel) for channel in value)
 
 
-def build_benny(plan: dict) -> tuple[bpy.types.Object, bpy.types.Object, bpy.types.Object]:
-    skin = principled("BennySkin", color_of(plan, "character", "skin"), 0.55)
-    inner = principled("BennyInnerEar", color_of(plan, "character", "inner_ear"), 0.45)
-    white = principled("BennyEyeWhite", color_of(plan, "character", "eye_white"), 0.3)
-    pupil = principled("BennyPupil", color_of(plan, "character", "eye"), 0.2)
-    root = empty("Benny", (0.0, 0.0, 0.0))
-    trunk = empty("BennyTrunk", (0.0, 0.38, 1.18))
-    head = empty("BennyHead", (0.0, 0.12, 1.35))
+def build_bunny_cast(_plan: dict) -> tuple[bpy.types.Object, bpy.types.Object, bpy.types.Object]:
+    from shorts_worker.kids.assets import build_bunny
 
-    def part(kind: str, name: str, material: bpy.types.Material, parent: bpy.types.Object, **kwargs) -> bpy.types.Object:
-        obj = new_object(kind, name, **kwargs)
-        obj.data.materials.append(material)
-        parent_keep(obj, parent)
-        return obj
-
-    part("primitive_uv_sphere_add", "BennyBody", skin, root, radius=0.55, location=(0.0, 0.0, 0.72))
-    part("primitive_uv_sphere_add", "BennyHead", skin, head, radius=0.38, location=(0.0, 0.15, 1.38))
-    for side, x in (("L", -0.46), ("R", 0.46)):
-        ear = part("primitive_uv_sphere_add", f"BennyEar{side}", skin, head, radius=0.28, location=(x, 0.02, 1.46))
-        ear.scale = (1.0, 0.22, 1.15)
-        inner_ear = part("primitive_uv_sphere_add", f"BennyInnerEar{side}", inner, head, radius=0.18, location=(x * 0.92, 0.08, 1.44))
-        inner_ear.scale = (0.85, 0.18, 0.95)
-        part("primitive_uv_sphere_add", f"BennyEye{side}", white, head, radius=0.07, location=(x * 0.38, 0.42, 1.46))
-        part("primitive_uv_sphere_add", f"BennyPupil{side}", pupil, head, radius=0.035, location=(x * 0.38, 0.48, 1.47))
-        part("primitive_cylinder_add", f"BennyLeg{side}Front", skin, root, radius=0.11, depth=0.46, location=(x * 0.48, 0.22, 0.28))
-        part("primitive_cylinder_add", f"BennyLeg{side}Back", skin, root, radius=0.12, depth=0.46, location=(x * 0.48, -0.24, 0.28))
-    radii = (0.09, 0.075, 0.06, 0.045)
-    for index, radius in enumerate(radii):
-        part(
-            "primitive_uv_sphere_add",
-            f"BennyTrunk{index + 1}",
-            skin,
-            trunk,
-            radius=radius,
-            location=(0.0, 0.42 + index * 0.11, 1.12 - index * 0.12),
-        )
-    part("primitive_cylinder_add", "BennyTail", skin, root, radius=0.035, depth=0.28, location=(0.0, -0.48, 0.78))
-    parent_keep(trunk, root)
-    parent_keep(head, root)
-    return root, trunk, head
+    character = build_bunny()
+    return character["root"], character["ears"], character["head"]
 
 
 def build_garden(plan: dict) -> None:
@@ -183,8 +152,8 @@ def build_garden(plan: dict) -> None:
     path.scale = (1.3, 7.5, 0.03)
     path.data.materials.append(path_color)
     for index, (x, y) in enumerate(((-4.2, 3.0), (3.6, 4.4), (-2.4, 6.2))):
-        trunk = new_object("primitive_cylinder_add", f"GardenTrunk{index + 1}", radius=0.16, depth=1.6, location=(x, y, 0.8))
-        trunk.data.materials.append(bark)
+        tree = new_object("primitive_cylinder_add", f"GardenTree{index + 1}", radius=0.16, depth=1.6, location=(x, y, 0.8))
+        tree.data.materials.append(bark)
         canopy = new_object("primitive_uv_sphere_add", f"GardenCanopy{index + 1}", radius=0.85, location=(x, y, 1.85))
         canopy.scale = (1.15, 1.15, 0.85)
         canopy.data.materials.append(leaf)
@@ -208,27 +177,27 @@ def key_pose(obj: bpy.types.Object, frame: int, location=None, rotation=None) ->
         obj.keyframe_insert("rotation_euler", frame=frame)
 
 
-def animate(root: bpy.types.Object, trunk: bpy.types.Object, head: bpy.types.Object) -> None:
+def animate(root: bpy.types.Object, ears: bpy.types.Object, head: bpy.types.Object) -> None:
     poses = (
-        (1, (0.0, 0.0, 0.0), (0.0, 0.0, 0.0), (0.05, 0.0, 0.0)),
-        (120, (0.0, 0.0, 0.03), (0.15, 0.0, 0.0), (-0.05, 0.0, 0.0)),
-        (240, (0.0, 1.0, 0.04), (0.2, 0.0, 0.0), (0.0, 0.0, 0.0)),
-        (360, (0.0, 2.2, 0.0), (0.05, 0.0, 0.0), (0.0, 0.0, 0.0)),
-        (480, (0.0, 2.2, 0.0), (0.7, 0.0, 0.0), (0.0, 0.0, 0.35)),
-        (600, (0.0, 2.2, 0.0), (0.15, 0.0, 0.0), (0.0, 0.0, 0.0)),
-        (720, (0.0, 2.2, -0.16), (0.1, 0.0, 0.0), (0.0, 0.0, -0.05)),
+        (1, (0.0, 0.0, 0.0), (0.35, 0.0, 0.0), (0.05, 0.0, 0.0)),
+        (120, (0.0, 0.0, 0.03), (-0.2, 0.0, 0.0), (-0.05, 0.0, 0.0)),
+        (240, (0.0, 1.0, 0.04), (0.1, 0.0, 0.0), (0.0, 0.0, 0.0)),
+        (360, (0.0, 2.2, 0.0), (-0.15, 0.0, 0.0), (0.0, 0.0, 0.0)),
+        (480, (0.0, 2.2, 0.0), (0.2, 0.0, 0.0), (0.0, 0.0, 0.35)),
+        (600, (0.0, 2.2, 0.0), (0.45, 0.0, 0.0), (0.0, 0.0, 0.0)),
+        (720, (0.0, 2.2, -0.08), (0.4, 0.0, 0.0), (0.0, 0.0, -0.05)),
     )
-    for frame, location, trunk_rotation, head_rotation in poses:
+    for frame, location, ear_rotation, head_rotation in poses:
         key_pose(root, frame, location=location)
-        key_pose(trunk, frame, rotation=trunk_rotation)
+        key_pose(ears, frame, rotation=ear_rotation)
         key_pose(head, frame, rotation=head_rotation)
     ease(root)
-    ease(trunk)
+    ease(ears)
     ease(head)
 
 
 def build(destination: Path, plan: dict) -> None:
-    say("Episode test: building Benny and the garden")
+    say("Episode test: building Bunny and the garden")
     clear_scene()
     scene = bpy.context.scene
     engine = use_eevee(scene)
@@ -259,8 +228,8 @@ def build(destination: Path, plan: dict) -> None:
         background.inputs[1].default_value = 0.35
 
     build_garden(plan)
-    root, trunk, head = build_benny(plan)
-    animate(root, trunk, head)
+    root, ears, head = build_bunny_cast(plan)
+    animate(root, ears, head)
 
     bpy.ops.object.light_add(type="SUN", location=(4, -3, 8))
     sun = bpy.context.active_object

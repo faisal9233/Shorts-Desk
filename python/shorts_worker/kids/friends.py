@@ -8,7 +8,7 @@ FPS = 24
 MAX_SECONDS = 300
 
 LINES = (
-    (0.6, "Benny wakes up in the sunny garden."),
+    (0.6, "Bunny wakes up in the sunny garden."),
     (6.2, "Pip flies down beside him."),
     (12.2, "Momo waves a friendly paw."),
     (18.2, "Lulu hops over to say hello."),
@@ -16,7 +16,7 @@ LINES = (
 )
 
 BEATS = (
-    {"action": "wake", "who": "benny", "start": 0.0, "end": 6.0},
+    {"action": "wake", "who": "bunny", "start": 0.0, "end": 6.0},
     {"action": "arrive", "who": "pip", "start": 6.0, "end": 12.0},
     {"action": "wave", "who": "momo", "start": 12.0, "end": 18.0},
     {"action": "hop", "who": "lulu", "start": 18.0, "end": 24.0},
@@ -28,26 +28,26 @@ def chapter_story() -> dict:
     """An original 180-second picnic. It is not a stretched 30-second film."""
     seconds = 180
     beats = (
-        {"action": "wake", "who": "benny", "start": 0.0, "end": 28.0},
+        {"action": "wake", "who": "bunny", "start": 0.0, "end": 28.0},
         {"action": "arrive", "who": "pip", "start": 28.0, "end": 58.0},
-        {"action": "walk", "who": "benny", "start": 58.0, "end": 92.0},
+        {"action": "walk", "who": "bunny", "start": 58.0, "end": 92.0},
         {"action": "wave", "who": "momo", "start": 92.0, "end": 124.0},
         {"action": "hop", "who": "lulu", "start": 124.0, "end": 156.0},
         {"action": "sit", "who": "all", "start": 156.0, "end": 180.0},
     )
     lines = (
-        {"start": 1.2, "text": "Benny wakes up in the sunny garden."},
+        {"start": 1.2, "text": "Bunny wakes up in the sunny garden."},
         {"start": 14.0, "text": "He looks at the yellow flower beside the path."},
         {"start": 29.2, "text": "Pip flies down through the bright morning air."},
-        {"start": 46.0, "text": "He folds his wings and sits beside Benny."},
-        {"start": 60.5, "text": "Benny takes small steps along the garden path."},
+        {"start": 46.0, "text": "He folds his wings and sits beside Bunny."},
+        {"start": 60.5, "text": "Bunny hops along the garden path."},
         {"start": 76.0, "text": "Pip rides along and watches the trees."},
         {"start": 94.0, "text": "Momo walks over from the shady trees."},
         {"start": 110.0, "text": "His paws stay close, and he waves hello."},
         {"start": 126.5, "text": "Lulu hops across the soft green grass."},
         {"start": 144.0, "text": "She lands, steadies her ears, and smiles."},
         {"start": 158.0, "text": "The four friends sit together by the flower."},
-        {"start": 170.5, "text": "Benny smiles, and the garden feels like home."},
+        {"start": 170.5, "text": "Bunny smiles, and the garden feels like home."},
     )
     shots = (
         {"start": 0.0, "lens": 32, "camera": [0.08, 7.45, 2.02], "target": [0.0, 0.15, 0.95]},
@@ -72,7 +72,7 @@ def chapter_story() -> dict:
         "id": "picnic-garden-180",
         "module": "kids",
         "title": "The Yellow Flower Picnic",
-        "summary": "Benny wakes in the garden. Pip flies down, they walk the path, Momo waves, Lulu hops over, and the friends sit by the flower.",
+        "summary": "Bunny wakes in the garden. Pip flies down, they hop the path, Momo waves, Lulu hops over, and the friends sit by the flower.",
         "format": "landscape",
         "width": 1920,
         "height": 1080,
@@ -81,7 +81,7 @@ def chapter_story() -> dict:
         "frames": FPS * seconds,
         "upload": False,
         "chapter": True,
-        "characters": ["benny", "pip", "momo", "lulu"],
+        "characters": ["bunny", "pip", "momo", "lulu"],
         "environment": {"id": "garden"},
         "beats": [dict(beat) for beat in beats],
         "lines": [dict(line) for line in lines],
@@ -91,11 +91,87 @@ def chapter_story() -> dict:
     }
 
 
+def meadow_story() -> dict:
+    """An original 300-second picnic. Bunny leads. It is not a stretched shorter film."""
+    seconds = 300
+    beats = (
+        {"action": "wake", "who": "bunny", "start": 0.0, "end": 42.0},
+        {"action": "arrive", "who": "pip", "start": 42.0, "end": 88.0},
+        {"action": "hop", "who": "bunny", "start": 88.0, "end": 140.0},
+        {"action": "wave", "who": "momo", "start": 140.0, "end": 206.0},
+        {"action": "greet", "who": "lulu", "start": 206.0, "end": 252.0},
+        {"action": "sit", "who": "all", "start": 252.0, "end": 300.0},
+    )
+    lines = (
+        {"start": 1.4, "text": "Bunny wakes in the sunny garden and lifts both ears."},
+        {"start": 16.0, "text": "He blinks, wiggles his nose, and looks at the yellow flower."},
+        {"start": 32.0, "text": "His fluffy tail gives a little wiggle."},
+        {"start": 44.0, "text": "Pip flies down through the bright morning air."},
+        {"start": 64.0, "text": "Bunny's ears perk up, and Pip folds his wings."},
+        {"start": 82.0, "text": "Pip sits close, right beside Bunny's cheek."},
+        {"start": 96.0, "text": "Bunny hops along the garden path, one soft bounce at a time."},
+        {"start": 118.0, "text": "He takes a quicker hop, and Pip glides along to watch the trees."},
+        {"start": 146.0, "text": "Momo walks over from the shady trees."},
+        {"start": 170.0, "text": "His paws stay close, and he waves hello."},
+        {"start": 192.0, "text": "Bunny tips one ear and waves a short paw back."},
+        {"start": 210.0, "text": "Lulu hops across the soft green grass."},
+        {"start": 232.0, "text": "She lands, steadies her ears, and smiles."},
+        {"start": 256.0, "text": "The four friends sit together by the flower."},
+        {"start": 274.0, "text": "Bunny listens, and his ears rest in a gentle curve."},
+        {"start": 288.0, "text": "Bunny smiles, and the garden feels like home."},
+    )
+    shots = (
+        {"start": 0.0, "lens": 32, "camera": [0.08, 7.2, 1.72], "target": [0.0, 0.15, 0.72]},
+        {"start": 42.0, "lens": 34, "camera": [-0.35, 6.7, 1.85], "target": [-0.4, 0.2, 0.95]},
+        {"start": 88.0, "lens": 32, "camera": [0.15, 7.4, 1.8], "target": [0.05, 0.45, 0.7]},
+        {"start": 140.0, "lens": 32, "camera": [1.15, 7.1, 1.75], "target": [0.35, 0.4, 0.72]},
+        {"start": 206.0, "lens": 26, "camera": [-0.05, 8.0, 1.95], "target": [-0.55, 0.65, 0.62]},
+        {"start": 252.0, "lens": 28, "camera": [0.04, 8.15, 2.15], "target": [0.0, 0.5, 0.62]},
+    )
+    effects = [{"time": 46.5, "kind": "whoosh"}, {"time": 58.0, "kind": "whoosh"}, {"time": 262.0, "kind": "sit"}]
+    hop = 90.2
+    while hop < 136.0:
+        effects.append({"time": round(hop, 3), "kind": "hop"})
+        hop += 0.7
+    step = 142.2
+    while step < 188.0:
+        effects.append({"time": round(step, 3), "kind": "step"})
+        step += 0.5
+    greet = 210.4
+    while greet < 246.0:
+        effects.append({"time": round(greet, 3), "kind": "hop"})
+        greet += 0.75
+    return {
+        "id": "listening-garden-300",
+        "module": "kids",
+        "title": "Bunny's Listening Picnic",
+        "summary": "Bunny wakes, perks his ears for Pip, hops the path, welcomes Momo and Lulu, and the friends sit by the flower.",
+        "format": "landscape",
+        "width": 1920,
+        "height": 1080,
+        "fps": FPS,
+        "seconds": seconds,
+        "frames": FPS * seconds,
+        "upload": False,
+        "chapter": True,
+        "feature": True,
+        "characters": ["bunny", "pip", "momo", "lulu"],
+        "environment": {"id": "garden"},
+        "beats": [dict(beat) for beat in beats],
+        "lines": [dict(line) for line in lines],
+        "shots": [dict(shot) for shot in shots],
+        "effects": effects,
+        "outputName": "bunny-300.mp4",
+    }
+
+
 def friends_episode(seconds: int = 30) -> dict:
     if seconds not in (30, 180, 300):
         raise RuntimeError("Prepared episodes are 30 seconds, 3 minutes, or 5 minutes.")
     if seconds == 180:
         return chapter_story()
+    if seconds == 300:
+        return meadow_story()
     scale = 1.0 if seconds == 30 else None
     if scale is None:
         beats = []
@@ -114,7 +190,7 @@ def friends_episode(seconds: int = 30) -> dict:
         "id": f"friends-garden-{seconds}",
         "module": "kids",
         "title": "Friends on the Garden Path",
-        "summary": "Benny wakes in the garden. Pip flies down, Momo waves, Lulu hops over, and the friends sit together.",
+        "summary": "Bunny wakes in the garden. Pip flies down, Momo waves, Lulu hops over, and the friends sit together.",
         "format": "landscape",
         "width": 1920,
         "height": 1080,
@@ -122,7 +198,7 @@ def friends_episode(seconds: int = 30) -> dict:
         "seconds": seconds,
         "frames": FPS * seconds,
         "upload": False,
-        "characters": ["benny", "pip", "momo", "lulu"],
+        "characters": ["bunny", "pip", "momo", "lulu"],
         "environment": {"id": "garden"},
         "beats": beats,
         "lines": lines,
@@ -132,7 +208,7 @@ def friends_episode(seconds: int = 30) -> dict:
 
 def render_spec(raw: dict) -> dict:
     """Turn a desk package or a friends plan into the scene Blender can render."""
-    if raw.get("characters") == ["benny", "pip", "momo", "lulu"]:
+    if raw.get("characters") == ["bunny", "pip", "momo", "lulu"]:
         validate_friends(raw)
         return raw
     seconds = int(raw.get("seconds") or 0)
@@ -188,7 +264,7 @@ def validate_friends(plan: dict) -> None:
     seconds = int(plan.get("seconds") or 0)
     if seconds not in (30, 180, 300) or int(plan.get("frames") or 0) != seconds * FPS or plan.get("fps") != FPS:
         raise RuntimeError("Prepared episodes are 30 seconds, 3 minutes, or 5 minutes at 24 fps.")
-    if plan.get("characters") != ["benny", "pip", "momo", "lulu"]:
-        raise RuntimeError("The friends episode uses Benny, Pip, Momo, and Lulu.")
+    if plan.get("characters") != ["bunny", "pip", "momo", "lulu"]:
+        raise RuntimeError("The friends episode uses Bunny, Pip, Momo, and Lulu.")
     if (plan.get("environment") or {}).get("id") != "garden":
         raise RuntimeError("The friends episode stays in the garden.")

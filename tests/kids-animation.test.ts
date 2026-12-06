@@ -3,7 +3,7 @@ import { mkdtempSync, readFileSync, writeFileSync } from "fs";
 import { tmpdir } from "os";
 import { join } from "path";
 import { describe, expect, it } from "vitest";
-import { BENNY_GARDEN_TEST, isProtectedDatabase, KIDS_DB_NAME } from "../src/lib/shorts/kids/contract";
+import { BUNNY_GARDEN_TEST, isProtectedDatabase, KIDS_DB_NAME } from "../src/lib/shorts/kids/contract";
 
 function run(code: string) {
   return execFileSync("python3", ["-c", code], {
@@ -14,15 +14,15 @@ function run(code: string) {
 }
 
 describe("kids animation module", () => {
-  it("plans Benny's landscape test and keeps the Shorts database closed", () => {
+  it("plans Bunny's landscape test and keeps the Shorts database closed", () => {
     const raw = execFileSync("python3", ["-m", "shorts_worker.kids.plan"], {
       cwd: process.cwd(),
       env: { ...process.env, PYTHONPATH: join(process.cwd(), "python") },
       encoding: "utf8",
     });
     const plan = JSON.parse(raw);
-    expect(plan).toMatchObject(BENNY_GARDEN_TEST);
-    expect(plan.character.id).toBe("benny");
+    expect(plan).toMatchObject(BUNNY_GARDEN_TEST);
+    expect(plan.character.id).toBe("bunny");
     expect(plan.environment.id).toBe("garden");
     expect(plan.shots.map((shot: { action: string }) => shot.action)).toEqual(["idle", "walk", "wave", "look", "sit"]);
     expect(plan.upload).toBe(false);
@@ -49,11 +49,11 @@ try:
 except RuntimeError as exc:
     print(exc)
 connection = open_kids_db(Path(${JSON.stringify(kidsDb)}))
-connection.execute("INSERT INTO episodes (id, format, status, frames_done, frames_total, output_name, created_at) VALUES ('benny', 'landscape', 'rendering', 2, 720, 'benny-garden-test.mp4', '2026-12-04')")
+connection.execute("INSERT INTO episodes (id, format, status, frames_done, frames_total, output_name, created_at) VALUES ('bunny', 'landscape', 'rendering', 2, 720, 'bunny-garden-test.mp4', '2026-12-04')")
 connection.commit()
 connection.close()
 again = open_kids_db(Path(${JSON.stringify(kidsDb)}))
-row = again.execute("SELECT frames_total FROM episodes WHERE id = 'benny'").fetchone()
+row = again.execute("SELECT frames_total FROM episodes WHERE id = 'bunny'").fetchone()
 print(row[0])
 again.close()
 `);
@@ -119,18 +119,18 @@ print(json.dumps({
     expect(parsed.names).toEqual(["frame_0001.png", "frame_0002.png", "frame_0003.png", "frame_0004.png", "frame_0010.png", "notes.txt"]);
   });
 
-  it("rejects a 1 to 0 range, moves Benny during the preview, and checks the MP4", () => {
+  it("rejects a 1 to 0 range, moves Bunny during the preview, and checks the MP4", () => {
     const dir = mkdtempSync(join(tmpdir(), "kids-media-"));
     const report = run(`
 import json
 from pathlib import Path
 from shorts_worker.kids.benny_scene import camera_motion, parse_arguments, root_motion, sample_vector
 from shorts_worker.kids.media import assemble_mp4, validate_probe
-from shorts_worker.kids.plan import benny_garden_test
+from shorts_worker.kids.plan import bunny_garden_test
 from shorts_worker.kids.resume import missing_ranges, protected_frames
 root = Path(${JSON.stringify(dir)})
 spec = root / "plan.json"
-spec.write_text(json.dumps(benny_garden_test()), encoding="utf-8")
+spec.write_text(json.dumps(bunny_garden_test()), encoding="utf-8")
 frames = root / "frames"
 bad = None
 try:

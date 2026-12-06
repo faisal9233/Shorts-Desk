@@ -31,14 +31,14 @@ export type KidsEpisodePlan = {
 
 const STORIES: Array<{ title: string; summary: string; lines: [string, string, string, string, string] }> = [
   {
-    title: "Benny and the Yellow Feather",
-    summary: "Benny finds a yellow feather on the garden path. Pip is missing one, so Benny carries it back and the two friends sit together.",
+    title: "Bunny and the Yellow Feather",
+    summary: "Bunny finds a yellow feather on the garden path. Pip is missing one, so Bunny carries it back and the two friends sit together.",
     lines: [
-      "Benny wakes up in the garden and sees a yellow feather.",
-      "He walks along the path with the feather held in his trunk.",
-      "Pip flies down, and Benny waves the feather hello.",
-      "Benny looks closely and sees it matches Pip's wing.",
-      "Benny gives it back, and the friends sit in the warm grass.",
+      "Bunny wakes up in the garden and sees a yellow feather.",
+      "He hops along the path with the feather held in his paws.",
+      "Pip flies down, and Bunny waves the feather hello.",
+      "Bunny looks closely and sees it matches Pip's wing.",
+      "Bunny gives it back, and the friends sit in the warm grass.",
     ],
   },
   {
@@ -48,18 +48,18 @@ const STORIES: Array<{ title: string; summary: string; lines: [string, string, s
       "Momo sits still and smooths a picnic cloth.",
       "A breeze walks the cloth down the garden path.",
       "Lulu waves both ears and hops after it.",
-      "Benny looks under a bush and finds the last corner.",
+      "Bunny looks under a bush and finds the last corner.",
       "The friends sit down and share one sweet pear.",
     ],
   },
   {
     title: "Lulu's Lost Ribbon",
-    summary: "Lulu's ribbon catches on a flower. Benny lifts it free with his trunk, and Pip sings while they rest.",
+    summary: "Lulu's ribbon catches on a flower. Bunny lifts it free with his paws, and Pip sings while they rest.",
     lines: [
       "Lulu notices her ribbon is gone.",
-      "She hops beside Benny as they search the path.",
+      "She hops beside Bunny as they search the path.",
       "Pip waves a wing toward the yellow flower.",
-      "Benny looks at the ribbon and lifts it gently.",
+      "Bunny looks at the ribbon and lifts it gently.",
       "Lulu ties it again, and everyone sits to listen to Pip.",
     ],
   },
@@ -68,7 +68,7 @@ const STORIES: Array<{ title: string; summary: string; lines: [string, string, s
     summary: "Pip wants to sing for the garden. The friends each find a quiet spot, and the song ends with a shared smile.",
     lines: [
       "Pip practices a tiny song on a low branch.",
-      "Benny walks closer so he can hear every note.",
+      "Bunny hops closer so he can hear every note.",
       "Momo waves a paw to the beat.",
       "Lulu looks up and keeps very still.",
       "The song ends, and the four friends sit in the sunshine.",
@@ -90,12 +90,12 @@ export function composeEpisode(dayKey: string, stage: KidsStage = "preview"): Ki
   const scenes = scenesFor(story.lines, spec.seconds);
   const narration = scenes.map((scene) => scene.narration).join(" ");
   return {
-    id: `benny-${dayKey}-${stage}`,
+    id: `bunny-${dayKey}-${stage}`,
     dayKey,
     title: story.title,
     summary: story.summary,
     description: `${story.summary}\n\nA landscape kids episode made on this desk. Nothing is uploaded.`,
-    tags: ["kids animation", "Benny", "garden", story.title],
+    tags: ["kids animation", "Bunny", "garden", story.title],
     stage,
     width: KIDS_WIDTH,
     height: KIDS_HEIGHT,
@@ -103,7 +103,7 @@ export function composeEpisode(dayKey: string, stage: KidsStage = "preview"): Ki
     frames: spec.frames,
     seconds: spec.seconds,
     upload: false,
-    characters: [CHARACTERS.benny, CHARACTERS.pip, CHARACTERS.momo, CHARACTERS.lulu],
+    characters: [CHARACTERS.bunny, CHARACTERS.pip, CHARACTERS.momo, CHARACTERS.lulu],
     environment: GARDEN,
     scenes,
     narration,

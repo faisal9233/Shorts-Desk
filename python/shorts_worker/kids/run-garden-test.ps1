@@ -1,4 +1,4 @@
-# Detect Blender 5.3 and FFmpeg, then render Benny's garden test into kids-animation-test.
+# Detect Blender 5.3 and FFmpeg, then render Bunny's garden test into kids-animation-test.
 # It does not read .env, does not open the Shorts database, and does not upload.
 # Re-running it renders only missing PNG frames. Finished frames are left in place.
 
@@ -80,7 +80,7 @@ $Root = (Get-Location).Path
 $TestRoot = Join-Path $Root "kids-animation-test"
 $Frames = Join-Path $TestRoot "frames"
 $Scene = Join-Path $Root "python\shorts_worker\kids\benny_scene.py"
-$PlanPath = Join-Path $TestRoot "benny-garden-test.json"
+$PlanPath = Join-Path $TestRoot "bunny-garden-test.json"
 
 if ($Root -match "shorts\.sqlite") { Fail "This test will not run inside the Shorts database path." }
 if (-not (Test-Path -LiteralPath $Scene)) { Fail "The kids scene script is not in this folder. Nothing was rendered." }
@@ -105,7 +105,7 @@ if (-not $python) { Fail "Python was not found. Nothing was rendered." }
 New-Item -ItemType Directory -Force -Path $Frames | Out-Null
 $env:PYTHONPATH = Join-Path $Root "python"
 $env:KIDS_PLAN_PATH = $PlanPath
-Invoke-KidsPython "import json,os; from pathlib import Path; from shorts_worker.kids.plan import benny_garden_test, validate_episode_plan; plan=benny_garden_test(); validate_episode_plan(plan); Path(os.environ['KIDS_PLAN_PATH']).write_text(json.dumps(plan), encoding='utf-8')"
+Invoke-KidsPython "import json,os; from pathlib import Path; from shorts_worker.kids.plan import bunny_garden_test, validate_episode_plan; plan=bunny_garden_test(); validate_episode_plan(plan); Path(os.environ['KIDS_PLAN_PATH']).write_text(json.dumps(plan), encoding='utf-8')"
 if ($LASTEXITCODE -ne 0) { Fail "The garden plan could not be written. Nothing was rendered." }
 
 $limit = $FullFrames
@@ -120,8 +120,8 @@ foreach ($range in $ranges) { Render-Range $range }
 $left = Get-Ranges $limit
 if ($left.Count -gt 0) { Fail "Frames are still missing. The MP4 was not written." }
 
-$output = Join-Path $TestRoot "benny-garden-test.mp4"
-if ($Stage -eq "Preview") { $output = Join-Path $TestRoot "benny-garden-preview.mp4" }
+$output = Join-Path $TestRoot "bunny-garden-test.mp4"
+if ($Stage -eq "Preview") { $output = Join-Path $TestRoot "bunny-garden-preview.mp4" }
 $probePath = Join-Path $TestRoot "probe-$Stage.json"
 $env:KIDS_FRAMES = $Frames
 $env:KIDS_OUTPUT = $output

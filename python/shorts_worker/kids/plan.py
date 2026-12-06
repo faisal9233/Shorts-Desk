@@ -1,4 +1,4 @@
-"""Benny's 30-second garden test. Data only. No render and no upload."""
+"""Bunny's 30-second garden test. Data only. No render and no upload."""
 
 from __future__ import annotations
 
@@ -9,18 +9,18 @@ WIDTH = 1920
 HEIGHT = 1080
 FPS = 24
 SECONDS = 30
-OUTPUT_NAME = "benny-garden-test.mp4"
+OUTPUT_NAME = "bunny-garden-test.mp4"
 PROTECTED_DATABASES = ("shorts.sqlite", "shorts.sqlite-wal", "shorts.sqlite-shm")
 
-BENNY = {
-    "id": "benny",
-    "name": "Benny",
-    "kind": "baby elephant",
-    "appearance": "The same grey-blue body, pink inner ears, and smooth tapering trunk in every episode.",
+BUNNY = {
+    "id": "bunny",
+    "name": "Bunny",
+    "kind": "peach rabbit",
+    "appearance": "The same peach body, long pink-lined ears, round nose, short paws, and fluffy tail in every episode.",
     "colors": {
-        "skin": (0.63, 0.70, 0.76, 1.0),
-        "inner_ear": (0.86, 0.62, 0.66, 1.0),
-        "eye_white": (0.95, 0.95, 0.93, 1.0),
+        "fur": (0.96, 0.50, 0.38, 1.0),
+        "inner_ear": (0.92, 0.34, 0.42, 1.0),
+        "eye_white": (0.97, 0.97, 0.95, 1.0),
         "eye": (0.08, 0.08, 0.09, 1.0),
     },
 }
@@ -48,21 +48,21 @@ SHOTS = (
 )
 
 STORY = {
-    "title": "Benny and the Yellow Flower",
-    "summary": "Benny wakes in the garden, walks the path, waves hello, looks at a yellow flower, and sits beside it.",
+    "title": "Bunny and the Yellow Flower",
+    "summary": "Bunny wakes in the garden, hops the path, greets the morning, looks at a yellow flower, and sits beside it.",
     "lines": (
-        "Benny wakes up in the sunny garden.",
-        "He walks along the little path.",
-        "He waves hello with his trunk.",
+        "Bunny wakes up in the sunny garden.",
+        "He hops along the little path.",
+        "He wiggles his ears to say hello.",
         "He looks at a yellow flower.",
-        "Benny sits down and smiles.",
+        "Bunny sits down and smiles.",
     ),
 }
 
 
-def benny_garden_test() -> dict:
+def bunny_garden_test() -> dict:
     return {
-        "id": "benny-garden-30",
+        "id": "bunny-garden-30",
         "module": "kids",
         "format": "landscape",
         "width": WIDTH,
@@ -71,7 +71,7 @@ def benny_garden_test() -> dict:
         "seconds": SECONDS,
         "frames": FPS * SECONDS,
         "outputName": OUTPUT_NAME,
-        "character": BENNY,
+        "character": BUNNY,
         "environment": GARDEN,
         "shots": [dict(shot) for shot in SHOTS],
         "title": STORY["title"],
@@ -92,15 +92,15 @@ def validate_episode_plan(plan: dict) -> None:
     if plan.get("fps") != FPS or plan.get("seconds") != SECONDS or plan.get("frames") != FPS * SECONDS:
         raise RuntimeError("The kids test is 30 seconds at 24 frames per second.")
     if plan.get("outputName") != OUTPUT_NAME:
-        raise RuntimeError("The test file must be named benny-garden-test.mp4.")
+        raise RuntimeError("The test file must be named bunny-garden-test.mp4.")
     if plan.get("upload") is not False:
         raise RuntimeError("YouTube upload stays off for this test.")
     character = plan.get("character") or {}
-    if character.get("id") != "benny":
-        raise RuntimeError("This test uses Benny.")
-    for name in ("skin", "inner_ear", "eye_white", "eye"):
+    if character.get("id") != "bunny":
+        raise RuntimeError("This test uses Bunny.")
+    for name in ("fur", "inner_ear", "eye_white", "eye"):
         if name not in (character.get("colors") or {}):
-            raise RuntimeError(f"Benny is missing the {name} color.")
+            raise RuntimeError(f"Bunny is missing the {name} color.")
     if (plan.get("environment") or {}).get("id") != "garden":
         raise RuntimeError("This test uses the garden.")
     shots = plan.get("shots") or []
@@ -110,11 +110,11 @@ def validate_episode_plan(plan: dict) -> None:
         if abs(float(earlier["end"]) - float(later["start"])) > 0.001:
             raise RuntimeError("The shots leave a gap or an overlap.")
     if [shot["action"] for shot in shots] != ["idle", "walk", "wave", "look", "sit"]:
-        raise RuntimeError("Benny must idle, walk, wave, look, and sit.")
+        raise RuntimeError("Bunny must idle, walk, wave, look, and sit.")
 
 
 def main() -> int:
-    plan = benny_garden_test()
+    plan = bunny_garden_test()
     validate_episode_plan(plan)
     print(json.dumps(plan))
     return 0

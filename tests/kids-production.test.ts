@@ -9,7 +9,7 @@ import { composeEpisode } from "../src/lib/shorts/kids/compose";
 import { KIDS_STAGES, nextStage } from "../src/lib/shorts/kids/library";
 
 describe("kids production pipeline", () => {
-  it("prepares 30-second, 3-minute, and 5-minute friend episodes and times Benny's mouth", () => {
+  it("prepares 30-second, 3-minute, and 5-minute friend episodes and times Bunny's mouth", () => {
     const report = execFileSync("python3", ["-c", `
 import json
 from shorts_worker.kids.friends import friends_episode, validate_friends
@@ -90,7 +90,7 @@ from shorts_worker.kids.friends import render_spec
 from shorts_worker.kids.jobs import claim_render, release_render
 desk = {"seconds": 30, "frames": 720, "title": "Pip's Garden Song", "scenes": [{"narration": "Pip practices a tiny song."}] * 5}
 spec = render_spec(desk)
-preview = render_spec({"seconds": 2, "frames": 48, "scenes": [{"narration": "Benny wakes up."}]})
+preview = render_spec({"seconds": 2, "frames": 48, "scenes": [{"narration": "Bunny wakes up."}]})
 folder = Path(tempfile.mkdtemp())
 (folder / "render.lock").write_text("999999", encoding="utf-8")
 claim_render(folder)

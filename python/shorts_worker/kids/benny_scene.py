@@ -1,8 +1,7 @@
-"""Benny in the garden, 30 seconds, 1920x1080, one PNG range at a time.
+"""Bunny in the garden, 30 seconds, 1920x1080, one PNG range at a time.
 
-The story is Benny and the Yellow Flower: he wakes, walks the path, waves,
-looks at the flower, and sits beside it. Finished PNGs outside the requested
-range are left in place. This file does not upload.
+Bunny wakes, hops the path, greets the flower, and sits beside it. Finished
+PNGs outside the requested range are left in place. This file does not upload.
 """
 
 from __future__ import annotations
@@ -16,6 +15,7 @@ _PACKAGE_ROOT = Path(__file__).resolve().parents[2]
 if str(_PACKAGE_ROOT) not in sys.path:
     sys.path.insert(0, str(_PACKAGE_ROOT))
 
+from shorts_worker.kids.assets import build_bunny
 from shorts_worker.kids.resume import protected_frames
 
 try:
@@ -61,11 +61,11 @@ def _story_poses() -> tuple[tuple, ...]:
     return tuple(rows[frame] for frame in sorted(rows))
 
 
-# frame, body location, trunk rotation, head rotation
+# frame, body location, ear tilt, head rotation
 POSES = _story_poses()
 
-# frame, curl (down the trunk), side swing
-TRUNK_CURL = (
+# frame, ear tilt, ear side
+EAR_CURL = (
     (1, 0.12, 0.0),
     (36, 0.02, 0.22),
     (72, 0.16, -0.16),
@@ -111,11 +111,11 @@ def sample_vector(keys: tuple[tuple[int, tuple[float, float, float]], ...], fram
             span = later[0] - earlier[0]
             blend = 0.0 if span == 0 else (frame - earlier[0]) / span
             return tuple(earlier[1][index] + (later[1][index] - earlier[1][index]) * blend for index in range(3))
-    raise RuntimeError("That frame is outside Benny's animation.")
+    raise RuntimeError("That frame is outside Bunny's animation.")
 
 
 def root_motion() -> tuple[tuple[int, tuple[float, float, float]], ...]:
-    return tuple((frame, location) for frame, location, _trunk, _head in POSES)
+    return tuple((frame, location) for frame, location, _ears, _head in POSES)
 
 
 def camera_motion() -> tuple[tuple[int, tuple[float, float, float]], ...]:
@@ -144,8 +144,8 @@ def parse_arguments(argv: list[str]) -> tuple[Path, int, int, dict]:
         raise SystemExit("This test is 1920x1080 landscape. A vertical Short was not rendered.")
     if plan.get("frames") != 720 or plan.get("fps") != 24 or plan.get("seconds") != 30:
         raise SystemExit("This test is 30 seconds at 24 fps. Nothing was rendered.")
-    if (plan.get("character") or {}).get("id") != "benny" or (plan.get("environment") or {}).get("id") != "garden":
-        raise SystemExit("This test is Benny in the garden. Nothing else was rendered.")
+    if (plan.get("character") or {}).get("id") != "bunny" or (plan.get("environment") or {}).get("id") != "garden":
+        raise SystemExit("This test is Bunny in the garden. Nothing else was rendered.")
     if plan.get("upload") is True:
         raise SystemExit("This test does not upload. Nothing was rendered.")
     frames_dir.mkdir(parents=True, exist_ok=True)
@@ -284,190 +284,6 @@ def color_of(plan: dict, group: str, name: str) -> tuple[float, float, float, fl
     return tuple(float(channel) for channel in value)
 
 
-def _basis(direction: Vector) -> tuple[Vector, Vector]:
-    up = Vector((0.0, 0.0, 1.0))
-    if abs(direction.dot(up)) > 0.92:
-        up = Vector((1.0, 0.0, 0.0))
-    side = direction.cross(up).normalized()
-    return side, side.cross(direction).normalized()
-
-
-def build_trunk(material: bpy.types.Material, parent: bpy.types.Object) -> bpy.types.Object:
-    import bmesh
-
-    count = 7
-    points: list[Vector] = []
-    radii: list[float] = []
-    for index in range(count):
-        blend = index / (count - 1)
-        points.append(Vector((0.0, 0.56 + math.sin(blend * 1.05) * 0.2, 1.18 - blend * 0.62)))
-        radii.append(0.13 * (1.0 - blend) + 0.04 * blend)
-    mesh = bpy.data.meshes.new("BennyTrunkMesh")
-    bm = bmesh.new()
-    rings: list[list] = []
-    segments = 16
-    for point, radius, index in zip(points, radii, range(count)):
-        if index == 0:
-            direction = (points[1] - points[0]).normalized()
-        elif index == count - 1:
-            direction = (points[-1] - points[-2]).normalized()
-        else:
-            direction = (points[index + 1] - points[index - 1]).normalized()
-        side, up = _basis(direction)
-        ring = []
-        for segment in range(segments):
-            angle = (segment / segments) * math.tau
-            ring.append(bm.verts.new(point + side * (math.cos(angle) * radius) + up * (math.sin(angle) * radius)))
-        rings.append(ring)
-    bm.verts.ensure_lookup_table()
-    for earlier, later in zip(rings, rings[1:]):
-        for segment in range(segments):
-            nxt = (segment + 1) % segments
-            bm.faces.new((earlier[segment], earlier[nxt], later[nxt], later[segment]))
-    bm.faces.new(rings[0])
-    tip = list(reversed(rings[-1]))
-    bm.faces.new(tip)
-    bm.to_mesh(mesh)
-    ring_indexes = [[vertex.index for vertex in ring] for ring in rings]
-    bm.free()
-    mesh.materials.append(material)
-    obj = bpy.data.objects.new("BennyTrunk", mesh)
-    bpy.context.scene.collection.objects.link(obj)
-    smooth(obj)
-
-    armature = bpy.data.armatures.new("BennyTrunkRig")
-    arm = bpy.data.objects.new("BennyTrunkRig", armature)
-    bpy.context.scene.collection.objects.link(arm)
-    bpy.ops.object.select_all(action="DESELECT")
-    arm.select_set(True)
-    bpy.context.view_layer.objects.active = arm
-    bpy.ops.object.mode_set(mode="EDIT")
-    previous = None
-    for index in range(count - 1):
-        bone = armature.edit_bones.new(f"Trunk{index}")
-        bone.head = points[index]
-        bone.tail = points[index + 1]
-        bone.use_connect = previous is not None
-        if previous is not None:
-            bone.parent = previous
-        previous = bone
-    bpy.ops.object.mode_set(mode="OBJECT")
-    groups = [obj.vertex_groups.new(name=f"Trunk{index}") for index in range(count - 1)]
-    for ring_index, indexes in enumerate(ring_indexes):
-        if ring_index <= 0:
-            groups[0].add(indexes, 1.0, "REPLACE")
-        elif ring_index >= count - 1:
-            groups[-1].add(indexes, 1.0, "REPLACE")
-        else:
-            groups[ring_index - 1].add(indexes, 0.5, "REPLACE")
-            groups[ring_index].add(indexes, 0.5, "REPLACE")
-    modifier = obj.modifiers.new("TrunkBend", "ARMATURE")
-    modifier.object = arm
-    parent_keep(arm, parent)
-    parent_keep(obj, arm)
-    return arm
-
-
-def smile(material: bpy.types.Material, parent: bpy.types.Object) -> None:
-    import bmesh
-
-    mesh = bpy.data.meshes.new("BennySmileMesh")
-    bm = bmesh.new()
-    left = []
-    right = []
-    for index in range(10):
-        blend = index / 9
-        x = (blend - 0.5) * 0.18
-        z = -0.028 * math.sin(blend * math.pi)
-        left.append(bm.verts.new((x, 0.0, z)))
-        right.append(bm.verts.new((x, 0.012, z)))
-    for index in range(9):
-        bm.faces.new((left[index], left[index + 1], right[index + 1], right[index]))
-    bm.to_mesh(mesh)
-    bm.free()
-    mesh.materials.append(material)
-    obj = bpy.data.objects.new("BennySmile", mesh)
-    obj.location = (0.0, 0.5, 1.3)
-    bpy.context.scene.collection.objects.link(obj)
-    smooth(obj)
-    parent_keep(obj, parent)
-
-
-def build_benny(plan: dict) -> tuple[bpy.types.Object, bpy.types.Object, bpy.types.Object, list[dict]]:
-    skin = principled("BennySkin", color_of(plan, "character", "skin"), 0.58, 0.14)
-    inner = principled("BennyInnerEar", color_of(plan, "character", "inner_ear"), 0.48, 0.08)
-    white = principled("BennyEyeWhite", color_of(plan, "character", "eye_white"), 0.22)
-    pupil = principled("BennyPupil", color_of(plan, "character", "eye"), 0.18)
-    catch = principled("BennyCatch", (1.0, 1.0, 1.0, 1.0), 0.12)
-    mouth = principled("BennyMouth", (0.38, 0.3, 0.34, 1.0), 0.55)
-    blush = principled("BennyBlush", color_of(plan, "character", "inner_ear"), 0.7)
-    soften(skin, 6.0, 0.12)
-    root = empty("Benny", (0.0, 0.0, 0.0))
-    head = empty("BennyHead", (0.0, 0.08, 1.42))
-
-    def part(kind: str, name: str, material: bpy.types.Material, owner: bpy.types.Object, **kwargs) -> bpy.types.Object:
-        obj = new_object(kind, name, **kwargs)
-        obj.data.materials.append(material)
-        parent_keep(obj, owner)
-        return obj
-
-    body = part("primitive_uv_sphere_add", "BennyBody", skin, root, segments=48, ring_count=24, radius=0.6, location=(0.0, 0.0, 0.78))
-    body.scale = (1.08, 0.92, 0.9)
-    part("primitive_uv_sphere_add", "BennyHead", skin, head, segments=48, ring_count=24, radius=0.42, location=(0.0, 0.16, 1.5))
-    part("primitive_uv_sphere_add", "BennyNose", skin, head, segments=24, ring_count=12, radius=0.075, location=(0.0, 0.5, 1.4))
-    for side, x in (("L", -1.0), ("R", 1.0)):
-        ear = part("primitive_uv_sphere_add", f"BennyEar{side}", skin, head, segments=32, ring_count=16, radius=0.32, location=(x * 0.58, 0.05, 1.58))
-        ear.scale = (1.02, 0.16, 1.28)
-        inner_ear = part(
-            "primitive_uv_sphere_add",
-            f"BennyInnerEar{side}",
-            inner,
-            head,
-            segments=24,
-            ring_count=12,
-            radius=0.2,
-            location=(x * 0.52, 0.12, 1.56),
-        )
-        inner_ear.scale = (0.9, 0.16, 1.05)
-        part("primitive_uv_sphere_add", f"BennyEye{side}", white, head, segments=24, ring_count=12, radius=0.095, location=(x * 0.16, 0.5, 1.58))
-        part("primitive_uv_sphere_add", f"BennyPupil{side}", pupil, head, segments=20, ring_count=10, radius=0.048, location=(x * 0.155, 0.575, 1.59))
-        part("primitive_uv_sphere_add", f"BennyCatch{side}", catch, head, segments=12, ring_count=8, radius=0.018, location=(x * 0.13, 0.61, 1.62))
-        part("primitive_uv_sphere_add", f"BennyBlush{side}", blush, head, segments=16, ring_count=8, radius=0.055, location=(x * 0.24, 0.46, 1.42))
-    hips: list[dict] = []
-    for side, x in (("L", -1.0), ("R", 1.0)):
-        for name, y, phase in (("Front", 0.22, 0.0), ("Back", -0.22, math.pi)):
-            hip = empty(f"BennyHip{side}{name}", (x * 0.28, y, 0.5))
-            parent_keep(hip, root)
-            leg = part(
-                "primitive_uv_sphere_add",
-                f"BennyLeg{side}{name}",
-                skin,
-                hip,
-                segments=24,
-                ring_count=12,
-                radius=0.13,
-                location=(x * 0.28, y, 0.34),
-            )
-            leg.scale = (0.85, 0.85, 1.35)
-            part(
-                "primitive_uv_sphere_add",
-                f"BennyFoot{side}{name}",
-                skin,
-                hip,
-                segments=20,
-                ring_count=10,
-                radius=0.12,
-                location=(x * 0.28, y + 0.04, 0.12),
-            )
-            hips.append({"obj": hip, "phase": phase if side == "L" else phase + math.pi})
-    tail = part("primitive_uv_sphere_add", "BennyTail", skin, root, segments=16, ring_count=8, radius=0.05, location=(0.0, -0.5, 0.82))
-    tail.scale = (0.7, 1.6, 0.7)
-    part("primitive_uv_sphere_add", "BennyTuft", skin, root, segments=12, ring_count=8, radius=0.06, location=(0.0, -0.58, 0.86))
-    smile(mouth, head)
-    trunk = build_trunk(skin, head)
-    parent_keep(head, root)
-    return root, trunk, head, hips
-
 
 def build_garden(plan: dict) -> None:
     ground_color = principled("GardenGround", color_of(plan, "environment", "ground"), 0.92)
@@ -485,7 +301,7 @@ def build_garden(plan: dict) -> None:
     path.scale = (1.15, 4.4, 0.03)
     path.data.materials.append(path_color)
     for index, (x, y) in enumerate(((-1.45, -2.05), (1.55, -1.55), (-0.05, -3.55))):
-        tree = new_object("primitive_cylinder_add", f"GardenTrunk{index + 1}", radius=0.15, depth=1.55, location=(x, y, 0.78))
+        tree = new_object("primitive_cylinder_add", f"GardenTree{index + 1}", radius=0.15, depth=1.55, location=(x, y, 0.78))
         tree.data.materials.append(bark)
         canopy = new_object("primitive_uv_sphere_add", f"GardenCanopy{index + 1}", segments=32, ring_count=16, radius=0.7, location=(x, y, 1.72))
         canopy.scale = (1.15, 1.1, 0.75)
@@ -524,43 +340,24 @@ def key_pose(obj: bpy.types.Object, frame: int, location=None, rotation=None) ->
         obj.keyframe_insert("rotation_euler", frame=frame)
 
 
-def key_trunk(arm: bpy.types.Object, frame: int, curl: float, side: float) -> None:
-    bpy.context.scene.frame_set(frame)
-    bones = list(arm.pose.bones)
-    for index, bone in enumerate(bones):
-        amount = (index + 1) / len(bones)
-        bone.rotation_mode = "XYZ"
-        bone.rotation_euler = (curl * amount, 0.0, side * amount)
-        bone.keyframe_insert("rotation_euler", frame=frame)
-
-
-def animate(root: bpy.types.Object, trunk: bpy.types.Object, head: bpy.types.Object, hips: list[dict]) -> None:
-    for frame, location, _trunk_rotation, head_rotation in POSES:
+def animate(root: bpy.types.Object, ears: bpy.types.Object, head: bpy.types.Object) -> None:
+    for frame, location, _ear_tilt, head_rotation in POSES:
         key_pose(root, frame, location=location)
         key_pose(head, frame, rotation=head_rotation)
-    for frame, curl, side in TRUNK_CURL:
-        key_trunk(trunk, frame, curl, side)
-    for frame in range(1, 721, 6):
-        walking = 120 <= frame <= 360
-        bpy.context.scene.frame_set(frame)
-        for hip in hips:
-            swing = 0.36 * math.sin((frame - 120) / 12.0 * math.pi + hip["phase"]) if walking else 0.0
-            hip["obj"].rotation_euler = (swing, 0.0, 0.0)
-            hip["obj"].keyframe_insert("rotation_euler", frame=frame)
+    for frame, curl, side in EAR_CURL:
+        key_pose(ears, frame, rotation=(curl, 0.0, side))
     ease(root)
     ease(head)
-    ease(trunk)
-    for hip in hips:
-        ease(hip["obj"])
+    ease(ears)
 
 
 def build(frames_dir: Path, start: int, end: int, plan: dict) -> None:
     if bpy is None or Vector is None:
-        raise SystemExit("Benny's scene runs inside Blender. No picture was rendered.")
+        raise SystemExit("Bunny's scene runs inside Blender. No picture was rendered.")
     kept = protected_frames(frames_dir, start, end)
     if kept:
         raise SystemExit(f"Finished frames {kept} are already in {start}-{end}. They were not replaced.")
-    say("Episode test: building Benny and the garden")
+    say("Episode test: building Bunny and the garden")
     clear_scene()
     scene = bpy.context.scene
     engine = use_eevee(scene)
@@ -594,8 +391,8 @@ def build(frames_dir: Path, start: int, end: int, plan: dict) -> None:
         background.inputs[1].default_value = 0.55
 
     build_garden(plan)
-    root, trunk, head, hips = build_benny(plan)
-    animate(root, trunk, head, hips)
+    character = build_bunny()
+    animate(character["root"], character["ears"], character["head"])
 
     bpy.ops.object.light_add(type="SUN", location=(5.5, -4.5, 9))
     sun = bpy.context.active_object

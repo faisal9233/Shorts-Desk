@@ -25,7 +25,7 @@ function useTemp() {
 }
 
 describe("kids episode desk", () => {
-  it("prepares one garden episode a day and keeps Benny's colors", () => {
+  it("prepares one garden episode a day and keeps Bunny's colors", () => {
     const root = useTemp();
     const now = new Date("2026-12-04T02:00:00.000Z");
     const first = prepareToday(now, root);
@@ -34,8 +34,8 @@ describe("kids episode desk", () => {
     expect(again.duplicate).toBe(true);
     expect(again.plan.id).toBe(first.plan.id);
     expect(first.plan.upload).toBe(false);
-    expect(first.plan.characters[0]).toEqual(CHARACTERS.benny);
-    expect(first.plan.characters.map((character) => character.name)).toEqual(["Benny", "Pip", "Momo", "Lulu"]);
+    expect(first.plan.characters[0]).toEqual(CHARACTERS.bunny);
+    expect(first.plan.characters.map((character) => character.name)).toEqual(["Bunny", "Pip", "Momo", "Lulu"]);
     expect(first.plan.stage).toBe("preview");
     expect(first.plan.frames).toBe(48);
     expect(first.plan.scenes[0].narration.length).toBeGreaterThan(10);

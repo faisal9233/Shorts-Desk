@@ -1,4 +1,4 @@
-"""Original soundtrack for Benny and the Yellow Flower.
+"""Original soundtrack for Bunny and the Yellow Flower.
 
 Narration uses Piper when a free local voice model is available. Music and
 effects are synthesized here. Nothing is fetched from a paid API.

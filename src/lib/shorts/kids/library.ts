@@ -14,21 +14,21 @@ export const STAGE_SPEC: Record<KidsStage, { frames: number; seconds: number; la
 };
 
 export type CharacterSpec = {
-  id: "benny" | "pip" | "momo" | "lulu";
+  id: "bunny" | "pip" | "momo" | "lulu";
   name: string;
   kind: string;
   colors: Record<string, [number, number, number, number]>;
 };
 
 export const CHARACTERS: Record<CharacterSpec["id"], CharacterSpec> = {
-  benny: {
-    id: "benny",
-    name: "Benny",
-    kind: "baby elephant",
+  bunny: {
+    id: "bunny",
+    name: "Bunny",
+    kind: "peach rabbit",
     colors: {
-      skin: [0.63, 0.7, 0.76, 1],
-      inner_ear: [0.86, 0.62, 0.66, 1],
-      eye_white: [0.95, 0.95, 0.93, 1],
+      fur: [0.96, 0.5, 0.38, 1],
+      inner_ear: [0.92, 0.34, 0.42, 1],
+      eye_white: [0.97, 0.97, 0.95, 1],
       eye: [0.08, 0.08, 0.09, 1],
     },
   },

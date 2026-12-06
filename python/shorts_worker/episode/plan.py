@@ -1,4 +1,4 @@
-"""30-second landscape test plan for Benny in the garden.
+"""30-second landscape test plan for Bunny in the garden.
 
 The plan is data only. Blender on the Windows laptop executes
 ``benny_scene.py``. This module does not render, upload, or create a Short.
@@ -13,17 +13,17 @@ WIDTH = 1920
 HEIGHT = 1080
 FPS = 24
 SECONDS = 30
-OUTPUT_NAME = "benny-garden-test.mp4"
+OUTPUT_NAME = "bunny-garden-test.mp4"
 
-BENNY = {
-    "id": "benny",
-    "name": "Benny",
-    "kind": "baby elephant",
-    "appearance": "The same grey-blue body, pink inner ears, and four-part trunk in every episode.",
+BUNNY = {
+    "id": "bunny",
+    "name": "Bunny",
+    "kind": "peach rabbit",
+    "appearance": "The same peach body, long pink-lined ears, round nose, short paws, and fluffy tail in every episode.",
     "colors": {
-        "skin": (0.63, 0.70, 0.76, 1.0),
-        "inner_ear": (0.86, 0.62, 0.66, 1.0),
-        "eye_white": (0.95, 0.95, 0.93, 1.0),
+        "fur": (0.96, 0.50, 0.38, 1.0),
+        "inner_ear": (0.92, 0.34, 0.42, 1.0),
+        "eye_white": (0.97, 0.97, 0.95, 1.0),
         "eye": (0.08, 0.08, 0.09, 1.0),
     },
 }
@@ -51,10 +51,10 @@ SHOTS = (
 )
 
 
-def benny_garden_test() -> dict:
+def bunny_garden_test() -> dict:
     frames = FPS * SECONDS
     return {
-        "id": "benny-garden-30",
+        "id": "bunny-garden-30",
         "format": "landscape",
         "width": WIDTH,
         "height": HEIGHT,
@@ -62,7 +62,7 @@ def benny_garden_test() -> dict:
         "seconds": SECONDS,
         "frames": frames,
         "outputName": OUTPUT_NAME,
-        "character": BENNY,
+        "character": BUNNY,
         "environment": GARDEN,
         "shots": [dict(shot) for shot in SHOTS],
         "rendered": False,
@@ -81,14 +81,14 @@ def validate_episode_plan(plan: dict) -> None:
     if plan.get("fps") != FPS or plan.get("seconds") != SECONDS or plan.get("frames") != FPS * SECONDS:
         raise RuntimeError("The episode test is 30 seconds at 24 frames per second.")
     if plan.get("outputName") != OUTPUT_NAME:
-        raise RuntimeError("The test file must be named benny-garden-test.mp4.")
+        raise RuntimeError("The test file must be named bunny-garden-test.mp4.")
     character = plan.get("character") or {}
-    if character.get("id") != "benny":
-        raise RuntimeError("This test uses the Benny character.")
+    if character.get("id") != "bunny":
+        raise RuntimeError("This test uses the Bunny character.")
     colors = character.get("colors") or {}
-    for name in ("skin", "inner_ear", "eye_white", "eye"):
+    for name in ("fur", "inner_ear", "eye_white", "eye"):
         if name not in colors:
-            raise RuntimeError(f"Benny is missing the {name} color, so the character would not stay consistent.")
+            raise RuntimeError(f"Bunny is missing the {name} color, so the character would not stay consistent.")
     environment = plan.get("environment") or {}
     if environment.get("id") != "garden":
         raise RuntimeError("This test uses the garden environment.")
@@ -106,11 +106,11 @@ def validate_episode_plan(plan: dict) -> None:
             raise RuntimeError("A shot has no duration.")
     actions = [shot["action"] for shot in shots]
     if actions != ["idle", "walk", "wave", "look", "sit"]:
-        raise RuntimeError("The test must show Benny idle, walking, waving, looking, and sitting.")
+        raise RuntimeError("The test must show Bunny idle, walking, waving, looking, and sitting.")
 
 
 def main() -> int:
-    plan = benny_garden_test()
+    plan = bunny_garden_test()
     validate_episode_plan(plan)
     print(json.dumps(plan))
     return 0

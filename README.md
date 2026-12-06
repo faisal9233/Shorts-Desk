@@ -93,4 +93,4 @@ powershell -ExecutionPolicy Bypass -File .\python\shorts_worker\kids\render-epis
 
 The script is written for Windows PowerShell 5.1. It refuses a split frame range, does not read `.env`, does not open the Shorts database, and does not upload. Blender 5.3 renders only the missing PNG range. The finished MP4 stays in the episode folder.
 
-Prepared lengths are a 2-second opening, 30 seconds, 3 minutes, and 5 minutes. Anything longer is refused. Benny's mouth uses the Piper phoneme list spread across each spoken line. Pip, Momo, and Lulu are built from `python/shorts_worker/kids/assets.py`.
+Prepared lengths are a 2-second opening, 30 seconds, 3 minutes, and 5 minutes. Anything longer is refused. Bunny leads the garden stories. Bunny's mouth uses the Piper phoneme list spread across each spoken line. Pip, Momo, and Lulu are built from `python/shorts_worker/kids/assets.py`.
