@@ -2,13 +2,14 @@ export const KIDS_WIDTH = 1920;
 export const KIDS_HEIGHT = 1080;
 export const KIDS_FPS = 24;
 
-export const KIDS_STAGES = ["preview", "thirty", "chapter", "feature"] as const;
+export const KIDS_STAGES = ["preview", "thirty", "chapter", "five", "feature"] as const;
 export type KidsStage = (typeof KIDS_STAGES)[number];
 
 export const STAGE_SPEC: Record<KidsStage, { frames: number; seconds: number; label: string }> = {
   preview: { frames: 48, seconds: 2, label: "2-second preview" },
   thirty: { frames: 720, seconds: 30, label: "30-second test" },
   chapter: { frames: 3 * 60 * 24, seconds: 180, label: "3-minute chapter" },
+  five: { frames: 5 * 60 * 24, seconds: 300, label: "5-minute episode" },
   feature: { frames: 8 * 60 * 24, seconds: 480, label: "8-minute episode" },
 };
 

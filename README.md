@@ -80,3 +80,17 @@ ffmpeg -version
 ```
 
 FFmpeg and eSpeak NG fit a 16 GB laptop. Large local models stay uninstalled until the GPU and free disk are known.
+
+## Kids animation
+
+The Kids Desk prepares one garden episode per day. YouTube upload stays off. The package is saved under `data/kids-episodes` and includes `render.json` for Blender 5.3. Finished PNGs stay in that episode folder. A second render does not start while one is running, and a stopped render continues from the first missing frame.
+
+On the Windows laptop, from the Shorts Desk folder:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\python\shorts_worker\kids\render-episode.ps1 -EpisodeDir .\data\kids-episodes\<episode-id>
+```
+
+The script is written for Windows PowerShell 5.1. It refuses a split frame range, does not read `.env`, does not open the Shorts database, and does not upload. Blender 5.3 renders only the missing PNG range. The finished MP4 stays in the episode folder.
+
+Prepared lengths are a 2-second opening, 30 seconds, 3 minutes, and 5 minutes. Anything longer is refused. Benny's mouth uses the Piper phoneme list spread across each spoken line. Pip, Momo, and Lulu are built from `python/shorts_worker/kids/assets.py`.

@@ -124,8 +124,10 @@ export function episodeView(stored: StoredEpisode | null, now = new Date()) {
     characters: stored?.plan.characters.map((character) => character.name) ?? [],
     narration: "script-ready" as const,
     music: stored ? "ready" as const : "missing" as const,
+    mouth: "Benny's mouth follows the Piper narration when the voice timings are saved.",
+    recovery: "Finished frames stay in the episode folder. A stopped render continues from the first missing frame, and a second render does not start while one is running.",
     render: stored
-      ? `${stored.framesDone} of ${stored.plan.frames} frames are on disk. Blender renders the rest on the Windows laptop.`
+      ? `${stored.framesDone} of ${stored.plan.frames} frames are on disk. The laptop Blender job keeps them and does not upload.`
       : "Today's episode has not been prepared.",
   };
 }

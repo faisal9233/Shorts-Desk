@@ -6,6 +6,7 @@ effects are synthesized here. Nothing is fetched from a paid API.
 
 from __future__ import annotations
 
+import json
 import math
 import os
 import shutil
@@ -174,6 +175,87 @@ def mix_episode(folder: Path) -> dict:
     if narration_error:
         report["narrationError"] = narration_error
     (folder / "narration.txt").write_text("\n".join(STORY["lines"]) + "\n", encoding="utf-8")
+    return report
+
+
+def _spoken_lines(plan: dict) -> list[dict]:
+    if plan.get("lines"):
+        return [{"start": float(line["start"]), "text": str(line["text"])} for line in plan["lines"]]
+    cursor = 0.0
+    lines = []
+    for scene in plan.get("scenes") or []:
+        lines.append({"start": cursor, "text": str(scene.get("narration") or "")})
+        cursor += float(scene.get("seconds") or 0)
+    return lines
+
+
+def narrate_episode(plan: dict, folder: Path) -> dict:
+    from shorts_worker.kids.visemes import phonemes_for, schedule
+
+    folder.mkdir(parents=True, exist_ok=True)
+    seconds = int(plan["seconds"])
+    if plan.get("previewFrames"):
+        seconds = max(1, int(int(plan["previewFrames"]) / int(plan["fps"])))
+    fps = int(plan["fps"])
+    lines = [line for line in _spoken_lines(plan) if float(line["start"]) < seconds]
+    _write_wav(folder / "music.wav", music_samples(seconds))
+    if seconds == 30:
+        _write_wav(folder / "effects.wav", effect_samples(seconds))
+    model = _voice_model()
+    spoken: list[tuple[float, Path]] = []
+    keys: list[dict] = []
+    narration_error = ""
+    if model is None:
+        narration_error = "Piper has no local English voice model. Narration was not generated."
+    else:
+        try:
+            for index, line in enumerate(lines):
+                clip = folder / f"line-{index + 1}.wav"
+                text = str(line["text"])
+                _piper(model, text, clip)
+                duration = _duration(clip)
+                keys.extend(schedule(phonemes_for(text, str(model)), float(line["start"]), duration, fps))
+                spoken.append((float(line["start"]), clip))
+        except (RuntimeError, OSError) as exc:
+            narration_error = str(exc)
+            spoken = []
+            keys = []
+    (folder / "visemes.json").write_text(json.dumps({"keys": keys, "upload": False}), encoding="utf-8")
+    (folder / "narration.txt").write_text("\n".join(str(line["text"]) for line in lines) + "\n", encoding="utf-8")
+    output = folder / "episode-audio.wav"
+    inputs = ["-i", str(folder / "music.wav")]
+    filters = ["[0:a]volume=0.45[music]"]
+    mix_inputs = ["[music]"]
+    next_index = 1
+    if (folder / "effects.wav").is_file():
+        inputs.extend(["-i", str(folder / "effects.wav")])
+        filters.append(f"[{next_index}:a]volume=0.28[effects]")
+        mix_inputs.append("[effects]")
+        next_index += 1
+    for index, (start, clip) in enumerate(spoken):
+        inputs.extend(["-i", str(clip)])
+        delay = int(start * 1000)
+        filters.append(f"[{next_index}:a]adelay={delay}|{delay},volume=0.8[line{index}]")
+        mix_inputs.append(f"[line{index}]")
+        next_index += 1
+    filters.append(
+        f"{''.join(mix_inputs)}amix=inputs={len(mix_inputs)}:duration=first:normalize=0,alimiter=limit=0.89:level=disabled[mix]"
+    )
+    command = ["ffmpeg", "-y", *inputs, "-filter_complex", ";".join(filters), "-map", "[mix]", "-t", str(seconds), str(output)]
+    result = subprocess.run(command, capture_output=True, text=True, check=False)
+    if result.returncode != 0 or not output.is_file():
+        detail = (result.stderr or "").strip()
+        raise RuntimeError(detail or "The soundtrack mix failed.")
+    report = {
+        "path": str(output),
+        "duration": _duration(output),
+        "narration": bool(spoken) and not narration_error,
+        "lines": len(spoken),
+        "visemes": len(keys),
+        "upload": False,
+    }
+    if narration_error:
+        report["narrationError"] = narration_error
     return report
 
 

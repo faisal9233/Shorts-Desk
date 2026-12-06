@@ -61,7 +61,28 @@ export function saveEpisodeFiles(mediaRoot: string, plan: KidsEpisodePlan) {
   if (!existsSync(storyPath)) writeFileSync(storyPath, JSON.stringify(plan, null, 2));
   if (!existsSync(narrationPath)) writeFileSync(narrationPath, plan.narration);
   writeMusicWav(musicPath, plan.seconds);
-  return { folder, frames, storyPath, narrationPath, musicPath };
+  const renderPath = join(folder, "render.json");
+  if (!existsSync(renderPath)) {
+    writeFileSync(renderPath, JSON.stringify({
+      id: plan.id,
+      upload: false,
+      scene: "python/shorts_worker/kids/friends_scene.py",
+      spec: "episode.json",
+      framesDir: "frames",
+      output: "episode.mp4",
+      audio: "episode-audio.wav",
+      visemes: "visemes.json",
+      progress: "progress.json",
+      lock: "render.lock",
+      frames: plan.frames,
+      fps: plan.fps,
+      width: plan.width,
+      height: plan.height,
+      seconds: plan.seconds,
+      blender: "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+    }, null, 2));
+  }
+  return { folder, frames, storyPath, narrationPath, musicPath, renderPath };
 }
 
 export function probeFile(file: string) {

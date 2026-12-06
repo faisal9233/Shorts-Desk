@@ -21,6 +21,8 @@ export type KidsEpisodeCard = {
   characters: string[];
   narration: "script-ready";
   music: "ready" | "missing";
+  mouth: string;
+  recovery: string;
   render: string;
 };
 
@@ -71,7 +73,11 @@ export function KidsEpisode({ initial }: { initial: KidsEpisodeCard }) {
         </div>
         <div>
           <dt className="text-muted">Narration</dt>
-          <dd>Script ready. Piper speaks it on the laptop when that voice is installed.</dd>
+          <dd>{episode.mouth}</dd>
+        </div>
+        <div>
+          <dt className="text-muted">If a render stops</dt>
+          <dd>{episode.recovery}</dd>
         </div>
         <div>
           <dt className="text-muted">Music</dt>
