@@ -1,0 +1,56 @@
+import { spawn } from "child_process";
+import { existsSync, readFileSync, writeFileSync } from "fs";
+import { join } from "path";
+
+const SCRIPT = join("python", "shorts_worker", "kids", "render-episode.ps1");
+
+export function kidsRenderPlan(platform: NodeJS.Platform, folder: string, alreadyRunning: boolean) {
+  if (platform !== "win32") {
+    return {
+      spawn: false,
+      message: `Saved the episode in ${folder}. Blender was not started on this machine. The Windows worker renders missing frames there and does not upload.`,
+    };
+  }
+  if (alreadyRunning) {
+    return {
+      spawn: false,
+      message: `The episode in ${folder} is already rendering. A second render was not started.`,
+    };
+  }
+  return {
+    spawn: true,
+    script: SCRIPT,
+    args: ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", SCRIPT, "-EpisodeDir", folder],
+    message: `Saved the episode in ${folder}. Blender 5.3 is rendering missing frames there and does not upload.`,
+  };
+}
+
+function pidAlive(pid: number) {
+  if (!Number.isInteger(pid) || pid <= 0) return false;
+  try {
+    process.kill(pid, 0);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+export function startLocalKidsRender(folder: string, platform: NodeJS.Platform = process.platform) {
+  const pidPath = join(folder, "render.pid");
+  let alreadyRunning = false;
+  if (existsSync(pidPath)) {
+    const pid = Number(readFileSync(pidPath, "utf8").trim());
+    alreadyRunning = pidAlive(pid);
+  }
+  const plan = kidsRenderPlan(platform, folder, alreadyRunning);
+  if (!plan.spawn || !plan.args) return plan;
+  const child = spawn("powershell.exe", plan.args, {
+    cwd: process.cwd(),
+    detached: true,
+    stdio: "ignore",
+    windowsHide: true,
+  });
+  if (child.pid) writeFileSync(pidPath, String(child.pid));
+  child.unref();
+  return plan;
+}

@@ -85,7 +85,7 @@ FFmpeg and eSpeak NG fit a 16 GB laptop. Large local models stay uninstalled unt
 
 The Kids Desk prepares one garden episode per day. YouTube upload stays off. The package is saved under `data/kids-episodes` and includes `render.json` for Blender 5.3. Finished PNGs stay in that episode folder. A second render does not start while one is running, and a stopped render continues from the first missing frame.
 
-On the Windows laptop, from the Shorts Desk folder:
+On the Windows laptop, the worker saves the package and starts the render in the background. It can also be run by hand from the Shorts Desk folder:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\python\shorts_worker\kids\render-episode.ps1 -EpisodeDir .\data\kids-episodes\<episode-id>

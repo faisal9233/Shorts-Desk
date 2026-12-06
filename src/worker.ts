@@ -13,6 +13,7 @@ import { acquireWorkerLock } from "./lib/shorts/worker-lock";
 import { runDeskLoop } from "./lib/shorts/worker-loop";
 import type { TopicJob, VideoRecord } from "./lib/shorts/types";
 import { uploadYoutubeShort } from "./lib/shorts/youtube";
+import { startLocalKidsRender } from "./lib/shorts/kids/local-render";
 import { saveEpisodeFiles } from "./lib/shorts/kids/package";
 import type { KidsEpisodePlan } from "./lib/shorts/kids/compose";
 
@@ -113,7 +114,8 @@ async function main() {
       renderJob: renderRemote,
       prepareKids: async (episode: KidsEpisodePlan) => {
         const saved = saveEpisodeFiles(join(process.cwd(), "data", "kids-episodes"), episode);
-        return { ok: true, message: `Saved ${episode.title} in ${saved.folder}. Blender 5.3 renders missing frames there and does not upload.` };
+        const render = startLocalKidsRender(saved.folder);
+        return { ok: true, message: `${episode.title}: ${render.message}` };
       },
       uploadLocal,
       label: process.env.WORKER_LABEL || "windows-laptop",
