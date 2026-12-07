@@ -13,9 +13,8 @@ import { acquireWorkerLock } from "./lib/shorts/worker-lock";
 import { runDeskLoop } from "./lib/shorts/worker-loop";
 import type { TopicJob, VideoRecord } from "./lib/shorts/types";
 import { uploadYoutubeShort } from "./lib/shorts/youtube";
-import { startLocalKidsRender } from "./lib/shorts/kids/local-render";
-import { saveEpisodeFiles } from "./lib/shorts/kids/package";
-import type { KidsEpisodePlan } from "./lib/shorts/kids/compose";
+import { produceKidsOnWorker } from "./lib/shorts/kids/produce";
+import { diagnoseKidsHost, formatKidsDiagnosis } from "./lib/shorts/kids/windows-diagnostic";
 
 async function renderRemote(job: TopicJob) {
   const store = getStore();
@@ -90,6 +89,7 @@ async function main() {
       process.exit(0);
     });
   }
+  console.log(formatKidsDiagnosis(diagnoseKidsHost()));
   const desk = process.env.DESK_URL;
   const token = normalizeWorkerToken(process.env.WORKER_TOKEN || "", { allowAssignment: true });
   if (desk) {
@@ -112,11 +112,7 @@ async function main() {
       deskUrl: validated.url,
       token,
       renderJob: renderRemote,
-      prepareKids: async (episode: KidsEpisodePlan) => {
-        const saved = saveEpisodeFiles(join(process.cwd(), "data", "kids-episodes"), episode);
-        const render = startLocalKidsRender(saved.folder);
-        return { ok: true, message: `${episode.title}: ${render.message}` };
-      },
+      prepareKids: async (episode) => produceKidsOnWorker(episode),
       uploadLocal,
       label: process.env.WORKER_LABEL || "windows-laptop",
       resetAck: () => resetAck,

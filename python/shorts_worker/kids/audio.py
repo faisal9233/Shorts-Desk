@@ -33,6 +33,11 @@ def _voice_model() -> Path | None:
     chosen = os.environ.get("KIDS_PIPER_MODEL", "").strip()
     if chosen:
         candidates.append(Path(chosen))
+    voice_dir = os.environ.get("SHORTS_VOICE_DIR", "").strip()
+    if voice_dir:
+        candidates.append(Path(voice_dir) / "en_US-lessac-medium.onnx")
+    candidates.append(Path.cwd() / "data" / "voices" / "en_US-lessac-medium.onnx")
+    candidates.append(Path(__file__).resolve().parents[3] / "data" / "voices" / "en_US-lessac-medium.onnx")
     candidates.append(Path("/tmp/piper-voices/en_US-lessac-medium.onnx"))
     for path in candidates:
         config = path.with_suffix(path.suffix + ".json")

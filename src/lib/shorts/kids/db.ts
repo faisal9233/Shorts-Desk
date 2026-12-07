@@ -23,8 +23,13 @@ export function openKidsDb(file: string) {
       status TEXT NOT NULL,
       upload INTEGER NOT NULL,
       payload_json TEXT NOT NULL,
-      created_at TEXT NOT NULL
+      created_at TEXT NOT NULL,
+      report_json TEXT
     )
   `);
+  const columns = db.prepare("PRAGMA table_info(episodes)").all() as Array<{ name: string }>;
+  if (!columns.some((column) => column.name === "report_json")) {
+    db.exec("ALTER TABLE episodes ADD COLUMN report_json TEXT");
+  }
   return db;
 }

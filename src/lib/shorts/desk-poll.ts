@@ -6,11 +6,14 @@ import { mergeOauthBackup, parseOauthBackup, readOauthBackup, writeOauthBackup }
 import type { KidsEpisodePlan } from "./kids/compose";
 import type { TopicJob } from "./types";
 
+import type { KidsWorkerReport } from "./kids/produce";
+
 export type PollResult = {
   ok: boolean;
   message: string;
   videoId?: string;
   report?: Record<string, unknown>;
+  kidsReport?: KidsWorkerReport | null;
 };
 
 export async function pollDesk(input: {
@@ -83,6 +86,13 @@ export async function pollDesk(input: {
         const kids = (await kidsResponse.json().catch(() => null)) as { episode?: KidsEpisodePlan | null } | null;
         if (kids?.episode?.upload === false) {
           const prepared = await input.prepareKids(kids.episode);
+          if (prepared.kidsReport) {
+            await fetchImpl(`${root}/api/kids/job`, {
+              method: "POST",
+              headers,
+              body: JSON.stringify(prepared.kidsReport),
+            });
+          }
           return { ok: prepared.ok, message: prepared.message, videoId: prepared.videoId };
         }
       }

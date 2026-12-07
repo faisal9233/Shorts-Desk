@@ -122,6 +122,29 @@ print(json.dumps({
     expect(parsed.preview).toBe(48);
     expect(parsed.live).toBe(true);
     expect(parsed.tooLong).toBe(true);
+    const daily = execFileSync("python3", ["-c", `
+import json
+from shorts_worker.kids.friends import render_spec
+scenes = [
+    {"narration": "Bunny finds a yellow feather.", "seconds": 50},
+    {"narration": "He hops with it in his paws.", "seconds": 100},
+    {"narration": "Pip flies down to see it.", "seconds": 50},
+    {"narration": "Bunny looks at the feather.", "seconds": 50},
+    {"narration": "The friends sit together.", "seconds": 50},
+]
+spec = render_spec({"seconds": 300, "frames": 7200, "title": "Bunny and the Yellow Feather", "scenes": scenes})
+print(json.dumps({"title": spec["title"], "lines": [line["text"] for line in spec["lines"]], "upload": spec["upload"]}))
+`], { cwd: join(process.cwd(), "python"), encoding: "utf8" });
+    const story = JSON.parse(daily);
+    expect(story.title).toBe("Bunny and the Yellow Feather");
+    expect(story.lines).toEqual([
+      "Bunny finds a yellow feather.",
+      "He hops with it in his paws.",
+      "Pip flies down to see it.",
+      "Bunny looks at the feather.",
+      "The friends sit together.",
+    ]);
+    expect(story.upload).toBe(false);
   });
 
   it("writes a laptop render package that cannot upload", () => {
@@ -138,6 +161,7 @@ print(json.dumps({
     expect(here.spawn).toBe(false);
     expect(here.message).toContain("was not started");
     expect(busy.spawn).toBe(false);
+    expect(busy.busy).toBe(true);
     expect(busy.message).toContain("already rendering");
     expect(ready.spawn).toBe(true);
     expect(ready.args?.join(" ")).toContain("render-episode.ps1");

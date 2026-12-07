@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { deskFetch } from "@/lib/desk-fetch";
 
@@ -24,6 +24,8 @@ export type KidsEpisodeCard = {
   mouth: string;
   recovery: string;
   render: string;
+  productionStatus: string;
+  hostCheck: string;
 };
 
 export function KidsEpisode({ initial }: { initial: KidsEpisodeCard }) {
@@ -41,19 +43,32 @@ export function KidsEpisode({ initial }: { initial: KidsEpisodeCard }) {
     if (body?.episode) setEpisode(body.episode);
   }
 
+  const waiting = episode.productionStatus === "queued" || episode.productionStatus === "rendering" || episode.productionStatus === "validated";
+
+  useEffect(() => {
+    if (episode.productionStatus !== "queued" && episode.productionStatus !== "rendering") return;
+    const timer = setInterval(async () => {
+      const response = await deskFetch("/api/kids/episode");
+      const body = (await response.json().catch(() => null)) as { episode?: KidsEpisodeCard } | null;
+      if (body?.episode) setEpisode(body.episode);
+    }, 15000);
+    return () => clearInterval(timer);
+  }, [episode.productionStatus]);
+
   return (
     <section className="space-y-5 rounded-3xl border border-line bg-white p-5 sm:p-6">
       <div className="space-y-2">
         <p className="text-sm text-muted">{episode.dayKey}</p>
         <h2 className="text-2xl font-semibold tracking-tight">{episode.ready ? episode.title : "Today's garden episode"}</h2>
         <p className="text-sm leading-6 text-muted">
-          {episode.ready ? episode.summary : "One original story, with Bunny in the garden. The preview comes before any longer episode."}
+          {episode.ready ? episode.summary : "One original five-minute story, with Bunny in the garden. This page queues it. The laptop renders it."}
         </p>
       </div>
-      <Button type="button" className="h-12 w-full text-base sm:w-auto sm:px-8" disabled={pending || episode.duplicate} onClick={prepare}>
-        {pending ? "Preparing…" : episode.duplicate ? "Today's episode is ready" : "Make today's episode"}
+      <Button type="button" className="h-12 w-full text-base sm:w-auto sm:px-8" disabled={pending || waiting} onClick={prepare}>
+        {pending ? "Queuing…" : episode.productionStatus === "validated" ? "Today's episode is complete" : waiting ? "Waiting for the laptop" : "Make today's episode"}
       </Button>
       <p className="text-sm leading-6 text-muted" role="status">{notice || episode.render}</p>
+      <p className="text-sm leading-6 text-muted">{episode.hostCheck}</p>
       <dl className="grid gap-3 text-sm sm:grid-cols-2">
         <div>
           <dt className="text-muted">Stage</dt>
@@ -81,7 +96,7 @@ export function KidsEpisode({ initial }: { initial: KidsEpisodeCard }) {
         </div>
         <div>
           <dt className="text-muted">Music</dt>
-          <dd>{episode.music === "ready" ? "Original music bed is saved with the episode." : "Music is written when the episode is prepared."}</dd>
+          <dd>{episode.music === "ready" ? "The laptop mixes Piper narration, original music, and effects when the render starts." : "Music is written when the episode is prepared."}</dd>
         </div>
       </dl>
       {episode.characters.length ? <p className="text-sm text-muted">Characters: {episode.characters.join(", ")}.</p> : null}

@@ -206,6 +206,18 @@ def friends_episode(seconds: int = 30) -> dict:
     }
 
 
+def _timed_scene_lines(scenes: list, seconds: int) -> list:
+    """Speak the desk story across the episode. Extra picnic lines are not added."""
+    cursor = 1.0
+    lines = []
+    for scene in scenes:
+        text = str(scene.get("narration") or "").strip()
+        if text:
+            lines.append({"start": round(min(cursor, max(0.4, seconds - 1)), 3), "text": text})
+        cursor += float(scene.get("seconds") or 0)
+    return lines
+
+
 def render_spec(raw: dict) -> dict:
     """Turn a desk package or a friends plan into the scene Blender can render."""
     if raw.get("characters") == ["bunny", "pip", "momo", "lulu"]:
@@ -228,11 +240,14 @@ def render_spec(raw: dict) -> dict:
     if seconds in (30, 180, 300) and frames == seconds * FPS:
         spec = friends_episode(seconds)
         if scenes:
-            lines = []
-            for index, scene in enumerate(scenes[:5]):
-                start = spec["lines"][index]["start"]
-                lines.append({"start": start, "text": str(scene.get("narration") or spec["lines"][index]["text"])})
-            spec["lines"] = lines
+            if seconds == 300:
+                spec["lines"] = _timed_scene_lines(scenes[:5], seconds)
+            else:
+                lines = []
+                for index, scene in enumerate(scenes[:5]):
+                    start = spec["lines"][index]["start"]
+                    lines.append({"start": start, "text": str(scene.get("narration") or spec["lines"][index]["text"])})
+                spec["lines"] = lines
         if raw.get("title"):
             spec["title"] = raw["title"]
         spec["upload"] = False

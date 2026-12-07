@@ -1,0 +1,184 @@
+# Check the kids render tools on this machine.
+# On anything other than Windows, every check stays not_tested.
+# This script does not read .env, does not open the Shorts database, and does not upload.
+
+$ErrorActionPreference = "Stop"
+
+$script:checks = @()
+
+function Add-Check([string]$Name, [string]$Status, [string]$Detail) {
+  $script:checks += [PSCustomObject]@{ name = $Name; status = $Status; detail = $Detail }
+}
+
+function Write-Report([bool]$TestedOnWindows, [bool]$Ready) {
+  $payload = [PSCustomObject]@{
+    testedOnWindows = $TestedOnWindows
+    readyToRender = $Ready
+    checks = @($checks)
+  }
+  Write-Output ($payload | ConvertTo-Json -Compress -Depth 6)
+}
+
+$names = @(
+  "blender",
+  "ffmpeg",
+  "ffprobe",
+  "python",
+  "dependencies",
+  "piper",
+  "storage",
+  "write",
+  "worker",
+  "powershell",
+  "renderDirectory"
+)
+
+if ($env:OS -ne "Windows_NT") {
+  foreach ($name in $names) {
+    Add-Check $name "not_tested" "This check runs on the Windows laptop. It was not run here."
+  }
+  Write-Report $false $false
+  exit 0
+}
+
+$version = $PSVersionTable.PSVersion
+if ($version.Major -eq 5) {
+  Add-Check "powershell" "pass" ("Windows PowerShell " + $version.Major + "." + $version.Minor + " is running.")
+} else {
+  Add-Check "powershell" "fail" ("This process reported PowerShell " + $version.Major + "." + $version.Minor + ". The worker starts powershell.exe, which should be Windows PowerShell 5.1.")
+}
+
+$blender = $env:SHORTS_BLENDER
+if (-not $blender) { $blender = "C:\Program Files\Blender Foundation\Blender 5.3\blender.exe" }
+if (-not (Test-Path -LiteralPath $blender)) {
+  Add-Check "blender" "fail" "Blender 5.3 was not found. Nothing was rendered."
+} else {
+  $blenderText = & $blender --version 2>&1 | Out-String
+  if ($LASTEXITCODE -eq 0 -and $blenderText -match "Blender 5\.3") {
+    Add-Check "blender" "pass" "Blender 5.3 reported its version."
+  } else {
+    Add-Check "blender" "fail" "The program at the Blender path did not report version 5.3. Nothing was rendered."
+  }
+}
+
+function Test-Tool([string]$Name) {
+  $cmd = Get-Command $Name -ErrorAction SilentlyContinue
+  if (-not $cmd) {
+    Add-Check $Name "fail" ($Name + " was not found on PATH.")
+    return
+  }
+  $text = & $Name -version 2>&1 | Out-String
+  if ($LASTEXITCODE -eq 0 -and $text) {
+    Add-Check $Name "pass" ($Name + " started and reported a version.")
+  } else {
+    Add-Check $Name "fail" ($Name + " was found but did not start.")
+  }
+}
+
+Test-Tool "ffmpeg"
+Test-Tool "ffprobe"
+
+$python = $null
+foreach ($candidate in @("py", "python")) {
+  if (Get-Command $candidate -ErrorAction SilentlyContinue) {
+    $python = $candidate
+    break
+  }
+}
+if (-not $python) {
+  Add-Check "python" "fail" "Python was not found. Nothing was rendered."
+  Add-Check "dependencies" "fail" "Python did not start, so the kids modules were not imported."
+} else {
+  $pythonArgs = @("--version")
+  if ($python -eq "py") { $pythonArgs = @("-3", "--version") }
+  $pythonText = & $python @pythonArgs 2>&1 | Out-String
+  if ($LASTEXITCODE -eq 0 -and $pythonText -match "Python 3") {
+    Add-Check "python" "pass" ("Python 3 started: " + $pythonText.Trim())
+  } else {
+    Add-Check "python" "fail" "Python did not report version 3."
+  }
+  $env:PYTHONPATH = Join-Path (Get-Location).Path "python"
+  $importArgs = @("-c", "import shorts_worker.kids.friends, shorts_worker.kids.resume, shorts_worker.kids.media")
+  if ($python -eq "py") { $importArgs = @("-3") + $importArgs }
+  & $python @importArgs 2>&1 | Out-Null
+  if ($LASTEXITCODE -eq 0) {
+    Add-Check "dependencies" "pass" "The kids story, resume, and media modules imported."
+  } else {
+    Add-Check "dependencies" "fail" "The kids Python modules did not import. Nothing was rendered."
+  }
+}
+
+$voiceOk = $false
+$piper = Get-Command "piper" -ErrorAction SilentlyContinue
+$voice = $env:KIDS_PIPER_MODEL
+if (-not $voice -and $env:SHORTS_VOICE_DIR) {
+  $voice = Join-Path $env:SHORTS_VOICE_DIR "en_US-lessac-medium.onnx"
+}
+if (-not $voice) {
+  $voice = Join-Path (Join-Path (Join-Path (Get-Location).Path "data") "voices") "en_US-lessac-medium.onnx"
+}
+if ($piper -and (Test-Path -LiteralPath $voice)) {
+  $voiceItem = Get-Item -LiteralPath $voice
+  $voiceConfig = $voice + ".json"
+  if ($voiceItem.Length -gt 1000000 -and (Test-Path -LiteralPath $voiceConfig)) { $voiceOk = $true }
+}
+if ($voiceOk) {
+  Add-Check "piper" "pass" "Piper and the local Lessac voice file are present."
+} else {
+  Add-Check "piper" "fail" "Piper or the local Lessac voice file was not found. Narration would not be spoken."
+}
+
+$episodeRoot = Join-Path (Join-Path (Get-Location).Path "data") "kids-episodes"
+try {
+  New-Item -ItemType Directory -Force -Path $episodeRoot | Out-Null
+  $probe = Join-Path $episodeRoot ".write-probe"
+  Set-Content -LiteralPath $probe -Value "ok" -Encoding ascii
+  $written = Get-Content -LiteralPath $probe -Raw
+  Remove-Item -LiteralPath $probe -ErrorAction SilentlyContinue
+  if ($written -match "ok") {
+    Add-Check "write" "pass" "A probe file was written and removed in the kids episode folder."
+    Add-Check "renderDirectory" "pass" "The kids episode folder is available."
+  } else {
+    Add-Check "write" "fail" "The probe file could not be read back."
+    Add-Check "renderDirectory" "fail" "The kids episode folder is not usable."
+  }
+} catch {
+  Add-Check "write" "fail" "The kids episode folder could not be written."
+  Add-Check "renderDirectory" "fail" "The kids episode folder could not be created."
+}
+
+try {
+  $drive = (Get-Item -LiteralPath $episodeRoot).PSDrive
+  $free = [int64]$drive.Free
+  if ($free -gt 20GB) {
+    Add-Check "storage" "pass" ("The episode drive has " + $free + " bytes free.")
+  } else {
+    Add-Check "storage" "fail" ("The episode drive has " + $free + " bytes free. A five-minute render keeps every frame and needs more than 20 GB free.")
+  }
+} catch {
+  Add-Check "storage" "fail" "Free space on the episode drive could not be read."
+}
+
+if (-not $env:DESK_URL) {
+  Add-Check "worker" "not_tested" "DESK_URL was not in the process environment. Connectivity was not tested."
+} else {
+  try {
+    $health = $env:DESK_URL.TrimEnd("/") + "/api/health"
+    $response = Invoke-WebRequest -Uri $health -UseBasicParsing -TimeoutSec 15
+    if ($response.StatusCode -ge 200 -and $response.StatusCode -lt 300) {
+      Add-Check "worker" "pass" "The dashboard health address answered."
+    } else {
+      Add-Check "worker" "fail" ("The dashboard health address returned status " + $response.StatusCode + ".")
+    }
+  } catch {
+    Add-Check "worker" "fail" "The dashboard health address did not answer. The worker token was not printed."
+  }
+}
+
+$required = @("blender", "ffmpeg", "ffprobe", "python", "dependencies", "piper", "storage", "write", "powershell", "renderDirectory")
+$ready = $true
+foreach ($check in $checks) {
+  if ($required -contains $check.name -and $check.status -ne "pass") { $ready = $false }
+}
+Write-Report $true $ready
+exit 0

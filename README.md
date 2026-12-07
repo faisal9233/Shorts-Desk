@@ -83,7 +83,7 @@ FFmpeg and eSpeak NG fit a 16 GB laptop. Large local models stay uninstalled unt
 
 ## Kids animation
 
-The Kids Desk prepares one garden episode per day. YouTube upload stays off. The package is saved under `data/kids-episodes` and includes `render.json` for Blender 5.3. Finished PNGs stay in that episode folder. A second render does not start while one is running, and a stopped render continues from the first missing frame.
+The Kids Desk queues one five-minute garden episode per day from the home button. YouTube upload stays off. The package is saved under `data/kids-episodes` on the machine that renders it, and it includes `render.json` for Blender 5.3. Finished PNGs stay in that episode folder. A second render does not start while one is running, and a stopped render continues from the first missing frame. When the worker starts, `diagnose-kids-host.ps1` checks Blender, FFmpeg, Python, storage, and Windows PowerShell. On any other system every one of those checks stays `not_tested`.
 
 On the Windows laptop, the worker saves the package and starts the render in the background. It can also be run by hand from the Shorts Desk folder:
 
@@ -91,6 +91,6 @@ On the Windows laptop, the worker saves the package and starts the render in the
 powershell -ExecutionPolicy Bypass -File .\python\shorts_worker\kids\render-episode.ps1 -EpisodeDir .\data\kids-episodes\<episode-id>
 ```
 
-The script is written for Windows PowerShell 5.1. It refuses a split frame range, does not read `.env`, does not open the Shorts database, and does not upload. Blender 5.3 renders only the missing PNG range. The finished MP4 stays in the episode folder.
+The script is written for Windows PowerShell 5.1. It refuses a split frame range, does not read `.env`, does not open the Shorts database, and does not upload. Blender 5.3 renders only the missing PNG range. The finished MP4 stays in the episode folder. The dashboard marks the episode complete only after the worker reports matching picture and soundtrack durations from a check that actually ran on Windows.
 
 Prepared lengths are a 2-second opening, 30 seconds, 3 minutes, and 5 minutes. Anything longer is refused. Bunny leads the garden stories. Bunny's mouth uses the Piper phoneme list spread across each spoken line. Pip, Momo, and Lulu are built from `python/shorts_worker/kids/assets.py`.

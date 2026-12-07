@@ -8,17 +8,20 @@ export function kidsRenderPlan(platform: NodeJS.Platform, folder: string, alread
   if (platform !== "win32") {
     return {
       spawn: false,
+      busy: false,
       message: `Saved the episode in ${folder}. Blender was not started on this machine. The Windows worker renders missing frames there and does not upload.`,
     };
   }
   if (alreadyRunning) {
     return {
       spawn: false,
+      busy: true,
       message: `The episode in ${folder} is already rendering. A second render was not started.`,
     };
   }
   return {
     spawn: true,
+    busy: false,
     script: SCRIPT,
     args: ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", SCRIPT, "-EpisodeDir", folder],
     message: `Saved the episode in ${folder}. Blender 5.3 is rendering missing frames there and does not upload.`,

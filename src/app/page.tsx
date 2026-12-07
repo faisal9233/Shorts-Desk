@@ -15,7 +15,7 @@ export default async function OverviewPage() {
       <div className="space-y-3 text-center">
         <h1 className="text-4xl font-semibold tracking-tight text-balance sm:text-5xl">Kids episodes</h1>
         <p className="text-base leading-7 text-muted">
-          Make one original landscape episode for the garden. Bunny leads, with Pip, Momo, and Lulu. The preview is checked before a longer episode starts. YouTube stays off.
+          One button queues the five-minute garden episode for the day. Bunny leads, with Pip, Momo, and Lulu. The laptop renders it and checks the picture and soundtrack. YouTube stays off.
         </p>
       </div>
       <KidsEpisode initial={episodeView(readToday())} />

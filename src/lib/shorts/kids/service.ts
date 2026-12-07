@@ -3,13 +3,25 @@ import { composeEpisode, dayKeyFrom, type KidsEpisodePlan } from "./compose";
 import { assertKidsPath, openKidsDb } from "./db";
 import { nextStage, STAGE_SPEC } from "./library";
 import { completedFrameCount, saveEpisodeFiles, validatePicture } from "./package";
+import type { KidsDiagnostic } from "./windows-diagnostic";
+
+export type KidsReport = {
+  status?: string;
+  framesDone?: number;
+  message?: string;
+  testedOnWindows?: boolean;
+  pictureSeconds?: number;
+  audioSeconds?: number;
+  diagnostic?: KidsDiagnostic;
+};
 
 export type StoredEpisode = {
   plan: KidsEpisodePlan;
-  status: "prepared" | "validated";
+  status: string;
   createdAt: string;
   duplicate: boolean;
   framesDone: number;
+  report: KidsReport | null;
 };
 
 export function kidsLocations(root = process.cwd()) {
@@ -25,17 +37,9 @@ export function prepareToday(now = new Date(), root = process.cwd()): StoredEpis
   const dayKey = dayKeyFrom(now);
   const database = openKidsDb(db);
   try {
-    const existing = database.prepare("SELECT payload_json, status, created_at FROM episodes WHERE day_key = ?").get(dayKey);
+    const existing = database.prepare("SELECT payload_json, status, created_at, report_json FROM episodes WHERE day_key = ?").get(dayKey) as EpisodeRow | undefined;
     if (existing) {
-      const plan = JSON.parse(String(existing.payload_json)) as KidsEpisodePlan;
-      const files = saveEpisodeFiles(media, plan);
-      return {
-        plan,
-        status: existing.status === "validated" ? "validated" : "prepared",
-        createdAt: String(existing.created_at),
-        duplicate: true,
-        framesDone: completedFrameCount(files.frames, plan.frames).done,
-      };
+      return storedFrom(existing, media, true);
     }
     const plan = composeEpisode(dayKey, "preview");
     const createdAt = now.toISOString();
@@ -50,7 +54,7 @@ export function prepareToday(now = new Date(), root = process.cwd()): StoredEpis
       createdAt,
     );
     const files = saveEpisodeFiles(media, plan);
-    return { plan, status: "prepared", createdAt, duplicate: false, framesDone: completedFrameCount(files.frames, plan.frames).done };
+    return { plan, status: "prepared", createdAt, duplicate: false, framesDone: completedFrameCount(files.frames, plan.frames).done, report: null };
   } finally {
     database.close();
   }
@@ -60,17 +64,9 @@ export function readToday(now = new Date(), root = process.cwd()): StoredEpisode
   const { db, media } = kidsLocations(root);
   const database = openKidsDb(db);
   try {
-    const existing = database.prepare("SELECT payload_json, status, created_at FROM episodes WHERE day_key = ?").get(dayKeyFrom(now));
+    const existing = database.prepare("SELECT payload_json, status, created_at, report_json FROM episodes WHERE day_key = ?").get(dayKeyFrom(now)) as EpisodeRow | undefined;
     if (!existing) return null;
-    const plan = JSON.parse(String(existing.payload_json)) as KidsEpisodePlan;
-    const files = saveEpisodeFiles(media, plan);
-    return {
-      plan,
-      status: existing.status === "validated" ? "validated" : "prepared",
-      createdAt: String(existing.created_at),
-      duplicate: true,
-      framesDone: completedFrameCount(files.frames, plan.frames).done,
-    };
+    return storedFrom(existing, media, true);
   } finally {
     database.close();
   }
@@ -104,8 +100,102 @@ export function advanceToday(probe: { streams?: Array<Record<string, unknown>>; 
   }
 }
 
+export function queueDailyEpisode(now = new Date(), root = process.cwd()): StoredEpisode {
+  const { db, media } = kidsLocations(root);
+  const dayKey = dayKeyFrom(now);
+  const database = openKidsDb(db);
+  try {
+    const existing = database.prepare("SELECT payload_json, status, created_at, report_json FROM episodes WHERE day_key = ?").get(dayKey) as EpisodeRow | undefined;
+    if (existing) {
+      const current = storedFrom(existing, media, true);
+      const replacePreview = current.status === "prepared" && (current.plan.stage === "preview" || current.plan.stage === "five");
+      if (current.status === "blocked" || replacePreview) {
+        const plan = current.plan.stage === "five" ? current.plan : composeEpisode(dayKey, "five");
+        database.prepare("UPDATE episodes SET id = ?, stage = ?, title = ?, status = ?, upload = 0, payload_json = ? WHERE day_key = ?").run(
+          plan.id,
+          plan.stage,
+          plan.title,
+          "queued",
+          JSON.stringify(plan),
+          dayKey,
+        );
+        const files = saveEpisodeFiles(media, plan);
+        return { plan, status: "queued", createdAt: current.createdAt, duplicate: false, framesDone: completedFrameCount(files.frames, plan.frames).done, report: current.report };
+      }
+      return current;
+    }
+    const plan = composeEpisode(dayKey, "five");
+    const createdAt = now.toISOString();
+    database.prepare("INSERT INTO episodes (id, day_key, stage, title, status, upload, payload_json, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?)").run(
+      plan.id,
+      dayKey,
+      plan.stage,
+      plan.title,
+      "queued",
+      0,
+      JSON.stringify(plan),
+      createdAt,
+    );
+    const files = saveEpisodeFiles(media, plan);
+    return { plan, status: "queued", createdAt, duplicate: false, framesDone: completedFrameCount(files.frames, plan.frames).done, report: null };
+  } finally {
+    database.close();
+  }
+}
+
+export function recordKidsReport(input: {
+  id: string;
+  status: "rendering" | "complete" | "blocked";
+  framesDone: number;
+  message: string;
+  testedOnWindows: boolean;
+  pictureSeconds?: number;
+  audioSeconds?: number;
+  diagnostic?: KidsDiagnostic;
+}, root = process.cwd()) {
+  const { db } = kidsLocations(root);
+  const database = openKidsDb(db);
+  try {
+    const existing = database.prepare("SELECT id, payload_json, status FROM episodes WHERE id = ?").get(input.id) as { id: string; payload_json: string; status: string } | undefined;
+    if (!existing) return { accepted: false as const, message: "That episode is not on the kids desk." };
+    const plan = JSON.parse(existing.payload_json) as KidsEpisodePlan;
+    const report: KidsReport = {
+      status: input.status,
+      framesDone: input.framesDone,
+      message: input.message,
+      testedOnWindows: input.testedOnWindows,
+      pictureSeconds: input.pictureSeconds,
+      audioSeconds: input.audioSeconds,
+      diagnostic: input.diagnostic,
+    };
+    if (!input.testedOnWindows) {
+      database.prepare("UPDATE episodes SET report_json = ? WHERE id = ?").run(JSON.stringify(report), input.id);
+      return { accepted: false as const, message: "The note was saved. The episode stays queued because Windows was not tested." };
+    }
+    if (input.status === "complete") {
+      const expected = plan.frames / plan.fps;
+      const picture = Number(input.pictureSeconds);
+      const sound = Number(input.audioSeconds);
+      const matched = input.framesDone === plan.frames && Math.abs(picture - expected) <= 0.15 && Math.abs(sound - expected) <= 0.15;
+      if (!matched) {
+        report.status = "blocked";
+        report.message = "The episode was not marked complete. The picture or soundtrack did not match the frame count.";
+        database.prepare("UPDATE episodes SET status = ?, report_json = ? WHERE id = ?").run("blocked", JSON.stringify(report), input.id);
+        return { accepted: false as const, message: report.message };
+      }
+      database.prepare("UPDATE episodes SET status = ?, report_json = ? WHERE id = ?").run("validated", JSON.stringify(report), input.id);
+      return { accepted: true as const, message: "The episode is complete on the laptop. Nothing was uploaded." };
+    }
+    const status = input.status === "blocked" ? "blocked" : "rendering";
+    database.prepare("UPDATE episodes SET status = ?, report_json = ? WHERE id = ?").run(status, JSON.stringify(report), input.id);
+    return { accepted: true as const, message: input.message };
+  } finally {
+    database.close();
+  }
+}
+
 export function episodeView(stored: StoredEpisode | null, now = new Date()) {
-  const stage = stored?.plan.stage ?? "preview";
+  const stage = stored?.plan.stage ?? "five";
   const spec = STAGE_SPEC[stage];
   return {
     ready: Boolean(stored),
@@ -126,14 +216,59 @@ export function episodeView(stored: StoredEpisode | null, now = new Date()) {
     music: stored ? "ready" as const : "missing" as const,
     mouth: "Bunny's mouth follows the Piper narration when the voice timings are saved.",
     recovery: "Finished frames stay in the episode folder. A stopped render continues from the first missing frame, and a second render does not start while one is running.",
-    render: stored
-      ? `${stored.framesDone} of ${stored.plan.frames} frames are on disk. The laptop Blender job keeps them and does not upload.`
-      : "Today's episode has not been prepared.",
+    render: renderLine(stored),
+    productionStatus: stored?.status ?? "waiting",
+    hostCheck: hostCheckLine(stored?.report ?? null),
   };
 }
 
 export function todayJob(now = new Date(), root = process.cwd()) {
   const stored = readToday(now, root);
   if (!stored) return null;
-  return { episode: stored.plan, framesDone: stored.framesDone };
+  if (stored.status !== "queued" && stored.status !== "rendering") return null;
+  return { episode: stored.plan, framesDone: stored.framesDone, status: stored.status };
+}
+
+type EpisodeRow = { payload_json: string; status: string; created_at: string; report_json?: string | null };
+
+function storedFrom(row: EpisodeRow, media: string, duplicate: boolean): StoredEpisode {
+  const plan = JSON.parse(row.payload_json) as KidsEpisodePlan;
+  const files = saveEpisodeFiles(media, plan);
+  let report: KidsReport | null = null;
+  if (row.report_json) {
+    try {
+      report = JSON.parse(row.report_json) as KidsReport;
+    } catch {
+      report = null;
+    }
+  }
+  const counted = completedFrameCount(files.frames, plan.frames).done;
+  return {
+    plan,
+    status: row.status,
+    createdAt: String(row.created_at),
+    duplicate,
+    framesDone: Math.max(counted, Number(report?.framesDone || 0)),
+    report,
+  };
+}
+
+function renderLine(stored: StoredEpisode | null) {
+  if (!stored) return "Today's episode has not been prepared.";
+  if (stored.status === "validated") return "The laptop checked the picture and soundtrack. Nothing was uploaded.";
+  if (stored.status === "queued") return "Today's episode is queued for the Windows laptop. Blender has not been started on this page.";
+  if (stored.status === "rendering") return `${stored.framesDone} of ${stored.plan.frames} frames are reported. Finished frames stay on the laptop.`;
+  if (stored.status === "blocked") return stored.report?.message || "The laptop reported a problem. The episode was not marked complete.";
+  return `${stored.framesDone} of ${stored.plan.frames} frames are on disk. The laptop Blender job keeps them and does not upload.`;
+}
+
+function hostCheckLine(report: KidsReport | null) {
+  if (!report?.diagnostic) return "The Windows laptop has not sent a tool check yet.";
+  if (!report.diagnostic.testedOnWindows) return "The last tool check did not run on Windows. Those results are not a laptop test.";
+  const required = new Set(["blender", "ffmpeg", "ffprobe", "python", "dependencies", "piper", "storage", "write", "powershell", "renderDirectory"]);
+  const failed = report.diagnostic.checks.filter((check) => required.has(check.name) && check.status !== "pass").map((check) => check.name);
+  if (failed.length) return `The laptop check is missing a pass for ${failed.join(", ")}.`;
+  const worker = report.diagnostic.checks.find((check) => check.name === "worker");
+  if (worker?.status === "pass") return "The laptop checked Blender, FFmpeg, Python, storage, PowerShell, and the dashboard connection.";
+  return "The laptop checked Blender, FFmpeg, Python, storage, and PowerShell. Dashboard connectivity was not a pass.";
 }

@@ -1,0 +1,133 @@
+import { execFileSync } from "child_process";
+import { mkdtempSync, readFileSync } from "fs";
+import { tmpdir } from "os";
+import { join } from "path";
+import { afterEach, describe, expect, it } from "vitest";
+import { produceKidsOnWorker } from "../src/lib/shorts/kids/produce";
+import { queueDailyEpisode, recordKidsReport, todayJob } from "../src/lib/shorts/kids/service";
+import { diagnoseKidsHost, parseWindowsDiagnostic, untouchedWindowsDiagnostic } from "../src/lib/shorts/kids/windows-diagnostic";
+
+const previousDb = process.env.SHORTS_KIDS_DB;
+const previousMedia = process.env.SHORTS_KIDS_MEDIA;
+
+afterEach(() => {
+  if (previousDb === undefined) delete process.env.SHORTS_KIDS_DB;
+  else process.env.SHORTS_KIDS_DB = previousDb;
+  if (previousMedia === undefined) delete process.env.SHORTS_KIDS_MEDIA;
+  else process.env.SHORTS_KIDS_MEDIA = previousMedia;
+});
+
+function useTemp() {
+  const root = mkdtempSync(join(tmpdir(), "kids-windows-"));
+  process.env.SHORTS_KIDS_DB = join(root, "kids-animation.sqlite");
+  process.env.SHORTS_KIDS_MEDIA = join(root, "media");
+  return root;
+}
+
+describe("kids windows diagnostics", () => {
+  it("does not call Windows or report a pass on this machine", () => {
+    let called = false;
+    const report = diagnoseKidsHost({
+      platform: "linux",
+      runWindows: () => {
+        called = true;
+        return { ok: true, stdout: "{\"testedOnWindows\":true,\"readyToRender\":true,\"checks\":[]}" };
+      },
+    });
+    expect(called).toBe(false);
+    expect(report.testedOnWindows).toBe(false);
+    expect(report.readyToRender).toBe(false);
+    expect(report.checks.every((check) => check.status === "not_tested")).toBe(true);
+    expect(untouchedWindowsDiagnostic().readyToRender).toBe(false);
+  });
+
+  it("trusts a Windows report only when the required checks passed", () => {
+    const checks = ["blender", "ffmpeg", "ffprobe", "python", "dependencies", "piper", "storage", "write", "powershell", "renderDirectory", "worker"].map((name) => ({
+      name,
+      status: "pass",
+      detail: `${name} was checked.`,
+    }));
+    const passed = parseWindowsDiagnostic(JSON.stringify({ testedOnWindows: true, readyToRender: true, checks }));
+    expect(passed.testedOnWindows).toBe(true);
+    expect(passed.readyToRender).toBe(true);
+    const failed = parseWindowsDiagnostic(JSON.stringify({
+      testedOnWindows: true,
+      readyToRender: true,
+      checks: checks.map((check) => check.name === "blender" ? { ...check, status: "fail", detail: "Blender 5.3 was not found." } : check),
+    }));
+    expect(failed.readyToRender).toBe(false);
+    expect(parseWindowsDiagnostic("not json").testedOnWindows).toBe(false);
+  });
+
+  it("queues one five-minute episode and refuses a completion that was not checked", () => {
+    const root = useTemp();
+    const now = new Date("2026-12-08T02:00:00.000Z");
+    const first = queueDailyEpisode(now, root);
+    const again = queueDailyEpisode(now, root);
+    expect(first.duplicate).toBe(false);
+    expect(first.status).toBe("queued");
+    expect(first.plan.stage).toBe("five");
+    expect(first.plan.frames).toBe(7200);
+    expect(first.plan.upload).toBe(false);
+    expect(first.plan.characters.map((character) => character.name)).toEqual(["Bunny", "Pip", "Momo", "Lulu"]);
+    expect(again.duplicate).toBe(true);
+    expect(todayJob(now, root)?.episode.id).toBe(first.plan.id);
+    const note = recordKidsReport({
+      id: first.plan.id,
+      status: "complete",
+      framesDone: 7200,
+      message: "done",
+      testedOnWindows: false,
+      pictureSeconds: 300,
+      audioSeconds: 300,
+    }, root);
+    expect(note.accepted).toBe(false);
+    expect(todayJob(now, root)?.status).toBe("queued");
+    const short = recordKidsReport({
+      id: first.plan.id,
+      status: "complete",
+      framesDone: 10,
+      message: "short",
+      testedOnWindows: true,
+      pictureSeconds: 1,
+      audioSeconds: 1,
+    }, root);
+    expect(short.accepted).toBe(false);
+    expect(todayJob(now, root)).toBeNull();
+    const retry = queueDailyEpisode(now, root);
+    expect(retry.status).toBe("queued");
+    const done = recordKidsReport({
+      id: first.plan.id,
+      status: "complete",
+      framesDone: 7200,
+      message: "checked",
+      testedOnWindows: true,
+      pictureSeconds: 300,
+      audioSeconds: 300,
+    }, root);
+    expect(done.accepted).toBe(true);
+    expect(todayJob(now, root)).toBeNull();
+  });
+
+  it("does not start Blender from this Linux worker", () => {
+    const queued = queueDailyEpisode(new Date("2026-12-08T03:00:00.000Z"), useTemp());
+    const result = produceKidsOnWorker(queued.plan);
+    expect(result.kidsReport?.testedOnWindows).toBe(false);
+    expect(result.message).toContain("did not run on Windows");
+    expect(result.message).toContain("Blender was not started");
+  });
+});
+
+describe("diagnose script on this Linux host", () => {
+  it("reports that Windows was not tested", () => {
+    const script = readFileSync("python/shorts_worker/kids/diagnose-kids-host.ps1", "utf8");
+    expect(script).not.toContain("??");
+    expect(script).not.toContain("utf8NoBOM");
+    expect(script).toContain("Windows_NT");
+    const output = execFileSync("pwsh", ["-NoProfile", "-File", "python/shorts_worker/kids/diagnose-kids-host.ps1"], { encoding: "utf8" });
+    const report = JSON.parse(output);
+    expect(report.testedOnWindows).toBe(false);
+    expect(report.readyToRender).toBe(false);
+    expect(report.checks.every((check: { status: string }) => check.status === "not_tested")).toBe(true);
+  });
+});

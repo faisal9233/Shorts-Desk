@@ -1,5 +1,5 @@
 import { deskJson, guardAction, guardRead } from "@/lib/shorts/access";
-import { episodeView, prepareToday, readToday } from "@/lib/shorts/kids/service";
+import { episodeView, queueDailyEpisode, readToday } from "@/lib/shorts/kids/service";
 
 export async function GET(request: Request) {
   const access = await guardRead(request);
@@ -10,11 +10,13 @@ export async function GET(request: Request) {
 export async function POST(request: Request) {
   const access = await guardAction(request);
   if (access instanceof Response) return access;
-  const stored = prepareToday();
+  const stored = queueDailyEpisode();
   return deskJson({
     ok: true,
     duplicate: stored.duplicate,
-    message: stored.duplicate ? "Today's episode is already prepared. Nothing was uploaded." : "Today's episode is prepared. Nothing was uploaded.",
+    message: stored.duplicate
+      ? "Today's episode is already on the desk. Nothing was uploaded."
+      : "Today's five-minute episode is queued for the Windows laptop. Nothing was uploaded.",
     episode: episodeView(stored),
   });
 }
