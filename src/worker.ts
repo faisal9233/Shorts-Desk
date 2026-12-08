@@ -112,7 +112,7 @@ async function main() {
       deskUrl: validated.url,
       token,
       renderJob: renderRemote,
-      prepareKids: async (episode) => produceKidsOnWorker(episode),
+      prepareKids: async (episode, options) => produceKidsOnWorker(episode, process.cwd(), options),
       uploadLocal,
       label: process.env.WORKER_LABEL || "windows-laptop",
       resetAck: () => resetAck,

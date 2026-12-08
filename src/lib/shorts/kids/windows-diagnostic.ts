@@ -51,12 +51,14 @@ export function diagnoseKidsHost(input?: {
   const result = run(root);
   if (!result.ok) {
     return {
-      testedOnWindows: false,
+      testedOnWindows: true,
       readyToRender: false,
       checks: CHECK_NAMES.map((name) => ({
         name,
-        status: "not_tested" as const,
-        detail: "powershell.exe did not return a Windows report, so this check did not run.",
+        status: name === "powershell" ? ("fail" as const) : ("not_tested" as const),
+        detail: name === "powershell"
+          ? "powershell.exe did not return a Windows report. The other checks did not run."
+          : "This check did not run because PowerShell did not return a report.",
       })),
     };
   }

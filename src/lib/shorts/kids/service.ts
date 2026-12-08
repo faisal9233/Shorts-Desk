@@ -12,6 +12,7 @@ export type KidsReport = {
   testedOnWindows?: boolean;
   pictureSeconds?: number;
   audioSeconds?: number;
+  workerCommit?: string;
   diagnostic?: KidsDiagnostic;
 };
 
@@ -145,12 +146,13 @@ export function queueDailyEpisode(now = new Date(), root = process.cwd()): Store
 
 export function recordKidsReport(input: {
   id: string;
-  status: "rendering" | "complete" | "blocked";
+  status: "rendering" | "complete" | "blocked" | "noted";
   framesDone: number;
   message: string;
   testedOnWindows: boolean;
   pictureSeconds?: number;
   audioSeconds?: number;
+  workerCommit?: string;
   diagnostic?: KidsDiagnostic;
 }, root = process.cwd()) {
   const { db } = kidsLocations(root);
@@ -166,11 +168,16 @@ export function recordKidsReport(input: {
       testedOnWindows: input.testedOnWindows,
       pictureSeconds: input.pictureSeconds,
       audioSeconds: input.audioSeconds,
+      workerCommit: input.workerCommit,
       diagnostic: input.diagnostic,
     };
     if (!input.testedOnWindows) {
       database.prepare("UPDATE episodes SET report_json = ? WHERE id = ?").run(JSON.stringify(report), input.id);
       return { accepted: false as const, message: "The note was saved. The episode stays queued because Windows was not tested." };
+    }
+    if (input.status === "noted") {
+      database.prepare("UPDATE episodes SET report_json = ? WHERE id = ?").run(JSON.stringify(report), input.id);
+      return { accepted: true as const, message: input.message };
     }
     if (input.status === "complete") {
       const expected = plan.frames / plan.fps;
@@ -220,6 +227,34 @@ export function episodeView(stored: StoredEpisode | null, now = new Date()) {
     productionStatus: stored?.status ?? "waiting",
     hostCheck: hostCheckLine(stored?.report ?? null),
   };
+}
+
+export function kidsDeskStatus(now = new Date(), root = process.cwd()) {
+  const { db } = kidsLocations(root);
+  const database = openKidsDb(db);
+  try {
+    const row = database.prepare("SELECT status, report_json FROM episodes WHERE day_key = ?").get(dayKeyFrom(now)) as { status: string; report_json?: string | null } | undefined;
+    if (!row) {
+      return { status: "waiting", testedOnWindows: null, readyToRender: null, workerCommit: null, hostCheck: "The Windows laptop has not sent a tool check yet." };
+    }
+    let report: KidsReport | null = null;
+    if (row.report_json) {
+      try {
+        report = JSON.parse(row.report_json) as KidsReport;
+      } catch {
+        report = null;
+      }
+    }
+    return {
+      status: row.status,
+      testedOnWindows: report?.testedOnWindows ?? null,
+      readyToRender: report?.diagnostic?.readyToRender ?? null,
+      workerCommit: report?.workerCommit || null,
+      hostCheck: hostCheckLine(report),
+    };
+  } finally {
+    database.close();
+  }
 }
 
 export function todayJob(now = new Date(), root = process.cwd()) {

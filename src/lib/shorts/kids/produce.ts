@@ -4,15 +4,17 @@ import type { KidsEpisodePlan } from "./compose";
 import { saveEpisodeFiles, completedFrameCount, probeFile } from "./package";
 import { startLocalKidsRender } from "./local-render";
 import { diagnoseKidsHost, formatKidsDiagnosis, type KidsDiagnostic } from "./windows-diagnostic";
+import { workerRevision } from "../revision";
 
 export type KidsWorkerReport = {
   id: string;
-  status: "rendering" | "complete" | "blocked";
+  status: "rendering" | "complete" | "blocked" | "noted";
   framesDone: number;
   message: string;
   testedOnWindows: boolean;
   pictureSeconds?: number;
   audioSeconds?: number;
+  workerCommit?: string;
   diagnostic: KidsDiagnostic;
 };
 
@@ -20,9 +22,10 @@ function reportMessage(message: string) {
   return message.length > 3500 ? message.slice(0, 3500) : message;
 }
 
-export function produceKidsOnWorker(episode: KidsEpisodePlan, root = process.cwd()) {
+export function produceKidsOnWorker(episode: KidsEpisodePlan, root = process.cwd(), options?: { startRender?: boolean }) {
   const diagnostic = diagnoseKidsHost({ root });
   const message = reportMessage(formatKidsDiagnosis(diagnostic));
+  const workerCommit = workerRevision() || undefined;
   if (!diagnostic.testedOnWindows || !diagnostic.readyToRender) {
     return {
       ok: true as const,
@@ -33,6 +36,7 @@ export function produceKidsOnWorker(episode: KidsEpisodePlan, root = process.cwd
         framesDone: 0,
         message,
         testedOnWindows: diagnostic.testedOnWindows,
+        workerCommit,
         diagnostic,
       },
     };
@@ -51,6 +55,22 @@ export function produceKidsOnWorker(episode: KidsEpisodePlan, root = process.cwd
         testedOnWindows: true,
         pictureSeconds: local.pictureSeconds,
         audioSeconds: local.audioSeconds,
+        workerCommit,
+        diagnostic,
+      },
+    };
+  }
+  if (options?.startRender === false) {
+    return {
+      ok: true as const,
+      message: `${episode.title}: the Windows tools passed. Blender was not started because a Shorts job is already in progress.`,
+      kidsReport: {
+        id: episode.id,
+        status: "noted" as const,
+        framesDone: local.framesDone,
+        message: "The Windows tools passed. Blender was not started because a Shorts job is already in progress.",
+        testedOnWindows: true,
+        workerCommit,
         diagnostic,
       },
     };
@@ -66,6 +86,7 @@ export function produceKidsOnWorker(episode: KidsEpisodePlan, root = process.cwd
       framesDone: local.framesDone,
       message: render.message,
       testedOnWindows: true,
+      workerCommit,
       diagnostic,
     },
   };

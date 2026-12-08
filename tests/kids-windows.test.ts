@@ -39,6 +39,13 @@ describe("kids windows diagnostics", () => {
     expect(report.readyToRender).toBe(false);
     expect(report.checks.every((check) => check.status === "not_tested")).toBe(true);
     expect(untouchedWindowsDiagnostic().readyToRender).toBe(false);
+    const failedWindows = diagnoseKidsHost({
+      platform: "win32",
+      runWindows: () => ({ ok: false, stdout: "" }),
+    });
+    expect(failedWindows.testedOnWindows).toBe(true);
+    expect(failedWindows.readyToRender).toBe(false);
+    expect(failedWindows.checks.find((check) => check.name === "powershell")?.status).toBe("fail");
   });
 
   it("trusts a Windows report only when the required checks passed", () => {
@@ -82,6 +89,16 @@ describe("kids windows diagnostics", () => {
       audioSeconds: 300,
     }, root);
     expect(note.accepted).toBe(false);
+    expect(todayJob(now, root)?.status).toBe("queued");
+    const noted = recordKidsReport({
+      id: first.plan.id,
+      status: "noted",
+      framesDone: 0,
+      message: "The Windows tools passed. Blender was not started because a Shorts job is already in progress.",
+      testedOnWindows: true,
+      workerCommit: "b92a00d2cf1703e35f30ee0e93bd2d539f5e6a96",
+    }, root);
+    expect(noted.accepted).toBe(true);
     expect(todayJob(now, root)?.status).toBe("queued");
     const short = recordKidsReport({
       id: first.plan.id,
@@ -128,6 +145,7 @@ describe("diagnose script on this Linux host", () => {
     const report = JSON.parse(output);
     expect(report.testedOnWindows).toBe(false);
     expect(report.readyToRender).toBe(false);
+    expect(report.checks).toHaveLength(11);
     expect(report.checks.every((check: { status: string }) => check.status === "not_tested")).toBe(true);
   });
 });

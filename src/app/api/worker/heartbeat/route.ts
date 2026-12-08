@@ -22,6 +22,7 @@ const bodySchema = z.object({
   resetFailures: z.array(z.string().max(300)).max(20).optional(),
   diskFreeBytes: z.number().int().min(0).max(1e15).optional(),
   diskTotalBytes: z.number().int().min(0).max(1e15).optional(),
+  revision: z.string().regex(/^[0-9a-f]{7,40}$/i).optional(),
 });
 
 export async function POST(request: Request) {
@@ -58,6 +59,7 @@ export async function POST(request: Request) {
   if (parsed.data.espeakDetail) store.setSetting("worker_espeak_detail", parsed.data.espeakDetail.slice(0, 400));
   if (parsed.data.diskFreeBytes != null) store.setSetting("worker_disk_free", String(parsed.data.diskFreeBytes));
   if (parsed.data.diskTotalBytes != null) store.setSetting("worker_disk_total", String(parsed.data.diskTotalBytes));
+  if (parsed.data.revision) store.setSetting("worker_revision", parsed.data.revision.toLowerCase());
   const resetId = store.setting("generation_reset_id") || "";
   if (parsed.data.resetAck && parsed.data.resetAck === resetId) {
     store.setSetting("generation_reset_acked", parsed.data.resetAck);

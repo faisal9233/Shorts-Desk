@@ -5,12 +5,13 @@ import { workerAuthorized } from "@/lib/shorts/worker-link";
 
 const reportSchema = z.object({
   id: z.string().min(1).max(120),
-  status: z.enum(["rendering", "complete", "blocked"]),
+  status: z.enum(["rendering", "complete", "blocked", "noted"]),
   framesDone: z.number().int().min(0).max(20000),
   message: z.string().max(4000),
   testedOnWindows: z.boolean(),
   pictureSeconds: z.number().min(0).max(1000).optional(),
   audioSeconds: z.number().min(0).max(1000).optional(),
+  workerCommit: z.string().regex(/^[0-9a-f]{7,40}$/i).optional(),
   diagnostic: z.object({
     testedOnWindows: z.boolean(),
     readyToRender: z.boolean(),

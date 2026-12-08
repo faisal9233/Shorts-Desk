@@ -7,6 +7,7 @@ import type { KidsEpisodePlan } from "./kids/compose";
 import type { TopicJob } from "./types";
 
 import type { KidsWorkerReport } from "./kids/produce";
+import { workerRevision } from "./revision";
 
 export type PollResult = {
   ok: boolean;
@@ -21,7 +22,7 @@ export async function pollDesk(input: {
   token: string;
   fetchImpl?: typeof fetch;
   renderJob: (job: TopicJob) => Promise<PollResult>;
-  prepareKids?: (episode: KidsEpisodePlan) => Promise<PollResult>;
+  prepareKids?: (episode: KidsEpisodePlan, options?: { startRender?: boolean }) => Promise<PollResult>;
   uploadLocal?: (upload: { videoId: string; accessToken: string }) => Promise<{ ok: boolean; youtubeVideoId?: string; url?: string; error?: string; quota?: boolean }>;
   label?: string;
   onHeartbeat?: (body: { dailyTarget?: number; resetGeneration?: string | null }) => void;
@@ -61,6 +62,7 @@ export async function pollDesk(input: {
       ...(ack ? { resetAck: ack.id, resetFailures: ack.failures } : {}),
       diskFreeBytes: Math.max(0, Math.floor(disk.freeBytes)),
       diskTotalBytes: Math.max(0, Math.floor(disk.totalBytes)),
+      ...(workerRevision() ? { revision: workerRevision() } : {}),
     }),
   });
   if (!heartbeat.ok) return { ok: false as const, message: "The desk refused the worker heartbeat." };
@@ -79,26 +81,24 @@ export async function pollDesk(input: {
   if (!jobsResponse.ok) return { ok: false as const, message: "The desk did not hand over a job." };
   const body = (await jobsResponse.json()) as { jobs?: TopicJob[] };
   const job = body.jobs?.[0];
-  if (!job) {
-    if (input.prepareKids) {
-      const kidsResponse = await fetchImpl(`${root}/api/kids/job`, { headers });
-      if (kidsResponse.ok) {
-        const kids = (await kidsResponse.json().catch(() => null)) as { episode?: KidsEpisodePlan | null } | null;
-        if (kids?.episode?.upload === false) {
-          const prepared = await input.prepareKids(kids.episode);
-          if (prepared.kidsReport) {
-            await fetchImpl(`${root}/api/kids/job`, {
-              method: "POST",
-              headers,
-              body: JSON.stringify(prepared.kidsReport),
-            });
-          }
-          return { ok: prepared.ok, message: prepared.message, videoId: prepared.videoId };
+  if (input.prepareKids) {
+    const kidsResponse = await fetchImpl(`${root}/api/kids/job`, { headers });
+    if (kidsResponse.ok) {
+      const kids = (await kidsResponse.json().catch(() => null)) as { episode?: KidsEpisodePlan | null } | null;
+      if (kids?.episode?.upload === false) {
+        const prepared = await input.prepareKids(kids.episode, { startRender: !job });
+        if (prepared.kidsReport) {
+          await fetchImpl(`${root}/api/kids/job`, {
+            method: "POST",
+            headers,
+            body: JSON.stringify(prepared.kidsReport),
+          });
         }
+        if (!job) return { ok: prepared.ok, message: prepared.message, videoId: prepared.videoId };
       }
     }
-    return { ok: true as const, message: "No job is waiting. The worker stayed idle." };
   }
+  if (!job) return { ok: true as const, message: "No job is waiting. The worker stayed idle." };
   const rendered = await input.renderJob(job);
   const reported = await fetchImpl(`${root}/api/worker/result`, {
     method: "POST",

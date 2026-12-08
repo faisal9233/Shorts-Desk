@@ -14,7 +14,7 @@ function Write-Report([bool]$TestedOnWindows, [bool]$Ready) {
   $payload = [PSCustomObject]@{
     testedOnWindows = $TestedOnWindows
     readyToRender = $Ready
-    checks = @($checks)
+    checks = @($script:checks)
   }
   Write-Output ($payload | ConvertTo-Json -Compress -Depth 6)
 }
@@ -41,6 +41,7 @@ if ($env:OS -ne "Windows_NT") {
   exit 0
 }
 
+try {
 $version = $PSVersionTable.PSVersion
 if ($version.Major -eq 5) {
   Add-Check "powershell" "pass" ("Windows PowerShell " + $version.Major + "." + $version.Minor + " is running.")
@@ -181,4 +182,12 @@ foreach ($check in $checks) {
   if ($required -contains $check.name -and $check.status -ne "pass") { $ready = $false }
 }
 Write-Report $true $ready
+} catch {
+  $detail = [string]$_.Exception.Message
+  if (-not $detail) { $detail = "The Windows check stopped before it finished." }
+  if ($detail.Length -gt 180) { $detail = $detail.Substring(0, 180) }
+  $detail = $detail -replace '\\', '/' -replace '"', "'"
+  Add-Check "powershell" "fail" $detail
+  Write-Output ('{"testedOnWindows":true,"readyToRender":false,"checks":[{"name":"powershell","status":"fail","detail":"' + $detail + '"}]}')
+}
 exit 0
