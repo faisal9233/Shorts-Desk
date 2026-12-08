@@ -40,6 +40,21 @@ jobs:
             echo "SHORTS_SKIP_STUDIO=1" >> "$GITHUB_ENV"
             echo "The female voice file was not downloaded. The studio render check will be skipped. The desk build still runs."
           fi
+      - name: Install PowerShell
+        timeout-minutes: 3
+        run: |
+          set -euo pipefail
+          if command -v pwsh >/dev/null 2>&1; then
+            pwsh -NoProfile -Command 'Write-Output ready'
+            exit 0
+          fi
+          curl --fail --location --retry 3 --retry-all-errors --retry-delay 2 --connect-timeout 15 --max-time 90 \
+            -o /tmp/powershell.tar.gz \
+            https://github.com/PowerShell/PowerShell/releases/download/v7.4.6/powershell-7.4.6-linux-x64.tar.gz
+          sudo mkdir -p /opt/microsoft/powershell/7
+          sudo tar -xzf /tmp/powershell.tar.gz -C /opt/microsoft/powershell/7
+          sudo ln -sfn /opt/microsoft/powershell/7/pwsh /usr/local/bin/pwsh
+          pwsh -NoProfile -Command 'Write-Output ready'
       - run: npm ci
       - run: npm run typecheck
       - run: npm run lint
