@@ -15,6 +15,8 @@ import type { TopicJob, VideoRecord } from "./lib/shorts/types";
 import { uploadYoutubeShort } from "./lib/shorts/youtube";
 import { produceKidsOnWorker } from "./lib/shorts/kids/produce";
 import { diagnoseKidsHost, formatKidsDiagnosis } from "./lib/shorts/kids/windows-diagnostic";
+import { readUpdateStatus } from "./lib/shorts/self-update";
+import { workerRevision } from "./lib/shorts/revision";
 
 async function renderRemote(job: TopicJob) {
   const store = getStore();
@@ -95,12 +97,14 @@ async function main() {
   if (desk) {
     if (token.length < 16) {
       console.log("WORKER_TOKEN is missing or shorter than 16 characters. Copy the Render value named WORKER_TOKEN.");
+      await new Promise((resolve) => setTimeout(resolve, 25_000));
       process.exitCode = 1;
       return;
     }
     const validated = validateDeskUrl(desk);
     if (!validated.ok) {
       console.log(validated.message);
+      await new Promise((resolve) => setTimeout(resolve, 25_000));
       process.exitCode = 1;
       return;
     }
@@ -113,6 +117,15 @@ async function main() {
       token,
       renderJob: renderRemote,
       prepareKids: async (episode, options) => produceKidsOnWorker(episode, process.cwd(), options),
+      reportHost: () => {
+        const diagnostic = diagnoseKidsHost();
+        const update = readUpdateStatus();
+        return {
+          ...diagnostic,
+          workerCommit: workerRevision() || undefined,
+          updateMessage: update.message || undefined,
+        };
+      },
       uploadLocal,
       label: process.env.WORKER_LABEL || "windows-laptop",
       resetAck: () => resetAck,

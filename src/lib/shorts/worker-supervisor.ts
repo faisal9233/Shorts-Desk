@@ -1,6 +1,6 @@
 import { spawn, type ChildProcess } from "child_process";
 import { join } from "path";
-import { applyDeskUpdate, approvedCheckState, planDeskUpdate, rollbackDeskUpdate, type UpdatePlan } from "./self-update";
+import { applyDeskUpdate, approvedCheckState, planDeskUpdate, rollbackDeskUpdate, writeUpdateStatus, type UpdatePlan } from "./self-update";
 import { workerActivityPath, workerCanUpdate } from "./worker-activity";
 import { acquireWorkerLock, type WorkerLock } from "./worker-lock";
 
@@ -76,6 +76,7 @@ export async function runWorkerSupervisor(input: {
       if (!verify) {
         const plan = await planUpdate().catch(() => ({ action: "wait" as const, message: "GitHub could not be reached. The current worker stays running." }));
         log(plan.message);
+        writeUpdateStatus(cwd, plan);
         if (plan.action === "update") {
           const applied = await applyUpdate(plan);
           log(applied.message);
@@ -96,9 +97,12 @@ export async function runWorkerSupervisor(input: {
         handle.stop();
         await handle.wait;
         const plan = await planUpdate().catch(() => ({ action: "wait" as const, message: "GitHub could not be reached. The current worker stays running." }));
+        log(plan.message);
+        writeUpdateStatus(cwd, plan);
         if (plan.action === "update") {
           const applied = await applyUpdate(plan);
           log(applied.message);
+          writeUpdateStatus(cwd, { action: applied.ok ? "update" : "blocked", message: applied.message, target: plan.target });
           verify = applied.ok;
         }
         continue;
@@ -126,10 +130,16 @@ async function watchApprovedUpdate(cwd: string, intervalMs: number, signal: Abor
   while (!signal.aborted) {
     await abortableSleep(intervalMs, signal);
     if (signal.aborted) return "aborted" as const;
-    if (!workerCanUpdate(activity)) continue;
+    if (!workerCanUpdate(activity)) {
+      const message = "The worker is rendering, so the update waits. A second worker was not started.";
+      log(message);
+      writeUpdateStatus(cwd, { action: "wait", message });
+      continue;
+    }
     try {
       const plan = await planDeskUpdate(cwd, approvedCheckState);
       if (plan.action !== "current") log(plan.message);
+      writeUpdateStatus(cwd, plan);
       if (plan.action === "update") return "update" as const;
     } catch {
       log("GitHub could not be reached. The current worker stays running.");

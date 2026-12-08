@@ -201,9 +201,84 @@ export function recordKidsReport(input: {
   }
 }
 
-export function episodeView(stored: StoredEpisode | null, now = new Date()) {
+export type HostCheckRecord = {
+  testedOnWindows: boolean;
+  readyToRender: boolean;
+  workerCommit: string;
+  updateMessage: string;
+  reportedAt: string;
+  checks: Array<{ name: string; status: "pass" | "fail" | "not_tested"; detail: string }>;
+};
+
+export function saveHostCheck(input: Omit<HostCheckRecord, "reportedAt">, root = process.cwd()) {
+  const { db } = kidsLocations(root);
+  const database = openKidsDb(db);
+  try {
+    ensureHostTable(database);
+    const reportedAt = new Date().toISOString();
+    const record: HostCheckRecord = { ...input, reportedAt };
+    database.prepare("INSERT INTO host_check (id, payload_json, reported_at) VALUES (1, ?, ?) ON CONFLICT(id) DO UPDATE SET payload_json = excluded.payload_json, reported_at = excluded.reported_at").run(JSON.stringify(record), reportedAt);
+    return record;
+  } finally {
+    database.close();
+  }
+}
+
+export function readHostCheck(root = process.cwd()): HostCheckRecord | null {
+  const { db } = kidsLocations(root);
+  const database = openKidsDb(db);
+  try {
+    ensureHostTable(database);
+    const row = database.prepare("SELECT payload_json FROM host_check WHERE id = 1").get() as { payload_json?: string } | undefined;
+    if (!row?.payload_json) return null;
+    const parsed = JSON.parse(row.payload_json) as HostCheckRecord;
+    if (typeof parsed.testedOnWindows !== "boolean" || !Array.isArray(parsed.checks)) return null;
+    return parsed;
+  } catch {
+    return null;
+  } finally {
+    database.close();
+  }
+}
+
+export function ensureTodayEpisode(now = new Date(), root = process.cwd()): StoredEpisode {
+  const { db, media } = kidsLocations(root);
+  const dayKey = dayKeyFrom(now);
+  const database = openKidsDb(db);
+  try {
+    const existing = database.prepare("SELECT payload_json, status, created_at, report_json FROM episodes WHERE day_key = ?").get(dayKey) as EpisodeRow | undefined;
+    if (existing) return storedFrom(existing, media, true);
+    const plan = composeEpisode(dayKey, "five");
+    const createdAt = now.toISOString();
+    try {
+      database.prepare("INSERT INTO episodes (id, day_key, stage, title, status, upload, payload_json, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?)").run(
+        plan.id,
+        dayKey,
+        plan.stage,
+        plan.title,
+        "queued",
+        0,
+        JSON.stringify(plan),
+        createdAt,
+      );
+    } catch {
+      const raced = database.prepare("SELECT payload_json, status, created_at, report_json FROM episodes WHERE day_key = ?").get(dayKey) as EpisodeRow | undefined;
+      if (raced) return storedFrom(raced, media, true);
+      throw new Error("Today's episode could not be queued.");
+    }
+    return storedFrom({ payload_json: JSON.stringify(plan), status: "queued", created_at: createdAt, report_json: null }, media, false);
+  } finally {
+    database.close();
+  }
+}
+
+export function episodeView(stored: StoredEpisode | null, now = new Date(), host: HostCheckRecord | null = null) {
   const stage = stored?.plan.stage ?? "five";
   const spec = STAGE_SPEC[stage];
+  const episodeReport = stored?.report?.diagnostic?.testedOnWindows ? stored.report : null;
+  const hostReport = host
+    ? { testedOnWindows: host.testedOnWindows, diagnostic: { testedOnWindows: host.testedOnWindows, readyToRender: host.readyToRender, checks: host.checks } }
+    : null;
   return {
     ready: Boolean(stored),
     dayKey: stored?.plan.dayKey ?? dayKeyFrom(now),
@@ -225,7 +300,9 @@ export function episodeView(stored: StoredEpisode | null, now = new Date()) {
     recovery: "Finished frames stay in the episode folder. A stopped render continues from the first missing frame, and a second render does not start while one is running.",
     render: renderLine(stored),
     productionStatus: stored?.status ?? "waiting",
-    hostCheck: hostCheckLine(stored?.report ?? null),
+    hostCheck: hostCheckLine(episodeReport || hostReport),
+    workerCommit: host?.workerCommit || stored?.report?.workerCommit || "",
+    updateMessage: host?.updateMessage || "",
   };
 }
 
@@ -234,8 +311,16 @@ export function kidsDeskStatus(now = new Date(), root = process.cwd()) {
   const database = openKidsDb(db);
   try {
     const row = database.prepare("SELECT status, report_json FROM episodes WHERE day_key = ?").get(dayKeyFrom(now)) as { status: string; report_json?: string | null } | undefined;
+    const host = readHostRow(database);
     if (!row) {
-      return { status: "waiting", testedOnWindows: null, readyToRender: null, workerCommit: null, hostCheck: "The Windows laptop has not sent a tool check yet." };
+      return {
+        status: "waiting",
+        testedOnWindows: host?.testedOnWindows ?? null,
+        readyToRender: host?.readyToRender ?? null,
+        workerCommit: host?.workerCommit || null,
+        updateMessage: host?.updateMessage || "",
+        hostCheck: hostCheckLine(hostReport(host)),
+      };
     }
     let report: KidsReport | null = null;
     if (row.report_json) {
@@ -247,10 +332,11 @@ export function kidsDeskStatus(now = new Date(), root = process.cwd()) {
     }
     return {
       status: row.status,
-      testedOnWindows: report?.testedOnWindows ?? null,
-      readyToRender: report?.diagnostic?.readyToRender ?? null,
-      workerCommit: report?.workerCommit || null,
-      hostCheck: hostCheckLine(report),
+      testedOnWindows: report?.testedOnWindows ?? host?.testedOnWindows ?? null,
+      readyToRender: report?.diagnostic?.readyToRender ?? host?.readyToRender ?? null,
+      workerCommit: host?.workerCommit || report?.workerCommit || null,
+      updateMessage: host?.updateMessage || "",
+      hostCheck: hostCheckLine(report?.diagnostic?.testedOnWindows ? report : hostReport(host)),
     };
   } finally {
     database.close();
@@ -297,7 +383,35 @@ function renderLine(stored: StoredEpisode | null) {
   return `${stored.framesDone} of ${stored.plan.frames} frames are on disk. The laptop Blender job keeps them and does not upload.`;
 }
 
-function hostCheckLine(report: KidsReport | null) {
+function ensureHostTable(database: ReturnType<typeof openKidsDb>) {
+  database.exec(`
+    CREATE TABLE IF NOT EXISTS host_check (
+      id INTEGER PRIMARY KEY CHECK (id = 1),
+      payload_json TEXT NOT NULL,
+      reported_at TEXT NOT NULL
+    )
+  `);
+}
+
+function readHostRow(database: ReturnType<typeof openKidsDb>) {
+  try {
+    ensureHostTable(database);
+    const row = database.prepare("SELECT payload_json FROM host_check WHERE id = 1").get() as { payload_json?: string } | undefined;
+    if (!row?.payload_json) return null;
+    const parsed = JSON.parse(row.payload_json) as HostCheckRecord;
+    if (typeof parsed.testedOnWindows !== "boolean" || !Array.isArray(parsed.checks)) return null;
+    return parsed;
+  } catch {
+    return null;
+  }
+}
+
+function hostReport(host: HostCheckRecord | null) {
+  if (!host) return null;
+  return { testedOnWindows: host.testedOnWindows, diagnostic: { testedOnWindows: host.testedOnWindows, readyToRender: host.readyToRender, checks: host.checks } };
+}
+
+function hostCheckLine(report: { diagnostic?: { testedOnWindows: boolean; checks: Array<{ name: string; status: string }> } } | null) {
   if (!report?.diagnostic) return "The Windows laptop has not sent a tool check yet.";
   if (!report.diagnostic.testedOnWindows) return "The last tool check did not run on Windows. Those results are not a laptop test.";
   const required = new Set(["blender", "ffmpeg", "ffprobe", "python", "dependencies", "piper", "storage", "write", "powershell", "renderDirectory"]);

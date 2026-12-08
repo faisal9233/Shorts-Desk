@@ -11,6 +11,7 @@ export async function runDeskLoop(input: {
   token: string;
   renderJob: (job: TopicJob) => Promise<PollResult>;
   prepareKids?: (episode: KidsEpisodePlan, options?: { startRender?: boolean }) => Promise<PollResult>;
+  reportHost?: () => { testedOnWindows: boolean; readyToRender: boolean; checks: Array<{ name: string; status: "pass" | "fail" | "not_tested"; detail: string }>; workerCommit?: string; updateMessage?: string };
   uploadLocal?: (upload: { videoId: string; accessToken: string }) => Promise<{ ok: boolean; youtubeVideoId?: string; url?: string; error?: string; quota?: boolean }>;
   label?: string;
   onHeartbeat?: (body: { dailyTarget?: number; resetGeneration?: string | null }) => void;
@@ -38,6 +39,7 @@ export async function runDeskLoop(input: {
         token: input.token,
         renderJob: input.renderJob,
         prepareKids: input.prepareKids,
+        reportHost: input.reportHost,
         uploadLocal: input.uploadLocal,
         label: input.label,
         onHeartbeat: input.onHeartbeat,

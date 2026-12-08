@@ -11,12 +11,12 @@ export function writeWorkerActivity(path: string, state: "idle" | "busy") {
 }
 
 export function workerCanUpdate(path: string, now = Date.now(), maxAgeMs = 120_000) {
+  void now;
+  void maxAgeMs;
   try {
-    const body = JSON.parse(readFileSync(path, "utf8")) as { state?: string; at?: string };
-    if (body.state !== "idle" || !body.at) return false;
-    const age = now - Date.parse(body.at);
-    return age >= 0 && age <= maxAgeMs;
+    const body = JSON.parse(readFileSync(path, "utf8")) as { state?: string };
+    return body.state !== "busy";
   } catch {
-    return false;
+    return true;
   }
 }

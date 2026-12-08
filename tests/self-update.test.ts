@@ -71,6 +71,8 @@ describe("automatic Shorts Desk updates", () => {
     expect(canonicalRepo("https://github.com/faisal9233/NexaPilot-AI.git")).toBeNull();
     expect(canonicalRepo("https://user:token@github.com/faisal9233/Shorts-Desk.git")).toBeNull();
     expect(protectedUpdatePath(".env")).toBe(true);
+    expect(protectedUpdatePath(".env.example")).toBe(false);
+    expect(protectedUpdatePath(".env.local")).toBe(true);
     expect(protectedUpdatePath("data/shorts.sqlite")).toBe(true);
     expect(protectedUpdatePath("data/oauth-backup.json")).toBe(true);
     expect(protectedUpdatePath("src/lib/shorts/oauth.ts")).toBe(false);
@@ -139,6 +141,34 @@ describe("automatic Shorts Desk updates", () => {
     expect(readFileSync(join(work, "data", "video.txt"), "utf8")).toBe("local video");
   });
 
+  it("allows an update when the only tracked difference is a Windows line ending", async () => {
+    const { work, other } = pair();
+    writeFileSync(join(work, "version.txt"), "1\r\n");
+    publish(other, "2");
+    const plan = await planDeskUpdate(work, async () => "success", { allowLocal: true });
+    expect(plan.action).toBe("update");
+    expect(readFileSync(join(work, "version.txt"), "utf8")).toBe("1\r\n");
+  });
+
+  it("fast-forwards when main is behind GitHub even if HEAD is not", async () => {
+    const plan = await planDeskUpdate("laptop-desk", async () => "success", {
+      allowLocal: true,
+      git: async (_cwd, args) => {
+        const command = args.join(" ");
+        if (command.startsWith("remote")) return { code: 0, stdout: "origin\t/tmp/shorts-desk (fetch)\n", stderr: "" };
+        if (command.startsWith("status")) return { code: 0, stdout: "", stderr: "" };
+        if (command.startsWith("fetch")) return { code: 0, stdout: "", stderr: "" };
+        if (command === "rev-parse HEAD") return { code: 0, stdout: "local-head\n", stderr: "" };
+        if (command.startsWith("rev-parse")) return { code: 0, stdout: "remote-main\n", stderr: "" };
+        if (command.includes("--is-ancestor HEAD")) return { code: 1, stdout: "", stderr: "" };
+        if (command.includes("--is-ancestor main")) return { code: 0, stdout: "", stderr: "" };
+        if (command.startsWith("diff --name-only")) return { code: 0, stdout: "src/worker.ts\n", stderr: "" };
+        return { code: 1, stdout: "", stderr: command };
+      },
+    });
+    expect(plan.action).toBe("update");
+  });
+
   it("does not download a failed check, a protected file, another project, or a dirty tree", async () => {
     const { work, other } = pair();
     publish(other, "2");
@@ -204,14 +234,16 @@ describe("automatic Shorts Desk updates", () => {
     expect(busy).toBeUndefined();
   });
 
-  it("treats a worker as updatable only while it is idle", () => {
+  it("does not update during a render, and a stale idle flag does not block recovery", () => {
     const dir = tempDir();
     const path = join(dir, "activity.json");
     writeWorkerActivity(path, "busy");
     expect(workerCanUpdate(path)).toBe(false);
+    expect(workerCanUpdate(path, Date.now() + 10 * 60 * 1000)).toBe(false);
     writeWorkerActivity(path, "idle");
     expect(workerCanUpdate(path)).toBe(true);
-    expect(workerCanUpdate(path, Date.now() + 10 * 60 * 1000)).toBe(false);
+    expect(workerCanUpdate(path, Date.now() + 10 * 60 * 1000)).toBe(true);
+    expect(workerCanUpdate(join(dir, "missing.json"))).toBe(true);
     expect(decideAfterExit({ code: 1, uptimeMs: 100, justUpdated: true, graceMs: 20_000 })).toBe("rollback");
     expect(decideAfterExit({ code: 1, uptimeMs: 100, justUpdated: false, graceMs: 20_000 })).toBe("restart");
     expect(decideAfterExit({ code: 0, uptimeMs: 100, justUpdated: false, graceMs: 20_000 })).toBe("restart");

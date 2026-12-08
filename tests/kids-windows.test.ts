@@ -4,7 +4,7 @@ import { tmpdir } from "os";
 import { join } from "path";
 import { afterEach, describe, expect, it } from "vitest";
 import { produceKidsOnWorker } from "../src/lib/shorts/kids/produce";
-import { queueDailyEpisode, recordKidsReport, todayJob } from "../src/lib/shorts/kids/service";
+import { ensureTodayEpisode, kidsDeskStatus, queueDailyEpisode, recordKidsReport, saveHostCheck, todayJob } from "../src/lib/shorts/kids/service";
 import { diagnoseKidsHost, parseWindowsDiagnostic, untouchedWindowsDiagnostic } from "../src/lib/shorts/kids/windows-diagnostic";
 
 const previousDb = process.env.SHORTS_KIDS_DB;
@@ -124,6 +124,32 @@ describe("kids windows diagnostics", () => {
     }, root);
     expect(done.accepted).toBe(true);
     expect(todayJob(now, root)).toBeNull();
+  });
+
+  it("restores today's missing episode once and shows a Windows check without a Shorts job", () => {
+    const root = useTemp();
+    const now = new Date("2026-12-08T04:00:00.000Z");
+    const first = ensureTodayEpisode(now, root);
+    const again = ensureTodayEpisode(now, root);
+    expect(first.duplicate).toBe(false);
+    expect(first.status).toBe("queued");
+    expect(first.plan.upload).toBe(false);
+    expect(again.duplicate).toBe(true);
+    expect(again.plan.id).toBe(first.plan.id);
+    saveHostCheck({
+      testedOnWindows: true,
+      readyToRender: false,
+      workerCommit: "e015095d15187d5027fd669528491e4baf88021d",
+      updateMessage: "An approved Shorts Desk update is ready.",
+      checks: [{ name: "blender", status: "fail", detail: "Blender 5.3 was not found. Nothing was rendered." }],
+    }, root);
+    const status = kidsDeskStatus(now, root);
+    expect(status.status).toBe("queued");
+    expect(status.testedOnWindows).toBe(true);
+    expect(status.readyToRender).toBe(false);
+    expect(status.hostCheck).toContain("blender");
+    expect(status.updateMessage).toContain("approved");
+    expect(todayJob(now, root)?.episode.upload).toBe(false);
   });
 
   it("does not start Blender from this Linux worker", () => {

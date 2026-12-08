@@ -23,6 +23,7 @@ export async function pollDesk(input: {
   fetchImpl?: typeof fetch;
   renderJob: (job: TopicJob) => Promise<PollResult>;
   prepareKids?: (episode: KidsEpisodePlan, options?: { startRender?: boolean }) => Promise<PollResult>;
+  reportHost?: () => { testedOnWindows: boolean; readyToRender: boolean; checks: Array<{ name: string; status: "pass" | "fail" | "not_tested"; detail: string }>; workerCommit?: string; updateMessage?: string };
   uploadLocal?: (upload: { videoId: string; accessToken: string }) => Promise<{ ok: boolean; youtubeVideoId?: string; url?: string; error?: string; quota?: boolean }>;
   label?: string;
   onHeartbeat?: (body: { dailyTarget?: number; resetGeneration?: string | null }) => void;
@@ -77,6 +78,17 @@ export async function pollDesk(input: {
     input.writeMirror?.(JSON.stringify(savedBackup));
   }
   if (typeof heartbeatBody?.dailyTarget === "number") input.onHeartbeat?.({ dailyTarget: heartbeatBody.dailyTarget });
+  if (input.reportHost) {
+    try {
+      await fetchImpl(`${root}/api/kids/diagnostic`, {
+        method: "POST",
+        headers,
+        body: JSON.stringify(input.reportHost()),
+      });
+    } catch {
+      // A tool report must not stop the Shorts queue or start a second render.
+    }
+  }
   const jobsResponse = await fetchImpl(`${root}/api/worker/jobs`, { headers });
   if (!jobsResponse.ok) return { ok: false as const, message: "The desk did not hand over a job." };
   const body = (await jobsResponse.json()) as { jobs?: TopicJob[] };

@@ -26,6 +26,8 @@ export type KidsEpisodeCard = {
   render: string;
   productionStatus: string;
   hostCheck: string;
+  workerCommit?: string;
+  updateMessage?: string;
 };
 
 export function KidsEpisode({ initial }: { initial: KidsEpisodeCard }) {
@@ -69,6 +71,8 @@ export function KidsEpisode({ initial }: { initial: KidsEpisodeCard }) {
       </Button>
       <p className="text-sm leading-6 text-muted" role="status">{notice || episode.render}</p>
       <p className="text-sm leading-6 text-muted">{episode.hostCheck}</p>
+      {episode.workerCommit ? <p className="text-sm leading-6 text-muted">Laptop commit {episode.workerCommit.slice(0, 12)}</p> : null}
+      {episode.updateMessage ? <p className="text-sm leading-6 text-muted">{episode.updateMessage}</p> : null}
       <dl className="grid gap-3 text-sm sm:grid-cols-2">
         <div>
           <dt className="text-muted">Stage</dt>

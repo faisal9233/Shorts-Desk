@@ -1,6 +1,6 @@
 import { z } from "zod";
 import { deskJson } from "@/lib/shorts/access";
-import { recordKidsReport, todayJob } from "@/lib/shorts/kids/service";
+import { ensureTodayEpisode, recordKidsReport, todayJob } from "@/lib/shorts/kids/service";
 import { workerAuthorized } from "@/lib/shorts/worker-link";
 
 const reportSchema = z.object({
@@ -27,6 +27,7 @@ export async function GET(request: Request) {
   if (!workerAuthorized(request.headers.get("authorization"), process.env.WORKER_TOKEN)) {
     return deskJson({ ok: false, message: "The worker token was not accepted." }, 401);
   }
+  ensureTodayEpisode();
   const job = todayJob();
   return deskJson({ ok: true, episode: job?.episode ?? null, upload: false });
 }

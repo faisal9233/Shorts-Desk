@@ -61,7 +61,7 @@ export function hasEmbeddedSecret(url: string) {
 export function protectedUpdatePath(file: string) {
   const path = file.replace(/\\/g, "/").replace(/^\.\//, "");
   if (!path || path === ".." || path.startsWith("../") || path.includes("/../")) return true;
-  if (path === ".env" || path.startsWith(".env.")) return true;
+  if (path === ".env" || (path.startsWith(".env.") && path !== ".env.example")) return true;
   if (path === "data" || path.startsWith("data/")) return true;
   if (path.endsWith(".pem")) return true;
   if (/nexapilot/i.test(path)) return true;
@@ -100,13 +100,25 @@ export function runGit(cwd: string, args: string[]) {
     });
     let stdout = "";
     let stderr = "";
+    let settled = false;
+    const finish = (result: GitResult) => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timer);
+      resolve(result);
+    };
+    const timer = setTimeout(() => {
+      child.kill();
+      finish({ code: 124, stdout, stderr: `${stderr}\nGit timed out.`.trim() });
+    }, 45_000);
     child.stdout.on("data", (chunk) => {
       stdout += String(chunk);
     });
     child.stderr.on("data", (chunk) => {
       stderr += String(chunk);
     });
-    child.on("close", (code) => resolve({ code: code ?? 1, stdout, stderr }));
+    child.on("close", (code) => finish({ code: code ?? 1, stdout, stderr }));
+    child.on("error", () => finish({ code: 1, stdout, stderr: stderr || "Git could not be started." }));
   });
 }
 
@@ -128,7 +140,12 @@ export async function planDeskUpdate(
     return { action: "blocked", message: embedded ? EMBEDDED : WRONG_REPO };
   }
   const status = await git(cwd, ["status", "--porcelain"]);
-  if (status.code !== 0 || hasTrackedEdits(status.stdout)) return { action: "blocked", message: DIRTY };
+  if (status.code !== 0) return { action: "blocked", message: DIRTY };
+  if (hasTrackedEdits(status.stdout)) {
+    const worktree = await git(cwd, ["diff", "--ignore-cr-at-eol", "--quiet"]);
+    const staged = await git(cwd, ["diff", "--cached", "--ignore-cr-at-eol", "--quiet"]);
+    if (worktree.code !== 0 || staged.code !== 0) return { action: "blocked", message: DIRTY };
+  }
   const fetched = await git(cwd, ["fetch", remote.name, "main"]);
   if (fetched.code !== 0) return { action: "wait", message: OFFLINE };
   const local = await git(cwd, ["rev-parse", "HEAD"]);
@@ -136,8 +153,9 @@ export async function planDeskUpdate(
   if (local.code !== 0 || target.code !== 0) return { action: "wait", message: OFFLINE };
   const to = target.stdout.trim();
   if (local.stdout.trim() === to) return { action: "current", message: CURRENT };
-  const ancestor = await git(cwd, ["merge-base", "--is-ancestor", "HEAD", `${remote.name}/main`]);
-  if (ancestor.code !== 0) return { action: "blocked", message: DIVERGED };
+  const headAncestor = await git(cwd, ["merge-base", "--is-ancestor", "HEAD", `${remote.name}/main`]);
+  const mainAncestor = headAncestor.code === 0 ? headAncestor : await git(cwd, ["merge-base", "--is-ancestor", "main", `${remote.name}/main`]);
+  if (mainAncestor.code !== 0) return { action: "blocked", message: DIVERGED };
   const names = await git(cwd, ["diff", "--name-only", "HEAD", `${remote.name}/main`]);
   if (names.code !== 0) return { action: "wait", message: OFFLINE };
   const files = names.stdout.split(/\r?\n/).map((file) => file.trim()).filter(Boolean);
@@ -243,6 +261,29 @@ function remoteAccepted(url: string, allowLocal: boolean) {
 
 function cleanPath(value: string) {
   return value.replace(/^\/+/, "").replace(/\.git$/, "").replace(/\/$/, "");
+}
+
+export function updateStatusPath(cwd: string) {
+  return join(cwd, "data", "worker-update-status.json");
+}
+
+export function writeUpdateStatus(cwd: string, status: { action: string; message: string; target?: string }) {
+  const path = updateStatusPath(cwd);
+  mkdirSync(join(cwd, "data"), { recursive: true });
+  writeFileSync(path, `${JSON.stringify({ ...status, at: new Date().toISOString() })}\n`, { mode: 0o600 });
+}
+
+export function readUpdateStatus(cwd = process.cwd()) {
+  try {
+    const body = JSON.parse(readFileSync(updateStatusPath(cwd), "utf8")) as { action?: string; message?: string; target?: string };
+    return {
+      action: typeof body.action === "string" ? body.action.slice(0, 40) : "",
+      message: typeof body.message === "string" ? body.message.slice(0, 500) : "",
+      target: typeof body.target === "string" ? body.target.slice(0, 80) : "",
+    };
+  } catch {
+    return { action: "", message: "", target: "" };
+  }
 }
 
 function recordPath(cwd: string) {
