@@ -60,8 +60,39 @@ export function saveEpisodeFiles(mediaRoot: string, plan: KidsEpisodePlan) {
   const musicPath = join(folder, "music.wav");
   if (!existsSync(storyPath)) writeFileSync(storyPath, JSON.stringify(plan, null, 2));
   if (!existsSync(narrationPath)) writeFileSync(narrationPath, plan.narration);
-  writeMusicWav(musicPath, plan.seconds);
   const renderPath = join(folder, "render.json");
+  if (plan.engine === "studio") {
+    // The studio pipeline narrates, mixes, renders, and checks the episode on the laptop.
+    if (!existsSync(renderPath)) {
+      writeFileSync(renderPath, JSON.stringify({
+        id: plan.id,
+        upload: false,
+        engine: "studio",
+        pipeline: "shorts_worker.kids.pipeline",
+        scene: "python/shorts_worker/kids/studio_scene.py",
+        spec: "episode.json",
+        timeline: "timeline.json",
+        framesDir: "frames",
+        output: "episode.mp4",
+        audio: "episode-audio.wav",
+        subtitles: "subtitles.srt",
+        status: "studio-status.json",
+        validation: "validation.json",
+        progress: "progress.json",
+        lock: "render.lock",
+        language: "hi",
+        quality: "final",
+        frames: plan.frames,
+        fps: plan.fps,
+        width: plan.width,
+        height: plan.height,
+        seconds: plan.seconds,
+        blender: "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+      }, null, 2));
+    }
+    return { folder, frames, storyPath, narrationPath, musicPath, renderPath };
+  }
+  writeMusicWav(musicPath, plan.seconds);
   if (!existsSync(renderPath)) {
     writeFileSync(renderPath, JSON.stringify({
       id: plan.id,

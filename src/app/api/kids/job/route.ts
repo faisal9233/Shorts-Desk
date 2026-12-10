@@ -12,6 +12,16 @@ const reportSchema = z.object({
   pictureSeconds: z.number().min(0).max(1000).optional(),
   audioSeconds: z.number().min(0).max(1000).optional(),
   workerCommit: z.string().regex(/^[0-9a-f]{7,40}$/i).optional(),
+  frames: z.number().int().min(1).max(14400).optional(),
+  validationOk: z.boolean().optional(),
+  outputPath: z.string().max(500).optional(),
+  quality: z.enum(["final", "draft", "preview"]).optional(),
+  stages: z.partialRecord(
+    z.enum(["story", "narration", "subtitles", "music", "render", "assemble", "validate"]),
+    z.object({ status: z.enum(["pending", "running", "done", "failed"]), detail: z.string().max(600).optional() }),
+  ).optional(),
+  voice: z.object({ engine: z.string().max(20), license: z.string().max(120), commercialUse: z.boolean() }).optional(),
+  checks: z.array(z.object({ name: z.string().max(60), ok: z.boolean(), detail: z.string().max(300) })).max(40).optional(),
   diagnostic: z.object({
     testedOnWindows: z.boolean(),
     readyToRender: z.boolean(),

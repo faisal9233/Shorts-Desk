@@ -93,6 +93,19 @@ foreach ($candidate in @("py", "python")) {
 }
 if (-not $python) { Fail "Python was not found. Nothing was rendered." }
 $env:PYTHONPATH = Join-Path $Root "python"
+
+# Hindi story episodes: the studio pipeline narrates, mixes, renders, assembles,
+# and checks the MP4 itself, with its own lock, disk check, and resume.
+if ([string]$manifest.engine -eq "studio") {
+  $quality = "final"
+  if ($env:KIDS_RENDER_QUALITY -match '^(final|draft|preview)$') { $quality = $env:KIDS_RENDER_QUALITY }
+  if ($python -eq "py") {
+    py -3 -m shorts_worker.kids.pipeline run $EpisodeDir --quality $quality
+  } else {
+    & $python -m shorts_worker.kids.pipeline run $EpisodeDir --quality $quality
+  }
+  exit $LASTEXITCODE
+}
 function Complete-IfReady {
   $env:KIDS_EPISODE = $EpisodeDir
   $mark = "import json, os, sys; from pathlib import Path; from shorts_worker.kids.jobs import mark_complete

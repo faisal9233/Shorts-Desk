@@ -81,16 +81,36 @@ ffmpeg -version
 
 FFmpeg and eSpeak NG fit a 16 GB laptop. Large local models stay uninstalled until the GPU and free disk are known.
 
-## Kids animation
+## Kids animation studio
 
-The Kids Desk queues one five-minute garden episode per day from the home button. YouTube upload stays off. The package is saved under `data/kids-episodes` on the machine that renders it, and it includes `render.json` for Blender 5.3. Finished PNGs stay in that episode folder. A second render does not start while one is running, and a stopped render continues from the first missing frame. When the worker starts, `diagnose-kids-host.ps1` checks Blender, FFmpeg, Python, storage, and Windows PowerShell. On any other system every one of those checks stays `not_tested`.
+**START DAILY AI RUN** on the home page queues one original Hindi story episode per day, 5 to 10 minutes long, 1920x1080, 16:9, 24 fps, H.264 video with AAC audio. A second press on the same day does nothing new (one episode per day). YouTube upload stays off.
 
-On the Windows laptop, the worker saves the package and starts the render in the background. It can also be run by hand from the Shorts Desk folder:
+What happens:
+
+1. **Story (desk).** The first run is the pilot, "The Little Rabbit and the Magical Tree" / "नन्हा खरगोश और जादुई पेड़" (`src/lib/shorts/kids/story-pilot.ts`). After that, `stories.ts` writes a new story each day from the kits in `story-kits.ts` (friendship, kindness, honesty, science, magic, helping, gratitude), never repeating a story used on another day. Every line is Hindi, with speaker, emotion, gestures, movement, and sound cues.
+2. **Narration (laptop).** `python/shorts_worker/kids/hindi_voice.py` speaks every line with the Piper Hindi voices `hi_IN-priyamvada-medium` (narrator, Lulu) and `hi_IN-pratham-medium` (Bunny, Pip, Momo, the tree), pitch-shifted per character. If no Piper Hindi voice is installed it falls back to espeak-ng Hindi. The English Lessac voice is never used for Hindi.
+3. **Timeline, subtitles, music (laptop).** `timeline.py` measures each spoken clip and times the episode from it (never padded; under 5 minutes is refused). It writes `subtitles.srt` and `subtitles.ass` (Hindi, Devanagari). `soundtrack.py` synthesizes original music per mood, ambience per place, and sound effects, then ducks the music under speech.
+4. **3D render (laptop).** `studio_scene.py` builds the sets (`studio_sets.py`: garden, forest, river, meadow, magic tree; morning, day, evening, night; rain, stars, fireflies) and the characters (`studio_assets.py`: Bunny with a blue scarf, Pip, Momo with an orange bandana, Lulu with a pink bow). Each frame is posed from `motion.py` (walk, run, hop, fly, sit, turn, wave, point, cheer, clap, nod, think, bow, blinking, emotions, lip sync) and framed by `camera.py` (wide, two-shot, medium, close, tree shots).
+5. **Assemble and check (laptop).** `pipeline.py` encodes the MP4 with burned-in Hindi subtitles plus a soft Hindi subtitle track, then checks codec, size, frame rate, frame count, duration, audio sync, black picture, frozen picture, silence, loudness, the voice language, and subtitle count and sync. Results go to `validation.json`. Frames are deleted only after every check passes; an MP4 is never deleted.
+
+The dashboard shows story, scenes, characters, narration, subtitles, music, render, worker, and final video, plus duration, resolution, output path, errors, checks, and history. An episode is marked complete only when a final-quality MP4 passed every check on the Windows laptop.
+
+Run the whole thing by hand on the laptop, from the Shorts Desk folder:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File .\python\shorts_worker\kids\render-episode.ps1 -EpisodeDir .\data\kids-episodes\<episode-id>
+$env:PYTHONPATH = "$PWD\python"
+py -3 -m shorts_worker.kids.pipeline run .\data\kids-episodes\<episode-id> --quality final
+py -3 -m shorts_worker.kids.pipeline status .\data\kids-episodes\<episode-id>
 ```
 
-The script is written for Windows PowerShell 5.1. It refuses a split frame range, does not read `.env`, does not open the Shorts database, and does not upload. Blender 5.3 renders only the missing PNG range. The finished MP4 stays in the episode folder. The dashboard marks the episode complete only after the worker reports matching picture and soundtrack durations from a check that actually ran on Windows.
+Steps can also run one at a time: `prepare`, `render`, `assemble`, `validate`. A stopped render continues from the last finished frame; a live lock stops a second render; Blender is retried twice per chunk; free disk space is checked before rendering. `--quality draft` (half size) and `--quality preview` (quarter size, no shadows) exist for quick checks on slow machines; neither can mark an episode complete.
 
-Prepared lengths are a 2-second opening, 30 seconds, 3 minutes, and 5 minutes. Anything longer is refused. Bunny leads the garden stories. Bunny's mouth uses the Piper phoneme list spread across each spoken line. Pip, Momo, and Lulu are built from `python/shorts_worker/kids/assets.py`.
+Laptop setup (once):
+
+- Blender 5.3 (or set `SHORTS_BLENDER`), FFmpeg, Python 3 with `pip install numpy`.
+- Hindi voices: set `KIDS_HINDI_VOICE_DOWNLOAD=1` before starting the worker once, and it downloads both voices (about 64 MB each) to `data\voices`, checking size and SHA-256. They are not downloaded without that setting. **Licence: CC BY-NC-SA 4.0, non-commercial.** Monetized use needs a different voice.
+- Optional: `KIDS_RENDER_WINDOW=07-10` starts new kids renders only between 7 and 10 AM Malaysia time. A running render is never stopped.
+
+`diagnose-kids-host.ps1` checks Blender, FFmpeg, Python with numpy and the studio modules, the Hindi voice, storage, and PowerShell. On any other system every check stays `not_tested`.
+
+The older garden stages (2-second preview, 30 seconds, 3 minutes, 5 minutes, using `friends_scene.py` and `render-episode.ps1`) still work as before.

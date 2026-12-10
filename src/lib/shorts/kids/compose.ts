@@ -1,8 +1,10 @@
 import { CHARACTERS, GARDEN, KIDS_FPS, KIDS_HEIGHT, KIDS_WIDTH, STAGE_SPEC, type KidsStage } from "./library";
 import { sgtParts } from "../time";
+import { ENGLISH_NAMES } from "./stories";
+import { CAST_IDS, estimateStorySeconds, type StoryPlan } from "./story-types";
 
 export type ScenePlan = {
-  action: "idle" | "walk" | "wave" | "look" | "sit";
+  action: "idle" | "walk" | "wave" | "look" | "sit" | "story";
   narration: string;
   seconds: number;
   camera: string;
@@ -27,6 +29,11 @@ export type KidsEpisodePlan = {
   scenes: ScenePlan[];
   narration: string;
   validatedStages: KidsStage[];
+  /** Story episodes only: the full Hindi script the laptop narrates and animates. */
+  story?: StoryPlan;
+  titleHi?: string;
+  language?: "hi" | "en";
+  engine?: "studio";
 };
 
 const STORIES: Array<{ title: string; summary: string; lines: [string, string, string, string, string] }> = [
@@ -108,6 +115,42 @@ export function composeEpisode(dayKey: string, stage: KidsStage = "preview"): Ki
     scenes,
     narration,
     validatedStages: [],
+  };
+}
+
+/** A Hindi story episode. Frames and seconds are estimates until the laptop narrates it. */
+export function composeStoryEpisode(dayKey: string, story: StoryPlan): KidsEpisodePlan {
+  const seconds = Math.round(estimateStorySeconds(story) * 1000) / 1000;
+  const scenes: ScenePlan[] = story.scenes.map((scene) => ({
+    action: "story",
+    narration: scene.lines.map((line) => line.text).join(" "),
+    seconds: Math.round((seconds / story.scenes.length) * 1000) / 1000,
+    camera: `${scene.place} (${scene.time})`,
+  }));
+  const cast = CAST_IDS.filter((who) => story.scenes.some((scene) => scene.cast.includes(who)));
+  return {
+    id: `kids-${dayKey}-${story.id}`.slice(0, 120),
+    dayKey,
+    title: story.titleEn,
+    titleHi: story.titleHi,
+    summary: story.summaryEn,
+    description: `${story.titleHi}\n${story.summaryHi}\n\n${story.summaryEn}\n\nMoral: ${story.moralEn}\nAn original Hindi kids episode made on this desk. Nothing is uploaded.`,
+    tags: ["kids animation", "Hindi", "बच्चों की कहानी", ...cast.map((who) => ENGLISH_NAMES[who]), story.theme],
+    stage: "story",
+    width: KIDS_WIDTH,
+    height: KIDS_HEIGHT,
+    fps: KIDS_FPS,
+    frames: Math.round(seconds * KIDS_FPS),
+    seconds,
+    upload: false,
+    characters: cast.map((who) => CHARACTERS[who]),
+    environment: GARDEN,
+    scenes,
+    narration: story.scenes.flatMap((scene) => scene.lines.map((line) => line.text)).join("\n"),
+    validatedStages: [],
+    story,
+    language: "hi",
+    engine: "studio",
   };
 }
 

@@ -2,7 +2,7 @@ export const KIDS_WIDTH = 1920;
 export const KIDS_HEIGHT = 1080;
 export const KIDS_FPS = 24;
 
-export const KIDS_STAGES = ["preview", "thirty", "chapter", "five", "feature"] as const;
+export const KIDS_STAGES = ["preview", "thirty", "chapter", "five", "feature", "story"] as const;
 export type KidsStage = (typeof KIDS_STAGES)[number];
 
 export const STAGE_SPEC: Record<KidsStage, { frames: number; seconds: number; label: string }> = {
@@ -11,7 +11,15 @@ export const STAGE_SPEC: Record<KidsStage, { frames: number; seconds: number; la
   chapter: { frames: 3 * 60 * 24, seconds: 180, label: "3-minute chapter" },
   five: { frames: 5 * 60 * 24, seconds: 300, label: "5-minute episode" },
   feature: { frames: 8 * 60 * 24, seconds: 480, label: "8-minute episode" },
+  // The Hindi story episode: the narrated length (5-10 minutes) is measured on the
+  // laptop, so these numbers are only the estimate until the worker reports back.
+  story: { frames: 7 * 60 * 24, seconds: 420, label: "Hindi story episode (5-10 minutes)" },
 };
+
+/** Stages whose length comes from the narrated story instead of a fixed frame count. */
+export function measuredStage(stage: KidsStage) {
+  return stage === "story";
+}
 
 export type CharacterSpec = {
   id: "bunny" | "pip" | "momo" | "lulu";

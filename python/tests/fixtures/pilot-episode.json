@@ -1,0 +1,860 @@
+{
+ "id": "pilot-fixture",
+ "upload": false,
+ "story": {
+  "id": "little-rabbit-magical-tree",
+  "kind": "pilot",
+  "theme": "kindness",
+  "hero": "bunny",
+  "titleEn": "The Little Rabbit and the Magical Tree",
+  "titleHi": "नन्हा खरगोश और जादुई पेड़",
+  "summaryEn": "Bunny sets out to wish for the biggest carrot. On the way he helps Lulu, Momo, and Pip, shares his carrots, and finally gives up his wish to bring the thirsty magical tree back to life.",
+  "summaryHi": "बनी सबसे बड़ी गाजर की इच्छा माँगने निकलता है, पर रास्ते में दोस्तों की मदद करता है और प्यासे जादुई पेड़ को फिर से जगा देता है।",
+  "moralEn": "Kindness and helping others are the greatest magic.",
+  "moralHi": "दया और मदद करना ही सबसे बड़ा जादू है।",
+  "language": "hi",
+  "scenes": [
+   {
+    "id": "s01-morning",
+    "place": "garden",
+    "time": "morning",
+    "mood": "gentle",
+    "cast": [
+     "bunny"
+    ],
+    "marks": {
+     "bunny": "left"
+    },
+    "lines": [
+     {
+      "speaker": "narrator",
+      "text": "एक सुंदर से बगीचे में, बनी नाम का एक नन्हा खरगोश रहता था।",
+      "emotion": "calm",
+      "focus": "bunny"
+     },
+     {
+      "speaker": "narrator",
+      "text": "उसके कान लंबे थे, नाक गुलाबी थी, और पूँछ रुई जैसी मुलायम थी।",
+      "emotion": "happy",
+      "focus": "bunny"
+     },
+     {
+      "speaker": "narrator",
+      "text": "हर सुबह बनी सूरज के साथ उठता, और फुदकता हुआ बाहर आता।",
+      "emotion": "happy",
+      "moves": [
+       {
+        "who": "bunny",
+        "action": "hop",
+        "to": "center"
+       }
+      ]
+     },
+     {
+      "speaker": "bunny",
+      "text": "सुप्रभात, प्यारे बगीचे! आज कितनी सुहानी धूप है!",
+      "emotion": "happy",
+      "gesture": "wave",
+      "look": "camera"
+     },
+     {
+      "speaker": "narrator",
+      "text": "बनी को गाजरें बहुत पसंद थीं, पर उससे भी ज़्यादा उसे अपने दोस्त पसंद थे।",
+      "emotion": "happy"
+     },
+     {
+      "speaker": "bunny",
+      "text": "आज मैं कुछ नया करूँगा, कुछ ऐसा जो पहले कभी नहीं किया!",
+      "emotion": "curious",
+      "gesture": "think"
+     }
+    ]
+   },
+   {
+    "id": "s02-pip-news",
+    "place": "garden",
+    "time": "morning",
+    "mood": "joy",
+    "cast": [
+     "bunny",
+     "pip"
+    ],
+    "marks": {
+     "bunny": "center",
+     "pip": "offRight"
+    },
+    "lines": [
+     {
+      "speaker": "narrator",
+      "text": "तभी आसमान से एक पीली-सी चिड़िया उड़ती हुई आई।",
+      "emotion": "surprised",
+      "moves": [
+       {
+        "who": "pip",
+        "action": "fly",
+        "to": "centerRight"
+       }
+      ],
+      "sfx": "whoosh"
+     },
+     {
+      "speaker": "pip",
+      "text": "बनी! बनी! तुमने वह बात सुनी?",
+      "emotion": "excited",
+      "look": "bunny"
+     },
+     {
+      "speaker": "bunny",
+      "text": "कौन-सी बात, पिप? जल्दी बताओ!",
+      "emotion": "curious",
+      "look": "pip",
+      "moves": [
+       {
+        "who": "bunny",
+        "action": "turn"
+       }
+      ]
+     },
+     {
+      "speaker": "pip",
+      "text": "जंगल के बीच में एक जादुई पेड़ है, जिसकी पत्तियाँ सोने जैसी चमकती हैं!",
+      "emotion": "excited",
+      "gesture": "point"
+     },
+     {
+      "speaker": "pip",
+      "text": "कहते हैं, वह पेड़ सच्चे दिल वाले की एक इच्छा पूरी करता है।",
+      "emotion": "calm"
+     },
+     {
+      "speaker": "bunny",
+      "text": "सच में? तब तो मैं दुनिया की सबसे बड़ी गाजर माँगूँगा!",
+      "emotion": "excited",
+      "gesture": "jump"
+     },
+     {
+      "speaker": "narrator",
+      "text": "बनी की आँखें खुशी से चमक उठीं।",
+      "emotion": "happy",
+      "focus": "bunny"
+     }
+    ]
+   },
+   {
+    "id": "s03-set-off",
+    "place": "garden",
+    "time": "morning",
+    "mood": "adventure",
+    "cast": [
+     "bunny",
+     "pip"
+    ],
+    "marks": {
+     "bunny": "center",
+     "pip": "centerRight"
+    },
+    "lines": [
+     {
+      "speaker": "bunny",
+      "text": "चलो पिप, हम अभी जादुई पेड़ को ढूँढने चलते हैं!",
+      "emotion": "proud",
+      "gesture": "point"
+     },
+     {
+      "speaker": "pip",
+      "text": "पर रास्ता लंबा है, और जंगल बहुत घना है।",
+      "emotion": "worried"
+     },
+     {
+      "speaker": "bunny",
+      "text": "कोई बात नहीं। मैं थैले में गाजरें रख लेता हूँ। रास्ते में भूख लगी, तो काम आएँगी।",
+      "emotion": "calm",
+      "gesture": "nod"
+     },
+     {
+      "speaker": "narrator",
+      "text": "बनी ने चार मीठी गाजरें थैले में रखीं, और दोनों दोस्त निकल पड़े।",
+      "emotion": "happy",
+      "moves": [
+       {
+        "who": "bunny",
+        "action": "hop",
+        "to": "offRight"
+       },
+       {
+        "who": "pip",
+        "action": "fly",
+        "to": "offRight"
+       }
+      ],
+      "sfx": "rustle"
+     }
+    ]
+   },
+   {
+    "id": "s04-lulu-lost",
+    "place": "forest",
+    "time": "day",
+    "mood": "gentle",
+    "cast": [
+     "bunny",
+     "pip",
+     "lulu"
+    ],
+    "marks": {
+     "bunny": "offLeft",
+     "pip": "offLeft",
+     "lulu": "right"
+    },
+    "lines": [
+     {
+      "speaker": "narrator",
+      "text": "जंगल में ऊँचे-ऊँचे पेड़ थे, और पत्तों के बीच से धूप छन-छनकर आ रही थी।",
+      "emotion": "calm",
+      "moves": [
+       {
+        "who": "bunny",
+        "action": "hop",
+        "to": "center"
+       },
+       {
+        "who": "pip",
+        "action": "fly",
+        "to": "centerLeft"
+       }
+      ]
+     },
+     {
+      "speaker": "narrator",
+      "text": "चलते-चलते, उन्हें किसी के सिसकने की आवाज़ सुनाई दी।",
+      "emotion": "curious"
+     },
+     {
+      "speaker": "narrator",
+      "text": "एक झाड़ी के पास, लूलू नाम की छोटी खरगोशनी बैठी रो रही थी।",
+      "emotion": "sad",
+      "focus": "lulu"
+     },
+     {
+      "speaker": "bunny",
+      "text": "अरे लूलू, तुम क्यों रो रही हो?",
+      "emotion": "worried",
+      "look": "lulu",
+      "moves": [
+       {
+        "who": "bunny",
+        "action": "walk",
+        "to": "centerRight"
+       }
+      ]
+     },
+     {
+      "speaker": "lulu",
+      "text": "मैं फूल चुनते-चुनते बहुत दूर आ गई, और अब मुझे घर का रास्ता नहीं मिल रहा।",
+      "emotion": "sad",
+      "look": "bunny"
+     },
+     {
+      "speaker": "bunny",
+      "text": "डरो मत, लूलू। तुम हमारे साथ चलो। लौटते समय हम तुम्हें घर छोड़ देंगे।",
+      "emotion": "calm",
+      "gesture": "nod"
+     },
+     {
+      "speaker": "lulu",
+      "text": "सच? धन्यवाद बनी! अब मुझे डर नहीं लग रहा।",
+      "emotion": "happy",
+      "gesture": "clap"
+     }
+    ]
+   },
+   {
+    "id": "s05-momo-basket",
+    "place": "river",
+    "time": "day",
+    "mood": "tense",
+    "cast": [
+     "bunny",
+     "pip",
+     "momo",
+     "lulu"
+    ],
+    "marks": {
+     "bunny": "offLeft",
+     "pip": "offLeft",
+     "lulu": "offLeft",
+     "momo": "right"
+    },
+    "lines": [
+     {
+      "speaker": "narrator",
+      "text": "थोड़ी दूर जाकर, वे एक बहती हुई नदी के किनारे पहुँचे।",
+      "emotion": "calm",
+      "moves": [
+       {
+        "who": "bunny",
+        "action": "hop",
+        "to": "left"
+       },
+       {
+        "who": "lulu",
+        "action": "hop",
+        "to": "centerLeft"
+       },
+       {
+        "who": "pip",
+        "action": "fly",
+        "to": "center"
+       }
+      ]
+     },
+     {
+      "speaker": "narrator",
+      "text": "वहाँ मोमो पांडा परेशान खड़ा था।",
+      "emotion": "worried",
+      "focus": "momo"
+     },
+     {
+      "speaker": "momo",
+      "text": "मेरी बाँस की टोकरी पानी में गिर गई, और बहती जा रही है!",
+      "emotion": "worried",
+      "gesture": "point"
+     },
+     {
+      "speaker": "lulu",
+      "text": "अरे! अब क्या करें? पानी तो बहुत तेज़ है।",
+      "emotion": "scared"
+     },
+     {
+      "speaker": "bunny",
+      "text": "रुको, मुझे सोचने दो... पिप, तुम तो उड़ सकते हो!",
+      "emotion": "curious",
+      "gesture": "think",
+      "look": "pip"
+     },
+     {
+      "speaker": "pip",
+      "text": "हाँ! मैं अभी टोकरी पकड़कर लाता हूँ!",
+      "emotion": "proud",
+      "moves": [
+       {
+        "who": "pip",
+        "action": "fly",
+        "to": "back"
+       }
+      ],
+      "sfx": "whoosh"
+     },
+     {
+      "speaker": "narrator",
+      "text": "पिप तेज़ी से उड़ा, उसने अपनी नन्ही चोंच से टोकरी पकड़ी, और उसे किनारे पर ले आया।",
+      "emotion": "excited",
+      "moves": [
+       {
+        "who": "pip",
+        "action": "fly",
+        "to": "centerRight"
+       }
+      ],
+      "sfx": "splash"
+     },
+     {
+      "speaker": "momo",
+      "text": "शाबाश पिप! तुम सबका बहुत-बहुत शुक्रिया!",
+      "emotion": "happy",
+      "gesture": "clap"
+     },
+     {
+      "speaker": "momo",
+      "text": "मैं भी तुम्हारे साथ जादुई पेड़ देखने चलूँगा।",
+      "emotion": "happy",
+      "gesture": "nod"
+     }
+    ]
+   },
+   {
+    "id": "s06-sharing",
+    "place": "forest",
+    "time": "day",
+    "mood": "gentle",
+    "cast": [
+     "bunny",
+     "pip",
+     "momo",
+     "lulu"
+    ],
+    "marks": {
+     "bunny": "offLeft",
+     "pip": "offLeft",
+     "lulu": "offLeft",
+     "momo": "offLeft"
+    },
+    "lines": [
+     {
+      "speaker": "narrator",
+      "text": "चारों दोस्त हँसते-गाते आगे बढ़े।",
+      "emotion": "happy",
+      "moves": [
+       {
+        "who": "all",
+        "action": "walk",
+        "to": "formation"
+       }
+      ]
+     },
+     {
+      "speaker": "narrator",
+      "text": "बहुत देर चलने के बाद, सब थक गए, और एक पेड़ के नीचे बैठ गए।",
+      "emotion": "calm",
+      "moves": [
+       {
+        "who": "bunny",
+        "action": "sit"
+       },
+       {
+        "who": "lulu",
+        "action": "sit"
+       },
+       {
+        "who": "momo",
+        "action": "sit"
+       }
+      ]
+     },
+     {
+      "speaker": "lulu",
+      "text": "मुझे तो बहुत भूख लगी है।",
+      "emotion": "sad"
+     },
+     {
+      "speaker": "momo",
+      "text": "मुझे भी। मेरी टोकरी तो खाली है।",
+      "emotion": "sad"
+     },
+     {
+      "speaker": "narrator",
+      "text": "बनी ने अपने थैले की ओर देखा। उसमें सिर्फ़ चार गाजरें थीं।",
+      "emotion": "curious",
+      "focus": "bunny"
+     },
+     {
+      "speaker": "bunny",
+      "text": "चलो, हम सब मिलकर खाते हैं। हर किसी के लिए एक-एक गाजर!",
+      "emotion": "happy",
+      "gesture": "clap",
+      "sfx": "crunch"
+     },
+     {
+      "speaker": "narrator",
+      "text": "सबने गाजरें बाँटकर खाईं। मिल-बाँटकर खाने से पेट ही नहीं, दिल भी भर गया।",
+      "emotion": "happy",
+      "sfx": "crunch"
+     }
+    ]
+   },
+   {
+    "id": "s07-dull-tree",
+    "place": "magic_tree",
+    "time": "evening",
+    "mood": "tense",
+    "cast": [
+     "bunny",
+     "pip",
+     "momo",
+     "lulu"
+    ],
+    "tree": "dull",
+    "marks": {
+     "bunny": "offLeft",
+     "pip": "offLeft",
+     "lulu": "offLeft",
+     "momo": "offLeft"
+    },
+    "lines": [
+     {
+      "speaker": "narrator",
+      "text": "आख़िरकार, वे जंगल के बीच एक खुली जगह पर पहुँचे।",
+      "emotion": "calm",
+      "moves": [
+       {
+        "who": "all",
+        "action": "walk",
+        "to": "formation"
+       }
+      ]
+     },
+     {
+      "speaker": "narrator",
+      "text": "वहाँ एक बहुत बड़ा, बहुत पुराना पेड़ खड़ा था।",
+      "emotion": "surprised",
+      "focus": "tree"
+     },
+     {
+      "speaker": "narrator",
+      "text": "पर उसकी पत्तियाँ सोने जैसी नहीं चमक रही थीं। वे सूखी और मुरझाई हुई थीं।",
+      "emotion": "sad",
+      "focus": "tree"
+     },
+     {
+      "speaker": "pip",
+      "text": "क्या यही जादुई पेड़ है? यह तो बहुत उदास लग रहा है।",
+      "emotion": "worried",
+      "look": "tree"
+     },
+     {
+      "speaker": "tree",
+      "text": "हाँ, बच्चो... मैं ही जादुई पेड़ हूँ।",
+      "emotion": "sad"
+     },
+     {
+      "speaker": "bunny",
+      "text": "अरे! पेड़ बोल रहा है!",
+      "emotion": "surprised",
+      "gesture": "jump",
+      "look": "tree"
+     },
+     {
+      "speaker": "tree",
+      "text": "पास का झरना सूख गया है। बहुत दिनों से मुझे पानी नहीं मिला। मेरा जादू कमज़ोर हो गया है।",
+      "emotion": "sad"
+     }
+    ]
+   },
+   {
+    "id": "s08-choice",
+    "place": "magic_tree",
+    "time": "evening",
+    "mood": "tense",
+    "cast": [
+     "bunny",
+     "pip",
+     "momo",
+     "lulu"
+    ],
+    "tree": "dull",
+    "marks": {
+     "bunny": "centerLeft",
+     "pip": "center",
+     "lulu": "left",
+     "momo": "centerRight"
+    },
+    "lines": [
+     {
+      "speaker": "lulu",
+      "text": "बनी, अब तुम्हारी इच्छा का क्या होगा? सबसे बड़ी गाजर?",
+      "emotion": "worried",
+      "look": "bunny"
+     },
+     {
+      "speaker": "narrator",
+      "text": "बनी ने सूखे पेड़ को देखा। फिर उसने अपने दोस्तों को देखा।",
+      "emotion": "calm",
+      "focus": "bunny"
+     },
+     {
+      "speaker": "bunny",
+      "text": "गाजर तो बाद में भी मिल जाएगी। पहले हमें इस पेड़ की मदद करनी चाहिए।",
+      "emotion": "calm",
+      "gesture": "think"
+     },
+     {
+      "speaker": "momo",
+      "text": "नदी ज़्यादा दूर नहीं है। मेरी टोकरी में हम पानी ला सकते हैं!",
+      "emotion": "proud",
+      "gesture": "nod"
+     },
+     {
+      "speaker": "lulu",
+      "text": "और हम टोकरी में बड़े-बड़े पत्ते बिछा देंगे, ताकि पानी न बहे!",
+      "emotion": "excited",
+      "gesture": "point"
+     },
+     {
+      "speaker": "pip",
+      "text": "तो फिर देर किस बात की? चलो!",
+      "emotion": "excited",
+      "gesture": "cheer",
+      "moves": [
+       {
+        "who": "all",
+        "action": "run",
+        "to": "offLeft"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "s09-carry-water",
+    "place": "river",
+    "time": "evening",
+    "mood": "adventure",
+    "cast": [
+     "bunny",
+     "pip",
+     "momo",
+     "lulu"
+    ],
+    "marks": {
+     "bunny": "offLeft",
+     "pip": "offLeft",
+     "lulu": "offLeft",
+     "momo": "offLeft"
+    },
+    "lines": [
+     {
+      "speaker": "narrator",
+      "text": "सब दोस्त दौड़ते हुए नदी पर पहुँचे।",
+      "emotion": "excited",
+      "moves": [
+       {
+        "who": "all",
+        "action": "run",
+        "to": "formation"
+       }
+      ]
+     },
+     {
+      "speaker": "narrator",
+      "text": "लूलू ने टोकरी में चौड़े पत्ते बिछाए, और मोमो ने उसे पानी से भर लिया।",
+      "emotion": "calm",
+      "focus": "momo",
+      "sfx": "splash"
+     },
+     {
+      "speaker": "narrator",
+      "text": "बनी और पिप ने भी पत्तों से बने छोटे कटोरों में पानी भरा।",
+      "emotion": "happy",
+      "sfx": "splash"
+     },
+     {
+      "speaker": "momo",
+      "text": "टोकरी भारी है, पर मैं ताकतवर हूँ! इसे मैं उठा लूँगा।",
+      "emotion": "proud",
+      "gesture": "cheer"
+     },
+     {
+      "speaker": "bunny",
+      "text": "हम सब साथ हैं, तो कोई काम मुश्किल नहीं!",
+      "emotion": "happy",
+      "gesture": "nod"
+     },
+     {
+      "speaker": "narrator",
+      "text": "बार-बार आकर, उन्होंने बहुत सारा पानी पेड़ तक पहुँचाया।",
+      "emotion": "proud",
+      "moves": [
+       {
+        "who": "all",
+        "action": "walk",
+        "to": "offRight"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "s10-revive",
+    "place": "magic_tree",
+    "time": "evening",
+    "mood": "magic",
+    "cast": [
+     "bunny",
+     "pip",
+     "momo",
+     "lulu"
+    ],
+    "tree": "reviving",
+    "marks": {
+     "bunny": "offLeft",
+     "pip": "offLeft",
+     "lulu": "offLeft",
+     "momo": "offLeft"
+    },
+    "lines": [
+     {
+      "speaker": "narrator",
+      "text": "दोस्तों ने पेड़ की जड़ों में ठंडा पानी डाला।",
+      "emotion": "calm",
+      "moves": [
+       {
+        "who": "all",
+        "action": "walk",
+        "to": "formation"
+       }
+      ],
+      "sfx": "splash"
+     },
+     {
+      "speaker": "narrator",
+      "text": "पहले कुछ नहीं हुआ... फिर पत्तियों में हल्की-सी रोशनी जगने लगी।",
+      "emotion": "surprised",
+      "focus": "tree",
+      "sfx": "chime"
+     },
+     {
+      "speaker": "narrator",
+      "text": "देखते ही देखते, पूरा पेड़ सुनहरी रोशनी से जगमगा उठा!",
+      "emotion": "excited",
+      "focus": "tree",
+      "sfx": "sparkle"
+     },
+     {
+      "speaker": "lulu",
+      "text": "वाह! कितना सुंदर!",
+      "emotion": "surprised",
+      "gesture": "clap",
+      "look": "tree"
+     },
+     {
+      "speaker": "pip",
+      "text": "हमने कर दिखाया! पेड़ फिर से जाग गया!",
+      "emotion": "excited",
+      "gesture": "cheer"
+     },
+     {
+      "speaker": "tree",
+      "text": "धन्यवाद, मेरे नन्हे दोस्तो। तुमने मुझे नई ज़िंदगी दी है।",
+      "emotion": "happy"
+     }
+    ]
+   },
+   {
+    "id": "s11-wish",
+    "place": "magic_tree",
+    "time": "night",
+    "mood": "magic",
+    "cast": [
+     "bunny",
+     "pip",
+     "momo",
+     "lulu"
+    ],
+    "tree": "glowing",
+    "marks": {
+     "bunny": "centerLeft",
+     "pip": "center",
+     "lulu": "left",
+     "momo": "centerRight"
+    },
+    "lines": [
+     {
+      "speaker": "tree",
+      "text": "बनी, अब तुम अपनी इच्छा माँग सकते हो।",
+      "emotion": "calm"
+     },
+     {
+      "speaker": "narrator",
+      "text": "सबकी नज़रें बनी पर थीं। क्या वह सबसे बड़ी गाजर माँगेगा?",
+      "emotion": "curious",
+      "focus": "bunny"
+     },
+     {
+      "speaker": "bunny",
+      "text": "जादुई पेड़, मेरी इच्छा है कि यह जंगल हमेशा हरा-भरा रहे, और मेरे सब दोस्त हमेशा खुश रहें।",
+      "emotion": "calm",
+      "look": "tree"
+     },
+     {
+      "speaker": "tree",
+      "text": "तुम्हारा दिल सच में सच्चा है, बनी। यही असली जादू है।",
+      "emotion": "happy"
+     },
+     {
+      "speaker": "narrator",
+      "text": "तभी पेड़ की डालियों से सुनहरे, मीठे फल नीचे गिरने लगे, सबके लिए।",
+      "emotion": "excited",
+      "focus": "tree",
+      "sfx": "pop"
+     },
+     {
+      "speaker": "momo",
+      "text": "इतने सारे फल! हम इन्हें पूरे जंगल में बाँटेंगे!",
+      "emotion": "excited",
+      "gesture": "clap"
+     },
+     {
+      "speaker": "tree",
+      "text": "याद रखना बच्चो, जब हम दूसरों की मदद करते हैं, तो खुशियाँ अपने आप लौटकर आती हैं।",
+      "emotion": "calm"
+     }
+    ]
+   },
+   {
+    "id": "s12-home",
+    "place": "meadow",
+    "time": "night",
+    "mood": "night",
+    "cast": [
+     "bunny",
+     "pip",
+     "momo",
+     "lulu"
+    ],
+    "marks": {
+     "bunny": "offLeft",
+     "pip": "offLeft",
+     "lulu": "offLeft",
+     "momo": "offLeft"
+    },
+    "lines": [
+     {
+      "speaker": "narrator",
+      "text": "उस रात, चारों दोस्त तारों के नीचे घर की ओर चल पड़े।",
+      "emotion": "calm",
+      "moves": [
+       {
+        "who": "all",
+        "action": "walk",
+        "to": "formation"
+       }
+      ]
+     },
+     {
+      "speaker": "narrator",
+      "text": "सबसे पहले उन्होंने लूलू को उसके घर छोड़ा, जैसा बनी ने वादा किया था।",
+      "emotion": "happy",
+      "focus": "lulu"
+     },
+     {
+      "speaker": "lulu",
+      "text": "शुभ रात्रि, दोस्तो! आज का दिन मैं कभी नहीं भूलूँगी!",
+      "emotion": "happy",
+      "gesture": "wave",
+      "moves": [
+       {
+        "who": "lulu",
+        "action": "hop",
+        "to": "offRight"
+       }
+      ]
+     },
+     {
+      "speaker": "bunny",
+      "text": "शुभ रात्रि, लूलू! कल फिर मिलेंगे!",
+      "emotion": "happy",
+      "gesture": "wave"
+     },
+     {
+      "speaker": "narrator",
+      "text": "बनी को सबसे बड़ी गाजर तो नहीं मिली, पर उसे कुछ उससे भी क़ीमती मिला: सच्चे दोस्त, और मदद करने की ख़ुशी।",
+      "emotion": "happy",
+      "focus": "bunny"
+     },
+     {
+      "speaker": "narrator",
+      "text": "तो बच्चो, आज की कहानी से हमने सीखा कि दया और मदद करना ही सबसे बड़ा जादू है।",
+      "emotion": "proud",
+      "look": "camera"
+     },
+     {
+      "speaker": "narrator",
+      "text": "क्या आप भी आज किसी की मदद करेंगे?",
+      "emotion": "happy",
+      "look": "camera"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -99,34 +99,31 @@ if (-not $python) {
     Add-Check "python" "fail" "Python did not report version 3."
   }
   $env:PYTHONPATH = Join-Path (Get-Location).Path "python"
-  $importArgs = @("-c", "import shorts_worker.kids.friends, shorts_worker.kids.resume, shorts_worker.kids.media")
+  $importArgs = @("-c", "import numpy, shorts_worker.kids.friends, shorts_worker.kids.resume, shorts_worker.kids.media, shorts_worker.kids.pipeline, shorts_worker.kids.timeline, shorts_worker.kids.soundtrack")
   if ($python -eq "py") { $importArgs = @("-3") + $importArgs }
   & $python @importArgs 2>&1 | Out-Null
   if ($LASTEXITCODE -eq 0) {
-    Add-Check "dependencies" "pass" "The kids story, resume, and media modules imported."
+    Add-Check "dependencies" "pass" "The kids studio modules and numpy imported."
   } else {
-    Add-Check "dependencies" "fail" "The kids Python modules did not import. Nothing was rendered."
+    Add-Check "dependencies" "fail" "The kids Python modules or numpy did not import (pip install numpy). Nothing was rendered."
   }
 }
 
+# Hindi narration: the studio speaks only with a Hindi voice (Piper hi_IN, or
+# espeak-ng Hindi as a last resort). The English Lessac voice is never used for Hindi.
 $voiceOk = $false
-$piper = Get-Command "piper" -ErrorAction SilentlyContinue
-$voice = $env:KIDS_PIPER_MODEL
-if (-not $voice -and $env:SHORTS_VOICE_DIR) {
-  $voice = Join-Path $env:SHORTS_VOICE_DIR "en_US-lessac-medium.onnx"
-}
-if (-not $voice) {
-  $voice = Join-Path (Join-Path (Join-Path (Get-Location).Path "data") "voices") "en_US-lessac-medium.onnx"
-}
-if ($piper -and (Test-Path -LiteralPath $voice)) {
-  $voiceItem = Get-Item -LiteralPath $voice
-  $voiceConfig = $voice + ".json"
-  if ($voiceItem.Length -gt 1000000 -and (Test-Path -LiteralPath $voiceConfig)) { $voiceOk = $true }
+$voiceText = ""
+if ($python) {
+  $voiceArgs = @("-c", "from shorts_worker.kids.hindi_voice import plan_voices; p = plan_voices(); print(p.engine + ' | ' + p.license + ' | ' + p.detail)")
+  if ($python -eq "py") { $voiceArgs = @("-3") + $voiceArgs }
+  $voiceText = (& $python @voiceArgs 2>&1 | Out-String).Trim()
+  if ($LASTEXITCODE -eq 0 -and $voiceText -match '^(piper|espeak) \|') { $voiceOk = $true }
 }
 if ($voiceOk) {
-  Add-Check "piper" "pass" "Piper and the local Lessac voice file are present."
+  if ($voiceText.Length -gt 300) { $voiceText = $voiceText.Substring(0, 300) }
+  Add-Check "piper" "pass" ("Hindi narration voice found: " + $voiceText)
 } else {
-  Add-Check "piper" "fail" "Piper or the local Lessac voice file was not found. Narration would not be spoken."
+  Add-Check "piper" "fail" "No Hindi narration voice was found (Piper hi_IN voice in data\voices). Narration would not be spoken."
 }
 
 $episodeRoot = Join-Path (Join-Path (Get-Location).Path "data") "kids-episodes"

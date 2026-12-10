@@ -78,3 +78,37 @@ def phonemes_for(text: str, model: str) -> list[str]:
     for sentence in sentences:
         phones.extend(sentence)
     return phones
+
+
+_DEVANAGARI_VOWELS = {
+    "अ": "ə", "आ": "a", "ा": "a", "इ": "i", "ि": "i", "ई": "i", "ी": "i",
+    "उ": "u", "ु": "u", "ऊ": "u", "ू": "u", "ए": "e", "े": "e", "ऐ": "ɛ", "ै": "ɛ",
+    "ओ": "o", "ो": "o", "औ": "ɔ", "ौ": "ɔ", "ऋ": "ɾi", "ृ": "ɾi",
+}
+_DEVANAGARI_LIPS = {"प": "p", "फ": "f", "ब": "b", "भ": "b", "म": "m", "व": "v"}
+_VIRAMA = "्"
+
+
+def devanagari_phonemes(text: str) -> list[str]:
+    """A rough phoneme list read straight from Hindi script, for when no phonemizer is installed.
+
+    Each consonant carries the inherent short vowel unless a vowel sign or virama follows it.
+    The list only drives mouth shapes; it is not used for speech.
+    """
+    phones: list[str] = []
+    chars = list(text)
+    for index, char in enumerate(chars):
+        following = chars[index + 1] if index + 1 < len(chars) else ""
+        if char in _DEVANAGARI_VOWELS:
+            phones.append(_DEVANAGARI_VOWELS[char])
+        elif "क" <= char <= "ह" or char in "क़ख़ग़ज़ड़ढ़फ़य़":
+            phones.append(_DEVANAGARI_LIPS.get(char, "t"))
+            if following not in _DEVANAGARI_VOWELS and following != _VIRAMA and following not in "़ंँः":
+                phones.append("ə")
+        elif char in "ंँ":
+            phones.append("n")
+        elif char.isspace():
+            phones.append(" ")
+        elif char in ",।!?.":
+            phones.append("," if char == "," else ".")
+    return phones

@@ -1,7 +1,9 @@
 import { join } from "path";
-import { composeEpisode, dayKeyFrom, type KidsEpisodePlan } from "./compose";
+import { composeEpisode, composeStoryEpisode, dayKeyFrom, type KidsEpisodePlan } from "./compose";
 import { assertKidsPath, openKidsDb } from "./db";
-import { nextStage, STAGE_SPEC } from "./library";
+import { measuredStage, nextStage, STAGE_SPEC } from "./library";
+import { storyForDay } from "./stories";
+import { MAX_EPISODE_SECONDS, MIN_EPISODE_SECONDS } from "./story-types";
 import { completedFrameCount, saveEpisodeFiles, validatePicture } from "./package";
 import type { KidsDiagnostic } from "./windows-diagnostic";
 
@@ -14,7 +16,18 @@ export type KidsReport = {
   audioSeconds?: number;
   workerCommit?: string;
   diagnostic?: KidsDiagnostic;
+  frames?: number;
+  validationOk?: boolean;
+  outputPath?: string;
+  quality?: "final" | "draft" | "preview";
+  stages?: Record<string, StudioStage>;
+  voice?: VoiceNote;
+  checks?: Array<{ name: string; ok: boolean; detail: string }>;
 };
+
+export type StudioStage = { status: "pending" | "running" | "done" | "failed"; detail?: string };
+export type VoiceNote = { engine: string; license: string; commercialUse: boolean };
+export const STUDIO_STAGES = ["story", "narration", "subtitles", "music", "render", "assemble", "validate"] as const;
 
 export type StoredEpisode = {
   plan: KidsEpisodePlan;
@@ -31,6 +44,25 @@ export function kidsLocations(root = process.cwd()) {
   assertKidsPath(db);
   assertKidsPath(media);
   return { db, media };
+}
+
+/** Story ids already used on other days, so a story is never repeated. */
+function usedStoryIds(database: ReturnType<typeof openKidsDb>, dayKey: string) {
+  const rows = database.prepare("SELECT payload_json FROM episodes WHERE stage = 'story' AND day_key <> ?").all(dayKey) as Array<{ payload_json: string }>;
+  const ids: string[] = [];
+  for (const row of rows) {
+    try {
+      const id = (JSON.parse(row.payload_json) as KidsEpisodePlan).story?.id;
+      if (id) ids.push(id);
+    } catch {
+      // A damaged row cannot block today's run.
+    }
+  }
+  return ids;
+}
+
+function dailyPlan(database: ReturnType<typeof openKidsDb>, dayKey: string) {
+  return composeStoryEpisode(dayKey, storyForDay(dayKey, usedStoryIds(database, dayKey)));
 }
 
 export function prepareToday(now = new Date(), root = process.cwd()): StoredEpisode {
@@ -109,9 +141,10 @@ export function queueDailyEpisode(now = new Date(), root = process.cwd()): Store
     const existing = database.prepare("SELECT payload_json, status, created_at, report_json FROM episodes WHERE day_key = ?").get(dayKey) as EpisodeRow | undefined;
     if (existing) {
       const current = storedFrom(existing, media, true);
-      const replacePreview = current.status === "prepared" && (current.plan.stage === "preview" || current.plan.stage === "five");
+      const replacePreview = current.status === "prepared" && ["preview", "five", "story"].includes(current.plan.stage);
       if (current.status === "blocked" || replacePreview) {
-        const plan = current.plan.stage === "five" ? current.plan : composeEpisode(dayKey, "five");
+        // A blocked story is retried as it is, so the laptop continues from its finished frames.
+        const plan = current.plan.stage === "story" ? current.plan : dailyPlan(database, dayKey);
         database.prepare("UPDATE episodes SET id = ?, stage = ?, title = ?, status = ?, upload = 0, payload_json = ? WHERE day_key = ?").run(
           plan.id,
           plan.stage,
@@ -125,7 +158,7 @@ export function queueDailyEpisode(now = new Date(), root = process.cwd()): Store
       }
       return current;
     }
-    const plan = composeEpisode(dayKey, "five");
+    const plan = dailyPlan(database, dayKey);
     const createdAt = now.toISOString();
     database.prepare("INSERT INTO episodes (id, day_key, stage, title, status, upload, payload_json, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?)").run(
       plan.id,
@@ -154,6 +187,13 @@ export function recordKidsReport(input: {
   audioSeconds?: number;
   workerCommit?: string;
   diagnostic?: KidsDiagnostic;
+  frames?: number;
+  validationOk?: boolean;
+  outputPath?: string;
+  quality?: "final" | "draft" | "preview";
+  stages?: Record<string, StudioStage>;
+  voice?: VoiceNote;
+  checks?: Array<{ name: string; ok: boolean; detail: string }>;
 }, root = process.cwd()) {
   const { db } = kidsLocations(root);
   const database = openKidsDb(db);
@@ -170,7 +210,21 @@ export function recordKidsReport(input: {
       audioSeconds: input.audioSeconds,
       workerCommit: input.workerCommit,
       diagnostic: input.diagnostic,
+      frames: input.frames,
+      validationOk: input.validationOk,
+      outputPath: input.outputPath,
+      quality: input.quality,
+      stages: input.stages,
+      voice: input.voice,
+      checks: input.checks,
     };
+    const measured = measuredStage(plan.stage);
+    if (measured && input.testedOnWindows && input.frames && input.frames !== plan.frames) {
+      // The narrated length is only known after the laptop speaks the story.
+      plan.frames = input.frames;
+      plan.seconds = Math.round((input.frames / plan.fps) * 1000) / 1000;
+      database.prepare("UPDATE episodes SET payload_json = ? WHERE id = ?").run(JSON.stringify(plan), input.id);
+    }
     if (!input.testedOnWindows) {
       database.prepare("UPDATE episodes SET report_json = ? WHERE id = ?").run(JSON.stringify(report), input.id);
       return { accepted: false as const, message: "The note was saved. The episode stays queued because Windows was not tested." };
@@ -183,10 +237,16 @@ export function recordKidsReport(input: {
       const expected = plan.frames / plan.fps;
       const picture = Number(input.pictureSeconds);
       const sound = Number(input.audioSeconds);
-      const matched = input.framesDone === plan.frames && Math.abs(picture - expected) <= 0.15 && Math.abs(sound - expected) <= 0.15;
+      const lengthOk = !measured || (expected >= MIN_EPISODE_SECONDS && expected <= MAX_EPISODE_SECONDS);
+      const checked = !measured || (input.validationOk === true && input.quality === "final");
+      const matched = lengthOk && checked && input.framesDone === plan.frames && Math.abs(picture - expected) <= 0.15 && Math.abs(sound - expected) <= 0.15;
       if (!matched) {
         report.status = "blocked";
-        report.message = "The episode was not marked complete. The picture or soundtrack did not match the frame count.";
+        report.message = !lengthOk
+          ? `The episode was not marked complete. It lasts ${expected.toFixed(1)} seconds; story episodes must be 5 to 10 minutes.`
+          : !checked
+            ? "The episode was not marked complete. The final-quality MP4 did not pass every check."
+            : "The episode was not marked complete. The picture or soundtrack did not match the frame count.";
         database.prepare("UPDATE episodes SET status = ?, report_json = ? WHERE id = ?").run("blocked", JSON.stringify(report), input.id);
         return { accepted: false as const, message: report.message };
       }
@@ -248,7 +308,7 @@ export function ensureTodayEpisode(now = new Date(), root = process.cwd()): Stor
   try {
     const existing = database.prepare("SELECT payload_json, status, created_at, report_json FROM episodes WHERE day_key = ?").get(dayKey) as EpisodeRow | undefined;
     if (existing) return storedFrom(existing, media, true);
-    const plan = composeEpisode(dayKey, "five");
+    const plan = dailyPlan(database, dayKey);
     const createdAt = now.toISOString();
     try {
       database.prepare("INSERT INTO episodes (id, day_key, stage, title, status, upload, payload_json, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?)").run(
@@ -272,9 +332,94 @@ export function ensureTodayEpisode(now = new Date(), root = process.cwd()): Stor
   }
 }
 
-export function episodeView(stored: StoredEpisode | null, now = new Date(), host: HostCheckRecord | null = null) {
-  const stage = stored?.plan.stage ?? "five";
+export type HistoryEntry = {
+  dayKey: string;
+  id: string;
+  title: string;
+  titleHi: string;
+  stage: string;
+  status: string;
+  seconds: number;
+  outputPath: string;
+  createdAt: string;
+};
+
+export function listHistory(limit = 14, root = process.cwd()): HistoryEntry[] {
+  const { db } = kidsLocations(root);
+  const database = openKidsDb(db);
+  try {
+    const rows = database.prepare("SELECT day_key, payload_json, status, created_at, report_json FROM episodes ORDER BY day_key DESC LIMIT ?").all(limit) as Array<EpisodeRow & { day_key: string }>;
+    return rows.flatMap((row) => {
+      try {
+        const plan = JSON.parse(row.payload_json) as KidsEpisodePlan;
+        const report = row.report_json ? (JSON.parse(row.report_json) as KidsReport) : null;
+        return [{
+          dayKey: String(row.day_key),
+          id: plan.id,
+          title: plan.title,
+          titleHi: plan.titleHi ?? "",
+          stage: plan.stage,
+          status: row.status,
+          seconds: plan.seconds,
+          outputPath: row.status === "validated" ? report?.outputPath ?? "" : "",
+          createdAt: String(row.created_at),
+        }];
+      } catch {
+        return [];
+      }
+    });
+  } finally {
+    database.close();
+  }
+}
+
+type PipelineItem = { key: string; label: string; status: "waiting" | "running" | "done" | "failed"; detail: string };
+
+function studioPipeline(stored: StoredEpisode | null, host: HostCheckRecord | null): PipelineItem[] {
+  const plan = stored?.plan;
+  const story = plan?.story;
+  const stages = stored?.report?.stages ?? {};
+  const fromStage = (key: string, label: string, waiting: string): PipelineItem => {
+    const entry = stages[key];
+    if (!entry || entry.status === "pending") return { key, label, status: "waiting", detail: waiting };
+    return { key, label, status: entry.status, detail: entry.detail ?? "" };
+  };
+  const lines = story ? story.scenes.reduce((sum, scene) => sum + scene.lines.length, 0) : 0;
+  const places = story ? Array.from(new Set(story.scenes.map((scene) => scene.place.replace("_", " ")))).join(", ") : "";
+  const workerOk = host?.testedOnWindows && host.readyToRender;
+  const validated = stored?.status === "validated";
+  return [
+    story
+      ? { key: "story", label: "Story", status: "done", detail: `${story.titleHi} (${story.titleEn}), ${lines} Hindi lines` }
+      : { key: "story", label: "Story", status: "waiting", detail: "Press START DAILY AI RUN to write today's story." },
+    story
+      ? { key: "scenes", label: "Scenes", status: "done", detail: `${story.scenes.length} scenes: ${places}` }
+      : { key: "scenes", label: "Scenes", status: "waiting", detail: "" },
+    plan
+      ? { key: "characters", label: "Characters", status: "done", detail: plan.characters.map((character) => character.name).join(", ") }
+      : { key: "characters", label: "Characters", status: "waiting", detail: "" },
+    fromStage("narration", "Hindi narration", "The laptop speaks the lines with the Hindi Piper voices."),
+    fromStage("subtitles", "Hindi subtitles", "Written from the measured narration timings."),
+    fromStage("music", "Music and sound effects", "Original music, ambience, and effects are mixed on the laptop."),
+    fromStage("render", "3D render", "Blender renders 1920x1080 frames at 24 fps."),
+    {
+      key: "worker",
+      label: "Windows worker",
+      status: !host ? "waiting" : workerOk ? "done" : "failed",
+      detail: !host ? "The laptop has not checked in yet." : workerOk ? `Ready${host.workerCommit ? ` (${host.workerCommit.slice(0, 7)})` : ""}` : "The last laptop check did not pass.",
+    },
+    validated
+      ? { key: "video", label: "Final video", status: "done", detail: stored?.report?.outputPath || "Saved on the laptop." }
+      : stored?.report?.stages?.validate?.status === "failed"
+        ? { key: "video", label: "Final video", status: "failed", detail: stages.validate?.detail ?? "" }
+        : fromStage("assemble", "Final video", "H.264 + AAC MP4, checked before it is marked complete."),
+  ];
+}
+
+export function episodeView(stored: StoredEpisode | null, now = new Date(), host: HostCheckRecord | null = null, history: HistoryEntry[] = []) {
+  const stage = stored?.plan.stage ?? "story";
   const spec = STAGE_SPEC[stage];
+  const measured = measuredStage(stage);
   const episodeReport = stored?.report?.diagnostic?.testedOnWindows ? stored.report : null;
   const hostReport = host
     ? { testedOnWindows: host.testedOnWindows, diagnostic: { testedOnWindows: host.testedOnWindows, readyToRender: host.readyToRender, checks: host.checks } }
@@ -287,9 +432,21 @@ export function episodeView(stored: StoredEpisode | null, now = new Date(), host
     summary: stored?.plan.summary ?? "",
     stage,
     stageLabel: spec.label,
-    frames: spec.frames,
+    frames: measured && stored ? stored.plan.frames : spec.frames,
     framesDone: stored?.framesDone ?? 0,
-    seconds: spec.seconds,
+    seconds: measured && stored ? stored.plan.seconds : spec.seconds,
+    measuredLength: measured && Boolean(stored?.report?.frames),
+    titleHi: stored?.plan.titleHi ?? "",
+    language: stored?.plan.language ?? "en",
+    moralHi: stored?.plan.story?.moralHi ?? "",
+    resolution: "1920x1080, 16:9, 24 fps, H.264 + AAC",
+    outputPath: stored?.report?.outputPath ?? "",
+    quality: stored?.report?.quality ?? "",
+    voice: stored?.report?.voice ?? null,
+    checks: stored?.report?.checks ?? [],
+    error: stored?.status === "blocked" ? stored.report?.message ?? "" : "",
+    pipeline: studioPipeline(stored, host),
+    history,
     upload: false as const,
     duplicate: stored?.duplicate ?? false,
     scenes: stored?.plan.scenes ?? [],

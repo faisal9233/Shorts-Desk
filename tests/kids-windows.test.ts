@@ -66,27 +66,35 @@ describe("kids windows diagnostics", () => {
     expect(parseWindowsDiagnostic("not json").testedOnWindows).toBe(false);
   });
 
-  it("queues one five-minute episode and refuses a completion that was not checked", () => {
+  it("queues one Hindi story episode and refuses a completion that was not checked", () => {
     const root = useTemp();
     const now = new Date("2026-12-08T02:00:00.000Z");
     const first = queueDailyEpisode(now, root);
     const again = queueDailyEpisode(now, root);
     expect(first.duplicate).toBe(false);
     expect(first.status).toBe("queued");
-    expect(first.plan.stage).toBe("five");
-    expect(first.plan.frames).toBe(7200);
+    expect(first.plan.stage).toBe("story");
+    expect(first.plan.story?.id).toBe("little-rabbit-magical-tree");
+    expect(first.plan.titleHi).toBe("नन्हा खरगोश और जादुई पेड़");
+    expect(first.plan.seconds).toBeGreaterThanOrEqual(300);
+    expect(first.plan.seconds).toBeLessThanOrEqual(600);
     expect(first.plan.upload).toBe(false);
     expect(first.plan.characters.map((character) => character.name)).toEqual(["Bunny", "Pip", "Momo", "Lulu"]);
     expect(again.duplicate).toBe(true);
     expect(todayJob(now, root)?.episode.id).toBe(first.plan.id);
+    const frames = 9745;
+    const seconds = frames / 24;
     const note = recordKidsReport({
       id: first.plan.id,
       status: "complete",
-      framesDone: 7200,
+      framesDone: frames,
+      frames,
       message: "done",
       testedOnWindows: false,
-      pictureSeconds: 300,
-      audioSeconds: 300,
+      pictureSeconds: seconds,
+      audioSeconds: seconds,
+      validationOk: true,
+      quality: "final",
     }, root);
     expect(note.accepted).toBe(false);
     expect(todayJob(now, root)?.status).toBe("queued");
@@ -100,30 +108,57 @@ describe("kids windows diagnostics", () => {
     }, root);
     expect(noted.accepted).toBe(true);
     expect(todayJob(now, root)?.status).toBe("queued");
-    const short = recordKidsReport({
+    const unchecked = recordKidsReport({
       id: first.plan.id,
       status: "complete",
-      framesDone: 10,
-      message: "short",
+      framesDone: frames,
+      frames,
+      message: "draft only",
       testedOnWindows: true,
-      pictureSeconds: 1,
-      audioSeconds: 1,
+      pictureSeconds: seconds,
+      audioSeconds: seconds,
+      validationOk: true,
+      quality: "draft",
     }, root);
-    expect(short.accepted).toBe(false);
+    expect(unchecked.accepted).toBe(false);
+    expect(unchecked.message).toContain("final-quality");
     expect(todayJob(now, root)).toBeNull();
     const retry = queueDailyEpisode(now, root);
     expect(retry.status).toBe("queued");
+    expect(retry.plan.story?.id).toBe(first.plan.story?.id);
+    const short = recordKidsReport({
+      id: first.plan.id,
+      status: "complete",
+      framesDone: 2400,
+      frames: 2400,
+      message: "short",
+      testedOnWindows: true,
+      pictureSeconds: 100,
+      audioSeconds: 100,
+      validationOk: true,
+      quality: "final",
+    }, root);
+    expect(short.accepted).toBe(false);
+    expect(short.message).toContain("5 to 10 minutes");
+    queueDailyEpisode(now, root);
     const done = recordKidsReport({
       id: first.plan.id,
       status: "complete",
-      framesDone: 7200,
+      framesDone: frames,
+      frames,
       message: "checked",
       testedOnWindows: true,
-      pictureSeconds: 300,
-      audioSeconds: 300,
+      pictureSeconds: seconds,
+      audioSeconds: seconds,
+      validationOk: true,
+      quality: "final",
+      outputPath: "C:\\Shorts-Desk\\data\\kids-episodes\\episode.mp4",
     }, root);
     expect(done.accepted).toBe(true);
     expect(todayJob(now, root)).toBeNull();
+    const nextDay = queueDailyEpisode(new Date("2026-12-09T02:00:00.000Z"), root);
+    expect(nextDay.plan.stage).toBe("story");
+    expect(nextDay.plan.story?.id).not.toBe(first.plan.story?.id);
   });
 
   it("restores today's missing episode once and shows a Windows check without a Shorts job", () => {

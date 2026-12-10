@@ -59,4 +59,8 @@ jobs:
       - run: npm run typecheck
       - run: npm run lint
       - run: npm test
+      - name: Kids studio Python checks
+        run: |
+          python3 -m pip install --disable-pip-version-check numpy pytest
+          python3 -m pytest python/tests -q
       - run: npm run build
