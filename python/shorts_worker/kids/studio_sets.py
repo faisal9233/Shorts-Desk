@@ -184,10 +184,10 @@ def _fireflies(rng: random.Random, count: int) -> list:
 
 
 def _rain(rng: random.Random) -> list:
-    streak_mat = material("Rain", (0.8, 0.85, 0.95, 1), 0.2, emission=0.6)
+    streak_mat = material("Rain", (0.8, 0.85, 0.95, 1), 0.2, emission=0.3)
     drops = []
     for index in range(220):
-        drop = obj(f"Rain{index}", mesh_cone(0.006, 0.006, 4), streak_mat, (0, 0, 0), (1, 1, 0.35))
+        drop = obj(f"Rain{index}", mesh_cone(0.0035, 0.0035, 4), streak_mat, (0, 0, 0), (1, 1, 0.22))
         drop["home"] = (rng.uniform(-7, 7), rng.uniform(-5, 4.5), rng.uniform(0, 7))
         drops.append(drop)
     return drops
