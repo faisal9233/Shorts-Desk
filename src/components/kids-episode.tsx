@@ -151,8 +151,8 @@ export function KidsEpisode({ initial }: { initial: KidsEpisodeCard }) {
           <dt className="text-muted">Narration voice</dt>
           <dd>
             {episode.voice
-              ? `${episode.voice.engine === "piper" ? "Piper Hindi" : "espeak-ng Hindi"}. Licence: ${episode.voice.license}.`
-              : "Piper Hindi voices (hi_IN). Licence CC BY-NC-SA 4.0, non-commercial."}
+              ? `${({ kokoro: "Kokoro Hindi", piper: "Piper Hindi" } as Record<string, string>)[episode.voice.engine] ?? "espeak-ng Hindi"}. Licence: ${episode.voice.license}.${episode.voice.commercialUse ? "" : " Not for a monetized channel."}`
+              : "Kokoro Hindi voices (Apache 2.0, commercial use allowed) when installed; otherwise Piper Hindi (CC BY-NC-SA 4.0, non-commercial)."}
           </dd>
         </div>
         <div>

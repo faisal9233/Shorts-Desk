@@ -9,7 +9,7 @@ holding the terms could not be reached from the cloud session and is listed as a
 
 | Voice / model | Licence of the model | Training data | Commercial use | Size | Status |
 |---|---|---|---|---|---|
-| **Kokoro-82M** (hexgrad), Hindi voices `hf_alpha`, `hf_beta`, `hm_omega`, `hm_psi` | Apache 2.0 (model card, licence field, and GitHub repo) | Card: "trained exclusively on permissive/non-copyrighted audio data" plus listed CC BY sets | **Yes** (Apache 2.0) | ONNX: 325 MB full, 92 MB quantized; each voice 0.5 MB | **Recommended to evaluate.** Hindi voices are graded **C** by the author (small amount of data); quality must be judged by ear. Uses eSpeak NG (GPL program) only to turn text into phonemes; the audio is not GPL. |
+| **Kokoro-82M** (hexgrad), Hindi voices `hf_alpha`, `hf_beta`, `hm_omega`, `hm_psi` | Apache 2.0 (model card, licence field, and GitHub repo) | Card: "trained exclusively on permissive/non-copyrighted audio data" plus listed CC BY sets | **Yes** (Apache 2.0) | ONNX: 325 MB full, 92 MB quantized; each voice 0.5 MB | **Integrated: the studio's default voice** (listening test approved 2026-12-11). Hindi voices are graded **C** by the author (small amount of data); quality must be judged by ear. Uses eSpeak NG (GPL program) only to turn text into phonemes; the audio is not GPL. |
 | SYSPIN Hindi Female / Male VITS (`SYSPIN/tts_vits_coquiai_Hindi*`) | CC BY 4.0 (Hugging Face licence field) | SYSPIN corpus, IISc / SPIRE Lab | Probably yes, **with attribution** | 333 MB each, TorchScript (needs PyTorch) | **Not verified**: the corpus licence page (spiredatasets.ee.iisc.ac.in) was not reachable from this session. The model card has no text beyond the licence tag. |
 | Piper `hi_IN-priyamvada-medium`, `hi_IN-pratham-medium` (in use today) | Voice card: dataset licence CC BY-NC-SA 4.0 | AI4Bharat indic corpus | **No** (non-commercial) | 64 MB each | Blocked when `KIDS_COMMERCIAL_USE=1`. |
 | Piper `hi_IN-rohan-medium` | Voice card points to the IIT Madras "License For Use of Indic TTS" | IndicTTS Hindi Mono Male | Unknown | 63 MB | **Not verified**: www.iitm.ac.in was not reachable. Treated as not commercial. |
@@ -64,8 +64,16 @@ Measured (no listening possible in the cloud session):
   the open question: `kokoro-listening-test.mp4` (A = Piper, B = Kokoro, 10 pilot lines) is the
   test for a human listener.
 
-Not done until the listening verdict: no Kokoro engine in `hindi_voice.py`, no entry in
-`VOICE_LICENSES`, and no change to the default voice.
+## Integration (2026-12-11, after the listening test was approved)
+
+- `hindi_voice.py` has a `kokoro` engine and prefers it to Piper and eSpeak NG. Files are used
+  only if all five match their published size and SHA-256.
+- `VOICE_LICENSES` records `kokoro-82m-v1.0` and the four voices as Apache 2.0, commercial use
+  allowed, so `KIDS_COMMERCIAL_USE=1` accepts Kokoro and validation passes the licence check.
+- Lines are levelled to −15 dBFS RMS with a −1 dBFS peak ceiling; "।" becomes a sentence pause.
+- The Windows worker downloads the files only with `KIDS_KOKORO_DOWNLOAD=1`.
+- Cloud check on the pilot: 79 lines, 390.5 s timeline, subtitles 79/79 in sync, licence check
+  passes in commercial mode. Not run: Kokoro on Windows, and a full render with this voice.
 
 This is a technical licence reading, not legal advice. For a monetized channel, keep a copy of
 each licence with the episode files.

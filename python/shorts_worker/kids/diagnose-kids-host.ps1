@@ -109,21 +109,21 @@ if (-not $python) {
   }
 }
 
-# Hindi narration: the studio speaks only with a Hindi voice (Piper hi_IN, or
-# espeak-ng Hindi as a last resort). The English Lessac voice is never used for Hindi.
+# Hindi narration: the studio speaks only with a Hindi voice (Kokoro Hindi, Piper hi_IN,
+# or espeak-ng Hindi as a last resort). The English Lessac voice is never used for Hindi.
 $voiceOk = $false
 $voiceText = ""
 if ($python) {
   $voiceArgs = @("-c", "from shorts_worker.kids.hindi_voice import plan_voices; p = plan_voices(); print(p.engine + ' | ' + p.license + ' | ' + p.detail)")
   if ($python -eq "py") { $voiceArgs = @("-3") + $voiceArgs }
   $voiceText = (& $python @voiceArgs 2>&1 | Out-String).Trim()
-  if ($LASTEXITCODE -eq 0 -and $voiceText -match '^(piper|espeak) \|') { $voiceOk = $true }
+  if ($LASTEXITCODE -eq 0 -and $voiceText -match '^(kokoro|piper|espeak) \|') { $voiceOk = $true }
 }
 if ($voiceOk) {
   if ($voiceText.Length -gt 300) { $voiceText = $voiceText.Substring(0, 300) }
   Add-Check "piper" "pass" ("Hindi narration voice found: " + $voiceText)
 } else {
-  Add-Check "piper" "fail" "No Hindi narration voice was found (Piper hi_IN voice in data\voices). Narration would not be spoken."
+  Add-Check "piper" "fail" "No Hindi narration voice was found (Kokoro in data\voices\kokoro, or a Piper hi_IN voice in data\voices). Narration would not be spoken."
 }
 
 $episodeRoot = Join-Path (Join-Path (Get-Location).Path "data") "kids-episodes"

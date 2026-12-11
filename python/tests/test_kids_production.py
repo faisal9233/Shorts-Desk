@@ -120,6 +120,7 @@ def test_plan_voices_refuses_non_commercial_voices_in_monetized_mode(monkeypatch
     monkeypatch.setattr(hindi_voice, "find_hindi_models", lambda: {"female": model, "male": model})
     monkeypatch.setattr(hindi_voice, "_piper_module_available", lambda: True)
     monkeypatch.setattr(hindi_voice, "find_espeak", lambda: None)
+    monkeypatch.setattr(hindi_voice, "find_kokoro", lambda: {})
     monkeypatch.delenv("KIDS_HINDI_ENGINE", raising=False)
     monkeypatch.setenv("KIDS_COMMERCIAL_USE", "1")
     with pytest.raises(RuntimeError, match="not cleared for commercial use"):
@@ -142,3 +143,99 @@ def test_preflight_sample_and_estimate(tmp_path):
     assert result["ok"] and result["secondsPerFrame"] == 10.0
     assert result["estimatedHours"] == pytest.approx(10.0 * info["frames"] / 3600 * 1.05, rel=0.01)
     assert result["framesGb"] == pytest.approx(2_000_000 * info["frames"] / 1e9, rel=0.01)
+
+
+# ---------------------------------------------------------------- Kokoro Hindi voice
+
+def _fake_kokoro(folder: Path, monkeypatch, good: bool = True) -> Path:
+    """Kokoro files of the right size; the checksum is faked so no 92 MB file is needed."""
+    folder.mkdir(parents=True, exist_ok=True)
+    (folder / "model_quantized.onnx").write_bytes(b"0")
+    for name in hindi_voice.KOKORO_VOICES:
+        (folder / f"{name}.bin").write_bytes(b"0")
+    monkeypatch.setattr(hindi_voice, "_verified", lambda path, size, sha: good and path.is_file())
+    monkeypatch.setattr(hindi_voice, "_kokoro_module_available", lambda: True)
+    monkeypatch.setenv("KIDS_KOKORO_DIR", str(folder))
+    return folder
+
+
+def test_kokoro_is_preferred_and_cleared_for_commercial_use(monkeypatch, tmp_path):
+    _fake_kokoro(tmp_path / "kokoro", monkeypatch)
+    monkeypatch.delenv("KIDS_HINDI_ENGINE", raising=False)
+    monkeypatch.setenv("KIDS_COMMERCIAL_USE", "1")
+    plan = hindi_voice.plan_voices()
+    assert plan.engine == "kokoro" and plan.commercial_use
+    described = plan.describe()
+    assert described["models"]["model"] == hindi_voice.KOKORO_ID
+    assert set(described["models"].values()) == {hindi_voice.KOKORO_ID, *(f"kokoro-{name}" for name in hindi_voice.KOKORO_VOICES)}
+    assert pipeline.check_voice_license(described)["ok"] is True
+    assert pipeline.check_voice_license({**described, "engine": "kokoro"})["name"] == "voice licence allows monetized use"
+
+
+def test_kokoro_files_that_fail_the_checksum_are_not_used(monkeypatch, tmp_path):
+    _fake_kokoro(tmp_path / "kokoro", monkeypatch, good=False)
+    monkeypatch.setattr(hindi_voice, "find_hindi_models", lambda: {})
+    monkeypatch.setattr(hindi_voice, "find_espeak", lambda: None)
+    monkeypatch.delenv("KIDS_COMMERCIAL_USE", raising=False)
+    assert hindi_voice.find_kokoro() == {}
+    monkeypatch.setenv("KIDS_HINDI_ENGINE", "kokoro")
+    with pytest.raises(RuntimeError, match="published checksums"):
+        hindi_voice.plan_voices()
+
+
+def test_piper_can_still_be_chosen_over_kokoro(monkeypatch, tmp_path):
+    _fake_kokoro(tmp_path / "kokoro", monkeypatch)
+    model = tmp_path / "hi_IN-priyamvada-medium.onnx"
+    model.write_bytes(b"0")
+    monkeypatch.setattr(hindi_voice, "find_hindi_models", lambda: {"female": model, "male": model})
+    monkeypatch.setattr(hindi_voice, "_piper_module_available", lambda: True)
+    monkeypatch.delenv("KIDS_COMMERCIAL_USE", raising=False)
+    monkeypatch.setenv("KIDS_HINDI_ENGINE", "piper")
+    assert hindi_voice.plan_voices().engine == "piper"
+
+
+def test_every_speaker_has_a_kokoro_voice():
+    for who, settings in hindi_voice.SPEAKERS.items():
+        assert settings["kokoro"] in hindi_voice.KOKORO_VOICES, who
+    assert hindi_voice.SPEAKERS["narrator"]["kokoro"].startswith("hf_")
+    assert hindi_voice.SPEAKERS["lulu"]["kokoro"].startswith("hf_")
+    assert all(hindi_voice.SPEAKERS[who]["kokoro"].startswith("hm_") for who in ("bunny", "pip", "momo", "tree"))
+    for size, sha in [*hindi_voice.KOKORO_MODELS.values(), *hindi_voice.KOKORO_VOICES.values()]:
+        assert size > 0 and len(sha) == 64
+
+
+def test_kokoro_text_keeps_hindi_sentence_breaks():
+    assert hindi_voice.kokoro_text("कोई बात नहीं। मैं थैले में गाजरें रख लेता हूँ।") == "कोई बात नहीं. मैं थैले में गाजरें रख लेता हूँ."
+    assert "॥" not in hindi_voice.kokoro_text("सब खुश थे॥")
+
+
+def test_kokoro_levelling_targets_loudness_under_the_ceiling():
+    np = pytest.importorskip("numpy")
+    rate = 24000
+    t = np.arange(rate) / rate
+    quiet = 0.05 * np.sin(2 * np.pi * 220 * t)
+    levelled = hindi_voice.level_kokoro(quiet)
+    rms_db = 20 * np.log10(np.sqrt(np.mean(levelled ** 2)))
+    assert abs(rms_db - hindi_voice.KOKORO_TARGET_RMS_DB) < 0.2
+    spiky = np.zeros(rate, dtype=np.float32)
+    spiky[100] = 1.04  # a peak over full scale, like hf_alpha can produce
+    spiky[200:2200] = 0.01
+    assert float(np.max(np.abs(hindi_voice.level_kokoro(spiky)))) <= hindi_voice.KOKORO_CEILING + 1e-6
+    assert hindi_voice.level_kokoro(np.zeros(10)).tolist() == [0.0] * 10
+
+
+@pytest.mark.skipif(not hindi_voice.find_kokoro() or not hindi_voice._kokoro_module_available(), reason="Kokoro model or kokoro-onnx not installed here")
+def test_kokoro_really_speaks_hindi(tmp_path):
+    np = pytest.importorskip("numpy")
+    import wave
+
+    plan = hindi_voice.VoicePlan("kokoro", hindi_voice.find_kokoro(), None, None, hindi_voice.KOKORO_LICENSE, "")
+    raw = tmp_path / "raw.wav"
+    hindi_voice.synthesize_raw(plan, "bunny", "सुप्रभात, प्यारे बगीचे! आज कितनी सुहानी धूप है!", raw)
+    with wave.open(str(raw)) as handle:
+        rate = handle.getframerate()
+        pcm = np.frombuffer(handle.readframes(handle.getnframes()), dtype="<i2").astype(np.float32) / 32768
+    assert rate == 24000 and 2.0 < len(pcm) / rate < 6.0
+    assert float(np.max(np.abs(pcm))) <= hindi_voice.KOKORO_CEILING + 0.01
+    phones = hindi_voice.phonemes(plan, "नमस्ते दोस्तों।", "narrator")
+    assert len(phones) >= 6 and any(char in phones for char in "əaːn")

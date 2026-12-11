@@ -3,7 +3,7 @@ import { tmpdir } from "os";
 import { join } from "path";
 import { afterEach, describe, expect, it } from "vitest";
 import { composeStoryEpisode } from "../src/lib/shorts/kids/compose";
-import { HINDI_VOICES, installHindiVoices } from "../src/lib/shorts/ensure-studio";
+import { HINDI_VOICES, installHindiVoices, installKokoroHindi, KOKORO_FILES, KOKORO_REVISION } from "../src/lib/shorts/ensure-studio";
 import { saveEpisodeFiles } from "../src/lib/shorts/kids/package";
 import { readStudioResult, renderWindow } from "../src/lib/shorts/kids/produce";
 import { episodeView, listHistory, queueDailyEpisode, recordKidsReport } from "../src/lib/shorts/kids/service";
@@ -157,5 +157,26 @@ describe("laptop helpers", () => {
     expect(result.message).toContain("non-commercial");
     expect(existsSync(join(root, "data", "voices"))).toBe(false);
     expect(HINDI_VOICES.every((voice) => voice.sha256.length === 64)).toBe(true);
+  });
+});
+
+describe("Kokoro Hindi installer", () => {
+  it("pins every file to a revision, size and checksum", () => {
+    expect(KOKORO_REVISION).toMatch(/^[0-9a-f]{40}$/);
+    expect(KOKORO_FILES.map((file) => file.name).sort()).toEqual(["hf_alpha.bin", "hf_beta.bin", "hm_omega.bin", "hm_psi.bin", "model_quantized.onnx"]);
+    for (const file of KOKORO_FILES) {
+      expect(file.sha256).toMatch(/^[0-9a-f]{64}$/);
+      expect(file.bytes).toBeGreaterThan(0);
+    }
+    expect(KOKORO_FILES.reduce((sum, file) => sum + file.bytes, 0)).toBeLessThan(100_000_000);
+  });
+
+  it("downloads nothing until KIDS_KOKORO_DOWNLOAD=1 allows it", async () => {
+    const root = mkdtempSync(join(tmpdir(), "kokoro-"));
+    const result = await installKokoroHindi(root, false);
+    expect(result.installed).toBe(false);
+    expect(result.message).toContain("KIDS_KOKORO_DOWNLOAD=1");
+    expect(result.message).toContain("Apache 2.0");
+    expect(existsSync(join(root, "data", "voices", "kokoro"))).toBe(false);
   });
 });

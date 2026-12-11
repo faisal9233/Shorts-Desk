@@ -61,10 +61,14 @@ A virtual environment keeps the recovery test's packages away from the Python th
 ```powershell
 py -3 -m venv .venv-kids
 .\.venv-kids\Scripts\Activate.ps1
-python -m pip install -r python\requirements.txt piper-tts
+python -m pip install -r python\requirements.txt
 ```
 
-`piper-tts` 1.4 or newer is imported as `piper_tts`; the studio supports both names.
+`python\requirements.txt` includes `kokoro-onnx==0.6.1` (the Kokoro Hindi voice; it brings
+`onnxruntime`, `phonemizer` and `espeakng-loader`, which ships its own eSpeak NG library for
+Windows). Add `piper-tts` only if you also want the non-commercial Piper voices; 1.4 or newer is
+imported as `piper_tts`, and the studio supports both names. The pip wheels resolve for Windows
+x64 on Python 3.10 to 3.13; running Kokoro on Windows has **not** been tested yet.
 Node packages are only needed for the dashboard: `npm ci` inside the recovery copy.
 
 ## 3. Tools (all free)
@@ -74,11 +78,44 @@ Node packages are only needed for the dashboard: `npm ci` inside the recovery co
 - **FFmpeg** full build on PATH (gyan.dev "full" or BtbN "gpl"): it needs `libx264`, `aac` and
   the `ass` subtitle filter. The preflight checks all three.
 
-## 4. Hindi voices: approval needed first
+## 4. Hindi voices
 
-The only Hindi Piper voices on record in the studio are licensed **CC BY-NC-SA 4.0**: fine
-for a private test, **not for a monetized channel**. Download them (about 64 MB each) only if you
-approve that use, and only into the recovery copy:
+### Kokoro (default; Apache 2.0, allowed on a monetized channel)
+
+Five files, about 94 MB in all, pinned to revision `1939ad2a8e416c0acfeecc08a694d14ef25f2231`
+of `onnx-community/Kokoro-82M-v1.0-ONNX`. Either set `$env:KIDS_KOKORO_DOWNLOAD = "1"` once
+before the worker starts (it downloads, checks size and SHA-256, and only then keeps each file),
+or download by hand into the recovery copy:
+
+```powershell
+New-Item -ItemType Directory -Force data\voices\kokoro | Out-Null
+$base = "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231"
+Invoke-WebRequest "$base/onnx/model_quantized.onnx" -OutFile data\voices\kokoro\model_quantized.onnx
+foreach ($v in "hf_alpha", "hf_beta", "hm_omega", "hm_psi") {
+  Invoke-WebRequest "$base/voices/$v.bin" -OutFile "data\voices\kokoro\$v.bin"
+}
+Get-FileHash data\voices\kokoro\* | Format-Table Hash, Path
+```
+
+Expected SHA-256 (any mismatch: delete the file; the studio ignores files that do not match):
+
+| File | SHA-256 |
+| --- | --- |
+| model_quantized.onnx | FBAE9257E1E05FFC727E951EF9B9C98418E6D79F1C9B6B13BD59F5C9028A1478 |
+| hf_alpha.bin | 040BE6A4425411CC01FDA5FD06693C76BFA78572632852BC8CDA9C99232FFB56 |
+| hf_beta.bin | CD83AE0BB9B2E4E4FB92B4973BD8D1822CA0036D3C498BF4FC89AA8E33917CC7 |
+| hm_omega.bin | B02D9222D9ED00CE26B302173A862C2C93F96CC40B5C422B8D14910B9FF34137 |
+| hm_psi.bin | 644DAF88BA8AEB7BD08950BBDCD4453BB280864E49DC4DF93FABC6BE32E03F37 |
+
+Voices: narrator `hf_beta`, Lulu `hf_alpha`, Bunny and the tree `hm_psi`, Pip and Momo `hm_omega`,
+each with the character's pitch shift. Another folder can be used with `$env:KIDS_KOKORO_DIR`.
+For a monetized channel also set `$env:KIDS_COMMERCIAL_USE = "1"`.
+
+### Piper (optional; CC BY-NC-SA 4.0, private tests only)
+
+The Piper Hindi voices are **not for a monetized channel**. They are used only if Kokoro is
+missing or `$env:KIDS_HINDI_ENGINE = "piper"` is set, and commercial mode refuses them. Download
+(about 64 MB each) only if you approve that use:
 
 ```powershell
 New-Item -ItemType Directory -Force data\voices | Out-Null
@@ -92,16 +129,13 @@ foreach ($v in "priyamvada", "pratham") {
 (Get-FileHash data\voices\hi_IN-pratham-medium.onnx).Hash     # 169964B0871667F6793416D4B35E97357A68BA1AD01DF8580C28048989EE7693
 ```
 
-If either hash differs, delete the file. For a monetized channel set `$env:KIDS_COMMERCIAL_USE = "1"`:
-narration then refuses these voices (see the voice section of the report).
-
 ## 5. Preflight (renders three single frames, not an episode)
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File python\shorts_worker\kids\preflight-kids-windows.ps1
 ```
 
-It checks Blender 5.3+, FFmpeg, Python and numpy, speaks one Hindi sentence with Piper (and keeps
+It checks Blender 5.3+, FFmpeg, Python and numpy, speaks one Hindi sentence with the chosen voice, Kokoro first (and keeps
 the WAV so you can listen), checks the voice licence and disk space, renders three single
 1920x1080 frames of the pilot, and prints the estimated time and disk space for a whole
 episode. It writes only to `%TEMP%\shorts-kids-preflight\<time>`. Use `-SampleFrames 0` to skip
@@ -143,6 +177,7 @@ Before running the whole episode you can render one scene's worth as a spot chec
 ## 8. Before anything goes live (not part of this test)
 
 1. Final-quality pilot passes validation on the laptop and is watched end to end.
-2. A commercially licensed Hindi voice is chosen, installed and approved (or the channel stays non-monetized).
+2. Kokoro Hindi (chosen and integrated) is installed on the laptop, passes the preflight there, and
+   the final pilot's narration is approved by ear.
 3. The branch is reviewed as a pull request into `main`.
 4. Only then is the live worker updated, at a time you choose.

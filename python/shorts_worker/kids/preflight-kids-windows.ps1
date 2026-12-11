@@ -5,7 +5,7 @@
 #   powershell -ExecutionPolicy Bypass -File python\shorts_worker\kids\preflight-kids-windows.ps1 -SampleFrames 0
 #
 # What it does: checks Blender 5.3, FFmpeg (libx264, AAC, the ass subtitle filter), Python and
-# numpy, Piper with the Hindi voices (it speaks one sentence and keeps the WAV so you can listen),
+# numpy, the Hindi voice (Kokoro, else Piper; it speaks one sentence and keeps the WAV so you can listen),
 # the voice licence against KIDS_COMMERCIAL_USE, and free disk space. With -SampleFrames 3 (the
 # default) it renders three single frames of the pilot at full 1920x1080 quality and estimates the
 # time and disk space for a whole episode.
@@ -134,7 +134,7 @@ if ($python) {
   if ($line) { try { $voice = $line | ConvertFrom-Json } catch { $voice = $null } }
   if ($voice -and $voice.ok) {
     $engine = [string]$voice.engine
-    $status = if ($engine -eq "piper") { "pass" } else { "warn" }
+    $status = if (@("kokoro", "piper") -contains $engine) { "pass" } else { "warn" }
     Add-Check "piperHindi" $status ($engine + " spoke a Hindi sentence (" + $voice.sampleSeconds + " s). Listen to it: " + $sample)
   } else {
     $detail = if ($voice) { [string]$voice.detail } else { "The Hindi voice check did not start." }

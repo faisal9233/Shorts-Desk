@@ -1,6 +1,8 @@
 """Hindi narration for the kids studio. Free, local voices only.
 
 Order of preference:
+0. Kokoro-82M v1.0 (Apache 2.0, commercial use allowed) with its four Hindi voices, when
+   kokoro-onnx is installed and every model file matches its published SHA-256.
 1. Piper with the official Hindi voices from rhasspy/piper-voices
    (hi_IN-priyamvada-medium for the narrator and girls, hi_IN-pratham-medium
    for the boys and the tree). Both are CC BY-NC-SA 4.0: free, but NOT for
@@ -45,6 +47,31 @@ VOICE_LICENSES = {
 }
 ESPEAK_LICENSE = "eSpeak NG (GPL-3.0 program; generated audio is free to use)"
 
+# Kokoro-82M v1.0, ONNX export by onnx-community, pinned to one revision. Apache 2.0 weights,
+# trained on permissive / non-copyrighted audio (model card). The Hindi voices are graded C by
+# the author; they passed the pilot listening test on 2026-12-11.
+KOKORO_REPO = "onnx-community/Kokoro-82M-v1.0-ONNX"
+KOKORO_REVISION = "1939ad2a8e416c0acfeecc08a694d14ef25f2231"
+KOKORO_LICENSE = "Apache 2.0 (Kokoro-82M v1.0; commercial use allowed)"
+KOKORO_MODELS = {  # file name -> (bytes, sha256); the first one found is used
+    "model_quantized.onnx": (92361116, "fbae9257e1e05ffc727e951ef9b9c98418e6d79f1c9b6b13bd59f5c9028a1478"),
+    "model_fp16.onnx": (163234740, "ba4527a874b42b21e35f468c10d326fdff3c7fc8cac1f85e9eb6c0dfc35c334a"),
+    "model.onnx": (325532232, "8fbea51ea711f2af382e88c833d9e288c6dc82ce5e98421ea61c058ce21a34cb"),
+}
+KOKORO_VOICES = {
+    "hf_alpha": (522240, "040be6a4425411cc01fda5fd06693c76bfa78572632852bc8cda9c99232ffb56"),
+    "hf_beta": (522240, "cd83ae0bb9b2e4e4fb92b4973bd8d1822ca0036d3c498bf4fc89aa8e33917cc7"),
+    "hm_omega": (522240, "b02d9222d9ed00ce26b302173a862c2c93f96cc40b5c422b8d14910b9ff34137"),
+    "hm_psi": (522240, "644daf88ba8aeb7bd08950bbdcd4453bb280864e49dc4df93fabc6be32e03f37"),
+}
+KOKORO_ID = "kokoro-82m-v1.0"
+# Kokoro clips are levelled to this loudness, never above -1 dBFS at the peak.
+KOKORO_TARGET_RMS_DB = -15.0
+KOKORO_CEILING = 0.89
+for _name in KOKORO_VOICES:
+    VOICE_LICENSES[f"kokoro-{_name}"] = {"license": KOKORO_LICENSE, "commercial": True, "source": f"huggingface.co/{KOKORO_REPO} voices/{_name}.bin (Apache 2.0)"}
+VOICE_LICENSES[KOKORO_ID] = {"license": KOKORO_LICENSE, "commercial": True, "source": f"huggingface.co/{KOKORO_REPO} (Apache 2.0), hexgrad/Kokoro-82M model card"}
+
 
 def commercial_mode() -> bool:
     return os.environ.get("KIDS_COMMERCIAL_USE", "").strip().lower() in ("1", "true", "yes")
@@ -58,18 +85,18 @@ def voice_license(model: Path | str) -> dict:
 # Each speaker gets a base voice, a pitch factor, and a speaking pace.
 # The pitch shift keeps the measured duration of the line.
 SPEAKERS = {
-    "narrator": {"voice": "female", "pitch": 1.0, "length": 1.0, "espeak_pitch": 50},
-    "bunny": {"voice": "male", "pitch": 1.22, "length": 0.98, "espeak_pitch": 70},
-    "pip": {"voice": "male", "pitch": 1.4, "length": 0.92, "espeak_pitch": 90},
-    "momo": {"voice": "male", "pitch": 0.94, "length": 1.06, "espeak_pitch": 35},
-    "lulu": {"voice": "female", "pitch": 1.14, "length": 0.97, "espeak_pitch": 80},
-    "tree": {"voice": "male", "pitch": 0.84, "length": 1.12, "espeak_pitch": 20, "echo": True},
+    "narrator": {"kokoro": "hf_beta", "voice": "female", "pitch": 1.0, "length": 1.0, "espeak_pitch": 50},
+    "bunny": {"kokoro": "hm_psi", "voice": "male", "pitch": 1.22, "length": 0.98, "espeak_pitch": 70},
+    "pip": {"kokoro": "hm_omega", "voice": "male", "pitch": 1.4, "length": 0.92, "espeak_pitch": 90},
+    "momo": {"kokoro": "hm_omega", "voice": "male", "pitch": 0.94, "length": 1.06, "espeak_pitch": 35},
+    "lulu": {"kokoro": "hf_alpha", "voice": "female", "pitch": 1.14, "length": 0.97, "espeak_pitch": 80},
+    "tree": {"kokoro": "hm_psi", "voice": "male", "pitch": 0.84, "length": 1.12, "espeak_pitch": 20, "echo": True},
 }
 
 
 @dataclass
 class VoicePlan:
-    engine: str  # "piper" or "espeak"
+    engine: str  # "kokoro", "piper" or "espeak"
     models: dict  # "female"/"male" -> Path
     piper_cli: str | None
     espeak: str | None
@@ -80,13 +107,20 @@ class VoicePlan:
     def commercial_use(self) -> bool:
         if self.engine == "espeak":
             return True
-        return bool(self.models) and all(voice_license(path)["commercial"] for path in self.models.values())
+        return bool(self.models) and all(voice_license(name)["commercial"] for name in self.model_ids().values())
+
+    def model_ids(self) -> dict:
+        """Names recorded with the episode. Kokoro files are only named as Kokoro once their
+        SHA-256 matched (plan_voices checks it), so the licence follows the verified files."""
+        if self.engine == "kokoro":
+            return {key: (KOKORO_ID if key == "model" else f"kokoro-{key}") for key in self.models}
+        return {key: Path(path).name for key, path in self.models.items()}
 
     def describe(self) -> dict:
         return {
             "engine": self.engine,
             "language": "hi",
-            "models": {key: Path(path).name for key, path in self.models.items()},
+            "models": self.model_ids(),
             "license": self.license,
             "commercialUse": self.commercial_use,
             "commercialMode": commercial_mode(),
@@ -130,6 +164,100 @@ def find_hindi_models() -> dict:
                     found[role] = path
                     break
     return found
+
+
+def kokoro_dirs() -> list[Path]:
+    override = os.environ.get("KIDS_KOKORO_DIR", "").strip()
+    found = [Path(override)] if override else []
+    return found + [folder / "kokoro" for folder in voice_dirs()]
+
+
+def _sha256(path: Path) -> str:
+    import hashlib
+
+    digest = hashlib.sha256()
+    with path.open("rb") as handle:
+        for block in iter(lambda: handle.read(1 << 20), b""):
+            digest.update(block)
+    return digest.hexdigest()
+
+
+def _verified(path: Path, size: int, sha: str) -> bool:
+    return path.is_file() and path.stat().st_size == size and _sha256(path) == sha
+
+
+def find_kokoro() -> dict:
+    """The Kokoro model and the four Hindi voices, only if every file matches its published
+    size and SHA-256. Returns {} when anything is missing or different."""
+    for folder in kokoro_dirs():
+        model = next((folder / name for name, (size, sha) in KOKORO_MODELS.items() if _verified(folder / name, size, sha)), None)
+        if model is None:
+            continue
+        voices = {name: folder / f"{name}.bin" for name in KOKORO_VOICES}
+        if all(_verified(path, *KOKORO_VOICES[name]) for name, path in voices.items()):
+            return {"model": model, **voices}
+    return {}
+
+
+def _kokoro_module_available() -> bool:
+    try:
+        import kokoro_onnx  # noqa: F401
+    except ImportError:
+        return False
+    return True
+
+
+def kokoro_text(text: str) -> str:
+    """The phonemizer drops the Hindi full stop, which runs sentences together."""
+    return text.replace("॥", ".").replace("।", ".")
+
+
+def level_kokoro(audio, target_db: float = KOKORO_TARGET_RMS_DB, ceiling: float = KOKORO_CEILING):
+    """Bring a Kokoro clip to the narration loudness without letting the peak pass -1 dBFS."""
+    import numpy as np
+
+    audio = np.asarray(audio, dtype=np.float32)
+    rms = float(np.sqrt(np.mean(np.square(audio)))) if audio.size else 0.0
+    peak = float(np.max(np.abs(audio))) if audio.size else 0.0
+    if rms <= 1e-6 or peak <= 1e-6:
+        return audio
+    gain = min(10 ** (target_db / 20) / rms, ceiling / peak)
+    return audio * gain
+
+
+def _kokoro_engine(plan: "VoicePlan"):
+    key = ("kokoro", str(plan.models["model"]))
+    engine = _LOADED.get(key)
+    if engine is None:
+        import logging
+        import tempfile
+
+        import numpy as np
+        from kokoro_onnx import Kokoro
+
+        logging.getLogger("kokoro_onnx").setLevel(logging.WARNING)
+        styles = {name: np.fromfile(str(plan.models[name]), dtype=np.float32).reshape(-1, 1, 256) for name in KOKORO_VOICES}
+        # kokoro-onnx wants a voices file; build one from the verified voice files.
+        with tempfile.TemporaryDirectory() as folder:
+            pack = Path(folder) / "voices-hindi.npz"
+            np.savez(pack, **styles)
+            engine = (Kokoro(str(plan.models["model"]), str(pack)), styles)
+        _LOADED[key] = engine
+    return engine
+
+
+def _kokoro_wav(plan: "VoicePlan", speaker: str, text: str, output: Path) -> None:
+    import numpy as np
+
+    settings = SPEAKERS.get(speaker, SPEAKERS["narrator"])
+    kokoro, styles = _kokoro_engine(plan)
+    audio, rate = kokoro.create(kokoro_text(text), voice=styles[settings["kokoro"]], speed=1.0 / float(settings["length"]), lang="hi")
+    pcm = (np.clip(level_kokoro(audio), -1.0, 1.0) * 32767).astype("<i2")
+    with wave.open(str(output), "wb") as handle:
+        handle.setnchannels(1)
+        handle.setsampwidth(2)
+        handle.setframerate(int(rate))
+        handle.writeframes(pcm.tobytes())
 
 
 def _piper_module():
@@ -184,11 +312,19 @@ def espeak_has_hindi(binary: str) -> bool:
 
 
 def plan_voices() -> VoicePlan:
-    models = find_hindi_models()
     piper_cli = find_piper_cli()
     espeak = find_espeak()
     force = os.environ.get("KIDS_HINDI_ENGINE", "").strip().lower()
-    if models and force != "espeak" and (_piper_module_available() or piper_cli):
+    if force in ("", "kokoro"):
+        kokoro = find_kokoro() if _kokoro_module_available() else {}
+        if kokoro:
+            detail = f"Kokoro-82M Hindi voices ({kokoro['model'].name}; " + ", ".join(KOKORO_VOICES) + ")"
+            return VoicePlan("kokoro", kokoro, piper_cli, espeak, KOKORO_LICENSE, detail)
+        if force == "kokoro":
+            reason = "kokoro-onnx is not installed (pip install kokoro-onnx)" if not _kokoro_module_available() else "the Kokoro model and Hindi voices were not found with their published checksums in data/voices/kokoro"
+            raise RuntimeError(f"KIDS_HINDI_ENGINE=kokoro, but {reason}.")
+    models = find_hindi_models()
+    if models and force in ("", "piper") and (_piper_module_available() or piper_cli):
         if "female" not in models:
             models["female"] = models["male"]
         if "male" not in models:
@@ -204,12 +340,13 @@ def plan_voices() -> VoicePlan:
             )
         return plan
     if commercial_mode() and force != "espeak":
-        raise RuntimeError("KIDS_COMMERCIAL_USE is on and no commercially licensed natural Hindi voice is installed. Set KIDS_HINDI_ENGINE=espeak to accept the robotic eSpeak NG voice.")
+        raise RuntimeError("KIDS_COMMERCIAL_USE is on and no commercially licensed natural Hindi voice is installed. Install the Kokoro Hindi voices (KIDS_KOKORO_DOWNLOAD=1 and pip install kokoro-onnx), or set KIDS_HINDI_ENGINE=espeak to accept the robotic eSpeak NG voice.")
     if espeak and espeak_has_hindi(espeak):
         return VoicePlan("espeak", {}, piper_cli, espeak, ESPEAK_LICENSE, "eSpeak NG Hindi voice. It sounds robotic; install the Piper Hindi voices for natural narration.")
     raise RuntimeError(
-        "No Hindi voice is installed. Put hi_IN-priyamvada-medium.onnx and hi_IN-pratham-medium.onnx "
-        "(with their .onnx.json files) in data/voices, or install eSpeak NG. The English Lessac voice is not used for Hindi."
+        "No Hindi voice is installed. Install the Kokoro Hindi voices in data/voices/kokoro (with pip install kokoro-onnx), "
+        "or put hi_IN-priyamvada-medium.onnx and hi_IN-pratham-medium.onnx (with their .onnx.json files) in data/voices, "
+        "or install eSpeak NG. The English Lessac voice is not used for Hindi."
     )
 
 
@@ -246,7 +383,9 @@ def synthesize_raw(plan: VoicePlan, speaker: str, text: str, output: Path) -> No
     """Write the voice's own WAV for one line, before pitch and level are set."""
     settings = SPEAKERS.get(speaker, SPEAKERS["narrator"])
     output.parent.mkdir(parents=True, exist_ok=True)
-    if plan.engine == "piper":
+    if plan.engine == "kokoro":
+        _kokoro_wav(plan, speaker, text, output)
+    elif plan.engine == "piper":
         model = Path(plan.models[settings["voice"]])
         if _piper_module_available():
             output.write_bytes(_piper_wav_bytes(model, text, float(settings["length"])))
@@ -298,6 +437,14 @@ def phonemes(plan: VoicePlan, text: str, speaker: str) -> list[str]:
     from shorts_worker.kids.visemes import devanagari_phonemes
 
     settings = SPEAKERS.get(speaker, SPEAKERS["narrator"])
+    if plan.engine == "kokoro":
+        try:
+            kokoro, _styles = _kokoro_engine(plan)
+            ipa = kokoro.tokenizer.phonemize(kokoro_text(text), lang="hi")
+            if ipa:
+                return [char for char in ipa if not char.isspace() or char == " "]
+        except Exception:  # noqa: BLE001 - fall back to the next source
+            pass
     if plan.engine == "piper" and _piper_module_available():
         try:
             PiperVoice = _piper_module().PiperVoice

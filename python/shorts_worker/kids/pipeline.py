@@ -513,7 +513,7 @@ def validate(folder: Path) -> dict:
     checks.append({"name": "no long silence", "ok": not found["silences"], "detail": f"{len(found['silences'])} silences of 4 s or more"})
     checks.append({"name": "audible soundtrack", "ok": found["meanVolume"] is not None and found["meanVolume"] > -35, "detail": f"mean {found['meanVolume']} dB"})
     voice = timeline.get("voice") or {}
-    checks.append({"name": "Hindi narration voice", "ok": voice.get("language") == "hi" and voice.get("engine") in ("piper", "espeak"), "detail": f"{voice.get('engine')}: {', '.join((voice.get('models') or {}).values()) or 'espeak-ng hi'}"})
+    checks.append({"name": "Hindi narration voice", "ok": voice.get("language") == "hi" and voice.get("engine") in ("kokoro", "piper", "espeak"), "detail": f"{voice.get('engine')}: {', '.join((voice.get('models') or {}).values()) or 'espeak-ng hi'}"})
     checks.append(check_voice_license(voice))
     checks.extend(check_subtitles(folder, timeline))
     checks.extend(check_framing(timeline))
