@@ -110,7 +110,12 @@ Laptop setup (once):
 - Blender 5.3 (or set `SHORTS_BLENDER`), FFmpeg, Python 3 with `pip install numpy`.
 - Hindi voices: set `KIDS_HINDI_VOICE_DOWNLOAD=1` before starting the worker once, and it downloads both voices (about 64 MB each) to `data\voices`, checking size and SHA-256. They are not downloaded without that setting. **Licence: CC BY-NC-SA 4.0, non-commercial.** Monetized use needs a different voice.
 - Optional: `KIDS_RENDER_WINDOW=07-10` starts new kids renders only between 7 and 10 AM Malaysia time. A running render is never stopped.
+- Monetized channel: set `KIDS_COMMERCIAL_USE=1`. Narration then refuses any voice whose licence is not recorded as allowing commercial use (the two Piper voices above are refused), validation fails an episode made with one, and eSpeak NG is used only if you also set `KIDS_HINDI_ENGINE=espeak`.
 
 `diagnose-kids-host.ps1` checks Blender, FFmpeg, Python with numpy and the studio modules, the Hindi voice, storage, and PowerShell. On any other system every check stays `not_tested`.
+
+`preflight-kids-windows.ps1` goes further for a full-quality render: Blender 5.3+, FFmpeg with libx264/AAC/libass, Python 3.10+, a spoken Hindi test sentence kept as a WAV, the voice licence, disk space, and three single 1920x1080 test frames with an estimate for the whole episode. It writes only to `%TEMP%`. The safe way to bring this branch into a recovery copy and run a full-quality pilot there is in [docs/kids-studio-windows.md](docs/kids-studio-windows.md).
+
+Camera and acting rules are checked without rendering: validation runs `framing_report` over the whole episode (speakers face the camera or their listener, heads and ears stay in frame, nobody is cut in half at the edge of the picture).
 
 The older garden stages (2-second preview, 30 seconds, 3 minutes, 5 minutes, using `friends_scene.py` and `render-episode.ps1`) still work as before.

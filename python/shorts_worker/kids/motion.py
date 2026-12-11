@@ -36,6 +36,9 @@ EMOTION_FACE = {
 }
 
 HOP_PERIOD = 0.45
+# Furthest a speaking friend turns away from the camera (radians, about 50 degrees, so the
+# face still reads when the camera itself stands off to one side).
+SPEAKING_TURN = 0.87
 WALK_STEPS = 2.4
 RUN_STEPS = 4.2
 
@@ -127,6 +130,9 @@ class Motion:
     def _desired_yaw(self, who: str, t: float) -> float:
         heading = self._heading(who, t)
         if heading is not None:
+            if self.speaking(who, t):
+                # Talking while walking: keep at least a three-quarter view of the face.
+                return max(-SPEAKING_TURN, min(SPEAKING_TURN, heading))
             return heading
         target = self.look_target(who, t)
         x, y, _a, _p = self.position(who, t)
@@ -137,7 +143,8 @@ class Motion:
         else:
             return 0.0
         yaw = math.atan2(-(tx - x), (ty - y) + 2.2)  # bias toward the camera so faces stay readable
-        return max(-1.05, min(1.05, yaw))
+        limit = SPEAKING_TURN if self.speaking(who, t) else 1.05
+        return max(-limit, min(limit, yaw))
 
     def yaw(self, who: str, t: float) -> float:
         samples = [self._desired_yaw(who, t - step * 0.06) for step in range(6)]

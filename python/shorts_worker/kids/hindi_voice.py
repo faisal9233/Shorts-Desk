@@ -9,6 +9,10 @@ Order of preference:
    It is robotic, but commercially safe.
 
 The English Lessac voice is never used for Hindi text.
+
+Monetized channels: set KIDS_COMMERCIAL_USE=1. Narration then refuses every voice whose
+licence is not recorded below as allowing commercial use, and it does not silently fall back
+to eSpeak (choose that yourself with KIDS_HINDI_ENGINE=espeak).
 """
 
 from __future__ import annotations
@@ -32,6 +36,25 @@ HINDI_VOICES = {
 HINDI_VOICE_BYTES = 63516050
 HINDI_VOICE_LICENSE = "CC BY-NC-SA 4.0 (non-commercial)"
 
+# What each voice's own model card says (checked 2026-12-11). commercial: True only when the
+# licence of the model and of its training data was read and allows commercial use.
+VOICE_LICENSES = {
+    "hi_IN-priyamvada-medium": {"license": "CC BY-NC-SA 4.0 (non-commercial)", "commercial": False, "source": "rhasspy/piper-voices hi/hi_IN/priyamvada/medium/MODEL_CARD"},
+    "hi_IN-pratham-medium": {"license": "CC BY-NC-SA 4.0 (non-commercial)", "commercial": False, "source": "rhasspy/piper-voices hi/hi_IN/pratham/medium/MODEL_CARD"},
+    "hi_IN-rohan-medium": {"license": "IIT Madras Indic TTS licence (not yet read)", "commercial": False, "source": "rhasspy/piper-voices hi/hi_IN/rohan/medium/MODEL_CARD"},
+}
+ESPEAK_LICENSE = "eSpeak NG (GPL-3.0 program; generated audio is free to use)"
+
+
+def commercial_mode() -> bool:
+    return os.environ.get("KIDS_COMMERCIAL_USE", "").strip().lower() in ("1", "true", "yes")
+
+
+def voice_license(model: Path | str) -> dict:
+    """Licence record for a voice model file. Unknown voices are never treated as commercial."""
+    stem = Path(str(model)).name.removesuffix(".onnx")
+    return VOICE_LICENSES.get(stem, {"license": "unknown (no licence on record)", "commercial": False, "source": ""})
+
 # Each speaker gets a base voice, a pitch factor, and a speaking pace.
 # The pitch shift keeps the measured duration of the line.
 SPEAKERS = {
@@ -53,13 +76,20 @@ class VoicePlan:
     license: str
     detail: str
 
+    @property
+    def commercial_use(self) -> bool:
+        if self.engine == "espeak":
+            return True
+        return bool(self.models) and all(voice_license(path)["commercial"] for path in self.models.values())
+
     def describe(self) -> dict:
         return {
             "engine": self.engine,
             "language": "hi",
             "models": {key: Path(path).name for key, path in self.models.items()},
             "license": self.license,
-            "commercialUse": self.engine == "espeak",
+            "commercialUse": self.commercial_use,
+            "commercialMode": commercial_mode(),
             "detail": self.detail,
         }
 
@@ -102,12 +132,20 @@ def find_hindi_models() -> dict:
     return found
 
 
+def _piper_module():
+    """piper-tts 1.4+ is imported as piper_tts; older releases only as piper (gone in 2.0)."""
+    import importlib
+
+    for name in ("piper_tts", "piper"):
+        try:
+            return importlib.import_module(name)
+        except ImportError:
+            continue
+    return None
+
+
 def _piper_module_available() -> bool:
-    try:
-        import piper  # noqa: F401
-    except ImportError:
-        return False
-    return True
+    return _piper_module() is not None
 
 
 def find_piper_cli() -> str | None:
@@ -156,9 +194,19 @@ def plan_voices() -> VoicePlan:
         if "male" not in models:
             models["male"] = models["female"]
         detail = "Piper Hindi voices: " + ", ".join(sorted({Path(path).name for path in models.values()}))
-        return VoicePlan("piper", models, piper_cli, espeak, HINDI_VOICE_LICENSE, detail)
+        licenses = sorted({voice_license(path)["license"] for path in models.values()})
+        plan = VoicePlan("piper", models, piper_cli, espeak, "; ".join(licenses), detail)
+        if commercial_mode() and not plan.commercial_use:
+            raise RuntimeError(
+                "KIDS_COMMERCIAL_USE is on, but the installed Hindi voices are not cleared for commercial use ("
+                + "; ".join(licenses)
+                + "). Install a commercially licensed Hindi voice, or choose eSpeak NG yourself with KIDS_HINDI_ENGINE=espeak."
+            )
+        return plan
+    if commercial_mode() and force != "espeak":
+        raise RuntimeError("KIDS_COMMERCIAL_USE is on and no commercially licensed natural Hindi voice is installed. Set KIDS_HINDI_ENGINE=espeak to accept the robotic eSpeak NG voice.")
     if espeak and espeak_has_hindi(espeak):
-        return VoicePlan("espeak", {}, piper_cli, espeak, "eSpeak NG (GPL-3.0 program; generated audio is free to use)", "eSpeak NG Hindi voice. It sounds robotic; install the Piper Hindi voices for natural narration.")
+        return VoicePlan("espeak", {}, piper_cli, espeak, ESPEAK_LICENSE, "eSpeak NG Hindi voice. It sounds robotic; install the Piper Hindi voices for natural narration.")
     raise RuntimeError(
         "No Hindi voice is installed. Put hi_IN-priyamvada-medium.onnx and hi_IN-pratham-medium.onnx "
         "(with their .onnx.json files) in data/voices, or install eSpeak NG. The English Lessac voice is not used for Hindi."
@@ -169,7 +217,8 @@ _LOADED: dict = {}
 
 
 def _piper_wav_bytes(model: Path, text: str, length_scale: float) -> bytes:
-    from piper import PiperVoice  # type: ignore
+    piper = _piper_module()
+    PiperVoice = piper.PiperVoice
 
     key = str(model)
     voice = _LOADED.get(key)
@@ -179,14 +228,7 @@ def _piper_wav_bytes(model: Path, text: str, length_scale: float) -> bytes:
     buffer = io.BytesIO()
     with wave.open(buffer, "wb") as handle:
         if hasattr(voice, "synthesize_wav"):
-            config_type = None
-            try:
-                from piper import SynthesisConfig as config_type  # type: ignore
-            except ImportError:
-                try:
-                    from piper.config import SynthesisConfig as config_type  # type: ignore
-                except ImportError:
-                    config_type = None
+            config_type = getattr(piper, "SynthesisConfig", None) or getattr(getattr(piper, "config", None), "SynthesisConfig", None)
             if config_type is not None:
                 voice.synthesize_wav(text, handle, syn_config=config_type(length_scale=length_scale))
             else:
@@ -258,7 +300,7 @@ def phonemes(plan: VoicePlan, text: str, speaker: str) -> list[str]:
     settings = SPEAKERS.get(speaker, SPEAKERS["narrator"])
     if plan.engine == "piper" and _piper_module_available():
         try:
-            from piper import PiperVoice  # type: ignore
+            PiperVoice = _piper_module().PiperVoice
 
             model = str(plan.models[settings["voice"]])
             voice = _LOADED.get(model) or PiperVoice.load(model)
@@ -278,26 +320,34 @@ def phonemes(plan: VoicePlan, text: str, speaker: str) -> list[str]:
     return devanagari_phonemes(text)
 
 
-def check() -> dict:
-    """Small self-check used by the Windows diagnostic. It speaks one short Hindi line."""
+def check(save: Path | None = None) -> dict:
+    """Small self-check used by the Windows preflight. It speaks one short Hindi line,
+    and keeps the WAV at `save` when given so a person can listen to it."""
     plan = plan_voices()
     import tempfile
 
     with tempfile.TemporaryDirectory() as folder:
         raw = Path(folder) / "raw.wav"
         done = Path(folder) / "done.wav"
-        synthesize_raw(plan, "narrator", "नमस्ते बच्चो।", raw)
+        synthesize_raw(plan, "narrator", "नमस्ते बच्चो। आज हम एक नई कहानी सुनेंगे।", raw)
         finish_voice(raw, done, "narrator")
         seconds = wav_seconds(done)
+        if save is not None:
+            save.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(done, save)
     report = plan.describe()
     report["sampleSeconds"] = round(seconds, 3)
     report["ok"] = seconds > 0.3
+    if save is not None:
+        report["sample"] = str(save)
     return report
 
 
-def main() -> int:
+def main(argv: list[str] | None = None) -> int:
+    argv = sys.argv[1:] if argv is None else argv
+    save = Path(argv[argv.index("--save") + 1]) if "--save" in argv and argv.index("--save") + 1 < len(argv) else None
     try:
-        print(json.dumps(check(), ensure_ascii=False))
+        print(json.dumps(check(save), ensure_ascii=False))
     except (RuntimeError, OSError) as exc:
         print(json.dumps({"ok": False, "detail": str(exc)}, ensure_ascii=False))
         return 1

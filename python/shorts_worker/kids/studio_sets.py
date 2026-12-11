@@ -22,7 +22,8 @@ LIGHTING = {
     "morning": ((0.38, 0.62, 0.95, 1), (1.0, 0.86, 0.7, 1), (1.0, 0.88, 0.72), 2.8, 0.45, 0.6),
     "day": ((0.26, 0.55, 0.98, 1), (0.78, 0.9, 1.0, 1), (1.0, 0.97, 0.9), 3.2, 0.95, 0.65),
     "evening": ((0.32, 0.3, 0.62, 1), (1.0, 0.58, 0.35, 1), (1.0, 0.62, 0.38), 2.4, 0.28, 0.5),
-    "night": ((0.03, 0.05, 0.16, 1), (0.12, 0.17, 0.38, 1), (0.62, 0.72, 1.0), 1.8, 0.75, 0.45),
+    # Night: a bright, only slightly blue moon so the friends keep their own colours.
+    "night": ((0.03, 0.05, 0.16, 1), (0.12, 0.17, 0.38, 1), (0.8, 0.86, 1.0), 2.6, 0.75, 0.5),
 }
 
 
@@ -95,15 +96,17 @@ def _lights(time: str, weather: str) -> None:
     # sends the light toward -Y, onto the friends' faces (the camera stands at +Y).
     sun.rotation_euler = (-(math.pi / 2 - elevation), 0.0, -0.55 if time != "evening" else 0.75)
     fill_data = bpy.data.lights.new("Fill", "AREA")
-    fill_data.energy = 900 if time != "night" else 500
-    fill_data.color = (0.85, 0.9, 1.0) if time != "evening" else (1.0, 0.8, 0.7)
+    # At night the front fill is a warm firefly-and-lantern glow: the sky stays night blue,
+    # but faces, fur and scarves read in the same colours as in the day scenes.
+    fill_data.energy = 900 if time != "night" else 820
+    fill_data.color = {"evening": (1.0, 0.8, 0.7), "night": (1.0, 0.87, 0.72)}.get(time, (0.85, 0.9, 1.0))
     fill_data.size = 12
     fill = bpy.data.objects.new("Fill", fill_data)
     bpy.context.scene.collection.objects.link(fill)
     fill.location = (2.0, 12.0, 6.0)
     fill.rotation_euler = (math.radians(-60), 0, 0)
     rim_data = bpy.data.lights.new("Rim", "AREA")
-    rim_data.energy = 300 if time != "night" else 200
+    rim_data.energy = 300 if time != "night" else 280
     rim_data.size = 6
     rim_data.color = (1.0, 0.95, 0.85) if time != "night" else (0.6, 0.7, 1.0)
     rim = bpy.data.objects.new("Rim", rim_data)

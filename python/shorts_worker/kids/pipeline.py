@@ -28,6 +28,8 @@ _PACKAGE_ROOT = Path(__file__).resolve().parents[2]
 if str(_PACKAGE_ROOT) not in sys.path:
     sys.path.insert(0, str(_PACKAGE_ROOT))
 
+from shorts_worker.kids import hindi_voice
+from shorts_worker.kids.camera import framing_report
 from shorts_worker.kids.jobs import claim_render, release_render, write_progress
 from shorts_worker.kids.resume import completed_frames, missing_ranges
 
@@ -449,6 +451,33 @@ def detect(folder: Path, video: Path) -> dict:
     }
 
 
+def check_voice_license(voice: dict) -> dict:
+    """Recheck the licence from the model names, not from a stored flag."""
+    engine = voice.get("engine")
+    models = list((voice.get("models") or {}).values())
+    if engine == "espeak":
+        cleared, detail = True, hindi_voice.ESPEAK_LICENSE
+    else:
+        records = [hindi_voice.voice_license(name) for name in models]
+        cleared = bool(records) and all(record["commercial"] for record in records)
+        detail = "; ".join(sorted({record["license"] for record in records})) or "no voice recorded"
+    if hindi_voice.commercial_mode():
+        return {"name": "voice licence allows monetized use", "ok": cleared, "detail": detail}
+    return {"name": "voice licence recorded", "ok": bool(engine), "detail": detail + ("" if cleared else " - not for a monetized channel")}
+
+
+def check_framing(timeline: dict) -> list[dict]:
+    """Static camera check over the whole episode (no rendering needed)."""
+    report = framing_report(timeline)
+    samples = max(1, report["samples"])
+    shots = ", ".join(f"{item['start']}s {'/'.join(item['issues'])}" for item in report["problemShots"][:4])
+    return [
+        {"name": "speakers face camera or listener", "ok": report["speakerTurnedAway"] == 0, "detail": f"{report['speakerTurnedAway']} of {report['speakerLines']} spoken lines turned away"},
+        {"name": "subjects inside the frame", "ok": report["subjectCut"] <= samples * 0.02 and report["subjectTooBig"] <= samples * 0.02, "detail": f"{report['subjectCut']} cut, {report['subjectTooBig']} too big in {samples} samples" + (f"; {shots}" if shots else "")},
+        {"name": "no friend cut in half at the edge", "ok": report["bystanderCut"] <= samples * 0.05, "detail": f"{report['bystanderCut']} of {samples} samples"},
+    ]
+
+
 def check_subtitles(folder: Path, timeline: dict) -> list[dict]:
     from shorts_worker.kids.timeline import subtitle_cues
 
@@ -485,7 +514,9 @@ def validate(folder: Path) -> dict:
     checks.append({"name": "audible soundtrack", "ok": found["meanVolume"] is not None and found["meanVolume"] > -35, "detail": f"mean {found['meanVolume']} dB"})
     voice = timeline.get("voice") or {}
     checks.append({"name": "Hindi narration voice", "ok": voice.get("language") == "hi" and voice.get("engine") in ("piper", "espeak"), "detail": f"{voice.get('engine')}: {', '.join((voice.get('models') or {}).values()) or 'espeak-ng hi'}"})
+    checks.append(check_voice_license(voice))
     checks.extend(check_subtitles(folder, timeline))
+    checks.extend(check_framing(timeline))
     ok = all(check["ok"] for check in checks)
     report = {
         "ok": ok,
