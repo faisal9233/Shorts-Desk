@@ -32,6 +32,41 @@ holding the terms could not be reached from the cloud session and is listed as a
 3. Until one of these is approved and installed, keep the channel non-monetized, or run with
    `KIDS_COMMERCIAL_USE=1` and `KIDS_HINDI_ENGINE=espeak`.
 
+## Kokoro test results (2026-12-11, cloud session, approved download)
+
+Downloaded from huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX into `data/voices/kokoro/`
+(gitignored), each file checked against the SHA-256 Hugging Face publishes:
+
+| File | Bytes | SHA-256 |
+|---|---|---|
+| onnx/model_quantized.onnx | 92,361,116 | fbae9257e1e05ffc727e951ef9b9c98418e6d79f1c9b6b13bd59f5c9028a1478 |
+| voices/hf_alpha.bin | 522,240 | 040be6a4425411cc01fda5fd06693c76bfa78572632852bc8cda9c99232ffb56 |
+| voices/hf_beta.bin | 522,240 | cd83ae0bb9b2e4e4fb92b4973bd8d1822ca0036d3c498bf4fc89aa8e33917cc7 |
+| voices/hm_omega.bin | 522,240 | b02d9222d9ed00ce26b302173a862c2c93f96cc40b5c422b8d14910b9ff34137 |
+| voices/hm_psi.bin | 522,240 | 644daf88ba8aeb7bd08950bbdcd4453bb280864e49dc4df93fabc6be32e03f37 |
+
+Runtime: `pip install kokoro-onnx` (0.6.1; pulls phonemizer 3.6 and espeakng-loader, both
+GPL programs used only to turn text into phonemes; onnxruntime was already installed).
+
+Measured (no listening possible in the cloud session):
+
+- All 79 pilot lines spoke without error: 307.5 s of speech (Piper: 324.6 s), 8.3-13.2 Hindi
+  characters a second, no silent, clipped or truncated clip. Synthesis took 84 s on 4 CPUs.
+- Pitch: female voices 185-220 Hz, male 132-142 Hz, so the existing character pitch plan works
+  (narrator hf_beta, Lulu hf_alpha, Bunny and the tree hm_psi, Pip and Momo hm_omega).
+- The Hindi full stop "।" is dropped by the phonemizer; replacing it with "." gives proper
+  sentence pauses (the tree's three-sentence line gets three pauses; Piper gives one).
+- hf_alpha can peak slightly above full scale: an integration needs a -1 dBFS limiter.
+  Kokoro is about 3 dB quieter than Piper: level matching is needed in the mix.
+- Phonemes come from the same eSpeak NG Hindi rules Piper uses, so the same small schwa
+  mistakes appear in both (for example रहता is read with an extra vowel).
+- The author grades these Hindi voices C. Whether they sound natural and clear to a child is
+  the open question: `kokoro-listening-test.mp4` (A = Piper, B = Kokoro, 10 pilot lines) is the
+  test for a human listener.
+
+Not done until the listening verdict: no Kokoro engine in `hindi_voice.py`, no entry in
+`VOICE_LICENSES`, and no change to the default voice.
+
 This is a technical licence reading, not legal advice. For a monetized channel, keep a copy of
 each licence with the episode files.
 
