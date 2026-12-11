@@ -403,11 +403,12 @@ def narrate(episode: dict, folder: Path, plan=None, progress=None) -> dict:
     for index, line in enumerate(lines):
         clip = voice_dir / f"line-{index + 1:03d}.wav"
         meta = voice_dir / f"line-{index + 1:03d}.json"
-        signature = {"text": line["text"], "speaker": line["speaker"], "engine": plan.engine, "models": plan.describe()["models"]}
+        emotion = line.get("emotion") or "calm"
+        signature = {"text": line["text"], "speaker": line["speaker"], "emotion": emotion, "engine": plan.engine, "models": plan.describe()["models"], "finish": hindi_voice.FINISH_VERSION}
         reuse = clip.is_file() and meta.is_file() and json.loads(meta.read_text(encoding="utf-8")).get("signature") == signature
         if not reuse:
             raw = voice_dir / f"raw-{index + 1:03d}.wav"
-            hindi_voice.synthesize_raw(plan, line["speaker"], line["text"], raw)
+            hindi_voice.synthesize_raw(plan, line["speaker"], line["text"], raw, emotion)
             hindi_voice.finish_voice(raw, clip, line["speaker"])
             raw.unlink(missing_ok=True)
             meta.write_text(json.dumps({"signature": signature, "seconds": hindi_voice.wav_seconds(clip)}, ensure_ascii=False), encoding="utf-8")

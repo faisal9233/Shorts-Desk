@@ -94,6 +94,12 @@ SPEAKERS = {
 }
 
 
+# How fast a line is spoken for its emotion (1.0 = the character's own pace).
+EMOTION_PACE = {"excited": 1.07, "surprised": 1.05, "happy": 1.03, "proud": 1.0, "scared": 1.06, "worried": 0.96, "sad": 0.9, "calm": 1.0}
+# Bumped whenever finish_voice changes, so earlier clips are spoken again.
+FINISH_VERSION = "studio-2"
+
+
 @dataclass
 class VoicePlan:
     engine: str  # "kokoro", "piper" or "espeak"
@@ -246,12 +252,13 @@ def _kokoro_engine(plan: "VoicePlan"):
     return engine
 
 
-def _kokoro_wav(plan: "VoicePlan", speaker: str, text: str, output: Path) -> None:
+def _kokoro_wav(plan: "VoicePlan", speaker: str, text: str, output: Path, emotion: str = "calm") -> None:
     import numpy as np
 
     settings = SPEAKERS.get(speaker, SPEAKERS["narrator"])
     kokoro, styles = _kokoro_engine(plan)
-    audio, rate = kokoro.create(kokoro_text(text), voice=styles[settings["kokoro"]], speed=1.0 / float(settings["length"]), lang="hi")
+    speed = EMOTION_PACE.get(emotion, 1.0) / float(settings["length"])
+    audio, rate = kokoro.create(kokoro_text(text), voice=styles[settings["kokoro"]], speed=speed, lang="hi")
     pcm = (np.clip(level_kokoro(audio), -1.0, 1.0) * 32767).astype("<i2")
     with wave.open(str(output), "wb") as handle:
         handle.setnchannels(1)
@@ -379,12 +386,12 @@ def _run(command: list[str], **kwargs) -> subprocess.CompletedProcess:
     return subprocess.run(command, capture_output=True, check=False, **kwargs)
 
 
-def synthesize_raw(plan: VoicePlan, speaker: str, text: str, output: Path) -> None:
+def synthesize_raw(plan: VoicePlan, speaker: str, text: str, output: Path, emotion: str = "calm") -> None:
     """Write the voice's own WAV for one line, before pitch and level are set."""
     settings = SPEAKERS.get(speaker, SPEAKERS["narrator"])
     output.parent.mkdir(parents=True, exist_ok=True)
     if plan.engine == "kokoro":
-        _kokoro_wav(plan, speaker, text, output)
+        _kokoro_wav(plan, speaker, text, output, emotion)
     elif plan.engine == "piper":
         model = Path(plan.models[settings["voice"]])
         if _piper_module_available():
@@ -408,23 +415,92 @@ def synthesize_raw(plan: VoicePlan, speaker: str, text: str, output: Path) -> No
         raise RuntimeError("The voice did not write any audio for a Hindi line.")
 
 
-def finish_voice(raw: Path, output: Path, speaker: str, ffmpeg: str = "ffmpeg") -> None:
-    """Shift the pitch for the character, keep the length, and write 44.1 kHz mono."""
+_FILTERS: dict = {}
+
+
+def has_filter(name: str, ffmpeg: str = "ffmpeg") -> bool:
+    if (ffmpeg, name) not in _FILTERS:
+        result = _run([ffmpeg, "-hide_banner", "-filters"])
+        listing = (result.stdout or b"").decode("utf-8", "replace") if result.returncode == 0 else ""
+        _FILTERS[(ffmpeg, name)] = any(row.split()[1:2] == [name] for row in listing.splitlines())
+    return _FILTERS[(ffmpeg, name)]
+
+
+# Broadcast-style voice chain: clean the low rumble, take out boxiness, add presence and air,
+# tame "s" sounds, even out loud and soft words, and keep peaks under -1 dBFS.
+STUDIO_CHAIN = [
+    "highpass=f=80",
+    "equalizer=f=280:t=q:w=1.0:g=-2.5",
+    "equalizer=f=3200:t=q:w=1.2:g=2.5",
+    "highshelf=f=9000:g=2",
+    "deesser=i=0.35",
+    "acompressor=threshold=0.08:ratio=3:attack=6:release=90:makeup=1.6",
+    "alimiter=limit=0.89:level=false",
+]
+
+
+def voice_filters(speaker: str, rate: int, rubberband: bool) -> list[str]:
+    """The ffmpeg filter chain for one character.
+
+    A plain resample shift raises pitch and formants together, which sounds like a sped-up
+    tape. With rubberband, half of the shift (in octaves) keeps the formants: the voice
+    becomes higher and smaller, like a child or a little bird, but stays natural.
+    """
     settings = SPEAKERS.get(speaker, SPEAKERS["narrator"])
     pitch = float(settings["pitch"])
-    with wave.open(str(raw), "rb") as handle:
-        rate = handle.getframerate()
-    filters = []
+    filters: list[str] = []
     if abs(pitch - 1.0) > 0.005:
-        filters.append(f"asetrate={int(rate * pitch)}")
-        filters.append(f"aresample={rate}")
-        filters.append(f"atempo={1.0 / pitch:.5f}")
+        tract = pitch ** 0.5 if rubberband else pitch
+        filters += [f"asetrate={int(rate * tract)}", f"aresample={rate}", f"atempo={1.0 / tract:.5f}"]
+        if rubberband:
+            filters.append(f"rubberband=pitch={pitch / tract:.5f}:formant=preserved:pitchq=quality")
+    filters += STUDIO_CHAIN
     if settings.get("echo"):
         filters.append("aecho=0.8:0.6:70:0.22")
     filters.append(f"aresample={SAMPLE_RATE}")
+    return filters
+
+
+def finish_voice(raw: Path, output: Path, speaker: str, ffmpeg: str = "ffmpeg") -> None:
+    """Character pitch, studio voice chain, same length, 44.1 kHz mono."""
+    with wave.open(str(raw), "rb") as handle:
+        rate = handle.getframerate()
+    filters = voice_filters(speaker, rate, has_filter("rubberband", ffmpeg))
     result = _run([ffmpeg, "-y", "-v", "error", "-i", str(raw), "-af", ",".join(filters), "-ac", "1", "-c:a", "pcm_s16le", str(output)])
     if result.returncode != 0 or not output.is_file():
         raise RuntimeError("FFmpeg could not finish a narration clip.")
+    match_level(output)
+
+
+VOICE_TARGET_DB = -17.0  # every line, every character: the same speech loudness
+VOICE_CEILING = 0.89  # -1 dBFS
+
+
+def match_level(path: Path) -> None:
+    """Bring a finished clip to the same speech level as every other line (pauses are not counted)."""
+    with wave.open(str(path), "rb") as handle:
+        params = handle.getparams()
+        data = handle.readframes(handle.getnframes())
+    try:
+        import numpy as np
+    except ImportError:  # the level stays as the chain left it
+        return
+    pcm = np.frombuffer(data, dtype="<i2").astype(np.float64) / 32768.0
+    if not len(pcm):
+        return
+    hop = max(1, params.framerate // 50)  # 20 ms blocks
+    blocks = pcm[: len(pcm) // hop * hop].reshape(-1, hop) if len(pcm) >= hop else pcm.reshape(1, -1)
+    energy = (blocks ** 2).mean(axis=1)
+    loud = energy[energy > energy.max() * 10 ** (-40 / 10)]
+    rms = float(np.sqrt(loud.mean())) if len(loud) else 0.0
+    peak = float(np.abs(pcm).max())
+    if rms <= 0 or peak <= 0:
+        return
+    gain = min(10 ** (VOICE_TARGET_DB / 20) / rms, VOICE_CEILING / peak)
+    out = (np.clip(pcm * gain, -1.0, 1.0) * 32767).astype("<i2")
+    with wave.open(str(path), "wb") as handle:
+        handle.setparams(params)
+        handle.writeframes(out.tobytes())
 
 
 def wav_seconds(path: Path) -> float:

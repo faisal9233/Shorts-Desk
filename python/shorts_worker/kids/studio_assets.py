@@ -43,8 +43,47 @@ def reset_caches() -> None:
     _MATERIALS.clear()
 
 
-def material(name: str, color, roughness: float = 0.5, emission: float = 0.0, sheen: float = 0.0):
-    key = (name, tuple(color), roughness, emission)
+def _set(shader, names, value) -> None:
+    """Set the first input that exists (socket names differ between Blender versions)."""
+    for socket in names:
+        if socket in shader.inputs:
+            shader.inputs[socket].default_value = value
+            return
+
+
+def _fur(made, shader, color) -> None:
+    """Soft, velvety cartoon fur: fine fuzz bump, gentle colour variation, sheen and a little subsurface."""
+    tree = made.node_tree
+    coords = tree.nodes.new("ShaderNodeTexCoord")
+    fuzz = tree.nodes.new("ShaderNodeTexNoise")
+    fuzz.inputs["Scale"].default_value = 160.0
+    fuzz.inputs["Detail"].default_value = 4.0
+    tree.links.new(coords.outputs["Object"], fuzz.inputs["Vector"])
+    bump = tree.nodes.new("ShaderNodeBump")
+    bump.inputs["Strength"].default_value = 0.12
+    bump.inputs["Distance"].default_value = 0.01
+    tree.links.new(fuzz.outputs["Fac"], bump.inputs["Height"])
+    tree.links.new(bump.outputs["Normal"], shader.inputs["Normal"])
+    patches = tree.nodes.new("ShaderNodeTexNoise")
+    patches.inputs["Scale"].default_value = 5.0
+    tree.links.new(coords.outputs["Object"], patches.inputs["Vector"])
+    ramp = tree.nodes.new("ShaderNodeValToRGB")
+    r, g, b, a = color
+    ramp.color_ramp.elements[0].color = (r * 0.9, g * 0.9, b * 0.9, a)
+    ramp.color_ramp.elements[1].color = (min(1.0, r * 1.04), min(1.0, g * 1.04), min(1.0, b * 1.04), a)
+    tree.links.new(patches.outputs["Fac"], ramp.inputs["Fac"])
+    tree.links.new(ramp.outputs["Color"], shader.inputs["Base Color"])
+    _set(shader, ("Sheen Weight", "Sheen"), 0.8)
+    _set(shader, ("Sheen Roughness",), 0.35)
+    _set(shader, ("Sheen Tint",), (1.0, 1.0, 1.0, 1.0))
+    _set(shader, ("Subsurface Weight", "Subsurface"), 0.08)
+    _set(shader, ("Subsurface Radius",), (0.06, 0.03, 0.02))
+    _set(shader, ("Subsurface Scale",), 0.05)
+
+
+def material(name: str, color, roughness: float = 0.5, emission: float = 0.0, sheen: float = 0.0, kind: str = "plain"):
+    """kind: plain, fur (velvety fuzz), gloss (wet eye / shiny nose with a clear coat), cloth (soft fabric)."""
+    key = (name, tuple(color), roughness, emission, kind)
     if key in _MATERIALS:
         return _MATERIALS[key]
     made = bpy.data.materials.new(name)
@@ -66,6 +105,15 @@ def material(name: str, color, roughness: float = 0.5, emission: float = 0.0, sh
             if socket in shader.inputs:
                 shader.inputs[socket].default_value = sheen * 0.35
                 break
+    if kind == "fur":
+        _fur(made, shader, color)
+    elif kind == "gloss":
+        _set(shader, ("Coat Weight", "Clearcoat"), 1.0)
+        _set(shader, ("Coat Roughness", "Clearcoat Roughness"), 0.03)
+        _set(shader, ("Specular IOR Level",), 0.6)
+    elif kind == "cloth":
+        _set(shader, ("Sheen Weight", "Sheen"), 0.6)
+        _set(shader, ("Sheen Roughness",), 0.5)
     _MATERIALS[key] = made
     return made
 
@@ -167,25 +215,41 @@ def empty(name: str, location=(0, 0, 0), parent=None):
 
 
 def ball(name, radius, location, surface, parent, scale=(1, 1, 1), segments=24, rotation=(0, 0, 0)):
+    segments = max(segments, 16) if segments < 24 else 48  # smooth silhouettes; tiny parts stay light
     rings = max(8, segments // 2)
     return obj(name, mesh_sphere(segments, rings), surface, location, tuple(radius * value for value in scale), rotation, parent)
 
 
 def _eye(prefix: str, x: float, y: float, z: float, radius: float, parent, mats) -> object:
     pivot = empty(f"{prefix}Eye", (x, y, z), parent)
-    ball(f"{prefix}EyeWhite", radius, (0, 0, 0), mats["white"], pivot, (0.92, 0.62, 1.12))
-    pupil = ball(f"{prefix}Pupil", radius * 0.6, (0, radius * 0.55, 0.0), mats["pupil"], pivot, (1.0, 0.55, 1.1))
-    ball(f"{prefix}Shine", radius * 0.22, (radius * 0.22, radius * 0.95, radius * 0.32), mats["shine"], pivot, segments=12)
+    ball(f"{prefix}EyeWhite", radius, (0, 0, 0), mats["white"], pivot, (0.92, 0.62, 1.12), segments=32)
+    ball(f"{prefix}IrisRing", radius * 0.66, (0, radius * 0.47, 0.0), mats["ring"], pivot, (1.0, 0.5, 1.12), segments=32)
+    ball(f"{prefix}Iris", radius * 0.6, (0, radius * 0.52, 0.0), mats["iris"], pivot, (1.0, 0.5, 1.12), segments=32)
+    pupil = ball(f"{prefix}Pupil", radius * 0.34, (0, radius * 0.6, 0.0), mats["pupil"], pivot, (1.0, 0.5, 1.12), segments=32)
+    ball(f"{prefix}Shine", radius * 0.2, (radius * 0.2, radius * 0.7, radius * 0.3), mats["shine"], pivot, (1.0, 0.5, 1.0), segments=16)
+    ball(f"{prefix}Shine2", radius * 0.09, (-radius * 0.2, radius * 0.7, -radius * 0.22), mats["shine"], pivot, (1.0, 0.5, 1.0), segments=12)
     pivot["pupil"] = pupil.name
     return pivot
 
 
+IRIS = {
+    # each friend's own eye colour, the same in every episode
+    "Bunny": (0.36, 0.2, 0.08, 1.0),
+    "Lulu": (0.16, 0.42, 0.78, 1.0),
+    "Momo": (0.3, 0.17, 0.07, 1.0),
+    "Pip": (0.12, 0.08, 0.05, 1.0),
+}
+
+
 def _shared(name_prefix: str, colors: dict) -> dict:
+    iris = IRIS.get(name_prefix, (0.3, 0.2, 0.1, 1.0))
     return {
-        "white": material(f"{name_prefix}White", (0.98, 0.98, 0.97, 1.0), 0.25),
-        "pupil": material(f"{name_prefix}Pupil", colors.get("eye", (0.05, 0.05, 0.06, 1.0)), 0.15),
-        "shine": material(f"{name_prefix}Shine", (1.0, 1.0, 1.0, 1.0), 0.1, emission=2.0),
-        "mouth": material(f"{name_prefix}Mouth", (0.42, 0.1, 0.14, 1.0), 0.45),
+        "white": material(f"{name_prefix}White", (0.97, 0.97, 0.96, 1.0), 0.08, kind="gloss"),
+        "ring": material(f"{name_prefix}IrisRing", tuple(c * 0.35 for c in iris[:3]) + (1.0,), 0.2, kind="gloss"),
+        "iris": material(f"{name_prefix}Iris", iris, 0.15, kind="gloss"),
+        "pupil": material(f"{name_prefix}Pupil", (0.01, 0.01, 0.012, 1.0), 0.05, kind="gloss"),
+        "shine": material(f"{name_prefix}Shine", (1.0, 1.0, 1.0, 1.0), 0.1, emission=4.0),
+        "mouth": material(f"{name_prefix}Mouth", (0.2, 0.035, 0.05, 1.0), 0.35),
         "blush": material(f"{name_prefix}Blush", (1.0, 0.55, 0.6, 1.0), 0.6),
     }
 
@@ -195,10 +259,10 @@ def build_rabbit(who: str) -> dict:
     colors = PALETTE[who]
     s = SCALE[who]
     prefix = who.capitalize()
-    fur = material(f"{prefix}Fur", colors["fur"], 0.62, sheen=0.4)
-    belly = material(f"{prefix}Belly", colors.get("belly", (1.0, 0.92, 0.85, 1.0)), 0.6)
+    fur = material(f"{prefix}Fur", colors["fur"], 0.7, kind="fur")
+    belly = material(f"{prefix}Belly", colors.get("belly", (1.0, 0.92, 0.85, 1.0)), 0.7, kind="fur")
     inner = material(f"{prefix}Inner", colors.get("inner", BUNNY["inner"]), 0.5)
-    nose = material(f"{prefix}Nose", colors.get("nose", BUNNY["nose"]), 0.35)
+    nose = material(f"{prefix}Nose", colors.get("nose", BUNNY["nose"]), 0.2, kind="gloss")
     brow_mat = material(f"{prefix}Brow", colors.get("brow", (0.5, 0.3, 0.25, 1.0)), 0.6)
     mats = _shared(prefix, colors)
     root = empty(prefix)
@@ -207,7 +271,7 @@ def build_rabbit(who: str) -> dict:
     ball(f"{prefix}Torso", 0.4, (0, 0, 0.46), fur, body, (1.0, 0.9, 1.05))
     ball(f"{prefix}TummyPatch", 0.27, (0, 0.2, 0.42), belly, body, (1.0, 0.55, 1.1))
     if who == "bunny":
-        scarf = material("BunnyScarf", colors["scarf"], 0.7)
+        scarf = material("BunnyScarf", colors["scarf"], 0.75, kind="cloth")
         obj("BunnyScarfRing", mesh_arc(1.0, 0.22, 20), scarf, (0, 0.0, 0.78), (0.27, 0.27, 0.27), (0, 0, 0), body).rotation_euler = (math.pi / 2, 0, 0)
         obj("BunnyScarfBand", mesh_arc(1.0, 0.22, 20), scarf, (0, 0.0, 0.78), (0.27, 0.27, 0.27), (-math.pi / 2, 0, 0), body)
         ball("BunnyScarfKnot", 0.07, (0.08, 0.27, 0.74), scarf, body, (1.0, 0.7, 0.9))
@@ -234,7 +298,7 @@ def build_rabbit(who: str) -> dict:
         ball(f"{prefix}EarInner{side}", 0.05, (0, 0.03, 0.26), inner, ear, (0.55, 0.22, 3.0))
         ears.append(ear)
     if who == "lulu":
-        bow = material("LuluBow", colors["bow"], 0.5)
+        bow = material("LuluBow", colors["bow"], 0.45, kind="cloth")
         for side, sign in (("L", -1), ("R", 1)):
             ball(f"LuluBow{side}", 0.08, (sign * 0.08, 0.02, 0.6), bow, head, (1.3, 0.55, 0.9), rotation=(0, sign * 0.4, 0))
         ball("LuluBowKnot", 0.045, (0, 0.04, 0.6), bow, head)
@@ -258,9 +322,9 @@ def build_rabbit(who: str) -> dict:
 def build_momo() -> dict:
     colors = PALETTE["momo"]
     s = SCALE["momo"]
-    fur = material("MomoFurV2", colors["fur"], 0.7, sheen=0.4)
-    patch = material("MomoPatchV2", colors["patch"], 0.6)
-    scarf = material("MomoScarf", colors["scarf"], 0.7)
+    fur = material("MomoFurV2", colors["fur"], 0.7, kind="fur")
+    patch = material("MomoPatchV2", colors["patch"], 0.7, kind="fur")
+    scarf = material("MomoScarf", colors["scarf"], 0.75, kind="cloth")
     mats = _shared("Momo", colors)
     root = empty("Momo")
     root.scale = (s, s, s)
@@ -273,12 +337,12 @@ def build_momo() -> dict:
     head = empty("MomoHead", (0, 0.04, 0.86), body)
     ball("MomoHeadMesh", 0.33, (0, 0.03, 0.25), fur, head, (1.1, 0.98, 0.95))
     ball("MomoMuzzle", 0.13, (0, 0.27, 0.15), fur, head, (1.3, 0.8, 0.75))
-    ball("MomoNose", 0.05, (0, 0.38, 0.2), patch, head, (1.3, 0.9, 0.8))
+    ball("MomoNose", 0.05, (0, 0.38, 0.2), material("MomoNoseGloss", (0.03, 0.03, 0.035, 1.0), 0.2, kind="gloss"), head, (1.3, 0.9, 0.8))
     for side, sign in (("L", -1), ("R", 1)):
         ball(f"MomoEarV2{side}", 0.11, (sign * 0.25, 0.0, 0.5), patch, head, (1.0, 0.7, 1.0))
-        ball(f"MomoPatchV2{side}", 0.1, (sign * 0.13, 0.24, 0.3), patch, head, (0.85, 0.5, 1.15), rotation=(0, sign * -0.5, 0))
+        ball(f"MomoPatchV2{side}", 0.1, (sign * 0.13, 0.285, 0.3), patch, head, (0.95, 0.45, 1.2), rotation=(0, sign * -0.5, 0))
         ball(f"MomoCheek{side}", 0.05, (sign * 0.21, 0.27, 0.13), mats["blush"], head, (1.0, 0.5, 0.7))
-    eyes = [_eye(f"Momo{side}", sign * 0.13, 0.3, 0.31, 0.06, head, mats) for side, sign in (("L", -1), ("R", 1))]
+    eyes = [_eye(f"Momo{side}", sign * 0.13, 0.315, 0.31, 0.06, head, mats) for side, sign in (("L", -1), ("R", 1))]
     brows = []
     for side, sign in (("L", -1), ("R", 1)):
         brow = empty(f"MomoBrow{side}", (sign * 0.14, 0.3, 0.44), head)
@@ -304,9 +368,9 @@ def build_momo() -> dict:
 
 def build_pip() -> dict:
     colors = PALETTE["pip"]
-    body_mat = material("PipBodyV2", colors["body"], 0.45, sheen=0.3)
-    belly = material("PipBelly", colors["belly"], 0.5)
-    beak = material("PipBeakV2", colors["beak"], 0.35)
+    body_mat = material("PipBodyV2", colors["body"], 0.6, kind="fur")
+    belly = material("PipBelly", colors["belly"], 0.65, kind="fur")
+    beak = material("PipBeakV2", colors["beak"], 0.3, kind="gloss")
     mats = _shared("Pip", colors)
     root = empty("Pip")
     body = empty("PipBody", (0, 0, 0), root)

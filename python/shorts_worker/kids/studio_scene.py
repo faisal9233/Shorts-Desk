@@ -37,9 +37,11 @@ QUALITY = {
     # resolution percentage, EEVEE samples
     "preview": (25, 1),  # pipeline checks on machines without a GPU: no shadows or AO
     "draft": (50, 4),
+    "studio": (75, 6),  # cloud CPU renders that still look finished: shadows, AO, depth of field
     "final": (100, 16),
 }
 QUALITY_FILE = "quality.txt"
+APERTURE = {"close": 2.0, "medium": 2.8, "two": 3.5, "tree": 4.0, "wide": 5.6, "end": 5.6}
 
 
 def say(message: str) -> None:
@@ -60,7 +62,7 @@ def parse_arguments(argv: list[str]) -> dict:
         raise SystemExit("The studio needs --spec, --frames-dir, --start, and --end.")
     quality = values.get("--quality", "final")
     if quality not in QUALITY:
-        raise SystemExit(f"Unknown quality {quality}. Use preview, draft, or final.")
+        raise SystemExit(f"Unknown quality {quality}. Use preview, draft, studio, or final.")
     timeline = json.loads(Path(values["--spec"]).read_text(encoding="utf-8"))
     if timeline.get("engine") != "studio":
         raise SystemExit("This file is not a studio timeline.")
@@ -128,8 +130,11 @@ def configure(scene, timeline: dict, quality: str) -> str:
     scene.render.image_settings.color_mode = "RGB"
     scene.render.image_settings.compression = 30
     try:
-        scene.view_settings.view_transform = "Standard"
-        scene.view_settings.look = "None"
+        # Khronos PBR Neutral: soft highlight roll-off like a film, but the friends keep their
+        # true, bright colours (AgX looked grey and Standard clips). KIDS_VIEW="name|look" to compare.
+        view, _, look = os.environ.get("KIDS_VIEW", "Khronos PBR Neutral|None").partition("|")
+        scene.view_settings.view_transform = view
+        scene.view_settings.look = look or "None"
     except (TypeError, AttributeError):
         pass
     scene.view_settings.exposure = 0.0
@@ -179,6 +184,13 @@ def pose_frame(built: dict, motion: Motion, rig: CameraRig, t: float) -> str:
     camera.location = view["location"]
     camera.rotation_euler = aim_rotation(view["location"], view["target"])
     camera.data.lens = view["lens"]
+    # Cinema-style depth of field: the friends stay sharp, the background softens.
+    dof = camera.data.dof
+    dof.use_dof = True
+    lx, ly, lz = view["location"]
+    tx, ty, tz = view["target"]
+    dof.focus_distance = max(0.5, ((lx - tx) ** 2 + (ly - ty) ** 2 + (lz - tz) ** 2) ** 0.5)
+    dof.aperture_fstop = APERTURE.get(view["shot"], 5.6)
     return view["shot"]
 
 

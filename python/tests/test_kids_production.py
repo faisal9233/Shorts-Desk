@@ -239,3 +239,60 @@ def test_kokoro_really_speaks_hindi(tmp_path):
     assert float(np.max(np.abs(pcm))) <= hindi_voice.KOKORO_CEILING + 0.01
     phones = hindi_voice.phonemes(plan, "नमस्ते दोस्तों।", "narrator")
     assert len(phones) >= 6 and any(char in phones for char in "əaːn")
+
+
+# ---------------------------------------------------------------- studio voice and look
+
+def test_voice_chain_keeps_formants_for_small_characters():
+    with_rb = hindi_voice.voice_filters("pip", 24000, rubberband=True)
+    joined = ",".join(with_rb)
+    assert "rubberband=" in joined and "formant=preserved" in joined
+    # half the shift (in octaves) comes from the tract, half from formant-preserving pitch
+    tract = float(next(f for f in with_rb if f.startswith("atempo=")).split("=")[1])
+    assert abs(1 / tract - hindi_voice.SPEAKERS["pip"]["pitch"] ** 0.5) < 1e-3
+    for step in ("highpass=", "deesser", "acompressor", "alimiter"):
+        assert step in joined
+    plain = ",".join(hindi_voice.voice_filters("pip", 24000, rubberband=False))
+    assert "rubberband" not in plain and f"asetrate={int(24000 * hindi_voice.SPEAKERS['pip']['pitch'])}" in plain
+    assert "asetrate" not in ",".join(hindi_voice.voice_filters("narrator", 24000, rubberband=True))
+    assert "aecho" in ",".join(hindi_voice.voice_filters("tree", 24000, rubberband=True))
+
+
+def test_every_line_ends_at_the_same_level(tmp_path):
+    np = pytest.importorskip("numpy")
+    import wave
+
+    rate = 44100
+    t = np.arange(rate * 2) / rate
+    levels = []
+    for name, amp in (("quiet", 0.02), ("loud", 0.6)):
+        sig = amp * np.sin(2 * np.pi * 200 * t) * (t < 1.5)  # speech, then a pause
+        path = tmp_path / f"{name}.wav"
+        with wave.open(str(path), "wb") as handle:
+            handle.setnchannels(1)
+            handle.setsampwidth(2)
+            handle.setframerate(rate)
+            handle.writeframes((sig * 32767).astype("<i2").tobytes())
+        hindi_voice.match_level(path)
+        with wave.open(str(path)) as handle:
+            pcm = np.frombuffer(handle.readframes(handle.getnframes()), "<i2").astype(float) / 32768
+        speech = pcm[: int(rate * 1.5)]
+        levels.append(20 * np.log10(np.sqrt(np.mean(speech ** 2))))
+        assert np.abs(pcm).max() <= hindi_voice.VOICE_CEILING + 1e-3
+    assert abs(levels[0] - levels[1]) < 0.3
+    assert abs(levels[0] - hindi_voice.VOICE_TARGET_DB) < 0.5
+
+
+def test_emotions_change_the_pace_but_stay_natural():
+    pace = hindi_voice.EMOTION_PACE
+    assert pace["sad"] < pace["calm"] == 1.0 < pace["excited"]
+    assert all(0.85 <= value <= 1.1 for value in pace.values())
+
+
+def test_studio_quality_is_known_everywhere():
+    from shorts_worker.kids import studio_scene
+
+    assert "studio" in pipeline.QUALITIES and "studio" in pipeline.BYTES_PER_FRAME
+    percent, samples = studio_scene.QUALITY["studio"]
+    assert studio_scene.QUALITY["draft"][0] < percent < studio_scene.QUALITY["final"][0]
+    assert set(studio_scene.APERTURE) >= {"close", "medium", "two", "wide", "tree", "end"}

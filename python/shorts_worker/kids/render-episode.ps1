@@ -98,7 +98,7 @@ $env:PYTHONPATH = Join-Path $Root "python"
 # and checks the MP4 itself, with its own lock, disk check, and resume.
 if ([string]$manifest.engine -eq "studio") {
   $quality = "final"
-  if ($env:KIDS_RENDER_QUALITY -match '^(final|draft|preview)$') { $quality = $env:KIDS_RENDER_QUALITY }
+  if ($env:KIDS_RENDER_QUALITY -match '^(final|studio|draft|preview)$') { $quality = $env:KIDS_RENDER_QUALITY }
   if ($python -eq "py") {
     py -3 -m shorts_worker.kids.pipeline run $EpisodeDir --quality $quality
   } else {

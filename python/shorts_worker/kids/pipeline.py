@@ -41,8 +41,8 @@ MIN_SECONDS, MAX_SECONDS = 300.0, 600.0
 CHUNK = 240
 RETRIES = 2
 # A finished 1080p frame is about 0.5-1 MB; leave room for frames, MP4 and audio.
-BYTES_PER_FRAME = {"final": 1_200_000, "draft": 400_000, "preview": 150_000}
-QUALITIES = ("final", "draft", "preview")
+BYTES_PER_FRAME = {"final": 1_200_000, "studio": 1_300_000, "draft": 400_000, "preview": 150_000}
+QUALITIES = ("final", "studio", "draft", "preview")
 DISK_RESERVE = 2 * 1024**3
 DEVANAGARI = re.compile(r"[\u0900-\u097F]")
 SCENE_SCRIPT = Path(__file__).resolve().parent / "studio_scene.py"

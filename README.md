@@ -103,7 +103,9 @@ py -3 -m shorts_worker.kids.pipeline run .\data\kids-episodes\<episode-id> --qua
 py -3 -m shorts_worker.kids.pipeline status .\data\kids-episodes\<episode-id>
 ```
 
-Steps can also run one at a time: `prepare`, `render`, `assemble`, `validate`. A stopped render continues from the last finished frame; a live lock stops a second render; Blender is retried twice per chunk; free disk space is checked before rendering. `--quality draft` (half size) and `--quality preview` (quarter size, no shadows) exist for quick checks on slow machines; neither can mark an episode complete.
+Steps can also run one at a time: `prepare`, `render`, `assemble`, `validate`. A stopped render continues from the last finished frame; a live lock stops a second render; Blender is retried twice per chunk; free disk space is checked before rendering. `--quality studio` (three-quarter size, 6 samples, shadows, ambient occlusion and depth of field: about 11 s a frame on a 4-core CPU without a GPU), `--quality draft` (half size) and `--quality preview` (quarter size, no shadows) exist for slower machines; only `final` marks an episode complete.
+
+Look and sound: the friends have velvety fur shading, glossy eyes with coloured irises and two catchlights, smooth silhouettes, cinema depth of field and Khronos PBR Neutral colour. Every Hindi line is paced for its emotion, pitched per character with formants partly preserved (ffmpeg `rubberband`, when the build has it), then put through a broadcast voice chain (EQ, de-esser, compressor, −1 dBFS limiter) and matched to the same speech level.
 
 Laptop setup (once):
 
