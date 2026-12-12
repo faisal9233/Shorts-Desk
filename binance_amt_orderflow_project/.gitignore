@@ -1,0 +1,11 @@
+.venv/
+data/
+**/__pycache__/
+.pytest_cache/
+frontend/node_modules/
+frontend/.next/
+frontend/next-env.d.ts
+*.key
+.env
+.env.local
+*.sqlite3*
