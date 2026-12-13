@@ -1,0 +1,8002 @@
+[
+{
+"no": 1,
+"day": 1,
+"category": "Alphabet and Phonics",
+"title": "ABC Song Adventure",
+"learn": "A to Z with animals and objects, ABC song",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 2,
+"day": 1,
+"category": "Numbers and Counting",
+"title": "Count 1 to 10 with Friends",
+"learn": "numbers 1-10, counting animals, number song",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 3,
+"day": 1,
+"category": "Math Basics",
+"title": "Addition with Apples",
+"learn": "adding apples, plus sign, equals sign",
+"friend": "Gigi the Goat"
+},
+{
+"no": 4,
+"day": 2,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Bunny and the Lost Carrot",
+"learn": "honesty: Bunny returns what is not hers",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 5,
+"day": 2,
+"category": "Food and Nutrition",
+"title": "Fruits Song A to Z",
+"learn": "apple, banana, date, fig, guava, kiwi, mango, zucchini",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 6,
+"day": 2,
+"category": "My Body and Health",
+"title": "My Body Parts Song",
+"learn": "head, shoulders, knees, toes, eyes, ears",
+"friend": "Sandy the Camel"
+},
+{
+"no": 7,
+"day": 3,
+"category": "Good Manners and Character",
+"title": "Magic Words: Please and Thank You",
+"learn": "please, thank you, sorry, excuse me",
+"friend": "Star the Horse"
+},
+{
+"no": 8,
+"day": 3,
+"category": "Islamic Values and Etiquette",
+"title": "Saying Assalamu Alaikum",
+"learn": "greeting with salam, replying",
+"friend": "Kitty the Cat"
+},
+{
+"no": 9,
+"day": 3,
+"category": "Simple Science",
+"title": "What Is Science?",
+"learn": "asking questions, testing",
+"friend": "Dolly the Duck"
+},
+{
+"no": 10,
+"day": 4,
+"category": "Reading and Words",
+"title": "First 10 Sight Words",
+"learn": "the, and, is, it, a, I, see, can, we, go",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 11,
+"day": 4,
+"category": "Wild Animals",
+"title": "Jungle Safari Adventure",
+"learn": "lion, tiger, elephant, monkey, giraffe, zebra",
+"friend": "Gassy the Goose"
+},
+{
+"no": 12,
+"day": 5,
+"category": "Nature, Weather and Seasons",
+"title": "Four Seasons Song and Story",
+"learn": "spring, summer, autumn, winter, what changes",
+"friend": "Polly the Parrot"
+},
+{
+"no": 13,
+"day": 5,
+"category": "Space",
+"title": "Space Adventure with Faisal",
+"learn": "rocket trip, planets, stars",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 14,
+"day": 5,
+"category": "Community Helpers",
+"title": "Community Helpers Song",
+"learn": "doctor, teacher, police, firefighter, farmer",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 15,
+"day": 6,
+"category": "Transport and Vehicles",
+"title": "Vehicles Song",
+"learn": "car, bus, train, plane, boat, bike",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 16,
+"day": 6,
+"category": "Safety",
+"title": "Road Safety Song",
+"learn": "look left and right, zebra crossing",
+"friend": "Gigi the Goat"
+},
+{
+"no": 17,
+"day": 6,
+"category": "Colors",
+"title": "Learn Colors with Faisal and Bunny",
+"learn": "red, orange, yellow, green, blue, purple, color hunt, rainbow",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 18,
+"day": 7,
+"category": "Shapes",
+"title": "Learn Shapes with Faisal and Bunny",
+"learn": "circle, square, triangle, rectangle, oval, star, heart",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 19,
+"day": 7,
+"category": "Farm and Home Animals",
+"title": "Meet MooMoo the Cow",
+"learn": "what cows eat, milk, moo, calf, farm life",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 20,
+"day": 7,
+"category": "Ocean Animals",
+"title": "Under the Sea Adventure",
+"learn": "fish, whale, dolphin, octopus, crab, starfish",
+"friend": "Dolly the Duck"
+},
+{
+"no": 21,
+"day": 8,
+"category": "Feelings and Emotions",
+"title": "Feelings Song",
+"learn": "happy, sad, angry, scared, surprised",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 22,
+"day": 8,
+"category": "Family and Home",
+"title": "My Family",
+"learn": "mother, father, brothers, sisters",
+"friend": "Sandy the Camel"
+},
+{
+"no": 23,
+"day": 9,
+"category": "Plants and Gardening",
+"title": "Parts of a Plant",
+"learn": "roots, stem, leaves, flowers, seeds",
+"friend": "Star the Horse"
+},
+{
+"no": 24,
+"day": 9,
+"category": "Concepts and Opposites",
+"title": "Big and Small",
+"learn": "sizes of animals and things",
+"friend": "Kitty the Cat"
+},
+{
+"no": 25,
+"day": 9,
+"category": "Time and Calendar",
+"title": "Days of the Week Song",
+"learn": "Monday to Sunday",
+"friend": "Dolly the Duck"
+},
+{
+"no": 26,
+"day": 10,
+"category": "Pakistan and the World",
+"title": "My Country Pakistan",
+"learn": "map, flag, capital Islamabad, provinces",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 27,
+"day": 10,
+"category": "Alphabet and Phonics",
+"title": "Letter A: Apple and Ant",
+"learn": "apple, ant, airplane, alligator, A sound",
+"friend": "Gassy the Goose"
+},
+{
+"no": 28,
+"day": 10,
+"category": "Birds",
+"title": "Birds Around Us",
+"learn": "sparrow, crow, pigeon, parrot, myna",
+"friend": "Polly the Parrot"
+},
+{
+"no": 29,
+"day": 11,
+"category": "Insects and Small Creatures",
+"title": "Bug Hunt in the Garden",
+"learn": "ant, ladybug, bee, butterfly, beetle, snail",
+"friend": "Polly the Parrot"
+},
+{
+"no": 30,
+"day": 11,
+"category": "Sports and Games",
+"title": "Cricket for Kids",
+"learn": "bat, ball, wickets, runs",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 31,
+"day": 11,
+"category": "Environment and Recycling",
+"title": "Our Beautiful Earth",
+"learn": "land, water, air, life",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 32,
+"day": 12,
+"category": "How Things Work",
+"title": "How a Fan Works",
+"learn": "motor, blades, wind",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 33,
+"day": 12,
+"category": "Numbers and Counting",
+"title": "Count 11 to 20",
+"learn": "teen numbers, counting apples, counting stars",
+"friend": "Gigi the Goat"
+},
+{
+"no": 34,
+"day": 13,
+"category": "Math Basics",
+"title": "Addition with Animals",
+"learn": "animals joining, adding friends",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 35,
+"day": 13,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Gigi Learns to Share",
+"learn": "sharing grass with a new goat friend",
+"friend": "Gigi the Goat"
+},
+{
+"no": 36,
+"day": 13,
+"category": "First Urdu Words",
+"title": "Urdu Alphabet Alif Bay Pay",
+"learn": "first letters with pictures",
+"friend": "Sandy the Camel"
+},
+{
+"no": 37,
+"day": 14,
+"category": "Art and Crafts",
+"title": "Drawing Animals with Shapes",
+"learn": "cow, cat, bird from circles",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 38,
+"day": 14,
+"category": "Food and Nutrition",
+"title": "Mango: King of Fruits",
+"learn": "kinds of mangoes, summer, Pakistan",
+"friend": "Star the Horse"
+},
+{
+"no": 39,
+"day": 14,
+"category": "Alphabet and Phonics",
+"title": "Letter B: Ball and Butterfly",
+"learn": "ball, butterfly, banana, boat, B sound",
+"friend": "Kitty the Cat"
+},
+{
+"no": 40,
+"day": 15,
+"category": "My Body and Health",
+"title": "My Five Senses",
+"learn": "see, hear, smell, taste, touch",
+"friend": "Dolly the Duck"
+},
+{
+"no": 41,
+"day": 15,
+"category": "Good Manners and Character",
+"title": "Saying Sorry",
+"learn": "making mistakes, fixing them",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 42,
+"day": 15,
+"category": "Islamic Values and Etiquette",
+"title": "Saying Bismillah",
+"learn": "before eating, starting work",
+"friend": "Gassy the Goose"
+},
+{
+"no": 43,
+"day": 16,
+"category": "Simple Science",
+"title": "Sink or Float Experiment",
+"learn": "which things float",
+"friend": "Polly the Parrot"
+},
+{
+"no": 44,
+"day": 16,
+"category": "Numbers and Counting",
+"title": "Count to 30",
+"learn": "tens and ones, counting balloons",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 45,
+"day": 17,
+"category": "Math Basics",
+"title": "Adding to 10",
+"learn": "sums to 10, fingers, number line",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 46,
+"day": 17,
+"category": "Reading and Words",
+"title": "Next 10 Sight Words",
+"learn": "you, my, to, in, on, up, me, he, she, look",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 47,
+"day": 17,
+"category": "Wild Animals",
+"title": "Lion: King of the Jungle",
+"learn": "pride, roar, mane, cubs",
+"friend": "Gigi the Goat"
+},
+{
+"no": 48,
+"day": 18,
+"category": "Dinosaurs",
+"title": "Dinosaur Adventure",
+"learn": "T-rex, triceratops, stegosaurus, brachiosaurus",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 49,
+"day": 18,
+"category": "Nature, Weather and Seasons",
+"title": "Spring Is Here",
+"learn": "flowers bloom, baby animals, warm days",
+"friend": "Sandy the Camel"
+},
+{
+"no": 50,
+"day": 18,
+"category": "Space",
+"title": "The Solar System Song",
+"learn": "all 8 planets in order",
+"friend": "Star the Horse"
+},
+{
+"no": 51,
+"day": 19,
+"category": "Community Helpers",
+"title": "Doctor",
+"learn": "checking health, medicine",
+"friend": "Kitty the Cat"
+},
+{
+"no": 52,
+"day": 19,
+"category": "Transport and Vehicles",
+"title": "Cars",
+"learn": "parts of a car, kinds of cars",
+"friend": "Dolly the Duck"
+},
+{
+"no": 53,
+"day": 19,
+"category": "Safety",
+"title": "Crossing the Road",
+"learn": "hold hands, wait for green",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 54,
+"day": 20,
+"category": "Music and Movement",
+"title": "Musical Instruments",
+"learn": "drum, flute, guitar, piano, bells",
+"friend": "Gassy the Goose"
+},
+{
+"no": 55,
+"day": 20,
+"category": "Moral Stories with Faisal and Friends",
+"title": "MooMoo's Big Milk Day",
+"learn": "helping the farmer, hard work pays",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 56,
+"day": 21,
+"category": "Alphabet and Phonics",
+"title": "Letter C: Cat and Camel",
+"learn": "cat, camel, cake, car, C sound",
+"friend": "Sandy the Camel"
+},
+{
+"no": 57,
+"day": 21,
+"category": "Colors",
+"title": "Red Things All Around Us",
+"learn": "apple, strawberry, fire truck, tomato, ladybug, red balloon",
+"friend": "Polly the Parrot"
+},
+{
+"no": 58,
+"day": 21,
+"category": "Shapes",
+"title": "Circle Hunt",
+"learn": "wheel, coin, plate, clock, sun, ball",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 59,
+"day": 22,
+"category": "Farm and Home Animals",
+"title": "Meet Gigi the Goat",
+"learn": "goat facts, kid goats, climbing, beard",
+"friend": "Gigi the Goat"
+},
+{
+"no": 60,
+"day": 22,
+"category": "Ocean Animals",
+"title": "Whales: Giants of the Sea",
+"learn": "blue whale, songs, spout",
+"friend": "Dolly the Duck"
+},
+{
+"no": 61,
+"day": 22,
+"category": "Feelings and Emotions",
+"title": "When I Feel Happy",
+"learn": "smiling, sharing joy",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 62,
+"day": 23,
+"category": "Family and Home",
+"title": "Grandparents Day",
+"learn": "dada, dadi, nana, nani",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 63,
+"day": 23,
+"category": "Plants and Gardening",
+"title": "How Seeds Grow",
+"learn": "seed to plant",
+"friend": "Gigi the Goat"
+},
+{
+"no": 64,
+"day": 23,
+"category": "Concepts and Opposites",
+"title": "Tall and Short",
+"learn": "trees, people, buildings",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 65,
+"day": 24,
+"category": "Time and Calendar",
+"title": "Months of the Year Song",
+"learn": "January to December",
+"friend": "Sandy the Camel"
+},
+{
+"no": 66,
+"day": 24,
+"category": "Pakistan and the World",
+"title": "Pakistan Flag",
+"learn": "green and white, crescent and star",
+"friend": "Star the Horse"
+},
+{
+"no": 67,
+"day": 25,
+"category": "Food and Nutrition",
+"title": "Apples and Their Colors",
+"learn": "red, green, yellow apples",
+"friend": "Kitty the Cat"
+},
+{
+"no": 68,
+"day": 25,
+"category": "Numbers and Counting",
+"title": "Count to 50",
+"learn": "counting by ones, number chart, missing numbers",
+"friend": "Dolly the Duck"
+},
+{
+"no": 69,
+"day": 25,
+"category": "Math Basics",
+"title": "Adding to 20",
+"learn": "sums to 20, counting on",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 70,
+"day": 26,
+"category": "My Body and Health",
+"title": "Eyes and Seeing",
+"learn": "colors, light, glasses",
+"friend": "Gassy the Goose"
+},
+{
+"no": 71,
+"day": 26,
+"category": "Good Manners and Character",
+"title": "Sharing Is Caring",
+"learn": "sharing toys and food",
+"friend": "Polly the Parrot"
+},
+{
+"no": 72,
+"day": 26,
+"category": "Islamic Values and Etiquette",
+"title": "Saying Alhamdulillah",
+"learn": "thanking Allah",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 73,
+"day": 27,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Fluffy's Woolly Gift",
+"learn": "giving wool to keep friends warm in winter",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 74,
+"day": 27,
+"category": "Simple Science",
+"title": "Magnets Magic",
+"learn": "attract, repel, magnet hunt",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 75,
+"day": 28,
+"category": "Birds",
+"title": "How Birds Fly",
+"learn": "wings, feathers, flapping and gliding",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 76,
+"day": 28,
+"category": "Insects and Small Creatures",
+"title": "Butterfly Life Cycle",
+"learn": "egg, caterpillar, cocoon, butterfly",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 77,
+"day": 28,
+"category": "Alphabet and Phonics",
+"title": "Letter D: Duck and Drum",
+"learn": "duck, drum, door, doll, D sound",
+"friend": "Dolly the Duck"
+},
+{
+"no": 78,
+"day": 29,
+"category": "Sports and Games",
+"title": "Football for Kids",
+"learn": "kicking, goals, teamwork",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 79,
+"day": 29,
+"category": "Environment and Recycling",
+"title": "Reduce, Reuse, Recycle",
+"learn": "3 Rs song",
+"friend": "Gigi the Goat"
+},
+{
+"no": 80,
+"day": 29,
+"category": "How Things Work",
+"title": "How a Fridge Keeps Food Cold",
+"learn": "cold box science",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 81,
+"day": 30,
+"category": "Reading and Words",
+"title": "Sight Words Song",
+"learn": "sight words with actions",
+"friend": "Sandy the Camel"
+},
+{
+"no": 82,
+"day": 30,
+"category": "Wild Animals",
+"title": "Tiger Stripes",
+"learn": "tigers, stripes, swimming tigers, cubs",
+"friend": "Star the Horse"
+},
+{
+"no": 83,
+"day": 30,
+"category": "Nature, Weather and Seasons",
+"title": "Summer Fun",
+"learn": "hot sun, mangoes, swimming, staying cool",
+"friend": "Kitty the Cat"
+},
+{
+"no": 84,
+"day": 31,
+"category": "Space",
+"title": "The Sun: Our Star",
+"learn": "hot ball of gas, light and heat",
+"friend": "Star the Horse"
+},
+{
+"no": 85,
+"day": 31,
+"category": "Community Helpers",
+"title": "Nurse",
+"learn": "caring for patients",
+"friend": "Dolly the Duck"
+},
+{
+"no": 86,
+"day": 32,
+"category": "Transport and Vehicles",
+"title": "Buses and School Bus",
+"learn": "riding the bus, bus rules",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 87,
+"day": 32,
+"category": "Safety",
+"title": "Seat Belt Safety",
+"learn": "buckle up in the car",
+"friend": "Gassy the Goose"
+},
+{
+"no": 88,
+"day": 32,
+"category": "Food and Nutrition",
+"title": "Bananas",
+"learn": "where bananas grow, energy food",
+"friend": "Polly the Parrot"
+},
+{
+"no": 89,
+"day": 33,
+"category": "Numbers and Counting",
+"title": "Count to 100",
+"learn": "100 chart, counting by tens, 100th day party",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 90,
+"day": 33,
+"category": "Math Basics",
+"title": "Subtraction with Cookies",
+"learn": "eating cookies, minus sign",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 91,
+"day": 33,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Sandy Crosses the Desert",
+"learn": "patience on a long journey",
+"friend": "Sandy the Camel"
+},
+{
+"no": 92,
+"day": 34,
+"category": "Alphabet and Phonics",
+"title": "Letter E: Egg and Elephant",
+"learn": "egg, elephant, envelope, eagle, E sound",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 93,
+"day": 34,
+"category": "First Urdu Words",
+"title": "Urdu Numbers Aik to Das",
+"learn": "counting in Urdu",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 94,
+"day": 34,
+"category": "Colors",
+"title": "Yellow Things All Around Us",
+"learn": "sun, banana, lemon, chick, sunflower, school bus",
+"friend": "Gigi the Goat"
+},
+{
+"no": 95,
+"day": 35,
+"category": "Shapes",
+"title": "Square Hunt",
+"learn": "window, box, cracker, tile, dice, cushion",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 96,
+"day": 35,
+"category": "Farm and Home Animals",
+"title": "Meet Fluffy the Sheep",
+"learn": "wool, lambs, shearing, flock",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 97,
+"day": 36,
+"category": "Ocean Animals",
+"title": "Dolphins: Smart Swimmers",
+"learn": "pods, clicks, jumping",
+"friend": "Sandy the Camel"
+},
+{
+"no": 98,
+"day": 36,
+"category": "My Body and Health",
+"title": "Ears and Hearing",
+"learn": "sounds, loud and soft",
+"friend": "Star the Horse"
+},
+{
+"no": 99,
+"day": 36,
+"category": "Good Manners and Character",
+"title": "Taking Turns",
+"learn": "waiting your turn, games",
+"friend": "Kitty the Cat"
+},
+{
+"no": 100,
+"day": 37,
+"category": "Islamic Values and Etiquette",
+"title": "Saying JazakAllah",
+"learn": "thanking people",
+"friend": "Dolly the Duck"
+},
+{
+"no": 101,
+"day": 37,
+"category": "Feelings and Emotions",
+"title": "When I Feel Sad",
+"learn": "crying is okay, getting a hug",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 102,
+"day": 37,
+"category": "Family and Home",
+"title": "New Baby in the Family",
+"learn": "being a big brother or sister",
+"friend": "Gassy the Goose"
+},
+{
+"no": 103,
+"day": 38,
+"category": "Simple Science",
+"title": "Light and Shadows",
+"learn": "shadow puppets, sun shadows",
+"friend": "Polly the Parrot"
+},
+{
+"no": 104,
+"day": 38,
+"category": "Plants and Gardening",
+"title": "What Plants Need",
+"learn": "sun, water, air, soil",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 105,
+"day": 38,
+"category": "Concepts and Opposites",
+"title": "Long and Short",
+"learn": "snakes, ropes, pencils",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 106,
+"day": 39,
+"category": "Time and Calendar",
+"title": "Morning, Afternoon, Evening, Night",
+"learn": "times of day",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 107,
+"day": 39,
+"category": "Pakistan and the World",
+"title": "Independence Day 14 August",
+"learn": "celebrating, flags, national anthem",
+"friend": "Gigi the Goat"
+},
+{
+"no": 108,
+"day": 40,
+"category": "Art and Crafts",
+"title": "Painting with Fingers",
+"learn": "finger painting fun",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 109,
+"day": 40,
+"category": "Numbers and Counting",
+"title": "Number 1 Day",
+"learn": "one sun, one moon, one nose, writing 1",
+"friend": "Sandy the Camel"
+},
+{
+"no": 110,
+"day": 40,
+"category": "Math Basics",
+"title": "Subtraction with Birds",
+"learn": "birds flying away, taking away",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 111,
+"day": 41,
+"category": "Alphabet and Phonics",
+"title": "Letter F: Fish and Flower",
+"learn": "fish, flower, frog, fan, F sound",
+"friend": "Star the Horse"
+},
+{
+"no": 112,
+"day": 41,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Star Wins the Race Fairly",
+"learn": "no cheating, fair play",
+"friend": "Star the Horse"
+},
+{
+"no": 113,
+"day": 41,
+"category": "Food and Nutrition",
+"title": "Oranges and Kinnow",
+"learn": "vitamin C, juicy fruit",
+"friend": "Kitty the Cat"
+},
+{
+"no": 114,
+"day": 42,
+"category": "Reading and Words",
+"title": "Reading Simple Sentences",
+"learn": "I see a cat. The sun is hot.",
+"friend": "Kitty the Cat"
+},
+{
+"no": 115,
+"day": 42,
+"category": "Wild Animals",
+"title": "Elephant Facts",
+"learn": "trunk, tusks, big ears, herds",
+"friend": "Dolly the Duck"
+},
+{
+"no": 116,
+"day": 42,
+"category": "Nature, Weather and Seasons",
+"title": "Autumn Leaves",
+"learn": "falling leaves, colors change, harvest",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 117,
+"day": 43,
+"category": "Space",
+"title": "Mercury and Venus",
+"learn": "hottest planets, closest to Sun",
+"friend": "Gassy the Goose"
+},
+{
+"no": 118,
+"day": 43,
+"category": "Community Helpers",
+"title": "Dentist",
+"learn": "healthy teeth",
+"friend": "Polly the Parrot"
+},
+{
+"no": 119,
+"day": 44,
+"category": "Transport and Vehicles",
+"title": "Trains",
+"learn": "engines, carriages, railway stations",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 120,
+"day": 44,
+"category": "Safety",
+"title": "Bicycle Safety",
+"learn": "helmet, brakes, lights",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 121,
+"day": 44,
+"category": "Birds",
+"title": "Bird Nests",
+"learn": "twigs, eggs, building nests",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 122,
+"day": 45,
+"category": "Insects and Small Creatures",
+"title": "Busy Bees and Honey",
+"learn": "hive, queen bee, honey, pollen",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 123,
+"day": 45,
+"category": "Alphabet and Phonics",
+"title": "Letter G: Goat and Grapes",
+"learn": "goat, grapes, guitar, gift, G sound",
+"friend": "Gigi the Goat"
+},
+{
+"no": 124,
+"day": 45,
+"category": "Sports and Games",
+"title": "Hockey: National Game",
+"learn": "stick, ball, Pakistan hockey",
+"friend": "Gigi the Goat"
+},
+{
+"no": 125,
+"day": 46,
+"category": "Environment and Recycling",
+"title": "Recycling Bins",
+"learn": "paper, plastic, glass, metal",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 126,
+"day": 46,
+"category": "How Things Work",
+"title": "How a Light Bulb Works",
+"learn": "electricity and light",
+"friend": "Sandy the Camel"
+},
+{
+"no": 127,
+"day": 46,
+"category": "My Body and Health",
+"title": "Nose and Smelling",
+"learn": "flowers, food, smells",
+"friend": "Star the Horse"
+},
+{
+"no": 128,
+"day": 47,
+"category": "Good Manners and Character",
+"title": "Being Kind",
+"learn": "kind words, helping hands",
+"friend": "Kitty the Cat"
+},
+{
+"no": 129,
+"day": 47,
+"category": "Numbers and Counting",
+"title": "Number 2 Day",
+"learn": "two eyes, two hands, pairs, writing 2",
+"friend": "Dolly the Duck"
+},
+{
+"no": 130,
+"day": 48,
+"category": "Islamic Values and Etiquette",
+"title": "Saying InshaAllah and MashaAllah",
+"learn": "when and why",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 131,
+"day": 48,
+"category": "Math Basics",
+"title": "Subtracting within 10",
+"learn": "take away stories",
+"friend": "Gassy the Goose"
+},
+{
+"no": 132,
+"day": 48,
+"category": "Simple Science",
+"title": "Rainbow in a Glass",
+"learn": "water and light experiment",
+"friend": "Polly the Parrot"
+},
+{
+"no": 133,
+"day": 49,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Kitty Says Sorry",
+"learn": "breaking a cup and telling the truth",
+"friend": "Kitty the Cat"
+},
+{
+"no": 134,
+"day": 49,
+"category": "Food and Nutrition",
+"title": "Watermelon Day",
+"learn": "big fruit, seeds, summer",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 135,
+"day": 49,
+"category": "Colors",
+"title": "Blue Things All Around Us",
+"learn": "sky, sea, blueberry, whale, jeans, raindrop",
+"friend": "Dolly the Duck"
+},
+{
+"no": 136,
+"day": 50,
+"category": "Shapes",
+"title": "Triangle Hunt",
+"learn": "pizza slice, roof, mountain, sandwich, yield sign, tent",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 137,
+"day": 50,
+"category": "Farm and Home Animals",
+"title": "Meet Sandy the Camel",
+"learn": "desert life, humps, ship of the desert",
+"friend": "Sandy the Camel"
+},
+{
+"no": 138,
+"day": 51,
+"category": "Ocean Animals",
+"title": "Octopus: Eight Arms",
+"learn": "ink, color change, hiding",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 139,
+"day": 51,
+"category": "Feelings and Emotions",
+"title": "When I Feel Angry",
+"learn": "calm down steps, deep breaths",
+"friend": "Gigi the Goat"
+},
+{
+"no": 140,
+"day": 51,
+"category": "Family and Home",
+"title": "My House Rooms",
+"learn": "kitchen, bedroom, bathroom, living room",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 141,
+"day": 52,
+"category": "Plants and Gardening",
+"title": "Trees and Their Gifts",
+"learn": "shade, fruit, wood, oxygen",
+"friend": "Sandy the Camel"
+},
+{
+"no": 142,
+"day": 52,
+"category": "Concepts and Opposites",
+"title": "Fast and Slow",
+"learn": "cheetah and tortoise",
+"friend": "Star the Horse"
+},
+{
+"no": 143,
+"day": 52,
+"category": "Time and Calendar",
+"title": "Yesterday, Today, Tomorrow",
+"learn": "time words",
+"friend": "Kitty the Cat"
+},
+{
+"no": 144,
+"day": 53,
+"category": "Pakistan and the World",
+"title": "National Symbols of Pakistan",
+"learn": "markhor, jasmine, chukar, deodar, mango",
+"friend": "Dolly the Duck"
+},
+{
+"no": 145,
+"day": 53,
+"category": "Alphabet and Phonics",
+"title": "Letter H: Horse and Hat",
+"learn": "horse, hat, house, hen, H sound",
+"friend": "Star the Horse"
+},
+{
+"no": 146,
+"day": 53,
+"category": "Numbers and Counting",
+"title": "Number 3 Day",
+"learn": "three wheels, triangle sides, writing 3",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 147,
+"day": 54,
+"category": "Math Basics",
+"title": "Subtracting within 20",
+"learn": "counting back",
+"friend": "Gassy the Goose"
+},
+{
+"no": 148,
+"day": 54,
+"category": "Reading and Words",
+"title": "Naming Words (Nouns)",
+"learn": "people, places, things, animals",
+"friend": "Polly the Parrot"
+},
+{
+"no": 149,
+"day": 55,
+"category": "Wild Animals",
+"title": "Giraffe: The Tallest Animal",
+"learn": "long neck, spots, eating leaves",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 150,
+"day": 55,
+"category": "Dinosaurs",
+"title": "Big and Small Dinosaurs",
+"learn": "sizes compared to animals today",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 151,
+"day": 55,
+"category": "Nature, Weather and Seasons",
+"title": "Winter Wonderland",
+"learn": "cold, snow, warm clothes, hot soup",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 152,
+"day": 56,
+"category": "Space",
+"title": "Earth: Our Home",
+"learn": "land, water, air, life",
+"friend": "Gigi the Goat"
+},
+{
+"no": 153,
+"day": 56,
+"category": "Community Helpers",
+"title": "Teacher",
+"learn": "learning at school",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 154,
+"day": 56,
+"category": "Transport and Vehicles",
+"title": "Airplanes",
+"learn": "wings, airport, pilots",
+"friend": "Sandy the Camel"
+},
+{
+"no": 155,
+"day": 57,
+"category": "Safety",
+"title": "Fire Safety",
+"learn": "stop, drop and roll, no matches",
+"friend": "Star the Horse"
+},
+{
+"no": 156,
+"day": 57,
+"category": "Music and Movement",
+"title": "Loud and Soft Sounds",
+"learn": "dynamics game",
+"friend": "Kitty the Cat"
+},
+{
+"no": 157,
+"day": 57,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Dolly and the Muddy Pond",
+"learn": "keeping our home clean",
+"friend": "Dolly the Duck"
+},
+{
+"no": 158,
+"day": 58,
+"category": "My Body and Health",
+"title": "Tongue and Tasting",
+"learn": "sweet, sour, salty, bitter",
+"friend": "Dolly the Duck"
+},
+{
+"no": 159,
+"day": 58,
+"category": "Good Manners and Character",
+"title": "Telling the Truth",
+"learn": "honesty story",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 160,
+"day": 59,
+"category": "Islamic Values and Etiquette",
+"title": "The Five Pillars for Kids",
+"learn": "shahada, salah, zakat, sawm, hajj",
+"friend": "Gassy the Goose"
+},
+{
+"no": 161,
+"day": 59,
+"category": "Simple Science",
+"title": "Volcano Experiment",
+"learn": "baking soda and vinegar",
+"friend": "Polly the Parrot"
+},
+{
+"no": 162,
+"day": 59,
+"category": "First Urdu Words",
+"title": "Colors in Urdu",
+"learn": "laal, peela, neela, hara",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 163,
+"day": 60,
+"category": "Alphabet and Phonics",
+"title": "Letter I: Ice Cream and Igloo",
+"learn": "ice cream, igloo, insect, ink, I sound",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 164,
+"day": 60,
+"category": "Food and Nutrition",
+"title": "Dates (Khajoor)",
+"learn": "dates for energy, date palm",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 165,
+"day": 60,
+"category": "Art and Crafts",
+"title": "Paper Folding Animals",
+"learn": "origami frog, bird, fish",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 166,
+"day": 61,
+"category": "Numbers and Counting",
+"title": "Number 4 Day",
+"learn": "four legs, four seasons, writing 4",
+"friend": "Gigi the Goat"
+},
+{
+"no": 167,
+"day": 61,
+"category": "Math Basics",
+"title": "Addition and Subtraction Stories",
+"learn": "word problems at the farm",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 168,
+"day": 61,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Cherry and the Golden Egg",
+"learn": "not being greedy",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 169,
+"day": 62,
+"category": "Birds",
+"title": "Eggs and Baby Birds",
+"learn": "hatching, chicks, feeding babies",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 170,
+"day": 62,
+"category": "Insects and Small Creatures",
+"title": "Ants Work Together",
+"learn": "ant colony, teamwork, carrying food",
+"friend": "Sandy the Camel"
+},
+{
+"no": 171,
+"day": 63,
+"category": "Sports and Games",
+"title": "Swimming",
+"learn": "floating, strokes, safety",
+"friend": "Star the Horse"
+},
+{
+"no": 172,
+"day": 63,
+"category": "Environment and Recycling",
+"title": "Saving Water",
+"learn": "turning off taps, fixing leaks",
+"friend": "Kitty the Cat"
+},
+{
+"no": 173,
+"day": 63,
+"category": "How Things Work",
+"title": "How Phones Work",
+"learn": "calls and messages",
+"friend": "Dolly the Duck"
+},
+{
+"no": 174,
+"day": 64,
+"category": "Alphabet and Phonics",
+"title": "Letter J: Jam and Juice",
+"learn": "jam, juice, jelly, jet, J sound",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 175,
+"day": 64,
+"category": "Colors",
+"title": "Green Things All Around Us",
+"learn": "leaf, grass, frog, peas, cucumber, parrot",
+"friend": "Polly the Parrot"
+},
+{
+"no": 176,
+"day": 64,
+"category": "Shapes",
+"title": "Rectangle Hunt",
+"learn": "door, book, phone, bed, flag, bricks",
+"friend": "Gassy the Goose"
+},
+{
+"no": 177,
+"day": 65,
+"category": "Farm and Home Animals",
+"title": "Meet Star the Horse",
+"learn": "horse facts, foal, gallop, horseshoes",
+"friend": "Star the Horse"
+},
+{
+"no": 178,
+"day": 65,
+"category": "Ocean Animals",
+"title": "Sharks Facts for Kids",
+"learn": "fins, teeth, kinds of sharks",
+"friend": "Polly the Parrot"
+},
+{
+"no": 179,
+"day": 65,
+"category": "Feelings and Emotions",
+"title": "When I Feel Scared",
+"learn": "being brave, telling parents",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 180,
+"day": 66,
+"category": "Family and Home",
+"title": "Things in the Kitchen",
+"learn": "stove, fridge, utensils",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 181,
+"day": 66,
+"category": "Plants and Gardening",
+"title": "Flowers Names",
+"learn": "rose, tulip, jasmine, sunflower",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 182,
+"day": 67,
+"category": "Concepts and Opposites",
+"title": "Hot and Cold",
+"learn": "sun and ice",
+"friend": "Gigi the Goat"
+},
+{
+"no": 183,
+"day": 67,
+"category": "Time and Calendar",
+"title": "Seasons and Months",
+"learn": "which months are hot or cold",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 184,
+"day": 67,
+"category": "Pakistan and the World",
+"title": "Cities of Pakistan",
+"learn": "Karachi, Lahore, Islamabad, Peshawar, Quetta",
+"friend": "Sandy the Camel"
+},
+{
+"no": 185,
+"day": 68,
+"category": "Reading and Words",
+"title": "Action Words (Verbs)",
+"learn": "run, jump, eat, sleep, swim, fly",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 186,
+"day": 68,
+"category": "Wild Animals",
+"title": "Zebra Stripes",
+"learn": "black and white, herds, grasslands",
+"friend": "Star the Horse"
+},
+{
+"no": 187,
+"day": 68,
+"category": "Nature, Weather and Seasons",
+"title": "Monsoon Rain",
+"learn": "rain clouds, puddles, umbrellas, rainbows",
+"friend": "Kitty the Cat"
+},
+{
+"no": 188,
+"day": 69,
+"category": "Space",
+"title": "Mars: The Red Planet",
+"learn": "rovers, red dust, mountains",
+"friend": "Dolly the Duck"
+},
+{
+"no": 189,
+"day": 69,
+"category": "Community Helpers",
+"title": "Police Officer",
+"learn": "keeping us safe",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 190,
+"day": 69,
+"category": "Transport and Vehicles",
+"title": "Helicopters",
+"learn": "spinning blades, rescue",
+"friend": "Gassy the Goose"
+},
+{
+"no": 191,
+"day": 70,
+"category": "Safety",
+"title": "Kitchen Safety",
+"learn": "hot stove, sharp knives",
+"friend": "Polly the Parrot"
+},
+{
+"no": 192,
+"day": 70,
+"category": "My Body and Health",
+"title": "Skin and Touching",
+"learn": "soft, rough, hot, cold",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 193,
+"day": 71,
+"category": "Good Manners and Character",
+"title": "Listening to Parents",
+"learn": "obeying, helping at home",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 194,
+"day": 71,
+"category": "Islamic Values and Etiquette",
+"title": "Wudu Step by Step",
+"learn": "washing before prayer",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 195,
+"day": 71,
+"category": "Simple Science",
+"title": "Growing a Bean Plant",
+"learn": "seeds, water, sunlight",
+"friend": "Gigi the Goat"
+},
+{
+"no": 196,
+"day": 72,
+"category": "Food and Nutrition",
+"title": "Grapes and Raisins",
+"learn": "from grape to raisin",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 197,
+"day": 72,
+"category": "Numbers and Counting",
+"title": "Number 5 Day",
+"learn": "five fingers, five toes, writing 5",
+"friend": "Sandy the Camel"
+},
+{
+"no": 198,
+"day": 72,
+"category": "Math Basics",
+"title": "Fact Families",
+"learn": "3+4=7, 7-4=3, triangle families",
+"friend": "Star the Horse"
+},
+{
+"no": 199,
+"day": 73,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Gassy the Goose Is Too Loud",
+"learn": "indoor voice, thinking of others",
+"friend": "Gassy the Goose"
+},
+{
+"no": 200,
+"day": 73,
+"category": "Alphabet and Phonics",
+"title": "Letter K: Kite and Kitten",
+"learn": "kite, kitten, key, kangaroo, K sound",
+"friend": "Kitty the Cat"
+},
+{
+"no": 201,
+"day": 74,
+"category": "Numbers and Counting",
+"title": "Number 6 Day",
+"learn": "six legs on insects, dice six, writing 6",
+"friend": "Dolly the Duck"
+},
+{
+"no": 202,
+"day": 74,
+"category": "Math Basics",
+"title": "Counting On and Counting Back",
+"learn": "strategies for adding and subtracting",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 203,
+"day": 74,
+"category": "Alphabet and Phonics",
+"title": "Letter L: Lion and Lemon",
+"learn": "lion, lemon, leaf, lamp, L sound",
+"friend": "Gassy the Goose"
+},
+{
+"no": 204,
+"day": 75,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Polly Repeats Everything",
+"learn": "think before you speak",
+"friend": "Polly the Parrot"
+},
+{
+"no": 205,
+"day": 75,
+"category": "Food and Nutrition",
+"title": "Strawberries and Berries",
+"learn": "small fruits, colors",
+"friend": "Polly the Parrot"
+},
+{
+"no": 206,
+"day": 75,
+"category": "My Body and Health",
+"title": "My Bones and Skeleton",
+"learn": "bones hold us up",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 207,
+"day": 76,
+"category": "Good Manners and Character",
+"title": "Respecting Elders",
+"learn": "grandparents, teachers, greeting",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 208,
+"day": 76,
+"category": "Islamic Values and Etiquette",
+"title": "Learning Salah for Kids",
+"learn": "prayer positions",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 209,
+"day": 76,
+"category": "Simple Science",
+"title": "States of Matter",
+"learn": "solid, liquid, gas",
+"friend": "Gigi the Goat"
+},
+{
+"no": 210,
+"day": 77,
+"category": "Reading and Words",
+"title": "Describing Words (Adjectives)",
+"learn": "big, small, soft, hard, happy, cold",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 211,
+"day": 77,
+"category": "Wild Animals",
+"title": "Monkeys and Apes",
+"learn": "monkeys, gorillas, chimpanzees, swinging",
+"friend": "Sandy the Camel"
+},
+{
+"no": 212,
+"day": 78,
+"category": "Nature, Weather and Seasons",
+"title": "The Water Cycle",
+"learn": "evaporation, clouds, rain, rivers",
+"friend": "Star the Horse"
+},
+{
+"no": 213,
+"day": 78,
+"category": "Space",
+"title": "Jupiter: The Giant",
+"learn": "biggest planet, great red spot",
+"friend": "Kitty the Cat"
+},
+{
+"no": 214,
+"day": 78,
+"category": "Community Helpers",
+"title": "Firefighter",
+"learn": "putting out fires",
+"friend": "Dolly the Duck"
+},
+{
+"no": 215,
+"day": 79,
+"category": "Transport and Vehicles",
+"title": "Boats and Ships",
+"learn": "sailboat, cargo ship, ferry",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 216,
+"day": 79,
+"category": "Safety",
+"title": "Electricity Safety",
+"learn": "no fingers in sockets",
+"friend": "Gassy the Goose"
+},
+{
+"no": 217,
+"day": 79,
+"category": "Colors",
+"title": "Orange Things All Around Us",
+"learn": "orange, carrot, pumpkin, goldfish, autumn leaf, tiger",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 218,
+"day": 80,
+"category": "Shapes",
+"title": "Oval and Egg Shapes",
+"learn": "egg, mirror, rugby ball, face, leaf, plate",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 219,
+"day": 80,
+"category": "Farm and Home Animals",
+"title": "Meet Kitty the Cat",
+"learn": "cat facts, kittens, purring, whiskers",
+"friend": "Kitty the Cat"
+},
+{
+"no": 220,
+"day": 80,
+"category": "Ocean Animals",
+"title": "Sea Turtles",
+"learn": "shells, laying eggs on beach, long journeys",
+"friend": "Dolly the Duck"
+},
+{
+"no": 221,
+"day": 81,
+"category": "Feelings and Emotions",
+"title": "When I Feel Shy",
+"learn": "meeting new friends",
+"friend": "Polly the Parrot"
+},
+{
+"no": 222,
+"day": 81,
+"category": "Family and Home",
+"title": "Things in My Bedroom",
+"learn": "bed, toys, books",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 223,
+"day": 82,
+"category": "First Urdu Words",
+"title": "Fruits in Urdu",
+"learn": "aam, kela, saib, angoor",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 224,
+"day": 82,
+"category": "Plants and Gardening",
+"title": "Leaves Shapes and Colors",
+"learn": "leaf hunt",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 225,
+"day": 82,
+"category": "Concepts and Opposites",
+"title": "Up and Down",
+"learn": "lifts, stairs, balloons",
+"friend": "Gigi the Goat"
+},
+{
+"no": 226,
+"day": 83,
+"category": "Time and Calendar",
+"title": "Reading a Calendar",
+"learn": "dates, weeks, months",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 227,
+"day": 83,
+"category": "Pakistan and the World",
+"title": "Provinces of Pakistan",
+"learn": "Punjab, Sindh, KPK, Balochistan, GB, AJK",
+"friend": "Sandy the Camel"
+},
+{
+"no": 228,
+"day": 83,
+"category": "Birds",
+"title": "Bird Beaks and What They Eat",
+"learn": "seeds, worms, fish, nectar",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 229,
+"day": 84,
+"category": "Insects and Small Creatures",
+"title": "Ladybugs",
+"learn": "spots, red and black, helping plants",
+"friend": "Star the Horse"
+},
+{
+"no": 230,
+"day": 84,
+"category": "Sports and Games",
+"title": "Running Races",
+"learn": "ready, steady, go",
+"friend": "Kitty the Cat"
+},
+{
+"no": 231,
+"day": 84,
+"category": "Environment and Recycling",
+"title": "Saving Electricity",
+"learn": "switching off lights",
+"friend": "Dolly the Duck"
+},
+{
+"no": 232,
+"day": 85,
+"category": "How Things Work",
+"title": "How Television Works",
+"learn": "pictures and sound",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 233,
+"day": 85,
+"category": "Alphabet and Phonics",
+"title": "Letter M: Moon and Mango",
+"learn": "moon, mango, monkey, milk, M sound",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 234,
+"day": 86,
+"category": "Numbers and Counting",
+"title": "Number 7 Day",
+"learn": "seven days, seven colors of rainbow, writing 7",
+"friend": "Gassy the Goose"
+},
+{
+"no": 235,
+"day": 86,
+"category": "Math Basics",
+"title": "Patterns: AB, ABB, ABC",
+"learn": "color patterns, sound patterns, what comes next",
+"friend": "Polly the Parrot"
+},
+{
+"no": 236,
+"day": 86,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Chirpy Learns to Fly",
+"learn": "never give up, trying again",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 237,
+"day": 87,
+"category": "Art and Crafts",
+"title": "Making a Kite",
+"learn": "paper kite craft",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 238,
+"day": 87,
+"category": "Food and Nutrition",
+"title": "Guava and Pomegranate",
+"learn": "Pakistani fruits",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 239,
+"day": 87,
+"category": "My Body and Health",
+"title": "My Heart",
+"learn": "heartbeat, pumping blood",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 240,
+"day": 88,
+"category": "Good Manners and Character",
+"title": "Helping at Home",
+"learn": "tidy room, setting table, watering plants",
+"friend": "Gigi the Goat"
+},
+{
+"no": 241,
+"day": 88,
+"category": "Islamic Values and Etiquette",
+"title": "Five Daily Prayers",
+"learn": "Fajr, Zuhr, Asr, Maghrib, Isha",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 242,
+"day": 88,
+"category": "Simple Science",
+"title": "Melting and Freezing",
+"learn": "ice to water, water to ice",
+"friend": "Sandy the Camel"
+},
+{
+"no": 243,
+"day": 89,
+"category": "Alphabet and Phonics",
+"title": "Letter N: Nest and Nose",
+"learn": "nest, nose, nut, net, N sound",
+"friend": "Star the Horse"
+},
+{
+"no": 244,
+"day": 89,
+"category": "Numbers and Counting",
+"title": "Number 8 Day",
+"learn": "eight legs of spider, octopus arms, writing 8",
+"friend": "Kitty the Cat"
+},
+{
+"no": 245,
+"day": 90,
+"category": "Math Basics",
+"title": "Growing Patterns",
+"learn": "towers that grow, staircase patterns",
+"friend": "Dolly the Duck"
+},
+{
+"no": 246,
+"day": 90,
+"category": "Reading and Words",
+"title": "Opposite Words",
+"learn": "big-small, hot-cold, up-down, fast-slow",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 247,
+"day": 90,
+"category": "Wild Animals",
+"title": "Bears of the World",
+"learn": "brown bear, polar bear, panda, hibernation",
+"friend": "Gassy the Goose"
+},
+{
+"no": 248,
+"day": 91,
+"category": "Dinosaurs",
+"title": "Plant-Eating Dinosaurs",
+"learn": "long necks, leaves",
+"friend": "Polly the Parrot"
+},
+{
+"no": 249,
+"day": 91,
+"category": "Nature, Weather and Seasons",
+"title": "Sunny, Cloudy, Rainy, Windy",
+"learn": "weather words, weather chart",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 250,
+"day": 91,
+"category": "Space",
+"title": "Saturn's Rings",
+"learn": "rings of ice and rock",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 251,
+"day": 92,
+"category": "Community Helpers",
+"title": "Farmer",
+"learn": "growing food",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 252,
+"day": 92,
+"category": "Transport and Vehicles",
+"title": "Submarines",
+"learn": "going under the sea",
+"friend": "Dolly the Duck"
+},
+{
+"no": 253,
+"day": 92,
+"category": "Safety",
+"title": "Water Safety",
+"learn": "swimming with adults, life jackets",
+"friend": "Gigi the Goat"
+},
+{
+"no": 254,
+"day": 93,
+"category": "Music and Movement",
+"title": "Fast and Slow Music",
+"learn": "tempo game",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 255,
+"day": 93,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Faisal's First Day at School",
+"learn": "being brave in new places",
+"friend": "Sandy the Camel"
+},
+{
+"no": 256,
+"day": 94,
+"category": "Colors",
+"title": "Purple Things All Around Us",
+"learn": "grapes, eggplant, lavender, plum, violet flower, butterfly",
+"friend": "Star the Horse"
+},
+{
+"no": 257,
+"day": 94,
+"category": "Shapes",
+"title": "Star and Heart Shapes",
+"learn": "stars in the sky, starfish, heart cookie, star sticker",
+"friend": "Star the Horse"
+},
+{
+"no": 258,
+"day": 94,
+"category": "Farm and Home Animals",
+"title": "Meet Bunny the Rabbit",
+"learn": "rabbit facts, long ears, burrows, carrots",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 259,
+"day": 95,
+"category": "Ocean Animals",
+"title": "Starfish and Sea Urchins",
+"learn": "five arms, tide pools",
+"friend": "Dolly the Duck"
+},
+{
+"no": 260,
+"day": 95,
+"category": "Feelings and Emotions",
+"title": "Surprised and Excited",
+"learn": "birthday surprises",
+"friend": "Kitty the Cat"
+},
+{
+"no": 261,
+"day": 95,
+"category": "Family and Home",
+"title": "Helping Mama in the Kitchen",
+"learn": "safe helping",
+"friend": "Dolly the Duck"
+},
+{
+"no": 262,
+"day": 96,
+"category": "Plants and Gardening",
+"title": "Fruits Grow on Trees",
+"learn": "mango, apple, orange trees",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 263,
+"day": 96,
+"category": "Concepts and Opposites",
+"title": "In and Out",
+"learn": "boxes, houses, cages",
+"friend": "Gassy the Goose"
+},
+{
+"no": 264,
+"day": 96,
+"category": "Time and Calendar",
+"title": "My Birthday Month",
+"learn": "birthdays of the cast",
+"friend": "Polly the Parrot"
+},
+{
+"no": 265,
+"day": 97,
+"category": "Pakistan and the World",
+"title": "Mountains of Pakistan",
+"learn": "K2, Nanga Parbat, Karakoram",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 266,
+"day": 97,
+"category": "Alphabet and Phonics",
+"title": "Letter O: Orange and Owl",
+"learn": "orange, owl, octopus, ostrich, O sound",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 267,
+"day": 98,
+"category": "Food and Nutrition",
+"title": "Vegetables Song",
+"learn": "carrot, potato, tomato, onion, peas, spinach",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 268,
+"day": 98,
+"category": "Numbers and Counting",
+"title": "Number 9 Day",
+"learn": "nine planets story, nine balls, writing 9",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 269,
+"day": 98,
+"category": "Math Basics",
+"title": "Sorting by Size, Color and Shape",
+"learn": "sorting toys, sorting rules",
+"friend": "Gigi the Goat"
+},
+{
+"no": 270,
+"day": 99,
+"category": "My Body and Health",
+"title": "My Lungs and Breathing",
+"learn": "breathing in and out",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 271,
+"day": 99,
+"category": "Good Manners and Character",
+"title": "Cleaning Up Toys",
+"learn": "tidy-up song",
+"friend": "Sandy the Camel"
+},
+{
+"no": 272,
+"day": 99,
+"category": "Islamic Values and Etiquette",
+"title": "Going to the Masjid",
+"learn": "masjid manners, shoes, quiet",
+"friend": "Star the Horse"
+},
+{
+"no": 273,
+"day": 100,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Faisal and the Broken Toy",
+"learn": "fixing mistakes, saying sorry",
+"friend": "Kitty the Cat"
+},
+{
+"no": 274,
+"day": 100,
+"category": "Simple Science",
+"title": "Hot Air Rises",
+"learn": "balloons, steam",
+"friend": "Dolly the Duck"
+},
+{
+"no": 275,
+"day": 101,
+"category": "Birds",
+"title": "Peacock: Beautiful Feathers",
+"learn": "dancing peacock, feather eyes",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 276,
+"day": 101,
+"category": "Insects and Small Creatures",
+"title": "Spiders and Webs",
+"learn": "eight legs, spinning webs",
+"friend": "Gassy the Goose"
+},
+{
+"no": 277,
+"day": 101,
+"category": "Sports and Games",
+"title": "Jump Rope Games",
+"learn": "counting jumps",
+"friend": "Polly the Parrot"
+},
+{
+"no": 278,
+"day": 102,
+"category": "Environment and Recycling",
+"title": "Plastic Pollution",
+"learn": "bags, bottles, oceans",
+"friend": "Dolly the Duck"
+},
+{
+"no": 279,
+"day": 102,
+"category": "How Things Work",
+"title": "How Clocks Work",
+"learn": "gears and hands",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 280,
+"day": 102,
+"category": "Alphabet and Phonics",
+"title": "Letter P: Parrot and Pencil",
+"learn": "parrot, pencil, pen, penguin, P sound",
+"friend": "Polly the Parrot"
+},
+{
+"no": 281,
+"day": 103,
+"category": "Reading and Words",
+"title": "Plural Words",
+"learn": "one cat, two cats, one box, two boxes",
+"friend": "Kitty the Cat"
+},
+{
+"no": 282,
+"day": 103,
+"category": "Wild Animals",
+"title": "Kangaroo and Koala",
+"learn": "pouches, Australia, hopping",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 283,
+"day": 103,
+"category": "Nature, Weather and Seasons",
+"title": "Thunder and Lightning",
+"learn": "why storms happen, staying safe",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 284,
+"day": 104,
+"category": "First Urdu Words",
+"title": "Vegetables in Urdu",
+"learn": "gajar, aloo, tamatar, matar",
+"friend": "Gigi the Goat"
+},
+{
+"no": 285,
+"day": 104,
+"category": "Space",
+"title": "Uranus and Neptune",
+"learn": "ice giants, blue planets",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 286,
+"day": 105,
+"category": "Community Helpers",
+"title": "Baker",
+"learn": "making bread and cakes",
+"friend": "Sandy the Camel"
+},
+{
+"no": 287,
+"day": 105,
+"category": "Transport and Vehicles",
+"title": "Bicycles",
+"learn": "pedals, helmet, balance",
+"friend": "Star the Horse"
+},
+{
+"no": 288,
+"day": 105,
+"category": "Safety",
+"title": "Playground Safety",
+"learn": "taking turns, no pushing",
+"friend": "Kitty the Cat"
+},
+{
+"no": 289,
+"day": 106,
+"category": "Food and Nutrition",
+"title": "Carrots Help Your Eyes",
+"learn": "orange vegetable facts",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 290,
+"day": 106,
+"category": "Numbers and Counting",
+"title": "Number 10 Day",
+"learn": "ten fingers, ten toes, writing 10",
+"friend": "Dolly the Duck"
+},
+{
+"no": 291,
+"day": 106,
+"category": "Math Basics",
+"title": "Measuring Length",
+"learn": "long and short, measuring with hands and blocks",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 292,
+"day": 107,
+"category": "Moral Stories with Faisal and Friends",
+"title": "The Big Rain on the Farm",
+"learn": "teamwork to save the crops",
+"friend": "Gassy the Goose"
+},
+{
+"no": 293,
+"day": 107,
+"category": "Alphabet and Phonics",
+"title": "Letter Q: Queen and Quilt",
+"learn": "queen, quilt, question, quail, Q sound",
+"friend": "Polly the Parrot"
+},
+{
+"no": 294,
+"day": 107,
+"category": "Colors",
+"title": "Pink and Brown Colors",
+"learn": "flamingo, pink rose, cupcake, chocolate, tree trunk, bear",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 295,
+"day": 108,
+"category": "Shapes",
+"title": "Diamond and Rhombus",
+"learn": "kite, diamond, road sign, cards, patterns",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 296,
+"day": 108,
+"category": "Farm and Home Animals",
+"title": "Meet Dolly the Duck",
+"learn": "duck facts, ducklings, webbed feet, swimming",
+"friend": "Dolly the Duck"
+},
+{
+"no": 297,
+"day": 109,
+"category": "Ocean Animals",
+"title": "Crabs and Lobsters",
+"learn": "claws, walking sideways, shells",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 298,
+"day": 109,
+"category": "My Body and Health",
+"title": "My Stomach and Digestion",
+"learn": "where food goes",
+"friend": "Gigi the Goat"
+},
+{
+"no": 299,
+"day": 109,
+"category": "Good Manners and Character",
+"title": "Being Patient",
+"learn": "waiting calmly",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 300,
+"day": 110,
+"category": "Islamic Values and Etiquette",
+"title": "Ramadan for Kids",
+"learn": "fasting, suhoor, iftar, kindness",
+"friend": "Sandy the Camel"
+},
+{
+"no": 301,
+"day": 110,
+"category": "Feelings and Emotions",
+"title": "Feeling Jealous",
+"learn": "new baby, sharing attention",
+"friend": "Star the Horse"
+},
+{
+"no": 302,
+"day": 110,
+"category": "Family and Home",
+"title": "Helping Baba in the Garden",
+"learn": "watering, planting",
+"friend": "Kitty the Cat"
+},
+{
+"no": 303,
+"day": 111,
+"category": "Simple Science",
+"title": "Sound Vibrations",
+"learn": "drums, strings, rubber bands",
+"friend": "Dolly the Duck"
+},
+{
+"no": 304,
+"day": 111,
+"category": "Plants and Gardening",
+"title": "Vegetables in the Garden",
+"learn": "carrots underground, tomatoes on vines",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 305,
+"day": 111,
+"category": "Concepts and Opposites",
+"title": "On and Under",
+"learn": "table, bed, bridge",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 306,
+"day": 112,
+"category": "Time and Calendar",
+"title": "Clocks and Watches",
+"learn": "hands, numbers, alarm",
+"friend": "Gassy the Goose"
+},
+{
+"no": 307,
+"day": 112,
+"category": "Pakistan and the World",
+"title": "Rivers of Pakistan",
+"learn": "Indus, Jhelum, Chenab, Ravi",
+"friend": "Polly the Parrot"
+},
+{
+"no": 308,
+"day": 113,
+"category": "Art and Crafts",
+"title": "Clay Modeling",
+"learn": "making fruits and animals",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 309,
+"day": 113,
+"category": "Numbers and Counting",
+"title": "Zero: The Number for Nothing",
+"learn": "empty basket, zero apples, writing 0",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 310,
+"day": 113,
+"category": "Math Basics",
+"title": "Measuring Height",
+"learn": "tall and short, measuring friends",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 311,
+"day": 114,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Bunny Is Afraid of the Dark",
+"learn": "facing fears, night light",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 312,
+"day": 114,
+"category": "Alphabet and Phonics",
+"title": "Letter R: Rabbit and Rainbow",
+"learn": "rabbit, rainbow, rocket, ring, R sound",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 313,
+"day": 114,
+"category": "Food and Nutrition",
+"title": "Potato Power",
+"learn": "many ways to cook potatoes",
+"friend": "Gigi the Goat"
+},
+{
+"no": 314,
+"day": 115,
+"category": "Reading and Words",
+"title": "Question Words",
+"learn": "who, what, where, when, why, how",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 315,
+"day": 115,
+"category": "Wild Animals",
+"title": "Deer and Antelope",
+"learn": "antlers, running fast, forests",
+"friend": "Sandy the Camel"
+},
+{
+"no": 316,
+"day": 115,
+"category": "Nature, Weather and Seasons",
+"title": "Snow and Ice",
+"learn": "snowflakes, freezing, melting",
+"friend": "Star the Horse"
+},
+{
+"no": 317,
+"day": 116,
+"category": "Space",
+"title": "The Moon",
+"learn": "moon phases, craters, astronauts",
+"friend": "Kitty the Cat"
+},
+{
+"no": 318,
+"day": 116,
+"category": "Community Helpers",
+"title": "Postman",
+"learn": "delivering letters",
+"friend": "Dolly the Duck"
+},
+{
+"no": 319,
+"day": 117,
+"category": "Transport and Vehicles",
+"title": "Motorcycles and Rickshaws",
+"learn": "Pakistani rickshaw, bikes",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 320,
+"day": 117,
+"category": "Safety",
+"title": "Stranger Safety",
+"learn": "do not go with strangers",
+"friend": "Gassy the Goose"
+},
+{
+"no": 321,
+"day": 117,
+"category": "Birds",
+"title": "Owls: Night Birds",
+"learn": "big eyes, hooting, turning heads",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 322,
+"day": 118,
+"category": "Insects and Small Creatures",
+"title": "Snails and Slugs",
+"learn": "shells, slime trail, slow movement",
+"friend": "Polly the Parrot"
+},
+{
+"no": 323,
+"day": 118,
+"category": "Sports and Games",
+"title": "Hide and Seek",
+"learn": "counting and hiding",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 324,
+"day": 118,
+"category": "Environment and Recycling",
+"title": "Clean Air",
+"learn": "trees, less smoke",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 325,
+"day": 119,
+"category": "How Things Work",
+"title": "How Bicycles Work",
+"learn": "pedals, chain, wheels",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 326,
+"day": 119,
+"category": "My Body and Health",
+"title": "My Brain",
+"learn": "thinking, learning, remembering",
+"friend": "Gigi the Goat"
+},
+{
+"no": 327,
+"day": 119,
+"category": "Good Manners and Character",
+"title": "Being Brave",
+"learn": "trying new things",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 328,
+"day": 120,
+"category": "Numbers and Counting",
+"title": "Counting Farm Animals",
+"learn": "counting cows, goats, sheep, chickens, ducks",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 329,
+"day": 120,
+"category": "Islamic Values and Etiquette",
+"title": "Eid ul Fitr Celebration",
+"learn": "Eid prayer, new clothes, Eidi",
+"friend": "Sandy the Camel"
+},
+{
+"no": 330,
+"day": 121,
+"category": "Math Basics",
+"title": "Heavy and Light",
+"learn": "weighing fruits, see-saw balance",
+"friend": "Star the Horse"
+},
+{
+"no": 331,
+"day": 121,
+"category": "Simple Science",
+"title": "Air Is All Around Us",
+"learn": "balloons, wind, breathing",
+"friend": "Kitty the Cat"
+},
+{
+"no": 332,
+"day": 121,
+"category": "Alphabet and Phonics",
+"title": "Letter S: Sun and Sheep",
+"learn": "sun, sheep, star, sock, S sound",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 333,
+"day": 122,
+"category": "Moral Stories with Faisal and Friends",
+"title": "The Kindness Tree",
+"learn": "small kind acts grow big",
+"friend": "Dolly the Duck"
+},
+{
+"no": 334,
+"day": 122,
+"category": "Food and Nutrition",
+"title": "Tomatoes",
+"learn": "fruit or vegetable?",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 335,
+"day": 122,
+"category": "Colors",
+"title": "Black, White and Grey",
+"learn": "zebra, panda, cloud, elephant, milk, night sky",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 336,
+"day": 123,
+"category": "Shapes",
+"title": "Pentagon, Hexagon, Octagon",
+"learn": "stop sign, honeycomb, football patch, sides and corners",
+"friend": "Gassy the Goose"
+},
+{
+"no": 337,
+"day": 123,
+"category": "Farm and Home Animals",
+"title": "Meet Cherry the Chicken",
+"learn": "hens, eggs, chicks, roosters",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 338,
+"day": 124,
+"category": "Ocean Animals",
+"title": "Jellyfish",
+"learn": "floating, glowing, no brain",
+"friend": "Polly the Parrot"
+},
+{
+"no": 339,
+"day": 124,
+"category": "Feelings and Emotions",
+"title": "Feeling Lonely",
+"learn": "making friends",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 340,
+"day": 124,
+"category": "Family and Home",
+"title": "Family Picnic",
+"learn": "packing food, playing outside",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 341,
+"day": 125,
+"category": "Plants and Gardening",
+"title": "Cactus and Desert Plants",
+"learn": "storing water",
+"friend": "Sandy the Camel"
+},
+{
+"no": 342,
+"day": 125,
+"category": "Concepts and Opposites",
+"title": "Over and Through",
+"learn": "jumping and tunnels",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 343,
+"day": 125,
+"category": "Time and Calendar",
+"title": "Hours, Minutes, Seconds",
+"learn": "how long things take",
+"friend": "Gigi the Goat"
+},
+{
+"no": 344,
+"day": 126,
+"category": "Pakistan and the World",
+"title": "Famous Places in Pakistan",
+"learn": "Badshahi Mosque, Faisal Mosque, Minar-e-Pakistan",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 345,
+"day": 126,
+"category": "First Urdu Words",
+"title": "Animals in Urdu",
+"learn": "gaye, bakri, bhair, oont, ghora",
+"friend": "Sandy the Camel"
+},
+{
+"no": 346,
+"day": 126,
+"category": "Alphabet and Phonics",
+"title": "Letter T: Tiger and Tree",
+"learn": "tiger, tree, train, tomato, T sound",
+"friend": "Star the Horse"
+},
+{
+"no": 347,
+"day": 127,
+"category": "Numbers and Counting",
+"title": "Counting Fruits at the Market",
+"learn": "apples, bananas, oranges, mangoes, buying fruit",
+"friend": "Kitty the Cat"
+},
+{
+"no": 348,
+"day": 127,
+"category": "Math Basics",
+"title": "Full, Half Full and Empty",
+"learn": "glasses of water, capacity",
+"friend": "Dolly the Duck"
+},
+{
+"no": 349,
+"day": 128,
+"category": "Reading and Words",
+"title": "Words for Family",
+"learn": "mother, father, brother, sister, grandparents",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 350,
+"day": 128,
+"category": "Wild Animals",
+"title": "Rhino and Hippo",
+"learn": "horns, thick skin, river life",
+"friend": "Gassy the Goose"
+},
+{
+"no": 351,
+"day": 128,
+"category": "Dinosaurs",
+"title": "Meat-Eating Dinosaurs",
+"learn": "sharp teeth, running",
+"friend": "Polly the Parrot"
+},
+{
+"no": 352,
+"day": 129,
+"category": "Nature, Weather and Seasons",
+"title": "Wind: The Invisible Helper",
+"learn": "kites, windmills, sailing boats",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 353,
+"day": 129,
+"category": "Space",
+"title": "Moon Phases",
+"learn": "new moon, crescent, half, full moon",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 354,
+"day": 129,
+"category": "Community Helpers",
+"title": "Pilot",
+"learn": "flying airplanes",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 355,
+"day": 130,
+"category": "Transport and Vehicles",
+"title": "Trucks",
+"learn": "dump truck, tanker, delivery truck",
+"friend": "Gigi the Goat"
+},
+{
+"no": 356,
+"day": 130,
+"category": "Safety",
+"title": "Good Touch and Bad Touch",
+"learn": "body safety, telling parents",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 357,
+"day": 130,
+"category": "Music and Movement",
+"title": "Clapping Rhythms",
+"learn": "clap patterns",
+"friend": "Sandy the Camel"
+},
+{
+"no": 358,
+"day": 131,
+"category": "Moral Stories with Faisal and Friends",
+"title": "The Missing Apple Mystery",
+"learn": "don't blame others without proof",
+"friend": "Star the Horse"
+},
+{
+"no": 359,
+"day": 131,
+"category": "My Body and Health",
+"title": "My Teeth",
+"learn": "baby teeth, brushing, dentist",
+"friend": "Kitty the Cat"
+},
+{
+"no": 360,
+"day": 132,
+"category": "Good Manners and Character",
+"title": "Being Responsible",
+"learn": "doing your jobs",
+"friend": "Dolly the Duck"
+},
+{
+"no": 361,
+"day": 132,
+"category": "Islamic Values and Etiquette",
+"title": "Eid ul Adha Celebration",
+"learn": "sharing meat, sacrifice story for kids",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 362,
+"day": 132,
+"category": "Simple Science",
+"title": "Push and Pull",
+"learn": "forces, swings, doors",
+"friend": "Gassy the Goose"
+},
+{
+"no": 363,
+"day": 133,
+"category": "Food and Nutrition",
+"title": "Leafy Greens",
+"learn": "spinach, lettuce, cabbage",
+"friend": "Polly the Parrot"
+},
+{
+"no": 364,
+"day": 133,
+"category": "Alphabet and Phonics",
+"title": "Letter U: Umbrella and Up",
+"learn": "umbrella, up, under, unicorn, U sound",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 365,
+"day": 133,
+"category": "Art and Crafts",
+"title": "Leaf Printing Art",
+"learn": "leaves and paint",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 366,
+"day": 134,
+"category": "Numbers and Counting",
+"title": "Counting Backwards 10 to 1",
+"learn": "rocket blast-off, countdown games",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 367,
+"day": 134,
+"category": "Math Basics",
+"title": "Measuring with a Ruler",
+"learn": "centimeters, inches, ruler game",
+"friend": "Gigi the Goat"
+},
+{
+"no": 368,
+"day": 134,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Star and the Little Lamb",
+"learn": "protecting the weak",
+"friend": "Star the Horse"
+},
+{
+"no": 369,
+"day": 135,
+"category": "Birds",
+"title": "Eagles and Hawks",
+"learn": "sharp eyes, soaring, nests on cliffs",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 370,
+"day": 135,
+"category": "Insects and Small Creatures",
+"title": "Earthworms",
+"learn": "soil helpers, living underground",
+"friend": "Sandy the Camel"
+},
+{
+"no": 371,
+"day": 136,
+"category": "Sports and Games",
+"title": "Musical Chairs",
+"learn": "listening and moving",
+"friend": "Star the Horse"
+},
+{
+"no": 372,
+"day": 136,
+"category": "Environment and Recycling",
+"title": "Planting Trees Campaign",
+"learn": "one child one tree",
+"friend": "Kitty the Cat"
+},
+{
+"no": 373,
+"day": 136,
+"category": "How Things Work",
+"title": "How Airplanes Fly",
+"learn": "wings and lift",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 374,
+"day": 137,
+"category": "Colors",
+"title": "Mixing Colors Magic",
+"learn": "red+yellow=orange, blue+yellow=green, red+blue=purple, paint mixing game",
+"friend": "Dolly the Duck"
+},
+{
+"no": 375,
+"day": 137,
+"category": "Shapes",
+"title": "Crescent Shape",
+"learn": "moon, banana, croissant, rainbow, crescent cookies",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 376,
+"day": 137,
+"category": "Farm and Home Animals",
+"title": "Meet Gassy the Goose",
+"learn": "goose facts, flying in V shape, honking",
+"friend": "Gassy the Goose"
+},
+{
+"no": 377,
+"day": 138,
+"category": "Ocean Animals",
+"title": "Seahorses",
+"learn": "daddy carries babies, curly tails",
+"friend": "Gassy the Goose"
+},
+{
+"no": 378,
+"day": 138,
+"category": "Alphabet and Phonics",
+"title": "Letter V: Van and Violin",
+"learn": "van, violin, vase, vegetables, V sound",
+"friend": "Polly the Parrot"
+},
+{
+"no": 379,
+"day": 138,
+"category": "Feelings and Emotions",
+"title": "Feeling Proud",
+"learn": "doing your best",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 380,
+"day": 139,
+"category": "Family and Home",
+"title": "Family Game Night",
+"learn": "board games, puzzles",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 381,
+"day": 139,
+"category": "Plants and Gardening",
+"title": "Water Plants",
+"learn": "lotus, water lily",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 382,
+"day": 140,
+"category": "Concepts and Opposites",
+"title": "Front and Back",
+"learn": "lines, cars, shirts",
+"friend": "Gigi the Goat"
+},
+{
+"no": 383,
+"day": 140,
+"category": "Time and Calendar",
+"title": "Early and Late",
+"learn": "being on time",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 384,
+"day": 140,
+"category": "Pakistan and the World",
+"title": "Quaid-e-Azam for Kids",
+"learn": "founder of Pakistan",
+"friend": "Sandy the Camel"
+},
+{
+"no": 385,
+"day": 141,
+"category": "Reading and Words",
+"title": "Words for Food",
+"learn": "bread, rice, milk, egg, fruit names",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 386,
+"day": 141,
+"category": "Wild Animals",
+"title": "Snow Leopard and Markhor",
+"learn": "mountains of Pakistan, national animal markhor",
+"friend": "Star the Horse"
+},
+{
+"no": 387,
+"day": 141,
+"category": "Nature, Weather and Seasons",
+"title": "Clouds and Their Shapes",
+"learn": "fluffy clouds, cloud pictures",
+"friend": "Kitty the Cat"
+},
+{
+"no": 388,
+"day": 142,
+"category": "Space",
+"title": "Stars and Constellations",
+"learn": "star shapes in the sky",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 389,
+"day": 142,
+"category": "Community Helpers",
+"title": "Bus Driver",
+"learn": "taking people places",
+"friend": "Dolly the Duck"
+},
+{
+"no": 390,
+"day": 142,
+"category": "Transport and Vehicles",
+"title": "Construction Vehicles",
+"learn": "excavator, bulldozer, crane, mixer",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 391,
+"day": 143,
+"category": "Safety",
+"title": "Getting Lost in a Market",
+"learn": "stay in one place, ask a helper",
+"friend": "Gassy the Goose"
+},
+{
+"no": 392,
+"day": 143,
+"category": "My Body and Health",
+"title": "Washing Hands Song",
+"learn": "20 seconds, soap, germs",
+"friend": "Polly the Parrot"
+},
+{
+"no": 393,
+"day": 144,
+"category": "Good Manners and Character",
+"title": "Good Friends",
+"learn": "how to be a good friend",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 394,
+"day": 144,
+"category": "Islamic Values and Etiquette",
+"title": "Hajj Journey for Kids",
+"learn": "Kaaba, Makkah, ihram",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 395,
+"day": 144,
+"category": "Simple Science",
+"title": "Gravity Drop Test",
+"learn": "dropping things, falling",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 396,
+"day": 145,
+"category": "Food and Nutrition",
+"title": "Food Groups",
+"learn": "grains, fruits, vegetables, protein, dairy",
+"friend": "Gigi the Goat"
+},
+{
+"no": 397,
+"day": 145,
+"category": "Numbers and Counting",
+"title": "Skip Counting by 2s",
+"learn": "pairs of socks, shoes, eyes, counting by twos song",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 398,
+"day": 145,
+"category": "Math Basics",
+"title": "Hot and Cold Temperature",
+"learn": "thermometer, hot tea, cold ice cream",
+"friend": "Sandy the Camel"
+},
+{
+"no": 399,
+"day": 146,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Gigi Climbs Too High",
+"learn": "listening to advice",
+"friend": "Gigi the Goat"
+},
+{
+"no": 400,
+"day": 146,
+"category": "Alphabet and Phonics",
+"title": "Letter W: Watermelon and Whale",
+"learn": "watermelon, whale, watch, window, W sound",
+"friend": "Star the Horse"
+},
+{
+"no": 401,
+"day": 147,
+"category": "First Urdu Words",
+"title": "Body Parts in Urdu",
+"learn": "aankh, kaan, naak, haath",
+"friend": "Kitty the Cat"
+},
+{
+"no": 402,
+"day": 147,
+"category": "Numbers and Counting",
+"title": "Skip Counting by 5s",
+"learn": "fingers on hands, nickel-style coins, 5s song",
+"friend": "Dolly the Duck"
+},
+{
+"no": 403,
+"day": 147,
+"category": "Math Basics",
+"title": "Money: Rupee Coins and Notes",
+"learn": "coins and notes, buying at a shop",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 404,
+"day": 148,
+"category": "Moral Stories with Faisal and Friends",
+"title": "MooMoo Forgets to Say Thank You",
+"learn": "gratitude",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 405,
+"day": 148,
+"category": "Food and Nutrition",
+"title": "Healthy Plate",
+"learn": "half fruits and veggies, grains, protein",
+"friend": "Gassy the Goose"
+},
+{
+"no": 406,
+"day": 148,
+"category": "Alphabet and Phonics",
+"title": "Letter X: Box and X-ray",
+"learn": "x-ray, xylophone, fox, box, X sound",
+"friend": "Polly the Parrot"
+},
+{
+"no": 407,
+"day": 149,
+"category": "My Body and Health",
+"title": "Brushing Teeth Routine",
+"learn": "twice a day, toothpaste",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 408,
+"day": 149,
+"category": "Good Manners and Character",
+"title": "Saying Hello and Goodbye",
+"learn": "greetings",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 409,
+"day": 149,
+"category": "Islamic Values and Etiquette",
+"title": "Allah Made Everything",
+"learn": "sun, moon, animals, us",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 410,
+"day": 150,
+"category": "Simple Science",
+"title": "Ramps and Rolling",
+"learn": "balls on ramps, speed",
+"friend": "Gigi the Goat"
+},
+{
+"no": 411,
+"day": 150,
+"category": "Reading and Words",
+"title": "Words at School",
+"learn": "book, pencil, teacher, bag, desk, board",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 412,
+"day": 151,
+"category": "Wild Animals",
+"title": "Animals of the Desert",
+"learn": "camel, fennec fox, lizard, scorpion, oryx",
+"friend": "Sandy the Camel"
+},
+{
+"no": 413,
+"day": 151,
+"category": "Nature, Weather and Seasons",
+"title": "Rainbows: How They Form",
+"learn": "sunlight, raindrops, colors",
+"friend": "Sandy the Camel"
+},
+{
+"no": 414,
+"day": 151,
+"category": "Space",
+"title": "Astronauts",
+"learn": "space suits, living in space, food in space",
+"friend": "Star the Horse"
+},
+{
+"no": 415,
+"day": 152,
+"category": "Community Helpers",
+"title": "Chef and Cook",
+"learn": "cooking food",
+"friend": "Kitty the Cat"
+},
+{
+"no": 416,
+"day": 152,
+"category": "Transport and Vehicles",
+"title": "Emergency Vehicles",
+"learn": "fire truck, ambulance, police car",
+"friend": "Dolly the Duck"
+},
+{
+"no": 417,
+"day": 152,
+"category": "Safety",
+"title": "Emergency Numbers",
+"learn": "1122, 15, calling for help",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 418,
+"day": 153,
+"category": "Colors",
+"title": "Light and Dark Colors",
+"learn": "light blue, dark blue, light green, dark green, shades, tints",
+"friend": "Gassy the Goose"
+},
+{
+"no": 419,
+"day": 153,
+"category": "Shapes",
+"title": "3D Shapes: Sphere and Cube",
+"learn": "ball, globe, dice, ice cube, building blocks",
+"friend": "Polly the Parrot"
+},
+{
+"no": 420,
+"day": 153,
+"category": "Farm and Home Animals",
+"title": "Meet Polly the Parrot",
+"learn": "parrot facts, talking birds, colorful feathers",
+"friend": "Polly the Parrot"
+},
+{
+"no": 421,
+"day": 154,
+"category": "Ocean Animals",
+"title": "Clownfish and Coral Reefs",
+"learn": "reef homes, anemones",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 422,
+"day": 154,
+"category": "Feelings and Emotions",
+"title": "Calm Down Corner",
+"learn": "breathing, counting, hugging a toy",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 423,
+"day": 155,
+"category": "Family and Home",
+"title": "Cousins and Relatives",
+"learn": "aunties, uncles, cousins",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 424,
+"day": 155,
+"category": "Plants and Gardening",
+"title": "Giant Trees and Tiny Plants",
+"learn": "banyan, moss",
+"friend": "Gigi the Goat"
+},
+{
+"no": 425,
+"day": 155,
+"category": "Concepts and Opposites",
+"title": "Near and Far",
+"learn": "close friends, faraway mountains",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 426,
+"day": 156,
+"category": "Time and Calendar",
+"title": "Before and After",
+"learn": "order of events",
+"friend": "Sandy the Camel"
+},
+{
+"no": 427,
+"day": 156,
+"category": "Pakistan and the World",
+"title": "Allama Iqbal for Kids",
+"learn": "poet of the East",
+"friend": "Star the Horse"
+},
+{
+"no": 428,
+"day": 156,
+"category": "Birds",
+"title": "Hummingbirds",
+"learn": "tiny wings, hovering, nectar",
+"friend": "Kitty the Cat"
+},
+{
+"no": 429,
+"day": 157,
+"category": "Insects and Small Creatures",
+"title": "Grasshoppers and Crickets",
+"learn": "jumping, chirping songs",
+"friend": "Dolly the Duck"
+},
+{
+"no": 430,
+"day": 157,
+"category": "Sports and Games",
+"title": "Hopscotch",
+"learn": "numbers and hopping",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 431,
+"day": 157,
+"category": "Environment and Recycling",
+"title": "Keeping Parks Clean",
+"learn": "litter in bins",
+"friend": "Gassy the Goose"
+},
+{
+"no": 432,
+"day": 158,
+"category": "How Things Work",
+"title": "How Boats Float",
+"learn": "displacement",
+"friend": "Polly the Parrot"
+},
+{
+"no": 433,
+"day": 158,
+"category": "Numbers and Counting",
+"title": "Skip Counting by 10s",
+"learn": "ten fingers, bundles of sticks, 10s song",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 434,
+"day": 159,
+"category": "Math Basics",
+"title": "Shopping Math",
+"learn": "prices, paying, change",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 435,
+"day": 159,
+"category": "Alphabet and Phonics",
+"title": "Letter Y: Yo-yo and Yak",
+"learn": "yo-yo, yak, yellow, yogurt, Y sound",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 436,
+"day": 159,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Cherry's Chick Gets Lost",
+"learn": "staying close to family",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 437,
+"day": 160,
+"category": "Art and Crafts",
+"title": "Collage Making",
+"learn": "cutting and gluing",
+"friend": "Gigi the Goat"
+},
+{
+"no": 438,
+"day": 160,
+"category": "Food and Nutrition",
+"title": "Milk and Dairy",
+"learn": "milk, yogurt, cheese, butter, lassi",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 439,
+"day": 160,
+"category": "My Body and Health",
+"title": "Taking a Bath",
+"learn": "soap, shampoo, clean body",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 440,
+"day": 161,
+"category": "Good Manners and Character",
+"title": "Indoor Voice and Outdoor Voice",
+"learn": "speaking softly",
+"friend": "Sandy the Camel"
+},
+{
+"no": 441,
+"day": 161,
+"category": "Islamic Values and Etiquette",
+"title": "Being Kind to Parents",
+"learn": "Islam teaches respect",
+"friend": "Star the Horse"
+},
+{
+"no": 442,
+"day": 161,
+"category": "Simple Science",
+"title": "Simple Machines: Lever and Pulley",
+"learn": "see-saw, well bucket",
+"friend": "Kitty the Cat"
+},
+{
+"no": 443,
+"day": 162,
+"category": "Alphabet and Phonics",
+"title": "Letter Z: Zebra and Zoo",
+"learn": "zebra, zoo, zip, zero, Z sound",
+"friend": "Dolly the Duck"
+},
+{
+"no": 444,
+"day": 162,
+"category": "Numbers and Counting",
+"title": "Odd and Even Numbers",
+"learn": "pairs and leftovers, odd-even sorting game",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 445,
+"day": 163,
+"category": "Math Basics",
+"title": "Telling Time: O'Clock",
+"learn": "clock hands, hours",
+"friend": "Gassy the Goose"
+},
+{
+"no": 446,
+"day": 163,
+"category": "Reading and Words",
+"title": "Words in the Kitchen",
+"learn": "spoon, plate, pot, stove, cup",
+"friend": "Polly the Parrot"
+},
+{
+"no": 447,
+"day": 163,
+"category": "Wild Animals",
+"title": "Animals of the Arctic",
+"learn": "polar bear, seal, walrus, arctic fox, penguin",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 448,
+"day": 164,
+"category": "Dinosaurs",
+"title": "Flying and Swimming Reptiles",
+"learn": "pterosaurs, sea reptiles",
+"friend": "Dolly the Duck"
+},
+{
+"no": 449,
+"day": 164,
+"category": "Nature, Weather and Seasons",
+"title": "Day and Night",
+"learn": "sun, moon, Earth spinning",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 450,
+"day": 164,
+"category": "Space",
+"title": "Rockets",
+"learn": "how rockets launch, countdown",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 451,
+"day": 165,
+"category": "Community Helpers",
+"title": "Builder",
+"learn": "building houses",
+"friend": "Gigi the Goat"
+},
+{
+"no": 452,
+"day": 165,
+"category": "Transport and Vehicles",
+"title": "Farm Vehicles",
+"learn": "tractor, harvester, trailer",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 453,
+"day": 165,
+"category": "Safety",
+"title": "Medicine Safety",
+"learn": "only from parents",
+"friend": "Sandy the Camel"
+},
+{
+"no": 454,
+"day": 166,
+"category": "Music and Movement",
+"title": "Freeze Dance",
+"learn": "dancing and stopping",
+"friend": "Star the Horse"
+},
+{
+"no": 455,
+"day": 166,
+"category": "Moral Stories with Faisal and Friends",
+"title": "The Farm Birthday Surprise",
+"learn": "planning together, making friends happy",
+"friend": "Kitty the Cat"
+},
+{
+"no": 456,
+"day": 167,
+"category": "Colors",
+"title": "Rainbow Order ROYGBIV",
+"learn": "the 7 rainbow colors, why rainbows appear, rainbow song",
+"friend": "Dolly the Duck"
+},
+{
+"no": 457,
+"day": 167,
+"category": "Shapes",
+"title": "3D Shapes: Cone and Cylinder",
+"learn": "ice-cream cone, party hat, can, drum, pipe",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 458,
+"day": 167,
+"category": "Farm and Home Animals",
+"title": "Meet Chirpy the Bird",
+"learn": "small birds, nests, songs, flying",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 459,
+"day": 168,
+"category": "Ocean Animals",
+"title": "Penguins",
+"learn": "swimming birds, waddling, cold places",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 460,
+"day": 168,
+"category": "Feelings and Emotions",
+"title": "Deep Breathing for Kids",
+"learn": "smell the flower, blow the candle",
+"friend": "Gassy the Goose"
+},
+{
+"no": 461,
+"day": 168,
+"category": "Family and Home",
+"title": "Moving to a New House",
+"learn": "packing, new room",
+"friend": "Polly the Parrot"
+},
+{
+"no": 462,
+"day": 169,
+"category": "Plants and Gardening",
+"title": "Planting a Tree",
+"learn": "digging, planting, watering",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 463,
+"day": 169,
+"category": "Concepts and Opposites",
+"title": "Open and Closed",
+"learn": "doors, eyes, boxes",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 464,
+"day": 169,
+"category": "Time and Calendar",
+"title": "Daily Schedule",
+"learn": "school, play, homework, sleep",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 465,
+"day": 170,
+"category": "Pakistan and the World",
+"title": "Pakistani Clothes",
+"learn": "shalwar kameez, dupatta, waistcoat",
+"friend": "Gigi the Goat"
+},
+{
+"no": 466,
+"day": 170,
+"category": "Food and Nutrition",
+"title": "Eggs",
+"learn": "where eggs come from, ways to cook",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 467,
+"day": 171,
+"category": "Alphabet and Phonics",
+"title": "Capital and Small Letters",
+"learn": "Aa to Zz matching game",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 468,
+"day": 171,
+"category": "Numbers and Counting",
+"title": "Ordinal Numbers First to Tenth",
+"learn": "race places, queue order, first-second-third",
+"friend": "Sandy the Camel"
+},
+{
+"no": 469,
+"day": 171,
+"category": "Math Basics",
+"title": "Telling Time: Half Past",
+"learn": "half hour, clock game",
+"friend": "Star the Horse"
+},
+{
+"no": 470,
+"day": 172,
+"category": "First Urdu Words",
+"title": "Family Words in Urdu",
+"learn": "ammi, abbu, dada, nani",
+"friend": "Kitty the Cat"
+},
+{
+"no": 471,
+"day": 172,
+"category": "My Body and Health",
+"title": "Cutting Nails and Combing Hair",
+"learn": "grooming habits",
+"friend": "Dolly the Duck"
+},
+{
+"no": 472,
+"day": 172,
+"category": "Good Manners and Character",
+"title": "Asking for Help",
+"learn": "it's okay to ask",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 473,
+"day": 173,
+"category": "Islamic Values and Etiquette",
+"title": "Being Kind to Neighbors",
+"learn": "sharing food, helping",
+"friend": "Gassy the Goose"
+},
+{
+"no": 474,
+"day": 173,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Dolly Learns to Swim",
+"learn": "practice makes perfect",
+"friend": "Dolly the Duck"
+},
+{
+"no": 475,
+"day": 174,
+"category": "Simple Science",
+"title": "Simple Machines: Wheel and Screw",
+"learn": "bikes, bottle caps",
+"friend": "Polly the Parrot"
+},
+{
+"no": 476,
+"day": 174,
+"category": "Birds",
+"title": "Flamingos",
+"learn": "pink color, one-leg standing",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 477,
+"day": 174,
+"category": "Insects and Small Creatures",
+"title": "Dragonflies",
+"learn": "big eyes, fast flying, ponds",
+"friend": "Dolly the Duck"
+},
+{
+"no": 478,
+"day": 175,
+"category": "Sports and Games",
+"title": "Tag and Chase Games",
+"learn": "running fun",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 479,
+"day": 175,
+"category": "Environment and Recycling",
+"title": "Composting",
+"learn": "food scraps to soil",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 480,
+"day": 175,
+"category": "How Things Work",
+"title": "How Bridges Stand",
+"learn": "strong shapes",
+"friend": "Gigi the Goat"
+},
+{
+"no": 481,
+"day": 176,
+"category": "Alphabet and Phonics",
+"title": "Vowels A E I O U",
+"learn": "short vowel sounds, vowel song",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 482,
+"day": 176,
+"category": "Reading and Words",
+"title": "Words in the Bathroom",
+"learn": "soap, towel, toothbrush, tap, mirror",
+"friend": "Sandy the Camel"
+},
+{
+"no": 483,
+"day": 176,
+"category": "Wild Animals",
+"title": "Animals of the Forest",
+"learn": "deer, owl, squirrel, hedgehog, fox",
+"friend": "Star the Horse"
+},
+{
+"no": 484,
+"day": 177,
+"category": "Nature, Weather and Seasons",
+"title": "The Sun Gives Us Light",
+"learn": "heat, light, plants need sun",
+"friend": "Kitty the Cat"
+},
+{
+"no": 485,
+"day": 177,
+"category": "Space",
+"title": "Space Station",
+"learn": "living and working in space",
+"friend": "Dolly the Duck"
+},
+{
+"no": 486,
+"day": 178,
+"category": "Community Helpers",
+"title": "Electrician",
+"learn": "fixing wires and lights",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 487,
+"day": 178,
+"category": "Transport and Vehicles",
+"title": "Rockets and Spaceships",
+"learn": "going to space",
+"friend": "Gassy the Goose"
+},
+{
+"no": 488,
+"day": 178,
+"category": "Safety",
+"title": "Sharp Things Safety",
+"learn": "scissors, knives, glass",
+"friend": "Polly the Parrot"
+},
+{
+"no": 489,
+"day": 179,
+"category": "Food and Nutrition",
+"title": "Grains: Wheat and Rice",
+"learn": "from field to roti and rice",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 490,
+"day": 179,
+"category": "Numbers and Counting",
+"title": "More or Less",
+"learn": "compare groups, more cookies, less candy",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 491,
+"day": 179,
+"category": "Math Basics",
+"title": "Telling Time: Quarter Past and To",
+"learn": "quarters on the clock",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 492,
+"day": 180,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Kitty and the Cheese Fight",
+"learn": "sharing fairly",
+"friend": "Kitty the Cat"
+},
+{
+"no": 493,
+"day": 180,
+"category": "Colors",
+"title": "Colors of Fruits",
+"learn": "apple, banana, grapes, kiwi, orange, blueberry, watermelon",
+"friend": "Gigi the Goat"
+},
+{
+"no": 494,
+"day": 180,
+"category": "Shapes",
+"title": "3D Shapes: Pyramid and Cuboid",
+"learn": "pyramids, tent, brick, cereal box, gift box",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 495,
+"day": 181,
+"category": "Alphabet and Phonics",
+"title": "Long Vowel Sounds",
+"learn": "cake, bee, kite, rope, cube",
+"friend": "Sandy the Camel"
+},
+{
+"no": 496,
+"day": 181,
+"category": "Farm and Home Animals",
+"title": "Farm Animal Sounds",
+"learn": "moo, baa, neigh, cluck, quack, meow",
+"friend": "Star the Horse"
+},
+{
+"no": 497,
+"day": 182,
+"category": "Ocean Animals",
+"title": "Seals and Sea Lions",
+"learn": "flippers, barking, ice",
+"friend": "Dolly the Duck"
+},
+{
+"no": 498,
+"day": 182,
+"category": "My Body and Health",
+"title": "Germs and Staying Clean",
+"learn": "coughing in elbow, tissues",
+"friend": "Kitty the Cat"
+},
+{
+"no": 499,
+"day": 182,
+"category": "Good Manners and Character",
+"title": "Being Grateful",
+"learn": "thankful for food, family, home",
+"friend": "Dolly the Duck"
+},
+{
+"no": 500,
+"day": 183,
+"category": "Islamic Values and Etiquette",
+"title": "Helping the Poor",
+"learn": "charity, sadqa",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 501,
+"day": 183,
+"category": "Feelings and Emotions",
+"title": "Faces and Feelings Game",
+"learn": "guess the feeling",
+"friend": "Gassy the Goose"
+},
+{
+"no": 502,
+"day": 183,
+"category": "Family and Home",
+"title": "My Address and Phone Number",
+"learn": "knowing your home",
+"friend": "Polly the Parrot"
+},
+{
+"no": 503,
+"day": 184,
+"category": "Simple Science",
+"title": "Mixing and Dissolving",
+"learn": "sugar in water, sand in water",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 504,
+"day": 184,
+"category": "Plants and Gardening",
+"title": "Garden Helpers",
+"learn": "worms, bees, ladybugs",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 505,
+"day": 184,
+"category": "Concepts and Opposites",
+"title": "Full and Empty",
+"learn": "cups, baskets",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 506,
+"day": 185,
+"category": "Time and Calendar",
+"title": "Weekend Fun",
+"learn": "Saturday and Sunday plans",
+"friend": "Gigi the Goat"
+},
+{
+"no": 507,
+"day": 185,
+"category": "Pakistan and the World",
+"title": "Pakistani Games",
+"learn": "gilli danda, kabaddi, cricket, kites",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 508,
+"day": 186,
+"category": "Art and Crafts",
+"title": "Coloring Pages Fun",
+"learn": "staying inside lines",
+"friend": "Sandy the Camel"
+},
+{
+"no": 509,
+"day": 186,
+"category": "Numbers and Counting",
+"title": "Greater Than, Less Than",
+"learn": "alligator mouth, comparing numbers",
+"friend": "Star the Horse"
+},
+{
+"no": 510,
+"day": 186,
+"category": "Math Basics",
+"title": "Daily Routine and Time",
+"learn": "morning, noon, evening, night schedule",
+"friend": "Kitty the Cat"
+},
+{
+"no": 511,
+"day": 187,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Faisal Helps Grandma",
+"learn": "respecting elders",
+"friend": "Dolly the Duck"
+},
+{
+"no": 512,
+"day": 187,
+"category": "Food and Nutrition",
+"title": "Bread and Roti",
+"learn": "how flour becomes bread",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 513,
+"day": 187,
+"category": "Reading and Words",
+"title": "Words in the Bedroom",
+"learn": "bed, pillow, blanket, lamp, cupboard",
+"friend": "Gassy the Goose"
+},
+{
+"no": 514,
+"day": 188,
+"category": "Alphabet and Phonics",
+"title": "Letter Sounds Phonics Song",
+"learn": "all 26 sounds with actions",
+"friend": "Polly the Parrot"
+},
+{
+"no": 515,
+"day": 188,
+"category": "Wild Animals",
+"title": "Animals of the Grasslands",
+"learn": "lion, zebra, cheetah, elephant",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 516,
+"day": 188,
+"category": "Nature, Weather and Seasons",
+"title": "Mountains",
+"learn": "tall peaks, K2, snow tops, climbing",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 517,
+"day": 189,
+"category": "Space",
+"title": "Comets and Asteroids",
+"learn": "icy tails, space rocks",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 518,
+"day": 189,
+"category": "Community Helpers",
+"title": "Plumber",
+"learn": "fixing pipes and taps",
+"friend": "Gigi the Goat"
+},
+{
+"no": 519,
+"day": 190,
+"category": "Transport and Vehicles",
+"title": "Hot Air Balloons",
+"learn": "how they float",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 520,
+"day": 190,
+"category": "Safety",
+"title": "Staying Safe at Home",
+"learn": "stairs, windows, balconies",
+"friend": "Sandy the Camel"
+},
+{
+"no": 521,
+"day": 190,
+"category": "Birds",
+"title": "Ostrich and Emu",
+"learn": "birds that cannot fly, running",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 522,
+"day": 191,
+"category": "Insects and Small Creatures",
+"title": "Fireflies: Glowing Bugs",
+"learn": "light at night",
+"friend": "Star the Horse"
+},
+{
+"no": 523,
+"day": 191,
+"category": "Sports and Games",
+"title": "Ball Games",
+"learn": "throwing and catching",
+"friend": "Kitty the Cat"
+},
+{
+"no": 524,
+"day": 191,
+"category": "Environment and Recycling",
+"title": "Endangered Animals",
+"learn": "snow leopard, Indus dolphin, tiger",
+"friend": "Dolly the Duck"
+},
+{
+"no": 525,
+"day": 192,
+"category": "How Things Work",
+"title": "How Houses Are Built",
+"learn": "bricks, cement, builders",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 526,
+"day": 192,
+"category": "My Body and Health",
+"title": "Exercise is Fun",
+"learn": "jumping, running, stretching",
+"friend": "Gassy the Goose"
+},
+{
+"no": 527,
+"day": 192,
+"category": "Good Manners and Character",
+"title": "Not Being Greedy",
+"learn": "taking only what we need",
+"friend": "Polly the Parrot"
+},
+{
+"no": 528,
+"day": 193,
+"category": "Numbers and Counting",
+"title": "Number Before and After",
+"learn": "neighbor numbers, number line walk",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 529,
+"day": 193,
+"category": "Islamic Values and Etiquette",
+"title": "Islamic Months",
+"learn": "Muharram to Dhul Hijjah",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 530,
+"day": 194,
+"category": "Math Basics",
+"title": "Halves and Quarters",
+"learn": "sharing a roti, cutting pizza, fractions",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 531,
+"day": 194,
+"category": "Simple Science",
+"title": "Color Changing Milk",
+"learn": "soap and food color experiment",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 532,
+"day": 194,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Polly's New Words",
+"learn": "learning kind words",
+"friend": "Polly the Parrot"
+},
+{
+"no": 533,
+"day": 195,
+"category": "Alphabet and Phonics",
+"title": "Beginning Sounds Game",
+"learn": "which picture starts with B?",
+"friend": "Gigi the Goat"
+},
+{
+"no": 534,
+"day": 195,
+"category": "First Urdu Words",
+"title": "Days of the Week in Urdu",
+"learn": "peer, mangal, budh",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 535,
+"day": 195,
+"category": "Food and Nutrition",
+"title": "Healthy Snacks",
+"learn": "fruit, nuts, yogurt, corn",
+"friend": "Sandy the Camel"
+},
+{
+"no": 536,
+"day": 196,
+"category": "Colors",
+"title": "Colors of Vegetables",
+"learn": "carrot, broccoli, corn, eggplant, tomato, cabbage",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 537,
+"day": 196,
+"category": "Shapes",
+"title": "Shapes in Nature",
+"learn": "round sun, hexagon honeycomb, star flower, oval eggs, spiral shell",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 538,
+"day": 197,
+"category": "Farm and Home Animals",
+"title": "Farm Animals and Their Babies",
+"learn": "calf, kid, lamb, foal, chick, duckling",
+"friend": "Star the Horse"
+},
+{
+"no": 539,
+"day": 197,
+"category": "Ocean Animals",
+"title": "Fish Body Parts",
+"learn": "fins, gills, scales, tail",
+"friend": "Kitty the Cat"
+},
+{
+"no": 540,
+"day": 197,
+"category": "Feelings and Emotions",
+"title": "Kind Words Make Us Feel Good",
+"learn": "compliments",
+"friend": "Dolly the Duck"
+},
+{
+"no": 541,
+"day": 198,
+"category": "Family and Home",
+"title": "Household Chores for Kids",
+"learn": "easy chores list",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 542,
+"day": 198,
+"category": "Plants and Gardening",
+"title": "Seasons of a Tree",
+"learn": "spring leaves, autumn fall",
+"friend": "Gassy the Goose"
+},
+{
+"no": 543,
+"day": 198,
+"category": "Concepts and Opposites",
+"title": "Wet and Dry",
+"learn": "rain, towel, clothes",
+"friend": "Polly the Parrot"
+},
+{
+"no": 544,
+"day": 199,
+"category": "Time and Calendar",
+"title": "Holidays in Pakistan",
+"learn": "Independence Day, Eids, Pakistan Day",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 545,
+"day": 199,
+"category": "Pakistan and the World",
+"title": "Pakistani Fruits Season",
+"learn": "mango, kinnow, guava, dates",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 546,
+"day": 199,
+"category": "Numbers and Counting",
+"title": "Number Line Adventure",
+"learn": "hopping on a number line, forward and back",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 547,
+"day": 200,
+"category": "Math Basics",
+"title": "Sharing Equally",
+"learn": "dividing sweets among friends",
+"friend": "Gigi the Goat"
+},
+{
+"no": 548,
+"day": 200,
+"category": "Reading and Words",
+"title": "Animal Baby Names",
+"learn": "calf, kid, lamb, foal, kitten, chick",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 549,
+"day": 201,
+"category": "Wild Animals",
+"title": "Animals of the Rainforest",
+"learn": "sloth, toucan, jaguar, frog",
+"friend": "Sandy the Camel"
+},
+{
+"no": 550,
+"day": 201,
+"category": "Dinosaurs",
+"title": "Dinosaur Eggs and Babies",
+"learn": "nests, hatching",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 551,
+"day": 201,
+"category": "Nature, Weather and Seasons",
+"title": "Rivers and Waterfalls",
+"learn": "Indus river, waterfalls, fish",
+"friend": "Star the Horse"
+},
+{
+"no": 552,
+"day": 202,
+"category": "Alphabet and Phonics",
+"title": "Ending Sounds Game",
+"learn": "cat, hat, bus, sun, bed, cup",
+"friend": "Kitty the Cat"
+},
+{
+"no": 553,
+"day": 202,
+"category": "Space",
+"title": "Meteors and Shooting Stars",
+"learn": "lights in the night sky",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 554,
+"day": 202,
+"category": "Community Helpers",
+"title": "Shopkeeper",
+"learn": "selling things",
+"friend": "Kitty the Cat"
+},
+{
+"no": 555,
+"day": 203,
+"category": "Transport and Vehicles",
+"title": "Trains Around the World",
+"learn": "bullet train, steam train",
+"friend": "Dolly the Duck"
+},
+{
+"no": 556,
+"day": 203,
+"category": "Safety",
+"title": "Staying Safe in the Rain and Storm",
+"learn": "lightning safety",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 557,
+"day": 203,
+"category": "Music and Movement",
+"title": "Animal Sounds Music",
+"learn": "farm orchestra",
+"friend": "Gassy the Goose"
+},
+{
+"no": 558,
+"day": 204,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Sandy and the Thirsty Travelers",
+"learn": "helping strangers in need",
+"friend": "Sandy the Camel"
+},
+{
+"no": 559,
+"day": 204,
+"category": "My Body and Health",
+"title": "Yoga for Kids",
+"learn": "animal poses, breathing",
+"friend": "Polly the Parrot"
+},
+{
+"no": 560,
+"day": 205,
+"category": "Good Manners and Character",
+"title": "Being Gentle with Animals",
+"learn": "kindness to animals",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 561,
+"day": 205,
+"category": "Islamic Values and Etiquette",
+"title": "Prophets' Stories for Kids: Nuh and the Ark",
+"learn": "animals in pairs, the flood",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 562,
+"day": 205,
+"category": "Simple Science",
+"title": "Dancing Raisins",
+"learn": "bubbles and floating",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 563,
+"day": 206,
+"category": "Food and Nutrition",
+"title": "Sweets and Sugar",
+"learn": "treats sometimes, brushing after",
+"friend": "Gigi the Goat"
+},
+{
+"no": 564,
+"day": 206,
+"category": "Alphabet and Phonics",
+"title": "Rhyming Words",
+"learn": "cat-hat, star-car, goat-coat, rhyme game",
+"friend": "Gigi the Goat"
+},
+{
+"no": 565,
+"day": 206,
+"category": "Art and Crafts",
+"title": "Making Masks",
+"learn": "animal masks",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 566,
+"day": 207,
+"category": "Numbers and Counting",
+"title": "Counting Steps and Jumps",
+"learn": "jumping games, counting hops",
+"friend": "Sandy the Camel"
+},
+{
+"no": 567,
+"day": 207,
+"category": "Math Basics",
+"title": "Grouping and Multiplying",
+"learn": "groups of 2, 3, 5, intro to times",
+"friend": "Star the Horse"
+},
+{
+"no": 568,
+"day": 207,
+"category": "Moral Stories with Faisal and Friends",
+"title": "The Snail and the Rabbit Race",
+"learn": "slow and steady wins",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 569,
+"day": 208,
+"category": "Birds",
+"title": "Penguins Can't Fly",
+"learn": "swimming birds",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 570,
+"day": 208,
+"category": "Insects and Small Creatures",
+"title": "Mosquitoes and Flies",
+"learn": "why they buzz, keep clean, stay safe",
+"friend": "Kitty the Cat"
+},
+{
+"no": 571,
+"day": 209,
+"category": "Sports and Games",
+"title": "Badminton and Tennis",
+"learn": "rackets, shuttlecock",
+"friend": "Dolly the Duck"
+},
+{
+"no": 572,
+"day": 209,
+"category": "Environment and Recycling",
+"title": "Indus River Dolphin",
+"learn": "blind dolphin of Pakistan",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 573,
+"day": 209,
+"category": "How Things Work",
+"title": "How Milk Gets to Us",
+"learn": "cow to farm to shop",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 574,
+"day": 210,
+"category": "Colors",
+"title": "Colors of Animals",
+"learn": "parrot, flamingo, frog, zebra, goldfish, peacock",
+"friend": "Polly the Parrot"
+},
+{
+"no": 575,
+"day": 210,
+"category": "Shapes",
+"title": "Shapes at Home",
+"learn": "doors, plates, clocks, pillows, windows, tables",
+"friend": "Gassy the Goose"
+},
+{
+"no": 576,
+"day": 210,
+"category": "Farm and Home Animals",
+"title": "What Farm Animals Eat",
+"learn": "grass, hay, grains, seeds, carrots",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 577,
+"day": 211,
+"category": "Ocean Animals",
+"title": "Ocean Zones",
+"learn": "sunlight zone, twilight zone, deep sea",
+"friend": "Dolly the Duck"
+},
+{
+"no": 578,
+"day": 211,
+"category": "Feelings and Emotions",
+"title": "Understanding Others' Feelings",
+"learn": "empathy story",
+"friend": "Polly the Parrot"
+},
+{
+"no": 579,
+"day": 211,
+"category": "Family and Home",
+"title": "Bedtime at Home",
+"learn": "routine, stories, duas",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 580,
+"day": 212,
+"category": "Plants and Gardening",
+"title": "Herbs and Spices",
+"learn": "mint, coriander, chilli",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 581,
+"day": 212,
+"category": "Concepts and Opposites",
+"title": "Soft and Hard",
+"learn": "pillow, rock",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 582,
+"day": 213,
+"category": "Time and Calendar",
+"title": "New Year",
+"learn": "new calendar, resolutions",
+"friend": "Gigi the Goat"
+},
+{
+"no": 583,
+"day": 213,
+"category": "Pakistan and the World",
+"title": "Village Life and City Life",
+"learn": "differences",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 584,
+"day": 213,
+"category": "Reading and Words",
+"title": "Animal Homes",
+"learn": "nest, burrow, den, stable, coop, hive",
+"friend": "Sandy the Camel"
+},
+{
+"no": 585,
+"day": 214,
+"category": "Wild Animals",
+"title": "Mountain Animals",
+"learn": "goat, yak, eagle, ibex",
+"friend": "Gigi the Goat"
+},
+{
+"no": 586,
+"day": 214,
+"category": "Nature, Weather and Seasons",
+"title": "Deserts",
+"learn": "sand dunes, cactus, Thar desert, camels",
+"friend": "Sandy the Camel"
+},
+{
+"no": 587,
+"day": 214,
+"category": "Space",
+"title": "Galaxies and the Milky Way",
+"learn": "billions of stars",
+"friend": "Star the Horse"
+},
+{
+"no": 588,
+"day": 215,
+"category": "Alphabet and Phonics",
+"title": "CVC Words: -at Family",
+"learn": "cat, hat, bat, mat, rat, sat",
+"friend": "Kitty the Cat"
+},
+{
+"no": 589,
+"day": 215,
+"category": "Community Helpers",
+"title": "Tailor",
+"learn": "sewing clothes",
+"friend": "Kitty the Cat"
+},
+{
+"no": 590,
+"day": 215,
+"category": "Transport and Vehicles",
+"title": "Land, Water and Air Transport",
+"learn": "sorting vehicles",
+"friend": "Dolly the Duck"
+},
+{
+"no": 591,
+"day": 216,
+"category": "Safety",
+"title": "Hot Weather Safety",
+"learn": "water, shade, hats",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 592,
+"day": 216,
+"category": "My Body and Health",
+"title": "Healthy Sleep",
+"learn": "bedtime routine, sleeping 10 hours",
+"friend": "Gassy the Goose"
+},
+{
+"no": 593,
+"day": 217,
+"category": "Good Manners and Character",
+"title": "Respecting Others' Things",
+"learn": "asking before taking",
+"friend": "Polly the Parrot"
+},
+{
+"no": 594,
+"day": 217,
+"category": "Islamic Values and Etiquette",
+"title": "Prophets' Stories: Yunus and the Whale",
+"learn": "patience, dua",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 595,
+"day": 217,
+"category": "Simple Science",
+"title": "Static Electricity",
+"learn": "balloon and hair",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 596,
+"day": 218,
+"category": "Food and Nutrition",
+"title": "Breakfast Foods",
+"learn": "paratha, eggs, cereal, milk",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 597,
+"day": 218,
+"category": "Numbers and Counting",
+"title": "Counting with Fingers",
+"learn": "finger counting, finger games",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 598,
+"day": 218,
+"category": "Math Basics",
+"title": "Times Table of 2",
+"learn": "2x table song",
+"friend": "Gigi the Goat"
+},
+{
+"no": 599,
+"day": 219,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Fluffy and the Foggy Hill",
+"learn": "staying together with friends",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 600,
+"day": 219,
+"category": "First Urdu Words",
+"title": "Weather Words in Urdu",
+"learn": "dhoop, barish, baadal",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 601,
+"day": 220,
+"category": "Alphabet and Phonics",
+"title": "CVC Words: -an Family",
+"learn": "can, fan, man, pan, van, ran",
+"friend": "Sandy the Camel"
+},
+{
+"no": 602,
+"day": 220,
+"category": "Numbers and Counting",
+"title": "Tally Marks",
+"learn": "counting with tallies, groups of five",
+"friend": "Star the Horse"
+},
+{
+"no": 603,
+"day": 220,
+"category": "Math Basics",
+"title": "Times Table of 5",
+"learn": "5x table song",
+"friend": "Kitty the Cat"
+},
+{
+"no": 604,
+"day": 221,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Bunny's Garden Rules",
+"learn": "planting, waiting, caring",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 605,
+"day": 221,
+"category": "Food and Nutrition",
+"title": "Lunch Box Ideas",
+"learn": "healthy lunches",
+"friend": "Dolly the Duck"
+},
+{
+"no": 606,
+"day": 221,
+"category": "My Body and Health",
+"title": "Drinking Water",
+"learn": "why water is important",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 607,
+"day": 222,
+"category": "Good Manners and Character",
+"title": "No Bullying",
+"learn": "standing up for friends",
+"friend": "Gassy the Goose"
+},
+{
+"no": 608,
+"day": 222,
+"category": "Islamic Values and Etiquette",
+"title": "Prophets' Stories: Ibrahim",
+"learn": "building the Kaaba",
+"friend": "Polly the Parrot"
+},
+{
+"no": 609,
+"day": 222,
+"category": "Simple Science",
+"title": "Plants Drink Water",
+"learn": "celery color experiment",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 610,
+"day": 223,
+"category": "Reading and Words",
+"title": "Animal Sounds Words",
+"learn": "moo, baa, neigh, meow, quack, cluck",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 611,
+"day": 223,
+"category": "Wild Animals",
+"title": "Night Animals",
+"learn": "owl, bat, firefly, hedgehog, moth",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 612,
+"day": 224,
+"category": "Nature, Weather and Seasons",
+"title": "Forests and Jungles",
+"learn": "trees, animals, forest floor",
+"friend": "Gigi the Goat"
+},
+{
+"no": 613,
+"day": 224,
+"category": "Space",
+"title": "Black Holes for Kids",
+"learn": "super strong gravity",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 614,
+"day": 224,
+"category": "Community Helpers",
+"title": "Barber",
+"learn": "cutting hair",
+"friend": "Sandy the Camel"
+},
+{
+"no": 615,
+"day": 225,
+"category": "Transport and Vehicles",
+"title": "Old and New Vehicles",
+"learn": "carts to cars",
+"friend": "Star the Horse"
+},
+{
+"no": 616,
+"day": 225,
+"category": "Safety",
+"title": "Cold Weather Safety",
+"learn": "warm clothes",
+"friend": "Kitty the Cat"
+},
+{
+"no": 617,
+"day": 225,
+"category": "Alphabet and Phonics",
+"title": "CVC Words: -en Family",
+"learn": "hen, pen, ten, men, den",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 618,
+"day": 226,
+"category": "Colors",
+"title": "Colors of Vehicles",
+"learn": "red fire truck, yellow bus, white ambulance, blue police car, green tractor",
+"friend": "Dolly the Duck"
+},
+{
+"no": 619,
+"day": 226,
+"category": "Shapes",
+"title": "Shapes on the Road",
+"learn": "road signs, wheels, traffic light, zebra crossing",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 620,
+"day": 226,
+"category": "Farm and Home Animals",
+"title": "What We Get from Farm Animals",
+"learn": "milk, eggs, wool, butter, cheese",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 621,
+"day": 227,
+"category": "Ocean Animals",
+"title": "Deep Sea Glowing Animals",
+"learn": "anglerfish, lanternfish",
+"friend": "Dolly the Duck"
+},
+{
+"no": 622,
+"day": 227,
+"category": "Feelings and Emotions",
+"title": "Saying How You Feel",
+"learn": "using words, not hitting",
+"friend": "Gassy the Goose"
+},
+{
+"no": 623,
+"day": 228,
+"category": "Family and Home",
+"title": "A Day at Home",
+"learn": "morning to night",
+"friend": "Polly the Parrot"
+},
+{
+"no": 624,
+"day": 228,
+"category": "Plants and Gardening",
+"title": "Wheat Field to Bread",
+"learn": "farming journey",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 625,
+"day": 228,
+"category": "Concepts and Opposites",
+"title": "Loud and Quiet",
+"learn": "drum, whisper",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 626,
+"day": 229,
+"category": "Time and Calendar",
+"title": "How Long Is a Year?",
+"learn": "Earth going around the Sun",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 627,
+"day": 229,
+"category": "Pakistan and the World",
+"title": "Continents of the World",
+"learn": "7 continents song",
+"friend": "Gigi the Goat"
+},
+{
+"no": 628,
+"day": 229,
+"category": "Birds",
+"title": "Birds that Migrate",
+"learn": "flying south, geese, storks",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 629,
+"day": 230,
+"category": "Insects and Small Creatures",
+"title": "Caterpillars",
+"learn": "munching leaves, colors",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 630,
+"day": 230,
+"category": "Sports and Games",
+"title": "Gymnastics",
+"learn": "rolls, balance",
+"friend": "Sandy the Camel"
+},
+{
+"no": 631,
+"day": 230,
+"category": "Environment and Recycling",
+"title": "Earth Day",
+"learn": "caring for the planet",
+"friend": "Star the Horse"
+},
+{
+"no": 632,
+"day": 231,
+"category": "How Things Work",
+"title": "How Paper Is Made",
+"learn": "trees to paper",
+"friend": "Kitty the Cat"
+},
+{
+"no": 633,
+"day": 231,
+"category": "Numbers and Counting",
+"title": "Counting Coins",
+"learn": "1, 2, 5, 10 rupee coins, counting money",
+"friend": "Dolly the Duck"
+},
+{
+"no": 634,
+"day": 232,
+"category": "Math Basics",
+"title": "Times Table of 10",
+"learn": "10x table song",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 635,
+"day": 232,
+"category": "Moral Stories with Faisal and Friends",
+"title": "The Clean-Up Day",
+"learn": "everyone helps clean the farm",
+"friend": "Gassy the Goose"
+},
+{
+"no": 636,
+"day": 232,
+"category": "Alphabet and Phonics",
+"title": "CVC Words: -ig and -in Family",
+"learn": "big, dig, wig, pin, bin, tin",
+"friend": "Polly the Parrot"
+},
+{
+"no": 637,
+"day": 233,
+"category": "Art and Crafts",
+"title": "Drawing Faces and Feelings",
+"learn": "happy, sad faces",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 638,
+"day": 233,
+"category": "Food and Nutrition",
+"title": "Cooking with Mama",
+"learn": "washing, mixing, safe cooking",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 639,
+"day": 233,
+"category": "My Body and Health",
+"title": "Going to the Doctor",
+"learn": "checkups, stethoscope, vaccines",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 640,
+"day": 234,
+"category": "Good Manners and Character",
+"title": "Working Together",
+"learn": "teamwork story",
+"friend": "Gigi the Goat"
+},
+{
+"no": 641,
+"day": 234,
+"category": "Islamic Values and Etiquette",
+"title": "Prophets' Stories: Musa",
+"learn": "parting of the sea",
+"friend": "Dolly the Duck"
+},
+{
+"no": 642,
+"day": 234,
+"category": "Simple Science",
+"title": "Evaporation Experiment",
+"learn": "water disappearing in the sun",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 643,
+"day": 235,
+"category": "Numbers and Counting",
+"title": "Counting in the Kitchen",
+"learn": "spoons, cups, eggs, rotis",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 644,
+"day": 235,
+"category": "Math Basics",
+"title": "Graphs and Charts",
+"learn": "favorite fruit chart, picture graph",
+"friend": "Sandy the Camel"
+},
+{
+"no": 645,
+"day": 236,
+"category": "Reading and Words",
+"title": "Compound Words",
+"learn": "sun+flower, rain+bow, butter+fly",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 646,
+"day": 236,
+"category": "Wild Animals",
+"title": "Fastest Animals",
+"learn": "cheetah, falcon, sailfish, horse",
+"friend": "Star the Horse"
+},
+{
+"no": 647,
+"day": 236,
+"category": "Dinosaurs",
+"title": "Fossils and Digging",
+"learn": "paleontologists, bones, museums",
+"friend": "Star the Horse"
+},
+{
+"no": 648,
+"day": 237,
+"category": "Nature, Weather and Seasons",
+"title": "Beaches and Islands",
+"learn": "sand, waves, shells",
+"friend": "Kitty the Cat"
+},
+{
+"no": 649,
+"day": 237,
+"category": "Space",
+"title": "Telescopes",
+"learn": "looking at faraway stars",
+"friend": "Dolly the Duck"
+},
+{
+"no": 650,
+"day": 237,
+"category": "Community Helpers",
+"title": "Mechanic",
+"learn": "fixing cars",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 651,
+"day": 238,
+"category": "Transport and Vehicles",
+"title": "Animal Transport",
+"learn": "camel, horse cart, donkey cart, elephant ride",
+"friend": "Sandy the Camel"
+},
+{
+"no": 652,
+"day": 238,
+"category": "Safety",
+"title": "Animal Safety",
+"learn": "do not touch unknown animals",
+"friend": "Gassy the Goose"
+},
+{
+"no": 653,
+"day": 238,
+"category": "Alphabet and Phonics",
+"title": "CVC Words: -op and -ot Family",
+"learn": "top, hop, mop, pot, hot, dot",
+"friend": "Polly the Parrot"
+},
+{
+"no": 654,
+"day": 239,
+"category": "Music and Movement",
+"title": "Making Shakers and Drums",
+"learn": "homemade instruments",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 655,
+"day": 239,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Gassy Makes a New Friend",
+"learn": "including others",
+"friend": "Gassy the Goose"
+},
+{
+"no": 656,
+"day": 240,
+"category": "First Urdu Words",
+"title": "Greetings in Urdu",
+"learn": "salam, shukriya, khuda hafiz",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 657,
+"day": 240,
+"category": "Colors",
+"title": "Colors of Flowers",
+"learn": "rose, sunflower, tulip, lavender, lily, marigold",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 658,
+"day": 240,
+"category": "Shapes",
+"title": "Build a House with Shapes",
+"learn": "square walls, triangle roof, rectangle door, circle window",
+"friend": "Gigi the Goat"
+},
+{
+"no": 659,
+"day": 241,
+"category": "Farm and Home Animals",
+"title": "A Day on the Farm",
+"learn": "morning chores, feeding animals, milking",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 660,
+"day": 241,
+"category": "Ocean Animals",
+"title": "Shells on the Beach",
+"learn": "kinds of shells, who lived inside",
+"friend": "Sandy the Camel"
+},
+{
+"no": 661,
+"day": 241,
+"category": "Feelings and Emotions",
+"title": "Feeling Tired and Cranky",
+"learn": "rest helps",
+"friend": "Star the Horse"
+},
+{
+"no": 662,
+"day": 242,
+"category": "Family and Home",
+"title": "Birthday Party at Home",
+"learn": "cake, candles, friends",
+"friend": "Kitty the Cat"
+},
+{
+"no": 663,
+"day": 242,
+"category": "Plants and Gardening",
+"title": "Rice Paddies",
+"learn": "growing rice in water",
+"friend": "Dolly the Duck"
+},
+{
+"no": 664,
+"day": 242,
+"category": "Concepts and Opposites",
+"title": "Day and Night Opposites",
+"learn": "awake, asleep",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 665,
+"day": 243,
+"category": "Time and Calendar",
+"title": "Old and New",
+"learn": "growing old, new things",
+"friend": "Gassy the Goose"
+},
+{
+"no": 666,
+"day": 243,
+"category": "Pakistan and the World",
+"title": "Oceans of the World",
+"learn": "5 oceans",
+"friend": "Dolly the Duck"
+},
+{
+"no": 667,
+"day": 244,
+"category": "Food and Nutrition",
+"title": "Making Fruit Salad",
+"learn": "cutting fruit safely, colors",
+"friend": "Polly the Parrot"
+},
+{
+"no": 668,
+"day": 244,
+"category": "Alphabet and Phonics",
+"title": "CVC Words: -ug and -un Family",
+"learn": "bug, hug, mug, sun, run, fun",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 669,
+"day": 244,
+"category": "Numbers and Counting",
+"title": "Counting in the Garden",
+"learn": "flowers, butterflies, carrots, leaves",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 670,
+"day": 245,
+"category": "Math Basics",
+"title": "Left and Right",
+"learn": "left hand, right hand, turning directions",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 671,
+"day": 245,
+"category": "My Body and Health",
+"title": "Getting Better When Sick",
+"learn": "rest, medicine, soup",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 672,
+"day": 245,
+"category": "Good Manners and Character",
+"title": "Keeping Promises",
+"learn": "doing what you say",
+"friend": "Gigi the Goat"
+},
+{
+"no": 673,
+"day": 246,
+"category": "Islamic Values and Etiquette",
+"title": "Prophets' Stories: Sulaiman and the Ant",
+"learn": "kindness to small creatures",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 674,
+"day": 246,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Chirpy and the Big Storm",
+"learn": "finding shelter, helping friends",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 675,
+"day": 247,
+"category": "Simple Science",
+"title": "Make a Rain Cloud in a Jar",
+"learn": "weather science",
+"friend": "Sandy the Camel"
+},
+{
+"no": 676,
+"day": 247,
+"category": "Birds",
+"title": "Bird Songs and Calls",
+"learn": "chirp, tweet, hoot, caw",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 677,
+"day": 247,
+"category": "Insects and Small Creatures",
+"title": "Beetles",
+"learn": "hard shells, many kinds",
+"friend": "Star the Horse"
+},
+{
+"no": 678,
+"day": 248,
+"category": "Sports and Games",
+"title": "Kite Flying",
+"learn": "spring kites, safety",
+"friend": "Kitty the Cat"
+},
+{
+"no": 679,
+"day": 248,
+"category": "Environment and Recycling",
+"title": "Weather and Climate Change for Kids",
+"learn": "hotter Earth, simple actions",
+"friend": "Dolly the Duck"
+},
+{
+"no": 680,
+"day": 248,
+"category": "How Things Work",
+"title": "How Glass Is Made",
+"learn": "sand to glass",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 681,
+"day": 249,
+"category": "Reading and Words",
+"title": "Story Sequencing",
+"learn": "first, next, then, last",
+"friend": "Gassy the Goose"
+},
+{
+"no": 682,
+"day": 249,
+"category": "Wild Animals",
+"title": "Biggest and Smallest Animals",
+"learn": "blue whale, elephant, ant, hummingbird",
+"friend": "Polly the Parrot"
+},
+{
+"no": 683,
+"day": 249,
+"category": "Nature, Weather and Seasons",
+"title": "Volcanoes for Kids",
+"learn": "lava, eruption, mountain of fire",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 684,
+"day": 250,
+"category": "Space",
+"title": "Gravity",
+"learn": "why things fall, floating in space",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 685,
+"day": 250,
+"category": "Community Helpers",
+"title": "Scientist",
+"learn": "experiments and discoveries",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 686,
+"day": 251,
+"category": "Transport and Vehicles",
+"title": "Traffic Lights",
+"learn": "red stop, yellow wait, green go",
+"friend": "Gigi the Goat"
+},
+{
+"no": 687,
+"day": 251,
+"category": "Safety",
+"title": "Toy Safety",
+"learn": "small parts, broken toys",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 688,
+"day": 251,
+"category": "Alphabet and Phonics",
+"title": "Blends: bl, cl, fl",
+"learn": "black, clock, flag, flower",
+"friend": "Sandy the Camel"
+},
+{
+"no": 689,
+"day": 252,
+"category": "Food and Nutrition",
+"title": "Making Lemonade",
+"learn": "lemons, water, sugar, sharing",
+"friend": "Star the Horse"
+},
+{
+"no": 690,
+"day": 252,
+"category": "Numbers and Counting",
+"title": "Counting Body Parts",
+"learn": "eyes, ears, fingers, toes, teeth",
+"friend": "Kitty the Cat"
+},
+{
+"no": 691,
+"day": 252,
+"category": "Math Basics",
+"title": "Position Words in Math",
+"learn": "above, below, between, next to",
+"friend": "Dolly the Duck"
+},
+{
+"no": 692,
+"day": 253,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Faisal Tells the Truth",
+"learn": "honesty brings trust",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 693,
+"day": 253,
+"category": "Colors",
+"title": "Colors in the Sky",
+"learn": "blue day, orange sunset, black night, white clouds, grey rain clouds",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 694,
+"day": 253,
+"category": "Shapes",
+"title": "Build a Robot with Shapes",
+"learn": "shape robot craft, counting shapes used",
+"friend": "Gassy the Goose"
+},
+{
+"no": 695,
+"day": 254,
+"category": "Farm and Home Animals",
+"title": "Animal Homes on the Farm",
+"learn": "barn, stable, coop, pond, burrow",
+"friend": "Dolly the Duck"
+},
+{
+"no": 696,
+"day": 254,
+"category": "Ocean Animals",
+"title": "Ocean Colors and Waves",
+"learn": "tides, waves, why the sea is blue",
+"friend": "Dolly the Duck"
+},
+{
+"no": 697,
+"day": 255,
+"category": "My Body and Health",
+"title": "Growing Up",
+"learn": "babies to kids to adults",
+"friend": "Polly the Parrot"
+},
+{
+"no": 698,
+"day": 255,
+"category": "Good Manners and Character",
+"title": "Good Manners at School",
+"learn": "raising hand, listening",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 699,
+"day": 255,
+"category": "Islamic Values and Etiquette",
+"title": "Kindness of Prophet Muhammad (PBUH)",
+"learn": "love for children and animals",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 700,
+"day": 256,
+"category": "Feelings and Emotions",
+"title": "First Day at School Feelings",
+"learn": "nervous to happy",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 701,
+"day": 256,
+"category": "Family and Home",
+"title": "Rainy Day at Home",
+"learn": "indoor games",
+"friend": "Gigi the Goat"
+},
+{
+"no": 702,
+"day": 256,
+"category": "Simple Science",
+"title": "Magnifying Glass Adventure",
+"learn": "looking closely at bugs and leaves",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 703,
+"day": 257,
+"category": "Plants and Gardening",
+"title": "Cotton Plant to Clothes",
+"learn": "from plant to shirt",
+"friend": "Sandy the Camel"
+},
+{
+"no": 704,
+"day": 257,
+"category": "Concepts and Opposites",
+"title": "Happy and Sad Opposites",
+"learn": "feelings",
+"friend": "Star the Horse"
+},
+{
+"no": 705,
+"day": 257,
+"category": "Time and Calendar",
+"title": "Timeline of My Life",
+"learn": "baby, toddler, kid",
+"friend": "Kitty the Cat"
+},
+{
+"no": 706,
+"day": 258,
+"category": "Pakistan and the World",
+"title": "Countries and Flags",
+"learn": "20 flags game",
+"friend": "Dolly the Duck"
+},
+{
+"no": 707,
+"day": 258,
+"category": "Art and Crafts",
+"title": "Recycled Crafts",
+"learn": "bottles and boxes",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 708,
+"day": 259,
+"category": "Alphabet and Phonics",
+"title": "Blends: st, sn, sw",
+"learn": "star, snake, swing, stop",
+"friend": "Gassy the Goose"
+},
+{
+"no": 709,
+"day": 259,
+"category": "Numbers and Counting",
+"title": "Counting Sounds",
+"learn": "claps, drum beats, bell rings",
+"friend": "Polly the Parrot"
+},
+{
+"no": 710,
+"day": 259,
+"category": "Math Basics",
+"title": "Symmetry",
+"learn": "butterfly wings, mirror halves, faces",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 711,
+"day": 260,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Star Carries Heavy Bags",
+"learn": "helping without being asked",
+"friend": "Star the Horse"
+},
+{
+"no": 712,
+"day": 260,
+"category": "Food and Nutrition",
+"title": "Where Food Comes From",
+"learn": "farm, market, kitchen",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 713,
+"day": 260,
+"category": "Reading and Words",
+"title": "Picture Reading",
+"learn": "tell the story from a picture",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 714,
+"day": 261,
+"category": "Wild Animals",
+"title": "Animal Tails",
+"learn": "monkey, peacock, lizard, fish tails",
+"friend": "Gigi the Goat"
+},
+{
+"no": 715,
+"day": 261,
+"category": "Nature, Weather and Seasons",
+"title": "Earthquakes Simple Science",
+"learn": "shaking ground, safety",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 716,
+"day": 261,
+"category": "Space",
+"title": "Day and Year on Planets",
+"learn": "how long a day is on each planet",
+"friend": "Sandy the Camel"
+},
+{
+"no": 717,
+"day": 262,
+"category": "Community Helpers",
+"title": "Vet",
+"learn": "animal doctor",
+"friend": "Star the Horse"
+},
+{
+"no": 718,
+"day": 262,
+"category": "Transport and Vehicles",
+"title": "Road Signs",
+"learn": "stop, crossing, school zone",
+"friend": "Kitty the Cat"
+},
+{
+"no": 719,
+"day": 263,
+"category": "Safety",
+"title": "Internet Safety for Kids",
+"learn": "never share your name or photos",
+"friend": "Dolly the Duck"
+},
+{
+"no": 720,
+"day": 263,
+"category": "Alphabet and Phonics",
+"title": "Digraph: sh",
+"learn": "ship, shoe, fish, shell",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 721,
+"day": 263,
+"category": "First Urdu Words",
+"title": "Things at Home in Urdu",
+"learn": "mez, kursi, palang",
+"friend": "Gassy the Goose"
+},
+{
+"no": 722,
+"day": 264,
+"category": "Birds",
+"title": "Feeding Birds Kindly",
+"learn": "bird feeders, water bowls",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 723,
+"day": 264,
+"category": "Insects and Small Creatures",
+"title": "Insect Body Parts",
+"learn": "head, thorax, abdomen, six legs",
+"friend": "Polly the Parrot"
+},
+{
+"no": 724,
+"day": 264,
+"category": "Sports and Games",
+"title": "Board Games",
+"learn": "ludo, snakes and ladders",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 725,
+"day": 265,
+"category": "Environment and Recycling",
+"title": "Walking and Cycling",
+"learn": "less pollution",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 726,
+"day": 265,
+"category": "How Things Work",
+"title": "How Pencils Are Made",
+"learn": "wood and graphite",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 727,
+"day": 265,
+"category": "My Body and Health",
+"title": "Healthy and Unhealthy Habits",
+"learn": "good choices every day",
+"friend": "Gigi the Goat"
+},
+{
+"no": 728,
+"day": 266,
+"category": "Good Manners and Character",
+"title": "Good Manners at the Masjid and Park",
+"learn": "quiet, clean, polite",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 729,
+"day": 266,
+"category": "Numbers and Counting",
+"title": "Counting Stars at Night",
+"learn": "stars, moon, planets, counting in the dark",
+"friend": "Sandy the Camel"
+},
+{
+"no": 730,
+"day": 267,
+"category": "Islamic Values and Etiquette",
+"title": "Duas for Kids",
+"learn": "dua before sleep, eating, leaving home",
+"friend": "Star the Horse"
+},
+{
+"no": 731,
+"day": 267,
+"category": "Math Basics",
+"title": "Shapes Puzzle Math",
+"learn": "combining shapes, cutting shapes",
+"friend": "Kitty the Cat"
+},
+{
+"no": 732,
+"day": 267,
+"category": "Simple Science",
+"title": "Living and Non-Living Things",
+"learn": "sorting game",
+"friend": "Dolly the Duck"
+},
+{
+"no": 733,
+"day": 268,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Gigi and the Grumpy Morning",
+"learn": "changing a bad mood",
+"friend": "Gigi the Goat"
+},
+{
+"no": 734,
+"day": 268,
+"category": "Alphabet and Phonics",
+"title": "Digraph: ch",
+"learn": "chair, chick, cheese, lunch",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 735,
+"day": 268,
+"category": "Food and Nutrition",
+"title": "At the Vegetable Market",
+"learn": "buying vegetables, counting money",
+"friend": "Gassy the Goose"
+},
+{
+"no": 736,
+"day": 269,
+"category": "Colors",
+"title": "Color Sorting Game",
+"learn": "sort toys, sort blocks, sort fruits, sort balls by color",
+"friend": "Polly the Parrot"
+},
+{
+"no": 737,
+"day": 269,
+"category": "Shapes",
+"title": "Shape Animals",
+"learn": "triangle fox, circle owl, square frog, shape pictures",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 738,
+"day": 270,
+"category": "Farm and Home Animals",
+"title": "Caring for Pets",
+"learn": "food, water, cleaning, gentle touch, vet",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 739,
+"day": 270,
+"category": "Ocean Animals",
+"title": "Rivers and Lakes Animals",
+"learn": "fish, frogs, ducks, turtles",
+"friend": "Dolly the Duck"
+},
+{
+"no": 740,
+"day": 270,
+"category": "Feelings and Emotions",
+"title": "When Friends Fight",
+"learn": "making up",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 741,
+"day": 271,
+"category": "Family and Home",
+"title": "Our Home Pets",
+"learn": "cat, birds, fish, rabbit",
+"friend": "Kitty the Cat"
+},
+{
+"no": 742,
+"day": 271,
+"category": "Plants and Gardening",
+"title": "Sugarcane to Sugar",
+"learn": "how sugar is made",
+"friend": "Gigi the Goat"
+},
+{
+"no": 743,
+"day": 271,
+"category": "Concepts and Opposites",
+"title": "Clean and Dirty",
+"learn": "washing up",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 744,
+"day": 272,
+"category": "Time and Calendar",
+"title": "Fast and Slow Time",
+"learn": "waiting feels long",
+"friend": "Sandy the Camel"
+},
+{
+"no": 745,
+"day": 272,
+"category": "Pakistan and the World",
+"title": "Saudi Arabia: Makkah and Madinah",
+"learn": "holy cities",
+"friend": "Star the Horse"
+},
+{
+"no": 746,
+"day": 272,
+"category": "Numbers and Counting",
+"title": "Number Writing Practice 0-9",
+"learn": "tracing each number, number rhymes",
+"friend": "Kitty the Cat"
+},
+{
+"no": 747,
+"day": 273,
+"category": "Math Basics",
+"title": "Calendar Math",
+"learn": "days in a week, months, counting days",
+"friend": "Dolly the Duck"
+},
+{
+"no": 748,
+"day": 273,
+"category": "Reading and Words",
+"title": "Read Along: The Little Seed",
+"learn": "reading short story with pictures",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 749,
+"day": 274,
+"category": "Wild Animals",
+"title": "Animal Footprints",
+"learn": "tracks in mud and snow",
+"friend": "Gassy the Goose"
+},
+{
+"no": 750,
+"day": 274,
+"category": "Dinosaurs",
+"title": "How Dinosaurs Disappeared",
+"learn": "long ago, asteroid story for kids",
+"friend": "Polly the Parrot"
+},
+{
+"no": 751,
+"day": 274,
+"category": "Nature, Weather and Seasons",
+"title": "Caves and Rocks",
+"learn": "stalactites, crystals, exploring",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 752,
+"day": 275,
+"category": "Space",
+"title": "Space Animals History",
+"learn": "animals that helped space science",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 753,
+"day": 275,
+"category": "Community Helpers",
+"title": "Librarian",
+"learn": "books and reading",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 754,
+"day": 275,
+"category": "Transport and Vehicles",
+"title": "Parts of a Vehicle",
+"learn": "wheels, engine, steering, horn",
+"friend": "Gigi the Goat"
+},
+{
+"no": 755,
+"day": 276,
+"category": "Safety",
+"title": "Screen Time Safety",
+"learn": "breaks, eyes, sleep",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 756,
+"day": 276,
+"category": "Music and Movement",
+"title": "Action Song: Jump and Spin",
+"learn": "moving body",
+"friend": "Sandy the Camel"
+},
+{
+"no": 757,
+"day": 276,
+"category": "Moral Stories with Faisal and Friends",
+"title": "MooMoo's Lost Bell",
+"learn": "searching carefully, thanking helpers",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 758,
+"day": 277,
+"category": "Alphabet and Phonics",
+"title": "Digraph: th",
+"learn": "three, thumb, bath, teeth",
+"friend": "Star the Horse"
+},
+{
+"no": 759,
+"day": 277,
+"category": "My Body and Health",
+"title": "Sun Safety",
+"learn": "hats, shade, water",
+"friend": "Kitty the Cat"
+},
+{
+"no": 760,
+"day": 278,
+"category": "Good Manners and Character",
+"title": "Good Manners on the Phone",
+"learn": "polite talking",
+"friend": "Dolly the Duck"
+},
+{
+"no": 761,
+"day": 278,
+"category": "Islamic Values and Etiquette",
+"title": "Arabic Alphabet Alif to Ya",
+"learn": "28 letters with pictures",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 762,
+"day": 278,
+"category": "Simple Science",
+"title": "Hot and Cold Experiments",
+"learn": "thermometer fun",
+"friend": "Gassy the Goose"
+},
+{
+"no": 763,
+"day": 279,
+"category": "Food and Nutrition",
+"title": "Tastes: Sweet, Sour, Salty",
+"learn": "tasting game",
+"friend": "Polly the Parrot"
+},
+{
+"no": 764,
+"day": 279,
+"category": "Art and Crafts",
+"title": "Making Greeting Cards",
+"learn": "Eid card, birthday card",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 765,
+"day": 279,
+"category": "Numbers and Counting",
+"title": "Big Numbers: Hundreds",
+"learn": "100, 200, 300, place value blocks",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 766,
+"day": 280,
+"category": "Math Basics",
+"title": "Math in the Kitchen",
+"learn": "cups, spoons, recipe counting",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 767,
+"day": 280,
+"category": "Alphabet and Phonics",
+"title": "Letter Hunt at Home",
+"learn": "find things for each letter",
+"friend": "Gigi the Goat"
+},
+{
+"no": 768,
+"day": 280,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Cherry Counts Her Eggs",
+"learn": "responsibility",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 769,
+"day": 281,
+"category": "Birds",
+"title": "Woodpeckers",
+"learn": "pecking trees, finding bugs",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 770,
+"day": 281,
+"category": "Insects and Small Creatures",
+"title": "Bugs That Help Us",
+"learn": "bees, ladybugs, worms",
+"friend": "Sandy the Camel"
+},
+{
+"no": 771,
+"day": 282,
+"category": "Sports and Games",
+"title": "Puzzles and Brain Games",
+"learn": "jigsaw, matching",
+"friend": "Star the Horse"
+},
+{
+"no": 772,
+"day": 282,
+"category": "Environment and Recycling",
+"title": "Saving Paper",
+"learn": "using both sides",
+"friend": "Kitty the Cat"
+},
+{
+"no": 773,
+"day": 282,
+"category": "How Things Work",
+"title": "How Chocolate Is Made",
+"learn": "cocoa beans",
+"friend": "Dolly the Duck"
+},
+{
+"no": 774,
+"day": 283,
+"category": "Colors",
+"title": "Find the Color Hide and Seek",
+"learn": "hide-and-seek with colors at home, park, kitchen",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 775,
+"day": 283,
+"category": "Shapes",
+"title": "Sides and Corners",
+"learn": "counting sides, counting corners, shape riddles",
+"friend": "Gassy the Goose"
+},
+{
+"no": 776,
+"day": 283,
+"category": "Farm and Home Animals",
+"title": "Visiting the Vet",
+"learn": "animal doctor, checkups, medicine",
+"friend": "Polly the Parrot"
+},
+{
+"no": 777,
+"day": 284,
+"category": "Ocean Animals",
+"title": "Frogs Life Cycle",
+"learn": "eggs, tadpole, froglet, frog",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 778,
+"day": 284,
+"category": "Feelings and Emotions",
+"title": "Feeling Thankful",
+"learn": "gratitude list",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 779,
+"day": 284,
+"category": "Family and Home",
+"title": "Family Trip to the Village",
+"learn": "farm, fields, village life",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 780,
+"day": 285,
+"category": "Plants and Gardening",
+"title": "Plant Life Cycle",
+"learn": "seed, sprout, plant, flower, fruit",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 781,
+"day": 285,
+"category": "Concepts and Opposites",
+"title": "Heavy and Light Opposites",
+"learn": "elephant and feather",
+"friend": "Gigi the Goat"
+},
+{
+"no": 782,
+"day": 286,
+"category": "Time and Calendar",
+"title": "Sand Timer and Stopwatch",
+"learn": "measuring time",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 783,
+"day": 286,
+"category": "Pakistan and the World",
+"title": "China, Turkey and Neighbors",
+"learn": "friendly countries, famous places",
+"friend": "Sandy the Camel"
+},
+{
+"no": 784,
+"day": 286,
+"category": "Reading and Words",
+"title": "Read Along: Bunny's Lost Carrot",
+"learn": "reading short story",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 785,
+"day": 287,
+"category": "Wild Animals",
+"title": "Animal Camouflage",
+"learn": "chameleon, owl, leaf insect, polar bear",
+"friend": "Star the Horse"
+},
+{
+"no": 786,
+"day": 287,
+"category": "Nature, Weather and Seasons",
+"title": "Rocks and Minerals",
+"learn": "big rocks, pebbles, sand, gems",
+"friend": "Kitty the Cat"
+},
+{
+"no": 787,
+"day": 287,
+"category": "First Urdu Words",
+"title": "Opposites in Urdu",
+"learn": "bara-chota, garam-thanda",
+"friend": "Dolly the Duck"
+},
+{
+"no": 788,
+"day": 288,
+"category": "Space",
+"title": "Satellites",
+"learn": "phones, weather, maps",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 789,
+"day": 288,
+"category": "Community Helpers",
+"title": "Garbage Collector",
+"learn": "keeping streets clean",
+"friend": "Gassy the Goose"
+},
+{
+"no": 790,
+"day": 288,
+"category": "Transport and Vehicles",
+"title": "Vehicle Sounds",
+"learn": "vroom, choo-choo, honk",
+"friend": "Polly the Parrot"
+},
+{
+"no": 791,
+"day": 289,
+"category": "Safety",
+"title": "Safe and Unsafe Choices",
+"learn": "choose the safe way",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 792,
+"day": 289,
+"category": "My Body and Health",
+"title": "Posture: Sit and Stand Tall",
+"learn": "healthy back",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 793,
+"day": 290,
+"category": "Good Manners and Character",
+"title": "Good Manners as Guests",
+"learn": "visiting relatives",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 794,
+"day": 290,
+"category": "Islamic Values and Etiquette",
+"title": "Counting in Arabic",
+"learn": "wahid to ashara",
+"friend": "Gigi the Goat"
+},
+{
+"no": 795,
+"day": 290,
+"category": "Simple Science",
+"title": "Bubbles Science",
+"learn": "bubble shapes, blowing bubbles",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 796,
+"day": 291,
+"category": "Alphabet and Phonics",
+"title": "Alphabet Animals A to Z",
+"learn": "one animal for each letter",
+"friend": "Sandy the Camel"
+},
+{
+"no": 797,
+"day": 291,
+"category": "Food and Nutrition",
+"title": "Hot and Cold Foods",
+"learn": "soup, ice cream",
+"friend": "Star the Horse"
+},
+{
+"no": 798,
+"day": 291,
+"category": "Numbers and Counting",
+"title": "Place Value Tens and Ones",
+"learn": "bundles of ten, loose ones",
+"friend": "Kitty the Cat"
+},
+{
+"no": 799,
+"day": 292,
+"category": "Math Basics",
+"title": "Math at the Park",
+"learn": "counting swings, measuring slides",
+"friend": "Dolly the Duck"
+},
+{
+"no": 800,
+"day": 292,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Dolly's Ramadan Iftar Party",
+"learn": "sharing food with neighbors",
+"friend": "Dolly the Duck"
+},
+{
+"no": 801,
+"day": 293,
+"category": "Alphabet and Phonics",
+"title": "Alphabet Foods A to Z",
+"learn": "one food for each letter",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 802,
+"day": 293,
+"category": "Numbers and Counting",
+"title": "Estimating: How Many?",
+"learn": "guess the jar, check by counting",
+"friend": "Gassy the Goose"
+},
+{
+"no": 803,
+"day": 293,
+"category": "Math Basics",
+"title": "Mental Math Games",
+"learn": "quick sums, number riddles",
+"friend": "Polly the Parrot"
+},
+{
+"no": 804,
+"day": 294,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Kitty Waits Her Turn",
+"learn": "patience in line",
+"friend": "Kitty the Cat"
+},
+{
+"no": 805,
+"day": 294,
+"category": "Food and Nutrition",
+"title": "Pakistani Foods",
+"learn": "biryani, roti, daal, kebab, halwa",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 806,
+"day": 294,
+"category": "My Body and Health",
+"title": "Eye Care",
+"learn": "screen time, reading light",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 807,
+"day": 295,
+"category": "Good Manners and Character",
+"title": "Welcoming Guests",
+"learn": "being a good host",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 808,
+"day": 295,
+"category": "Islamic Values and Etiquette",
+"title": "Islamic Manners of Eating",
+"learn": "right hand, sitting, sharing",
+"friend": "Gigi the Goat"
+},
+{
+"no": 809,
+"day": 295,
+"category": "Simple Science",
+"title": "Paper Airplanes Science",
+"learn": "folding and flying",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 810,
+"day": 296,
+"category": "Reading and Words",
+"title": "Read Along: Faisal's Big Day",
+"learn": "reading short story",
+"friend": "Sandy the Camel"
+},
+{
+"no": 811,
+"day": 296,
+"category": "Wild Animals",
+"title": "Animals that Hibernate",
+"learn": "bears, hedgehogs, sleeping in winter",
+"friend": "Star the Horse"
+},
+{
+"no": 812,
+"day": 297,
+"category": "Nature, Weather and Seasons",
+"title": "Soil and Dirt",
+"learn": "what is soil, worms, growing plants",
+"friend": "Kitty the Cat"
+},
+{
+"no": 813,
+"day": 297,
+"category": "Space",
+"title": "Aliens? Is There Life in Space",
+"learn": "looking for life",
+"friend": "Dolly the Duck"
+},
+{
+"no": 814,
+"day": 297,
+"category": "Community Helpers",
+"title": "Gardener",
+"learn": "plants and flowers",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 815,
+"day": 298,
+"category": "Transport and Vehicles",
+"title": "Car Wash Fun",
+"learn": "washing vehicles, bubbles",
+"friend": "Gassy the Goose"
+},
+{
+"no": 816,
+"day": 298,
+"category": "Safety",
+"title": "Earthquake Drill",
+"learn": "drop, cover, hold on",
+"friend": "Polly the Parrot"
+},
+{
+"no": 817,
+"day": 298,
+"category": "Colors",
+"title": "Colors at the Market",
+"learn": "fruit stall, cloth shop, balloon seller, color names",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 818,
+"day": 299,
+"category": "Shapes",
+"title": "Big and Small Shapes",
+"learn": "size sorting, biggest circle, smallest square",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 819,
+"day": 299,
+"category": "Farm and Home Animals",
+"title": "Farm Animals Hide and Seek",
+"learn": "finding animals around the farm",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 820,
+"day": 299,
+"category": "Ocean Animals",
+"title": "Keep the Ocean Clean",
+"learn": "plastic, beach clean-up",
+"friend": "Dolly the Duck"
+},
+{
+"no": 821,
+"day": 300,
+"category": "Feelings and Emotions",
+"title": "Bad Dreams",
+"learn": "what to do at night",
+"friend": "Gigi the Goat"
+},
+{
+"no": 822,
+"day": 300,
+"category": "Family and Home",
+"title": "Furniture Names",
+"learn": "table, chair, sofa, cupboard",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 823,
+"day": 301,
+"category": "Plants and Gardening",
+"title": "Flowers and Bees",
+"learn": "pollination",
+"friend": "Sandy the Camel"
+},
+{
+"no": 824,
+"day": 301,
+"category": "Alphabet and Phonics",
+"title": "Alphabet Vehicles A to Z",
+"learn": "ambulance to zeppelin",
+"friend": "Star the Horse"
+},
+{
+"no": 825,
+"day": 301,
+"category": "Concepts and Opposites",
+"title": "Same and Different",
+"learn": "matching game",
+"friend": "Kitty the Cat"
+},
+{
+"no": 826,
+"day": 302,
+"category": "Time and Calendar",
+"title": "Islamic Calendar and Moon",
+"learn": "new moon, months",
+"friend": "Dolly the Duck"
+},
+{
+"no": 827,
+"day": 302,
+"category": "Pakistan and the World",
+"title": "Famous Landmarks of the World",
+"learn": "pyramids, Great Wall, Eiffel Tower",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 828,
+"day": 302,
+"category": "Birds",
+"title": "Ducks, Geese and Swans",
+"learn": "water birds, webbed feet",
+"friend": "Dolly the Duck"
+},
+{
+"no": 829,
+"day": 303,
+"category": "Insects and Small Creatures",
+"title": "Lizards and Geckos",
+"learn": "small reptiles at home",
+"friend": "Gassy the Goose"
+},
+{
+"no": 830,
+"day": 303,
+"category": "Sports and Games",
+"title": "Simon Says",
+"learn": "listening game",
+"friend": "Polly the Parrot"
+},
+{
+"no": 831,
+"day": 303,
+"category": "Environment and Recycling",
+"title": "Noise Pollution",
+"learn": "quiet places",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 832,
+"day": 304,
+"category": "How Things Work",
+"title": "How Bread Is Baked",
+"learn": "dough, yeast, oven",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 833,
+"day": 304,
+"category": "Numbers and Counting",
+"title": "Doubles: 1+1 to 10+10",
+"learn": "doubles song, mirror counting",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 834,
+"day": 305,
+"category": "Math Basics",
+"title": "Missing Number Puzzles",
+"learn": "fill the gap, number detectives",
+"friend": "Gigi the Goat"
+},
+{
+"no": 835,
+"day": 305,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Faisal and the Eid Gift",
+"learn": "giving to the poor",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 836,
+"day": 305,
+"category": "Art and Crafts",
+"title": "Rangoli and Patterns",
+"learn": "colorful floor patterns",
+"friend": "Sandy the Camel"
+},
+{
+"no": 837,
+"day": 306,
+"category": "Food and Nutrition",
+"title": "Foods Around the World",
+"learn": "pizza, sushi, pasta, noodles",
+"friend": "Star the Horse"
+},
+{
+"no": 838,
+"day": 306,
+"category": "Alphabet and Phonics",
+"title": "Alphabet Order Game",
+"learn": "which letter comes next",
+"friend": "Kitty the Cat"
+},
+{
+"no": 839,
+"day": 306,
+"category": "My Body and Health",
+"title": "Ear Care",
+"learn": "not too loud, keep clean",
+"friend": "Dolly the Duck"
+},
+{
+"no": 840,
+"day": 307,
+"category": "Good Manners and Character",
+"title": "Forgiving Others",
+"learn": "letting go of anger",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 841,
+"day": 307,
+"category": "Islamic Values and Etiquette",
+"title": "Honesty in Islam",
+"learn": "truthful story",
+"friend": "Gassy the Goose"
+},
+{
+"no": 842,
+"day": 307,
+"category": "Simple Science",
+"title": "Electricity and Batteries",
+"learn": "torch, circuits",
+"friend": "Polly the Parrot"
+},
+{
+"no": 843,
+"day": 308,
+"category": "First Urdu Words",
+"title": "Shapes in Urdu",
+"learn": "daira, chokor, tikon",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 844,
+"day": 308,
+"category": "Numbers and Counting",
+"title": "Number Bonds to 10",
+"learn": "pairs making 10, ten frame game",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 845,
+"day": 309,
+"category": "Math Basics",
+"title": "Bigger Numbers Addition",
+"learn": "adding tens, 20+30",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 846,
+"day": 309,
+"category": "Reading and Words",
+"title": "Punctuation: Full Stop and Question Mark",
+"learn": "sentence endings",
+"friend": "Gigi the Goat"
+},
+{
+"no": 847,
+"day": 309,
+"category": "Wild Animals",
+"title": "Animal Families",
+"learn": "herd, flock, pride, pod, swarm",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 848,
+"day": 310,
+"category": "Dinosaurs",
+"title": "Dinosaur Names A to Z",
+"learn": "fun names and meanings",
+"friend": "Sandy the Camel"
+},
+{
+"no": 849,
+"day": 310,
+"category": "Nature, Weather and Seasons",
+"title": "Nature Walk Adventure",
+"learn": "listening, looking, collecting leaves",
+"friend": "Star the Horse"
+},
+{
+"no": 850,
+"day": 310,
+"category": "Space",
+"title": "Build a Rocket Craft",
+"learn": "paper rocket activity",
+"friend": "Kitty the Cat"
+},
+{
+"no": 851,
+"day": 311,
+"category": "Community Helpers",
+"title": "Astronaut Job",
+"learn": "working in space",
+"friend": "Dolly the Duck"
+},
+{
+"no": 852,
+"day": 311,
+"category": "Transport and Vehicles",
+"title": "At the Airport",
+"learn": "tickets, luggage, boarding",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 853,
+"day": 311,
+"category": "Safety",
+"title": "School Bus Safety",
+"learn": "sitting down, waiting for stop",
+"friend": "Gassy the Goose"
+},
+{
+"no": 854,
+"day": 312,
+"category": "Music and Movement",
+"title": "High and Low Sounds",
+"learn": "bird and elephant sounds",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 855,
+"day": 312,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Polly Keeps a Secret",
+"learn": "keeping promises",
+"friend": "Polly the Parrot"
+},
+{
+"no": 856,
+"day": 313,
+"category": "Alphabet and Phonics",
+"title": "Write Your Letters A to M",
+"learn": "tracing and letter rhymes",
+"friend": "Polly the Parrot"
+},
+{
+"no": 857,
+"day": 313,
+"category": "Colors",
+"title": "Colors of Clothes",
+"learn": "red shirt, blue jeans, yellow cap, green socks, getting dressed",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 858,
+"day": 313,
+"category": "Shapes",
+"title": "Shape Patterns",
+"learn": "circle-square patterns, what comes next game",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 859,
+"day": 314,
+"category": "Farm and Home Animals",
+"title": "Our Farm Friends Song",
+"learn": "original song naming all 12 friends and their sounds",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 860,
+"day": 314,
+"category": "Ocean Animals",
+"title": "Sea Animal Sizes",
+"learn": "biggest to smallest sea animals",
+"friend": "Dolly the Duck"
+},
+{
+"no": 861,
+"day": 314,
+"category": "Feelings and Emotions",
+"title": "Losing a Game",
+"learn": "being a good sport",
+"friend": "Gigi the Goat"
+},
+{
+"no": 862,
+"day": 315,
+"category": "Family and Home",
+"title": "Family Photo Album",
+"learn": "memories, growing up",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 863,
+"day": 315,
+"category": "Plants and Gardening",
+"title": "My Own Small Garden",
+"learn": "pots, soil, care",
+"friend": "Sandy the Camel"
+},
+{
+"no": 864,
+"day": 315,
+"category": "Concepts and Opposites",
+"title": "First, Middle, Last",
+"learn": "order in a line",
+"friend": "Star the Horse"
+},
+{
+"no": 865,
+"day": 316,
+"category": "Time and Calendar",
+"title": "Leap Year",
+"learn": "February 29",
+"friend": "Kitty the Cat"
+},
+{
+"no": 866,
+"day": 316,
+"category": "Pakistan and the World",
+"title": "Kids Around the World",
+"learn": "how children live and play",
+"friend": "Dolly the Duck"
+},
+{
+"no": 867,
+"day": 317,
+"category": "Food and Nutrition",
+"title": "Nuts and Seeds",
+"learn": "almonds, walnuts, sunflower seeds",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 868,
+"day": 317,
+"category": "Numbers and Counting",
+"title": "Ten Frames",
+"learn": "filling ten frames, counting dots",
+"friend": "Gassy the Goose"
+},
+{
+"no": 869,
+"day": 317,
+"category": "Math Basics",
+"title": "Rounding to the Nearest 10",
+"learn": "number hills",
+"friend": "Polly the Parrot"
+},
+{
+"no": 870,
+"day": 318,
+"category": "My Body and Health",
+"title": "Healthy Morning Routine",
+"learn": "wake up, wash, eat, school",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 871,
+"day": 318,
+"category": "Good Manners and Character",
+"title": "Being Fair",
+"learn": "equal shares, fair play",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 872,
+"day": 318,
+"category": "Islamic Values and Etiquette",
+"title": "Cleanliness is Half of Faith",
+"learn": "keeping clean",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 873,
+"day": 319,
+"category": "Alphabet and Phonics",
+"title": "Write Your Letters N to Z",
+"learn": "tracing and letter rhymes",
+"friend": "Gigi the Goat"
+},
+{
+"no": 874,
+"day": 319,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Sandy's Water Lesson",
+"learn": "saving water",
+"friend": "Sandy the Camel"
+},
+{
+"no": 875,
+"day": 320,
+"category": "Simple Science",
+"title": "Our Senses Experiments",
+"learn": "guess by smell, touch, sound",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 876,
+"day": 320,
+"category": "Birds",
+"title": "Parrots That Talk",
+"learn": "copying sounds, colors",
+"friend": "Polly the Parrot"
+},
+{
+"no": 877,
+"day": 320,
+"category": "Insects and Small Creatures",
+"title": "Turtles and Tortoises",
+"learn": "shells, slow and steady",
+"friend": "Sandy the Camel"
+},
+{
+"no": 878,
+"day": 321,
+"category": "Sports and Games",
+"title": "Treasure Hunt",
+"learn": "clues and maps",
+"friend": "Star the Horse"
+},
+{
+"no": 879,
+"day": 321,
+"category": "Environment and Recycling",
+"title": "Clean Rivers",
+"learn": "no garbage in water",
+"friend": "Kitty the Cat"
+},
+{
+"no": 880,
+"day": 321,
+"category": "How Things Work",
+"title": "How Rain Happens",
+"learn": "water cycle again simply",
+"friend": "Dolly the Duck"
+},
+{
+"no": 881,
+"day": 322,
+"category": "Reading and Words",
+"title": "Making Sentences Game",
+"learn": "word cards into sentences",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 882,
+"day": 322,
+"category": "Wild Animals",
+"title": "Animal Movements",
+"learn": "hop, slither, fly, swim, gallop",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 883,
+"day": 322,
+"category": "Nature, Weather and Seasons",
+"title": "Sounds of Nature",
+"learn": "birds, rain, wind, river",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 884,
+"day": 323,
+"category": "Space",
+"title": "Night Sky Watching",
+"learn": "stars, moon, planets you can see",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 885,
+"day": 323,
+"category": "Community Helpers",
+"title": "Soldier",
+"learn": "protecting the country",
+"friend": "Gassy the Goose"
+},
+{
+"no": 886,
+"day": 324,
+"category": "Transport and Vehicles",
+"title": "At the Railway Station",
+"learn": "platform, ticket, waiting",
+"friend": "Polly the Parrot"
+},
+{
+"no": 887,
+"day": 324,
+"category": "Safety",
+"title": "Safety Signs and Symbols",
+"learn": "warning signs meaning",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 888,
+"day": 324,
+"category": "Food and Nutrition",
+"title": "Honey from Bees",
+"learn": "how honey is made",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 889,
+"day": 325,
+"category": "Numbers and Counting",
+"title": "Dice Games and Counting",
+"learn": "dice dots, board game counting",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 890,
+"day": 325,
+"category": "Alphabet and Phonics",
+"title": "Spell Your Name",
+"learn": "letters in names, Faisal and friends spell names",
+"friend": "Gigi the Goat"
+},
+{
+"no": 891,
+"day": 325,
+"category": "Math Basics",
+"title": "Even Sharing Story",
+"learn": "fair sharing with friends, remainder",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 892,
+"day": 326,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Fluffy Feels Different",
+"learn": "everyone is special",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 893,
+"day": 326,
+"category": "Colors",
+"title": "Gold and Silver",
+"learn": "gold coin, silver spoon, shiny stars, medals, metal colors",
+"friend": "Sandy the Camel"
+},
+{
+"no": 894,
+"day": 326,
+"category": "Shapes",
+"title": "Tangram Puzzles",
+"learn": "7 tangram pieces, making a cat, house and boat",
+"friend": "Kitty the Cat"
+},
+{
+"no": 895,
+"day": 327,
+"category": "Farm and Home Animals",
+"title": "Animal Legs Counting",
+"learn": "two legs, four legs, no legs",
+"friend": "Star the Horse"
+},
+{
+"no": 896,
+"day": 327,
+"category": "Ocean Animals",
+"title": "Fishing Boats and Fishermen",
+"learn": "how fish reach the market",
+"friend": "Kitty the Cat"
+},
+{
+"no": 897,
+"day": 328,
+"category": "My Body and Health",
+"title": "Healthy Night Routine",
+"learn": "brush, bath, story, sleep",
+"friend": "Dolly the Duck"
+},
+{
+"no": 898,
+"day": 328,
+"category": "Good Manners and Character",
+"title": "Not Interrupting",
+"learn": "waiting to speak",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 899,
+"day": 328,
+"category": "Islamic Values and Etiquette",
+"title": "Keeping Promises in Islam",
+"learn": "amanah story",
+"friend": "Gassy the Goose"
+},
+{
+"no": 900,
+"day": 329,
+"category": "Feelings and Emotions",
+"title": "Trying Again",
+"learn": "never give up",
+"friend": "Polly the Parrot"
+},
+{
+"no": 901,
+"day": 329,
+"category": "Family and Home",
+"title": "Taking Care of Our Home",
+"learn": "cleaning, fixing",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 902,
+"day": 329,
+"category": "Simple Science",
+"title": "Animal or Plant?",
+"learn": "sorting living things",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 903,
+"day": 330,
+"category": "Plants and Gardening",
+"title": "Plants We Eat",
+"learn": "roots, leaves, seeds, fruits",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 904,
+"day": 330,
+"category": "Concepts and Opposites",
+"title": "More, Less, Same",
+"learn": "comparing groups",
+"friend": "Gigi the Goat"
+},
+{
+"no": 905,
+"day": 330,
+"category": "Time and Calendar",
+"title": "Time Zones Simple",
+"learn": "day here, night there",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 906,
+"day": 331,
+"category": "Pakistan and the World",
+"title": "Languages of the World",
+"learn": "hello in 10 languages",
+"friend": "Sandy the Camel"
+},
+{
+"no": 907,
+"day": 331,
+"category": "Art and Crafts",
+"title": "Drawing a Landscape",
+"learn": "sky, mountains, trees, river",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 908,
+"day": 332,
+"category": "Alphabet and Phonics",
+"title": "Silent Letters Fun",
+"learn": "knee, lamb, write, hour",
+"friend": "Star the Horse"
+},
+{
+"no": 909,
+"day": 332,
+"category": "First Urdu Words",
+"title": "Simple Urdu Sentences",
+"learn": "yeh mera ghar hai",
+"friend": "Kitty the Cat"
+},
+{
+"no": 910,
+"day": 332,
+"category": "Numbers and Counting",
+"title": "Counting by 3s and 4s",
+"learn": "triangles, legs of animals",
+"friend": "Dolly the Duck"
+},
+{
+"no": 911,
+"day": 333,
+"category": "Math Basics",
+"title": "Odd One Out Puzzles",
+"learn": "find what does not belong",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 912,
+"day": 333,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Bunny Breaks a Promise",
+"learn": "trust and making it right",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 913,
+"day": 333,
+"category": "Food and Nutrition",
+"title": "Drinks: Water, Milk, Juice",
+"learn": "healthy drinks",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 914,
+"day": 334,
+"category": "Reading and Words",
+"title": "Synonyms: Same Meaning Words",
+"learn": "big-large, happy-glad, fast-quick",
+"friend": "Gassy the Goose"
+},
+{
+"no": 915,
+"day": 334,
+"category": "Wild Animals",
+"title": "Herbivores, Carnivores, Omnivores",
+"learn": "what animals eat",
+"friend": "Polly the Parrot"
+},
+{
+"no": 916,
+"day": 334,
+"category": "Nature, Weather and Seasons",
+"title": "Weather Clothes",
+"learn": "what to wear in hot, cold, rainy days",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 917,
+"day": 335,
+"category": "Space",
+"title": "Planet Sizes Compared",
+"learn": "biggest to smallest",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 918,
+"day": 335,
+"category": "Community Helpers",
+"title": "Imam of the Masjid",
+"learn": "leading prayers",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 919,
+"day": 336,
+"category": "Transport and Vehicles",
+"title": "Big and Small Vehicles",
+"learn": "sizes",
+"friend": "Gigi the Goat"
+},
+{
+"no": 920,
+"day": 336,
+"category": "Safety",
+"title": "First Aid for Small Cuts",
+"learn": "wash, bandage, tell an adult",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 921,
+"day": 336,
+"category": "Alphabet and Phonics",
+"title": "Syllables Clapping",
+"learn": "clap the syllables in animal names",
+"friend": "Sandy the Camel"
+},
+{
+"no": 922,
+"day": 337,
+"category": "Birds",
+"title": "Kingfisher and Pelican",
+"learn": "fishing birds",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 923,
+"day": 337,
+"category": "Insects and Small Creatures",
+"title": "Snakes Facts and Safety",
+"learn": "slithering, stay away, never touch",
+"friend": "Star the Horse"
+},
+{
+"no": 924,
+"day": 337,
+"category": "Sports and Games",
+"title": "Olympic Games for Kids",
+"learn": "sports from around the world",
+"friend": "Kitty the Cat"
+},
+{
+"no": 925,
+"day": 338,
+"category": "Environment and Recycling",
+"title": "Green Heroes",
+"learn": "kids who help the Earth",
+"friend": "Dolly the Duck"
+},
+{
+"no": 926,
+"day": 338,
+"category": "How Things Work",
+"title": "How Computers Work",
+"learn": "keyboard, screen, brain chip",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 927,
+"day": 338,
+"category": "My Body and Health",
+"title": "Left Hand and Right Hand",
+"learn": "using hands, eating with right hand",
+"friend": "Gassy the Goose"
+},
+{
+"no": 928,
+"day": 339,
+"category": "Good Manners and Character",
+"title": "Taking Care of Books",
+"learn": "turning pages gently",
+"friend": "Polly the Parrot"
+},
+{
+"no": 929,
+"day": 339,
+"category": "Numbers and Counting",
+"title": "Roman Numerals I to X",
+"learn": "clock faces, I V X",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 930,
+"day": 340,
+"category": "Islamic Values and Etiquette",
+"title": "Night of Laylatul Qadr for Kids",
+"learn": "special night in Ramadan",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 931,
+"day": 340,
+"category": "Math Basics",
+"title": "Logic Puzzles for Kids",
+"learn": "simple riddles, if-then games",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 932,
+"day": 340,
+"category": "Simple Science",
+"title": "Energy from the Sun",
+"learn": "solar panels, warmth",
+"friend": "Gigi the Goat"
+},
+{
+"no": 933,
+"day": 341,
+"category": "Moral Stories with Faisal and Friends",
+"title": "The Farm Talent Show",
+"learn": "everyone has a talent",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 934,
+"day": 341,
+"category": "Food and Nutrition",
+"title": "Table Manners While Eating",
+"learn": "Bismillah, right hand, chewing slowly",
+"friend": "Sandy the Camel"
+},
+{
+"no": 935,
+"day": 341,
+"category": "Colors",
+"title": "Colors and Feelings",
+"learn": "red angry, blue sad, yellow happy, green calm, color moods",
+"friend": "Star the Horse"
+},
+{
+"no": 936,
+"day": 342,
+"category": "Shapes",
+"title": "Shapes in Food",
+"learn": "round roti, square biscuit, triangle samosa, oval egg",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 937,
+"day": 342,
+"category": "Farm and Home Animals",
+"title": "Animal Coverings",
+"learn": "fur, feathers, wool, scales, shells",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 938,
+"day": 343,
+"category": "Ocean Animals",
+"title": "Sea Animals Song",
+"learn": "original sea animals song",
+"friend": "Dolly the Duck"
+},
+{
+"no": 939,
+"day": 343,
+"category": "Alphabet and Phonics",
+"title": "Alphabet Quiz Challenge",
+"learn": "20 letter and sound questions",
+"friend": "Kitty the Cat"
+},
+{
+"no": 940,
+"day": 343,
+"category": "Feelings and Emotions",
+"title": "Love and Hugs",
+"learn": "family love",
+"friend": "Dolly the Duck"
+},
+{
+"no": 941,
+"day": 344,
+"category": "Family and Home",
+"title": "Family Roles and Love",
+"learn": "everyone helps",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 942,
+"day": 344,
+"category": "Plants and Gardening",
+"title": "Jasmine: National Flower of Pakistan",
+"learn": "Chambeli facts",
+"friend": "Gassy the Goose"
+},
+{
+"no": 943,
+"day": 344,
+"category": "Concepts and Opposites",
+"title": "Inside and Outside",
+"learn": "indoors and outdoors games",
+"friend": "Polly the Parrot"
+},
+{
+"no": 944,
+"day": 345,
+"category": "Time and Calendar",
+"title": "Planning My Day",
+"learn": "to-do pictures",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 945,
+"day": 345,
+"category": "Pakistan and the World",
+"title": "Maps and Directions",
+"learn": "north, south, east, west",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 946,
+"day": 345,
+"category": "Numbers and Counting",
+"title": "Numbers in Everyday Life",
+"learn": "phone, clock, house numbers, prices, ages",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 947,
+"day": 346,
+"category": "Math Basics",
+"title": "Comparing Lengths of Animals",
+"learn": "snake, giraffe, camel, mouse",
+"friend": "Sandy the Camel"
+},
+{
+"no": 948,
+"day": 346,
+"category": "Reading and Words",
+"title": "Homophones Fun",
+"learn": "sea-see, flower-flour, son-sun",
+"friend": "Dolly the Duck"
+},
+{
+"no": 949,
+"day": 347,
+"category": "Wild Animals",
+"title": "Zoo Visit Adventure",
+"learn": "animals at the zoo, zoo rules",
+"friend": "Gigi the Goat"
+},
+{
+"no": 950,
+"day": 347,
+"category": "Dinosaurs",
+"title": "Dinosaurs Quiz Challenge",
+"learn": "20 dinosaur questions",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 951,
+"day": 347,
+"category": "Nature, Weather and Seasons",
+"title": "Nature Scavenger Hunt",
+"learn": "find a leaf, rock, flower, feather",
+"friend": "Sandy the Camel"
+},
+{
+"no": 952,
+"day": 348,
+"category": "Space",
+"title": "Space Words A to Z",
+"learn": "astronaut, comet, galaxy, orbit, rover, zenith",
+"friend": "Star the Horse"
+},
+{
+"no": 953,
+"day": 348,
+"category": "Community Helpers",
+"title": "What Do You Want to Be?",
+"learn": "dream jobs",
+"friend": "Kitty the Cat"
+},
+{
+"no": 954,
+"day": 348,
+"category": "Transport and Vehicles",
+"title": "Build a Paper Boat",
+"learn": "craft and floating test",
+"friend": "Dolly the Duck"
+},
+{
+"no": 955,
+"day": 349,
+"category": "Safety",
+"title": "Washing Fruits and Veggies",
+"learn": "food safety",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 956,
+"day": 349,
+"category": "Music and Movement",
+"title": "Music Quiz Challenge",
+"learn": "20 questions",
+"friend": "Gassy the Goose"
+},
+{
+"no": 957,
+"day": 349,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Chirpy Wants Everything",
+"learn": "being content",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 958,
+"day": 350,
+"category": "Alphabet and Phonics",
+"title": "Phonics Story Time",
+"learn": "short phonics story with CVC words",
+"friend": "Polly the Parrot"
+},
+{
+"no": 959,
+"day": 350,
+"category": "My Body and Health",
+"title": "Body Movements Game",
+"learn": "clap, stomp, wave, turn",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 960,
+"day": 351,
+"category": "Good Manners and Character",
+"title": "Saving Water and Electricity",
+"learn": "turning off taps and lights",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 961,
+"day": 351,
+"category": "Islamic Values and Etiquette",
+"title": "The Holy Quran",
+"learn": "respecting the Quran, reading daily",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 962,
+"day": 351,
+"category": "Simple Science",
+"title": "Reflection with Mirrors",
+"learn": "mirror writing, kaleidoscope",
+"friend": "Gigi the Goat"
+},
+{
+"no": 963,
+"day": 352,
+"category": "Food and Nutrition",
+"title": "Do Not Waste Food",
+"learn": "finishing your plate, sharing extra",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 964,
+"day": 352,
+"category": "Art and Crafts",
+"title": "Art Quiz Challenge",
+"learn": "20 art questions",
+"friend": "Sandy the Camel"
+},
+{
+"no": 965,
+"day": 352,
+"category": "Numbers and Counting",
+"title": "How Old Are You?",
+"learn": "ages, birthday candles, counting years",
+"friend": "Star the Horse"
+},
+{
+"no": 966,
+"day": 353,
+"category": "Math Basics",
+"title": "Math Treasure Hunt",
+"learn": "clues with numbers and shapes",
+"friend": "Kitty the Cat"
+},
+{
+"no": 967,
+"day": 353,
+"category": "First Urdu Words",
+"title": "Urdu Words Quiz Challenge",
+"learn": "20 questions",
+"friend": "Dolly the Duck"
+},
+{
+"no": 968,
+"day": 353,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Gassy and the Lost Map",
+"learn": "asking for directions, teamwork",
+"friend": "Gassy the Goose"
+},
+{
+"no": 969,
+"day": 354,
+"category": "Alphabet and Phonics",
+"title": "Letter Sound Tongue Twisters",
+"learn": "easy tongue twisters for kids",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 970,
+"day": 354,
+"category": "Birds",
+"title": "Birds Quiz Challenge",
+"learn": "20 bird questions",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 971,
+"day": 355,
+"category": "Insects and Small Creatures",
+"title": "Small Creatures Quiz Challenge",
+"learn": "20 bug questions",
+"friend": "Gassy the Goose"
+},
+{
+"no": 972,
+"day": 355,
+"category": "Sports and Games",
+"title": "Sports Quiz Challenge",
+"learn": "20 sports questions",
+"friend": "Polly the Parrot"
+},
+{
+"no": 973,
+"day": 355,
+"category": "Environment and Recycling",
+"title": "Environment Quiz Challenge",
+"learn": "20 questions",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 974,
+"day": 356,
+"category": "How Things Work",
+"title": "How Things Work Quiz Challenge",
+"learn": "20 questions",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 975,
+"day": 356,
+"category": "Colors",
+"title": "Color Quiz Challenge",
+"learn": "20 quick color questions, color race game",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 976,
+"day": 356,
+"category": "Shapes",
+"title": "Shapes Quiz Challenge",
+"learn": "20 shape riddles, shape race",
+"friend": "Gigi the Goat"
+},
+{
+"no": 977,
+"day": 357,
+"category": "Farm and Home Animals",
+"title": "Farm Animals Quiz Challenge",
+"learn": "20 farm animal questions",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 978,
+"day": 357,
+"category": "Ocean Animals",
+"title": "Ocean Animals Quiz Challenge",
+"learn": "20 ocean questions",
+"friend": "Dolly the Duck"
+},
+{
+"no": 979,
+"day": 357,
+"category": "Feelings and Emotions",
+"title": "Feelings Quiz Challenge",
+"learn": "20 feelings questions",
+"friend": "Sandy the Camel"
+},
+{
+"no": 980,
+"day": 358,
+"category": "Family and Home",
+"title": "Family Quiz Challenge",
+"learn": "20 family questions",
+"friend": "Star the Horse"
+},
+{
+"no": 981,
+"day": 358,
+"category": "Plants and Gardening",
+"title": "Plants Quiz Challenge",
+"learn": "20 plant questions",
+"friend": "Kitty the Cat"
+},
+{
+"no": 982,
+"day": 359,
+"category": "Concepts and Opposites",
+"title": "Opposites Quiz Challenge",
+"learn": "20 opposites questions",
+"friend": "Dolly the Duck"
+},
+{
+"no": 983,
+"day": 359,
+"category": "Time and Calendar",
+"title": "Time Quiz Challenge",
+"learn": "20 time questions",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 984,
+"day": 359,
+"category": "Pakistan and the World",
+"title": "Pakistan and World Quiz Challenge",
+"learn": "20 questions",
+"friend": "Gassy the Goose"
+},
+{
+"no": 985,
+"day": 360,
+"category": "Reading and Words",
+"title": "Word Quiz Challenge",
+"learn": "20 word questions",
+"friend": "Polly the Parrot"
+},
+{
+"no": 986,
+"day": 360,
+"category": "Wild Animals",
+"title": "Wild Animals Quiz Challenge",
+"learn": "20 wild animal questions",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 987,
+"day": 360,
+"category": "Nature, Weather and Seasons",
+"title": "Weather Quiz Challenge",
+"learn": "20 nature and weather questions",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 988,
+"day": 361,
+"category": "Space",
+"title": "Space Quiz Challenge",
+"learn": "20 space questions",
+"friend": "MooMoo the Cow"
+},
+{
+"no": 989,
+"day": 361,
+"category": "Community Helpers",
+"title": "Community Helpers Quiz Challenge",
+"learn": "20 questions",
+"friend": "Gigi the Goat"
+},
+{
+"no": 990,
+"day": 361,
+"category": "Transport and Vehicles",
+"title": "Vehicles Quiz Challenge",
+"learn": "20 vehicle questions",
+"friend": "Fluffy the Sheep"
+},
+{
+"no": 991,
+"day": 362,
+"category": "Safety",
+"title": "Safety Quiz Challenge",
+"learn": "20 safety questions",
+"friend": "Sandy the Camel"
+},
+{
+"no": 992,
+"day": 362,
+"category": "My Body and Health",
+"title": "Body Quiz Challenge",
+"learn": "20 body questions",
+"friend": "Star the Horse"
+},
+{
+"no": 993,
+"day": 363,
+"category": "Good Manners and Character",
+"title": "Manners Quiz Challenge",
+"learn": "20 manners questions",
+"friend": "Kitty the Cat"
+},
+{
+"no": 994,
+"day": 363,
+"category": "Islamic Values and Etiquette",
+"title": "Islamic Values Quiz Challenge",
+"learn": "20 questions",
+"friend": "Dolly the Duck"
+},
+{
+"no": 995,
+"day": 363,
+"category": "Simple Science",
+"title": "Science Quiz Challenge",
+"learn": "20 science questions",
+"friend": "Cherry the Chicken"
+},
+{
+"no": 996,
+"day": 364,
+"category": "Food and Nutrition",
+"title": "Food Quiz Challenge",
+"learn": "20 food questions",
+"friend": "Gassy the Goose"
+},
+{
+"no": 997,
+"day": 364,
+"category": "Numbers and Counting",
+"title": "Number Quiz Challenge",
+"learn": "20 number questions, number race",
+"friend": "Polly the Parrot"
+},
+{
+"no": 998,
+"day": 364,
+"category": "Math Basics",
+"title": "Math Quiz Challenge",
+"learn": "20 mixed math questions",
+"friend": "Chirpy the Bird"
+},
+{
+"no": 999,
+"day": 365,
+"category": "Alphabet and Phonics",
+"title": "Alphabet Puzzle Race",
+"learn": "missing letters, mixed-up letters",
+"friend": "Bunny the Rabbit"
+},
+{
+"no": 1000,
+"day": 365,
+"category": "Moral Stories with Faisal and Friends",
+"title": "Faisal and Friends Save the Tree",
+"learn": "caring for nature",
+"friend": "MooMoo the Cow"
+}
+]
