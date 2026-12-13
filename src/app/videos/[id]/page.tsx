@@ -20,7 +20,7 @@ export default async function VideoPage({ params }: { params: Promise<{ id: stri
 
   return (
     <div className="space-y-6">
-      <Link href="/videos" className="text-sm text-muted hover:text-foreground">
+      <Link href="/shorts" className="text-sm text-muted hover:text-foreground">
         Back to the library
       </Link>
       <div className="flex flex-wrap items-center justify-between gap-3">
