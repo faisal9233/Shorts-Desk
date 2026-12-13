@@ -1,0 +1,297 @@
+{
+ "runId": "run-test",
+ "topic": {
+  "no": 7,
+  "day": 3,
+  "category": "Good Manners and Character",
+  "title": "Magic Words: Please and Thank You",
+  "learn": "please, thank you, sorry, excuse me",
+  "friend": "Star the Horse"
+ },
+ "script": {
+  "topicNo": 7,
+  "title": "Magic Words: Please and Thank You",
+  "friend": "Star the Horse",
+  "minutes": 8.75,
+  "parts": [
+   {
+    "part": "Title",
+    "minutes": 0.25,
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "Magic Words: Please and Thank You! With Faisal & Bunny!"
+     }
+    ]
+   },
+   {
+    "part": "Hello",
+    "minutes": 0.75,
+    "lines": [
+     {
+      "who": "Faisal",
+      "text": "Hi friends! I'm Faisal! Today we are learning: Magic Words: Please and Thank You!"
+     },
+     {
+      "who": "Star",
+      "text": "Hello! I'm Star the Horse. Let's go on an adventure!"
+     }
+    ]
+   },
+   {
+    "part": "Story and learning",
+    "minutes": 3.5,
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "First, Faisal and Star find out about please."
+     },
+     {
+      "who": "Faisal",
+      "text": "Look, Star! Please!"
+     },
+     {
+      "who": "Star",
+      "text": "Wow! Let's say it together: please!"
+     },
+     {
+      "who": "Narrator",
+      "text": "Next, Faisal and Star find out about thank you."
+     },
+     {
+      "who": "Faisal",
+      "text": "Look, Star! Thank you!"
+     },
+     {
+      "who": "Star",
+      "text": "Wow! Let's say it together: thank you!"
+     },
+     {
+      "who": "Narrator",
+      "text": "Next, Faisal and Star find out about sorry."
+     },
+     {
+      "who": "Faisal",
+      "text": "Look, Star! Sorry!"
+     },
+     {
+      "who": "Star",
+      "text": "Wow! Let's say it together: sorry!"
+     },
+     {
+      "who": "Narrator",
+      "text": "And last, Faisal and Star find out about excuse me."
+     },
+     {
+      "who": "Faisal",
+      "text": "Look, Star! Excuse me!"
+     },
+     {
+      "who": "Star",
+      "text": "Wow! Let's say it together: excuse me!"
+     }
+    ]
+   },
+   {
+    "part": "Repeat and practice",
+    "minutes": 0.75,
+    "lines": [
+     {
+      "who": "Faisal",
+      "text": "Let's say them all again! Please! Thank you! Sorry! Excuse me!"
+     }
+    ]
+   },
+   {
+    "part": "Topic song",
+    "minutes": 1,
+    "lines": [
+     {
+      "who": "Faisal",
+      "text": "Please, Thank you, we learn it every day!"
+     },
+     {
+      "who": "Star",
+      "text": "Sorry, Excuse me, we learn it every day!"
+     },
+     {
+      "who": "Faisal",
+      "text": "Magic Words: Please and Thank You, hip hip hooray!"
+     }
+    ]
+   },
+   {
+    "part": "Quiz",
+    "minutes": 1,
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "Question 1. Which one did we learn about today?"
+     },
+     {
+      "who": "Narrator",
+      "text": "Question 2. Which one did we learn about today?"
+     },
+     {
+      "who": "Narrator",
+      "text": "Question 3. Which one did we learn about today?"
+     },
+     {
+      "who": "Narrator",
+      "text": "Question 4. Which one did we learn about today?"
+     }
+    ]
+   },
+   {
+    "part": "Lesson",
+    "minutes": 0.25,
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "Today we learned about magic words: please and thank you. Keep learning every day!"
+     }
+    ]
+   },
+   {
+    "part": "Sing-along poem",
+    "minutes": 1,
+    "lines": [
+     {
+      "who": "Faisal",
+      "text": "Faisal and Bunny, here we go!"
+     },
+     {
+      "who": "Bunny",
+      "text": "Sing with us, and say hello!"
+     },
+     {
+      "who": "Faisal",
+      "text": "MooMoo the cow, and Gigi the goat,"
+     },
+     {
+      "who": "Bunny",
+      "text": "Fluffy the sheep, in her woolly coat!"
+     },
+     {
+      "who": "Faisal",
+      "text": "Sandy the camel, Star the horse,"
+     },
+     {
+      "who": "Bunny",
+      "text": "Kitty the cat comes too, of course!"
+     },
+     {
+      "who": "Faisal",
+      "text": "Dolly the duck, and Cherry the hen,"
+     },
+     {
+      "who": "Bunny",
+      "text": "Gassy the goose says hello again!"
+     },
+     {
+      "who": "Faisal",
+      "text": "Polly the parrot, Chirpy the bird,"
+     },
+     {
+      "who": "Bunny",
+      "text": "Bunny the rabbit, have you heard?"
+     },
+     {
+      "who": "Faisal",
+      "text": "We learned something new today!"
+     },
+     {
+      "who": "Bunny",
+      "text": "Faisal and Bunny, hip hip hooray!"
+     },
+     {
+      "who": "Faisal",
+      "text": "Clap your hands and sing with me,"
+     },
+     {
+      "who": "Bunny",
+      "text": "Faisal and Bunny, one, two, three!"
+     }
+    ]
+   },
+   {
+    "part": "Bye and subscribe",
+    "minutes": 0.25,
+    "lines": [
+     {
+      "who": "Faisal",
+      "text": "Bye bye, friends! See you tomorrow!"
+     },
+     {
+      "who": "Narrator",
+      "text": "Subscribe for more fun with Faisal & Bunny!"
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "question": "Question 1. Which one did we learn about today?",
+    "choices": [
+     "please",
+     "a flying carpet",
+     "a purple cow"
+    ],
+    "answer": "please"
+   },
+   {
+    "question": "Question 2. Which one did we learn about today?",
+    "choices": [
+     "a purple cow",
+     "a talking teapot",
+     "thank you"
+    ],
+    "answer": "thank you"
+   },
+   {
+    "question": "Question 3. Which one did we learn about today?",
+    "choices": [
+     "a square sun",
+     "sorry",
+     "a talking teapot"
+    ],
+    "answer": "sorry"
+   },
+   {
+    "question": "Question 4. Which one did we learn about today?",
+    "choices": [
+     "excuse me",
+     "a square sun",
+     "a dancing tree"
+    ],
+    "answer": "excuse me"
+   }
+  ],
+  "lesson": "Today we learned about magic words: please and thank you."
+ },
+ "meta": {
+  "title": "Magic Words: Please and Thank You | Faisal & Bunny | Learning Cartoon for Kids",
+  "description": "Join Faisal and Star the Horse in a fun cartoon for kids: Magic Words: Please and Thank You!\n\nIn this video kids learn:\n\u2022 Please\n\u2022 Thank you\n\u2022 Sorry\n\u2022 Excuse me\n\nSing along with the Faisal & Bunny poem at the end, and try the quiz!\n\nChapters:\n0:00 Title\n0:15 Hello\n1:00 Story and learning\n4:30 Repeat and practice\n5:15 Topic song\n6:15 Quiz\n7:15 Lesson\n7:30 Sing-along poem\n8:30 Bye and subscribe\n\nSubscribe to Faisal & Bunny for a new learning video every day.\nMade for kids. Characters, voices and music are made with computer tools.\n\n#kidslearning #cartoonforkids #goodmannersandcharacter",
+  "tags": [
+   "kids learning",
+   "cartoon for kids",
+   "educational video for kids",
+   "Faisal and Bunny",
+   "preschool learning",
+   "toddler learning",
+   "Good Manners and Character",
+   "Magic Words: Please and Thank You",
+   "please",
+   "thank you",
+   "sorry",
+   "excuse me",
+   "kids songs",
+   "nursery rhymes"
+  ],
+  "hashtags": [
+   "#kidslearning",
+   "#cartoonforkids",
+   "#goodmannersandcharacter"
+  ]
+ }
+}
