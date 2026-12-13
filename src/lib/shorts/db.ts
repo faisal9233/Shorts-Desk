@@ -183,6 +183,19 @@ export class ShortsStore {
     this.db.prepare("INSERT INTO settings (key, value) VALUES (?, ?) ON CONFLICT(key) DO UPDATE SET value = excluded.value").run(key, value);
   }
 
+  /** Encrypts a value with the desk's token secret. Used for tokens that are not YouTube channel tokens. */
+  sealSecret(plain: string) {
+    return encryptSecret(plain, this.tokenSecret);
+  }
+
+  openSecret(payload: string) {
+    try {
+      return decryptSecret(payload, this.tokenSecret);
+    } catch {
+      return null;
+    }
+  }
+
   uploadArmed() {
     return this.setting("upload_armed") === "true";
   }
