@@ -4,7 +4,7 @@ import type { ShortsStore } from "../shorts/db";
 
 export const FACEBOOK_CALLBACK_PATH = "/api/facebook/oauth/callback";
 export const FACEBOOK_SETTING = "facebook_connection";
-const SCOPES = ["pages_show_list", "pages_read_engagement", "pages_manage_posts", "publish_video"];
+const SCOPES = ["pages_show_list", "pages_read_engagement", "pages_manage_posts"];
 
 export function graphVersion(env = process.env.FACEBOOK_GRAPH_VERSION) {
   return env && /^v\d{1,2}\.\d$/.test(env) ? env : "v23.0";

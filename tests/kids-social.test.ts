@@ -68,7 +68,7 @@ describe("facebook connection", () => {
   it("asks Facebook for page permissions and never for a password", () => {
     const url = new URL(facebookAuthUrl({ appId: "123", redirectUri: "https://desk.example/api/facebook/oauth/callback", state: "s1", version: "v23.0" }));
     expect(url.hostname).toBe("www.facebook.com");
-    expect(url.searchParams.get("scope")).toContain("pages_manage_posts");
+    expect(url.searchParams.get("scope")).toBe("pages_show_list,pages_read_engagement,pages_manage_posts");
     expect(url.searchParams.get("redirect_uri")).toBe("https://desk.example/api/facebook/oauth/callback");
     expect(url.toString()).not.toMatch(/password/i);
   });
