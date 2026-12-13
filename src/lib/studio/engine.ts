@@ -305,18 +305,12 @@ export function restoreLaptopRun(db: StudioDb, env: StudioEnv, job: LaptopJob, l
 
 /**
  * The laptop asks for work. Runs the desk forgot come back first; then, when the laptop is free,
- * today's video starts by itself (one a day) and is handed over.
+ * it gets the video the owner started with "Start today's work". Nothing starts by itself.
  */
 export function laptopNext(db: StudioDb, env: StudioEnv, input: { busy: boolean; runs: LaptopRun[] }, now = new Date()) {
   const missing = missingLaptopRuns(db, input.runs);
   if (missing.length || input.busy) return { job: null, missing };
-  const waiting = claimLaptopJob(db, now);
-  if (waiting) return { job: waiting, missing };
-  if (!runForDay(db, dayKey(now)) && nextTopic(db)) {
-    startToday(db, env, now);
-    return { job: claimLaptopJob(db, now), missing };
-  }
-  return { job: null, missing };
+  return { job: claimLaptopJob(db, now), missing };
 }
 
 export type WorkerUpdate = {
