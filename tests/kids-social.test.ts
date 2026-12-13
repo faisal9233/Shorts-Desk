@@ -193,3 +193,12 @@ describe("studio uploads", () => {
     expect(getRun(db, runId)?.status).toBe("published");
   });
 });
+
+describe("facebook connect messages", () => {
+  it("keeps the last connect result for the Social tab", async () => {
+    const { recordFacebookAttempt, lastFacebookAttempt } = await import("@/lib/studio/facebook");
+    expect(lastFacebookAttempt(store)).toBeNull();
+    recordFacebookAttempt(store, false, "Facebook said: Invalid Scopes", NOW);
+    expect(lastFacebookAttempt(store)).toEqual({ ok: false, message: "Facebook said: Invalid Scopes", at: NOW.toISOString() });
+  });
+});

@@ -2,7 +2,7 @@ import { workerPresence } from "../shorts/connection-status";
 import { getStore } from "../shorts/runtime";
 import { openStudioDb, type StudioDb } from "./db";
 import { checkConnections, type StudioEnv } from "./engine";
-import { facebookSetup, readFacebook } from "./facebook";
+import { facebookSetup, lastFacebookAttempt, readFacebook } from "./facebook";
 
 export type SocialState = {
   platform: "youtube" | "facebook";
@@ -55,6 +55,8 @@ export function readSocial(db: StudioDb, now = new Date()) {
     facebookPages: fb?.status === "connected" ? fb.pages : [],
     facebookPageId: fb?.status === "connected" ? fb.pageId : null,
     uploadsArmed: store.uploadArmed(),
+    facebookAttempt: lastFacebookAttempt(store),
+    facebookUpdatedAt: fb?.updatedAt || null,
   };
   const env: StudioEnv = { youtubeConnected, facebookConnected, workerOnline: worker.label === "Running" };
   return { social, env, worker, setup };

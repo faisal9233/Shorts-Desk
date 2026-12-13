@@ -195,3 +195,21 @@ export function restoreFacebookMirror(store: ShortsStore, incoming: unknown) {
   store.setSetting(FACEBOOK_SETTING, JSON.stringify(record));
   return true;
 }
+
+// ---------------- last connect attempt, shown on the Social tab ----------------
+
+export const FACEBOOK_ATTEMPT_SETTING = "facebook_last_attempt";
+
+export function recordFacebookAttempt(store: ShortsStore, ok: boolean, message: string, now = new Date()) {
+  store.setSetting(FACEBOOK_ATTEMPT_SETTING, JSON.stringify({ ok, message: message.slice(0, 500), at: now.toISOString() }));
+}
+
+export function lastFacebookAttempt(store: ShortsStore) {
+  try {
+    const value = JSON.parse(store.setting(FACEBOOK_ATTEMPT_SETTING) || "null") as { ok?: boolean; message?: string; at?: string } | null;
+    if (!value || typeof value.message !== "string" || typeof value.at !== "string") return null;
+    return { ok: Boolean(value.ok), message: value.message, at: value.at };
+  } catch {
+    return null;
+  }
+}
