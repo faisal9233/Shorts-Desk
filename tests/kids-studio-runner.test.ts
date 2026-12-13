@@ -27,14 +27,16 @@ afterEach(() => {
 });
 
 describe("desk side", () => {
-  it("starts today's video by itself when the laptop is free, once a day", () => {
+  it("starts nothing by itself; the laptop gets only the video the owner started", () => {
+    expect(laptopNext(db, ENV, { busy: false, runs: [] }, DAY1).job).toBeNull();
+    expect(listRuns(db)).toHaveLength(0);
+    startToday(db, ENV, DAY1);
+    expect(laptopNext(db, ENV, { busy: true, runs: [] }, DAY1).job).toBeNull();
     const first = laptopNext(db, ENV, { busy: false, runs: [] }, DAY1);
-    expect(first.job?.runId).toBeTruthy();
     expect(first.job?.day).toBe("2026-12-13");
     expect(laptopNext(db, ENV, { busy: false, runs: [] }, DAY1).job).toBeNull();
-    expect(laptopNext(db, ENV, { busy: true, runs: [] }, DAY2).job).toBeNull();
-    expect(laptopNext(db, ENV, { busy: false, runs: [] }, DAY2).job?.day).toBe("2026-12-14");
-    expect(listRuns(db)).toHaveLength(2);
+    expect(laptopNext(db, ENV, { busy: false, runs: [] }, DAY2).job).toBeNull();
+    expect(listRuns(db)).toHaveLength(1);
   });
 
   it("takes back a run the laptop kept after the desk lost its disk", () => {
