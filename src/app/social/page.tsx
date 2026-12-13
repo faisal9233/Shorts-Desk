@@ -12,9 +12,9 @@ export const dynamic = "force-dynamic";
 const FACEBOOK_NOTES: Record<string, string> = {
   connected: "Facebook is connected. The Page token is stored encrypted, and the laptop keeps a backup copy.",
   missing: "Facebook needs FACEBOOK_APP_ID and FACEBOOK_APP_SECRET on Render first. See the steps below.",
-  cancelled: "Facebook connection was cancelled. Nothing was stored.",
+  cancelled: "Facebook stopped the connection. Nothing was stored. The reason is shown below.",
   nopage: "Facebook did not share any Page. Create the Page first, then connect again and tick the Page.",
-  error: "Facebook did not return a token. Nothing was stored. Try Connect again.",
+  error: "Facebook did not finish connecting. Nothing was stored. The reason is shown below.",
 };
 
 const linkClass = "inline-flex rounded-full bg-foreground px-4 py-2 text-sm text-white hover:opacity-90";
@@ -32,6 +32,17 @@ export default async function SocialPage({ searchParams }: { searchParams: Promi
     <div className="space-y-8">
       <PageHead title="Social" detail="Connect YouTube and Facebook once. After that, every finished video is published by itself." />
       {note ? <p className="rounded-2xl border border-line bg-white p-4 text-sm">{note}</p> : null}
+      {setup.facebookAttempt && !setup.facebookAttempt.ok && !facebook.connected ? (
+        <p className="rounded-2xl border border-bad bg-white p-4 text-sm">
+          <span className="font-medium text-bad">Last Facebook connect ({setup.facebookAttempt.at.slice(0, 16).replace("T", " ")} UTC): </span>
+          {setup.facebookAttempt.message}
+        </p>
+      ) : null}
+      {facebook.connected && worker.label !== "Running" ? (
+        <p className="rounded-2xl border border-line bg-[#fff6e8] p-4 text-sm">
+          Facebook is connected, but the laptop worker is {worker.label.toLowerCase()}. Render&apos;s free server forgets everything when it sleeps, so turn the laptop worker on once: it keeps a backup copy and brings the connection back after a restart.
+        </p>
+      ) : null}
       <div className="grid gap-4 sm:grid-cols-2">
         <section className="space-y-3 rounded-3xl border border-line bg-white p-6">
           <div className="flex items-center justify-between">
