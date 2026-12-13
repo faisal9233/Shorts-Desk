@@ -64,6 +64,17 @@ Sign in with `DASHBOARD_TOKEN`. Copy `WORKER_TOKEN` into the laptop `.env`. Add 
 
 Create the OAuth client yourself in Google Cloud. The Connect link opens Google's screen. Uploads stay off until you type `ARM UPLOADS` on Monitor. An armed upload is private, marked as synthetic media, and costs 1,600 quota units. Quota exhaustion pauses publishing.
 
+## Facebook Page (kids studio)
+
+The Social tab connects one Facebook Page with Facebook's own login screen. The desk never asks for a Facebook password.
+
+1. At developers.facebook.com, create an app with the Page admin's account ("Manage everything on your Page", or Other then Business). It can stay in Development mode while you are the admin of both the app and the Page.
+2. In Facebook Login settings, add the redirect URI `https://shorts-desk-k1s9.onrender.com/api/facebook/oauth/callback`.
+3. On Render, add `FACEBOOK_APP_ID` and `FACEBOOK_APP_SECRET`. They are never committed. `FACEBOOK_GRAPH_VERSION` is optional (default `v23.0`).
+4. Click Connect Facebook on the Social tab and tick the Page.
+
+The Page token is stored encrypted with `TOKEN_SECRET` and copied to the laptop as `data/facebook-backup.json` on each worker check-in, the same way as the YouTube token, so a Render restart does not lose it. Studio uploads go out only after the video passes the laptop's quality check and uploads are armed with `ARM UPLOADS`. YouTube uploads from the studio are public, Made for Kids, and marked as altered or synthetic content. Google keeps uploads from an unaudited API project private until the project passes YouTube's free API audit.
+
 ## Windows hardware check
 
 Run this in PowerShell before installing Ollama, Piper, or ComfyUI:

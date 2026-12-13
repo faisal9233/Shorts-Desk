@@ -1,48 +1,108 @@
 import Link from "next/link";
 import { DeskLocked } from "@/components/desk-locked";
 import { PageHead } from "@/components/studio/bits";
+import { FacebookControls } from "@/components/studio/facebook-controls";
 import { Badge } from "@/components/ui/badge";
 import { pageDesk } from "@/lib/shorts/access";
+import { FACEBOOK_CALLBACK_PATH } from "@/lib/studio/facebook";
 import { studioContext, withStudio } from "@/lib/studio/service";
 
 export const dynamic = "force-dynamic";
 
-export default async function SocialPage() {
+const FACEBOOK_NOTES: Record<string, string> = {
+  connected: "Facebook is connected. The Page token is stored encrypted, and the laptop keeps a backup copy.",
+  missing: "Facebook needs FACEBOOK_APP_ID and FACEBOOK_APP_SECRET on Render first. See the steps below.",
+  cancelled: "Facebook connection was cancelled. Nothing was stored.",
+  nopage: "Facebook did not share any Page. Create the Page first, then connect again and tick the Page.",
+  error: "Facebook did not return a token. Nothing was stored. Try Connect again.",
+};
+
+const linkClass = "inline-flex rounded-full bg-foreground px-4 py-2 text-sm text-white hover:opacity-90";
+
+export default async function SocialPage({ searchParams }: { searchParams: Promise<{ facebook?: string }> }) {
+  const query = await searchParams;
   const desk = await pageDesk();
   if (!desk) return <DeskLocked />;
-  const { social, worker } = withStudio((db) => studioContext(db));
+  const { social, worker, setup } = withStudio((db) => studioContext(db));
+  const youtube = social.find((item) => item.platform === "youtube")!;
+  const facebook = social.find((item) => item.platform === "facebook")!;
+  const note = query.facebook ? FACEBOOK_NOTES[query.facebook] : "";
 
   return (
     <div className="space-y-8">
       <PageHead title="Social" detail="Connect YouTube and Facebook once. After that, every finished video is published by itself." />
+      {note ? <p className="rounded-2xl border border-line bg-white p-4 text-sm">{note}</p> : null}
       <div className="grid gap-4 sm:grid-cols-2">
-        {social.map((item) => (
-          <section key={item.platform} className="space-y-3 rounded-3xl border border-line bg-white p-6">
-            <div className="flex items-center justify-between">
-              <h2 className="text-xl font-semibold">{item.platform === "youtube" ? "YouTube" : "Facebook"}</h2>
-              <Badge tone={item.connected ? "good" : "bad"}>{item.label}</Badge>
-            </div>
-            <p className="text-sm leading-6 text-muted">{item.detail}</p>
-            {item.platform === "youtube" ? (
-              <Link href="/channels" className="inline-flex rounded-full border border-line px-4 py-2 text-sm hover:bg-[#f6f4ef]">
-                {item.connected ? "Manage YouTube" : "Connect YouTube"}
-              </Link>
-            ) : (
-              <span className="inline-flex rounded-full border border-dashed border-line px-4 py-2 text-sm text-muted">Facebook connect: coming next</span>
-            )}
-          </section>
-        ))}
+        <section className="space-y-3 rounded-3xl border border-line bg-white p-6">
+          <div className="flex items-center justify-between">
+            <h2 className="text-xl font-semibold">YouTube</h2>
+            <Badge tone={youtube.connected ? "good" : "bad"}>{youtube.label}</Badge>
+          </div>
+          <p className="text-sm leading-6 text-muted">{youtube.detail}</p>
+          {!setup.googleReady ? (
+            <p className="text-sm text-bad">GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET are not set on Render.</p>
+          ) : setup.youtubeChannelId ? (
+            <a href={`/api/youtube/oauth/start?channelId=${encodeURIComponent(setup.youtubeChannelId)}`} className={youtube.connected ? "inline-flex rounded-full border border-line px-4 py-2 text-sm hover:bg-[#f6f4ef]" : linkClass}>
+              {youtube.connected ? "Connect again" : "Connect YouTube"}
+            </a>
+          ) : (
+            <Link href="/channels" className={linkClass}>Open Channels</Link>
+          )}
+        </section>
+
+        <section className="space-y-3 rounded-3xl border border-line bg-white p-6">
+          <div className="flex items-center justify-between">
+            <h2 className="text-xl font-semibold">Facebook</h2>
+            <Badge tone={facebook.connected ? "good" : "bad"}>{facebook.label}</Badge>
+          </div>
+          <p className="text-sm leading-6 text-muted">{facebook.detail}</p>
+          {setup.facebookMissing.length ? (
+            <p className="text-sm text-bad">{setup.facebookMissing.join(" and ")} {setup.facebookMissing.length > 1 ? "are" : "is"} not set on Render yet.</p>
+          ) : facebook.connected ? (
+            <FacebookControls pages={setup.facebookPages} pageId={setup.facebookPageId} />
+          ) : (
+            <a href="/api/facebook/oauth/start" className={linkClass}>Connect Facebook</a>
+          )}
+        </section>
       </div>
+
+      <section className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-line bg-white p-4 text-sm">
+        <div>
+          <p className="font-medium">Uploads</p>
+          <p className="text-muted">
+            {setup.uploadsArmed ? "Uploads are switched on." : "Uploads are locked. Type ARM UPLOADS on the Monitor page when you are ready."}
+          </p>
+        </div>
+        <div className="flex items-center gap-2">
+          <Badge tone={setup.uploadsArmed ? "good" : "warn"}>{setup.uploadsArmed ? "On" : "Locked"}</Badge>
+          <Link href="/monitor" className="text-sm underline">Monitor</Link>
+        </div>
+      </section>
+
       <section className="flex items-center justify-between rounded-2xl border border-line bg-white p-4 text-sm">
         <div>
           <p className="font-medium">Laptop worker</p>
-          <p className="text-muted">The laptop makes the voice and animation, then hands the video to the uploads.</p>
+          <p className="text-muted">The laptop makes the voice and animation, then uploads the video.</p>
         </div>
         <Badge tone={worker.label === "Running" ? "good" : worker.label === "Offline" ? "bad" : "warn"}>{worker.label}</Badge>
       </section>
-      <p className="text-xs leading-5 text-muted">
-        Every upload is marked &quot;Made for kids&quot; and &quot;Altered or synthetic content: Yes&quot;.
-      </p>
+
+      {!facebook.connected ? (
+        <details className="rounded-2xl border border-line bg-white px-4 py-3 text-sm" open={setup.facebookMissing.length > 0}>
+          <summary className="cursor-pointer font-medium">Facebook setup, one time</summary>
+          <ol className="mt-3 list-decimal space-y-2 pl-5 leading-6 text-muted">
+            <li>Open developers.facebook.com, log in with the Facebook account that runs the Page, and choose My Apps, then Create App.</li>
+            <li>Pick the use case &quot;Manage everything on your Page&quot; (or type Other, then Business). Name it &quot;Faisal and Bunny Uploader&quot;.</li>
+            <li>In the app, open Facebook Login settings and add this Valid OAuth Redirect URI: <code className="break-all text-foreground">https://shorts-desk-k1s9.onrender.com{FACEBOOK_CALLBACK_PATH}</code></li>
+            <li>Open App settings, then Basic. Copy the App ID and the App Secret.</li>
+            <li>On Render, open the shorts-desk service, then Environment. Add FACEBOOK_APP_ID and FACEBOOK_APP_SECRET, then Save. Render restarts by itself.</li>
+            <li>Come back here and click Connect Facebook. Facebook shows its own screen. Tick the Faisal &amp; Bunny Page and allow every permission.</li>
+          </ol>
+          <p className="mt-3 text-xs text-muted">The app can stay in Development mode, because you are its admin and the admin of the Page. Never paste your Facebook password anywhere on this desk.</p>
+        </details>
+      ) : null}
+
+      <p className="text-xs leading-5 text-muted">Every YouTube upload is marked &quot;Made for kids&quot; and &quot;Altered or synthetic content: Yes&quot;.</p>
     </div>
   );
 }
