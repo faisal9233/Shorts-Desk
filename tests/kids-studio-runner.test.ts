@@ -144,3 +144,23 @@ describe("laptop side", () => {
     expect(studioPython({ SHORTS_PYTHON: "C:\\Python312\\python.exe" } as unknown as NodeJS.ProcessEnv, "win32")).toEqual(["C:\\Python312\\python.exe"]);
   });
 });
+
+describe("upload lock survives a Render restart", () => {
+  it("brings ARM UPLOADS back from the laptop copy, and a newer choice wins", async () => {
+    const { deskArm, restoreArm, setArm, readArmBackup, writeArmBackup } = await import("@/lib/studio/arm-backup");
+    const settings = new Map<string, string>();
+    const store = { setting: (key: string) => settings.get(key) ?? null, setSetting: (key: string, value: string) => void settings.set(key, value) };
+    setArm(store, true, new Date("2026-12-13T05:00:00Z"));
+    const root = join(dir, "laptop");
+    writeArmBackup(root, readArmBackup(root), deskArm(store));
+    expect(readArmBackup(root)).toEqual({ armed: true, at: "2026-12-13T05:00:00.000Z" });
+
+    settings.clear(); // Render restarted: the desk forgot.
+    expect(restoreArm(store, readArmBackup(root))).toBe(true);
+    expect(store.setting("upload_armed")).toBe("true");
+
+    setArm(store, false, new Date("2026-12-13T06:00:00Z")); // The owner locks it later.
+    expect(restoreArm(store, readArmBackup(root))).toBe(false);
+    expect(store.setting("upload_armed")).toBe("false");
+  });
+});

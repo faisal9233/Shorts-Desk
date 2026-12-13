@@ -38,7 +38,7 @@ export async function studioUploadInstruction(
     applyWorkerUpdate(db, env, { runId: run.id, agent: input.platform, status: "blocked", message }, now);
     return { upload: false as const, message };
   };
-  if (!store.uploadArmed()) return block("Uploads are locked. Type ARM UPLOADS on the Monitor page.");
+  if (!store.uploadArmed()) return block("Uploads are locked. Type ARM UPLOADS once on the Social tab.");
 
   if (input.platform === "youtube") {
     const channel = store.listChannels().find((item) => item.activation === "pilot") || store.listChannels()[0];

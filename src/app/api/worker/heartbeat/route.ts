@@ -4,6 +4,7 @@ import { parseOauthBackup } from "@/lib/shorts/oauth-backup";
 import { getStore } from "@/lib/shorts/runtime";
 import { workerAuthorized } from "@/lib/shorts/worker-link";
 import { FACEBOOK_SETTING, restoreFacebookMirror } from "@/lib/studio/facebook";
+import { deskArm, restoreArm } from "@/lib/studio/arm-backup";
 
 const bodySchema = z.object({
   label: z.string().min(1).max(80),
@@ -37,6 +38,7 @@ export async function POST(request: Request) {
   const backup = parseOauthBackup(body && typeof body === "object" ? (body as { oauthBackup?: unknown }).oauthBackup : undefined);
   for (const item of backup) store.restoreTokenMirror(item);
   restoreFacebookMirror(store, body && typeof body === "object" ? (body as { facebookBackup?: unknown }).facebookBackup : undefined);
+  restoreArm(store, body && typeof body === "object" ? (body as { armBackup?: unknown }).armBackup : undefined);
   const now = new Date().toISOString();
   store.setSetting("worker_last_seen", now);
   store.setSetting("worker_label", parsed.data.label.slice(0, 80));
@@ -76,6 +78,7 @@ export async function POST(request: Request) {
     dailyTarget: pilot?.dailyTarget ?? 3,
     oauthMirror: store.listTokenMirrors(),
     facebookMirror: store.setting(FACEBOOK_SETTING) || null,
+    armMirror: deskArm(store),
     resetGeneration: resetId && resetId !== acked ? resetId : null,
   });
 }

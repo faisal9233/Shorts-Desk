@@ -5,6 +5,7 @@ import { FacebookControls } from "@/components/studio/facebook-controls";
 import { Badge } from "@/components/ui/badge";
 import { pageDesk } from "@/lib/shorts/access";
 import { INSTALLER_VERSION } from "@/lib/shorts/installer";
+import { ArmForm } from "@/components/video-actions";
 import { FACEBOOK_CALLBACK_PATH } from "@/lib/studio/facebook";
 import { studioContext, withStudio } from "@/lib/studio/service";
 
@@ -87,12 +88,16 @@ export default async function SocialPage({ searchParams }: { searchParams: Promi
         <div>
           <p className="font-medium">Uploads</p>
           <p className="text-muted">
-            {setup.uploadsArmed ? "Uploads are switched on." : "Uploads are locked. Type ARM UPLOADS on the Monitor page when you are ready."}
+            {setup.uploadsArmed
+              ? "Uploads are switched on. Every video that passes the check goes up by itself. This stays on, even after Render restarts (the laptop keeps a copy)."
+              : "Uploads are locked. Type ARM UPLOADS here once; it stays on for every future video."}
           </p>
         </div>
         <div className="flex items-center gap-2">
           <Badge tone={setup.uploadsArmed ? "good" : "warn"}>{setup.uploadsArmed ? "On" : "Locked"}</Badge>
-          <Link href="/monitor" className="text-sm underline">Monitor</Link>
+        </div>
+        <div className="w-full">
+          <ArmForm armed={setup.uploadsArmed} />
         </div>
       </section>
 

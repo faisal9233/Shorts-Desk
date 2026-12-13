@@ -9,6 +9,7 @@ import type { TopicJob } from "./types";
 import type { KidsWorkerReport } from "./kids/produce";
 import { workerRevision } from "./revision";
 import { readFacebookBackup, writeFacebookBackup } from "../studio/facebook-backup";
+import { readArmBackup, writeArmBackup } from "../studio/arm-backup";
 
 export type PollResult = {
   ok: boolean;
@@ -42,6 +43,7 @@ export async function pollDesk(input: {
   const deskRoot = process.env.SHORTS_DESK_ROOT || process.cwd();
   const studio = inspectStudioTools(deskRoot);
   const facebookBackup = readFacebookBackup(deskRoot);
+  const armBackup = readArmBackup(deskRoot);
   const savedBackup = mergeOauthBackup(readOauthBackup(deskRoot), parseOauthBackup(input.readMirror?.()));
   const disk = diskUsage(deskRoot);
   const ack = input.resetAck?.() || null;
@@ -64,6 +66,7 @@ export async function pollDesk(input: {
       espeakDetail: speech.detail,
       oauthBackup: savedBackup.length ? savedBackup : undefined,
       facebookBackup: facebookBackup || undefined,
+      armBackup: armBackup || undefined,
       ...(ack ? { resetAck: ack.id, resetFailures: ack.failures } : {}),
       diskFreeBytes: Math.max(0, Math.floor(disk.freeBytes)),
       diskTotalBytes: Math.max(0, Math.floor(disk.totalBytes)),
@@ -71,7 +74,7 @@ export async function pollDesk(input: {
     }),
   });
   if (!heartbeat.ok) return { ok: false as const, message: "The desk refused the worker heartbeat." };
-  const heartbeatBody = (await heartbeat.json().catch(() => null)) as { oauthMirror?: unknown; facebookMirror?: unknown; dailyTarget?: number; resetGeneration?: string | null } | null;
+  const heartbeatBody = (await heartbeat.json().catch(() => null)) as { oauthMirror?: unknown; facebookMirror?: unknown; armMirror?: unknown; dailyTarget?: number; resetGeneration?: string | null } | null;
   const mirror = parseOauthBackup(heartbeatBody?.oauthMirror);
   if (mirror.length) {
     const merged = mergeOauthBackup(savedBackup, mirror);
@@ -82,6 +85,7 @@ export async function pollDesk(input: {
     input.writeMirror?.(JSON.stringify(savedBackup));
   }
   writeFacebookBackup(deskRoot, facebookBackup, heartbeatBody?.facebookMirror);
+  writeArmBackup(deskRoot, armBackup, heartbeatBody?.armMirror);
   if (typeof heartbeatBody?.dailyTarget === "number") input.onHeartbeat?.({ dailyTarget: heartbeatBody.dailyTarget });
   let studioMessage = "";
   if (input.studioTick) {
