@@ -1,0 +1,195 @@
+import { spawn } from "child_process";
+import { closeSync, existsSync, mkdirSync, openSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from "fs";
+import { join } from "path";
+import { publishStudioRun } from "./uploaders";
+
+/**
+ * The laptop side of the kids studio. Each worker poll calls tickStudio once:
+ * it keeps one Python render running at a time, restarts a render the laptop lost (sleep, reboot),
+ * asks the desk for the next job when nothing is running, and uploads finished videos.
+ */
+
+export const PUBLISH_RETRY_MS = 10 * 60_000;
+const MAX_STARTS = 3;
+const KEEP_VIDEO_DAYS = 7;
+
+type Started = { pid: number; at: number; starts: number };
+type Status = { state: "done" | "failed"; video?: string; thumbnail?: string; seconds?: number; reason?: string };
+type LaptopJobFile = { runId: string; day?: string; topic?: { no: number } } & Record<string, unknown>;
+type LaptopRunReport = { runId: string; day: string; topicNo: number; state: "rendering" | "made" | "published" | "failed"; seconds?: number; youtubeUrl?: string; facebookUrl?: string };
+type Published = { at: number; final: boolean; results: Array<{ platform: string; ok: boolean; message: string; url?: string }> };
+
+export type SpawnRender = (input: { command: string[]; cwd: string; env: NodeJS.ProcessEnv; logFile: string }) => number | null;
+
+export function studioPython(env: NodeJS.ProcessEnv = process.env, platform = process.platform) {
+  const chosen = (env.SHORTS_PYTHON || (platform === "win32" ? "py -3" : "python3")).trim().replace(/^"(.*)"$/, "$1");
+  if (existsSync(chosen)) return [chosen]; // a full path, which may contain spaces
+  return chosen.split(/\s+/).filter(Boolean);
+}
+
+export function studioFolder(root: string) {
+  return join(root, "data", "studio");
+}
+
+function readJson<T>(file: string): T | null {
+  try {
+    return JSON.parse(readFileSync(file, "utf8")) as T;
+  } catch {
+    return null;
+  }
+}
+
+function writeJson(file: string, value: unknown) {
+  writeFileSync(file, JSON.stringify(value, null, 2));
+}
+
+export function processAlive(pid: number) {
+  if (!Number.isInteger(pid) || pid <= 0) return false;
+  try {
+    process.kill(pid, 0);
+    return true;
+  } catch (error) {
+    return (error as NodeJS.ErrnoException).code === "EPERM";
+  }
+}
+
+const spawnDetached: SpawnRender = ({ command, cwd, env, logFile }) => {
+  const log = openSync(logFile, "a");
+  try {
+    const child = spawn(command[0], command.slice(1), { cwd, env, detached: true, stdio: ["ignore", log, log], windowsHide: true });
+    child.on("error", () => undefined);
+    child.unref();
+    return child.pid ?? null;
+  } finally {
+    closeSync(log);
+  }
+};
+
+/** A finished upload, or one the platform already has, counts as done. */
+export function publishFinal(results: Published["results"]) {
+  return results.length > 0 && results.every((result) => result.ok || /already uploaded/i.test(result.message));
+}
+
+export async function tickStudio(input: {
+  deskUrl: string;
+  token: string;
+  root: string;
+  fetchImpl?: typeof fetch;
+  spawnRender?: SpawnRender;
+  alive?: (pid: number) => boolean;
+  publish?: typeof publishStudioRun;
+  now?: number;
+  env?: NodeJS.ProcessEnv;
+}): Promise<string> {
+  const fetchImpl = input.fetchImpl || fetch;
+  const spawnRender = input.spawnRender || spawnDetached;
+  const alive = input.alive || processAlive;
+  const publish = input.publish || publishStudioRun;
+  const now = input.now ?? Date.now();
+  const env = input.env || process.env;
+  const deskUrl = input.deskUrl.replace(/\/$/, "");
+  const headers = { authorization: `Bearer ${input.token}`, "content-type": "application/json" };
+  const folder = studioFolder(input.root);
+  mkdirSync(folder, { recursive: true });
+
+  const start = (runDir: string, previous: Started | null) => {
+    const command = [...studioPython(env), "-m", "shorts_worker.kids_studio.run", "--job", join(runDir, "job.json"), "--root", input.root];
+    const pid = spawnRender({
+      command,
+      cwd: join(input.root, "python"),
+      env: { ...env, SHORTS_DESK_URL: deskUrl, WORKER_TOKEN: input.token, SHORTS_DESK_ROOT: input.root, PYTHONIOENCODING: "utf-8", PYTHONUNBUFFERED: "1" },
+      logFile: join(runDir, "render.log"),
+    });
+    if (!pid) return false;
+    writeJson(join(runDir, "started.json"), { pid, at: now, starts: (previous?.starts || 0) + 1 } satisfies Started);
+    return true;
+  };
+
+  const messages: string[] = [];
+  let busy = false;
+  const runs = readdirSync(folder)
+    .map((name) => join(folder, name))
+    .filter((dir) => existsSync(join(dir, "job.json")))
+    .sort((a, b) => statSync(a).mtimeMs - statSync(b).mtimeMs);
+  const known: Array<{ dir: string; job: LaptopJobFile; laptop: LaptopRunReport }> = [];
+  const toPublish: Array<{ dir: string; runId: string; status: Status }> = [];
+
+  // 1. Look at every run kept on this laptop: restart a lost render, note what is done.
+  for (const runDir of runs) {
+    const job = readJson<LaptopJobFile>(join(runDir, "job.json"));
+    if (!job?.runId) continue;
+    const runId = job.runId;
+    let status = readJson<Status>(join(runDir, "status.json"));
+    const published = readJson<Published>(join(runDir, "published.json"));
+    if (status?.state === "done") {
+      const video = status.video || join(runDir, "video.mp4");
+      if (published?.final) {
+        if (now - published.at > KEEP_VIDEO_DAYS * 86_400_000 && existsSync(video)) rmSync(video, { force: true });
+      } else if (!published || now - published.at >= PUBLISH_RETRY_MS) {
+        toPublish.push({ dir: runDir, runId, status });
+      }
+    } else if (status?.state !== "failed") {
+      const started = readJson<Started>(join(runDir, "started.json"));
+      if (started && alive(started.pid)) {
+        busy = true;
+        messages.push(`Studio ${runId}: the video is being made on this laptop.`);
+      } else if (started && started.starts >= MAX_STARTS) {
+        status = { state: "failed", reason: `The render stopped ${started.starts} times.` };
+        writeJson(join(runDir, "status.json"), status);
+        await fetchImpl(`${deskUrl}/api/studio/worker/report`, {
+          method: "POST",
+          headers,
+          body: JSON.stringify({ runId, agent: "animation", status: "failed", message: `The laptop render stopped ${started.starts} times. See render.log in the run folder.` }),
+        }).catch(() => undefined);
+      } else if (!busy) {
+        busy = start(runDir, started);
+        messages.push(busy ? `Studio ${runId}: ${started ? "restarted" : "started"} the video render.` : `Studio ${runId}: Python could not be started.`);
+      }
+    }
+    if (job.day && job.topic?.no) {
+      const urls = Object.fromEntries((published?.results || []).filter((result) => result.ok && result.url).map((result) => [`${result.platform}Url`, result.url]));
+      const state = status?.state === "failed" ? "failed" : status?.state === "done" ? (published?.final ? "published" : "made") : "rendering";
+      known.push({ dir: runDir, job, laptop: { runId, day: job.day, topicNo: job.topic.no, state, ...(status?.seconds ? { seconds: status.seconds } : {}), ...urls } });
+    }
+  }
+
+  // 2. Tell the desk what this laptop keeps; it takes back runs it forgot, and hands over today's job when the laptop is free.
+  const recent = known.slice(-40);
+  const ask = async (restore: LaptopJobFile[]) => {
+    const response = await fetchImpl(`${deskUrl}/api/studio/worker/next`, {
+      method: "POST",
+      headers,
+      body: JSON.stringify({ busy, runs: recent.map((run) => run.laptop), ...(restore.length ? { restore } : {}) }),
+    });
+    if (!response.ok) return null;
+    return (await response.json().catch(() => null)) as { job?: LaptopJobFile | null; missing?: string[]; restored?: number } | null;
+  };
+  let answer = await ask([]);
+  if (answer?.missing?.length) {
+    const restore = recent.filter((run) => answer!.missing!.includes(run.laptop.runId)).map((run) => run.job).slice(0, 10);
+    answer = await ask(restore);
+    if (answer?.restored) messages.push(`Studio: gave the desk back ${answer.restored} run(s) it lost in a restart.`);
+  }
+  const job = answer?.job;
+  if (!busy && job?.runId && /^[\w-]{1,80}$/.test(job.runId)) {
+    const runDir = join(folder, job.runId);
+    mkdirSync(runDir, { recursive: true });
+    writeJson(join(runDir, "job.json"), job);
+    busy = start(runDir, null);
+    messages.push(busy ? `Studio ${job.runId}: started today's video.` : `Studio ${job.runId}: Python could not be started.`);
+  }
+
+  // 3. Upload finished videos (the desk decides if uploads are armed and connected).
+  for (const item of toPublish) {
+    const video = item.status.video || join(item.dir, "video.mp4");
+    if (!existsSync(video)) {
+      writeJson(join(item.dir, "published.json"), { at: now, final: true, results: [{ platform: "laptop", ok: false, message: "The video file is gone from the laptop." }] } satisfies Published);
+      continue;
+    }
+    const thumbnail = item.status.thumbnail && existsSync(item.status.thumbnail) ? item.status.thumbnail : null;
+    const results = await publish({ deskUrl, headers, runId: item.runId, videoFile: video, thumbnailFile: thumbnail, fetchImpl });
+    writeJson(join(item.dir, "published.json"), { at: now, final: publishFinal(results), results } satisfies Published);
+    messages.push(`Studio ${item.runId}: ` + results.map((result) => `${result.platform} ${result.ok ? "done" : result.message}`).join("; "));
+  }
+  return messages.join(" ");
+}

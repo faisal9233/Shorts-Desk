@@ -44,6 +44,11 @@ export default async function SocialPage({ searchParams }: { searchParams: Promi
           Facebook is connected, but the laptop worker is {worker.label.toLowerCase()}. Render&apos;s free server forgets everything when it sleeps, so turn the laptop worker on once: it keeps a backup copy and brings the connection back after a restart.
         </p>
       ) : null}
+      {(!youtube.connected || !facebook.connected) && worker.label !== "Running" ? (
+        <p className="rounded-2xl border border-line bg-[#eef6ff] p-4 text-sm">
+          Connected before and now it says Not connected? You do not need to connect again. Refreshing this page never disconnects anything; Render&apos;s free server only forgets after a restart. Turn the laptop on with the worker running: within a minute it gives the desk back its saved YouTube and Facebook connections.
+        </p>
+      ) : null}
       <div className="grid gap-4 sm:grid-cols-2">
         <section className="space-y-3 rounded-3xl border border-line bg-white p-6">
           <div className="flex items-center justify-between">

@@ -31,6 +31,7 @@ export async function pollDesk(input: {
   resetAck?: () => { id: string; failures: string[] } | null;
   readMirror?: () => unknown;
   writeMirror?: (payload: string) => void;
+  studioTick?: () => Promise<string>;
 }) {
   const fetchImpl = input.fetchImpl || fetch;
   const token = normalizeWorkerToken(input.token, { allowAssignment: true });
@@ -82,6 +83,15 @@ export async function pollDesk(input: {
   }
   writeFacebookBackup(deskRoot, facebookBackup, heartbeatBody?.facebookMirror);
   if (typeof heartbeatBody?.dailyTarget === "number") input.onHeartbeat?.({ dailyTarget: heartbeatBody.dailyTarget });
+  let studioMessage = "";
+  if (input.studioTick) {
+    try {
+      studioMessage = await input.studioTick();
+    } catch (error) {
+      // The kids studio must never stop the heartbeat or the Shorts queue.
+      studioMessage = `The studio step stopped: ${error instanceof Error ? error.message : "unknown error"}`;
+    }
+  }
   if (input.reportHost) {
     try {
       await fetchImpl(`${root}/api/kids/diagnostic`, {
@@ -114,7 +124,7 @@ export async function pollDesk(input: {
       }
     }
   }
-  if (!job) return { ok: true as const, message: "No job is waiting. The worker stayed idle." };
+  if (!job) return { ok: true as const, message: studioMessage || "No job is waiting. The worker stayed idle." };
   const rendered = await input.renderJob(job);
   const reported = await fetchImpl(`${root}/api/worker/result`, {
     method: "POST",

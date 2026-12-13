@@ -1,0 +1,250 @@
+{
+ "intro": "Now, let's sing our friends poem! Sing along with us!",
+ "duration": 59.2,
+ "beat": 0.5,
+ "lines": [
+  {
+   "who": "Faisal",
+   "text": "Faisal and Bunny, here we go!",
+   "kinds": [
+    "faisal",
+    "rabbit"
+   ],
+   "start": 1.0,
+   "end": 5.0,
+   "words": [
+    1.0,
+    1.75,
+    2.0,
+    3.0,
+    3.5,
+    4.0
+   ]
+  },
+  {
+   "who": "Bunny",
+   "text": "Sing with us, and say hello!",
+   "kinds": [],
+   "start": 5.0,
+   "end": 9.0,
+   "words": [
+    5.0,
+    5.5,
+    6.0,
+    6.5,
+    7.0,
+    7.5
+   ]
+  },
+  {
+   "who": "Faisal",
+   "text": "MooMoo the cow, and Gigi the goat,",
+   "kinds": [
+    "cow",
+    "goat"
+   ],
+   "start": 9.0,
+   "end": 13.0,
+   "words": [
+    9.0,
+    9.75,
+    10.0,
+    10.75,
+    11.0,
+    11.75,
+    12.0
+   ]
+  },
+  {
+   "who": "Bunny",
+   "text": "Fluffy the sheep, in her woolly coat!",
+   "kinds": [
+    "sheep"
+   ],
+   "start": 13.0,
+   "end": 17.0,
+   "words": [
+    13.0,
+    13.75,
+    14.0,
+    14.75,
+    15.0,
+    15.5,
+    16.0
+   ]
+  },
+  {
+   "who": "Faisal",
+   "text": "Sandy the camel, Star the horse,",
+   "kinds": [
+    "camel",
+    "horse"
+   ],
+   "start": 17.0,
+   "end": 21.0,
+   "words": [
+    17.0,
+    17.75,
+    18.0,
+    19.0,
+    19.5,
+    20.0
+   ]
+  },
+  {
+   "who": "Bunny",
+   "text": "Kitty the cat comes too, of course!",
+   "kinds": [
+    "cat"
+   ],
+   "start": 21.0,
+   "end": 25.0,
+   "words": [
+    21.0,
+    21.75,
+    22.0,
+    22.5,
+    23.0,
+    23.5,
+    24.0
+   ]
+  },
+  {
+   "who": "Faisal",
+   "text": "Dolly the duck, and Cherry the hen,",
+   "kinds": [
+    "duck",
+    "chicken"
+   ],
+   "start": 25.0,
+   "end": 29.0,
+   "words": [
+    25.0,
+    25.75,
+    26.0,
+    26.75,
+    27.0,
+    27.75,
+    28.0
+   ]
+  },
+  {
+   "who": "Bunny",
+   "text": "Gassy the goose says hello again!",
+   "kinds": [
+    "goose"
+   ],
+   "start": 29.0,
+   "end": 33.0,
+   "words": [
+    29.0,
+    29.75,
+    30.0,
+    30.75,
+    31.0,
+    31.75
+   ]
+  },
+  {
+   "who": "Faisal",
+   "text": "Polly the parrot, Chirpy the bird,",
+   "kinds": [
+    "parrot",
+    "bird"
+   ],
+   "start": 33.0,
+   "end": 37.0,
+   "words": [
+    33.0,
+    33.75,
+    34.0,
+    35.0,
+    35.75,
+    36.0
+   ]
+  },
+  {
+   "who": "Bunny",
+   "text": "Bunny the rabbit, have you heard?",
+   "kinds": [
+    "rabbit"
+   ],
+   "start": 37.0,
+   "end": 41.0,
+   "words": [
+    37.0,
+    37.75,
+    38.0,
+    39.0,
+    39.5,
+    40.0
+   ]
+  },
+  {
+   "who": "Faisal",
+   "text": "We learned something new today!",
+   "kinds": [],
+   "start": 41.0,
+   "end": 45.0,
+   "words": [
+    41.0,
+    41.5,
+    42.0,
+    43.0,
+    43.5
+   ]
+  },
+  {
+   "who": "Bunny",
+   "text": "Faisal and Bunny, hip hip hooray!",
+   "kinds": [
+    "faisal",
+    "rabbit"
+   ],
+   "start": 45.0,
+   "end": 49.0,
+   "words": [
+    45.0,
+    45.75,
+    46.0,
+    47.0,
+    47.5,
+    48.0
+   ]
+  },
+  {
+   "who": "Faisal",
+   "text": "Clap your hands and sing with me,",
+   "kinds": [],
+   "start": 49.0,
+   "end": 53.0,
+   "words": [
+    49.0,
+    49.5,
+    50.0,
+    50.5,
+    51.0,
+    51.5,
+    52.0
+   ]
+  },
+  {
+   "who": "Bunny",
+   "text": "Faisal and Bunny, one, two, three!",
+   "kinds": [
+    "faisal",
+    "rabbit"
+   ],
+   "start": 53.0,
+   "end": 57.0,
+   "words": [
+    53.0,
+    53.75,
+    54.0,
+    55.0,
+    55.5,
+    56.0
+   ]
+  }
+ ]
+}

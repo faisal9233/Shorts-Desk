@@ -249,7 +249,74 @@ export function claimLaptopJob(db: StudioDb, now = new Date()) {
   const run = toRun(row);
   setStep(db, run.id, "voice", "active", "The laptop worker is recording the voices.", now);
   writeReport(db, run.id, now);
-  return { runId: run.id, topic: topicByNo(run.topicNo), script: run.output.script, meta: run.output.meta, thumbnailSvg: run.output.thumbnailSvg };
+  return { runId: run.id, day: run.dayKey, topic: topicByNo(run.topicNo), script: run.output.script, meta: run.output.meta, thumbnailSvg: run.output.thumbnailSvg };
+}
+
+// ---------------- the laptop keeps the desk's memory ----------------
+// Render's free disk is wiped on every restart. The laptop keeps each job it got,
+// so after a restart the desk learns its runs back from the laptop instead of starting over.
+
+export type LaptopRunState = "rendering" | "made" | "published" | "failed";
+export type LaptopRun = { runId: string; day: string; topicNo: number; state: LaptopRunState; youtubeUrl?: string; facebookUrl?: string; seconds?: number };
+export type LaptopJob = { runId: string; day: string; topic: { no: number }; script?: VideoScript; meta?: VideoMeta; thumbnailSvg?: string };
+
+/** Runs the laptop has that this desk does not know (it restarted since). */
+export function missingLaptopRuns(db: StudioDb, runs: LaptopRun[]) {
+  return runs.filter((run) => !getRun(db, run.runId) && !runForDay(db, run.day)).map((run) => run.runId);
+}
+
+export function restoreLaptopRun(db: StudioDb, env: StudioEnv, job: LaptopJob, laptop: LaptopRun, now = new Date()) {
+  if (getRun(db, job.runId) || runForDay(db, job.day)) return false;
+  const topic = topicByNo(job.topic.no);
+  if (!topic || !job.script || !job.meta) return false;
+  const status: RunStatus = laptop.state === "rendering" ? "working" : laptop.state;
+  db.prepare("INSERT INTO runs (id, day_key, topic_no, status, started_at, finished_at) VALUES (?, ?, ?, ?, ?, ?)").run(
+    job.runId,
+    job.day,
+    topic.no,
+    status,
+    now.toISOString(),
+    status === "published" ? now.toISOString() : null,
+  );
+  saveOutput(db, job.runId, {
+    script: job.script,
+    meta: job.meta,
+    thumbnailSvg: job.thumbnailSvg,
+    ...(laptop.seconds ? { video: { file: "video.mp4", seconds: laptop.seconds } } : {}),
+    ...(laptop.youtubeUrl ? { youtubeUrl: laptop.youtubeUrl } : {}),
+    ...(laptop.facebookUrl ? { facebookUrl: laptop.facebookUrl } : {}),
+  });
+  for (const agent of ["topic", "script", "seo", "thumbnail"] as const) setStep(db, job.runId, agent, "done", "Done before the desk restarted (kept on the laptop).", now);
+  const made = laptop.state === "made" || laptop.state === "published";
+  if (laptop.state === "failed") {
+    setStep(db, job.runId, "animation", "failed", "The laptop render failed before the desk restarted.", now);
+  } else {
+    setStep(db, job.runId, "voice", made ? "done" : "active", made ? "Recorded on the laptop." : "The laptop is making this video.", now);
+    setStep(db, job.runId, "animation", made ? "done" : "waiting", made ? "Rendered on the laptop." : "The laptop is making this video.", now);
+    setStep(db, job.runId, "quality", made ? "done" : "waiting", made ? "Passed on the laptop." : "Checks the finished video.", now);
+  }
+  setStep(db, job.runId, "youtube", laptop.youtubeUrl ? "done" : "waiting", laptop.youtubeUrl ? `Uploaded: ${laptop.youtubeUrl}` : env.youtubeConnected ? "Uploads when the video passes the quality check." : "YouTube is not connected yet.", now);
+  setStep(db, job.runId, "facebook", laptop.facebookUrl ? "done" : "waiting", laptop.facebookUrl ? `Posted: ${laptop.facebookUrl}` : env.facebookConnected ? "Publishes when the video passes the quality check." : "Facebook is not connected yet.", now);
+  setStep(db, job.runId, "head", status === "published" ? "done" : "active", "Brought back from the laptop after the desk restarted.", now);
+  setTopic(db, topic.no, status === "published" ? "done" : "in_progress", job.runId, now, { youtube: laptop.youtubeUrl, facebook: laptop.facebookUrl });
+  writeReport(db, job.runId, now);
+  return true;
+}
+
+/**
+ * The laptop asks for work. Runs the desk forgot come back first; then, when the laptop is free,
+ * today's video starts by itself (one a day) and is handed over.
+ */
+export function laptopNext(db: StudioDb, env: StudioEnv, input: { busy: boolean; runs: LaptopRun[] }, now = new Date()) {
+  const missing = missingLaptopRuns(db, input.runs);
+  if (missing.length || input.busy) return { job: null, missing };
+  const waiting = claimLaptopJob(db, now);
+  if (waiting) return { job: waiting, missing };
+  if (!runForDay(db, dayKey(now)) && nextTopic(db)) {
+    startToday(db, env, now);
+    return { job: claimLaptopJob(db, now), missing };
+  }
+  return { job: null, missing };
 }
 
 export type WorkerUpdate = {

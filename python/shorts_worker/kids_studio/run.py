@@ -1,0 +1,93 @@
+"""Makes one studio video on the laptop and reports each step to the desk.
+
+    python -m shorts_worker.kids_studio.run --job data/studio/<run>/job.json
+
+The desk address and WORKER_TOKEN come from the environment (the worker passes them in).
+The token is only sent to the desk, never printed.
+"""
+import argparse, importlib, json, os, subprocess, sys, time, traceback, urllib.request
+
+PACKAGES = {"numpy": "numpy", "PIL": "pillow", "cv2": "opencv-python-headless", "scipy": "scipy", "piper": "piper-tts"}
+
+
+def ensure_packages(log=print):
+    missing = []
+    for module, package in PACKAGES.items():
+        try: importlib.import_module(module)
+        except ImportError: missing.append(package)
+    if missing:
+        log("Installing " + ", ".join(missing) + " (one time).")
+        subprocess.run([sys.executable, "-m", "pip", "install", "--user", "--quiet", *missing], check=True)
+        importlib.invalidate_caches()
+
+
+class Reporter:
+    def __init__(self, run_id):
+        self.run_id = run_id
+        self.url = (os.environ.get("SHORTS_DESK_URL") or "").rstrip("/")
+        self.token = os.environ.get("WORKER_TOKEN") or ""
+        self.last = {}
+
+    def send(self, agent, status, message, **extra):
+        print(f"[{agent}] {status}: {message}", flush=True)
+        if not self.url or not self.token: return
+        body = json.dumps({"runId": self.run_id, "agent": agent, "status": status, "message": message[:1900], **extra}).encode()
+        req = urllib.request.Request(f"{self.url}/api/studio/worker/report", data=body, method="POST",
+                                     headers={"authorization": f"Bearer {self.token}", "content-type": "application/json"})
+        try: urllib.request.urlopen(req, timeout=30).read()
+        except Exception as error: print(f"The desk did not take the report: {type(error).__name__}", flush=True)
+
+    def progress(self, agent, pct, message):
+        now = time.time(); last = self.last.get(agent, 0)
+        if pct >= 100 or now - last > 90:
+            self.last[agent] = now; self.send(agent, "active", message)
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--job", required=True)
+    ap.add_argument("--root", default=os.environ.get("SHORTS_DESK_ROOT") or os.getcwd())
+    args = ap.parse_args(argv)
+    job = json.load(open(args.job, encoding="utf-8"))
+    work = os.path.dirname(os.path.abspath(args.job))
+    rep = Reporter(job["runId"])
+    status_file = os.path.join(work, "status.json")
+    def finish(state, **extra):
+        json.dump({"state": state, "at": time.time(), **extra}, open(status_file, "w"))
+    try:
+        rep.send("voice", "active", "Getting the voices ready on the laptop.")
+        ensure_packages()
+        from .episode import Episode, quality_check
+        from .voices import Voices
+        voices = Voices(os.path.join(args.root, "data", "voices"), os.path.join(args.root, "data", "voice-cache"))
+        ep = Episode(job, work, voices, progress=lambda stage, pct, msg: rep.progress(stage, pct, msg))
+        ep.synth_all(); ep.mix_audio()
+        rep.send("voice", "done", f"Recorded every line in the characters' voices. The episode is {ep.total / 60:.1f} minutes.")
+        rep.send("animation", "active", "Animating Faisal and the friends.")
+        ep.prepare_pictures()
+        thumb = ep.thumbnail(os.path.join(work, "thumbnail.png"))
+        video = ep.render(os.path.join(work, "video.mp4"))
+        rep.send("animation", "done", f"Rendered the 1920x1080 video ({ep.total / 60:.1f} minutes).")
+        rep.send("quality", "active", "Checking length, sound level and picture.")
+        qc = quality_check(video)
+        if not qc["ok"]:
+            rep.send("quality", "failed", " ".join(qc["problems"]))
+            finish("failed", reason=" ".join(qc["problems"]))
+            return 1
+        rep.send("quality", "done", f"Passed: {qc['seconds'] / 60:.1f} minutes, {qc['lufs']} LUFS, 1920x1080.", video={"file": os.path.basename(video), "seconds": qc["seconds"]})
+        for spare in ("mix_raw.wav", "poem.wav", "mix.wav"):
+            try: os.remove(os.path.join(work, spare))
+            except OSError: pass
+        finish("done", video=video, thumbnail=thumb, seconds=qc["seconds"])
+        return 0
+    except Exception as error:
+        traceback.print_exc()
+        reason = f"{type(error).__name__}: {error}"[:600]
+        stage = "voice" if not os.path.exists(os.path.join(work, "mix.wav")) else ("animation" if not os.path.exists(os.path.join(work, "video.mp4")) else "quality")
+        rep.send(stage, "failed", reason)
+        finish("failed", reason=reason)
+        return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

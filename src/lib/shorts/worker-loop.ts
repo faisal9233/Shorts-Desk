@@ -18,6 +18,7 @@ export async function runDeskLoop(input: {
   resetAck?: () => { id: string; failures: string[] } | null;
   readMirror?: () => unknown;
   writeMirror?: (payload: string) => void;
+  studioTick?: () => Promise<string>;
   poll?: typeof pollDesk;
   sleep?: (ms: number) => Promise<void>;
   continueLoop?: () => boolean;
@@ -46,6 +47,7 @@ export async function runDeskLoop(input: {
         resetAck: input.resetAck,
         readMirror: input.readMirror,
         writeMirror: input.writeMirror,
+        studioTick: input.studioTick,
       });
       wait = FIRST_WAIT_MS;
       input.onActivity?.("idle");
