@@ -4,6 +4,7 @@ import { PageHead } from "@/components/studio/bits";
 import { FacebookControls } from "@/components/studio/facebook-controls";
 import { Badge } from "@/components/ui/badge";
 import { pageDesk } from "@/lib/shorts/access";
+import { INSTALLER_VERSION } from "@/lib/shorts/installer";
 import { FACEBOOK_CALLBACK_PATH } from "@/lib/studio/facebook";
 import { studioContext, withStudio } from "@/lib/studio/service";
 
@@ -90,10 +91,19 @@ export default async function SocialPage({ searchParams }: { searchParams: Promi
         </div>
       </section>
 
-      <section className="flex items-center justify-between rounded-2xl border border-line bg-white p-4 text-sm">
+      <section className="flex items-start justify-between gap-3 rounded-2xl border border-line bg-white p-4 text-sm">
         <div>
           <p className="font-medium">Laptop worker</p>
-          <p className="text-muted">The laptop makes the voice and animation, then uploads the video.</p>
+          <p className="text-muted">The laptop makes the voice and animation, keeps a backup of both connections, then uploads the video.</p>
+          {worker.label !== "Running" ? (
+            <p className="mt-2 text-muted">
+              On the Windows laptop, open this site and click{" "}
+              <a className="font-medium text-foreground underline" href="/api/worker/installer">
+                Download installer {INSTALLER_VERSION}
+              </a>
+              . Open the downloaded Install-Shorts-Desk-{INSTALLER_VERSION}.cmd file once. If Windows asks, choose Keep, then More info and Run anyway. Paste WORKER_TOKEN from Render only into that window.
+            </p>
+          ) : null}
         </div>
         <Badge tone={worker.label === "Running" ? "good" : worker.label === "Offline" ? "bad" : "warn"}>{worker.label}</Badge>
       </section>
