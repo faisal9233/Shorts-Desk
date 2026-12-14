@@ -3,6 +3,7 @@ import { deskJson } from "@/lib/shorts/access";
 import { workerAuthorized } from "@/lib/shorts/worker-link";
 import { claimLaptopJob, laptopNext, restoreLaptopRun } from "@/lib/studio/engine";
 import { studioContext, withStudio } from "@/lib/studio/service";
+import { STUDIO_RESET_ID } from "@/lib/studio/studio-runner";
 
 const LaptopRun = z.object({
   runId: z.string().regex(/^[\w-]{1,80}$/),
@@ -16,6 +17,7 @@ const LaptopRun = z.object({
 
 const Ask = z.object({
   busy: z.boolean(),
+  resetAck: z.string().max(80).optional(),
   runs: z.array(LaptopRun).max(40),
   restore: z
     .array(
@@ -53,13 +55,16 @@ export async function POST(request: Request) {
   if (!parsed.success) return deskJson({ ok: false, message: "The request was not in the expected shape." }, 400);
   const result = withStudio((db) => {
     const { env } = studioContext(db);
-    const byId = new Map(parsed.data.runs.map((run) => [run.runId, run]));
+    // A laptop that has not done the latest fresh start may still hold old runs: never take them back.
+    const current = parsed.data.resetAck === STUDIO_RESET_ID;
+    const runs = current ? parsed.data.runs : [];
+    const byId = new Map(runs.map((run) => [run.runId, run]));
     let restored = 0;
-    for (const job of parsed.data.restore || []) {
+    for (const job of current ? parsed.data.restore || [] : []) {
       const laptop = byId.get(job.runId);
       if (laptop && restoreLaptopRun(db, env, job, laptop)) restored += 1;
     }
-    return { restored, ...laptopNext(db, env, { busy: parsed.data.busy, runs: parsed.data.runs }) };
+    return { restored, ...laptopNext(db, env, { busy: parsed.data.busy, runs }) };
   });
   return deskJson({ ok: true, ...result });
 }

@@ -4,7 +4,7 @@ import { join } from "path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { openStudioDb, type StudioDb } from "@/lib/studio/db";
 import { getRun, laptopNext, listRuns, restoreLaptopRun, startToday, stepsOf, topicStatus, type StudioEnv } from "@/lib/studio/engine";
-import { publishFinal, studioPython, tickStudio } from "@/lib/studio/studio-runner";
+import { publishFinal, STUDIO_RESET_ID, studioPython, studioResetDone, tickStudio } from "@/lib/studio/studio-runner";
 
 const ENV: StudioEnv = { youtubeConnected: true, facebookConnected: true, workerOnline: true };
 const DAY1 = new Date("2026-12-13T06:00:00Z");
@@ -104,6 +104,7 @@ describe("laptop side", () => {
     const root = join(dir, "laptop");
     const runDir = join(root, "data", "studio", "run-2");
     mkdirSync(runDir, { recursive: true });
+    writeFileSync(join(root, "data", "studio-reset.json"), JSON.stringify({ id: STUDIO_RESET_ID }));
     writeFileSync(join(runDir, "job.json"), JSON.stringify({ runId: "run-2", day: "2026-12-13", topic: { no: 9 }, script: {}, meta: {} }));
     writeFileSync(join(runDir, "started.json"), JSON.stringify({ pid: 99, at: 0, starts: 1 }));
     let started = 0;
@@ -133,6 +134,22 @@ describe("laptop side", () => {
     await tickStudio({ deskUrl: "https://desk.example", token: TOKEN, root, fetchImpl: desk.fetchImpl, publish, now: 1_000_000 + 11 * 60_000 });
     expect(published).toEqual(["run-2", "run-2"]);
     expect(existsSync(join(runDir, "published.json"))).toBe(true);
+  });
+
+  it("throws away old runs once for a fresh start, and the desk ignores a laptop that has not", async () => {
+    const root = join(dir, "laptop");
+    const old = join(root, "data", "studio", "old-run");
+    mkdirSync(old, { recursive: true });
+    writeFileSync(join(old, "job.json"), JSON.stringify({ runId: "old-run", day: "2026-12-12", topic: { no: 1 } }));
+    writeFileSync(join(old, "status.json"), JSON.stringify({ state: "done", video: join(old, "video.mp4") }));
+    const desk = fakeDesk([]);
+    const message = await tickStudio({ deskUrl: "https://desk.example", token: TOKEN, root, fetchImpl: desk.fetchImpl, alive: () => false });
+    expect(message).toContain("removed 1 old run");
+    expect(existsSync(old)).toBe(false);
+    expect(studioResetDone(root)).toBe(true);
+    expect(desk.calls.at(-1)!.body).toMatchObject({ resetAck: STUDIO_RESET_ID, runs: [] });
+    const again = await tickStudio({ deskUrl: "https://desk.example", token: TOKEN, root, fetchImpl: desk.fetchImpl, alive: () => false });
+    expect(again).not.toContain("removed");
   });
 
   it("counts an upload the platform already has as finished", () => {

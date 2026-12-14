@@ -1,4 +1,4 @@
-import { spawn } from "child_process";
+import { spawn, spawnSync } from "child_process";
 import { closeSync, existsSync, mkdirSync, openSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from "fs";
 import { join } from "path";
 import { publishStudioRun } from "./uploaders";
@@ -8,6 +8,52 @@ import { publishStudioRun } from "./uploaders";
  * it keeps one Python render running at a time, restarts a render the laptop lost (sleep, reboot),
  * asks the desk for the next job when nothing is running, and uploads finished videos.
  */
+
+/**
+ * Changing this id makes every laptop throw away its studio runs once (videos made or being made),
+ * so the studio starts fresh from topic #1. The desk ignores runs from a laptop that has not done it yet.
+ */
+export const STUDIO_RESET_ID = "2026-12-14-fresh-start";
+
+export function studioResetPath(root: string) {
+  return join(root, "data", "studio-reset.json");
+}
+
+export function studioResetDone(root: string) {
+  try {
+    return (JSON.parse(readFileSync(studioResetPath(root), "utf8")) as { id?: string }).id === STUDIO_RESET_ID;
+  } catch {
+    return false;
+  }
+}
+
+function stopRender(pid: number) {
+  if (!Number.isInteger(pid) || pid <= 0) return;
+  try {
+    if (process.platform === "win32") spawnSync("taskkill", ["/PID", String(pid), "/T", "/F"], { windowsHide: true });
+    else process.kill(pid, "SIGTERM");
+  } catch {
+    // Already stopped.
+  }
+}
+
+/** Stops any studio render and deletes every studio run kept on this laptop. Returns how many runs were removed. */
+export function resetStudioFolder(root: string, alive: (pid: number) => boolean = processAlive) {
+  const folder = studioFolder(root);
+  let removed = 0;
+  if (existsSync(folder)) {
+    for (const name of readdirSync(folder)) {
+      const dir = join(folder, name);
+      const started = readJson<Started>(join(dir, "started.json"));
+      if (started && alive(started.pid)) stopRender(started.pid);
+      rmSync(dir, { recursive: true, force: true });
+      removed += 1;
+    }
+  }
+  mkdirSync(join(root, "data"), { recursive: true });
+  writeJson(studioResetPath(root), { id: STUDIO_RESET_ID });
+  return removed;
+}
 
 export const PUBLISH_RETRY_MS = 10 * 60_000;
 const MAX_STARTS = 3;
@@ -90,6 +136,7 @@ export async function tickStudio(input: {
   const deskUrl = input.deskUrl.replace(/\/$/, "");
   const headers = { authorization: `Bearer ${input.token}`, "content-type": "application/json" };
   const folder = studioFolder(input.root);
+  const resetMessage = studioResetDone(input.root) ? "" : `Studio: started fresh; removed ${resetStudioFolder(input.root, alive)} old run(s) from this laptop.`;
   mkdirSync(folder, { recursive: true });
 
   const start = (runDir: string, previous: Started | null) => {
@@ -105,7 +152,7 @@ export async function tickStudio(input: {
     return true;
   };
 
-  const messages: string[] = [];
+  const messages: string[] = resetMessage ? [resetMessage] : [];
   let busy = false;
   const runs = readdirSync(folder)
     .map((name) => join(folder, name))
@@ -159,7 +206,7 @@ export async function tickStudio(input: {
     const response = await fetchImpl(`${deskUrl}/api/studio/worker/next`, {
       method: "POST",
       headers,
-      body: JSON.stringify({ busy, runs: recent.map((run) => run.laptop), ...(restore.length ? { restore } : {}) }),
+      body: JSON.stringify({ busy, resetAck: STUDIO_RESET_ID, runs: recent.map((run) => run.laptop), ...(restore.length ? { restore } : {}) }),
     });
     if (!response.ok) return null;
     return (await response.json().catch(() => null)) as { job?: LaptopJobFile | null; missing?: string[]; restored?: number } | null;
