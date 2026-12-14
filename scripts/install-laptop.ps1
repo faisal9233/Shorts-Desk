@@ -268,6 +268,12 @@ function Update-ApprovedRepo([string]$Root) {
   }
   $status = @(Invoke-PublicGit -C $Root status --porcelain)
   $tracked = @($status | Where-Object { $_ -and -not $_.StartsWith("??") })
+  if ($tracked.Count -gt 0 -and @($tracked | Where-Object { $_ -ne " M package-lock.json" }).Count -eq 0) {
+    # npm rewrote the lock file; that is not an owner's edit.
+    Invoke-PublicGit -C $Root checkout -- package-lock.json | Out-Null
+    $status = @(Invoke-PublicGit -C $Root status --porcelain)
+    $tracked = @($status | Where-Object { $_ -and -not $_.StartsWith("??") })
+  }
   if ($tracked.Count -gt 0) {
     Write-Host "Local edits were left in place. Settings and videos were not replaced."
     return

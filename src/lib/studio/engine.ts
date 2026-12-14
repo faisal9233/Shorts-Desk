@@ -269,7 +269,8 @@ export function restoreLaptopRun(db: StudioDb, env: StudioEnv, job: LaptopJob, l
   if (getRun(db, job.runId) || runForDay(db, job.day)) return false;
   const topic = topicByNo(job.topic.no);
   if (!topic || !job.script || !job.meta) return false;
-  const status: RunStatus = laptop.state === "rendering" ? "working" : laptop.state;
+  // A failed laptop render is retried by the laptop, so the run stays open ("working") until it is made.
+  const status: RunStatus = laptop.state === "rendering" || laptop.state === "failed" ? "working" : laptop.state;
   db.prepare("INSERT INTO runs (id, day_key, topic_no, status, started_at, finished_at) VALUES (?, ?, ?, ?, ?, ?)").run(
     job.runId,
     job.day,
