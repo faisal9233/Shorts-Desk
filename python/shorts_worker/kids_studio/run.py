@@ -55,11 +55,12 @@ def main(argv=None):
     def finish(state, **extra):
         json.dump({"state": state, "at": time.time(), **extra}, open(status_file, "w"))
     try:
-        rep.send("voice", "active", "Getting the voices ready on the laptop.")
-        ensure_packages()
+        rep.send("voice", "active", "Python started on the laptop. Getting the voices ready.")
+        tell = lambda message: rep.send("voice", "active", message)
+        ensure_packages(log=lambda message: tell(message + " The first time this can take 10-20 minutes."))
         from .episode import Episode, quality_check
         from .voices import Voices
-        voices = Voices(os.path.join(args.root, "data", "voices"), os.path.join(args.root, "data", "voice-cache"))
+        voices = Voices(os.path.join(args.root, "data", "voices"), os.path.join(args.root, "data", "voice-cache"), log=tell)
         ep = Episode(job, work, voices, progress=lambda stage, pct, msg: rep.progress(stage, pct, msg))
         ep.synth_all(); ep.mix_audio()
         rep.send("voice", "done", f"Recorded every line in the characters' voices. The episode is {ep.total / 60:.1f} minutes.")
