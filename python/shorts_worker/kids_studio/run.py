@@ -18,7 +18,16 @@ def ensure_packages(log=print):
     if missing:
         log("Installing " + ", ".join(missing) + " (one time).")
         subprocess.run([sys.executable, "-m", "pip", "install", "--user", "--quiet", *missing], check=True)
+        # A user package folder created just now is not on this process's path yet (Windows): add it.
+        import site
+        for folder in [site.getusersitepackages(), *getattr(site, "getsitepackages", lambda: [])()]:
+            if os.path.isdir(folder) and folder not in sys.path: site.addsitedir(folder)
         importlib.invalidate_caches()
+        still = []
+        for module, package in PACKAGES.items():
+            try: importlib.import_module(module)
+            except ImportError: still.append(package)
+        if still: raise RuntimeError("Installed, but Python still cannot load " + ", ".join(still) + ". It will try again in a few minutes.")
 
 
 class Reporter:

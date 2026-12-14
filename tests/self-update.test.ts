@@ -249,3 +249,12 @@ describe("automatic Shorts Desk updates", () => {
     expect(decideAfterExit({ code: 0, uptimeMs: 100, justUpdated: false, graceMs: 20_000 })).toBe("restart");
   });
 });
+
+describe("lock file rewritten by npm", () => {
+  it("is not treated as an owner's edit", async () => {
+    const { onlyLockfileEdited } = await import("@/lib/shorts/self-update");
+    expect(onlyLockfileEdited(" M package-lock.json\n?? notes.txt\n")).toBe(true);
+    expect(onlyLockfileEdited(" M package-lock.json\n M src/worker.ts\n")).toBe(false);
+    expect(onlyLockfileEdited("?? notes.txt\n")).toBe(false);
+  });
+});

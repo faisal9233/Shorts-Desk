@@ -57,10 +57,11 @@ export function resetStudioFolder(root: string, alive: (pid: number) => boolean 
 
 export const PUBLISH_RETRY_MS = 10 * 60_000;
 const MAX_STARTS = 3;
+const RETRY_FAILED_MS = 2 * 60_000;
 const KEEP_VIDEO_DAYS = 7;
 
 type Started = { pid: number; at: number; starts: number };
-type Status = { state: "done" | "failed"; video?: string; thumbnail?: string; seconds?: number; reason?: string };
+type Status = { state: "done" | "failed"; at?: number; video?: string; thumbnail?: string; seconds?: number; reason?: string };
 type LaptopJobFile = { runId: string; day?: string; topic?: { no: number } } & Record<string, unknown>;
 type LaptopRunReport = { runId: string; day: string; topicNo: number; state: "rendering" | "made" | "published" | "failed"; seconds?: number; youtubeUrl?: string; facebookUrl?: string };
 type Published = { at: number; final: boolean; results: Array<{ platform: string; ok: boolean; message: string; url?: string }> };
@@ -175,6 +176,14 @@ export async function tickStudio(input: {
     if (!job?.runId) continue;
     const runId = job.runId;
     let status = readJson<Status>(join(runDir, "status.json"));
+    // A render Python gave up on (a first-time install, a lost download) is tried again a little later, up to MAX_STARTS.
+    if (status?.state === "failed" && typeof status.at === "number") {
+      const tries = readJson<Started>(join(runDir, "started.json"))?.starts || 0;
+      if (tries < MAX_STARTS && now - status.at * 1000 >= RETRY_FAILED_MS) {
+        rmSync(join(runDir, "status.json"), { force: true });
+        status = null;
+      }
+    }
     const published = readJson<Published>(join(runDir, "published.json"));
     if (status?.state === "done") {
       const video = status.video || join(runDir, "video.mp4");

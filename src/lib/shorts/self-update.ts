@@ -68,6 +68,11 @@ export function protectedUpdatePath(file: string) {
   return /(^|\/)(credentials|client_secret|token)\b/i.test(path);
 }
 
+export function onlyLockfileEdited(porcelain: string) {
+  const tracked = porcelain.split(/\r?\n/).filter((line) => line.length > 0 && !line.startsWith("??"));
+  return tracked.length > 0 && tracked.every((line) => /^ M package-lock\.json$/.test(line));
+}
+
 export function hasTrackedEdits(porcelain: string) {
   return porcelain.split(/\r?\n/).some((line) => line.length > 0 && !line.startsWith("??"));
 }
@@ -139,8 +144,14 @@ export async function planDeskUpdate(
     });
     return { action: "blocked", message: embedded ? EMBEDDED : WRONG_REPO };
   }
-  const status = await git(cwd, ["status", "--porcelain"]);
+  let status = await git(cwd, ["status", "--porcelain"]);
   if (status.code !== 0) return { action: "blocked", message: DIRTY };
+  if (onlyLockfileEdited(status.stdout)) {
+    // npm rewrites package-lock.json on some laptops; that is not an owner's edit, so it must not stop updates.
+    await git(cwd, ["checkout", "--", "package-lock.json"]);
+    status = await git(cwd, ["status", "--porcelain"]);
+    if (status.code !== 0) return { action: "blocked", message: DIRTY };
+  }
   if (hasTrackedEdits(status.stdout)) {
     const worktree = await git(cwd, ["diff", "--ignore-cr-at-eol", "--quiet"]);
     const staged = await git(cwd, ["diff", "--cached", "--ignore-cr-at-eol", "--quiet"]);

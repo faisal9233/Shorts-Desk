@@ -152,6 +152,28 @@ describe("laptop side", () => {
     expect(again).not.toContain("removed");
   });
 
+  it("tries a failed render again after two minutes, up to three starts", async () => {
+    const root = join(dir, "laptop");
+    const runDir = join(root, "data", "studio", "run-3");
+    mkdirSync(runDir, { recursive: true });
+    writeFileSync(join(root, "data", "studio-reset.json"), JSON.stringify({ id: STUDIO_RESET_ID }));
+    writeFileSync(join(runDir, "job.json"), JSON.stringify({ runId: "run-3", day: "2026-12-15", topic: { no: 1 } }));
+    writeFileSync(join(runDir, "started.json"), JSON.stringify({ pid: 5, at: 0, starts: 1 }));
+    writeFileSync(join(runDir, "status.json"), JSON.stringify({ state: "failed", at: 1000, reason: "ModuleNotFoundError: No module named 'cv2'" }));
+    let started = 0;
+    const desk = fakeDesk([]);
+    const tick = (now: number) => tickStudio({ deskUrl: "https://desk.example", token: TOKEN, root, fetchImpl: desk.fetchImpl, spawnRender: () => (started += 1, 9), alive: () => false, now });
+    await tick(1000 * 1000 + 60_000);
+    expect(started).toBe(0);
+    await tick(1000 * 1000 + 3 * 60_000);
+    expect(started).toBe(1);
+    expect(existsSync(join(runDir, "status.json"))).toBe(false);
+    writeFileSync(join(runDir, "status.json"), JSON.stringify({ state: "failed", at: 2000, reason: "again" }));
+    writeFileSync(join(runDir, "started.json"), JSON.stringify({ pid: 5, at: 0, starts: 3 }));
+    await tick(2000 * 1000 + 10 * 60_000);
+    expect(started).toBe(1);
+  });
+
   it("counts an upload the platform already has as finished", () => {
     expect(publishFinal([{ platform: "youtube", ok: false, message: "This video is already uploaded there." }, { platform: "facebook", ok: true, message: "Posted." }])).toBe(true);
     expect(publishFinal([{ platform: "youtube", ok: false, message: "Uploads are locked." }])).toBe(false);
