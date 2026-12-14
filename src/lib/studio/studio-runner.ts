@@ -147,7 +147,15 @@ export async function tickStudio(input: {
       env: { ...env, SHORTS_DESK_URL: deskUrl, WORKER_TOKEN: input.token, SHORTS_DESK_ROOT: input.root, PYTHONIOENCODING: "utf-8", PYTHONUNBUFFERED: "1" },
       logFile: join(runDir, "render.log"),
     });
-    if (!pid) return false;
+    if (!pid) {
+      const runId = readJson<{ runId?: string }>(join(runDir, "job.json"))?.runId || "";
+      void fetchImpl(`${deskUrl}/api/studio/worker/report`, {
+        method: "POST",
+        headers,
+        body: JSON.stringify({ runId, agent: "voice", status: "blocked", message: `The laptop could not start Python (${studioPython(env).join(" ")}). Run the installer again, or set SHORTS_PYTHON to python.exe.` }),
+      }).catch(() => undefined);
+      return false;
+    }
     writeJson(join(runDir, "started.json"), { pid, at: now, starts: (previous?.starts || 0) + 1 } satisfies Started);
     return true;
   };
