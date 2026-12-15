@@ -1,0 +1,970 @@
+#11
+@ Faisal: Today we are going on a jungle safari!
+@ Friend: Honk honk! Let's meet the wild animals!
+- Lion | The lion is the king of the jungle. Roar!
+- Tiger | A tiger has orange fur with black stripes.
+- Elephant | An elephant is the biggest land animal. It has a long trunk.
+- Monkey | A monkey swings from tree to tree and loves bananas.
+- Giraffe | A giraffe has a very long neck to eat leaves from tall trees.
+- Zebra | A zebra has black and white stripes. No two zebras are the same!
+- Hippo | A hippo loves to stay cool in the river all day.
+~ Lion, tiger, elephant too!
+~ Monkey, giraffe, zebra, who are you?
+~ On a jungle safari, we go, we go!
+~ Wild animals, hello, hello!
+? Who is the king of the jungle? | Lion | Zebra | Monkey
+? Which animal has a very long neck? | Giraffe | Tiger | Hippo
+? Which animal has a long trunk? | Elephant | Lion | Monkey
+r Today we met the lion, tiger, elephant, monkey, giraffe, zebra and hippo on our jungle safari!
+
+#12
+@ Faisal: Today we will learn about the four seasons!
+@ Friend: Squawk! Every season is special!
+- Spring | In spring, flowers bloom and baby animals are born.
+- Summer | In summer, the sun is hot. We drink water and eat mangoes!
+- Autumn | In autumn, leaves turn orange and brown, and fall from the trees.
+- Winter | In winter, it is cold. We wear warm sweaters and caps.
+- Rain | In the monsoon, it rains a lot. We need an umbrella!
+- Clothes | We wear light clothes in summer and warm clothes in winter.
+~ Spring has flowers, summer is hot!
+~ Autumn leaves fall, winter is cold a lot!
+~ Four seasons, round and round!
+~ Every season, joy is found!
+? When do leaves fall from trees? | Autumn | Spring | Summer
+? When is it very cold? | Winter | Summer | Spring
+? When do flowers bloom? | Spring | Winter | Autumn
+r Today we learned the four seasons: spring, summer, autumn and winter!
+
+#13
+@ Faisal: Three, two, one, blast off! Today we go to space!
+@ Friend: Tweet tweet! I want to see the stars!
+- Rocket | A rocket is very fast. It carries astronauts into space.
+- Astronaut | An astronaut wears a space suit and a helmet.
+- Earth | Earth is our home planet. It has land, water and air.
+- Moon | The moon goes around the Earth. Astronauts have walked on it!
+- Sun | The sun is a giant star. It gives us light and warmth.
+- Stars | Stars twinkle at night. They are very, very far away.
+- Planets | Planets go around the sun. Earth is one of them!
+~ Rocket, rocket, zoom so high!
+~ Past the moon and through the sky!
+~ Sun and stars and planets too!
+~ Space adventure, me and you!
+? What do astronauts fly in? | Rocket | Boat | Bus
+? What is our home planet? | Earth | Moon | Sun
+? What is the sun? | A star | A planet | A cloud
+r Today we flew a rocket past the moon, the sun, the stars and the planets!
+
+#14
+@ Faisal: Today we will meet the people who help us!
+@ Friend: Hop hop! Let's say thank you to our helpers!
+- Doctor | A doctor helps us when we are sick.
+- Teacher | A teacher helps us learn to read, write and count.
+- Police | A police officer keeps us safe.
+- Firefighter | A firefighter puts out fires with a big hose.
+- Farmer | A farmer grows the food we eat.
+- Postman | A postman brings letters and parcels to our home.
+- Shopkeeper | A shopkeeper sells us the things we need.
+~ Doctor, teacher, helping hands!
+~ Police and farmer, across the lands!
+~ Firefighter, splash, splash, splash!
+~ Thank you, helpers, in a flash!
+? Who helps us when we are sick? | Doctor | Farmer | Postman
+? Who puts out fires? | Firefighter | Teacher | Shopkeeper
+? Who grows our food? | Farmer | Police | Doctor
+r Today we met the doctor, teacher, police officer, firefighter, farmer, postman and shopkeeper!
+
+#15
+@ Faisal: Today let's learn about vehicles!
+@ Friend: Moo! Beep beep, here we go!
+- Car | A car has four wheels. Beep beep!
+- Bus | A bus carries many people. We take the bus to school.
+- Train | A train runs on tracks. Choo choo!
+- Plane | A plane flies high in the sky. Zoom!
+- Boat | A boat floats on water.
+- Bike | A bike has two wheels. We pedal to make it go!
+- Rickshaw | A rickshaw has three wheels. It goes tuk tuk tuk!
+~ Car goes beep, bus goes round!
+~ Train goes choo choo on the ground!
+~ Plane goes up and boat goes splash!
+~ Bike goes pedal, dash, dash, dash!
+? Which vehicle flies in the sky? | Plane | Train | Bus
+? Which vehicle runs on tracks? | Train | Boat | Bike
+? How many wheels does a bike have? | Two | Five | Ten
+r Today we learned car, bus, train, plane, boat, bike and rickshaw!
+
+#16
+@ Faisal: Today we will learn to stay safe on the road!
+@ Friend: Maa! Safety first, always!
+- Stop | Before we cross, we stop at the side of the road.
+- Look left | We look left for cars.
+- Look right | We look right for cars.
+- Look left again | Then we look left again, to be sure.
+- Zebra crossing | We cross the road at the zebra crossing, with its white stripes.
+- Hold hands | We hold a grown-up's hand when we cross.
+- Walk, don't run | We walk across the road. We never run.
+! Remember: stop, look left, look right, look left again, then cross with a grown-up.
+~ Stop and look, left and right!
+~ Hold a hand and hold it tight!
+~ Zebra crossing, walk, don't run!
+~ Road safety for everyone!
+? What do we do before we cross? | Stop and look | Run fast | Close our eyes
+? Where do we cross the road? | Zebra crossing | Anywhere | In the middle
+? Whose hand do we hold? | A grown-up's | Nobody's | A cat's
+r Today we learned: stop, look left, look right, and cross at the zebra crossing holding a grown-up's hand!
+
+#17
+@ Faisal: Today let's learn colors!
+@ Friend: Hop hop! The world is full of colors!
+- Red | An apple is red. A fire truck is red too!
+- Orange | An orange is orange. So is a carrot!
+- Yellow | The sun is yellow. A banana is yellow too!
+- Green | Grass is green. Leaves are green!
+- Blue | The sky is blue. The sea is blue too!
+- Purple | Grapes can be purple. Some flowers are purple!
+- Pink | A rose can be pink. Some candy is pink!
+- Rainbow | A rainbow has many colors after the rain!
+~ Red and orange, yellow too!
+~ Green and purple, pink and blue!
+~ All the colors, big and bright!
+~ A rainbow is a lovely sight!
+? What color is the sky? | Blue | Red | Brown
+? What color is grass? | Green | Pink | Orange
+? What color is a banana? | Yellow | Purple | Blue
+r Today we learned red, orange, yellow, green, blue, purple, pink and the rainbow!
+
+#18
+@ Faisal: Today let's learn shapes!
+@ Friend: Hop hop! Shapes are everywhere!
+- Circle | A circle is round, like a wheel or a ball.
+- Square | A square has four sides that are all the same.
+- Triangle | A triangle has three sides, like a slice of pizza.
+- Rectangle | A rectangle has four sides, like a door.
+- Oval | An oval is like a stretched circle, like an egg.
+- Star | A star has five points. Twinkle twinkle!
+- Heart | A heart shape means love!
+~ Circle round and square so neat!
+~ Triangle has three sides, sweet!
+~ Rectangle, oval, star and heart!
+~ Learning shapes is very smart!
+? Which shape is round? | Circle | Square | Triangle
+? How many sides does a triangle have? | Three | Four | Five
+? Which shape looks like an egg? | Oval | Star | Square
+r Today we learned circle, square, triangle, rectangle, oval, star and heart!
+
+#19
+@ Faisal: Today we will meet my friend MooMoo the cow!
+@ Friend: Moo! Welcome to my farm!
+- Cow | A cow is a big, gentle farm animal. Moo!
+- Grass | Cows eat green grass all day long.
+- Milk | Cows give us milk. Milk makes our bones strong!
+- Calf | A baby cow is called a calf.
+- Moo | Cows say moo to talk to each other.
+- Farm | Cows live on a farm with other animals.
+- Barn | At night, cows sleep in a barn.
+~ MooMoo, MooMoo, on the farm!
+~ Eating grass and keeping warm!
+~ Gives us milk, so fresh and white!
+~ MooMoo, MooMoo, sleep tight!
+? What do cows eat? | Grass | Fish | Candy
+? What is a baby cow called? | Calf | Kitten | Chick
+? What do cows give us? | Milk | Eggs | Wool
+r Today we learned that cows eat grass, give us milk, say moo, and a baby cow is a calf!
+
+#20
+@ Faisal: Today we will dive under the sea!
+@ Friend: Kwack kwack! Let's swim with the sea animals!
+- Fish | Fish swim with fins and breathe under water.
+- Whale | A whale is the biggest animal in the sea.
+- Dolphin | Dolphins are smart and love to jump and play.
+- Octopus | An octopus has eight arms!
+- Crab | A crab walks sideways on the sand.
+- Starfish | A starfish is shaped like a star.
+- Turtle | A sea turtle swims far and lays eggs on the beach.
+~ Under the sea, what do we see?
+~ Fish and whale and dolphin, whee!
+~ Octopus, crab and starfish too!
+~ Under the sea, the water is blue!
+? Which sea animal has eight arms? | Octopus | Crab | Dolphin
+? What is the biggest animal in the sea? | Whale | Fish | Starfish
+? Which animal walks sideways? | Crab | Whale | Turtle
+r Today we met the fish, whale, dolphin, octopus, crab, starfish and turtle under the sea!
+
+#21
+@ Faisal: Today let's talk about our feelings!
+@ Friend: Baa! All feelings are okay!
+- Happy | When I am happy, I smile and laugh!
+- Sad | When I am sad, I may cry. A hug helps.
+- Angry | When I am angry, I take a deep breath and count to five.
+- Scared | When I am scared, I tell a grown-up.
+- Surprised | When I am surprised, I say, oh wow!
+- Calm | When I am calm, I feel peaceful and relaxed.
+! Remember: it is okay to have feelings. We can talk about them.
+~ If you're happy, clap your hands!
+~ If you're sad, a hug is grand!
+~ If you're angry, breathe in slow!
+~ All our feelings, now we know!
+? What do we do when we are angry? | Take a deep breath | Hit someone | Shout
+? What do we do when we are happy? | Smile | Cry | Hide
+? Who do we tell when we are scared? | A grown-up | Nobody | A rock
+r Today we learned about happy, sad, angry, scared, surprised and calm!
+
+#22
+@ Faisal: Today let's talk about my family!
+@ Friend: Hmm hmm! Family is love!
+- Mother | My mother, my Ammi, takes care of me with love.
+- Father | My father, my Abbu, works hard for our family.
+- Brother | A brother is a boy in our family. We play together.
+- Sister | A sister is a girl in our family. We share and laugh.
+- Grandmother | My grandmother, my Dadi, tells me stories.
+- Grandfather | My grandfather, my Dada, teaches me good things.
+- Home | Our family lives together in our home.
+! Remember: love and help your family every day.
+~ Ammi, Abbu, I love you!
+~ Brother, sister, I love you too!
+~ Dadi, Dada, hold my hand!
+~ My family is just so grand!
+? What do we call our mother in Urdu? | Ammi | Dada | Baji
+? Who tells stories? | Grandmother | The car | The sun
+? Where does a family live? | Home | Ocean | Sky
+r Today we learned about mother, father, brother, sister, grandmother and grandfather!
+
+#23
+@ Faisal: Today let's learn the parts of a plant!
+@ Friend: Neigh! Plants are alive and they grow!
+- Seed | A plant starts from a tiny seed.
+- Roots | Roots grow under the ground and drink water.
+- Stem | The stem holds the plant up and carries water.
+- Leaves | Leaves are green. They make food from sunlight.
+- Flower | Flowers are colorful and smell nice.
+- Fruit | Some plants grow fruits, with new seeds inside.
+~ Seed goes down, roots grow deep!
+~ Stem grows up, no time for sleep!
+~ Leaves are green and flowers bright!
+~ Plants love water and sunlight!
+? What drinks water under the ground? | Roots | Flower | Leaves
+? What does a plant start from? | Seed | Rock | Shoe
+? What color are most leaves? | Green | Black | Blue
+r Today we learned seed, roots, stem, leaves, flower and fruit!
+
+#24
+@ Faisal: Today let's learn big and small!
+@ Friend: Meow! Some things are big, some are small!
+- Big elephant | An elephant is big!
+- Small mouse | A mouse is small!
+- Big tree | A tree is big and tall.
+- Small ant | An ant is very small.
+- Big bus | A bus is big. Many people fit inside!
+- Small ball | A ball is small. It fits in my hands.
+- Big camel | A camel is big, and a cat is small!
+~ Big, big, big like an elephant!
+~ Small, small, small like an ant!
+~ Big and small, we see them all!
+~ Big and small, big and small!
+? Which one is big? | Elephant | Ant | Mouse
+? Which one is small? | Ant | Bus | Tree
+? Is a bus big or small? | Big | Small | Tiny
+r Today we learned big and small: a big elephant and a small ant!
+
+#25
+@ Faisal: Today let's learn the days of the week!
+@ Friend: Kwack kwack! There are seven days!
+- Monday | Monday is the first school day of the week.
+- Tuesday | Tuesday comes after Monday.
+- Wednesday | Wednesday is in the middle of the week.
+- Thursday | Thursday comes after Wednesday.
+- Friday | Friday is a special day. We go to Jummah prayer.
+- Saturday | Saturday comes after Friday.
+- Sunday | Sunday is a holiday. We rest and play!
+~ Monday, Tuesday, Wednesday too!
+~ Thursday, Friday, I love you!
+~ Saturday, Sunday, fun all day!
+~ Seven days, hip hip hooray!
+? How many days are in a week? | Seven | Three | Ten
+? Which day comes after Monday? | Tuesday | Friday | Sunday
+? Which day comes after Saturday? | Sunday | Monday | Thursday
+r Today we learned Monday, Tuesday, Wednesday, Thursday, Friday, Saturday and Sunday!
+
+#26
+@ Faisal: Today let's learn about my country, Pakistan!
+@ Friend: Cluck cluck! Pakistan Zindabad!
+- Pakistan | Pakistan is our beautiful country.
+- Flag | Our flag is green and white, with a moon and a star.
+- Islamabad | Islamabad is the capital city of Pakistan.
+- Punjab | Punjab is a province with green fields and rivers.
+- Sindh | Sindh is a province by the sea, with the city of Karachi.
+- Khyber Pakhtunkhwa | Khyber Pakhtunkhwa has big mountains and valleys.
+- Balochistan | Balochistan is the biggest province, with deserts and mountains.
+~ Green and white, our flag so bright!
+~ Moon and star, a lovely sight!
+~ Islamabad, our capital city!
+~ Pakistan, so very pretty!
+? What is the capital of Pakistan? | Islamabad | Karachi | Lahore
+? What colors are on our flag? | Green and white | Red and blue | Black and yellow
+? What is on our flag? | Moon and star | Sun and tree | A car
+r Today we learned about Pakistan, our flag, Islamabad, and the provinces Punjab, Sindh, Khyber Pakhtunkhwa and Balochistan!
+
+#27
+@ Faisal: Today let's meet the letter A!
+@ Friend: Honk honk! A says a, a, a!
+- A a / A sound | The letter A makes the sound a, like in apple. | a, a, a!
+- Apple | A is for apple. An apple is crunchy!
+- Ant | A is for ant. An ant is tiny and strong!
+- Airplane | A is for airplane. It flies high in the sky!
+- Alligator | A is for alligator. It has a big mouth!
+- Arm | A is for arm. I wave with my arm!
+~ A, A, apple, crunch, crunch, crunch!
+~ A, A, ant, a busy bunch!
+~ A, A, airplane in the sky!
+~ A, A, alligator, say hi!
+? Which word starts with A? | Apple | Ball | Cat
+? What does A say? | a, a, a | b, b, b | m, m, m
+? Which one flies? | Airplane | Ant | Arm
+r Today we learned the letter A: apple, ant, airplane, alligator and arm!
+
+#28
+@ Faisal: Today let's look at the birds around us!
+@ Friend: Squawk! Birds are my friends!
+- Sparrow | A sparrow is a small brown bird. Chirp chirp!
+- Crow | A crow is black and very clever. Caw caw!
+- Pigeon | Pigeons are gray. They live in cities and coo.
+- Parrot | A parrot is green and can copy words!
+- Myna | A myna is brown with a yellow beak, and it sings!
+- Nest | Birds build nests to lay their eggs.
+- Feathers | All birds have feathers and wings.
+~ Sparrow, crow and pigeon too!
+~ Parrot, myna, I see you!
+~ Flying high up in the sky!
+~ Birds, birds, flying by!
+? Which bird is black and says caw? | Crow | Parrot | Sparrow
+? Which bird can copy words? | Parrot | Pigeon | Crow
+? Where do birds lay eggs? | Nest | Car | Shoe
+r Today we learned sparrow, crow, pigeon, parrot and myna, and that birds have feathers and nests!
+
+#29
+@ Faisal: Today we are going on a bug hunt in the garden!
+@ Friend: Squawk! Let's look closely!
+- Ant | Ants work together and carry food home.
+- Ladybug | A ladybug is red with black spots.
+- Bee | A bee buzzes and makes honey.
+- Butterfly | A butterfly has colorful wings.
+- Beetle | A beetle has a hard shiny shell.
+- Snail | A snail carries its house on its back. It moves slowly.
+- Worm | A worm lives in the soil and helps plants grow.
+! Remember: we look at bugs gently. We do not hurt them.
+~ Ant and ladybug, crawling by!
+~ Bee goes buzz and butterflies fly!
+~ Beetle shiny, snail so slow!
+~ Bug hunt, bug hunt, off we go!
+? Which bug makes honey? | Bee | Snail | Ant
+? Which bug is red with black spots? | Ladybug | Worm | Beetle
+? Who carries its house on its back? | Snail | Butterfly | Bee
+r Today we found an ant, ladybug, bee, butterfly, beetle, snail and worm!
+
+#30
+@ Faisal: Today let's learn about cricket!
+@ Friend: Tweet tweet! Cricket is so much fun!
+- Bat | We hit the ball with a cricket bat.
+- Ball | The bowler throws the ball to the batter.
+- Wickets | The wickets are three sticks. If the ball hits them, the batter is out!
+- Runs | When we run between the wickets, we score runs.
+- Four | If the ball rolls to the edge, it is a four!
+- Six | If the ball flies over the edge, it is a six!
+- Team | Cricket has two teams. We play fair and have fun.
+~ Bat and ball, let's play the game!
+~ Hit it hard, and run for fame!
+~ Four and six, the crowd says yay!
+~ Cricket, cricket, let's play!
+? What do we hit the ball with? | Bat | Shoe | Spoon
+? What do we score by running? | Runs | Goals | Points
+? How many sticks are in the wickets? | Three | Ten | One
+r Today we learned about the bat, ball, wickets, runs, fours and sixes!
+
+#31
+@ Faisal: Today let's learn about our beautiful Earth!
+@ Friend: Hop hop! Earth is our home!
+- Land | Land is where we live, with mountains and fields.
+- Water | Water is in rivers, lakes and seas. We need it to live.
+- Air | We breathe air. Trees help keep the air clean.
+- Trees | Trees give us shade, fruits and clean air.
+- Animals | Many animals share the Earth with us.
+- Clean Earth | We keep the Earth clean. We put trash in the bin.
+! Remember: take care of the Earth. It is our home.
+~ Land and water, air so clear!
+~ Our beautiful Earth is here!
+~ Plant a tree and keep it clean!
+~ Keep our Earth so fresh and green!
+? What do we breathe? | Air | Sand | Rocks
+? Where do we put trash? | In the bin | On the road | In the river
+? What helps clean the air? | Trees | Cars | Smoke
+r Today we learned that Earth has land, water and air, and we must keep it clean!
+
+#32
+@ Faisal: Today let's find out how a fan works!
+@ Friend: Moo! It's so cool and windy!
+- Switch | We press the switch to turn the fan on.
+- Electricity | Electricity flows through wires to the fan.
+- Motor | The motor inside the fan spins round and round.
+- Blades | The motor turns the blades very fast.
+- Wind | The blades push the air and make a cool wind.
+- Safety | We never put our fingers near the blades.
+~ Click the switch, the fan goes round!
+~ The motor hums, a whirring sound!
+~ Blades go spin and make the breeze!
+~ Cool and windy, if you please!
+? What spins the blades? | Motor | Water | A cat
+? What do the blades make? | Wind | Milk | Fire
+? Do we touch the blades? | No | Yes | Sometimes
+r Today we learned how a fan works: switch, electricity, motor, blades and wind!
+
+#33
+@ Faisal: Today let's count from eleven to twenty!
+@ Friend: Maa! Let's count the apples!
+- 11 / Eleven | Eleven is ten and one more.
+- 12 / Twelve | Twelve is ten and two more.
+- 13 / Thirteen | Thirteen is ten and three more.
+- 14 / Fourteen | Fourteen is ten and four more.
+- 15 / Fifteen | Fifteen is ten and five more.
+- 16 / Sixteen | Sixteen is ten and six more.
+- 17 / Seventeen | Seventeen is ten and seven more.
+- 18 / Eighteen | Eighteen is ten and eight more.
+- 19 / Nineteen | Nineteen is ten and nine more.
+- 20 / Twenty | Twenty is two tens!
+~ Eleven, twelve, thirteen, four-teen!
+~ Fifteen, sixteen, seventeen!
+~ Eighteen, nineteen, twenty, yay!
+~ Counting numbers every day!
+? What comes after eleven? | Twelve | Ten | Fifteen
+? What is ten and five more? | Fifteen | Eleven | Twenty
+? What comes after nineteen? | Twenty | Thirteen | Eighteen
+r Today we counted from eleven to twenty!
+
+#34
+@ Faisal: Today let's add with our animal friends!
+@ Friend: Baa! When friends join, we add!
+- 1 + 1 = 2 / One sheep plus one sheep | One sheep, and one more sheep. Now there are two! | One plus one equals two!
+- 2 + 1 = 3 / Two ducks plus one duck | Two ducks swim, and one more comes. Three ducks! | Two plus one equals three!
+- 2 + 2 = 4 / Two goats plus two goats | Two goats and two more goats make four goats! | Two plus two equals four!
+- 3 + 2 = 5 / Three birds plus two birds | Three birds sing, two more fly in. Five birds! | Three plus two equals five!
+- 4 + 2 = 6 / Four cats plus two cats | Four cats and two more cats make six cats! | Four plus two equals six!
+- 5 + 2 = 7 / Five chickens plus two | Five chickens, and two more, make seven! | Five plus two equals seven!
+~ One friend, two friends, come and play!
+~ Add more friends, hip hip hooray!
+~ Plus means more, it's fun to see!
+~ Adding animals, one, two, three!
+? One plus one equals? | Two | Five | Zero
+? Two plus two equals? | Four | Three | Six
+? Three plus two equals? | Five | Four | Seven
+r Today we added animal friends: one plus one is two, two plus two is four, and three plus two is five!
+
+#35
+@ Faisal: Today we have a story about Gigi learning to share.
+@ Friend: Maa! It's my story!
+> Narrator: Gigi the goat had a big field of green grass.
+> Friend: This grass is all mine! Yum yum!
+> Narrator: One day, a little new goat came to the farm. Her name was Tiny.
+> Narrator: Tiny was hungry, but she was shy.
+> Faisal: Gigi, look. Tiny is hungry.
+> Friend: But this is my grass, Faisal.
+> Faisal: There is so much grass, Gigi. Enough for two!
+> Narrator: Gigi looked at Tiny. Tiny looked sad.
+> Friend: Tiny, come and eat with me!
+> Narrator: Tiny smiled and ate the fresh grass.
+> Narrator: Then Tiny showed Gigi a secret path to the tallest rocks.
+> Friend: Wow! Climbing with a friend is so much fun!
+> Faisal: When we share, we make friends!
+- Share | Sharing means letting others use what we have.
+- New friend | Gigi made a new friend by sharing.
+- Enough for two | There was enough grass for everyone.
+- Kind heart | Sharing shows a kind heart.
+- Happy together | Friends who share are happy together.
+! Remember: share with others. Sharing makes friends and makes everyone happy.
+~ Share, share, share with me!
+~ Sharing is caring, can't you see?
+~ Gigi shared and made a friend!
+~ Sharing joy will never end!
+? What did Gigi share? | Grass | Toys | Milk
+? Who was the new goat? | Tiny | MooMoo | Bunny
+? What did Gigi get by sharing? | A new friend | A cold | A car
+r Today Gigi learned to share her grass, and she made a new friend!
+
+#36
+@ Faisal: Today let's learn the first Urdu letters!
+@ Friend: Hmm hmm! Alif, bay, pay!
+- ا / Alif | Alif is the first letter. Alif for anaar, pomegranate! | Alif, anaar!
+- ب / Bay | Bay for bakri, the goat! | Bay, bakri!
+- پ / Pay | Pay for patang, the kite! | Pay, patang!
+- ت / Tay | Tay for titli, the butterfly! | Tay, titli!
+- ٹ / Ttay | Ttay for tamatar, the tomato! | Ttay, tamatar!
+- ث / Say | Say for samar, the fruit! | Say, samar!
+- ج / Jeem | Jeem for jahaz, the ship! | Jeem, jahaz!
+~ Alif, bay, pay, tay, ttay!
+~ Say and jeem, we learn today!
+~ Anaar, bakri, patang high!
+~ Titli flying in the sky!
+? Which letter is first? | Alif | Jeem | Pay
+? Bay is for? | Bakri | Patang | Titli
+? Pay is for? | Patang | Anaar | Jahaz
+r Today we learned alif, bay, pay, tay, ttay, say and jeem!
+
+#37
+@ Faisal: Today let's draw animals with shapes!
+@ Friend: Moo! Let's draw me!
+- Circle face / Cat | Draw a big circle for a cat's face, and two triangles for ears!
+- Whiskers / Cat | Add little lines for whiskers. Meow!
+- Oval body / Cow | Draw a big oval for the cow's body.
+- Rectangle legs / Cow | Add four rectangles for legs. Moo!
+- Circle head / Bird | Draw a small circle for the bird's head.
+- Triangle beak / Bird | Add a little triangle for the beak. Tweet!
+! Remember: every animal is made of simple shapes. You can draw anything!
+~ Circle, oval, triangle too!
+~ Draw a cat and a cow, moo moo!
+~ Little bird with a pointy beak!
+~ Drawing shapes, so unique!
+? What shape is a cat's face? | Circle | Square | Star
+? What shape is a bird's beak? | Triangle | Circle | Heart
+? What shape is the cow's body? | Oval | Triangle | Star
+r Today we drew a cat, a cow and a bird using circles, ovals, triangles and rectangles!
+
+#38
+@ Faisal: Today let's learn about the mango, the king of fruits!
+@ Friend: Neigh! Mangoes are so sweet!
+- Mango | A mango is sweet and juicy, with a big seed inside.
+- Summer | Mangoes grow in summer, when it is hot.
+- Mango tree | Mangoes grow on big green mango trees.
+- Chaunsa | Chaunsa is a very sweet kind of mango.
+- Sindhri | Sindhri mangoes are big and come from Sindh.
+- Anwar Ratol | Anwar Ratol mangoes are small but very sweet.
+- Pakistan | Pakistan grows some of the best mangoes in the world!
+~ Mango, mango, sweet and bright!
+~ Juicy yellow, what a bite!
+~ Chaunsa, Sindhri, yum, yum, yum!
+~ King of fruits, here they come!
+? Which fruit is the king of fruits? | Mango | Apple | Lemon
+? When do mangoes grow? | Summer | Winter | Night
+? Where do mangoes grow? | On trees | Under water | In the sky
+r Today we learned about mangoes, the mango tree, and the Chaunsa, Sindhri and Anwar Ratol mangoes of Pakistan!
+
+#39
+@ Faisal: Today let's meet the letter B!
+@ Friend: Meow! B says b, b, b!
+- B b / B sound | The letter B makes the sound b, like in ball. | b, b, b!
+- Ball | B is for ball. Bounce, bounce!
+- Butterfly | B is for butterfly. It has pretty wings!
+- Banana | B is for banana. It is long and yellow!
+- Boat | B is for boat. It floats on water!
+- Bird | B is for bird. Tweet tweet!
+~ B, B, ball, bounce it high!
+~ B, B, butterfly in the sky!
+~ B, B, banana, yum, yum, yum!
+~ B, B, boat, here we come!
+? Which word starts with B? | Ball | Apple | Cat
+? What does B say? | b, b, b | a, a, a | s, s, s
+? Which one floats on water? | Boat | Banana | Ball
+r Today we learned the letter B: ball, butterfly, banana, boat and bird!
+
+#40
+@ Faisal: Today let's learn our five senses!
+@ Friend: Kwack kwack! We have five senses!
+- See / Eyes | We see with our eyes. I see a rainbow!
+- Hear / Ears | We hear with our ears. I hear a bird sing!
+- Smell / Nose | We smell with our nose. I smell a flower!
+- Taste / Tongue | We taste with our tongue. Mango tastes sweet!
+- Touch / Hands | We touch with our hands. A bunny is soft!
+~ Eyes to see and ears to hear!
+~ Nose to smell the flowers near!
+~ Tongue to taste and hands to touch!
+~ Five senses, thank you so much!
+? What do we see with? | Eyes | Ears | Nose
+? What do we taste with? | Tongue | Hands | Eyes
+? What do we hear with? | Ears | Nose | Tongue
+r Today we learned our five senses: see, hear, smell, taste and touch!
+
+#41
+@ Faisal: Today we will learn how to say sorry.
+@ Friend: Cluck cluck! Everyone makes mistakes!
+> Narrator: Faisal and Cherry were building a tall block tower.
+> Narrator: Faisal ran fast, and bumped the tower. Crash!
+> Friend: Oh no! My tower!
+> Faisal: Cherry, I am sorry. I was running too fast.
+> Faisal: Let me help you build it again.
+> Narrator: They built the tower together. It was even taller!
+> Friend: Thank you, Faisal. I forgive you!
+- Mistake | Everyone makes mistakes sometimes.
+- Say sorry | When we make a mistake, we say sorry.
+- Mean it | We say sorry kindly, and we mean it.
+- Fix it | We try to fix what went wrong.
+- Forgive | When someone says sorry, we forgive them.
+! Remember: say sorry when you make a mistake, and try to fix it.
+~ Oops, I made a big mistake!
+~ Sorry is the step to take!
+~ Help to fix it, make it right!
+~ Friends again, and smiling bright!
+? What do we say when we make a mistake? | Sorry | Hooray | Goodbye
+? What did Faisal do after saying sorry? | Helped build again | Ran away | Cried
+? What do we do when a friend says sorry? | Forgive | Shout | Hide
+r Today we learned to say sorry, fix our mistakes, and forgive our friends!
+
+#42
+@ Faisal: Today we will learn to say Bismillah!
+@ Friend: Honk honk! Bismillah means in the name of Allah.
+- Bismillah | Bismillah means, in the name of Allah.
+- Before eating | We say Bismillah before we eat.
+- Before drinking | We say Bismillah before we drink water.
+- Starting work | We say Bismillah before we start our work.
+- Before reading | We say Bismillah before we open our book.
+- Alhamdulillah | After eating, we say Alhamdulillah, thank you Allah!
+! Remember: say Bismillah before you start, and Alhamdulillah when you finish.
+~ Bismillah before I eat!
+~ Bismillah, my day's complete!
+~ Start my work and read my book!
+~ Bismillah, come and look!
+? What do we say before eating? | Bismillah | Goodbye | Sorry
+? What do we say after eating? | Alhamdulillah | Hello | Please
+? What does Bismillah mean? | In the name of Allah | Good night | Let's go
+r Today we learned to say Bismillah before we start, and Alhamdulillah when we finish!
+
+#43
+@ Faisal: Today let's do a sink or float experiment!
+@ Friend: Squawk! Let's fill a big tub with water!
+- Float | When something stays on top of the water, it floats.
+- Sink | When something goes down to the bottom, it sinks.
+- Leaf | A leaf is light. It floats!
+- Stone | A stone is heavy. It sinks! Plop!
+- Rubber duck | A rubber duck floats. Kwack kwack!
+- Spoon | A metal spoon sinks to the bottom.
+- Apple | An apple floats! Surprise!
+~ Drop it in and watch it go!
+~ Will it sink? Will it float? Let's know!
+~ Stone goes down and leaf stays up!
+~ Science fun in a water cup!
+? Does a stone sink or float? | Sink | Float | Fly
+? Does a leaf sink or float? | Float | Sink | Run
+? What happens to a metal spoon? | It sinks | It floats | It sings
+r Today we found out: the leaf, rubber duck and apple float, and the stone and spoon sink!
+
+#44
+@ Faisal: Today let's count to thirty!
+@ Friend: Tweet tweet! Let's count balloons!
+- 10 / Ten | Ten is one ten. Ten balloons!
+- 20 / Twenty | Twenty is two tens.
+- 30 / Thirty | Thirty is three tens!
+- 21 / Twenty-one | Twenty-one is two tens and one.
+- 25 / Twenty-five | Twenty-five is two tens and five.
+- 28 / Twenty-eight | Twenty-eight is two tens and eight.
+- Tens and ones | Tens are big groups of ten. Ones are the extra ones.
+~ Ten, twenty, thirty, count with me!
+~ Tens and ones, as easy as can be!
+~ Balloons are floating, red and blue!
+~ Thirty balloons for me and you!
+? What is three tens? | Thirty | Ten | Twenty
+? What comes after twenty-nine? | Thirty | Twenty | Ten
+? What is two tens? | Twenty | Three | Forty
+r Today we counted to thirty with tens and ones!
+
+#45
+@ Faisal: Today let's add up to ten!
+@ Friend: Hop hop! Use your fingers to help!
+- 5 + 5 = 10 / Five plus five | Five fingers and five fingers make ten! | Five plus five equals ten!
+- 6 + 4 = 10 / Six plus four | Six and four more make ten! | Six plus four equals ten!
+- 7 + 3 = 10 / Seven plus three | Seven and three more make ten! | Seven plus three equals ten!
+- 8 + 2 = 10 / Eight plus two | Eight and two more make ten! | Eight plus two equals ten!
+- 9 + 1 = 10 / Nine plus one | Nine and one more make ten! | Nine plus one equals ten!
+- Number line | On a number line, we jump forward to add!
+~ Five and five, ten fingers bright!
+~ Six and four, that's ten, all right!
+~ Seven, three and eight and two!
+~ Ten friends, me and you!
+? Five plus five equals? | Ten | Eight | Six
+? Nine plus one equals? | Ten | Nine | Eleven
+? Eight plus two equals? | Ten | Six | Four
+r Today we made ten: five and five, six and four, seven and three, eight and two, and nine and one!
+
+#46
+@ Faisal: Today let's read ten more sight words!
+@ Friend: Moo! Let's read together!
+- you | I like you!
+- my | This is my ball.
+- to | We go to school.
+- in | The cat is in the box.
+- on | The book is on the table.
+- up | The bird flies up!
+- me | Play with me!
+- he | He is my brother.
+- she | She is my sister.
+- look | Look at the moon!
+~ You and my and to and in!
+~ On and up, let's begin!
+~ Me and he and she and look!
+~ Sight words in my book!
+? Which word is in: the cat is in the box? | in | up | she
+? Which word is in: look at the moon? | look | my | he
+? Which word means the opposite of down? | up | on | you
+r Today we read you, my, to, in, on, up, me, he, she and look!
+
+#47
+@ Faisal: Today let's learn about the lion, the king of the jungle!
+@ Friend: Maa! Lions are so strong!
+- Lion | A lion is a big, strong wild cat.
+- Roar | A lion's roar can be heard from very far away!
+- Mane | A male lion has a big, fluffy mane around his head.
+- Cubs | Baby lions are called cubs. They love to play.
+- Pride | Lions live together in a family called a pride.
+- Lioness | The mother lion is called a lioness. She is a great hunter.
+~ Roar, roar, the lion's here!
+~ With a mane from ear to ear!
+~ Cubs and lioness, a pride so strong!
+~ King of the jungle, all day long!
+? What is a baby lion called? | Cub | Calf | Chick
+? What is a lion family called? | Pride | Flock | Herd
+? What is the fluffy hair on a lion called? | Mane | Tail | Wool
+r Today we learned about the lion: its roar, its mane, the cubs, the lioness, and the pride!
+
+#48
+@ Faisal: Today we go back in time to see dinosaurs!
+@ Friend: Baa! Dinosaurs lived long, long ago!
+- T-rex | T-rex was a big dinosaur with sharp teeth and tiny arms.
+- Triceratops | Triceratops had three horns on its face.
+- Stegosaurus | Stegosaurus had big plates on its back.
+- Brachiosaurus | Brachiosaurus had a very long neck to eat leaves.
+- Fossils | We learn about dinosaurs from fossils, their old bones in rocks.
+- Long ago | Dinosaurs lived millions of years ago, before people.
+~ Stomp, stomp, dinosaur!
+~ Hear the mighty T-rex roar!
+~ Three horns, plates and neck so long!
+~ Dinosaurs, a giant song!
+? Which dinosaur had three horns? | Triceratops | T-rex | Stegosaurus
+? Which dinosaur had a long neck? | Brachiosaurus | T-rex | Triceratops
+? How do we learn about dinosaurs? | Fossils | Television | Books only
+r Today we learned about T-rex, triceratops, stegosaurus, brachiosaurus and fossils!
+
+#49
+@ Faisal: Today let's celebrate spring!
+@ Friend: Hmm hmm! Spring is so pretty!
+- Flowers bloom | In spring, flowers open up in many colors.
+- Green leaves | Trees grow new green leaves.
+- Baby animals | Many baby animals are born in spring, like lambs and chicks.
+- Warm days | The days get warmer and longer.
+- Birds sing | Birds sing happy songs in spring.
+- Butterflies | Butterflies flutter from flower to flower.
+~ Spring is here, the flowers bloom!
+~ Sunshine fills up every room!
+~ Baby lambs and birds that sing!
+~ Hello, hello, it's spring!
+? What happens to flowers in spring? | They bloom | They freeze | They fall
+? Are spring days warm or cold? | Warm | Freezing | Snowy
+? What are born in spring? | Baby animals | Cars | Rocks
+r Today we learned that in spring, flowers bloom, leaves grow, baby animals are born, and days get warm!
+
+#50
+@ Faisal: Today let's sing about the planets!
+@ Friend: Neigh! There are eight planets!
+- Mercury | Mercury is the closest planet to the sun.
+- Venus | Venus is the hottest planet.
+- Earth | Earth is our home. It has water and air.
+- Mars | Mars is the red planet.
+- Jupiter | Jupiter is the biggest planet.
+- Saturn | Saturn has beautiful rings.
+- Uranus | Uranus is a cold, blue-green planet.
+- Neptune | Neptune is the farthest planet from the sun.
+~ Mercury, Venus, Earth and Mars!
+~ Jupiter, Saturn, near the stars!
+~ Uranus, Neptune, far away!
+~ Eight planets, hip hooray!
+? Which planet is our home? | Earth | Mars | Saturn
+? Which planet has rings? | Saturn | Mercury | Earth
+? Which planet is the biggest? | Jupiter | Venus | Mars
+r Today we learned the eight planets: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune!
+
+#51
+@ Faisal: Today let's visit the doctor!
+@ Friend: Meow! The doctor helps us stay healthy!
+- Doctor | A doctor helps sick people get well.
+- Stethoscope | The doctor listens to our heart with a stethoscope.
+- Thermometer | A thermometer checks if we have a fever.
+- Medicine | Medicine helps us feel better. We only take it from grown-ups.
+- Checkup | A checkup makes sure we are healthy.
+- Say thank you | We say thank you to the doctor!
+~ Doctor, doctor, check my heart!
+~ Thump, thump, thump, a healthy start!
+~ Take my temperature, see I'm fine!
+~ Thank you, doctor, every time!
+? What does the doctor listen with? | Stethoscope | Spoon | Phone
+? What checks for fever? | Thermometer | Ball | Book
+? Who gives us medicine? | A grown-up | A friend | Nobody
+r Today we learned about the doctor, the stethoscope, the thermometer, medicine and checkups!
+
+#52
+@ Faisal: Today let's learn all about cars!
+@ Friend: Kwack kwack! Vroom vroom!
+- Wheels | A car has four wheels that roll on the road.
+- Steering wheel | The driver turns the steering wheel to go left or right.
+- Seat belt | We always wear a seat belt in the car. Click!
+- Headlights | Headlights help the driver see at night.
+- Horn | The horn goes beep beep!
+- Kinds of cars | There are small cars, big cars, taxis and jeeps.
+~ Vroom, vroom, the car goes fast!
+~ Four wheels rolling, going past!
+~ Buckle up, beep beep, hooray!
+~ Driving safely every day!
+? What do we always wear in a car? | Seat belt | Hat | Scarf
+? How many wheels does a car have? | Four | Two | Six
+? What helps the driver see at night? | Headlights | Horn | Wheels
+r Today we learned about wheels, the steering wheel, seat belts, headlights and the horn!
+
+#53
+@ Faisal: Today let's learn to cross the road safely!
+@ Friend: Cluck cluck! Safety first!
+- Hold hands | We always hold a grown-up's hand.
+- Red light | Red means stop. We wait.
+- Yellow light | Yellow means get ready.
+- Green light | Green means go, but we still look first.
+- Look both ways | We look left and right before we cross.
+- Zebra crossing | We cross at the zebra crossing.
+! Remember: hold hands, wait for green, and look both ways.
+~ Red means stop and wait a while!
+~ Yellow, ready, with a smile!
+~ Green means go, but look and see!
+~ Crossing safe, for you and me!
+? What does red mean? | Stop | Go | Dance
+? What does green mean? | Go | Stop | Sleep
+? Whose hand do we hold? | A grown-up's | Nobody's | A tree's
+r Today we learned: hold hands, stop at red, go at green, and look both ways!
+
+#54
+@ Faisal: Today let's learn musical instruments!
+@ Friend: Honk honk! Let's make music!
+- Drum | A drum goes boom, boom, boom!
+- Flute | A flute makes soft, sweet sounds when we blow.
+- Guitar | A guitar has strings. Strum, strum!
+- Piano | A piano has black and white keys.
+- Bells | Bells go ding, ding, ding!
+- Tabla | A tabla is a drum from Pakistan. Tik tik dhin!
+~ Boom goes the drum, ding go the bells!
+~ Flute and guitar, music tells!
+~ Piano keys, black and white!
+~ Making music day and night!
+? Which instrument has keys? | Piano | Drum | Flute
+? What do we do to play a flute? | Blow | Hit | Kick
+? Which instrument goes boom? | Drum | Bells | Guitar
+r Today we learned about the drum, flute, guitar, piano, bells and tabla!
+
+#55
+@ Faisal: Today we have a story about MooMoo's big milk day.
+@ Friend: Moo! It was a busy day!
+> Narrator: Early in the morning, the farmer came to the barn.
+> Narrator: The farmer said, MooMoo, today is market day. Many people need milk.
+> Friend: I will help! Moo!
+> Narrator: MooMoo ate lots of fresh grass and drank cool water.
+> Faisal: Good morning, MooMoo! Can I help too?
+> Friend: Yes, Faisal! Let's carry the milk cans to the cart.
+> Narrator: Faisal and MooMoo worked hard all morning.
+> Narrator: The cans were heavy, but they did not give up.
+> Faisal: Phew! That was hard work!
+> Narrator: At the market, children drank fresh milk and smiled.
+> Narrator: The farmer said, thank you, MooMoo and Faisal. Here is a big bunch of sweet carrots!
+> Friend: Hard work feels good, and helping others is the best!
+- Hard work | Working hard helps us finish big jobs.
+- Helping | MooMoo and Faisal helped the farmer.
+- Don't give up | The cans were heavy, but they kept going.
+- Teamwork | Working together makes work easier.
+- Reward | Hard work brings good rewards.
+! Remember: work hard, help others, and never give up.
+~ Work, work, work, all day!
+~ Helping hands along the way!
+~ Never give up, keep going strong!
+~ Hard work pays, all day long!
+? Who did MooMoo help? | The farmer | The lion | The doctor
+? What did they carry? | Milk cans | Books | Balls
+? What did they get as a reward? | Carrots | Toys | A car
+r Today MooMoo and Faisal worked hard, helped the farmer, and never gave up!
+
+#56
+@ Faisal: Today let's meet the letter C!
+@ Friend: Hmm hmm! C says k, k, k!
+- C c / C sound | The letter C makes the sound k, like in cat. | k, k, k!
+- Cat | C is for cat. Meow!
+- Camel | C is for camel. That's me! I live in the desert!
+- Cake | C is for cake. Yummy cake!
+- Car | C is for car. Beep beep!
+- Cup | C is for cup. I drink milk from a cup!
+~ C, C, cat says meow!
+~ C, C, camel, take a bow!
+~ C, C, cake, so sweet!
+~ C, C, car goes down the street!
+? Which word starts with C? | Cat | Goat | Ball
+? Which animal starts with C? | Camel | Lion | Fish
+? What do we drink from? | Cup | Car | Cake
+r Today we learned the letter C: cat, camel, cake, car and cup!
+
+#57
+@ Faisal: Today let's find red things all around us!
+@ Friend: Squawk! Red, red, red!
+- Apple | A red apple, crunchy and sweet!
+- Strawberry | A red strawberry, with tiny seeds!
+- Fire truck | A red fire truck, nee naa nee naa!
+- Tomato | A red tomato, juicy and round!
+- Ladybug | A red ladybug with black spots!
+- Red balloon | A red balloon floating up high!
+~ Red, red, apple red!
+~ Strawberry and tomato, I said!
+~ Fire truck and ladybug too!
+~ Red balloon, I see you!
+? What color is a fire truck? | Red | Blue | Green
+? Which one is red? | Tomato | Banana | Grass
+? What has black spots? | Ladybug | Apple | Balloon
+r Today we found red things: an apple, a strawberry, a fire truck, a tomato, a ladybug and a red balloon!
+
+#58
+@ Faisal: Today let's go on a circle hunt!
+@ Friend: Tweet tweet! Circles are round!
+- Wheel | A wheel is a circle. It rolls and rolls!
+- Coin | A coin is a small circle.
+- Plate | A plate is a circle. We eat from it!
+- Clock | A clock is a circle that tells the time.
+- Sun | The sun looks like a big bright circle!
+- Ball | A ball is round like a circle!
+~ Round and round, a circle goes!
+~ Wheel and coin and plate, who knows?
+~ Clock and sun and bouncing ball!
+~ Circles, circles, we found them all!
+? Which one is a circle? | Wheel | Book | Door
+? What tells the time? | Clock | Plate | Coin
+? What shape is a coin? | Circle | Triangle | Square
+r Today we found circles: a wheel, a coin, a plate, a clock, the sun and a ball!
+
+#59
+@ Faisal: Today let's meet my friend Gigi the goat!
+@ Friend: Maa! Hello, friends!
+- Goat | A goat is a friendly farm animal. Maa!
+- Kid | A baby goat is called a kid!
+- Climbing | Goats love to climb rocks and hills.
+- Beard | Many goats have a little beard on their chin.
+- Horns | Some goats have horns on their heads.
+- Milk | Goats give us milk too!
+- Food | Goats eat grass, leaves and hay.
+~ Gigi, Gigi, climbing high!
+~ Little beard and a happy eye!
+~ Baby kids that jump and play!
+~ Maa, maa, maa, all day!
+? What is a baby goat called? | Kid | Calf | Cub
+? What do goats love to do? | Climb | Swim | Fly
+? What does a goat say? | Maa | Moo | Meow
+r Today we learned about goats: kids, climbing, beards, horns, milk and food!
+
+#60
+@ Faisal: Today let's learn about whales, the giants of the sea!
+@ Friend: Kwack kwack! Whales are so big!
+- Blue whale | The blue whale is the biggest animal ever!
+- Spout | Whales breathe air. They spray water from a blowhole. Whoosh!
+- Whale songs | Whales sing songs to talk to each other.
+- Baby whale | A baby whale is called a calf.
+- Krill | Big whales eat tiny animals called krill.
+- Tail | A whale swims by moving its big tail up and down.
+~ Whale, whale, big and blue!
+~ Whoosh goes the spout, up it flew!
+~ Singing songs in the deep blue sea!
+~ Giant whale, swim with me!
+? What is the biggest animal ever? | Blue whale | Elephant | Lion
+? What is a baby whale called? | Calf | Kid | Cub
+? How do whales talk? | Songs | Letters | Phones
+r Today we learned about blue whales, spouts, whale songs, calves, krill and tails!

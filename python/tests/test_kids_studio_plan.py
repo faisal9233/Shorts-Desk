@@ -49,7 +49,7 @@ def test_friend_kind_falls_back_to_rabbit():
 def test_written_lessons_teach_every_item_and_reach_eight_minutes():
     lessons = json.load(open(os.path.join(HERE, "..", "..", "src", "lib", "studio", "lessons.json"), encoding="utf-8"))
     _, poem = load()
-    for no in ("1", "2", "4", "7"):
+    for no in lessons:
         lesson = lessons[no]
         job = {"runId": "x", "topic": {"no": int(no), "title": "T", "category": "", "learn": "", "friend": "Bunny the Rabbit"}, "lesson": lesson}
         plan = build_plan(job, poem, fake_measure)
