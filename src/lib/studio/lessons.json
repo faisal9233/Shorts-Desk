@@ -24266,7 +24266,7 @@
 },
 {
 "who": "Faisal",
-"text": "The first pillar is shahada: believing there is no god but Allah, and Muhammad, peace be upon him, is His messenger."
+"text": "The first pillar is shahada: believing there is no god but Allah."
 }
 ],
 "repeat": "Shahada!",
@@ -24884,7 +24884,7 @@
 },
 {
 "who": "Faisal",
-"text": "Our Prophet, peace be upon him, loved dates."
+"text": "Eating dates is a sunnah. Dates are sweet and healthy."
 }
 ],
 "repeat": "Sunnah!",
@@ -26013,7 +26013,7 @@
 },
 {
 "who": "Faisal",
-"text": "We use little water for wudu, like our Prophet, peace be upon him, taught."
+"text": "We use only a little water for wudu, and never waste it."
 }
 ],
 "repeat": "Wudu!",
@@ -31148,7 +31148,7 @@
 "answer": "The best seat"
 }
 ],
-"moral": "Remember: respect your elders. Our Prophet, peace be upon him, taught us to respect the old and be kind to the young.",
+"moral": "Remember: respect your elders, and be kind to the young.",
 "recap": "Today we learned to respect elders: salam, the best seat, listening, and a soft voice!"
 },
 "208": {
@@ -32824,7 +32824,7 @@
 },
 {
 "who": "Friend",
-"text": "Our Prophet, peace be upon him, was kind to cats."
+"text": "In Islam, we are kind to cats and all animals."
 }
 ],
 "repeat": "Kindness!",
@@ -35845,7 +35845,7 @@
 "answer": "Plants"
 },
 {
-"question": "Question 3. Did our Prophet help at home?",
+"question": "Question 3. Is helping at home a good deed?",
 "choices": [
 "Never",
 "No",
@@ -35854,7 +35854,7 @@
 "answer": "Yes"
 }
 ],
-"moral": "Remember: helping at home shows love. Our Prophet, peace be upon him, helped at home too.",
+"moral": "Remember: helping at home shows love, and Allah loves those who help.",
 "recap": "Today we learned to help at home: tidy up, set the table, water plants and fold clothes!"
 },
 "241": {
@@ -40960,7 +40960,7 @@
 },
 {
 "who": "Friend",
-"text": "A spider's web helped protect our Prophet, peace be upon him, in the cave."
+"text": "A spider's web is its home, and it keeps the spider safe."
 }
 ],
 "repeat": "Story!",
@@ -52819,7 +52819,7 @@
 },
 {
 "who": "Friend",
-"text": "Our Prophet, peace be upon him, used a miswak to clean his teeth."
+"text": "A miswak is a natural stick that Muslims use to clean their teeth."
 }
 ],
 "repeat": "Miswak!",
@@ -52852,7 +52852,7 @@
 "answer": "Morning and before bed"
 },
 {
-"question": "Question 3. What did our Prophet use to clean his teeth?",
+"question": "Question 3. Which natural stick cleans our teeth?",
 "choices": [
 "A stick of candy",
 "Nothing",
@@ -53021,7 +53021,7 @@
 "story": [
 {
 "who": "Narrator",
-"text": "Long ago, Prophet Ibrahim, peace be upon him, loved Allah very much."
+"text": "Long ago, a good believer loved Allah very much."
 },
 {
 "who": "Narrator",
@@ -53121,13 +53121,13 @@
 ],
 "quiz": [
 {
-"question": "Question 1. Which Prophet do we remember on Eid ul Adha?",
+"question": "Question 1. What does Eid ul Adha teach us?",
 "choices": [
-"Prophet Yunus",
-"Prophet Ibrahim",
-"Prophet Nuh"
+"To keep everything",
+"To obey Allah and share",
+"To be greedy"
 ],
-"answer": "Prophet Ibrahim"
+"answer": "To obey Allah and share"
 },
 {
 "question": "Question 2. How many parts is the meat shared in?",
@@ -53149,7 +53149,7 @@
 }
 ],
 "moral": "Remember: Eid ul Adha teaches us to obey Allah and share with others.",
-"recap": "Today we learned about Eid ul Adha: Prophet Ibrahim's obedience, qurbani, and sharing in three parts!"
+"recap": "Today we learned about Eid ul Adha: obeying Allah, qurbani, and sharing in three parts!"
 },
 "362": {
 "intro": [
@@ -66586,7 +66586,7 @@
 },
 {
 "who": "Faisal",
-"text": "Our Prophet, peace be upon him, said: give gifts, and you will love one another."
+"text": "In Islam we give gifts, and gifts help us love one another."
 }
 ],
 "repeat": "Gifts!",
@@ -68895,7 +68895,7 @@
 },
 {
 "who": "Faisal",
-"text": "Cutting nails is a sunnah of our Prophet, peace be upon him."
+"text": "Cutting nails is a sunnah, and it keeps us clean."
 }
 ],
 "repeat": "Sunnah!",
@@ -69220,19 +69220,19 @@
 "answer": "Quiet!"
 },
 {
-"card": "Hadith",
+"card": "Islam teaches",
 "lines": [
 {
 "who": "Narrator",
-"text": "Look! Hadith."
+"text": "Look! Islam teaches."
 },
 {
 "who": "Friend",
-"text": "Our Prophet, peace be upon him, told us to be good to our neighbors."
+"text": "Islam teaches us to be good to our neighbors."
 }
 ],
-"repeat": "Hadith!",
-"answer": "Hadith!"
+"repeat": "Islam teaches!",
+"answer": "Islam teaches!"
 }
 ],
 "song": [
@@ -69261,13 +69261,13 @@
 "answer": "Food"
 },
 {
-"question": "Question 3. Who taught us to be good to neighbors?",
+"question": "Question 3. What does Islam teach about neighbors?",
 "choices": [
-"Our Prophet",
-"A cartoon",
-"Nobody"
+"Be good to them",
+"Ignore them",
+"Shout at them"
 ],
-"answer": "Our Prophet"
+"answer": "Be good to them"
 }
 ],
 "moral": "Remember: be kind to your neighbors, share with them, and help them.",
@@ -77203,7 +77203,7 @@
 },
 {
 "who": "Faisal",
-"text": "Rabi ul Awwal is the third month. Our Prophet, peace be upon him, was born in this month."
+"text": "Rabi ul Awwal is the third month of the Islamic year."
 }
 ],
 "repeat": "Rabi ul Awwal!",
@@ -79463,19 +79463,19 @@
 "answer": "Eid ul Adha!"
 },
 {
-"card": "Eid Milad un Nabi",
+"card": "12 Rabi ul Awwal",
 "lines": [
 {
 "who": "Narrator",
-"text": "Here is Eid Milad un Nabi!"
+"text": "Here is 12 Rabi ul Awwal!"
 },
 {
 "who": "Faisal",
-"text": "12 Rabi ul Awwal remembers the birth of our Prophet, peace be upon him."
+"text": "12 Rabi ul Awwal is a special day for Muslims in Pakistan."
 }
 ],
-"repeat": "Eid Milad un Nabi!",
-"answer": "Eid Milad un Nabi!"
+"repeat": "12 Rabi ul Awwal!",
+"answer": "12 Rabi ul Awwal!"
 }
 ],
 "song": [
@@ -81748,19 +81748,19 @@
 "answer": "Food and water!"
 },
 {
-"card": "Prophet",
+"card": "Allah loves kindness",
 "lines": [
 {
 "who": "Narrator",
-"text": "Look! Prophet."
+"text": "Look! Allah loves kindness."
 },
 {
 "who": "Friend",
-"text": "Our Prophet, peace be upon him, taught us to be kind to animals."
+"text": "Allah loves those who are kind to animals."
 }
 ],
-"repeat": "Prophet!",
-"answer": "Prophet!"
+"repeat": "Allah loves kindness!",
+"answer": "Allah loves kindness!"
 },
 {
 "card": "Story",
@@ -81820,97 +81820,52 @@
 "intro": [
 {
 "who": "Faisal",
-"text": "Today let's hear the story of Prophet Nuh and the Ark."
+"text": "Today let's hear a story about patience and trusting Allah."
 },
 {
 "who": "Friend",
-"text": "Hop hop! A very big boat!"
+"text": "Hop hop! A story about a little seed!"
 }
 ],
 "story": [
 {
 "who": "Narrator",
-"text": "Long ago, Prophet Nuh, peace be upon him, called his people to worship Allah alone."
+"text": "One spring morning, Faisal planted a little seed in the garden."
 },
 {
 "who": "Narrator",
-"text": "He called them for many, many years. But most people did not listen."
+"text": "He watered it every day and said: Bismillah, grow, little seed!"
 },
 {
 "who": "Narrator",
-"text": "Allah told Prophet Nuh to build a very big boat, called an ark."
+"text": "Days went by, but nothing came out of the ground."
 },
 {
 "who": "Narrator",
-"text": "People laughed. Why build a boat on dry land?"
+"text": "Some children laughed. Why water dry ground? Nothing is there!"
 },
 {
 "who": "Narrator",
-"text": "Prophet Nuh kept building, patiently, trusting Allah."
+"text": "Faisal did not give up. He kept watering, patiently, and made dua to Allah."
 },
 {
 "who": "Narrator",
-"text": "Allah told him to take the believers, and a pair of every kind of animal, onto the ark."
+"text": "Bunny sat with him. Hop hop! Allah knows the right time."
 },
 {
 "who": "Narrator",
-"text": "Then the rain came, and the water rose and rose. A great flood!"
+"text": "Then one morning, a tiny green leaf peeped out of the soil!"
 },
 {
 "who": "Narrator",
-"text": "The ark floated safely on the water, with everyone inside."
+"text": "The leaf grew and grew, and after many months it became a strong little tree."
 },
 {
 "who": "Narrator",
-"text": "When the water went down, the ark rested on a mountain, and everyone came out safely."
+"text": "The children who laughed came to sit in its shade. Faisal smiled and said: Alhamdulillah!"
 }
 ],
 "items": [
-{
-"card": "Prophet Nuh",
-"lines": [
-{
-"who": "Narrator",
-"text": "Next: Prophet Nuh!"
-},
-{
-"who": "Faisal",
-"text": "Prophet Nuh, peace be upon him, was patient and kept calling people to Allah."
-}
-],
-"repeat": "Prophet Nuh!",
-"answer": "Prophet Nuh!"
-},
-{
-"card": "The ark",
-"lines": [
-{
-"who": "Narrator",
-"text": "Next: The ark!"
-},
-{
-"who": "Friend",
-"text": "He built a big ark as Allah commanded."
-}
-],
-"repeat": "The ark!",
-"answer": "The ark!"
-},
-{
-"card": "Pairs",
-"lines": [
-{
-"who": "Narrator",
-"text": "Let's learn: Pairs!"
-},
-{
-"who": "Faisal",
-"text": "Animals came on the ark in pairs."
-}
-],
-"repeat": "Pairs!",
-"answer": "Pairs!"
-},
 {
 "card": "Patience",
 "lines": [
@@ -81919,8 +81874,8 @@
 "text": "Next: Patience!"
 },
 {
-"who": "Friend",
-"text": "He was patient even when people laughed."
+"who": "Faisal",
+"text": "Patience means waiting calmly and not giving up."
 }
 ],
 "repeat": "Patience!",
@@ -81934,51 +81889,96 @@
 "text": "Next: Trust!"
 },
 {
-"who": "Faisal",
-"text": "Trusting Allah keeps us safe."
+"who": "Friend",
+"text": "Trusting Allah means we do our best and leave the rest to Him."
 }
 ],
 "repeat": "Trust!",
 "answer": "Trust!"
+},
+{
+"card": "Dua",
+"lines": [
+{
+"who": "Narrator",
+"text": "Let's learn: Dua!"
+},
+{
+"who": "Faisal",
+"text": "We make dua and ask Allah for help."
+}
+],
+"repeat": "Dua!",
+"answer": "Dua!"
+},
+{
+"card": "Keep going",
+"lines": [
+{
+"who": "Narrator",
+"text": "Next: Keep going!"
+},
+{
+"who": "Friend",
+"text": "Even when people laugh, we keep doing good."
+}
+],
+"repeat": "Keep going!",
+"answer": "Keep going!"
+},
+{
+"card": "Alhamdulillah",
+"lines": [
+{
+"who": "Narrator",
+"text": "Next: Alhamdulillah!"
+},
+{
+"who": "Faisal",
+"text": "When good things happen, we thank Allah."
+}
+],
+"repeat": "Alhamdulillah!",
+"answer": "Alhamdulillah!"
 }
 ],
 "song": [
-"Prophet Nuh built the ark so wide!",
-"Animals in pairs went inside!",
-"Rain came down, the water rose!",
-"Safe with Allah, everyone knows!"
+"Little seed in the ground so deep!",
+"Water each day, patience we keep!",
+"Trust in Allah, the leaf will grow!",
+"Patient hearts, now we know!"
 ],
 "quiz": [
 {
-"question": "Question 1. What did Prophet Nuh build?",
+"question": "Question 1. What did Faisal plant?",
 "choices": [
-"A tower",
-"A house",
-"An ark"
+"A toy car",
+"A big rock",
+"A little seed"
 ],
-"answer": "An ark"
+"answer": "A little seed"
 },
 {
-"question": "Question 2. How did the animals come on the ark?",
+"question": "Question 2. What did Faisal do when nothing grew?",
 "choices": [
-"In pairs",
-"Alone",
-"Not at all"
+"Kept watering patiently",
+"Gave up",
+"Got angry"
 ],
-"answer": "In pairs"
+"answer": "Kept watering patiently"
 },
 {
-"question": "Question 3. What did Prophet Nuh show?",
+"question": "Question 3. What did Faisal say at the end?",
 "choices": [
-"Anger",
-"Patience and trust in Allah",
-"Laziness"
+"Nothing",
+"Alhamdulillah",
+"Go away"
 ],
-"answer": "Patience and trust in Allah"
+"answer": "Alhamdulillah"
 }
 ],
 "moral": "Remember: be patient and trust Allah, even when others laugh.",
-"recap": "Today we learned the story of Prophet Nuh, the ark, the animals in pairs, and trusting Allah!"
+"recap": "Today we learned to be patient, keep doing good, and trust Allah, just like Faisal and the little seed!"
 },
 "562": {
 "intro": [
@@ -86534,7 +86534,7 @@
 "intro": [
 {
 "who": "Faisal",
-"text": "Today let's hear the story of Prophet Yunus and the big fish."
+"text": "Today let's hear a story about the power of dua."
 },
 {
 "who": "Friend",
@@ -86544,67 +86544,52 @@
 "story": [
 {
 "who": "Narrator",
-"text": "Long ago, Prophet Yunus, peace be upon him, called his people to Allah."
+"text": "One evening, Chirpy the Bird flew far away from home."
 },
 {
 "who": "Narrator",
-"text": "They did not listen, and he left them, feeling upset."
+"text": "A big storm came. The wind blew hard and the rain poured down."
 },
 {
 "who": "Narrator",
-"text": "He boarded a ship. A great storm came, and he ended up in the sea."
+"text": "Chirpy hid inside a dark hole in an old tree. She was cold and scared."
 },
 {
 "who": "Narrator",
-"text": "By Allah's command, a big fish swallowed him, but did not hurt him."
+"text": "Then Chirpy remembered what Faisal said: Allah always hears our dua."
 },
 {
 "who": "Narrator",
-"text": "Inside the fish, in the darkness, Prophet Yunus made a beautiful dua."
+"text": "In the darkness, Chirpy made dua: Ya Allah, please help me and keep me safe."
 },
 {
 "who": "Narrator",
-"text": "La ilaha illa anta, subhanaka, inni kuntu minaz-zalimin. There is no god but You, glory be to You, I was wrong."
+"text": "She waited patiently, all night long."
 },
 {
 "who": "Narrator",
-"text": "Allah heard his dua, and the fish placed him safely on the shore."
+"text": "In the morning, the storm stopped and the sun came out."
 },
 {
 "who": "Narrator",
-"text": "Allah made a plant grow to give him shade, until he was well again."
+"text": "Faisal was out looking for her. Chirpy! There you are!"
 },
 {
 "who": "Narrator",
-"text": "Later, his people believed, and Allah blessed them."
+"text": "Chirpy flew onto his shoulder. Alhamdulillah! Allah heard my dua!"
 }
 ],
 "items": [
-{
-"card": "Prophet Yunus",
-"lines": [
-{
-"who": "Narrator",
-"text": "Next: Prophet Yunus!"
-},
-{
-"who": "Faisal",
-"text": "Prophet Yunus, peace be upon him, was swallowed by a big fish."
-}
-],
-"repeat": "Prophet Yunus!",
-"answer": "Prophet Yunus!"
-},
 {
 "card": "Dua",
 "lines": [
 {
 "who": "Narrator",
-"text": "Here is Dua!"
+"text": "Next: Dua!"
 },
 {
-"who": "Friend",
-"text": "He made dua to Allah, even in the dark."
+"who": "Faisal",
+"text": "Dua means talking to Allah and asking Him for help."
 }
 ],
 "repeat": "Dua!",
@@ -86615,10 +86600,10 @@
 "lines": [
 {
 "who": "Narrator",
-"text": "Next: Allah hears!"
+"text": "Here is Allah hears!"
 },
 {
-"who": "Faisal",
+"who": "Friend",
 "text": "Allah always hears our duas, wherever we are."
 }
 ],
@@ -86630,10 +86615,10 @@
 "lines": [
 {
 "who": "Narrator",
-"text": "Let's learn: Patience!"
+"text": "Next: Patience!"
 },
 {
-"who": "Friend",
+"who": "Faisal",
 "text": "We stay patient when things are hard."
 }
 ],
@@ -86645,35 +86630,50 @@
 "lines": [
 {
 "who": "Narrator",
-"text": "Look! Saying sorry."
+"text": "Let's learn: Saying sorry!"
 },
 {
-"who": "Faisal",
-"text": "We say sorry to Allah when we make mistakes."
+"who": "Friend",
+"text": "We say Astaghfirullah when we make mistakes."
 }
 ],
 "repeat": "Saying sorry!",
 "answer": "Saying sorry!"
+},
+{
+"card": "Thank Allah",
+"lines": [
+{
+"who": "Narrator",
+"text": "Look! Thank Allah."
+},
+{
+"who": "Faisal",
+"text": "When Allah helps us, we say Alhamdulillah."
+}
+],
+"repeat": "Thank Allah!",
+"answer": "Thank Allah!"
 }
 ],
 "song": [
-"Prophet Yunus in the sea!",
-"In the fish, so dark, said he!",
-"La ilaha illa anta, his dua!",
-"Allah heard, and set him free!"
+"In the storm, so dark and wild!",
+"Chirpy made dua like a child!",
+"Allah heard, the sun came through!",
+"Allah hears me, and you too!"
 ],
 "quiz": [
 {
-"question": "Question 1. What swallowed Prophet Yunus?",
+"question": "Question 1. Where did Chirpy hide from the storm?",
 "choices": [
-"A bird",
-"A lion",
-"A big fish"
+"In a shop",
+"In a car",
+"In a hole in a tree"
 ],
-"answer": "A big fish"
+"answer": "In a hole in a tree"
 },
 {
-"question": "Question 2. What did Prophet Yunus do inside?",
+"question": "Question 2. What did Chirpy do in the dark?",
 "choices": [
 "Slept",
 "Made dua",
@@ -86692,7 +86692,7 @@
 }
 ],
 "moral": "Remember: Allah always hears our dua. Make dua in good times and hard times.",
-"recap": "Today we learned the story of Prophet Yunus, the big fish, and his beautiful dua!"
+"recap": "Today we learned that Allah always hears our dua, even in the dark, just like Chirpy in the storm!"
 },
 "595": {
 "intro": [
@@ -88606,84 +88606,73 @@
 "intro": [
 {
 "who": "Faisal",
-"text": "Today let's hear about Prophet Ibrahim and building the Kaaba."
+"text": "Today let's learn about building a masjid together!"
 },
 {
 "who": "Friend",
-"text": "Squawk! The House of Allah!"
+"text": "Squawk! The house of Allah!"
 }
 ],
 "story": [
 {
 "who": "Narrator",
-"text": "Prophet Ibrahim, peace be upon him, loved Allah with all his heart."
+"text": "In Faisal's village, the people wanted a new little masjid."
 },
 {
 "who": "Narrator",
-"text": "Allah commanded him to build a house for worshipping Allah, in Makkah."
+"text": "Everyone came to help. Some carried bricks, some mixed cement."
 },
 {
 "who": "Narrator",
-"text": "His son, Prophet Ismail, peace be upon him, helped him."
+"text": "Faisal and Polly carried small stones, one by one."
 },
 {
 "who": "Narrator",
-"text": "Ismail brought the stones, and Ibrahim placed them, one by one."
+"text": "It was hot and tiring, but they helped each other and kept going."
 },
 {
 "who": "Narrator",
-"text": "As they built, they made dua: Our Lord, accept this from us!"
+"text": "As they worked, they made dua: Our Lord, accept this from us!"
 },
 {
 "who": "Narrator",
-"text": "That house is the Kaaba. Today, Muslims all over the world face the Kaaba when they pray."
+"text": "At last, the masjid was ready. The first adhan was called. Allahu Akbar!"
+},
+{
+"who": "Narrator",
+"text": "Everyone prayed together, facing the qibla, towards the Kaaba in Makkah."
 }
 ],
 "items": [
-{
-"card": "Prophet Ibrahim",
-"lines": [
-{
-"who": "Narrator",
-"text": "Next: Prophet Ibrahim!"
-},
-{
-"who": "Faisal",
-"text": "Prophet Ibrahim, peace be upon him, built the Kaaba."
-}
-],
-"repeat": "Prophet Ibrahim!",
-"answer": "Prophet Ibrahim!"
-},
-{
-"card": "Prophet Ismail",
-"lines": [
-{
-"who": "Narrator",
-"text": "Next: Prophet Ismail!"
-},
-{
-"who": "Friend",
-"text": "His son Prophet Ismail helped him."
-}
-],
-"repeat": "Prophet Ismail!",
-"answer": "Prophet Ismail!"
-},
 {
 "card": "Teamwork",
 "lines": [
 {
 "who": "Narrator",
-"text": "Here is Teamwork!"
+"text": "Next: Teamwork!"
 },
 {
 "who": "Faisal",
-"text": "Father and son worked together."
+"text": "When we work together, big jobs become easy."
 }
 ],
 "repeat": "Teamwork!",
 "answer": "Teamwork!"
+},
+{
+"card": "Masjid",
+"lines": [
+{
+"who": "Narrator",
+"text": "Next: Masjid!"
+},
+{
+"who": "Friend",
+"text": "A masjid is a house of Allah where we pray."
+}
+],
+"repeat": "Masjid!",
+"answer": "Masjid!"
 },
 {
 "card": "Dua",
@@ -88693,12 +88682,27 @@
 "text": "Here is Dua!"
 },
 {
-"who": "Friend",
-"text": "They made dua that Allah would accept their work."
+"who": "Faisal",
+"text": "We ask Allah to accept our good work."
 }
 ],
 "repeat": "Dua!",
 "answer": "Dua!"
+},
+{
+"card": "Kaaba",
+"lines": [
+{
+"who": "Narrator",
+"text": "Here is Kaaba!"
+},
+{
+"who": "Friend",
+"text": "The Kaaba is in Makkah. It is the house of Allah."
+}
+],
+"repeat": "Kaaba!",
+"answer": "Kaaba!"
 },
 {
 "card": "Qibla",
@@ -88717,27 +88721,27 @@
 }
 ],
 "song": [
-"Prophet Ibrahim, stone by stone!",
-"With Ismail, not alone!",
-"Built the Kaaba, made a dua!",
+"Stone by stone and brick by brick!",
+"Helping hands, so strong and quick!",
+"Built a masjid, made a dua!",
 "We face the qibla, Allahu Akbar!"
 ],
 "quiz": [
 {
-"question": "Question 1. Who built the Kaaba?",
+"question": "Question 1. What did the village build?",
 "choices": [
-"Prophet Nuh",
-"Prophet Ibrahim and Prophet Ismail",
-"Nobody"
+"A shop",
+"A masjid",
+"A bridge"
 ],
-"answer": "Prophet Ibrahim and Prophet Ismail"
+"answer": "A masjid"
 },
 {
 "question": "Question 2. What do we call the direction of the Kaaba?",
 "choices": [
-"Minar",
+"Masjid",
 "Qibla",
-"Masjid"
+"Minar"
 ],
 "answer": "Qibla"
 },
@@ -88752,7 +88756,7 @@
 }
 ],
 "moral": "Remember: do good work for Allah, and ask Him to accept it.",
-"recap": "Today we learned that Prophet Ibrahim and his son Ismail built the Kaaba and made dua!"
+"recap": "Today we learned teamwork, building a masjid together, the Kaaba, the qibla and making dua!"
 },
 "609": {
 "intro": [
@@ -93304,81 +93308,66 @@
 "intro": [
 {
 "who": "Faisal",
-"text": "Today let's hear about Prophet Musa and the sea."
+"text": "Today let's learn to trust Allah when we feel scared."
 },
 {
 "who": "Friend",
-"text": "Hello! A great miracle!"
+"text": "Quack! Allah is always with us!"
 }
 ],
 "story": [
 {
 "who": "Narrator",
-"text": "Long ago, Prophet Musa, peace be upon him, lived in Egypt."
+"text": "One afternoon, Faisal and Dolly the Duck went for a walk in the woods."
 },
 {
 "who": "Narrator",
-"text": "Pharaoh, the cruel king, was very unkind to the people of Musa."
+"text": "They walked and walked, and played by a little stream."
 },
 {
 "who": "Narrator",
-"text": "Allah told Prophet Musa to lead his people out of Egypt."
+"text": "Suddenly, dark clouds came, and it began to thunder. Boom!"
 },
 {
 "who": "Narrator",
-"text": "They walked until they reached the sea. Pharaoh and his army were coming behind them!"
+"text": "Dolly was scared. Quack! Which way is home? I can't see the path!"
 },
 {
 "who": "Narrator",
-"text": "The people were scared. But Prophet Musa said: No! My Lord is with me. He will guide me."
+"text": "Faisal felt scared too. But he took a deep breath and said: Allah is with us. He will guide us."
 },
 {
 "who": "Narrator",
-"text": "Allah told Musa to strike the sea with his staff."
+"text": "He said Bismillah, and they looked carefully around."
 },
 {
 "who": "Narrator",
-"text": "The sea split into two, with a dry path in the middle!"
+"text": "Faisal saw the big old tree they had passed before. This way!"
 },
 {
 "who": "Narrator",
-"text": "Musa and his people walked safely across."
+"text": "Step by step, they followed the path, and soon they saw their home."
 },
 {
 "who": "Narrator",
-"text": "Allah saved them, and they thanked Allah."
+"text": "They were safe! Together they said: Alhamdulillah! Thank you, Allah!"
 }
 ],
 "items": [
 {
-"card": "Prophet Musa",
+"card": "Scared",
 "lines": [
 {
 "who": "Narrator",
-"text": "Here is Prophet Musa!"
+"text": "Here is Scared!"
 },
 {
 "who": "Faisal",
-"text": "Prophet Musa, peace be upon him, trusted Allah."
+"text": "It is okay to feel scared sometimes."
 }
 ],
-"repeat": "Prophet Musa!",
-"answer": "Prophet Musa!"
-},
-{
-"card": "Miracle",
-"lines": [
-{
-"who": "Narrator",
-"text": "Look! Miracle."
-},
-{
-"who": "Friend",
-"text": "Allah split the sea. That was a miracle."
-}
-],
-"repeat": "Miracle!",
-"answer": "Miracle!"
+"repeat": "Scared!",
+"answer": "Scared!"
 },
 {
 "card": "Trust",
@@ -93388,8 +93377,8 @@
 "text": "Look! Trust."
 },
 {
-"who": "Faisal",
-"text": "Even when scared, Musa trusted Allah."
+"who": "Friend",
+"text": "When we are scared, we trust Allah and stay calm."
 }
 ],
 "repeat": "Trust!",
@@ -93400,15 +93389,30 @@
 "lines": [
 {
 "who": "Narrator",
-"text": "Here is Allah helps!"
+"text": "Look! Allah helps."
 },
 {
-"who": "Friend",
-"text": "Allah helps those who believe."
+"who": "Faisal",
+"text": "Allah helps those who believe and ask Him."
 }
 ],
 "repeat": "Allah helps!",
 "answer": "Allah helps!"
+},
+{
+"card": "Brave",
+"lines": [
+{
+"who": "Narrator",
+"text": "Here is Brave!"
+},
+{
+"who": "Friend",
+"text": "Being brave means doing the right thing, even when scared."
+}
+],
+"repeat": "Brave!",
+"answer": "Brave!"
 },
 {
 "card": "Thankful",
@@ -93419,7 +93423,7 @@
 },
 {
 "who": "Faisal",
-"text": "After Allah saves us, we thank Him."
+"text": "After Allah keeps us safe, we thank Him."
 }
 ],
 "repeat": "Thankful!",
@@ -93427,42 +93431,42 @@
 }
 ],
 "song": [
-"Prophet Musa, staff in hand!",
-"Sea split open, path of sand!",
-"Trusting Allah, crossing through!",
-"Allah helps, it's true!"
+"Thunder boom and clouds of grey!",
+"Allah is with us all the way!",
+"Calm and brave, we find the track!",
+"Alhamdulillah, we're safely back!"
 ],
 "quiz": [
 {
-"question": "Question 1. What did Allah split?",
+"question": "Question 1. What did Faisal say when he was scared?",
 "choices": [
-"The sea",
-"A mountain",
-"A tree"
-],
-"answer": "The sea"
-},
-{
-"question": "Question 2. What did Musa strike the sea with?",
-"choices": [
-"His hand",
-"A rock",
-"His staff"
-],
-"answer": "His staff"
-},
-{
-"question": "Question 3. What did Musa say when people were scared?",
-"choices": [
-"My Lord is with me",
+"Allah is with us",
 "Give up",
-"Let's run"
+"Let's cry"
 ],
-"answer": "My Lord is with me"
+"answer": "Allah is with us"
+},
+{
+"question": "Question 2. What helped them find the path?",
+"choices": [
+"A song",
+"A toy",
+"The big old tree"
+],
+"answer": "The big old tree"
+},
+{
+"question": "Question 3. What did they say when they were safe?",
+"choices": [
+"Alhamdulillah",
+"Goodbye",
+"Nothing"
+],
+"answer": "Alhamdulillah"
 }
 ],
 "moral": "Remember: trust Allah, even when things look hard. Allah is always with us.",
-"recap": "Today we learned how Prophet Musa trusted Allah, and Allah split the sea!"
+"recap": "Today we learned to stay calm, trust Allah when we are scared, and thank Him when we are safe!"
 },
 "642": {
 "intro": [
@@ -97885,77 +97889,77 @@
 "intro": [
 {
 "who": "Faisal",
-"text": "Today let's hear about Prophet Sulaiman and the ant."
+"text": "Today let's learn about kindness to small creatures."
 },
 {
 "who": "Friend",
-"text": "Baa! A story about kindness to small creatures!"
+"text": "Baa! Even tiny ants!"
 }
 ],
 "story": [
 {
 "who": "Narrator",
-"text": "Prophet Sulaiman, peace be upon him, was a wise king."
+"text": "One sunny day, Faisal and Fluffy the Sheep had a picnic in the park."
 },
 {
 "who": "Narrator",
-"text": "Allah gave him a special gift: he could understand the language of animals!"
+"text": "They put down a blanket, with bread, dates and juice."
 },
 {
 "who": "Narrator",
-"text": "One day, Prophet Sulaiman and his great army were marching through a valley."
+"text": "Then Fluffy saw a long line of little ants, marching right towards the blanket!"
 },
 {
 "who": "Narrator",
-"text": "In the valley lived many ants."
+"text": "Fluffy lifted her hoof. Baa! Shall I stamp on them?"
 },
 {
 "who": "Narrator",
-"text": "One little ant called out: O ants, go into your homes, so the army doesn't step on you by mistake!"
+"text": "Faisal said: No, Fluffy! Allah made the ants. They have families and homes, just like us."
 },
 {
 "who": "Narrator",
-"text": "Prophet Sulaiman heard the little ant and smiled."
+"text": "The ants were carrying tiny crumbs home to their nest."
 },
 {
 "who": "Narrator",
-"text": "He stopped his army, so the ants could go safely home."
+"text": "So Faisal and Fluffy moved their blanket a little, and left a crumb for the ants."
 },
 {
 "who": "Narrator",
-"text": "Then he thanked Allah for all His blessings."
+"text": "The ants marched safely home. Fluffy smiled. Being kind feels good!"
 }
 ],
 "items": [
-{
-"card": "Prophet Sulaiman",
-"lines": [
-{
-"who": "Narrator",
-"text": "Let's learn: Prophet Sulaiman!"
-},
-{
-"who": "Faisal",
-"text": "Prophet Sulaiman, peace be upon him, could understand animals."
-}
-],
-"repeat": "Prophet Sulaiman!",
-"answer": "Prophet Sulaiman!"
-},
 {
 "card": "The ant",
 "lines": [
 {
 "who": "Narrator",
-"text": "Here is The ant!"
+"text": "Let's learn: The ant!"
 },
 {
-"who": "Friend",
-"text": "The little ant cared for its friends."
+"who": "Faisal",
+"text": "Ants are tiny, but they work hard and help each other."
 }
 ],
 "repeat": "The ant!",
 "answer": "The ant!"
+},
+{
+"card": "Allah made them",
+"lines": [
+{
+"who": "Narrator",
+"text": "Here is Allah made them!"
+},
+{
+"who": "Friend",
+"text": "Allah made every creature, big and small."
+}
+],
+"repeat": "Allah made them!",
+"answer": "Allah made them!"
 },
 {
 "card": "Kindness",
@@ -97966,7 +97970,7 @@
 },
 {
 "who": "Faisal",
-"text": "Prophet Sulaiman was kind, even to tiny ants."
+"text": "We are kind, even to tiny ants."
 }
 ],
 "repeat": "Kindness!",
@@ -97981,7 +97985,7 @@
 },
 {
 "who": "Friend",
-"text": "We are gentle with small creatures."
+"text": "We are gentle with small creatures, like ants, bees and butterflies."
 }
 ],
 "repeat": "Small creatures!",
@@ -97996,7 +98000,7 @@
 },
 {
 "who": "Faisal",
-"text": "He thanked Allah for his gifts."
+"text": "We thank Allah for all His creatures."
 }
 ],
 "repeat": "Thankful!",
@@ -98004,42 +98008,42 @@
 }
 ],
 "song": [
-"Little ant called out so clear!",
-"Hide, my friends, the army's near!",
-"Sulaiman stopped and smiled with care!",
+"Little ants in a marching line!",
+"Carrying crumbs, one, two, nine!",
+"Don't stamp down, step aside with care!",
 "Kind to creatures everywhere!"
 ],
 "quiz": [
 {
-"question": "Question 1. What could Prophet Sulaiman understand?",
+"question": "Question 1. What did Fluffy want to do?",
 "choices": [
-"The language of animals",
-"Nothing",
-"Only books"
+"Stamp on the ants",
+"Fly away",
+"Sing to them"
 ],
-"answer": "The language of animals"
+"answer": "Stamp on the ants"
 },
 {
-"question": "Question 2. Who warned the other ants?",
+"question": "Question 2. What did Faisal and Fluffy do?",
 "choices": [
-"A lion",
-"A little ant",
-"A bird"
+"Shouted",
+"Moved their blanket",
+"Stamped on the ants"
 ],
-"answer": "A little ant"
+"answer": "Moved their blanket"
 },
 {
-"question": "Question 3. What did Prophet Sulaiman do?",
+"question": "Question 3. Who made the ants?",
 "choices": [
-"Marched on",
-"Laughed",
-"Stopped his army"
+"Nobody",
+"Fluffy",
+"Allah"
 ],
-"answer": "Stopped his army"
+"answer": "Allah"
 }
 ],
 "moral": "Remember: be kind to all creatures, even the smallest ones.",
-"recap": "Today we learned how Prophet Sulaiman heard the little ant and kindly stopped his army!"
+"recap": "Today we learned to be kind to small creatures, like Faisal and Fluffy were kind to the little ants!"
 },
 "674": {
 "intro": [
@@ -101644,11 +101648,11 @@
 "intro": [
 {
 "who": "Faisal",
-"text": "Today let's learn about the kindness of our Prophet Muhammad, peace be upon him."
+"text": "Today let's learn about kindness to children and animals."
 },
 {
 "who": "Friend",
-"text": "Hop hop! He was the kindest person!"
+"text": "Hop hop! Kindness is the best!"
 }
 ],
 "items": [
@@ -101661,7 +101665,7 @@
 },
 {
 "who": "Faisal",
-"text": "Our Prophet Muhammad, peace be upon him, was sent as a mercy to all the worlds."
+"text": "Allah loves mercy. Being kind is part of our faith."
 }
 ],
 "repeat": "Mercy!",
@@ -101676,7 +101680,7 @@
 },
 {
 "who": "Friend",
-"text": "He loved children. He played with them and greeted them with salam."
+"text": "We play nicely with little children and greet them with salam."
 }
 ],
 "repeat": "Children!",
@@ -101691,7 +101695,7 @@
 },
 {
 "who": "Faisal",
-"text": "He was kind to animals. He told people to give them water and not overload them."
+"text": "We give animals water and food, and never overload them."
 }
 ],
 "repeat": "Animals!",
@@ -101706,7 +101710,7 @@
 },
 {
 "who": "Friend",
-"text": "He smiled often. He said a smile is charity."
+"text": "A smile is charity. Smile at everyone!"
 }
 ],
 "repeat": "Smile!",
@@ -101721,7 +101725,7 @@
 },
 {
 "who": "Faisal",
-"text": "He was gentle and never harsh."
+"text": "We are gentle and never harsh."
 }
 ],
 "repeat": "Gentle!",
@@ -101736,7 +101740,7 @@
 },
 {
 "who": "Friend",
-"text": "He helped at home and helped the poor."
+"text": "We help at home and help the poor."
 }
 ],
 "repeat": "Helping!",
@@ -101744,32 +101748,32 @@
 }
 ],
 "song": [
-"Our Prophet smiled, so kind and true!",
-"Loved the children, animals too!",
-"Mercy for the world, we're told!",
-"His kindness, more precious than gold!"
+"Smile so bright, so kind and true!",
+"Love the children, animals too!",
+"Mercy and kindness, we are told!",
+"Kindness is better than gold!"
 ],
 "quiz": [
 {
-"question": "Question 1. Who did the Prophet greet with salam?",
+"question": "Question 1. Who do we greet with salam?",
 "choices": [
 "Only kings",
 "Nobody",
-"Children"
+"Children and everyone"
 ],
-"answer": "Children"
+"answer": "Children and everyone"
 },
 {
-"question": "Question 2. How did he treat animals?",
+"question": "Question 2. How do we treat animals?",
 "choices": [
 "Badly",
-"He ignored them",
+"We ignore them",
 "With kindness"
 ],
 "answer": "With kindness"
 },
 {
-"question": "Question 3. What did he say a smile is?",
+"question": "Question 3. What is a smile?",
 "choices": [
 "Charity",
 "A joke",
@@ -101778,8 +101782,8 @@
 "answer": "Charity"
 }
 ],
-"moral": "Remember: follow our Prophet's example. Be kind to children, animals and everyone.",
-"recap": "Today we learned about the kindness of our Prophet Muhammad, peace be upon him, to children, animals and everyone!"
+"moral": "Remember: be kind to children, animals and everyone.",
+"recap": "Today we learned about kindness to children, animals and everyone!"
 },
 "700": {
 "intro": [
@@ -108237,19 +108241,19 @@
 "answer": "Makkah!"
 },
 {
-"card": "Prophet's birthplace",
+"card": "Zamzam",
 "lines": [
 {
 "who": "Narrator",
-"text": "Next: Prophet's birthplace!"
+"text": "Next: Zamzam!"
 },
 {
 "who": "Faisal",
-"text": "Our Prophet Muhammad, peace be upon him, was born in Makkah."
+"text": "Zamzam water comes from a blessed well in Makkah."
 }
 ],
-"repeat": "Prophet's birthplace!",
-"answer": "Prophet's birthplace!"
+"repeat": "Zamzam!",
+"answer": "Zamzam!"
 },
 {
 "card": "Madinah",
@@ -108260,7 +108264,7 @@
 },
 {
 "who": "Friend",
-"text": "Madinah has Masjid an-Nabawi, the Prophet's Masjid."
+"text": "Madinah is a city of light, with a beautiful green dome."
 }
 ],
 "repeat": "Madinah!",
@@ -108275,7 +108279,7 @@
 },
 {
 "who": "Faisal",
-"text": "Our Prophet moved from Makkah to Madinah. That journey is called the Hijrah."
+"text": "The first Muslims moved from Makkah to Madinah. That journey is called the Hijrah."
 }
 ],
 "repeat": "Hijrah!",
@@ -108300,7 +108304,7 @@
 "song": [
 "Makkah, Kaaba, holy place!",
 "Madinah, mercy and grace!",
-"Masjid al-Haram, Masjid an-Nabawi!",
+"Masjid al-Haram, the green dome we see!",
 "Holy cities, for you and me!"
 ],
 "quiz": [
@@ -108314,7 +108318,7 @@
 "answer": "Makkah"
 },
 {
-"question": "Question 2. Which city has the Prophet's Masjid?",
+"question": "Question 2. Which city has the green dome?",
 "choices": [
 "Madinah",
 "Makkah",
@@ -108332,7 +108336,7 @@
 "answer": "Hijrah"
 }
 ],
-"recap": "Today we learned about Makkah with the Kaaba, Madinah with the Prophet's Masjid, and the Hijrah!"
+"recap": "Today we learned about Makkah with the Kaaba, Madinah with the green dome, and the Hijrah!"
 },
 "746": {
 "intro": [
@@ -116561,7 +116565,7 @@
 },
 {
 "who": "Faisal",
-"text": "Our Prophet said whoever gives iftar to a fasting person gets the same reward!"
+"text": "In Islam, whoever gives iftar to a fasting person gets the same reward!"
 }
 ],
 "items": [
@@ -117964,7 +117968,7 @@
 },
 {
 "who": "Faisal",
-"text": "Our Prophet said, whoever believes in Allah should honor their guest."
+"text": "In Islam, we honor our guests and treat them well."
 }
 ],
 "repeat": "Honor!",
@@ -118032,7 +118036,7 @@
 },
 {
 "who": "Friend",
-"text": "Maa! Eat like our Prophet!"
+"text": "Maa! Let's eat the good Muslim way!"
 }
 ],
 "items": [
@@ -122987,19 +122991,19 @@
 "answer": "Truth!"
 },
 {
-"card": "Our Prophet",
+"card": "Al-Amin",
 "lines": [
 {
 "who": "Narrator",
-"text": "Next: Our Prophet!"
+"text": "Next: Al-Amin!"
 },
 {
 "who": "Friend",
-"text": "Our Prophet was called Al-Amin, the trustworthy, even before Islam."
+"text": "Al-Amin means the trustworthy. Be someone everyone can trust."
 }
 ],
-"repeat": "Our Prophet!",
-"answer": "Our Prophet!"
+"repeat": "Al-Amin!",
+"answer": "Al-Amin!"
 },
 {
 "card": "Lying is wrong",
@@ -123073,13 +123077,13 @@
 "answer": "He promised his mother"
 },
 {
-"question": "Question 3. What was our Prophet called?",
+"question": "Question 3. What does Al-Amin mean?",
 "choices": [
-"Al-Amin, the trustworthy",
+"The trustworthy",
 "The king",
 "The rich man"
 ],
-"answer": "Al-Amin, the trustworthy"
+"answer": "The trustworthy"
 }
 ],
 "moral": "Remember: always tell the truth. Truth leads to goodness and to Jannah.",
@@ -127560,19 +127564,19 @@
 ],
 "items": [
 {
-"card": "Hadith",
+"card": "Half of faith",
 "lines": [
 {
 "who": "Narrator",
-"text": "Here is Hadith!"
+"text": "Here is Half of faith!"
 },
 {
 "who": "Faisal",
-"text": "Our Prophet said cleanliness is half of faith."
+"text": "Islam teaches that cleanliness is half of faith."
 }
 ],
-"repeat": "Hadith!",
-"answer": "Hadith!"
+"repeat": "Half of faith!",
+"answer": "Half of faith!"
 },
 {
 "card": "Wudu",
@@ -127979,7 +127983,7 @@
 },
 {
 "who": "Faisal",
-"text": "You're right, Sandy! Our Prophet told us not to waste water, even at a flowing river."
+"text": "You're right, Sandy! Islam teaches us not to waste water, even at a flowing river."
 },
 {
 "who": "Narrator",
@@ -128056,7 +128060,7 @@
 },
 {
 "who": "Faisal",
-"text": "Our Prophet used little water, even for wudu."
+"text": "We use little water, even for wudu."
 }
 ],
 "repeat": "Sunnah!",
@@ -128089,7 +128093,7 @@
 "answer": "The tap"
 },
 {
-"question": "Question 3. What did our Prophet say about water?",
+"question": "Question 3. What does Islam say about water?",
 "choices": [
 "Use lots",
 "Throw it",
@@ -131506,19 +131510,19 @@
 "story": [
 {
 "who": "Narrator",
-"text": "Long ago, a man promised to meet our Prophet Muhammad, peace be upon him, at a place."
+"text": "One day, Faisal promised Gassy: I will meet you at the pond after Asr!"
 },
 {
 "who": "Narrator",
-"text": "The man forgot! Our Prophet waited and waited, for three days at that place!"
+"text": "After Asr, his cousins called him: Come and play with us!"
 },
 {
 "who": "Narrator",
-"text": "When the man came back, our Prophet was still there. He only said, You troubled me, I have been waiting here for three days."
+"text": "Faisal wanted to play. But then he remembered his promise. A promise is amanah!"
 },
 {
 "who": "Narrator",
-"text": "Our Prophet kept his word, even when it was hard!"
+"text": "He ran to the pond. Gassy was waiting there. Honk honk! You came! Faisal kept his word, even when it was hard!"
 }
 ],
 "items": [
@@ -131601,7 +131605,7 @@
 "song": [
 "Gave my word, I'll keep it true!",
 "Amanah, what Muslims do!",
-"Our Prophet waited, three days long!",
+"Faisal kept his word all along!",
 "Keeping promises, strong, strong, strong!"
 ],
 "quiz": [
@@ -131624,17 +131628,17 @@
 "answer": "A trust"
 },
 {
-"question": "Question 3. How long did our Prophet wait?",
+"question": "Question 3. Where did Faisal promise to meet Gassy?",
 "choices": [
-"Three days",
-"One minute",
-"One hour"
+"At the pond",
+"At the shop",
+"At school"
 ],
-"answer": "Three days"
+"answer": "At the pond"
 }
 ],
 "moral": "Remember: keep your promises. It is amanah, a trust from Allah.",
-"recap": "Today we learned keeping promises is amanah, and our Prophet waited three days to keep his word!"
+"recap": "Today we learned keeping promises is amanah, and Faisal kept his word to meet Gassy at the pond!"
 },
 "900": {
 "intro": [
@@ -133639,7 +133643,7 @@
 },
 {
 "who": "Friend",
-"text": "Our Prophet drank water in three sips, sitting down."
+"text": "We drink water in three sips, sitting down."
 }
 ],
 "repeat": "Sunnah!",
@@ -133672,7 +133676,7 @@
 "answer": "Milk"
 },
 {
-"question": "Question 3. How did our Prophet drink water?",
+"question": "Question 3. How should we drink water?",
 "choices": [
 "Never",
 "Gulping, standing",
@@ -140195,7 +140199,7 @@
 },
 {
 "who": "Faisal",
-"text": "Our Prophet said real richness is a content heart."
+"text": "Islam teaches that real richness is a content heart."
 }
 ],
 "repeat": "Real riches!",
@@ -140630,7 +140634,7 @@
 },
 {
 "who": "Friend",
-"text": "Our Prophet taught us not to waste, even a little."
+"text": "Islam teaches us not to waste, even a little."
 }
 ],
 "repeat": "No waste!",
@@ -140663,7 +140667,7 @@
 "answer": "Turn off the tap"
 },
 {
-"question": "Question 3. What did our Prophet teach about waste?",
+"question": "Question 3. What does Islam teach about waste?",
 "choices": [
 "Nothing",
 "Don't waste",
@@ -140711,7 +140715,7 @@
 },
 {
 "who": "Friend",
-"text": "It was sent to our Prophet Muhammad, peace be upon him, through Angel Jibreel."
+"text": "Allah sent the Quran down through Angel Jibreel."
 }
 ],
 "repeat": "Revealed!",
@@ -141007,7 +141011,7 @@
 },
 {
 "who": "Faisal",
-"text": "Our Prophet licked his fingers so no blessing was wasted."
+"text": "We lick our fingers after eating, so no blessing is wasted."
 }
 ],
 "repeat": "Sunnah!",
@@ -142626,7 +142630,7 @@
 },
 {
 "who": "Faisal",
-"text": "Which sport does our Prophet encourage? Swimming, archery and horse riding!"
+"text": "Which sports are good for Muslims? Swimming, archery and horse riding!"
 }
 ],
 "repeat": "Question nine!",
@@ -146921,7 +146925,7 @@
 },
 {
 "who": "Friend",
-"text": "Who is our last Prophet? Prophet Muhammad, peace be upon him!"
+"text": "What do we say when we sneeze? Alhamdulillah!"
 }
 ],
 "repeat": "Question two!",
@@ -147050,19 +147054,19 @@
 ],
 "song": [
 "Allah created, one and all!",
-"Prophet Muhammad, last of all!",
+"Alhamdulillah, big and small!",
 "Five pillars, five prayers a day!",
 "Islamic quiz, hooray!"
 ],
 "quiz": [
 {
-"question": "Question 1. Who is our last Prophet?",
+"question": "Question 1. What do we say when we sneeze?",
 "choices": [
-"Prophet Isa",
-"Prophet Musa",
-"Prophet Muhammad"
+"Goodbye",
+"Nothing",
+"Alhamdulillah"
 ],
-"answer": "Prophet Muhammad"
+"answer": "Alhamdulillah"
 },
 {
 "question": "Question 2. How many daily prayers?",
@@ -147083,7 +147087,7 @@
 "answer": "Makkah"
 }
 ],
-"recap": "Today we did the Islamic values quiz: Allah, our Prophet, five pillars, five prayers, the Quran and Ramadan!"
+"recap": "Today we did the Islamic values quiz: Allah, Alhamdulillah, five pillars, five prayers, the Quran and Ramadan!"
 },
 "995": {
 "intro": [

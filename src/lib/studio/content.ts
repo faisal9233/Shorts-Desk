@@ -1,3 +1,4 @@
+import { lessonFor } from "./lessons";
 import { learnPoints, type StudioTopic } from "./topics";
 
 export const CHANNEL_NAME = "Faisal & Bunny";
@@ -114,34 +115,39 @@ export function writeScript(topic: StudioTopic): VideoScript {
 
 export type VideoMeta = { title: string; description: string; tags: string[]; hashtags: string[] };
 
-function mmss(minutes: number) {
-  const total = Math.round(minutes * 60);
-  return `${Math.floor(total / 60)}:${String(total % 60).padStart(2, "0")}`;
+/** What the video teaches, in the words the lesson uses (each letter, number or word), for the description. */
+function taughtPoints(topic: StudioTopic) {
+  const lesson = lessonFor(topic.no);
+  const fromLesson = (lesson?.items || []).map((item) => item.sub || item.card).filter(Boolean);
+  const points = fromLesson.length ? fromLesson : learnPoints(topic);
+  return points.slice(0, 10);
 }
 
-/** YouTube limits: title 100 characters, tags 500 characters in total. */
+function hashtag(text: string) {
+  return `#${text.toLowerCase().replace(/[^a-z0-9]+/g, "")}`;
+}
+
+/**
+ * YouTube limits: title 100 characters, tags 500 characters in total. The real chapters are added
+ * by the Marketing Agent after upload, from the finished video's timeline.
+ */
 export function writeMeta(topic: StudioTopic, script: VideoScript = writeScript(topic)): VideoMeta {
-  const points = learnPoints(topic);
+  void script;
+  const points = taughtPoints(topic);
+  const lesson = lessonFor(topic.no);
+  const islamic = /islam/i.test(topic.category);
   let title = `${topic.title} | ${CHANNEL_NAME} | Learning Cartoon for Kids`;
   if (title.length > 100) title = `${topic.title} | ${CHANNEL_NAME}`.slice(0, 100);
 
-  let at = 0;
-  const chapters = script.parts.map((part) => {
-    const line = `${mmss(at)} ${part.part}`;
-    at += part.minutes;
-    return line;
-  });
-  const hashtags = ["#kidslearning", "#cartoonforkids", `#${topic.category.toLowerCase().replace(/[^a-z0-9]+/g, "")}`];
+  const hashtags = ["#kidslearning", "#cartoonforkids", hashtag(topic.category), "#faisalandbunny"];
   const description = [
-    `Join Faisal and ${topic.friend} in a fun cartoon for kids: ${topic.title}!`,
+    `${topic.title} for kids! Join Faisal and ${topic.friend} in a fun learning cartoon with a song, a quiz and a sing-along poem.`,
     "",
     "In this video kids learn:",
     ...points.map((point) => `• ${capital(point)}`),
+    ...(lesson?.moral ? ["", `Lesson of the day: ${lesson.moral}`] : []),
     "",
-    "Sing along with the Faisal & Bunny poem at the end, and try the quiz!",
-    "",
-    "Chapters:",
-    ...chapters,
+    "Sing along, answer the quiz and learn something new every day!",
     "",
     `Subscribe to ${CHANNEL_NAME} for a new learning video every day.`,
     "Made for kids. Characters, voices and music are made with computer tools.",
@@ -150,22 +156,27 @@ export function writeMeta(topic: StudioTopic, script: VideoScript = writeScript(
   ].join("\n");
 
   const raw = [
+    topic.title,
+    `${topic.title} for kids`,
     "kids learning",
     "cartoon for kids",
     "educational video for kids",
     "Faisal and Bunny",
+    topic.category,
+    `${topic.category} for kids`,
+    ...(islamic ? ["islamic cartoon for kids", "muslim kids", "islamic kids videos"] : []),
     "preschool learning",
     "toddler learning",
-    topic.category,
-    topic.title,
-    ...points,
     "kids songs",
+    "learning songs",
     "nursery rhymes",
+    ...learnPoints(topic),
+    ...points,
   ];
   const tags: string[] = [];
   let length = 0;
   for (const item of raw) {
-    const tag = item.replace(/[<>"]/g, "").trim().slice(0, 60);
+    const tag = item.replace(/[<>",]/g, "").trim().slice(0, 60);
     if (!tag || tags.some((t) => t.toLowerCase() === tag.toLowerCase())) continue;
     if (length + tag.length + 1 > 480) break;
     tags.push(tag);

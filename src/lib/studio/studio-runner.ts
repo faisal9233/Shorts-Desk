@@ -1,6 +1,7 @@
 import { spawn, spawnSync } from "child_process";
 import { closeSync, existsSync, mkdirSync, openSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from "fs";
 import { join } from "path";
+import type { Chapter } from "./marketing";
 import { publishStudioRun } from "./uploaders";
 
 /**
@@ -59,12 +60,14 @@ export const PUBLISH_RETRY_MS = 10 * 60_000;
 const MAX_STARTS = 3;
 const RETRY_FAILED_MS = 2 * 60_000;
 const KEEP_VIDEO_DAYS = 7;
+/** The Marketing Agent is tried this many times (10 minutes apart) before the video counts as finished without it. */
+export const MARKETING_TRIES = 6;
 
 type Started = { pid: number; at: number; starts: number };
-type Status = { state: "done" | "failed"; at?: number; video?: string; thumbnail?: string; seconds?: number; reason?: string };
+type Status = { state: "done" | "failed"; at?: number; video?: string; thumbnail?: string; short?: string; chapters?: Chapter[]; seconds?: number; reason?: string };
 type LaptopJobFile = { runId: string; day?: string; topic?: { no: number } } & Record<string, unknown>;
-type LaptopRunReport = { runId: string; day: string; topicNo: number; state: "rendering" | "made" | "published" | "failed"; seconds?: number; youtubeUrl?: string; facebookUrl?: string };
-type Published = { at: number; final: boolean; results: Array<{ platform: string; ok: boolean; message: string; url?: string }> };
+type LaptopRunReport = { runId: string; day: string; topicNo: number; state: "rendering" | "made" | "published" | "failed"; seconds?: number; youtubeUrl?: string; facebookUrl?: string; shortUrl?: string };
+type Published = { at: number; final: boolean; marketingTries?: number; results: Array<{ platform: string; ok: boolean; message: string; url?: string }> };
 
 export type SpawnRender = (input: { command: string[]; cwd: string; env: NodeJS.ProcessEnv; logFile: string }) => number | null;
 
@@ -112,9 +115,15 @@ const spawnDetached: SpawnRender = ({ command, cwd, env, logFile }) => {
   }
 };
 
-/** A finished upload, or one the platform already has, counts as done. */
-export function publishFinal(results: Published["results"]) {
-  return results.length > 0 && results.every((result) => result.ok || /already uploaded/i.test(result.message));
+/**
+ * A finished upload, or one the platform already has, counts as done. The Marketing Agent (playlist, Short, chapters)
+ * is tried again on later checks, up to MARKETING_TRIES times, then left as it is.
+ */
+export function publishFinal(results: Published["results"], marketingTries = 0) {
+  const uploads = results.filter((result) => result.platform !== "marketing");
+  if (!uploads.length || !uploads.every((result) => result.ok || /already uploaded/i.test(result.message))) return false;
+  const marketing = results.find((result) => result.platform === "marketing");
+  return !marketing || marketing.ok || marketingTries >= MARKETING_TRIES;
 }
 
 export async function tickStudio(input: {
@@ -188,7 +197,9 @@ export async function tickStudio(input: {
     if (status?.state === "done") {
       const video = status.video || join(runDir, "video.mp4");
       if (published?.final) {
-        if (now - published.at > KEEP_VIDEO_DAYS * 86_400_000 && existsSync(video)) rmSync(video, { force: true });
+        if (now - published.at > KEEP_VIDEO_DAYS * 86_400_000) {
+          for (const file of [video, status.short]) if (file && existsSync(file)) rmSync(file, { force: true });
+        }
       } else if (!published || now - published.at >= PUBLISH_RETRY_MS) {
         toPublish.push({ dir: runDir, runId, status });
       }
@@ -211,7 +222,9 @@ export async function tickStudio(input: {
       }
     }
     if (job.day && job.topic?.no) {
-      const urls = Object.fromEntries((published?.results || []).filter((result) => result.ok && result.url).map((result) => [`${result.platform}Url`, result.url]));
+      const urls = Object.fromEntries(
+        (published?.results || []).filter((result) => result.ok && result.url).map((result) => [result.platform === "marketing" ? "shortUrl" : `${result.platform}Url`, result.url]),
+      );
       const state = status?.state === "failed" ? "failed" : status?.state === "done" ? (published?.final ? "published" : "made") : "rendering";
       known.push({ dir: runDir, job, laptop: { runId, day: job.day, topicNo: job.topic.no, state, ...(status?.seconds ? { seconds: status.seconds } : {}), ...urls } });
     }
@@ -251,8 +264,15 @@ export async function tickStudio(input: {
       continue;
     }
     const thumbnail = item.status.thumbnail && existsSync(item.status.thumbnail) ? item.status.thumbnail : null;
-    const results = await publish({ deskUrl, headers, runId: item.runId, videoFile: video, thumbnailFile: thumbnail, fetchImpl });
-    writeJson(join(item.dir, "published.json"), { at: now, final: publishFinal(results), results } satisfies Published);
+    const short = item.status.short && existsSync(item.status.short) ? item.status.short : null;
+    const results = await publish({ deskUrl, headers, runId: item.runId, videoFile: video, thumbnailFile: thumbnail, runDir: item.dir, shortFile: short, chapters: item.status.chapters || [], fetchImpl });
+    const before = readJson<Published>(join(item.dir, "published.json"));
+    const marketing = results.find((result) => result.platform === "marketing");
+    const marketingTries = (before?.marketingTries || 0) + (marketing && !marketing.ok ? 1 : 0);
+    // Keep the earlier upload links when this check only retried the Marketing Agent.
+    const kept = (before?.results || []).filter((old) => old.ok && old.url && !results.some((result) => result.platform === old.platform && result.ok));
+    const merged = [...results.map((result) => kept.find((old) => old.platform === result.platform) || result), ...kept.filter((old) => !results.some((result) => result.platform === old.platform))];
+    writeJson(join(item.dir, "published.json"), { at: now, final: publishFinal(merged, marketingTries), marketingTries, results: merged } satisfies Published);
     messages.push(`Studio ${item.runId}: ` + results.map((result) => `${result.platform} ${result.ok ? "done" : result.message}`).join("; "));
   }
   return messages.join(" ");

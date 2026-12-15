@@ -6,11 +6,12 @@ import { studioContext, withStudio } from "@/lib/studio/service";
 
 const Update = z.object({
   runId: z.string().min(1).max(80),
-  agent: z.enum(["voice", "animation", "quality", "youtube", "facebook", "thumbnail"]),
+  agent: z.enum(["voice", "animation", "quality", "youtube", "facebook", "thumbnail", "marketing"]),
   status: z.enum(["waiting", "active", "done", "blocked", "failed"]),
   message: z.string().max(2000).optional(),
   video: z.object({ file: z.string().max(400).optional(), seconds: z.number().nonnegative().optional() }).optional(),
   url: z.string().url().max(400).optional(),
+  playlistUrl: z.string().url().max(400).optional(),
 });
 
 /** The laptop worker reports each agent's progress on the day's video. */

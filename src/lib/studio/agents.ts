@@ -8,7 +8,8 @@ export type AgentId =
   | "animation"
   | "quality"
   | "youtube"
-  | "facebook";
+  | "facebook"
+  | "marketing";
 
 export type StepStatus = "waiting" | "active" | "done" | "blocked" | "failed";
 
@@ -34,7 +35,14 @@ export const AGENTS: readonly AgentSpec[] = [
   { id: "animation", name: "Animation Agent", role: "Animates Faisal and the friends and renders the 1920x1080 video.", place: "laptop", minutes: 60 },
   { id: "quality", name: "Quality Agent", role: "Checks length (8+ minutes), sound level, captions and the picture.", place: "laptop", minutes: 3 },
   { id: "youtube", name: "YouTube Agent", role: "Uploads the video to YouTube as Made for Kids with the title, tags and thumbnail.", place: "platform", minutes: 5 },
-  { id: "facebook", name: "Facebook Agent", role: "Publishes the video on the Facebook page.", place: "platform", minutes: 5 },
+  { id: "facebook", name: "Facebook Agent", role: "Publishes the video on the Facebook page with the YouTube link.", place: "platform", minutes: 5 },
+  {
+    id: "marketing",
+    name: "Marketing Agent",
+    role: "Adds the video to its category playlist, makes and uploads a sing-along Short, and writes the real chapters into the description.",
+    place: "platform",
+    minutes: 5,
+  },
 ];
 
 export const AGENT_BY_ID = new Map(AGENTS.map((agent) => [agent.id, agent]));

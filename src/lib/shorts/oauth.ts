@@ -2,6 +2,8 @@ import { createHash, randomBytes } from "crypto";
 
 const SCOPES = [
   "https://www.googleapis.com/auth/youtube.upload",
+  // Playlists, the Short's links and the chapters in the description (the Marketing Agent).
+  "https://www.googleapis.com/auth/youtube",
   "https://www.googleapis.com/auth/youtube.readonly",
   "https://www.googleapis.com/auth/yt-analytics.readonly",
 ];

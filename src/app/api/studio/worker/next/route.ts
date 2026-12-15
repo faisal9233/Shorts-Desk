@@ -12,6 +12,7 @@ const LaptopRun = z.object({
   state: z.enum(["rendering", "made", "published", "failed"]),
   youtubeUrl: z.string().url().max(400).optional(),
   facebookUrl: z.string().url().max(400).optional(),
+  shortUrl: z.string().url().max(400).optional(),
   seconds: z.number().nonnegative().optional(),
 });
 

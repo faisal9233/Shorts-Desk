@@ -3,7 +3,10 @@ import { DeskLocked } from "@/components/desk-locked";
 import { PageHead, Stat } from "@/components/studio/bits";
 import { TodayWork } from "@/components/studio/today-work";
 import { pageDesk } from "@/lib/shorts/access";
+import { getStore } from "@/lib/shorts/runtime";
+import { openStudioDb } from "@/lib/studio/db";
 import { listIssues, listRuns } from "@/lib/studio/engine";
+import { marketingReport, type MarketingReport } from "@/lib/studio/marketing-report";
 import { studioContext, withStudio } from "@/lib/studio/service";
 import { studioOverview } from "@/lib/studio/view";
 
@@ -19,6 +22,15 @@ export default async function HomePage() {
     return { ...overview, earlier: earlier.map((run) => ({ id: run.id, dayKey: run.dayKey, report: run.report })), openIssues: listIssues(db, "open").length };
   });
   const { today, counts } = data;
+  let report: MarketingReport;
+  const db = openStudioDb();
+  try {
+    report = await marketingReport(db, getStore(), { clientId: process.env.GOOGLE_CLIENT_ID, clientSecret: process.env.GOOGLE_CLIENT_SECRET });
+  } catch {
+    report = { ok: false, message: "The report could not be read right now." };
+  } finally {
+    db.close();
+  }
 
   return (
     <div className="space-y-8">
@@ -30,6 +42,36 @@ export default async function HomePage() {
         <Stat label="Topics left" value={counts.topicsPending} note={`of ${counts.topicsTotal}`} />
         <Stat label="Open issues" value={data.openIssues} tone={data.openIssues ? "warn" : "good"} note={data.openIssues ? "See the Issues tab" : "All clear"} />
       </div>
+      <section className="space-y-3 rounded-2xl border border-line bg-white p-4">
+        <h2 className="text-lg font-semibold">Marketing report</h2>
+        {report.ok ? (
+          <>
+            <p className="text-sm leading-6">
+              Last 7 days: <strong>{report.weekViews.toLocaleString("en-US")}</strong> views on {report.weekVideos} video{report.weekVideos === 1 ? "" : "s"} and their Shorts.
+              {report.bestCategory ? (
+                <>
+                  {" "}Best category so far: <strong>{report.bestCategory.name}</strong> ({report.bestCategory.average.toLocaleString("en-US")} views a video).
+                </>
+              ) : null}
+            </p>
+            <ol className="space-y-1 text-sm">
+              {report.top.map((row) => (
+                <li key={row.url} className="flex flex-wrap justify-between gap-2 border-t border-line pt-1">
+                  <a href={row.url} className="underline" target="_blank" rel="noreferrer">
+                    #{row.topicNo} {row.title}
+                  </a>
+                  <span className="text-muted">
+                    {row.views.toLocaleString("en-US")} views{row.shortViews ? ` + ${row.shortViews.toLocaleString("en-US")} on the Short` : ""} · {row.likes.toLocaleString("en-US")} likes
+                  </span>
+                </li>
+              ))}
+            </ol>
+            <p className="text-xs text-muted">Read from YouTube; updated every 30 minutes.</p>
+          </>
+        ) : (
+          <p className="text-sm text-muted">{report.message}</p>
+        )}
+      </section>
       <section className="space-y-3">
         {data.earlier.length ? (
           <details className="rounded-2xl border border-line bg-white px-4 py-3">

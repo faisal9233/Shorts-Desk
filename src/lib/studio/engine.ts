@@ -23,6 +23,9 @@ export type RunOutput = {
   video?: { file?: string; seconds?: number };
   youtubeUrl?: string;
   facebookUrl?: string;
+  /** Set by the Marketing Agent. */
+  shortUrl?: string;
+  playlistUrl?: string;
 };
 
 export type Step = { agent: AgentId; status: StepStatus; message: string; startedAt: string | null; finishedAt: string | null };
@@ -243,6 +246,7 @@ export function startToday(db: StudioDb, env: StudioEnv, now = new Date()): { ru
   setStep(db, id, "quality", "waiting", "Checks the finished video.", now);
   setStep(db, id, "youtube", "waiting", env.youtubeConnected ? "Uploads when the video passes the quality check." : "YouTube is not connected yet.", now);
   setStep(db, id, "facebook", "waiting", env.facebookConnected ? "Publishes when the video passes the quality check." : "Facebook is not connected yet.", now);
+  setStep(db, id, "marketing", "waiting", "Starts after the YouTube upload: playlist, Short and chapters.", now);
   writeReport(db, id, now);
   return { run: getRun(db, id), duplicate: false, message: `Started today's work: #${topic.no} ${topic.title}.` };
 }
@@ -264,7 +268,7 @@ export function claimLaptopJob(db: StudioDb, now = new Date()) {
 // so after a restart the desk learns its runs back from the laptop instead of starting over.
 
 export type LaptopRunState = "rendering" | "made" | "published" | "failed";
-export type LaptopRun = { runId: string; day: string; topicNo: number; state: LaptopRunState; youtubeUrl?: string; facebookUrl?: string; seconds?: number };
+export type LaptopRun = { runId: string; day: string; topicNo: number; state: LaptopRunState; youtubeUrl?: string; facebookUrl?: string; shortUrl?: string; seconds?: number };
 export type LaptopJob = { runId: string; day: string; topic: { no: number }; script?: VideoScript; meta?: VideoMeta; thumbnailSvg?: string };
 
 /** Runs the laptop has that this desk does not know (it restarted since). */
@@ -293,6 +297,7 @@ export function restoreLaptopRun(db: StudioDb, env: StudioEnv, job: LaptopJob, l
     ...(laptop.seconds ? { video: { file: "video.mp4", seconds: laptop.seconds } } : {}),
     ...(laptop.youtubeUrl ? { youtubeUrl: laptop.youtubeUrl } : {}),
     ...(laptop.facebookUrl ? { facebookUrl: laptop.facebookUrl } : {}),
+    ...(laptop.shortUrl ? { shortUrl: laptop.shortUrl } : {}),
   });
   for (const agent of ["topic", "script", "seo", "thumbnail"] as const) setStep(db, job.runId, agent, "done", "Done before the desk restarted (kept on the laptop).", now);
   const made = laptop.state === "made" || laptop.state === "published";
@@ -305,6 +310,7 @@ export function restoreLaptopRun(db: StudioDb, env: StudioEnv, job: LaptopJob, l
   }
   setStep(db, job.runId, "youtube", laptop.youtubeUrl ? "done" : "waiting", laptop.youtubeUrl ? `Uploaded: ${laptop.youtubeUrl}` : env.youtubeConnected ? "Uploads when the video passes the quality check." : "YouTube is not connected yet.", now);
   setStep(db, job.runId, "facebook", laptop.facebookUrl ? "done" : "waiting", laptop.facebookUrl ? `Posted: ${laptop.facebookUrl}` : env.facebookConnected ? "Publishes when the video passes the quality check." : "Facebook is not connected yet.", now);
+  setStep(db, job.runId, "marketing", laptop.shortUrl ? "done" : "waiting", laptop.shortUrl ? `Short: ${laptop.shortUrl}` : "Starts after the YouTube upload: playlist, Short and chapters.", now);
   setStep(db, job.runId, "head", status === "published" ? "done" : "active", "Brought back from the laptop after the desk restarted.", now);
   setTopic(db, topic.no, status === "published" ? "done" : "in_progress", job.runId, now, { youtube: laptop.youtubeUrl, facebook: laptop.facebookUrl });
   writeReport(db, job.runId, now);
@@ -328,9 +334,11 @@ export type WorkerUpdate = {
   message?: string;
   video?: { file?: string; seconds?: number };
   url?: string;
+  playlistUrl?: string;
 };
 
-const WORKER_AGENTS: AgentId[] = ["voice", "animation", "quality", "youtube", "facebook", "thumbnail"];
+const WORKER_AGENTS: AgentId[] = ["voice", "animation", "quality", "youtube", "facebook", "thumbnail", "marketing"];
+const SOCIAL_AGENTS: AgentId[] = ["youtube", "facebook", "marketing"];
 
 export function applyWorkerUpdate(db: StudioDb, env: StudioEnv, update: WorkerUpdate, now = new Date()) {
   const run = getRun(db, update.runId);
@@ -341,11 +349,13 @@ export function applyWorkerUpdate(db: StudioDb, env: StudioEnv, update: WorkerUp
   if (update.video) saveOutput(db, run.id, { video: update.video });
   if (update.url && update.agent === "youtube") saveOutput(db, run.id, { youtubeUrl: update.url });
   if (update.url && update.agent === "facebook") saveOutput(db, run.id, { facebookUrl: update.url });
+  if (update.url && update.agent === "marketing") saveOutput(db, run.id, { shortUrl: update.url });
+  if (update.playlistUrl && update.agent === "marketing") saveOutput(db, run.id, { playlistUrl: update.playlistUrl });
   if (update.status === "failed") {
     addIssue(
       db,
       {
-        area: update.agent === "youtube" || update.agent === "facebook" ? "social" : "videos",
+        area: SOCIAL_AGENTS.includes(update.agent) ? "social" : "videos",
         agent: update.agent,
         title: `${spec.name} failed`,
         detail: update.message || "No message was sent with the failure.",
