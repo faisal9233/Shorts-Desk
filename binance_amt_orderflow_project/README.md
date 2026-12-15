@@ -10,7 +10,7 @@ backtester, an independent risk engine and an automated bot. The bot trades only
 * No fabricated market data and no performance claims. Every number comes from the demo API, the public
   Binance data archive or a CSV you import, and backtests warn when a sample is too small to mean anything.
 
-> **Status (honest):** the whole system is tested against an in-process fake exchange (138 automated tests
+> **Status (honest):** the whole system is tested against an in-process fake exchange (150 automated tests
 > plus a browser end-to-end check of all 16 pages). The Binance demo hosts could not be reached from the
 > environment it was built in, so **the first connection to the real demo API has not been exercised yet**.
 > See [docs/KNOWN_LIMITATIONS.md](docs/KNOWN_LIMITATIONS.md) and run the checklist in
@@ -50,6 +50,7 @@ Then:
 | [.env.example](.env.example) | Every optional setting |
 | [docs/API_CONNECTION.md](docs/API_CONNECTION.md) | Creating demo API keys, how credentials are protected, disconnecting |
 | [docs/DEMO_SETUP.md](docs/DEMO_SETUP.md) | Demo trading setup and first-run verification checklist |
+| [docs/DEPLOY_RENDER.md](docs/DEPLOY_RENDER.md) | Hosting on Render (Docker, login, free-plan limits, region) |
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Components, data flow, safety design, bot lifecycle, database |
 | [docs/AMT_CALCULATIONS.md](docs/AMT_CALCULATIONS.md) | Exact AMT, order flow, absorption and regime calculations |
 | [docs/STRATEGIES.md](docs/STRATEGIES.md) | Strategies A–H and the combination engine (generated from code) |
@@ -63,6 +64,7 @@ Then:
 ```
 binance_amt_orderflow_project/
   run.py, start.sh, start.bat   one-command launcher
+  Dockerfile                    container for hosting (Render service `bamt-orderflow-demo` in ../render.yaml)
   backend/                      Python 3.11+ FastAPI service (package `bamt`) and tests
   frontend/                     Next.js dashboard (16 pages)
   docs/                         documentation

@@ -10,6 +10,10 @@ services:
     autoDeployTrigger: commit
     buildCommand: npm ci && npm run build
     startCommand: npm start
+    # The Binance demo app below has its own service; its changes must not redeploy this one.
+    buildFilter:
+      ignoredPaths:
+        - binance_amt_orderflow_project/**
     healthCheckPath: /api/health
     envVars:
       - key: NODE_VERSION
@@ -28,3 +32,34 @@ services:
         sync: false
       - key: YOUTUBE_REDIRECT_URI
         sync: false
+
+  # BINANCE AMT ORDERFLOW PRO - Binance USD-M Futures DEMO trading only (no real money).
+  # Free plan: the disk is temporary and the service sleeps when idle (see
+  # binance_amt_orderflow_project/docs/DEPLOY_RENDER.md). Singapore, because Binance
+  # refuses API requests from US locations.
+  - type: web
+    name: bamt-orderflow-demo
+    runtime: docker
+    plan: free
+    region: singapore
+    branch: main
+    autoDeployTrigger: commit
+    dockerfilePath: ./binance_amt_orderflow_project/Dockerfile
+    dockerContext: ./binance_amt_orderflow_project
+    healthCheckPath: /api/health
+    buildFilter:
+      paths:
+        - binance_amt_orderflow_project/**
+    envVars:
+      - key: DEMO_ONLY
+        value: "true"
+      - key: BAMT_REQUIRE_AUTH
+        value: "true"
+      # Dashboard login password. Copy it from the Render Environment tab to sign in.
+      - key: BAMT_ADMIN_PASSWORD
+        generateValue: true
+      # Encrypts the stored demo API key. Never change it once set.
+      - key: BAMT_MASTER_KEY
+        generateValue: true
+      - key: BAMT_EPHEMERAL_STORAGE
+        value: "true"

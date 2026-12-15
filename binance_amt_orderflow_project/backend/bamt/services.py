@@ -26,8 +26,9 @@ from .orderflow.footprint import FootprintParams, analyze_footprint_bar, large_t
 from .pipeline import FeatureConfig, build_features
 from .regime import regime_snapshot
 from .risk import RiskConfig, RiskManager, RiskState
+from .security.auth import Authenticator, authenticator_from_env
 from .security.crypto import CredentialCipher, load_or_create_master_key
-from .security.redaction import RedactingFilter
+from .security.redaction import RedactingFilter, register_secret
 from .strategies.combiner import CombinerConfig, combine
 from .strategies.library import build_strategies
 
@@ -65,7 +66,7 @@ def setup_logging(settings: Settings, db: Database) -> None:
 
 class AppContext:
     def __init__(self, settings: Settings, transport: httpx.AsyncBaseTransport | None = None,
-                 market_factory=None, configure_logging: bool = True):
+                 market_factory=None, configure_logging: bool = True, authenticator: Authenticator | None = None):
         self.settings = settings
         settings.data_dir.mkdir(parents=True, exist_ok=True)
         self.db = Database(settings.db_path)
@@ -73,7 +74,12 @@ class AppContext:
             setup_logging(settings, self.db)
         if self.db.recovered_from:
             self.db.log("ERROR", "db", f"Database failed integrity check; moved to {self.db.recovered_from} and recreated.")
-        self.cipher = CredentialCipher(load_or_create_master_key(settings.key_file))
+        master_key = load_or_create_master_key(settings.key_file)
+        self.cipher = CredentialCipher(master_key)
+        self.auth = authenticator or authenticator_from_env(master_key)
+        if self.auth.password:
+            register_secret(self.auth.password)
+        del master_key
         self.conn = ConnectionManager(settings, self.db, self.cipher, transport)
         state = self.db.get_setting("risk_state")
         rs = RiskState(**{k: v for k, v in (state or {}).items() if k in {f.name for f in fields(RiskState)}})

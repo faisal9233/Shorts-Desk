@@ -18,7 +18,7 @@ from contextlib import asynccontextmanager
 from typing import Any
 
 from fastapi import FastAPI, HTTPException, Query, Request
-from fastapi.responses import JSONResponse, PlainTextResponse
+from fastapi.responses import JSONResponse, PlainTextResponse, Response
 from pydantic import BaseModel, Field
 
 from ..amt.sessions import PRESETS, SessionConfig
@@ -28,6 +28,7 @@ from ..backtest.metrics import compute_metrics
 from ..binance.errors import BinanceAPIError, BinanceError
 from ..config import DEMO_ONLY, DemoOnlyViolation, Settings, load_settings
 from ..orderflow.absorption import calibrate_threshold
+from ..security.auth import COOKIE_NAME
 from ..pipeline import build_features
 from ..risk import RiskConfig
 from ..services import AppContext, _json_clean
@@ -66,6 +67,14 @@ class SavedConfigIn(BaseModel):
     config: dict
 
 
+class LoginIn(BaseModel):
+    password: str = Field(min_length=1, max_length=512)
+
+
+# Reachable without a session: health check (used by the host) and the login flow itself.
+PUBLIC_PATHS = {"/api/health", "/api/auth/status", "/api/auth/login", "/api/auth/logout"}
+
+
 class CalibrateIn(BaseModel):
     symbol: str
     interval: str = "15m"
@@ -88,8 +97,21 @@ def create_app(settings: Settings | None = None, ctx: AppContext | None = None) 
     def C(request: Request) -> AppContext:
         return request.app.state.ctx
 
+    @app.middleware("http")
+    async def _require_login(request: Request, call_next):
+        auth = getattr(getattr(request.app.state, "ctx", None), "auth", None)
+        path = request.url.path
+        if auth is not None and auth.enabled and path.startswith("/api") and path not in PUBLIC_PATHS:
+            if not auth.validate(request.cookies.get(COOKIE_NAME)):
+                return JSONResponse(status_code=401, content={"detail": "Login required."})
+        return await call_next(request)
+
     @app.exception_handler(BinanceAPIError)
     async def _binance_err(request: Request, exc: BinanceAPIError):
+        if exc.status == 451:
+            return JSONResponse(status_code=502, content={
+                "detail": "Binance refuses requests from this server's location (HTTP 451, restricted location). "
+                          "Run the app from a permitted location, e.g. another hosting region.", "code": exc.code})
         return JSONResponse(status_code=502, content={"detail": f"Binance demo API error {exc.code}: {exc.message}",
                                                       "code": exc.code})
 
@@ -110,7 +132,41 @@ def create_app(settings: Settings | None = None, ctx: AppContext | None = None) 
     async def health(request: Request):
         c = C(request)
         return {"ok": True, "demo_only": DEMO_ONLY, "rest_base": c.settings.rest_base, "ws_base": c.settings.ws_base,
-                "db_recovered_from": c.db.recovered_from, "time": time.time()}
+                "db_recovered_from": c.db.recovered_from, "ephemeral_storage": c.settings.ephemeral_storage,
+                "time": time.time()}
+
+    # ------------------------------------------------------------------ login (hosted deployments)
+    @app.get("/api/auth/status")
+    async def auth_status(request: Request):
+        a = C(request).auth
+        return {"auth_enabled": a.enabled,
+                "authenticated": (not a.enabled) or a.validate(request.cookies.get(COOKIE_NAME))}
+
+    @app.post("/api/auth/login")
+    async def auth_login(request: Request, body: LoginIn, response: Response):
+        c = C(request)
+        a = c.auth
+        if not a.enabled:
+            return {"ok": True, "auth_enabled": False}
+        now = time.time()
+        wait = a.throttle.check(now)
+        if wait > 0:
+            raise HTTPException(429, f"Too many failed logins. Try again in {int(wait) + 1} s.")
+        if not a.verify_password(body.password):
+            a.throttle.fail(now)
+            c.db.audit("login_failed", {"failures": a.throttle.failures})
+            raise HTTPException(401, "Wrong password.")
+        a.throttle.success()
+        c.db.audit("login_ok", None)
+        response.set_cookie(value=a.issue(now), **a.cookie_kwargs())
+        return {"ok": True, "auth_enabled": True}
+
+    @app.post("/api/auth/logout")
+    async def auth_logout(request: Request, response: Response):
+        a = C(request).auth
+        kw = a.cookie_kwargs()
+        response.delete_cookie(kw["key"], path=kw["path"], secure=kw["secure"], httponly=True, samesite="strict")
+        return {"ok": True}
 
     @app.get("/api/overview")
     async def overview(request: Request):

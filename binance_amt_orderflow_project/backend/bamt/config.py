@@ -118,6 +118,8 @@ class Settings:
     host: str = "127.0.0.1"
     port: int = 8000
     log_level: str = "INFO"
+    # True on hosts whose disk is wiped on restart (e.g. Render free plan); shown in the UI.
+    ephemeral_storage: bool = False
 
     def __post_init__(self) -> None:
         assert_demo_url(self.rest_base)
@@ -153,6 +155,7 @@ def load_settings() -> Settings:
         kwargs["host"] = os.environ["BAMT_HOST"]
     if os.environ.get("BAMT_PORT"):
         kwargs["port"] = int(os.environ["BAMT_PORT"])
+    kwargs["ephemeral_storage"] = _env_bool("BAMT_EPHEMERAL_STORAGE", False)
     if os.environ.get("BAMT_LOG_LEVEL"):
         kwargs["log_level"] = os.environ["BAMT_LOG_LEVEL"]
     return Settings(**kwargs)

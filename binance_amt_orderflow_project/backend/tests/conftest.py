@@ -9,7 +9,8 @@ from tests.fakes import FakeExchange
 
 @pytest.fixture
 def settings(tmp_path, monkeypatch):
-    monkeypatch.delenv("BAMT_MASTER_KEY", raising=False)
+    for name in ("BAMT_MASTER_KEY", "BAMT_ADMIN_PASSWORD", "BAMT_REQUIRE_AUTH", "BAMT_COOKIE_SECURE"):
+        monkeypatch.delenv(name, raising=False)
     return Settings(data_dir=tmp_path / "data", key_file=tmp_path / "keys" / "master.key")
 
 

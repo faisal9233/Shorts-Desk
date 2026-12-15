@@ -20,6 +20,12 @@ export async function api<T = any>(path: string, init?: RequestInit & { json?: u
   const text = await res.text();
   let data: any = null;
   try { data = text ? JSON.parse(text) : null; } catch { data = text; }
+  if (res.status === 401 && path !== "/api/auth/login" && typeof window !== "undefined"
+      && window.location.pathname !== "/login") {
+    // Hosted deployments require a login; send the user to it once and come back afterwards.
+    const next = encodeURIComponent(window.location.pathname + window.location.search);
+    window.location.replace(`/login?next=${next}`);
+  }
   if (!res.ok) {
     const detail = data && typeof data === "object" ? data.detail ?? JSON.stringify(data) : String(data || res.statusText);
     throw new ApiError(res.status, typeof detail === "string" ? detail : JSON.stringify(detail));

@@ -52,8 +52,11 @@ adjustment:
 
 ## Platform
 
-* **Single local user, no authentication.** The backend binds 127.0.0.1. Don't expose it to a network without TLS
-  and authentication.
+* **Single user.** Locally there is no login (the backend binds 127.0.0.1). Hosted deployments must set
+  `BAMT_ADMIN_PASSWORD`. That gives one password with signed session cookies and lockout, but no user accounts,
+  roles or 2FA for the dashboard itself.
+* **Render free plan** (docs/DEPLOY_RENDER.md): the disk is wiped and the bot stops whenever the service sleeps or
+  restarts. It isn't suitable for unattended trading.
 * **SQLite.** That's fine for one user. Corruption is detected at startup and the file moved aside, but the old data
   isn't migrated automatically.
 * **The master key file is required** to decrypt stored credentials. If it is lost, reconnect with your demo key.

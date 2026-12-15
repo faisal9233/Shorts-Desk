@@ -84,9 +84,11 @@ def setup(force: bool = False) -> None:
         run([NPM, "run", "build"], FRONTEND)
 
 
-def wait_http(url: str, timeout: float = 60) -> bool:
+def wait_http(url: str, timeout: float = 60, proc: subprocess.Popen | None = None) -> bool:
     end = time.time() + timeout
     while time.time() < end:
+        if proc is not None and proc.poll() is not None:
+            return False  # the server process already exited; its error is printed above
         try:
             with urllib.request.urlopen(url, timeout=2) as r:
                 if r.status < 500:
@@ -137,7 +139,7 @@ def start(dev: bool) -> None:
     try:
         say(f"Starting backend on http://127.0.0.1:{port}")
         procs.append(spawn([str(VENV_PY), "-m", "bamt.main"], BACKEND, env))
-        if not wait_http(f"http://127.0.0.1:{port}/api/health"):
+        if not wait_http(f"http://127.0.0.1:{port}/api/health", 60, procs[0]):
             raise SystemExit("Backend did not become healthy; see the messages above.")
         say("Starting dashboard on http://127.0.0.1:3000")
         procs.append(spawn([NPM, "run", "dev" if dev else "start"], FRONTEND, env))
@@ -154,13 +156,54 @@ def start(dev: bool) -> None:
             stop_tree(p)
 
 
+def serve_container() -> None:
+    """Container entry point (Dockerfile CMD). Dependencies are already installed and built.
+
+    The backend stays on 127.0.0.1; only the dashboard listens publicly on $PORT and proxies
+    /api to the backend. If either process exits, the other is stopped and the container exits
+    non-zero so the host restarts it.
+    """
+    signal.signal(signal.SIGTERM, _raise_interrupt)
+    env = dict(os.environ)
+    if env.get("DEMO_ONLY", "true").lower() not in ("1", "true", "yes", "on"):
+        sys.exit("DEMO_ONLY must be true.")
+    env["BAMT_HOST"] = "127.0.0.1"
+    env["BAMT_PORT"] = "8000"  # baked into the dashboard's /api rewrite at build time
+    env["PYTHONPATH"] = str(BACKEND)
+    web_env = {k: v for k, v in env.items() if not k.startswith(("BAMT_ADMIN", "BAMT_MASTER"))}
+    web_env.update({"HOSTNAME": "0.0.0.0", "PORT": env.get("PORT", "10000")})
+    procs: list[subprocess.Popen] = []
+    code = 1
+    try:
+        procs.append(spawn([sys.executable, "-m", "bamt.main"], BACKEND, env))
+        if not wait_http("http://127.0.0.1:8000/api/health", 90, procs[0]):
+            raise SystemExit("Backend did not become healthy.")
+        procs.append(spawn(["node", "server.js"], ROOT / "web", web_env))
+        say(f"Serving dashboard on port {web_env['PORT']} (DEMO TRADING ONLY)")
+        while all(p.poll() is None for p in procs):
+            time.sleep(1)
+        say("A process exited; stopping the container.")
+    except KeyboardInterrupt:
+        say("Stopping...")
+        code = 0
+    finally:
+        signal.signal(signal.SIGTERM, signal.SIG_IGN)
+        for p in reversed(procs):
+            stop_tree(p)
+    sys.exit(code)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--setup", action="store_true", help="install dependencies and build, then exit")
     ap.add_argument("--reinstall", action="store_true", help="force reinstall and rebuild")
     ap.add_argument("--test", action="store_true", help="run the backend test-suite")
     ap.add_argument("--dev", action="store_true", help="run the dashboard in dev mode")
+    ap.add_argument("--container", action="store_true", help="(Docker) serve the prebuilt app; no setup")
     a = ap.parse_args()
+    if a.container:
+        serve_container()
+        return
     setup(force=a.reinstall)
     if a.test:
         sys.exit(subprocess.call([str(VENV_PY), "-m", "pytest", "-q"], cwd=BACKEND))

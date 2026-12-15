@@ -68,6 +68,7 @@ cd frontend && npx tsc --noEmit && npm run build
 | `DemoOnlyViolation ... is blocked` at startup | `BINANCE_REST_BASE` / `BINANCE_WS_BASE` points at a non-demo host. Remove it. |
 | `Binance demo unreachable` (HTTP 503 in the UI) | No network route to `demo-fapi.binance.com` (firewall, proxy, region). |
 | `Binance DEMO rejected these credentials` | The key is a live or production key, or it was not created for Demo Trading. See API_CONNECTION.md. |
+| `HTTP 451` / "restricted location" | Binance blocks API access from the server's location. Run from a permitted location or another hosting region. |
 | `-1021 timestamp` errors | Clock skew. The client syncs with server time and retries once; fix the system clock if it persists. |
 | Stored credentials "could not be decrypted" | The master key changed or was deleted. Disconnect and enter the key again. |
 | Database "recovered" notice on Overview | The DB failed an integrity check at startup. It was moved aside as `bamt.sqlite3.corrupt-<time>` and a fresh one was created. |
