@@ -246,7 +246,7 @@ def build_lesson_plan(job, poem, measure):
     tail = plan.beats
     fixed = measure(head) + measure(tail)
     extra = []; n = 0
-    while plan.items and fixed + measure(extra) < MIN_SECONDS and n < 8:
+    while plan.items and fixed + measure(extra) < MIN_SECONDS and n < 20:
         plan.beats = []
         if n and n % 3 == 0: plan.teach(colors)
         else: plan.review(n, colors)
