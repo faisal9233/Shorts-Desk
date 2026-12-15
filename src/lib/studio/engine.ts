@@ -3,6 +3,7 @@ import { AGENTS, AGENT_BY_ID, TOTAL_MINUTES, type AgentId, type StepStatus } fro
 import { thumbnailSvg, writeMeta, writeScript, type VideoMeta, type VideoScript } from "./content";
 import type { StudioDb } from "./db";
 import { TOPICS, topicByNo, type StudioTopic } from "./topics";
+import { lessonFor } from "./lessons";
 
 export type IssueArea = "home" | "social" | "videos" | "topics" | "agents";
 
@@ -161,6 +162,7 @@ const ISSUE = {
   facebook: "Facebook is not connected",
   worker: "The laptop worker is offline",
   topicsDone: "All 1000 topics are finished",
+  noLesson: "The next topic's lesson is not written yet",
 } as const;
 
 /** Opens or closes the issues that depend on connections, so the Issues tab always matches reality. */
@@ -214,6 +216,11 @@ export function startToday(db: StudioDb, env: StudioEnv, now = new Date()): { ru
     addIssue(db, { area: "topics", agent: "topic", title: ISSUE.topicsDone, detail: "Every topic in the list has a video. Add new topics to keep going." }, now);
     return { run: null, duplicate: false, message: "All 1000 topics are done. Add more topics to continue." };
   }
+  if (!lessonFor(topic.no)) {
+    addIssue(db, { area: "topics", agent: "script", title: ISSUE.noLesson, detail: `Topic #${topic.no} (${topic.title}) has no written lesson yet, so no video was made. Ask for the next lessons to be written.` }, now);
+    return { run: null, duplicate: false, message: `Topic #${topic.no} ${topic.title} has no written lesson yet, so today's video was not started. See the Issues tab.` };
+  }
+  resolveByTitle(db, "topics", ISSUE.noLesson, now);
   const id = randomUUID();
   db.prepare("INSERT INTO runs (id, day_key, topic_no, status, started_at) VALUES (?, ?, ?, 'working', ?)").run(id, key, topic.no, now.toISOString());
   for (const agent of AGENTS) setStep(db, id, agent.id, "waiting", "", now);
@@ -249,7 +256,7 @@ export function claimLaptopJob(db: StudioDb, now = new Date()) {
   const run = toRun(row);
   setStep(db, run.id, "voice", "active", "The laptop worker is recording the voices.", now);
   writeReport(db, run.id, now);
-  return { runId: run.id, day: run.dayKey, topic: topicByNo(run.topicNo), script: run.output.script, meta: run.output.meta, thumbnailSvg: run.output.thumbnailSvg };
+  return { runId: run.id, day: run.dayKey, topic: topicByNo(run.topicNo), lesson: lessonFor(run.topicNo), script: run.output.script, meta: run.output.meta, thumbnailSvg: run.output.thumbnailSvg };
 }
 
 // ---------------- the laptop keeps the desk's memory ----------------

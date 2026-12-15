@@ -205,3 +205,17 @@ describe("upload lock survives a Render restart", () => {
     expect(store.setting("upload_armed")).toBe("false");
   });
 });
+
+describe("written lessons", () => {
+  it("has a full A to Z lesson for topic 1 and none for unwritten topics", async () => {
+    const { lessonFor } = await import("@/lib/studio/lessons");
+    const abc = lessonFor(1)!;
+    expect(abc.items.map((item) => item.card[0]).join("")).toBe("ABCDEFGHIJKLMNOPQRSTUVWXYZ");
+    for (let no = 1; no <= 10; no += 1) {
+      const lesson = lessonFor(no)!;
+      expect(lesson.items.length).toBeGreaterThan(3);
+      for (const q of lesson.quiz) expect(q.choices).toContain(q.answer);
+    }
+    expect(lessonFor(999)).toBeNull();
+  });
+});

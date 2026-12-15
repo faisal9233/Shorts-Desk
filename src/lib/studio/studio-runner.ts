@@ -13,7 +13,7 @@ import { publishStudioRun } from "./uploaders";
  * Changing this id makes every laptop throw away its studio runs once (videos made or being made),
  * so the studio starts fresh from topic #1. The desk ignores runs from a laptop that has not done it yet.
  */
-export const STUDIO_RESET_ID = "2026-12-14-fresh-start";
+export const STUDIO_RESET_ID = "2026-12-15-lessons";
 
 export function studioResetPath(root: string) {
   return join(root, "data", "studio-reset.json");
