@@ -1,5 +1,5 @@
 """Character voices with Piper (free, offline). Models are downloaded once into data/voices."""
-import hashlib, os, shutil, subprocess, urllib.request, wave
+import hashlib, re, os, shutil, subprocess, urllib.request, wave
 import numpy as np
 
 SR = 22050
@@ -69,7 +69,10 @@ class Voices:
     def _say(self, who, text):
         t = text
         if who not in ("Narrator", "Faisal"): t = t.replace("Faisal", "Fy-sal")
-        return t.replace("Gigi", "Jee-jee").replace("MooMoo", "Moo-moo")
+        t = t.replace("Gigi", "Jee-jee").replace("MooMoo", "Moo-moo")
+        # The letter A said on its own ("A is for apple", "A, A, apple!") must sound like "ay", not the word "a".
+        t = re.sub(r"\bA\b(?=\s*[,!.?]|\s+is for|\s+a\b|$)", "Ay", t)
+        return t
 
     def line(self, who, text, kind):
         model, spk, pitch, length = self.spec(who, kind)

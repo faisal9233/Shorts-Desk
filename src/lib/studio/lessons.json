@@ -1,0 +1,2217 @@
+{
+ "1": {
+  "intro": [
+   {
+    "who": "Faisal",
+    "text": "Today we will learn the whole alphabet, from A to Z!"
+   },
+   {
+    "who": "Friend",
+    "text": "Every letter has a friend. Let's meet them all!"
+   },
+   {
+    "who": "Narrator",
+    "text": "Look at the card, listen, and say it with us!"
+   }
+  ],
+  "items": [
+   {
+    "card": "A a",
+    "sub": "Apple",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "A is for apple."
+     },
+     {
+      "who": "Faisal",
+      "text": "A, apple! An apple is red and crunchy. Yum!"
+     }
+    ],
+    "repeat": "A, A, apple!",
+    "answer": "A is for apple!"
+   },
+   {
+    "card": "B b",
+    "sub": "Bird",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "B is for bird."
+     },
+     {
+      "who": "Friend",
+      "text": "B, bird! A bird can fly high in the sky. Tweet tweet!"
+     }
+    ],
+    "repeat": "B, B, bird!",
+    "pic": "bird",
+    "answer": "B is for bird!"
+   },
+   {
+    "card": "C c",
+    "sub": "Camel",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "C is for camel."
+     },
+     {
+      "who": "Faisal",
+      "text": "C, camel! A camel lives in the desert. It has a big hump!"
+     }
+    ],
+    "repeat": "C, C, camel!",
+    "pic": "camel",
+    "answer": "C is for camel!"
+   },
+   {
+    "card": "D d",
+    "sub": "Duck",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "D is for duck."
+     },
+     {
+      "who": "Friend",
+      "text": "D, duck! A duck swims in the pond. Quack quack!"
+     }
+    ],
+    "repeat": "D, D, duck!",
+    "pic": "duck",
+    "answer": "D is for duck!"
+   },
+   {
+    "card": "E e",
+    "sub": "Elephant",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "E is for elephant."
+     },
+     {
+      "who": "Faisal",
+      "text": "E, elephant! An elephant is very big. It has a long trunk!"
+     }
+    ],
+    "repeat": "E, E, elephant!",
+    "answer": "E is for elephant!"
+   },
+   {
+    "card": "F f",
+    "sub": "Fish",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "F is for fish."
+     },
+     {
+      "who": "Friend",
+      "text": "F, fish! A fish swims in the water. Swish, swish!"
+     }
+    ],
+    "repeat": "F, F, fish!",
+    "answer": "F is for fish!"
+   },
+   {
+    "card": "G g",
+    "sub": "Goat",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "G is for goat."
+     },
+     {
+      "who": "Faisal",
+      "text": "G, goat! A goat says maa, and it loves to climb!"
+     }
+    ],
+    "repeat": "G, G, goat!",
+    "pic": "goat",
+    "answer": "G is for goat!"
+   },
+   {
+    "card": "H h",
+    "sub": "Horse",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "H is for horse."
+     },
+     {
+      "who": "Friend",
+      "text": "H, horse! A horse can run very fast. Neigh!"
+     }
+    ],
+    "repeat": "H, H, horse!",
+    "pic": "horse",
+    "answer": "H is for horse!"
+   },
+   {
+    "card": "I i",
+    "sub": "Ice cream",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "I is for ice cream."
+     },
+     {
+      "who": "Faisal",
+      "text": "I, ice cream! Ice cream is cold and sweet!"
+     }
+    ],
+    "repeat": "I, I, ice cream!",
+    "answer": "I is for ice cream!"
+   },
+   {
+    "card": "J j",
+    "sub": "Juice",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "J is for juice."
+     },
+     {
+      "who": "Friend",
+      "text": "J, juice! Orange juice is yummy to drink!"
+     }
+    ],
+    "repeat": "J, J, juice!",
+    "answer": "J is for juice!"
+   },
+   {
+    "card": "K k",
+    "sub": "Kite",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "K is for kite."
+     },
+     {
+      "who": "Faisal",
+      "text": "K, kite! A kite flies in the wind. Up, up, up!"
+     }
+    ],
+    "repeat": "K, K, kite!",
+    "answer": "K is for kite!"
+   },
+   {
+    "card": "L l",
+    "sub": "Lion",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "L is for lion."
+     },
+     {
+      "who": "Friend",
+      "text": "L, lion! A lion is the king of the jungle. Roar!"
+     }
+    ],
+    "repeat": "L, L, lion!",
+    "answer": "L is for lion!"
+   },
+   {
+    "card": "M m",
+    "sub": "Moon",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "M is for moon."
+     },
+     {
+      "who": "Faisal",
+      "text": "M, moon! The moon shines at night. Hello, moon!"
+     }
+    ],
+    "repeat": "M, M, moon!",
+    "answer": "M is for moon!"
+   },
+   {
+    "card": "N n",
+    "sub": "Nest",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "N is for nest."
+     },
+     {
+      "who": "Friend",
+      "text": "N, nest! A bird lives in a nest up in the tree."
+     }
+    ],
+    "repeat": "N, N, nest!",
+    "answer": "N is for nest!"
+   },
+   {
+    "card": "O o",
+    "sub": "Orange",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "O is for orange."
+     },
+     {
+      "who": "Faisal",
+      "text": "O, orange! An orange is round and juicy!"
+     }
+    ],
+    "repeat": "O, O, orange!",
+    "answer": "O is for orange!"
+   },
+   {
+    "card": "P p",
+    "sub": "Parrot",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "P is for parrot."
+     },
+     {
+      "who": "Friend",
+      "text": "P, parrot! A parrot is green and it can talk!"
+     }
+    ],
+    "repeat": "P, P, parrot!",
+    "pic": "parrot",
+    "answer": "P is for parrot!"
+   },
+   {
+    "card": "Q q",
+    "sub": "Queen",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "Q is for queen."
+     },
+     {
+      "who": "Faisal",
+      "text": "Q, queen! A queen wears a shiny crown!"
+     }
+    ],
+    "repeat": "Q, Q, queen!",
+    "answer": "Q is for queen!"
+   },
+   {
+    "card": "R r",
+    "sub": "Rabbit",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "R is for rabbit."
+     },
+     {
+      "who": "Friend",
+      "text": "R, rabbit! A rabbit hops, hops, hops! Just like Bunny!"
+     }
+    ],
+    "repeat": "R, R, rabbit!",
+    "pic": "rabbit",
+    "answer": "R is for rabbit!"
+   },
+   {
+    "card": "S s",
+    "sub": "Sheep",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "S is for sheep."
+     },
+     {
+      "who": "Faisal",
+      "text": "S, sheep! A sheep has soft, fluffy wool. Baa!"
+     }
+    ],
+    "repeat": "S, S, sheep!",
+    "pic": "sheep",
+    "answer": "S is for sheep!"
+   },
+   {
+    "card": "T t",
+    "sub": "Tree",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "T is for tree."
+     },
+     {
+      "who": "Friend",
+      "text": "T, tree! A tree is tall and green, with lots of leaves."
+     }
+    ],
+    "repeat": "T, T, tree!",
+    "answer": "T is for tree!"
+   },
+   {
+    "card": "U u",
+    "sub": "Umbrella",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "U is for umbrella."
+     },
+     {
+      "who": "Faisal",
+      "text": "U, umbrella! An umbrella keeps us dry in the rain!"
+     }
+    ],
+    "repeat": "U, U, umbrella!",
+    "answer": "U is for umbrella!"
+   },
+   {
+    "card": "V v",
+    "sub": "Van",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "V is for van."
+     },
+     {
+      "who": "Friend",
+      "text": "V, van! A van drives on the road. Beep beep!"
+     }
+    ],
+    "repeat": "V, V, van!",
+    "answer": "V is for van!"
+   },
+   {
+    "card": "W w",
+    "sub": "Watermelon",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "W is for watermelon."
+     },
+     {
+      "who": "Faisal",
+      "text": "W, watermelon! A watermelon is green outside and red inside!"
+     }
+    ],
+    "repeat": "W, W, watermelon!",
+    "answer": "W is for watermelon!"
+   },
+   {
+    "card": "X x",
+    "sub": "Xylophone",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "X is for xylophone."
+     },
+     {
+      "who": "Friend",
+      "text": "X, xylophone! A xylophone makes music. Ding, ding, ding!"
+     }
+    ],
+    "repeat": "X, X, xylophone!",
+    "answer": "X is for xylophone!"
+   },
+   {
+    "card": "Y y",
+    "sub": "Yo-yo",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "Y is for yo-yo."
+     },
+     {
+      "who": "Faisal",
+      "text": "Y, yo-yo! A yo-yo goes up and down, up and down!"
+     }
+    ],
+    "repeat": "Y, Y, yo-yo!",
+    "answer": "Y is for yo-yo!"
+   },
+   {
+    "card": "Z z",
+    "sub": "Zebra",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "Z is for zebra."
+     },
+     {
+      "who": "Friend",
+      "text": "Z, zebra! A zebra has black and white stripes!"
+     }
+    ],
+    "repeat": "Z, Z, zebra!",
+    "answer": "Z is for zebra!"
+   }
+  ],
+  "review_question": "Which letter is this?",
+  "song": [
+   "A, B, C, D, E, F, G!",
+   "H, I, J, K, L, M, N, O, P!",
+   "Q, R, S, T, U, V!",
+   "W, X, Y, and Z!",
+   "Now I know my A B C!",
+   "Next time won't you sing with me!"
+  ],
+  "quiz": [
+   {
+    "question": "Question 1. What is A for?",
+    "choices": [
+     "Apple",
+     "Zebra",
+     "Moon"
+    ],
+    "answer": "Apple"
+   },
+   {
+    "question": "Question 2. Which animal starts with C?",
+    "choices": [
+     "Duck",
+     "Camel",
+     "Lion"
+    ],
+    "answer": "Camel"
+   },
+   {
+    "question": "Question 3. What is the last letter?",
+    "choices": [
+     "A",
+     "M",
+     "Z"
+    ],
+    "answer": "Z"
+   }
+  ],
+  "recap": "Today we learned the whole alphabet, from A to Z! A for apple, all the way to Z for zebra!"
+ },
+ "2": {
+  "intro": [
+   {
+    "who": "Faisal",
+    "text": "Today we will count from one to ten!"
+   },
+   {
+    "who": "Friend",
+    "text": "Moo! I love counting! Let's count our animal friends!"
+   },
+   {
+    "who": "Narrator",
+    "text": "Hold up your fingers and count with us!"
+   }
+  ],
+  "items": [
+   {
+    "card": "1",
+    "sub": "One",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "This is the number one."
+     },
+     {
+      "who": "Faisal",
+      "text": "Let's count one cow! one!"
+     }
+    ],
+    "repeat": "One!",
+    "pic": "cow",
+    "answer": "One!"
+   },
+   {
+    "card": "2",
+    "sub": "Two",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "This is the number two."
+     },
+     {
+      "who": "Friend",
+      "text": "Let's count two goats! one, two!"
+     }
+    ],
+    "repeat": "Two!",
+    "pic": "goat",
+    "answer": "Two!"
+   },
+   {
+    "card": "3",
+    "sub": "Three",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "This is the number three."
+     },
+     {
+      "who": "Faisal",
+      "text": "Let's count three sheep! one, two, three!"
+     }
+    ],
+    "repeat": "Three!",
+    "pic": "sheep",
+    "answer": "Three!"
+   },
+   {
+    "card": "4",
+    "sub": "Four",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "This is the number four."
+     },
+     {
+      "who": "Friend",
+      "text": "Let's count four ducks! one, two, three, four!"
+     }
+    ],
+    "repeat": "Four!",
+    "pic": "duck",
+    "answer": "Four!"
+   },
+   {
+    "card": "5",
+    "sub": "Five",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "This is the number five."
+     },
+     {
+      "who": "Faisal",
+      "text": "Let's count five chickens! one, two, three, four, five!"
+     }
+    ],
+    "repeat": "Five!",
+    "pic": "chicken",
+    "answer": "Five!"
+   },
+   {
+    "card": "6",
+    "sub": "Six",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "This is the number six."
+     },
+     {
+      "who": "Friend",
+      "text": "Let's count six rabbits! one, two, three, four, five, six!"
+     }
+    ],
+    "repeat": "Six!",
+    "pic": "rabbit",
+    "answer": "Six!"
+   },
+   {
+    "card": "7",
+    "sub": "Seven",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "This is the number seven."
+     },
+     {
+      "who": "Faisal",
+      "text": "Let's count seven parrots! one, two, three, four, five, six, seven!"
+     }
+    ],
+    "repeat": "Seven!",
+    "pic": "parrot",
+    "answer": "Seven!"
+   },
+   {
+    "card": "8",
+    "sub": "Eight",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "This is the number eight."
+     },
+     {
+      "who": "Friend",
+      "text": "Let's count eight birds! one, two, three, four, five, six, seven, eight!"
+     }
+    ],
+    "repeat": "Eight!",
+    "pic": "bird",
+    "answer": "Eight!"
+   },
+   {
+    "card": "9",
+    "sub": "Nine",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "This is the number nine."
+     },
+     {
+      "who": "Faisal",
+      "text": "Let's count nine horses! one, two, three, four, five, six, seven, eight, nine!"
+     }
+    ],
+    "repeat": "Nine!",
+    "pic": "horse",
+    "answer": "Nine!"
+   },
+   {
+    "card": "10",
+    "sub": "Ten",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "This is the number ten."
+     },
+     {
+      "who": "Friend",
+      "text": "Let's count ten camels! one, two, three, four, five, six, seven, eight, nine, ten!"
+     }
+    ],
+    "repeat": "Ten!",
+    "pic": "camel",
+    "answer": "Ten!"
+   }
+  ],
+  "review_question": "Which number is this?",
+  "song": [
+   "One, two, three, four, five!",
+   "Counting animals, we come alive!",
+   "Six, seven, eight, nine, ten!",
+   "Let's count them all again!"
+  ],
+  "quiz": [
+   {
+    "question": "Question 1. What comes after one?",
+    "choices": [
+     "Two",
+     "Five",
+     "Ten"
+    ],
+    "answer": "Two"
+   },
+   {
+    "question": "Question 2. What comes after nine?",
+    "choices": [
+     "Three",
+     "Ten",
+     "Six"
+    ],
+    "answer": "Ten"
+   },
+   {
+    "question": "Question 3. How many fingers on one hand?",
+    "choices": [
+     "Five",
+     "Two",
+     "Eight"
+    ],
+    "answer": "Five"
+   }
+  ],
+  "recap": "Today we counted from one to ten! One, two, three, four, five, six, seven, eight, nine, ten!"
+ },
+ "3": {
+  "intro": [
+   {
+    "who": "Faisal",
+    "text": "Today we will learn to add with apples!"
+   },
+   {
+    "who": "Friend",
+    "text": "Maa! Adding means putting things together!"
+   },
+   {
+    "who": "Narrator",
+    "text": "This is the plus sign. Plus means add more.",
+    "card": "+",
+    "sub": "plus"
+   },
+   {
+    "who": "Narrator",
+    "text": "This is the equals sign. Equals means the answer.",
+    "card": "=",
+    "sub": "equals"
+   }
+  ],
+  "items": [
+   {
+    "card": "1 + 1 = 2",
+    "sub": "one plus one",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "Faisal has one apple. Faisal brings one more."
+     },
+     {
+      "who": "Faisal",
+      "text": "Let's add them! One plus one equals two!"
+     }
+    ],
+    "repeat": "one plus one equals two!",
+    "answer": "One plus one equals two!"
+   },
+   {
+    "card": "1 + 2 = 3",
+    "sub": "one plus two",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "Faisal has one apple. Gigi brings two more."
+     },
+     {
+      "who": "Friend",
+      "text": "Let's add them! One plus two equals three!"
+     }
+    ],
+    "repeat": "one plus two equals three!",
+    "answer": "One plus two equals three!"
+   },
+   {
+    "card": "2 + 2 = 4",
+    "sub": "two plus two",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "Faisal has two apples. Faisal brings two more."
+     },
+     {
+      "who": "Faisal",
+      "text": "Let's add them! Two plus two equals four!"
+     }
+    ],
+    "repeat": "two plus two equals four!",
+    "answer": "Two plus two equals four!"
+   },
+   {
+    "card": "2 + 3 = 5",
+    "sub": "two plus three",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "Faisal has two apples. Gigi brings three more."
+     },
+     {
+      "who": "Friend",
+      "text": "Let's add them! Two plus three equals five!"
+     }
+    ],
+    "repeat": "two plus three equals five!",
+    "answer": "Two plus three equals five!"
+   },
+   {
+    "card": "3 + 3 = 6",
+    "sub": "three plus three",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "Faisal has three apples. Faisal brings three more."
+     },
+     {
+      "who": "Faisal",
+      "text": "Let's add them! Three plus three equals six!"
+     }
+    ],
+    "repeat": "three plus three equals six!",
+    "answer": "Three plus three equals six!"
+   },
+   {
+    "card": "4 + 1 = 5",
+    "sub": "four plus one",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "Faisal has four apples. Gigi brings one more."
+     },
+     {
+      "who": "Friend",
+      "text": "Let's add them! Four plus one equals five!"
+     }
+    ],
+    "repeat": "four plus one equals five!",
+    "answer": "Four plus one equals five!"
+   },
+   {
+    "card": "3 + 4 = 7",
+    "sub": "three plus four",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "Faisal has three apples. Faisal brings four more."
+     },
+     {
+      "who": "Faisal",
+      "text": "Let's add them! Three plus four equals seven!"
+     }
+    ],
+    "repeat": "three plus four equals seven!",
+    "answer": "Three plus four equals seven!"
+   },
+   {
+    "card": "5 + 5 = 10",
+    "sub": "five plus five",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "Faisal has five apples. Gigi brings five more."
+     },
+     {
+      "who": "Friend",
+      "text": "Let's add them! Five plus five equals ten!"
+     }
+    ],
+    "repeat": "five plus five equals ten!",
+    "answer": "Five plus five equals ten!"
+   }
+  ],
+  "review_question": "What is the answer?",
+  "song": [
+   "One apple, two apples, put them together!",
+   "Plus means more, it's fun to add!",
+   "Equals shows the answer, hooray!",
+   "Adding apples every day!"
+  ],
+  "quiz": [
+   {
+    "question": "Question 1. One plus one equals?",
+    "choices": [
+     "Two",
+     "Five",
+     "Zero"
+    ],
+    "answer": "Two"
+   },
+   {
+    "question": "Question 2. Two plus two equals?",
+    "choices": [
+     "Six",
+     "Four",
+     "One"
+    ],
+    "answer": "Four"
+   },
+   {
+    "question": "Question 3. Which sign means add?",
+    "choices": [
+     "Plus",
+     "Equals",
+     "Stop"
+    ],
+    "answer": "Plus"
+   }
+  ],
+  "recap": "Today we learned to add! Plus means put together, and equals shows the answer!"
+ },
+ "4": {
+  "intro": [
+   {
+    "who": "Faisal",
+    "text": "Today we have a story about Bunny and a lost carrot."
+   },
+   {
+    "who": "Friend",
+    "text": "Hop hop! It's a story about telling the truth!"
+   }
+  ],
+  "story": [
+   {
+    "who": "Narrator",
+    "text": "One sunny morning, Bunny was hopping in the garden."
+   },
+   {
+    "who": "Friend",
+    "text": "La la la! What a beautiful day!"
+   },
+   {
+    "who": "Narrator",
+    "text": "Under a big green bush, Bunny saw something orange.",
+    "card": "Carrot"
+   },
+   {
+    "who": "Friend",
+    "text": "Oh! A big, juicy carrot! Yummy!",
+    "card": "Carrot"
+   },
+   {
+    "who": "Narrator",
+    "text": "Bunny was hungry. The carrot looked so tasty."
+   },
+   {
+    "who": "Friend",
+    "text": "But wait. This is not my carrot. Someone must have lost it."
+   },
+   {
+    "who": "Faisal",
+    "text": "Hello Bunny! What did you find?"
+   },
+   {
+    "who": "Friend",
+    "text": "Faisal, I found a carrot. It is not mine. Who does it belong to?"
+   },
+   {
+    "who": "Faisal",
+    "text": "Let's find the owner together!"
+   },
+   {
+    "who": "Narrator",
+    "text": "Faisal and Bunny walked to the farm."
+   },
+   {
+    "who": "Narrator",
+    "text": "They saw MooMoo the cow."
+   },
+   {
+    "who": "Friend",
+    "text": "MooMoo, did you lose a carrot?"
+   },
+   {
+    "who": "Narrator",
+    "text": "MooMoo said, Moo! No, I eat grass."
+   },
+   {
+    "who": "Narrator",
+    "text": "Then they saw Gigi the goat looking sad."
+   },
+   {
+    "who": "Faisal",
+    "text": "Gigi, why are you sad?"
+   },
+   {
+    "who": "Narrator",
+    "text": "Gigi said, Maa! I lost my carrot. It was my lunch."
+   },
+   {
+    "who": "Friend",
+    "text": "Gigi! I found your carrot under the bush. Here it is!",
+    "card": "Honesty"
+   },
+   {
+    "who": "Narrator",
+    "text": "Gigi was so happy. Thank you, Bunny! You are so honest!"
+   },
+   {
+    "who": "Faisal",
+    "text": "Bunny, I am proud of you. You did the right thing."
+   },
+   {
+    "who": "Friend",
+    "text": "It feels good to give back what is not mine!"
+   },
+   {
+    "who": "Narrator",
+    "text": "And Gigi shared some sweet apples with Bunny and Faisal."
+   },
+   {
+    "who": "Narrator",
+    "text": "Everyone was happy, because Bunny was honest."
+   }
+  ],
+  "items": [
+   {
+    "card": "Honest",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "Honest means we tell the truth."
+     },
+     {
+      "who": "Faisal",
+      "text": "Bunny was honest. She did not keep the carrot."
+     }
+    ],
+    "repeat": "Honest!"
+   },
+   {
+    "card": "Not mine?",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "If something is not ours, we give it back."
+     },
+     {
+      "who": "Friend",
+      "text": "I gave the carrot back to Gigi!"
+     }
+    ],
+    "repeat": "Give it back!"
+   },
+   {
+    "card": "Find the owner",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "When we find something, we look for the owner."
+     },
+     {
+      "who": "Faisal",
+      "text": "We asked MooMoo, and then we found Gigi!"
+     }
+    ],
+    "repeat": "Find the owner!"
+   },
+   {
+    "card": "Thank you",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "When someone helps us, we say thank you."
+     },
+     {
+      "who": "Friend",
+      "text": "Gigi said thank you to me!"
+     }
+    ],
+    "repeat": "Thank you!"
+   },
+   {
+    "card": "Share",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "Gigi shared her apples. Sharing is kind."
+     },
+     {
+      "who": "Faisal",
+      "text": "Sharing makes everyone happy!"
+     }
+    ],
+    "repeat": "Share!"
+   }
+  ],
+  "moral": "Remember, friends: be honest. If something is not yours, give it back to its owner.",
+  "moral_card": "Be honest!",
+  "song": [
+   "If it's not mine, I give it back!",
+   "Honest Bunny, hop hop hop!",
+   "Tell the truth, and you will see!",
+   "Honest friends are happy!"
+  ],
+  "quiz": [
+   {
+    "question": "Question 1. What did Bunny find?",
+    "choices": [
+     "A carrot",
+     "A ball",
+     "A hat"
+    ],
+    "answer": "A carrot"
+   },
+   {
+    "question": "Question 2. Whose carrot was it?",
+    "choices": [
+     "MooMoo",
+     "Gigi",
+     "Faisal"
+    ],
+    "answer": "Gigi"
+   },
+   {
+    "question": "Question 3. What did Bunny do?",
+    "choices": [
+     "Ate it",
+     "Gave it back",
+     "Hid it"
+    ],
+    "answer": "Gave it back"
+   }
+  ],
+  "recap": "Today Bunny was honest! She found a carrot and gave it back to Gigi!"
+ },
+ "5": {
+  "intro": [
+   {
+    "who": "Faisal",
+    "text": "Today let's learn about yummy fruits!"
+   },
+   {
+    "who": "Friend",
+    "text": "Baa! Fruits make us strong and healthy!"
+   }
+  ],
+  "items": [
+   {
+    "card": "Apple",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "This is an apple."
+     },
+     {
+      "who": "Faisal",
+      "text": "An apple can be red or green. Crunch, crunch!"
+     }
+    ],
+    "repeat": "Apple!",
+    "answer": "Apple!"
+   },
+   {
+    "card": "Banana",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "This is a banana."
+     },
+     {
+      "who": "Friend",
+      "text": "A banana is long and yellow. Peel it and eat it!"
+     }
+    ],
+    "repeat": "Banana!",
+    "answer": "Banana!"
+   },
+   {
+    "card": "Date",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "This is a date."
+     },
+     {
+      "who": "Faisal",
+      "text": "Dates are sweet and brown. They grow on palm trees."
+     }
+    ],
+    "repeat": "Date!",
+    "answer": "Date!"
+   },
+   {
+    "card": "Fig",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "This is a fig."
+     },
+     {
+      "who": "Friend",
+      "text": "A fig is soft and sweet inside."
+     }
+    ],
+    "repeat": "Fig!",
+    "answer": "Fig!"
+   },
+   {
+    "card": "Guava",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "This is a guava."
+     },
+     {
+      "who": "Faisal",
+      "text": "A guava is green outside and pink or white inside."
+     }
+    ],
+    "repeat": "Guava!",
+    "answer": "Guava!"
+   },
+   {
+    "card": "Kiwi",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "This is a kiwi."
+     },
+     {
+      "who": "Friend",
+      "text": "A kiwi is brown and fuzzy outside, and green inside!"
+     }
+    ],
+    "repeat": "Kiwi!",
+    "answer": "Kiwi!"
+   },
+   {
+    "card": "Mango",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "This is a mango."
+     },
+     {
+      "who": "Faisal",
+      "text": "A mango is sweet and juicy. Mangoes from Pakistan are the best!"
+     }
+    ],
+    "repeat": "Mango!",
+    "answer": "Mango!"
+   },
+   {
+    "card": "Watermelon",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "This is a watermelon."
+     },
+     {
+      "who": "Friend",
+      "text": "A watermelon is big and full of water. So refreshing!"
+     }
+    ],
+    "repeat": "Watermelon!",
+    "answer": "Watermelon!"
+   },
+   {
+    "card": "Orange",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "This is an orange."
+     },
+     {
+      "who": "Faisal",
+      "text": "An orange is round, juicy and full of vitamin C."
+     }
+    ],
+    "repeat": "Orange!",
+    "answer": "Orange!"
+   },
+   {
+    "card": "Grapes",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "These are grapes."
+     },
+     {
+      "who": "Friend",
+      "text": "Grapes grow in bunches. Purple or green, so tasty!"
+     }
+    ],
+    "repeat": "Grapes!",
+    "answer": "Grapes!"
+   }
+  ],
+  "review_question": "What fruit is this?",
+  "song": [
+   "Apple, banana, mango too!",
+   "Fruits are healthy for me and you!",
+   "Date and fig and kiwi green!",
+   "The yummiest fruits you've ever seen!"
+  ],
+  "quiz": [
+   {
+    "question": "Question 1. Which fruit is long and yellow?",
+    "choices": [
+     "Banana",
+     "Grapes",
+     "Kiwi"
+    ],
+    "answer": "Banana"
+   },
+   {
+    "question": "Question 2. Which fruit grows on palm trees?",
+    "choices": [
+     "Apple",
+     "Date",
+     "Orange"
+    ],
+    "answer": "Date"
+   },
+   {
+    "question": "Question 3. Which fruit is green inside and fuzzy outside?",
+    "choices": [
+     "Kiwi",
+     "Mango",
+     "Fig"
+    ],
+    "answer": "Kiwi"
+   }
+  ],
+  "recap": "Today we learned about apple, banana, date, fig, guava, kiwi, mango, watermelon, orange and grapes! Eat fruits every day!"
+ },
+ "6": {
+  "intro": [
+   {
+    "who": "Faisal",
+    "text": "Today let's learn the parts of our body!"
+   },
+   {
+    "who": "Friend",
+    "text": "Hmm hmm! Stand up and move with us!"
+   }
+  ],
+  "items": [
+   {
+    "card": "Head",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "This is my head."
+     },
+     {
+      "who": "Faisal",
+      "text": "My head is on top. I think with my head!"
+     }
+    ],
+    "repeat": "Touch your head!",
+    "answer": "Head!"
+   },
+   {
+    "card": "Shoulders",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "These are my shoulders."
+     },
+     {
+      "who": "Friend",
+      "text": "My shoulders help me carry my bag."
+     }
+    ],
+    "repeat": "Touch your shoulders!",
+    "answer": "Shoulders!"
+   },
+   {
+    "card": "Knees",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "These are my knees."
+     },
+     {
+      "who": "Faisal",
+      "text": "My knees bend when I sit and jump."
+     }
+    ],
+    "repeat": "Touch your knees!",
+    "answer": "Knees!"
+   },
+   {
+    "card": "Toes",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "These are my toes."
+     },
+     {
+      "who": "Friend",
+      "text": "I have ten little toes on my feet!"
+     }
+    ],
+    "repeat": "Wiggle your toes!",
+    "answer": "Toes!"
+   },
+   {
+    "card": "Eyes",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "These are my eyes."
+     },
+     {
+      "who": "Faisal",
+      "text": "I see with my eyes. Blink, blink!"
+     }
+    ],
+    "repeat": "Point to your eyes!",
+    "answer": "Eyes!"
+   },
+   {
+    "card": "Ears",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "These are my ears."
+     },
+     {
+      "who": "Friend",
+      "text": "I hear with my ears. Listen!"
+     }
+    ],
+    "repeat": "Touch your ears!",
+    "answer": "Ears!"
+   },
+   {
+    "card": "Nose",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "This is my nose."
+     },
+     {
+      "who": "Faisal",
+      "text": "I smell flowers with my nose. Sniff, sniff!"
+     }
+    ],
+    "repeat": "Touch your nose!",
+    "answer": "Nose!"
+   },
+   {
+    "card": "Mouth",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "This is my mouth."
+     },
+     {
+      "who": "Friend",
+      "text": "I eat and talk with my mouth."
+     }
+    ],
+    "repeat": "Point to your mouth!",
+    "answer": "Mouth!"
+   },
+   {
+    "card": "Hands",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "These are my hands."
+     },
+     {
+      "who": "Faisal",
+      "text": "I clap and wave with my hands!"
+     }
+    ],
+    "repeat": "Clap your hands!",
+    "answer": "Hands!"
+   },
+   {
+    "card": "Feet",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "This is my feet."
+     },
+     {
+      "who": "Friend",
+      "text": "I walk and run with my feet!"
+     }
+    ],
+    "repeat": "Stamp your feet!",
+    "answer": "Feet!"
+   }
+  ],
+  "review_question": "What body part is this?",
+  "song": [
+   "Head, shoulders, knees and toes!",
+   "Knees and toes!",
+   "Eyes and ears and mouth and nose!",
+   "Head, shoulders, knees and toes!"
+  ],
+  "quiz": [
+   {
+    "question": "Question 1. What do we see with?",
+    "choices": [
+     "Eyes",
+     "Knees",
+     "Toes"
+    ],
+    "answer": "Eyes"
+   },
+   {
+    "question": "Question 2. What do we hear with?",
+    "choices": [
+     "Nose",
+     "Ears",
+     "Hands"
+    ],
+    "answer": "Ears"
+   },
+   {
+    "question": "Question 3. How many toes do we have?",
+    "choices": [
+     "Ten",
+     "Two",
+     "Five"
+    ],
+    "answer": "Ten"
+   }
+  ],
+  "recap": "Today we learned head, shoulders, knees, toes, eyes, ears, nose, mouth, hands and feet!"
+ },
+ "7": {
+  "intro": [
+   {
+    "who": "Faisal",
+    "text": "Today we will learn magic words!"
+   },
+   {
+    "who": "Friend",
+    "text": "Neigh! Magic words make everyone smile!"
+   }
+  ],
+  "items": [
+   {
+    "card": "Please",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "We say please when we ask for something."
+     },
+     {
+      "who": "Friend",
+      "text": "Faisal, may I have some water, please?"
+     }
+    ],
+    "repeat": "Please!",
+    "answer": "Please!"
+   },
+   {
+    "card": "Thank you",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "We say thank you when someone helps us."
+     },
+     {
+      "who": "Faisal",
+      "text": "Thank you for the water, Faisal!"
+     }
+    ],
+    "repeat": "Thank you!",
+    "answer": "Thank you!"
+   },
+   {
+    "card": "Sorry",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "We say sorry when we make a mistake."
+     },
+     {
+      "who": "Friend",
+      "text": "Oops, I bumped you. I'm sorry!"
+     }
+    ],
+    "repeat": "Sorry!",
+    "answer": "Sorry!"
+   },
+   {
+    "card": "Excuse me",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "We say excuse me when we need to pass, or to talk politely."
+     },
+     {
+      "who": "Faisal",
+      "text": "Excuse me, can I pass, please?"
+     }
+    ],
+    "repeat": "Excuse me!",
+    "answer": "Excuse me!"
+   },
+   {
+    "card": "You're welcome",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "When someone says thank you, we say you're welcome!"
+     },
+     {
+      "who": "Friend",
+      "text": "You're welcome, Star!"
+     }
+    ],
+    "repeat": "You're welcome!",
+    "answer": "You're welcome!"
+   }
+  ],
+  "story": [
+   {
+    "who": "Narrator",
+    "text": "Faisal and Star were having a picnic."
+   },
+   {
+    "who": "Friend",
+    "text": "Faisal, may I have an apple, please?"
+   },
+   {
+    "who": "Faisal",
+    "text": "Of course! Here you go."
+   },
+   {
+    "who": "Friend",
+    "text": "Thank you, Faisal!"
+   },
+   {
+    "who": "Faisal",
+    "text": "You're welcome, Star!"
+   },
+   {
+    "who": "Narrator",
+    "text": "Then Star stepped on Faisal's foot by mistake."
+   },
+   {
+    "who": "Friend",
+    "text": "Oh no! I'm sorry, Faisal!"
+   },
+   {
+    "who": "Faisal",
+    "text": "It's okay, Star. Thank you for saying sorry."
+   },
+   {
+    "who": "Narrator",
+    "text": "Kitty the cat wanted to pass by."
+   },
+   {
+    "who": "Narrator",
+    "text": "Kitty said, excuse me, please!"
+   },
+   {
+    "who": "Faisal",
+    "text": "Magic words make everyone happy!"
+   }
+  ],
+  "moral": "Remember, friends: use magic words every day. Please, thank you, sorry and excuse me!",
+  "moral_card": "Magic words!",
+  "review_question": "What magic word is this?",
+  "song": [
+   "Please and thank you, magic words!",
+   "Sorry and excuse me, have you heard?",
+   "Use them every single day!",
+   "Kind words are the best way!"
+  ],
+  "quiz": [
+   {
+    "question": "Question 1. What do we say when we ask for something?",
+    "choices": [
+     "Please",
+     "Sorry",
+     "Bye"
+    ],
+    "answer": "Please"
+   },
+   {
+    "question": "Question 2. What do we say when someone helps us?",
+    "choices": [
+     "Thank you",
+     "Excuse me",
+     "Hello"
+    ],
+    "answer": "Thank you"
+   },
+   {
+    "question": "Question 3. What do we say when we make a mistake?",
+    "choices": [
+     "Please",
+     "Sorry",
+     "Yes"
+    ],
+    "answer": "Sorry"
+   }
+  ],
+  "recap": "Today we learned the magic words: please, thank you, sorry, excuse me, and you're welcome!"
+ },
+ "8": {
+  "intro": [
+   {
+    "who": "Faisal",
+    "text": "Today we will learn how to greet with salam!"
+   },
+   {
+    "who": "Friend",
+    "text": "Meow! Salam is a beautiful greeting!"
+   }
+  ],
+  "items": [
+   {
+    "card": "Assalamu Alaikum",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "When we meet someone, we say Assalamu Alaikum."
+     },
+     {
+      "who": "Faisal",
+      "text": "It means, peace be upon you!"
+     }
+    ],
+    "repeat": "Assalamu Alaikum!",
+    "sub": "Peace be upon you"
+   },
+   {
+    "card": "Wa Alaikum Assalam",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "When someone says salam to us, we reply Wa Alaikum Assalam."
+     },
+     {
+      "who": "Friend",
+      "text": "It means, and peace be upon you too!"
+     }
+    ],
+    "repeat": "Wa Alaikum Assalam!",
+    "sub": "And peace be upon you too"
+   },
+   {
+    "card": "Smile",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "We say salam with a smile."
+     },
+     {
+      "who": "Faisal",
+      "text": "A smile makes salam even better!"
+     }
+    ],
+    "repeat": "Smile!"
+   },
+   {
+    "card": "Say it first",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "It is good to say salam first."
+     },
+     {
+      "who": "Friend",
+      "text": "I will say salam first to my friends!"
+     }
+    ],
+    "repeat": "Say it first!"
+   },
+   {
+    "card": "Everyone",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "We say salam to family, friends and everyone we meet."
+     },
+     {
+      "who": "Faisal",
+      "text": "At home, at school, and at the park!"
+     }
+    ],
+    "repeat": "Salam to everyone!"
+   }
+  ],
+  "story": [
+   {
+    "who": "Narrator",
+    "text": "Faisal came home from school."
+   },
+   {
+    "who": "Faisal",
+    "text": "Assalamu Alaikum, Ammi!"
+   },
+   {
+    "who": "Narrator",
+    "text": "Ammi smiled and said, Wa Alaikum Assalam, Faisal!"
+   },
+   {
+    "who": "Narrator",
+    "text": "Then Faisal went to the garden and saw Kitty."
+   },
+   {
+    "who": "Faisal",
+    "text": "Assalamu Alaikum, Kitty!"
+   },
+   {
+    "who": "Friend",
+    "text": "Wa Alaikum Assalam, Faisal! Meow!"
+   },
+   {
+    "who": "Narrator",
+    "text": "Faisal said salam to Dada Abbu, and to his friends at the park."
+   },
+   {
+    "who": "Faisal",
+    "text": "Salam spreads peace and love!"
+   }
+  ],
+  "moral": "Remember, friends: say salam with a smile, and always reply to salam.",
+  "moral_card": "Say salam!",
+  "review_question": "What do we say?",
+  "song": [
+   "Assalamu Alaikum, peace to you!",
+   "Wa Alaikum Assalam, peace to you too!",
+   "Say it with a smile, say it every day!",
+   "Salam is the kindest way!"
+  ],
+  "quiz": [
+   {
+    "question": "Question 1. What do we say when we meet someone?",
+    "choices": [
+     "Assalamu Alaikum",
+     "Goodbye",
+     "Sorry"
+    ],
+    "answer": "Assalamu Alaikum"
+   },
+   {
+    "question": "Question 2. How do we reply to salam?",
+    "choices": [
+     "Thank you",
+     "Wa Alaikum Assalam",
+     "Please"
+    ],
+    "answer": "Wa Alaikum Assalam"
+   },
+   {
+    "question": "Question 3. What does salam mean?",
+    "choices": [
+     "Peace",
+     "Food",
+     "Run"
+    ],
+    "answer": "Peace"
+   }
+  ],
+  "recap": "Today we learned to say Assalamu Alaikum, and to reply Wa Alaikum Assalam, with a big smile!"
+ },
+ "9": {
+  "intro": [
+   {
+    "who": "Faisal",
+    "text": "Today we will learn: what is science?"
+   },
+   {
+    "who": "Friend",
+    "text": "Kwack kwack! Science is finding out how things work!"
+   }
+  ],
+  "items": [
+   {
+    "card": "Look",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "Scientists look carefully at things."
+     },
+     {
+      "who": "Faisal",
+      "text": "I look at a leaf. It is green, with little lines!"
+     }
+    ],
+    "repeat": "Look!"
+   },
+   {
+    "card": "Ask",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "Scientists ask questions."
+     },
+     {
+      "who": "Friend",
+      "text": "Why does my feather float on the water?"
+     }
+    ],
+    "repeat": "Ask a question!"
+   },
+   {
+    "card": "Guess",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "Then we make a guess. What do you think will happen?"
+     },
+     {
+      "who": "Faisal",
+      "text": "I think a rock will sink, and a leaf will float!"
+     }
+    ],
+    "repeat": "Make a guess!"
+   },
+   {
+    "card": "Test",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "Then we test it, to find out."
+     },
+     {
+      "who": "Friend",
+      "text": "Let's drop them in the water! Splash!"
+     }
+    ],
+    "repeat": "Test it!"
+   },
+   {
+    "card": "Learn",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "Then we see what happened, and we learn!"
+     },
+     {
+      "who": "Faisal",
+      "text": "The rock sank, and the leaf floated! My guess was right!"
+     }
+    ],
+    "repeat": "We learn!"
+   }
+  ],
+  "story": [
+   {
+    "who": "Narrator",
+    "text": "Faisal and Dolly were at the pond."
+   },
+   {
+    "who": "Faisal",
+    "text": "Dolly, what floats and what sinks?"
+   },
+   {
+    "who": "Friend",
+    "text": "Let's be scientists and find out!"
+   },
+   {
+    "who": "Narrator",
+    "text": "Faisal dropped a stone. Plop! It sank."
+   },
+   {
+    "who": "Narrator",
+    "text": "Dolly dropped a leaf. It floated on top!"
+   },
+   {
+    "who": "Narrator",
+    "text": "Then a feather. It floated too!"
+   },
+   {
+    "who": "Faisal",
+    "text": "Heavy things sank, and light things floated!"
+   },
+   {
+    "who": "Friend",
+    "text": "Science is so much fun!"
+   }
+  ],
+  "moral": "Remember, friends: look, ask, guess, test and learn. Everyone can be a scientist!",
+  "moral_card": "Be a scientist!",
+  "review_question": "What do scientists do?",
+  "song": [
+   "Look and ask, that's what we do!",
+   "Guess and test, to find what's true!",
+   "Science, science, every day!",
+   "Learning in a fun new way!"
+  ],
+  "quiz": [
+   {
+    "question": "Question 1. What did the stone do in the water?",
+    "choices": [
+     "Sank",
+     "Floated",
+     "Flew"
+    ],
+    "answer": "Sank"
+   },
+   {
+    "question": "Question 2. What do scientists ask?",
+    "choices": [
+     "Questions",
+     "Nothing",
+     "Songs"
+    ],
+    "answer": "Questions"
+   },
+   {
+    "question": "Question 3. How do we find out if a guess is right?",
+    "choices": [
+     "Test it",
+     "Sleep",
+     "Hide"
+    ],
+    "answer": "Test it"
+   }
+  ],
+  "recap": "Today we learned to look, ask, guess, test and learn, just like real scientists!"
+ },
+ "10": {
+  "intro": [
+   {
+    "who": "Faisal",
+    "text": "Today we will read our first ten sight words!"
+   },
+   {
+    "who": "Friend",
+    "text": "Cluck cluck! Sight words help us read quickly!"
+   }
+  ],
+  "items": [
+   {
+    "card": "the",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "This word is the."
+     },
+     {
+      "who": "Faisal",
+      "text": "The cat is on the mat."
+     }
+    ],
+    "repeat": "the!",
+    "sub": "The cat is on the mat.",
+    "answer": "the!"
+   },
+   {
+    "card": "and",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "This word is and."
+     },
+     {
+      "who": "Friend",
+      "text": "Faisal and Cherry are friends."
+     }
+    ],
+    "repeat": "and!",
+    "sub": "Faisal and Cherry are friends.",
+    "answer": "and!"
+   },
+   {
+    "card": "is",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "This word is is."
+     },
+     {
+      "who": "Faisal",
+      "text": "The sun is hot."
+     }
+    ],
+    "repeat": "is!",
+    "sub": "The sun is hot.",
+    "answer": "is!"
+   },
+   {
+    "card": "it",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "This word is it."
+     },
+     {
+      "who": "Friend",
+      "text": "It is a big ball."
+     }
+    ],
+    "repeat": "it!",
+    "sub": "It is a big ball.",
+    "answer": "it!"
+   },
+   {
+    "card": "a",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "This word is a."
+     },
+     {
+      "who": "Faisal",
+      "text": "I have a red apple."
+     }
+    ],
+    "repeat": "a!",
+    "sub": "I have a red apple.",
+    "answer": "a!"
+   },
+   {
+    "card": "I",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "This word is I."
+     },
+     {
+      "who": "Friend",
+      "text": "I can jump!"
+     }
+    ],
+    "repeat": "I!",
+    "sub": "I can jump!",
+    "answer": "I!"
+   },
+   {
+    "card": "see",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "This word is see."
+     },
+     {
+      "who": "Faisal",
+      "text": "I see a bird."
+     }
+    ],
+    "repeat": "see!",
+    "sub": "I see a bird.",
+    "answer": "see!"
+   },
+   {
+    "card": "can",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "This word is can."
+     },
+     {
+      "who": "Friend",
+      "text": "I can run fast!"
+     }
+    ],
+    "repeat": "can!",
+    "sub": "I can run fast!",
+    "answer": "can!"
+   },
+   {
+    "card": "we",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "This word is we."
+     },
+     {
+      "who": "Faisal",
+      "text": "We like to play."
+     }
+    ],
+    "repeat": "we!",
+    "sub": "We like to play.",
+    "answer": "we!"
+   },
+   {
+    "card": "go",
+    "lines": [
+     {
+      "who": "Narrator",
+      "text": "This word is go."
+     },
+     {
+      "who": "Friend",
+      "text": "Let's go to the park!"
+     }
+    ],
+    "repeat": "go!",
+    "sub": "Let's go to the park!",
+    "answer": "go!"
+   }
+  ],
+  "review_question": "Can you read this word?",
+  "song": [
+   "The, and, is, it, a!",
+   "I can read them every day!",
+   "See, can, we, and go!",
+   "Now our sight words we all know!"
+  ],
+  "quiz": [
+   {
+    "question": "Question 1. Which word is in: I see a bird?",
+    "choices": [
+     "see",
+     "go",
+     "and"
+    ],
+    "answer": "see"
+   },
+   {
+    "question": "Question 2. Which word means moving away?",
+    "choices": [
+     "go",
+     "is",
+     "the"
+    ],
+    "answer": "go"
+   },
+   {
+    "question": "Question 3. Which word is in: Faisal and Cherry?",
+    "choices": [
+     "can",
+     "and",
+     "it"
+    ],
+    "answer": "and"
+   }
+  ],
+  "recap": "Today we read the, and, is, it, a, I, see, can, we and go!"
+ }
+}

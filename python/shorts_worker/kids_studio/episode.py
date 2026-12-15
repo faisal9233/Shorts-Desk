@@ -161,8 +161,103 @@ class Plan:
         self.beats.append(dict(kind="end", who="Narrator", text="Subscribe for more fun with Faisal and Bunny!", scene="end", pause=4.0))
 
 
+class LessonPlan(Plan):
+    """An episode built from a written lesson: each item (a letter, a number, a word) is taught with its own card,
+    then reviewed in quick games until the video is long enough. Story lessons tell the story first."""
+
+    def __init__(self, job):
+        super().__init__(job)
+        self.lesson = job["lesson"]
+        self.items = [i for i in self.lesson.get("items", []) if i.get("card")]
+        self.points = [(i.get("sub") or i["card"]) for i in self.items] or self.points
+        if self.lesson.get("song"): self.song = list(self.lesson["song"])
+        if self.lesson.get("quiz"): self.quiz = list(self.lesson["quiz"])
+
+    def who(self, name):
+        return self.fname if name in ("Friend", "friend") else name
+
+    def visual(self, item, color):
+        v = dict(card=item["card"], color=color)
+        if item.get("sub"): v["sub"] = item["sub"]
+        if item.get("pic") in KINDS: v["pic"] = item["pic"]
+        return v
+
+    def lines(self, rows, scene, **vis):
+        for row in rows:
+            extra = dict(vis)
+            if row.get("card"): extra.update(card=row["card"], color=extra.get("color", PURPLE))
+            if row.get("sub"): extra["sub"] = row["sub"]
+            pose = "point" if extra.get("card") and row.get("who") == "Faisal" else row.get("pose", "idle")
+            self.say(self.who(row.get("who", "Narrator")), row["text"], scene, pause=row.get("pause", 0.45), pose=pose, **extra)
+
+    def intro(self):
+        self.lines(self.lesson.get("intro", []), self.home)
+
+    def story(self):
+        rows = self.lesson.get("story", [])
+        if not rows: return
+        for k, row in enumerate(rows):
+            self.lines([row], self.home if k < len(rows) / 2 else self.play)
+
+    def teach(self, colors):
+        praise = ["Great job!", "Well done, friends!", "Super!", "You are so smart!", "Wonderful!"]
+        for i, item in enumerate(self.items):
+            s = self.home if (i // 4) % 2 == 0 else self.play
+            vis = self.visual(item, colors[i % len(colors)])
+            self.lines(item.get("lines", []), s, **vis)
+            say_it = item.get("repeat")
+            if say_it:
+                self.say("Narrator", f"Say it with me: {say_it}", s, pause=0.2, **vis)
+                self.wait(2.2, s, prompt="Say it!", **vis)
+            if i % 3 == 2:
+                self.say("Faisal" if i % 2 else self.fname, self.rnd.choice(praise), s, pose="cheer", **vis)
+
+    def review(self, n, colors):
+        s = self.play if n % 2 == 0 else self.home
+        order = list(range(len(self.items)))
+        if n: self.rnd.shuffle(order)
+        ask = self.lesson.get("review_question") or "What is this?"
+        self.say("Narrator", ["Let's play a quick game! Look at the card and shout the answer!",
+                              "Let's play again! Faster this time!", "One more game! Are you ready?"][min(n, 2)], s, pause=0.5, pose="cheer")
+        for k, i in enumerate(order):
+            item = self.items[i]; vis = self.visual(item, colors[i % len(colors)])
+            if k % 4 == 0: self.say("Narrator", ask, s, pause=0.2, **vis)
+            self.wait(1.8, s, prompt="Shout it!", **vis)
+            self.say("Faisal" if k % 2 == 0 else self.fname, item.get("answer") or item.get("repeat") or item["card"], s, pause=0.35, **vis)
+
+    def moral(self):
+        text = self.lesson.get("moral")
+        if text: self.say("Narrator", text, self.home, pause=0.8, card=self.lesson.get("moral_card", "Remember!"), color=PURPLE)
+
+    def recap(self):
+        h = self.home
+        line = self.lesson.get("recap") or ("Today we learned so much! " + "! ".join(cap(p) for p in self.points[:8]) + "!")
+        self.say("Faisal", line, h, pose="cheer", recap=True)
+        self.say(self.fname, f"{SOUND[self.kind]} That was so much fun, Faisal!", h, recap=True)
+        self.say("Narrator", f"Today we learned about {self.title.lower()}. Keep learning every day!", h, pause=0.8, recap=True)
+
+
+def build_lesson_plan(job, poem, measure):
+    plan = LessonPlan(job)
+    colors = [CARD_COLORS[(i + plan.rnd.randint(0, 6)) % len(CARD_COLORS)] for i in range(max(1, len(plan.items)))]
+    plan.opening(); plan.intro(); plan.story(); plan.teach(colors)
+    head = plan.beats; plan.beats = []
+    plan.moral(); plan.chant(); plan.quiz_time(); plan.recap(); plan.ending(poem)
+    tail = plan.beats
+    fixed = measure(head) + measure(tail)
+    extra = []; n = 0
+    while plan.items and fixed + measure(extra) < MIN_SECONDS and n < 8:
+        plan.beats = []
+        if n and n % 3 == 0: plan.teach(colors)
+        else: plan.review(n, colors)
+        extra += plan.beats; n += 1
+    plan.beats = head + extra + tail
+    return plan
+
+
 def build_plan(job, poem, measure):
     """measure(beats) -> seconds. Rounds are added until the episode is long enough."""
+    if job.get("lesson"): return build_lesson_plan(job, poem, measure)
     plan = Plan(job)
     colors = [CARD_COLORS[(i + plan.rnd.randint(0, 6)) % len(CARD_COLORS)] for i in range(len(plan.points))]
     plan.opening()
@@ -412,13 +507,22 @@ class Episode:
         d = ImageDraw.Draw(cv)
         if b.get("card"):
             k = min(1.0, (ts - b["t0"]) / 0.25) if b.get("pop_in", True) else 1
-            col = tuple(b.get("color", PURPLE)); w = 980; h = 250; x0 = (W - w) / 2; y0 = 70 - (1 - k) * 40
+            col = tuple(b.get("color", PURPLE)); pic = b.get("pic")
+            w = 1180 if pic else 980; h = 300 if b.get("sub") or pic else 250; x0 = (W - w) / 2; y0 = 60 - (1 - k) * 40
             d.rounded_rectangle((x0 + 8, y0 + 10, x0 + w + 8, y0 + h + 10), 48, fill=(0, 0, 0, 60))
             d.rounded_rectangle((x0, y0, x0 + w, y0 + h), 48, fill=(255, 255, 255), outline=col, width=12)
-            self.text_center(d, b["card"], W / 2, y0 + h / 2, 120, col, OUTL, 0, maxw=w - 80)
+            tx = W / 2 + (110 if pic else 0); tw = w - (300 if pic else 80)
+            if b.get("sub"):
+                self.text_center(d, b["card"], tx, y0 + h * 0.38, 130, col, OUTL, 0, maxw=tw)
+                self.text_center(d, b["sub"], tx, y0 + h * 0.80, 66, OUTL, maxw=tw)
+            else:
+                self.text_center(d, b["card"], tx, y0 + h / 2, 120, col, OUTL, 0, maxw=tw)
+            if pic:
+                CP.draw_cut(cv, pic, x0 + 170, y0 + h - 22, self.pic_scale(pic), {"t": ts, "hop": 10 * abs(math.sin(ts * 4))}, "left")
+                d = ImageDraw.Draw(cv)
             if b.get("prompt"):
                 pulse = 1 + 0.06 * math.sin(ts * 8)
-                self.text_center(d, b["prompt"], W / 2, y0 + h + 70, int(72 * pulse), YELLOW, PURPLE, 7)
+                self.text_center(d, b["prompt"], W / 2, y0 + h + 60, int(72 * pulse), YELLOW, PURPLE, 7)
         if b.get("quizcard"):
             self.text_center(d, b["quizcard"], W / 2, 200, 150, YELLOW, PURPLE, 12)
         if b.get("question"):
@@ -438,6 +542,9 @@ class Episode:
             self.draw_poem_text(d, ts, b)
         elif b["kind"] == "say" and not b.get("song"):
             self.caption(d, ts, b)
+
+    def pic_scale(self, kind):
+        return {"camel": 0.3, "horse": 0.32, "cow": 0.34, "rabbit": 0.5, "bird": 0.55, "parrot": 0.45, "goose": 0.38}.get(kind, 0.42)
 
     def draw_quiz(self, d, ts, b):
         d.rounded_rectangle((260, 40, 1660, 200), 40, fill=(255, 255, 255), outline=PURPLE, width=10)

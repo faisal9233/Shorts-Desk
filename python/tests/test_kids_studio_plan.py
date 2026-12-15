@@ -44,3 +44,17 @@ def test_friend_kind_falls_back_to_rabbit():
     assert kind_of("Star the Horse") == "horse"
     assert kind_of("Someone the Dragon") == "rabbit"
     assert kind_of("") == "rabbit"
+
+
+def test_written_lessons_teach_every_item_and_reach_eight_minutes():
+    lessons = json.load(open(os.path.join(HERE, "..", "..", "src", "lib", "studio", "lessons.json"), encoding="utf-8"))
+    _, poem = load()
+    for no in ("1", "2", "4", "7"):
+        lesson = lessons[no]
+        job = {"runId": "x", "topic": {"no": int(no), "title": "T", "category": "", "learn": "", "friend": "Bunny the Rabbit"}, "lesson": lesson}
+        plan = build_plan(job, poem, fake_measure)
+        assert fake_measure(plan.beats) >= MIN_SECONDS
+        cards = {b.get("card") for b in plan.beats}
+        assert all(item["card"] in cards for item in lesson["items"])
+    abc = [b for b in build_plan({"runId": "x", "topic": {"no": 1, "title": "ABC", "friend": "Bunny the Rabbit"}, "lesson": lessons["1"]}, poem, fake_measure).beats if b.get("card")]
+    assert abc[0]["card"] == "A a" and any(b["card"] == "Z z" for b in abc)
