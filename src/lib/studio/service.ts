@@ -3,6 +3,7 @@ import { getStore } from "../shorts/runtime";
 import { openStudioDb, type StudioDb } from "./db";
 import { checkConnections, type StudioEnv } from "./engine";
 import { facebookSetup, lastFacebookAttempt, readFacebook } from "./facebook";
+import { canManageYoutube } from "./marketing";
 
 export type SocialState = {
   platform: "youtube" | "facebook";
@@ -26,16 +27,20 @@ export function readSocial(db: StudioDb, now = new Date()) {
   const store = getStore();
   const channel = store.listChannels().find((item) => item.activation === "pilot") || store.listChannels()[0];
   const youtubeConnected = Boolean(channel && store.hasToken(channel.id));
+  const youtubeScope = youtubeConnected && channel ? store.readToken(channel.id)?.scope || "" : "";
+  const youtubeMarketing = youtubeConnected && canManageYoutube(youtubeScope);
   const fb = readFacebook(store);
   const facebookConnected = fb?.status === "connected" && Boolean(fb.pageId);
   const worker = workerPresence(store.setting("worker_last_seen") || null, now.getTime());
   const social: SocialState[] = [
     {
       platform: "youtube",
-      label: youtubeConnected ? "Connected" : "Not connected",
+      label: youtubeConnected ? (youtubeMarketing ? "Connected" : "Connect again once") : "Not connected",
       connected: youtubeConnected,
       detail: youtubeConnected
-        ? `Channel "${channel?.name || "YouTube"}" is connected. Videos upload as Made for Kids.`
+        ? youtubeMarketing
+          ? `Channel "${channel?.name || "YouTube"}" is connected. Videos upload as Made for Kids; the Marketing Agent adds playlists, the Short and chapters.`
+          : `Channel "${channel?.name || "YouTube"}" is connected for uploads. Press "Connect again" once so the Marketing Agent may add playlists, the Short and chapters.`
         : "Connect once with Google. The desk never asks for your Google password.",
     },
     {
@@ -55,6 +60,7 @@ export function readSocial(db: StudioDb, now = new Date()) {
     facebookPages: fb?.status === "connected" ? fb.pages : [],
     facebookPageId: fb?.status === "connected" ? fb.pageId : null,
     uploadsArmed: store.uploadArmed(),
+    youtubeMarketing,
     facebookAttempt: lastFacebookAttempt(store),
     facebookUpdatedAt: fb?.updatedAt || null,
   };

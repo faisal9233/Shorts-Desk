@@ -26,6 +26,8 @@ OUTL = (58, 44, 66)
 PURPLE = (106, 44, 145)
 YELLOW = (255, 217, 59)
 
+PROPHET_WORDS = re.compile(r"\b(prophets?|nabi|nabawi|pbuh|peace be upon him|rasool|rasul|hazrat|nuh|noah|yunus|jonah|musa|moses|ibrahim|abraham|yusuf|isa|jesus|sulaiman|solomon|dawud|ismail|ishmael|ayub|yaqub|salih|idris|zakariya|yahya|harun|ishaq|ilyas|shuaib|muhammad(?!\s+(?:ali|iqbal)))\b", re.I)
+
 KINDS = ["rabbit", "cow", "goat", "sheep", "camel", "horse", "cat", "duck", "chicken", "goose", "parrot", "bird"]
 SOUND = {"rabbit": "Hop hop!", "cow": "Moo!", "goat": "Maa!", "sheep": "Baa!", "camel": "Hmm hmm!", "horse": "Neigh!", "cat": "Meow!",
          "duck": "Kwack kwack!", "chicken": "Cluck cluck!", "goose": "Honk honk!", "parrot": "Squawk!", "bird": "Tweet tweet!"}
@@ -87,6 +89,10 @@ class Plan:
 
     def say(self, who, text, scene, pause=0.45, **visual):
         self.beats.append(dict(kind="say", who=who, text=text, scene=scene, pause=pause, **visual))
+
+    def mark(self, name, start=0):
+        """Names the YouTube chapter that starts at beat number `start` of the current list."""
+        if start < len(self.beats): self.beats[start]["chapter"] = name
 
     def wait(self, seconds, scene, **visual):
         self.beats.append(dict(kind="wait", who=None, text="", scene=scene, pause=seconds, **visual))
@@ -240,9 +246,15 @@ class LessonPlan(Plan):
 def build_lesson_plan(job, poem, measure):
     plan = LessonPlan(job)
     colors = [CARD_COLORS[(i + plan.rnd.randint(0, 6)) % len(CARD_COLORS)] for i in range(max(1, len(plan.items)))]
-    plan.opening(); plan.intro(); plan.story(); plan.teach(colors)
+    plan.opening(); plan.intro(); plan.mark("Hello friends")
+    at = len(plan.beats); plan.story(); plan.mark("Story time", at)
+    at = len(plan.beats); plan.teach(colors); plan.mark("Let's learn", at)
     head = plan.beats; plan.beats = []
-    plan.moral(); plan.chant(); plan.quiz_time(); plan.recap(); plan.ending(poem)
+    plan.moral(); plan.mark("Remember")
+    at = len(plan.beats); plan.chant(); plan.mark("Sing along", at)
+    at = len(plan.beats); plan.quiz_time(); plan.mark("Quiz time", at)
+    at = len(plan.beats); plan.recap(); plan.mark("What we learned", at)
+    at = len(plan.beats); plan.ending(poem); plan.mark("Goodbye poem", at)
     tail = plan.beats
     fixed = measure(head) + measure(tail)
     extra = []; n = 0
@@ -251,6 +263,7 @@ def build_lesson_plan(job, poem, measure):
         if n and n % 3 == 0: plan.teach(colors)
         else: plan.review(n, colors)
         extra += plan.beats; n += 1
+    if extra: extra[0]["chapter"] = "Games"
     plan.beats = head + extra + tail
     return plan
 
@@ -260,9 +273,12 @@ def build_plan(job, poem, measure):
     if job.get("lesson"): return build_lesson_plan(job, poem, measure)
     plan = Plan(job)
     colors = [CARD_COLORS[(i + plan.rnd.randint(0, 6)) % len(CARD_COLORS)] for i in range(len(plan.points))]
-    plan.opening()
+    plan.opening(); plan.mark("Hello friends")
     head = plan.beats; plan.beats = []
-    plan.chant(); plan.quiz_time(); plan.recap(); plan.ending(poem)
+    plan.chant(); plan.mark("Sing along")
+    at = len(plan.beats); plan.quiz_time(); plan.mark("Quiz time", at)
+    at = len(plan.beats); plan.recap(); plan.mark("What we learned", at)
+    at = len(plan.beats); plan.ending(poem); plan.mark("Goodbye poem", at)
     tail = plan.beats
     fixed = measure(head) + measure(tail)
     rounds = [plan.round_discover, plan.round_game, plan.round_remember]
@@ -274,6 +290,7 @@ def build_plan(job, poem, measure):
             plan.beats = []; fn(i, p, colors[i]); teach += plan.beats
         r += 1
         if fixed + measure(teach) >= MIN_SECONDS or r >= 12: break
+    if teach: teach[0]["chapter"] = "Let's learn"
     plan.beats = head + teach + tail
     return plan
 
@@ -654,6 +671,78 @@ class Episode:
         if res.returncode != 0: raise RuntimeError("FFmpeg could not join the video: " + res.stderr[-400:])
         shutil.rmtree(parts_dir, ignore_errors=True)
         self.progress("animation", 100, f"Rendered {frames} frames.")
+        return out_path
+
+    def chapters(self):
+        """YouTube chapters from the real timeline: the first at 0:00, each at least 10 seconds long, three or more."""
+        kept = []
+        for b in self.timeline:
+            if not b.get("chapter"): continue
+            at = 0 if not kept else int(b["t0"])
+            if kept and at - kept[-1][0] < 10: continue  # too close to the last chapter: YouTube needs 10 seconds each
+            kept.append((at, b["chapter"]))
+        if kept and self.total - kept[-1][0] < 10: kept.pop()
+        return [{"at": int(at), "name": name} for at, name in kept] if len(kept) >= 3 else []
+
+    def names_prophet(self):
+        """The owner's rule: no video or Short ever says or shows a Prophet's name. True if this job's words would."""
+        words = json.dumps({"topic": self.job.get("topic", {}), "lesson": self.job.get("lesson")}, ensure_ascii=False)
+        plan = getattr(self, "plan", None)
+        if plan: words += json.dumps([[b.get("text", ""), b.get("card", ""), b.get("question", "")] for b in plan.beats], ensure_ascii=False)
+        return bool(PROPHET_WORDS.search(words))
+
+    def short_allowed(self):
+        """The owner's rule: a topic that names a Prophet never gets a Short (its full video is made as usual)."""
+        topic = self.job.get("topic", {}) if hasattr(self, "job") else {}
+        song = [b.get("text", "") for b in self.timeline if b.get("song")]
+        texts = [topic.get("title", ""), topic.get("learn", ""), *song]
+        return not any(PROPHET_WORDS.search(t or "") for t in texts)
+
+    def short_window(self):
+        """The part of the video for the Short: the sing-along song, at most 58 seconds."""
+        song = [b for b in self.timeline if b.get("song")]
+        if song: start, end = max(0.0, song[0]["t0"] - 1.0), song[-1]["t1"] + 1.5
+        else: start, end = 0.0, 45.0
+        end = min(end, start + 58.0, self.total)
+        if end - start < 20: end = min(self.total, start + 45.0)
+        return round(start, 2), round(end, 2)
+
+    def short_overlay(self, out_path):
+        """The banner drawn over the vertical Short: the topic at the top, the full-video note at the bottom."""
+        im = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        f = font(84); words = self.plan.title.split(); lines = []; line = ""
+        for word in words:
+            test = (line + " " + word).strip()
+            if d.textlength(test, font=f) > 900 and line: lines.append(line); line = word
+            else: line = test
+        if line: lines.append(line)
+        lines = lines[:2]
+        # the box fits the title; the cartoon sits in the middle (y 512-1408)
+        d.rounded_rectangle((40, 110, 1040, 300 + 100 * len(lines)), 50, fill=PURPLE + (235,))
+        sing = font(60); d.text((540, 180), "Sing along!", font=sing, fill=(255, 255, 255), anchor="mm")
+        for i, ln in enumerate(lines):
+            d.text((540, 285 + i * 100), ln, font=f, fill=YELLOW, anchor="mm", stroke_width=6, stroke_fill=OUTL)
+        d.rounded_rectangle((90, 1500, 990, 1720), 50, fill=(230, 40, 40, 235))
+        small = font(58)
+        d.text((540, 1570), "Full video on", font=small, fill=(255, 255, 255), anchor="mm")
+        d.text((540, 1650), "Faisal & Bunny!", font=small, fill=YELLOW, anchor="mm")
+        im.save(out_path, "PNG")
+        return out_path
+
+    def make_short(self, video, out_path, ffmpeg="ffmpeg"):
+        """A vertical 1080x1920 Short (under a minute) cut from the finished video's song. The middle of the picture,
+        where Faisal, the friend and the cards are, is shown large over a blurred copy of the scene."""
+        start, end = self.short_window()
+        overlay = self.short_overlay(os.path.join(self.dir, "short_overlay.png"))
+        graph = ("[0:v]split=2[a][b];[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=24:2[bg];"
+                 "[b]crop=1300:1080:310:0,scale=1080:-2[fg];[bg][fg]overlay=0:(H-h)/2[v];[v][1:v]overlay=0:0[out]")
+        cmd = [ffmpeg, "-y", "-loglevel", "error", "-ss", f"{start}", "-t", f"{end - start}", "-i", video, "-i", overlay,
+               "-filter_complex", graph, "-map", "[out]", "-map", "0:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
+               "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out_path]
+        res = subprocess.run(cmd, capture_output=True, text=True)
+        try: os.remove(overlay)
+        except OSError: pass
+        if res.returncode != 0: raise RuntimeError("FFmpeg could not cut the Short: " + res.stderr[-300:])
         return out_path
 
     def thumbnail(self, out_path):

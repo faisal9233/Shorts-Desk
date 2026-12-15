@@ -17,8 +17,10 @@ import {
   FACEBOOK_SETTING,
 } from "@/lib/studio/facebook";
 import { readFacebookBackup, writeFacebookBackup } from "@/lib/studio/facebook-backup";
-import { studioUploadInstruction } from "@/lib/studio/publish";
-import { publishStudioRun, uploadStudioFacebook } from "@/lib/studio/uploaders";
+import { studioMarketingInstruction, studioUploadInstruction } from "@/lib/studio/publish";
+import { publishStudioRun, runStudioMarketing, uploadStudioFacebook } from "@/lib/studio/uploaders";
+import { chapterLines, finalDescription, mentionsProphet, playlistFor, shortMeta, youtubeIdOf, canManageYoutube } from "@/lib/studio/marketing";
+import { publishFinal } from "@/lib/studio/studio-runner";
 
 const SECRET = "a-test-secret-that-is-long-enough";
 const ON: StudioEnv = { youtubeConnected: true, facebookConnected: true, workerOnline: true };
@@ -200,5 +202,101 @@ describe("facebook connect messages", () => {
     expect(lastFacebookAttempt(store)).toBeNull();
     recordFacebookAttempt(store, false, "Facebook said: Invalid Scopes", NOW);
     expect(lastFacebookAttempt(store)).toEqual({ ok: false, message: "Facebook said: Invalid Scopes", at: NOW.toISOString() });
+  });
+});
+
+describe("marketing agent", () => {
+  const META = { title: "Count to Ten | Faisal & Bunny", description: "Learn to count!\n\nChapters:\n0:00 Old\n1:00 Planned\n\n#kidslearning #faisalandbunny", tags: ["counting"], hashtags: ["#kidslearning", "#faisalandbunny"] };
+  const FULL = "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube";
+
+  it("writes real chapters and links, and drops the old planned chapters", () => {
+    expect(chapterLines([{ at: 0, name: "Hello" }, { at: 75.4, name: "Song" }, { at: 3725, name: "End" }])).toEqual(["0:00 Hello", "1:15 Song", "1:02:05 End"]);
+    const text = finalDescription(META, { chapters: [{ at: 0, name: "Hello friends" }, { at: 60, name: "Let's learn" }, { at: 300, name: "Sing along" }], playlistUrl: "https://www.youtube.com/playlist?list=PL1", shortUrl: "https://www.youtube.com/shorts/s1" });
+    expect(text).not.toContain("0:00 Old");
+    expect(text).toContain("0:00 Hello friends\n1:00 Let's learn\n5:00 Sing along");
+    expect(text).toContain("https://www.youtube.com/playlist?list=PL1");
+    expect(text).toContain("https://www.youtube.com/shorts/s1");
+    expect(text.endsWith("#kidslearning #faisalandbunny")).toBe(true);
+    expect(playlistFor({ category: "Numbers and Counting" }).title).toBe("Numbers and Counting | Faisal & Bunny Learning Cartoons");
+    const short = shortMeta({ title: "Count to Ten", friend: "Bunny the Rabbit" }, META, "https://www.youtube.com/watch?v=v1");
+    expect(short.title.length).toBeLessThanOrEqual(100);
+    expect(short.title).toContain("#shorts");
+    expect(short.description).toContain("https://www.youtube.com/watch?v=v1");
+    expect(youtubeIdOf("https://www.youtube.com/watch?v=abc")).toBe("abc");
+    expect(youtubeIdOf("https://youtu.be/xyz")).toBe("xyz");
+    expect(canManageYoutube("https://www.googleapis.com/auth/youtube.upload")).toBe(false);
+    expect(canManageYoutube(FULL)).toBe(true);
+  });
+
+  it("never names a Prophet: no topic or lesson does, and the Short filter catches the names", async () => {
+    const { TOPICS } = await import("@/lib/studio/topics");
+    const { lessonFor } = await import("@/lib/studio/lessons");
+    const bad = TOPICS.filter((topic) => mentionsProphet([topic.title, topic.learn, JSON.stringify(lessonFor(topic.no) || {})])).map((topic) => topic.no);
+    expect(bad).toEqual([]);
+    expect(mentionsProphet(["Prophet Musa"])).toBe(true);
+    expect(mentionsProphet(["Eid Milad un Nabi"])).toBe(true);
+    expect(mentionsProphet(["Quaid-e-Azam Muhammad Ali Jinnah", "Allama Muhammad Iqbal"])).toBe(false);
+  });
+
+  it("waits for the YouTube upload, asks to reconnect without the full permission, then hands out the work", async () => {
+    const runId = madeRun();
+    store.setSetting("upload_armed", "true");
+    const channel = store.listChannels()[0];
+    const input = { runId, chapters: [{ at: 0, name: "Hello friends" }], short: true };
+    expect(await studioMarketingInstruction(db, store, input, ON, NOW)).toMatchObject({ marketing: false, message: expect.stringContaining("waits for the YouTube upload") });
+    applyWorkerUpdate(db, ON, { runId, agent: "youtube", status: "done", url: "https://www.youtube.com/watch?v=yt123" }, NOW);
+    store.saveToken(channel.id, { accessToken: "YT-ACCESS", refreshToken: "R", expiry: new Date(NOW.getTime() + 3600e3).toISOString(), scope: "https://www.googleapis.com/auth/youtube.upload" }, NOW);
+    expect(await studioMarketingInstruction(db, store, input, ON, NOW)).toMatchObject({ marketing: false, message: expect.stringContaining("Reconnect YouTube once") });
+    expect(stepsOf(db, runId).find((step) => step.agent === "marketing")?.status).toBe("blocked");
+    store.saveToken(channel.id, { accessToken: "YT-ACCESS", refreshToken: "R", expiry: new Date(NOW.getTime() + 3600e3).toISOString(), scope: FULL }, NOW);
+    const job = await studioMarketingInstruction(db, store, input, ON, NOW);
+    expect(job).toMatchObject({ marketing: true, accessToken: "YT-ACCESS", videoId: "yt123", short: { title: expect.stringContaining("#shorts") } });
+    expect(stepsOf(db, runId).find((step) => step.agent === "marketing")?.status).toBe("active");
+  });
+
+  it("makes the playlist, uploads the Short and rewrites the description once, even when run again", async () => {
+    const short = join(dir, "short.mp4");
+    writeFileSync(short, Buffer.from("fake short"));
+    const counts: Record<string, number> = {};
+    let described = "";
+    const hit = (name: string) => (counts[name] = (counts[name] || 0) + 1);
+    const { impl } = fakeFetch([
+      [/youtube\/v3\/playlists\?part=snippet&mine=true/, () => (hit("list"), json({ items: [{ id: "PLold", snippet: { title: "Something else" } }] }))],
+      [/youtube\/v3\/playlists\?part=snippet,status/, () => (hit("create"), json({ id: "PLnew" }))],
+      [/youtube\/v3\/playlistItems/, () => (hit("add"), json({ id: "item1" }))],
+      [/upload\/youtube\/v3\/videos/, () => (hit("upload"), json({}, 200, { location: "https://www.googleapis.com/upload/session/s" }))],
+      [/upload\/session\/s/, () => json({ id: "short1", status: { privacyStatus: "public" } })],
+      [/youtube\/v3\/videos\?part=snippet/, (_url, init) => (hit("update"), (described = JSON.parse(String(init?.body)).snippet.description), json({ id: "yt123" }))],
+    ]);
+    const instruction = {
+      marketing: true as const,
+      accessToken: "YT",
+      videoId: "yt123",
+      videoUrl: "https://www.youtube.com/watch?v=yt123",
+      video: { ...META, categoryId: "27" },
+      playlist: playlistFor({ category: "Numbers and Counting" }),
+      short: shortMeta({ title: "Count to Ten", friend: "Bunny the Rabbit" }, META, "https://www.youtube.com/watch?v=yt123"),
+      chapters: [{ at: 0, name: "Hello friends" }, { at: 60, name: "Let's learn" }, { at: 300, name: "Sing along" }],
+    };
+    const first = await runStudioMarketing({ instruction, runDir: dir, shortFile: short, fetchImpl: impl });
+    expect(first).toMatchObject({ ok: true, url: "https://www.youtube.com/shorts/short1", playlistUrl: "https://www.youtube.com/playlist?list=PLnew" });
+    expect(described).toContain("5:00 Sing along");
+    expect(described).toContain("https://www.youtube.com/shorts/short1");
+    const again = await runStudioMarketing({ instruction, runDir: dir, shortFile: short, fetchImpl: impl });
+    expect(again.ok).toBe(true);
+    expect(counts).toEqual({ list: 1, create: 1, add: 1, upload: 1, update: 1 });
+  });
+
+  it("publishes after both uploads, and waits a few tries for marketing", () => {
+    const up = [
+      { platform: "youtube" as const, ok: true, message: "ok" },
+      { platform: "facebook" as const, ok: true, message: "ok" },
+    ];
+    expect(publishFinal(up)).toBe(true);
+    const failed = [...up, { platform: "marketing" as const, ok: false, message: "Reconnect YouTube once" }];
+    expect(publishFinal(failed, 1)).toBe(false);
+    expect(publishFinal(failed, 6)).toBe(true);
+    expect(publishFinal([...up, { platform: "marketing" as const, ok: true, message: "ok" }])).toBe(true);
+    expect(publishFinal([{ platform: "youtube" as const, ok: false, message: "quota" }, up[1]])).toBe(false);
   });
 });

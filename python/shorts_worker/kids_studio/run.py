@@ -71,7 +71,10 @@ def main(argv=None):
         from .voices import Voices
         voices = Voices(os.path.join(args.root, "data", "voices"), os.path.join(args.root, "data", "voice-cache"), log=tell)
         ep = Episode(job, work, voices, progress=lambda stage, pct, msg: rep.progress(stage, pct, msg))
-        ep.synth_all(); ep.mix_audio()
+        if ep.names_prophet(): raise RuntimeError("This topic's words name a Prophet, so no video is made (the owner's rule).")
+        ep.synth_all()
+        if ep.names_prophet(): raise RuntimeError("This topic's words name a Prophet, so no video is made (the owner's rule).")
+        ep.mix_audio()
         rep.send("voice", "done", f"Recorded every line in the characters' voices. The episode is {ep.total / 60:.1f} minutes.")
         rep.send("animation", "active", "Animating Faisal and the friends.")
         ep.prepare_pictures()
@@ -88,7 +91,15 @@ def main(argv=None):
         for spare in ("mix_raw.wav", "poem.wav", "mix.wav"):
             try: os.remove(os.path.join(work, spare))
             except OSError: pass
-        finish("done", video=video, thumbnail=thumb, seconds=qc["seconds"])
+        extra = {"chapters": ep.chapters()}
+        try:
+            if not ep.short_allowed(): raise RuntimeError("this topic names a Prophet, so it gets no Short")
+            extra["short"] = ep.make_short(video, os.path.join(work, "short.mp4"))
+            start, end = ep.short_window()
+            rep.send("quality", "done", f"Passed: {qc['seconds'] / 60:.1f} minutes, {qc['lufs']} LUFS, 1920x1080. A {end - start:.0f}-second Short is ready too.", video={"file": os.path.basename(video), "seconds": qc["seconds"]})
+        except Exception as error:
+            print(f"The Short was not made: {type(error).__name__}: {error}", flush=True)
+        finish("done", video=video, thumbnail=thumb, seconds=qc["seconds"], **extra)
         return 0
     except Exception as error:
         traceback.print_exc()

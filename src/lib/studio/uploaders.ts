@@ -1,6 +1,8 @@
+import { readFileSync, writeFileSync } from "fs";
 import { readFile } from "fs/promises";
-import { basename } from "path";
-import type { StudioPlatform, StudioUploadInstruction } from "./publish";
+import { basename, join } from "path";
+import { finalDescription, type Chapter } from "./marketing";
+import type { MarketingInstruction, StudioPlatform, StudioUploadInstruction } from "./publish";
 
 /** Runs on the laptop. Uploads the finished file with the one-time token the desk handed over. */
 
@@ -87,18 +89,126 @@ export async function uploadStudioFacebook(input: {
   return { ok: true, url: `https://www.facebook.com/${input.pageId}/videos/${json.id}`, message: "Posted on the Facebook Page." };
 }
 
-/** Asks the desk, uploads, and reports, for YouTube then Facebook. Used once the laptop has finished and checked the video. */
+type Marketing = Extract<MarketingInstruction, { marketing: true }>;
+/** What the Marketing Agent finished for one video, kept in the run folder so a retry never adds a second Short. */
+type MarketingProgress = { playlistId?: string; playlistAdded?: boolean; shortId?: string; described?: boolean };
+
+const YT = "https://www.googleapis.com/youtube/v3";
+
+async function youtubeJson(fetchImpl: typeof fetch, url: string, token: string, init: { method?: string; body?: unknown } = {}) {
+  const response = await fetchImpl(url, {
+    method: init.method || "GET",
+    headers: { Authorization: `Bearer ${token}`, ...(init.body ? { "Content-Type": "application/json; charset=UTF-8" } : {}) },
+    ...(init.body ? { body: JSON.stringify(init.body) } : {}),
+  });
+  const json = (await response.json().catch(() => ({}))) as Record<string, unknown> & { error?: { message?: string } };
+  if (!response.ok) throw new Error(json.error?.message || `YouTube answered ${response.status}.`);
+  return json;
+}
+
+/** Finds the category playlist on the channel, or makes it. */
+async function categoryPlaylist(fetchImpl: typeof fetch, token: string, playlist: Marketing["playlist"]) {
+  let page = "";
+  for (let n = 0; n < 5; n += 1) {
+    const list = (await youtubeJson(fetchImpl, `${YT}/playlists?part=snippet&mine=true&maxResults=50${page ? `&pageToken=${encodeURIComponent(page)}` : ""}`, token)) as {
+      items?: Array<{ id: string; snippet?: { title?: string } }>;
+      nextPageToken?: string;
+    };
+    const found = (list.items || []).find((item) => item.snippet?.title === playlist.title);
+    if (found) return found.id;
+    if (!list.nextPageToken) break;
+    page = list.nextPageToken;
+  }
+  const made = (await youtubeJson(fetchImpl, `${YT}/playlists?part=snippet,status`, token, {
+    method: "POST",
+    body: { snippet: { title: playlist.title, description: playlist.description, defaultLanguage: "en" }, status: { privacyStatus: "public" } },
+  })) as { id?: string };
+  if (!made.id) throw new Error("YouTube did not make the playlist.");
+  return made.id;
+}
+
+/**
+ * Runs on the laptop after the YouTube upload: puts the video in its category playlist, uploads the sing-along Short,
+ * and rewrites the description with the measured chapters and both links. Each part is done once.
+ */
+export async function runStudioMarketing(input: { instruction: Marketing; runDir: string; shortFile?: string | null; fetchImpl?: typeof fetch }): Promise<UploadResult & { playlistUrl?: string }> {
+  const fetchImpl = input.fetchImpl || fetch;
+  const { instruction: job } = input;
+  const token = job.accessToken;
+  const file = join(input.runDir, "marketing.json");
+  let progress: MarketingProgress = {};
+  try {
+    progress = JSON.parse(readFileSync(file, "utf8")) as MarketingProgress;
+  } catch {
+    progress = {};
+  }
+  const save = () => writeFileSync(file, JSON.stringify(progress, null, 2));
+  const notes: string[] = [];
+  try {
+    if (!progress.playlistId) {
+      progress.playlistId = await categoryPlaylist(fetchImpl, token, job.playlist);
+      save();
+    }
+    if (!progress.playlistAdded) {
+      await youtubeJson(fetchImpl, `${YT}/playlistItems?part=snippet`, token, {
+        method: "POST",
+        body: { snippet: { playlistId: progress.playlistId, resourceId: { kind: "youtube#video", videoId: job.videoId } } },
+      });
+      progress.playlistAdded = true;
+      save();
+    }
+    notes.push(`Added to the playlist "${job.playlist.title}".`);
+    if (job.short && input.shortFile && !progress.shortId) {
+      const short = await uploadStudioYoutube({
+        file: input.shortFile,
+        accessToken: token,
+        video: { ...job.short, categoryId: job.video.categoryId, privacyStatus: "public", selfDeclaredMadeForKids: true, containsSyntheticMedia: true },
+        fetchImpl,
+      });
+      if (!short.ok || !short.url) throw new Error(`The Short was not uploaded: ${short.message}`);
+      progress.shortId = new URL(short.url).searchParams.get("v") || undefined;
+      save();
+    }
+    if (progress.shortId) notes.push("The sing-along Short is uploaded.");
+    else if (job.short) notes.push("No Short this time (the laptop could not cut one).");
+    else notes.push("No Short for this topic.");
+    const playlistUrl = `https://www.youtube.com/playlist?list=${progress.playlistId}`;
+    const shortUrl = progress.shortId ? `https://www.youtube.com/shorts/${progress.shortId}` : undefined;
+    if (!progress.described) {
+      const description = finalDescription(
+        { title: job.video.title, description: job.video.description, tags: job.video.tags, hashtags: job.video.hashtags || [] },
+        { chapters: job.chapters as Chapter[], playlistUrl, shortUrl },
+      );
+      await youtubeJson(fetchImpl, `${YT}/videos?part=snippet`, token, {
+        method: "PUT",
+        body: { id: job.videoId, snippet: { title: job.video.title, description, tags: job.video.tags, categoryId: job.video.categoryId, defaultLanguage: "en", defaultAudioLanguage: "en" } },
+      });
+      progress.described = true;
+      save();
+    }
+    notes.push(job.chapters.length >= 3 ? `The description has ${job.chapters.length} chapters and the links.` : "The description has the playlist link.");
+    return { ok: true, url: shortUrl, playlistUrl, message: notes.join(" ") };
+  } catch (error) {
+    const done = notes.length ? ` Done so far: ${notes.join(" ")}` : "";
+    return { ok: false, message: `${error instanceof Error ? error.message : "The Marketing Agent stopped."}${done}` };
+  }
+}
+
+/** Asks the desk, uploads, and reports, for YouTube then Facebook, then the Marketing Agent. Used once the laptop has finished and checked the video. */
 export async function publishStudioRun(input: {
   deskUrl: string;
   headers: Record<string, string>;
   runId: string;
   videoFile: string;
   thumbnailFile?: string | null;
+  runDir?: string;
+  shortFile?: string | null;
+  chapters?: Chapter[];
   fetchImpl?: typeof fetch;
 }) {
   const fetchImpl = input.fetchImpl || fetch;
   const root = input.deskUrl.replace(/\/$/, "");
-  const results: Array<{ platform: StudioPlatform; ok: boolean; message: string; url?: string }> = [];
+  const results: Array<{ platform: StudioPlatform | "marketing"; ok: boolean; message: string; url?: string }> = [];
   for (const platform of ["youtube", "facebook"] as const) {
     const asked = await fetchImpl(`${root}/api/studio/worker/upload`, { method: "POST", headers: input.headers, body: JSON.stringify({ runId: input.runId, platform }) });
     const instruction = (await asked.json().catch(() => null)) as StudioUploadInstruction | null;
@@ -123,5 +233,36 @@ export async function publishStudioRun(input: {
     });
     results.push({ platform, ok: result.ok, message, url: result.url });
   }
+  const youtube = results.find((result) => result.platform === "youtube");
+  if (input.runDir && youtube && (youtube.ok || /already uploaded/i.test(youtube.message))) {
+    results.push(await marketStudioRun({ ...input, runDir: input.runDir, root, fetchImpl }));
+  }
   return results;
+}
+
+async function marketStudioRun(input: { root: string; headers: Record<string, string>; runId: string; runDir: string; shortFile?: string | null; chapters?: Chapter[]; fetchImpl: typeof fetch }) {
+  const asked = await input.fetchImpl(`${input.root}/api/studio/worker/marketing`, {
+    method: "POST",
+    headers: input.headers,
+    body: JSON.stringify({ runId: input.runId, chapters: input.chapters || [], short: Boolean(input.shortFile) }),
+  });
+  const instruction = (await asked.json().catch(() => null)) as MarketingInstruction | null;
+  if (!instruction?.marketing) {
+    return { platform: "marketing" as const, ok: Boolean(instruction && "done" in instruction && instruction.done), message: instruction?.message || "The desk did not answer the Marketing Agent." };
+  }
+  const result = await runStudioMarketing({ instruction, runDir: input.runDir, shortFile: input.shortFile, fetchImpl: input.fetchImpl });
+  const message = redact(result.message, instruction.accessToken).slice(0, 1900);
+  await input.fetchImpl(`${input.root}/api/studio/worker/report`, {
+    method: "POST",
+    headers: input.headers,
+    body: JSON.stringify({
+      runId: input.runId,
+      agent: "marketing",
+      status: result.ok ? "done" : "failed",
+      message,
+      ...(result.url ? { url: result.url } : {}),
+      ...(result.playlistUrl ? { playlistUrl: result.playlistUrl } : {}),
+    }),
+  });
+  return { platform: "marketing" as const, ok: result.ok, message, url: result.url };
 }

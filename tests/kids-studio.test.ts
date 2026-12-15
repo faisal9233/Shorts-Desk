@@ -38,8 +38,9 @@ afterEach(() => {
 });
 
 function finish(runId: string, env: StudioEnv, now: Date) {
-  for (const agent of ["voice", "animation", "quality", "youtube", "facebook"] as const) {
-    applyWorkerUpdate(db, env, { runId, agent, status: "done", message: `${agent} ok`, url: agent === "youtube" ? "https://youtu.be/x" : undefined }, now);
+  for (const agent of ["voice", "animation", "quality", "youtube", "facebook", "marketing"] as const) {
+    const url = agent === "youtube" ? "https://youtu.be/x" : agent === "marketing" ? "https://www.youtube.com/shorts/s" : undefined;
+    applyWorkerUpdate(db, env, { runId, agent, status: "done", message: `${agent} ok`, url }, now);
   }
 }
 
