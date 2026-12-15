@@ -53,6 +53,7 @@ class FakeExchange:
         self.fail_queue: list[tuple[str, str, object]] = []  # (method, path, action)
         self.requests: list[tuple[str, str, dict]] = []
         self.time_skew_ms = 0
+        self.agg_trades_enabled = True
         self.order_seq = 1000
         self.klines_override: list[list] | None = None
         self.partial_fill_ratio: float | None = None
@@ -183,6 +184,13 @@ class FakeExchange:
                            "lastFundingRate": "0.0001"})
             if path == "/fapi/v1/fundingRate":
                 return ok([])
+            if path == "/fapi/v1/aggTrades":
+                if not self.agg_trades_enabled or params.get("endTime"):
+                    return ok([])  # one page of deterministic trades; pagination ends here
+                m, now = self.mark["BTCUSDT"], int(time.time() * 1000)
+                n = min(int(params.get("limit", 500)), 600)
+                return ok([{"a": i, "p": f"{m + ((i * 7) % 11 - 5) * 0.5:.1f}", "q": f"{0.001 * (1 + i % 9):.3f}",
+                            "f": i, "l": i, "T": now - (n - i) * 1000, "m": i % 3 == 0} for i in range(n)])
             return ok([])
         if path.startswith("/fapi/v1/listenKey"):
             err = self._auth(request, params, raw_query, signed=False)

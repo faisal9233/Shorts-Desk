@@ -170,12 +170,14 @@ class AppContext:
     async def footprint(self, symbol: str, interval: str = "1m", bars: int = 12) -> dict:
         md = self.bot.market
         fp_params = FootprintParams()
-        if md and md.running and symbol in md.symbols:
-            st = md.symbols[symbol]
-            fps = md.footprint(symbol, bars)
-            bucket = st.bucket
+        fps, bucket, source = [], None, ""
+        if md and md.running and symbol in md.symbols and hasattr(md, "footprint"):
+            fps = md.footprint(symbol, bars) or []
+            bucket = md.symbols[symbol].bucket
             source = f"live aggTrade stream ({md.interval} bars)"
-        else:
+        if not fps or not bucket:
+            # The live stream has not built any footprint bars yet (e.g. the bot just started):
+            # fall back to recent observed aggTrades from the demo REST API.
             trades = []
             end = None
             for _ in range(5):  # up to 5000 most recent aggTrades from the demo REST API

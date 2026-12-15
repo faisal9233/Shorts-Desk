@@ -316,3 +316,21 @@ def test_api_bot_controls(api):
     assert api.post("/api/bot/emergency-stop").json()["entries_blocked"]
     assert api.post("/api/bot/start").status_code == 409
     assert api.post("/api/bot/clear-emergency").json()["state"] == "STOPPED"
+
+
+def test_api_footprint_falls_back_to_rest_when_live_stream_has_no_bars(api, fake):
+    """Regression: /api/footprint returned 500 while the bot ran but the live stream had no footprint bars yet."""
+    api.post("/api/connection/credentials", json={"api_key": DEMO_KEY, "api_secret": DEMO_SECRET})
+    assert api.post("/api/bot/start").json()["started"]
+    r = api.get("/api/footprint?symbol=BTCUSDT&interval=1m&bars=5")
+    assert r.status_code == 200, r.text
+    body = r.json()
+    assert body["source"].startswith("demo REST /fapi/v1/aggTrades")
+    assert 0 < len(body["bars"]) <= 5 and body["bucket"] > 0
+    api.post("/api/bot/stop")
+
+
+def test_api_footprint_without_trades_is_client_error_not_500(api, fake):
+    fake.agg_trades_enabled = False
+    r = api.get("/api/footprint?symbol=BTCUSDT")
+    assert r.status_code == 400 and "No aggTrades" in r.json()["detail"]
