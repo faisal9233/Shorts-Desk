@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Separate sub-project with its own toolchain and lint/typecheck.
+    "binance_amt_orderflow_project/**",
   ]),
 ]);
 
