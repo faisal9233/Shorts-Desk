@@ -12,6 +12,7 @@ import { healthFromTools, hostedToolHealth, monitorSnapshot } from "@/lib/shorts
 import { formatSgt } from "@/lib/shorts/time";
 import { workerPresence, youtubeConnectionLabel } from "@/lib/shorts/connection-status";
 import { deploymentHealth } from "@/lib/shorts/worker-link";
+import { googleClientId, googleClientSecret } from "@/lib/app-keys";
 
 export default async function MonitorPage() {
   const desk = await pageDesk();
@@ -40,8 +41,8 @@ export default async function MonitorPage() {
     renderExternalUrl: process.env.RENDER_EXTERNAL_URL,
   });
   const oauth = oauthSetup({
-    clientId: process.env.GOOGLE_CLIENT_ID,
-    clientSecret: process.env.GOOGLE_CLIENT_SECRET,
+    clientId: googleClientId(),
+    clientSecret: googleClientSecret(),
     redirectUri: origin ? oauthCallbackUri(origin, process.env.YOUTUBE_REDIRECT_URI) : undefined,
   });
   const deployment = deploymentHealth();

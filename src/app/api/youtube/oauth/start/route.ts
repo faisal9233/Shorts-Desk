@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { guardNavigation } from "@/lib/shorts/access";
 import { newOauthState, oauthSetup, youtubeAuthUrl } from "@/lib/shorts/oauth";
 import { deskOriginFromRequest, oauthCallbackUri } from "@/lib/shorts/public-origin";
+import { googleClientId, googleClientSecret } from "@/lib/app-keys";
 
 export async function GET(request: Request) {
   const access = await guardNavigation(request);
@@ -14,12 +15,13 @@ export async function GET(request: Request) {
   if (!origin) return NextResponse.json({ ok: false, message: "The public dashboard address is not available." }, { status: 500 });
   if (!channel) return NextResponse.redirect(new URL("/channels?oauth=error", origin));
   const redirectUri = oauthCallbackUri(origin, process.env.YOUTUBE_REDIRECT_URI);
+  const clientId = googleClientId();
   const setup = oauthSetup({
-    clientId: process.env.GOOGLE_CLIENT_ID,
-    clientSecret: process.env.GOOGLE_CLIENT_SECRET,
+    clientId,
+    clientSecret: googleClientSecret(),
     redirectUri,
   });
-  if (!setup.ready || !process.env.GOOGLE_CLIENT_ID) {
+  if (!setup.ready || !clientId) {
     store.setConnection(channel.id, "needs_setup");
     return NextResponse.redirect(new URL("/channels?oauth=missing", origin));
   }
@@ -27,7 +29,7 @@ export async function GET(request: Request) {
   store.saveOauthState(state, channel.id);
   return NextResponse.redirect(
     youtubeAuthUrl({
-      clientId: process.env.GOOGLE_CLIENT_ID,
+      clientId,
       redirectUri,
       state,
     }),

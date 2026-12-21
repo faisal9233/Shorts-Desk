@@ -5,6 +5,7 @@ import { getStore } from "@/lib/shorts/runtime";
 import { addIssue } from "@/lib/studio/engine";
 import { exchangeFacebookCode, facebookCallbackUri, recordFacebookAttempt, saveFacebookPages } from "@/lib/studio/facebook";
 import { withStudio } from "@/lib/studio/service";
+import { metaAppId, metaAppSecret } from "@/lib/app-keys";
 
 export async function GET(request: Request) {
   const url = new URL(request.url);
@@ -26,9 +27,9 @@ export async function GET(request: Request) {
   const state = url.searchParams.get("state");
   const code = url.searchParams.get("code");
   const owner = state ? access.store.takeOauthState(state) : null;
-  const appId = process.env.FACEBOOK_APP_ID;
-  const appSecret = process.env.FACEBOOK_APP_SECRET;
-  if (!appId || !appSecret) return fail("missing", "FACEBOOK_APP_ID or FACEBOOK_APP_SECRET is missing on Render.");
+  const appId = metaAppId();
+  const appSecret = metaAppSecret();
+  if (!appId || !appSecret) return fail("missing", "META_APP_ID or META_APP_SECRET is missing on Render.");
   if (!code) return fail("error", "Facebook came back without a code. Click Connect Facebook again.");
   if (owner !== "facebook") return fail("error", "The connect link had expired, usually because Render restarted in between. Click Connect Facebook again and finish within a few minutes.");
   const result = await exchangeFacebookCode({ code, appId, appSecret, redirectUri: facebookCallbackUri(origin) });

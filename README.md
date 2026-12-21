@@ -58,7 +58,7 @@ Environment values generated on Render, and never committed:
 - `DASHBOARD_TOKEN`
 - `WORKER_TOKEN`
 
-Sign in with `DASHBOARD_TOKEN`. Copy `WORKER_TOKEN` into the laptop `.env`. Add `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET` on Render only when you are ready to connect a channel. In Google Cloud, the authorized redirect URI is `https://shorts-desk-k1s9.onrender.com/api/youtube/oauth/callback`.
+Sign in with `DASHBOARD_TOKEN`. Copy `WORKER_TOKEN` into the laptop `.env`. Add `GOOGLE_OAUTH_CLIENT_ID` and `GOOGLE_OAUTH_CLIENT_SECRET` on Render (the older names `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET` still work) only when you are ready to connect a channel. In Google Cloud, the authorized redirect URI is `https://shorts-desk-k1s9.onrender.com/api/youtube/oauth/callback`.
 
 ## YouTube
 
@@ -70,7 +70,7 @@ The Social tab connects one Facebook Page with Facebook's own login screen. The 
 
 1. At developers.facebook.com, create an app with the Page admin's account ("Manage everything on your Page", or Other then Business). It can stay in Development mode while you are the admin of both the app and the Page.
 2. In Facebook Login settings, add the redirect URI `https://shorts-desk-k1s9.onrender.com/api/facebook/oauth/callback`.
-3. On Render, add `FACEBOOK_APP_ID` and `FACEBOOK_APP_SECRET`. They are never committed. `FACEBOOK_GRAPH_VERSION` is optional (default `v23.0`).
+3. On Render, add `META_APP_ID` and `META_APP_SECRET` (the older names `FACEBOOK_APP_ID` and `FACEBOOK_APP_SECRET` still work). They are never committed. `FACEBOOK_GRAPH_VERSION` is optional (default `v23.0`).
 4. Click Connect Facebook on the Social tab and tick the Page.
 
 The Page token is stored encrypted with `TOKEN_SECRET` and copied to the laptop as `data/facebook-backup.json` on each worker check-in, the same way as the YouTube token, so a Render restart does not lose it. Studio uploads go out only after the video passes the laptop's quality check and uploads are armed with `ARM UPLOADS`. YouTube uploads from the studio are public, Made for Kids, and marked as altered or synthetic content. Google keeps uploads from an unaudited API project private until the project passes YouTube's free API audit.

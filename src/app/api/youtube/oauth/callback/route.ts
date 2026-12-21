@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { guardRead } from "@/lib/shorts/access";
 import { deskOriginFromRequest, oauthCallbackUri } from "@/lib/shorts/public-origin";
 import { fetchMineChannel } from "@/lib/shorts/youtube";
+import { googleClientId, googleClientSecret } from "@/lib/app-keys";
 
 export async function GET(request: Request) {
   const url = new URL(request.url);
@@ -14,7 +15,9 @@ export async function GET(request: Request) {
   const store = access.store;
   const channelId = state ? store.takeOauthState(state) : null;
   const redirectUri = oauthCallbackUri(origin, process.env.YOUTUBE_REDIRECT_URI);
-  if (!code || !channelId || !process.env.GOOGLE_CLIENT_ID || !process.env.GOOGLE_CLIENT_SECRET) {
+  const clientId = googleClientId();
+  const clientSecret = googleClientSecret();
+  if (!code || !channelId || !clientId || !clientSecret) {
     return NextResponse.redirect(new URL("/channels?oauth=error", origin));
   }
   const tokenResponse = await fetch("https://oauth2.googleapis.com/token", {
@@ -22,8 +25,8 @@ export async function GET(request: Request) {
     headers: { "Content-Type": "application/x-www-form-urlencoded" },
     body: new URLSearchParams({
       code,
-      client_id: process.env.GOOGLE_CLIENT_ID,
-      client_secret: process.env.GOOGLE_CLIENT_SECRET,
+      client_id: clientId,
+      client_secret: clientSecret,
       redirect_uri: redirectUri,
       grant_type: "authorization_code",
     }),

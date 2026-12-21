@@ -4,6 +4,7 @@ import { openStudioDb, type StudioDb } from "./db";
 import { checkConnections, type StudioEnv } from "./engine";
 import { facebookSetup, lastFacebookAttempt, readFacebook } from "./facebook";
 import { canManageYoutube } from "./marketing";
+import { googleClientId, googleClientSecret, metaAppId, metaAppSecret } from "@/lib/app-keys";
 
 export type SocialState = {
   platform: "youtube" | "facebook";
@@ -55,8 +56,8 @@ export function readSocial(db: StudioDb, now = new Date()) {
   const setup = {
     youtubeChannelId: channel?.id || null,
     youtubeChannelName: channel?.name || null,
-    googleReady: Boolean(process.env.GOOGLE_CLIENT_ID && process.env.GOOGLE_CLIENT_SECRET),
-    facebookMissing: facebookSetup({ appId: process.env.FACEBOOK_APP_ID, appSecret: process.env.FACEBOOK_APP_SECRET }).missing,
+    googleReady: Boolean(googleClientId() && googleClientSecret()),
+    facebookMissing: facebookSetup({ appId: metaAppId(), appSecret: metaAppSecret() }).missing,
     facebookPages: fb?.status === "connected" ? fb.pages : [],
     facebookPageId: fb?.status === "connected" ? fb.pageId : null,
     uploadsArmed: store.uploadArmed(),
