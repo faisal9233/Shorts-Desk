@@ -1,0 +1,71 @@
+// Everyday Why scripts. One block per episode. See scripts/build-why.py for the format.
+
+#1
+title: Why Does the Sky Look Blue?
+category: Light and Color
+thumb: Sunlight is WHITE... so why is the sky BLUE?
+source: NASA Space Place, Why is the sky blue? | https://spaceplace.nasa.gov/blue-sky/
+source: NOAA SciJinks, Why is the sky blue? | https://scijinks.gov/blue-sky/
+source: Scientific American, Why is the sky blue? | https://www.scientificamerican.com/article/why-is-the-sky-blue/
+source: Sky at Night Magazine, Why is the sky blue? | https://www.skyatnightmagazine.com/space-science/why-is-the-sky-blue/
+
+== The question
+[sky: day]
+Look up on a clear afternoon, and you see it right away. The sky is blue. Not a little blue. A deep, bright, beautiful blue that stretches from one side of the world to the other. We see it so often that most of us never stop to ask a simple question. Why blue?
+[question: Sunlight is white. So where does the blue come from?]
+Here is what makes it strange. The light that lights up the sky comes from the Sun. And sunlight, when it reaches us, looks white. So if white light goes in, why does blue light come out? Why not a white sky, or a yellow sky, or a green one? In the next few minutes, we will follow a beam of sunlight on its journey through the air, and by the end, you will see the blue sky in a completely new way.
+
+== White light is a mix
+[spectrum]
+Let's start with the Sun. Sunlight looks white, but white light is not one single color. It is a mixture of many colors, all traveling together. You have probably seen this for yourself. When sunlight passes through a glass prism, or through raindrops after a storm, it spreads out into a rainbow. Red, orange, yellow, green, blue, and violet. Those colors were inside the white light all along. The prism or the raindrops simply separated them, so we could see each one on its own.
+[wave: long | short]
+Light travels as a wave, a bit like ripples moving across a pond. Each color has its own wavelength, which is the distance from the top of one wave to the top of the next. Red light has the longest waves of the colors we can see. Violet light has the shortest. Blue light is close to violet, with short, tightly packed waves. Remember this difference between long waves and short waves, because it is the key to the whole mystery.
+
+== The air is full of tiny particles
+[layers: Space | Atmosphere | Ground]
+Now our beam of sunlight reaches Earth. Before it gets to your eyes, it has to pass through the atmosphere, the layer of air that wraps around our planet. Air might look empty, but it is not. It is packed with gas molecules, mostly nitrogen and oxygen. These molecules are incredibly small, far smaller than the wavelength of visible light. And there are huge numbers of them in every breath you take.
+[scatter]
+When sunlight meets these tiny molecules, something interesting happens. The light does not simply pass straight through. Some of it gets bounced off in a new direction. Scientists call this scattering. Imagine throwing a handful of tiny balls through a forest of even tinier pins. Most balls fly straight on, but some get knocked sideways. Light scattering in the air works in a similar way, sending some of the light off in all directions across the sky.
+
+== Short waves scatter more
+[compare: Red light | Blue light]
+And here is the most important part. The molecules in the air do not scatter all colors equally. They scatter short wavelengths much more strongly than long wavelengths. Blue light, with its short waves, gets scattered far more than red light, with its long waves. Red, orange and yellow light mostly travel straight through the air. Blue light gets bounced around again and again, spreading across the whole sky.
+[fact: Blue light scatters more than 5 times as much as red light]
+How big is the difference? Blue light is scattered more than five times as strongly as red light. This effect is called Rayleigh scattering, named after the British scientist Lord Rayleigh, who worked out the mathematics of it in the eighteen seventies. His work showed that the shorter the wavelength, the more strongly the light is scattered by tiny particles.
+[flow: Sunlight | Air molecules | Blue light scattered | Blue sky]
+So think about what this means. When you look at any part of the sky, away from the Sun, the light reaching your eyes is mostly scattered light. And since blue light is scattered the most, that light is mostly blue. Blue light is coming at you from every direction above. That is why the whole sky glows blue, not just the area around the Sun.
+
+== So why not violet?
+[question: If violet scatters even more, why isn't the sky violet?]
+But wait. If shorter waves scatter more, and violet has the shortest waves of all, shouldn't the sky be violet? This is a great question, and the answer has three parts.
+[steps: The Sun sends out less violet | Some violet is absorbed high up | Our eyes are less sensitive to violet]
+First, sunlight does not contain equal amounts of every color. The Sun sends out less violet light than blue light. Second, some of the violet light is absorbed high in the atmosphere before it reaches us. And third, the most important part, is our own eyes.
+[icon: eye]
+Inside your eyes are special cells called cones, which detect color. We have three kinds of cones, and together they are much more sensitive to blue than to violet. So even though the sky really does contain scattered violet light, our eyes and brain mix all the scattered colors together, and the result we see is a clear sky blue. In a way, the blue sky is a partnership between physics in the air and biology in your eyes.
+
+== Why sunsets turn red
+[sky: sunset]
+Now we can solve another mystery. If the sky is blue during the day, why does it turn orange and red at sunset? The answer uses exactly the same physics. When the Sun is high overhead, its light takes a fairly short path through the atmosphere to reach you. But when the Sun is low on the horizon, at sunrise or sunset, its light has to travel through much more air.
+[compare: Midday: short path | Sunset: long path]
+Along that long path, most of the blue light gets scattered away to the sides, long before it reaches you. What is left is the light that scatters least: the yellows, oranges and reds. So the Sun looks orange, and the clouds and sky around it glow red and pink. Someone far away, where it is still daytime, is seeing some of that scattered blue light as part of their own blue sky.
+
+== The sky on other worlds
+[icon: planet]
+Here is a fun way to test our idea. If the color of the sky depends on what is in the air, then a planet with different air should have a different sky. And it does. On the Moon, there is almost no atmosphere at all. With nothing to scatter the light, the sky on the Moon is black, even in full sunlight. Astronauts walking on the Moon saw a bright Sun in a black sky.
+[compare: Earth: blue day, red sunset | Mars: dusty day, blue sunset]
+Mars is even more surprising. Its thin air is full of fine dust, which changes how the light scatters. On a typical Martian day, the sky looks a dusty, butterscotch color. But at sunset on Mars, the area around the Sun can glow blue. It is almost the opposite of what we see on Earth. Robots on Mars have taken real photographs of these blue sunsets.
+
+== Everyday connections
+[sky: hazy]
+Once you know about scattering, you start to notice it everywhere. On a hazy or polluted day, the sky looks pale and whitish instead of deep blue. That is because larger particles, like dust, smoke and water droplets, scatter all colors more evenly, so the colors mix back toward white. Clouds look white for the same reason. Their water droplets are much bigger than air molecules, so they scatter every color about equally.
+[icon: mountain]
+Faraway mountains often look bluish, too. Between you and the mountain is a long stretch of air, and that air scatters blue light toward your eyes. Painters have used this trick for centuries, making distant hills bluer and paler to make a picture look deep.
+
+== Summing up
+[steps: Sunlight is a mix of colors | Air molecules scatter short waves more | Blue light fills the sky | Our eyes see it as blue]
+So let's put it all together. Sunlight is a mix of all the colors of the rainbow. As it passes through the atmosphere, tiny gas molecules scatter the light. Short wavelengths, like blue, are scattered much more than long wavelengths, like red. That scattered blue light reaches our eyes from every part of the sky. And because our eyes are more sensitive to blue than violet, we see a beautiful blue sky. At sunset, the light travels through so much air that the blue is scattered away, leaving the warm reds and oranges.
+[sky: day]
+The next time you look up at a clear blue sky, remember that you are watching sunlight bounce off trillions of tiny molecules, all at once, right above your head. Something we see every single day turns out to be a small, quiet piece of physics.
+[quiz: Have you ever seen the sky turn green, purple or another unusual color? Tell us in the comments!]
+Have you ever seen the sky turn a surprising color, like green before a storm, or purple after sunset? Tell us what you saw in the comments. And if you enjoyed finding out why the sky is blue, subscribe to Everyday Why, for the science behind the ordinary things all around us.
+[end]
