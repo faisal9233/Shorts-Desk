@@ -23,8 +23,8 @@ export function youtubeAuthUrl(input: { clientId: string; redirectUri: string; s
 
 export function oauthSetup(env: { clientId?: string; clientSecret?: string; redirectUri?: string }) {
   const missing = [
-    ["GOOGLE_CLIENT_ID", env.clientId],
-    ["GOOGLE_CLIENT_SECRET", env.clientSecret],
+    ["GOOGLE_OAUTH_CLIENT_ID", env.clientId],
+    ["GOOGLE_OAUTH_CLIENT_SECRET", env.clientSecret],
     ["YOUTUBE_REDIRECT_URI", env.redirectUri],
   ].filter((entry) => !entry[1]).map((entry) => entry[0] as string);
   return {

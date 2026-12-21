@@ -9,6 +9,7 @@ import { listIssues, listRuns } from "@/lib/studio/engine";
 import { marketingReport, type MarketingReport } from "@/lib/studio/marketing-report";
 import { studioContext, withStudio } from "@/lib/studio/service";
 import { studioOverview } from "@/lib/studio/view";
+import { googleClientId, googleClientSecret } from "@/lib/app-keys";
 
 export const dynamic = "force-dynamic";
 
@@ -25,7 +26,7 @@ export default async function HomePage() {
   let report: MarketingReport;
   const db = openStudioDb();
   try {
-    report = await marketingReport(db, getStore(), { clientId: process.env.GOOGLE_CLIENT_ID, clientSecret: process.env.GOOGLE_CLIENT_SECRET });
+    report = await marketingReport(db, getStore(), { clientId: googleClientId(), clientSecret: googleClientSecret() });
   } catch {
     report = { ok: false, message: "The report could not be read right now." };
   } finally {

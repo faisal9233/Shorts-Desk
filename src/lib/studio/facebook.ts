@@ -12,8 +12,8 @@ export function graphVersion(env = process.env.FACEBOOK_GRAPH_VERSION) {
 
 export function facebookSetup(env: { appId?: string; appSecret?: string }) {
   const missing = [
-    ["FACEBOOK_APP_ID", env.appId],
-    ["FACEBOOK_APP_SECRET", env.appSecret],
+    ["META_APP_ID", env.appId],
+    ["META_APP_SECRET", env.appSecret],
   ]
     .filter((entry) => !entry[1])
     .map((entry) => entry[0] as string);

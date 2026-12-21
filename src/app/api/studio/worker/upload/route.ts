@@ -5,6 +5,7 @@ import { workerAuthorized } from "@/lib/shorts/worker-link";
 import { openStudioDb } from "@/lib/studio/db";
 import { studioUploadInstruction } from "@/lib/studio/publish";
 import { studioContext } from "@/lib/studio/service";
+import { googleClientId, googleClientSecret } from "@/lib/app-keys";
 
 const Body = z.object({ runId: z.string().min(1).max(80), platform: z.enum(["youtube", "facebook"]) });
 
@@ -20,8 +21,8 @@ export async function POST(request: Request) {
     const { env } = studioContext(db);
     const instruction = await studioUploadInstruction(db, getStore(), parsed.data, {
       ...env,
-      clientId: process.env.GOOGLE_CLIENT_ID,
-      clientSecret: process.env.GOOGLE_CLIENT_SECRET,
+      clientId: googleClientId(),
+      clientSecret: googleClientSecret(),
     });
     return deskJson(instruction);
   } finally {

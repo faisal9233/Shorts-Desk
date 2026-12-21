@@ -16,7 +16,7 @@ export default async function ChannelsPage({ searchParams }: { searchParams: Pro
   const worker = workerPresence(store.setting("worker_last_seen") || null);
   const oauthNote =
     query.oauth === "missing"
-      ? "YouTube OAuth needs GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET on the host. No password was requested."
+      ? "YouTube OAuth needs GOOGLE_OAUTH_CLIENT_ID and GOOGLE_OAUTH_CLIENT_SECRET on the host. No password was requested."
       : query.oauth === "connected"
         ? "YouTube authorized this channel. Uploads stay locked until you arm them."
         : query.oauth === "error"

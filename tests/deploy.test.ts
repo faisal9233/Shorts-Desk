@@ -133,7 +133,7 @@ describe("oauth and publishing gate", () => {
     const setup = oauthSetup({});
     expect(setup.ready).toBe(false);
     expect(setup.passwordRequested).toBe(false);
-    expect(setup.missing).toContain("GOOGLE_CLIENT_SECRET");
+    expect(setup.missing).toContain("GOOGLE_OAUTH_CLIENT_SECRET");
   });
 
   it("keeps an upload locked until the gate is armed", () => {

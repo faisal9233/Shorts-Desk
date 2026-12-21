@@ -22,9 +22,13 @@ services:
         generateValue: true
       - key: WORKER_TOKEN
         generateValue: true
-      - key: GOOGLE_CLIENT_ID
+      - key: GOOGLE_OAUTH_CLIENT_ID
         sync: false
-      - key: GOOGLE_CLIENT_SECRET
+      - key: GOOGLE_OAUTH_CLIENT_SECRET
+        sync: false
+      - key: META_APP_ID
+        sync: false
+      - key: META_APP_SECRET
         sync: false
       - key: YOUTUBE_REDIRECT_URI
         sync: false

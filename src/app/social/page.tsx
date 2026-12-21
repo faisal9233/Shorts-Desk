@@ -13,7 +13,7 @@ export const dynamic = "force-dynamic";
 
 const FACEBOOK_NOTES: Record<string, string> = {
   connected: "Facebook is connected. The Page token is stored encrypted, and the laptop keeps a backup copy.",
-  missing: "Facebook needs FACEBOOK_APP_ID and FACEBOOK_APP_SECRET on Render first. See the steps below.",
+  missing: "Facebook needs META_APP_ID and META_APP_SECRET on Render first. See the steps below.",
   cancelled: "Facebook stopped the connection. Nothing was stored. The reason is shown below.",
   nopage: "Facebook did not share any Page. Create the Page first, then connect again and tick the Page.",
   error: "Facebook did not finish connecting. Nothing was stored. The reason is shown below.",
@@ -58,7 +58,7 @@ export default async function SocialPage({ searchParams }: { searchParams: Promi
           </div>
           <p className="text-sm leading-6 text-muted">{youtube.detail}</p>
           {!setup.googleReady ? (
-            <p className="text-sm text-bad">GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET are not set on Render.</p>
+            <p className="text-sm text-bad">GOOGLE_OAUTH_CLIENT_ID and GOOGLE_OAUTH_CLIENT_SECRET are not set on Render.</p>
           ) : setup.youtubeChannelId ? (
             <a href={`/api/youtube/oauth/start?channelId=${encodeURIComponent(setup.youtubeChannelId)}`} className={youtube.connected ? "inline-flex rounded-full border border-line px-4 py-2 text-sm hover:bg-[#f6f4ef]" : linkClass}>
               {youtube.connected ? "Connect again" : "Connect YouTube"}
@@ -126,7 +126,7 @@ export default async function SocialPage({ searchParams }: { searchParams: Promi
             <li>Pick the use case &quot;Manage everything on your Page&quot; (or type Other, then Business). Name it &quot;Faisal and Bunny Uploader&quot;.</li>
             <li>In the app, open Facebook Login settings and add this Valid OAuth Redirect URI: <code className="break-all text-foreground">https://shorts-desk-k1s9.onrender.com{FACEBOOK_CALLBACK_PATH}</code></li>
             <li>Open App settings, then Basic. Copy the App ID and the App Secret.</li>
-            <li>On Render, open the shorts-desk service, then Environment. Add FACEBOOK_APP_ID and FACEBOOK_APP_SECRET, then Save. Render restarts by itself.</li>
+            <li>On Render, open the shorts-desk service, then Environment. Add META_APP_ID and META_APP_SECRET, then Save. Render restarts by itself.</li>
             <li>Come back here and click Connect Facebook. Facebook shows its own screen. Tick the Faisal &amp; Bunny Page and allow every permission.</li>
           </ol>
           <p className="mt-3 text-xs text-muted">The app can stay in Development mode, because you are its admin and the admin of the Page. Never paste your Facebook password anywhere on this desk.</p>
