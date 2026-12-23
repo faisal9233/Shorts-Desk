@@ -1,0 +1,610 @@
+## Buildings and Cities
+Why do tall buildings sway in the wind?
+Why do skyscrapers have deep foundations?
+Why are skyscrapers made of steel and glass?
+Why do buildings have lightning rods?
+Why do old buildings have thick walls?
+Why do domes stand without pillars?
+Why do mosques have domes?
+Why do minarets stand tall?
+Why do arches hold heavy weight?
+Why do houses have sloped roofs in rainy places?
+Why do houses have flat roofs in dry places?
+Why do houses in deserts have small windows?
+Why do old houses have courtyards?
+Why do wind catchers cool houses?
+Why are mud houses cool in summer?
+Why do bricks have holes?
+Why do walls crack?
+Why do buildings need beams?
+Why are pillars round?
+Why do stairs have a standard height?
+Why do lifts need cables?
+Why do buildings have fire exits?
+Why do fire doors close by themselves?
+Why do buildings have sprinklers?
+Why do floors creak?
+Why do ceilings have fans in hot countries?
+Why are hospitals painted light colours?
+Why do schools have big windows?
+Why do cinemas have sloped floors?
+Why do stadiums have curved stands?
+Why do bridges have expansion joints?
+Why do some bridges open?
+Why do dams curve towards the water?
+Why do cities have ring roads?
+Why do cities have traffic signals?
+Why do cities have zebra crossings?
+Why do footpaths have yellow tiles?
+Why do roads curve upward in the middle?
+Why do drains get blocked in rain?
+Why do cities flood in heavy rain?
+Why do cities need sewage plants?
+Why do water tanks sit on roofs?
+Why do towers hold water up high?
+Why do cities have street lights?
+Why do some streets have trees?
+Why are city parks important?
+Why do cities have tall water towers?
+Why do some cities have metro trains?
+Why do airports sit outside cities?
+Why do factories sit outside cities?
+Why do markets grow near stations?
+Why do old cities have narrow streets?
+Why do new cities have straight roads?
+Why are some cities built on hills?
+Why are capital cities chosen?
+Why do some cities grow so fast?
+Why are cities noisy?
+Why is city air dusty?
+Why do cities need garbage collection?
+Why do buildings have numbers on doors?
+Why do flats have balconies?
+Why do buildings have basements?
+Why do basements feel cool?
+Why do glass buildings get hot inside?
+Why do buildings use tinted glass?
+Why do some buildings have solar panels on top?
+Why do buildings need earthquake design?
+Why do some buildings have rubber pads underneath?
+Why do towers have red lights on top?
+Why do cranes not fall over?
+Why are cranes so tall?
+Why do construction workers wear hard hats?
+Why does concrete need water while drying?
+Why do builders use steel bars in concrete?
+Why do builders use scaffolding?
+Why are bricks baked?
+Why do roofs leak?
+Why do roofs have gutters?
+Why do houses get damp walls?
+Why does paint peel?
+Why does mould grow on walls?
+Why do tiles keep floors cool?
+Why do carpets keep rooms warm?
+Why do houses need ventilation?
+Why do kitchens have exhaust fans?
+Why do chimneys draw smoke up?
+Why do houses have doorsteps?
+Why do doors open inward or outward?
+Why do windows have grills?
+Why do locks have pins?
+Why do doors have peepholes?
+Why are doorbells used?
+Why do houses face certain directions?
+Why are south-facing windows sunny?
+Why do shops have glass fronts?
+Why do malls have few windows?
+Why are supermarkets laid out the way they are?
+Why do escalators move?
+Why do revolving doors save energy?
+Why do airports have moving walkways?
+
+## Farming and Food Growing
+Why do farmers plough fields?
+Why do farmers plant seeds in rows?
+Why do crops need sunlight?
+Why do farmers water crops?
+Why do farmers use tube wells?
+Why do canals carry water to farms?
+Why do farmers use fertiliser?
+Why do farmers use manure?
+Why do farmers rest a field?
+Why do some crops grow in winter and some in summer?
+Why is wheat planted in winter in Pakistan?
+Why is rice planted in summer?
+Why is sugarcane so tall?
+Why does cotton need sunshine?
+Why do mangoes grow well in Punjab and Sindh?
+Why do apples grow in cold places?
+Why do dates grow in hot places?
+Why do oranges grow in warm places?
+Why do potatoes grow underground?
+Why do tomatoes turn red?
+Why do farmers pick fruit before it ripens?
+Why do bananas ripen after picking?
+Why do some fruits need cold storage?
+Why do farmers use greenhouses?
+Why do greenhouses stay warm?
+Why do farmers use scarecrows?
+Why do birds eat crops?
+Why do pests attack crops?
+Why do farmers spray pesticides?
+Why can pesticides be harmful?
+Why do ladybirds help farmers?
+Why do farmers keep bees?
+Why do cows give milk?
+Why do cows need so much water?
+Why do buffaloes like water?
+Why do goats eat almost anything?
+Why do sheep need shearing?
+Why do hens need light to lay eggs?
+Why do eggs have different colours?
+Why do farmers keep dogs?
+Why do farmers rotate animals in fields?
+Why do farms smell?
+Why do farmers wake up early?
+Why do harvest seasons matter?
+Why do farmers store grain?
+Why do granaries keep grain dry?
+Why does grain get spoiled by rats?
+Why do farmers sell at markets?
+Why do vegetable prices change?
+Why do onion prices rise suddenly?
+Why do some vegetables grow fast?
+Why do radishes grow in a month?
+Why do lemons grow on small trees?
+Why do grapes grow on vines?
+Why do melons grow on the ground?
+Why do peanuts grow underground?
+Why do sunflowers make oil?
+Why do mustard fields turn yellow?
+Why does rice need flooded fields?
+Why do terraced fields exist on hills?
+Why do farmers burn stubble?
+Why does stubble burning cause smog?
+Why do tractors have big back wheels?
+Why do combine harvesters save time?
+Why do farmers use drones now?
+Why do soil tests help farmers?
+Why does salty soil harm crops?
+Why does waterlogging hurt farms?
+Why do droughts hurt farmers?
+Why do floods destroy crops?
+Why do locusts threaten farms?
+Why do farmers use seeds of new varieties?
+Why do hybrid seeds grow better?
+Why do some seeds need to be bought every year?
+Why do farmers save seeds?
+Why does organic food cost more?
+Why does milk need to be cooled after milking?
+Why is fresh milk boiled at home?
+Why does honey taste different by flower?
+Why do fish farms grow fish?
+Why do shrimps farm in ponds?
+Why do trees on farms help crops?
+Why do windbreaks protect fields?
+Why do farmers grow fodder?
+Why do animals eat silage?
+Why do farms need barns?
+Why do farmers check the weather?
+Why do farmers grow two crops a year?
+Why does hail damage crops?
+Why does frost kill crops?
+Why do crops grow faster with warm nights?
+Why do vertical farms grow food indoors?
+Why do plants grow under LED lights?
+Why does hydroponics need no soil?
+Why do farmers grow mushrooms in the dark?
+Why does sugar come from sugarcane and beets?
+Why does tea grow on hills?
+Why do coffee plants need shade?
+Why do spices grow in hot countries?
+Why is farming important for Pakistan?
+
+## Language and Communication
+Why do we speak different languages?
+Why do languages change over time?
+Why do we have accents?
+Why do children learn languages easily?
+Why do some words sound like what they mean?
+Why do we say um and uh?
+Why do we use our hands when talking?
+Why do we nod for yes?
+Why do we shake our heads for no?
+Why do we smile at strangers?
+Why do we make eye contact?
+Why do some people talk fast?
+Why do we whisper secrets?
+Why do we shout when angry?
+Why do babies babble?
+Why do babies say mama first in many languages?
+Why do we have slang?
+Why do we use emojis?
+Why do messages get misunderstood?
+Why is tone hard to read in text?
+Why do we use punctuation?
+Why does Urdu use the Nastaliq script?
+Why is Urdu written from right to left?
+Why do Urdu and Hindi sound alike?
+Why do some languages have genders for words?
+Why does English spelling seem strange?
+Why are some letters silent?
+Why do we have capital letters?
+Why do dictionaries list words in order?
+Why do we learn grammar?
+Why do translations lose meaning?
+Why do jokes not translate well?
+Why do idioms make no sense word by word?
+Why do we use proverbs?
+Why do we name things?
+Why do places have names?
+Why do we forget words in another language?
+Why does bilingualism help the brain?
+Why do we think in our first language?
+Why do we read faster with practice?
+Why do we read left to right or right to left?
+Why do we skip words when reading?
+Why does reading aloud help us remember?
+Why do stories help us remember?
+Why do we tell stories?
+Why do we write letters?
+Why do we sign our names?
+Why does handwriting differ?
+Why is handwriting getting worse?
+Why do typed notes help less than handwritten ones?
+Why do we use sign language?
+Why is sign language different in each country?
+Why does Braille help blind people read?
+Why do animals communicate?
+Why do bees dance to talk?
+Why do dolphins have names for each other?
+Why do birds sing different songs?
+Why do whales sing long songs?
+Why do dogs understand some words?
+Why do parrots learn words but not meanings?
+Why do we greet with salaam?
+Why do we say thank you?
+Why do we say sorry?
+Why do we use polite words?
+Why do we use titles like sahib?
+Why do we use nicknames?
+Why do we use please?
+Why do we have phone etiquette?
+Why do radio presenters speak clearly?
+Why do news readers speak in a certain way?
+Why do teachers repeat things?
+Why do we ask questions?
+Why are some questions hard to answer?
+Why do we argue?
+Why do debates have rules?
+Why do we listen less when we are tired?
+Why do we interrupt?
+Why do people talk over each other?
+Why do we forget what we were saying?
+Why do we have the tip-of-the-tongue feeling?
+Why do we mix up words?
+Why do we use filler words?
+Why do we raise our voice for questions?
+Why do some languages use tones?
+Why do Chinese characters look like pictures?
+Why do we have alphabets and syllables?
+Why did writing begin with pictures?
+Why do we read signs fast?
+Why do signs use symbols?
+Why do warning signs use yellow and red?
+Why are road signs shaped differently?
+Why do maps use colours?
+Why do codes use dots and dashes?
+Why did people use smoke signals?
+Why did people use pigeons for mail?
+Why do ships use flags to talk?
+Why do pilots spell with words like alpha and bravo?
+Why do we use the phonetic alphabet?
+Why do we press one for options on phone calls?
+Why does communication matter at work?
+
+## Time and Clocks
+Why do we need time?
+Why do quartz clocks keep good time?
+Why do clocks need batteries?
+Why do pendulums swing evenly?
+Why do watches lose time?
+Why do atomic clocks stay so accurate?
+Why do phones always show the right time?
+Why do different countries have different times?
+Why is Pakistan's time ahead of London?
+Why do some countries change clocks in summer?
+Why does Pakistan not change its clocks now?
+Why does the date change at midnight?
+Why is there an International Date Line?
+Why do we have twenty-four hours?
+Why do we use a.m. and p.m.?
+Why do military times use twenty-four hours?
+Why do calendars have twelve months?
+Why do months have different lengths?
+Why does February have twenty-eight days?
+Why do we have leap years?
+Why does the Islamic calendar move each year?
+Why does Ramadan come earlier each year?
+Why do we sight the moon?
+Why do Eid dates differ between countries?
+Why does a lunar year have about three hundred and fifty-four days?
+Why do seasons follow the sun's calendar?
+Why do farmers use solar seasons?
+Why do we have weekends?
+Why is Friday special in Pakistan?
+Why do schools start in the morning?
+Why do we feel time passes faster as we age?
+Why does a week feel long and a year feel short?
+Why do we lose track of time?
+Why does waiting feel long?
+Why do we wake up before the alarm?
+Why do we snooze alarms?
+Why does the body know the time?
+Why do plants know the time of day?
+Why do flowers open at certain times?
+Why do roosters know dawn?
+Why do birds sing at dawn?
+Why do bats come out at dusk?
+Why is twilight longer in some places?
+Why is the sunset time different each day?
+Why is the longest day in June?
+Why is the shortest day in December?
+Why do places near the poles have midnight sun?
+Why do some places have polar night?
+Why do prayer times change daily?
+Why does Fajr come earlier in summer?
+Why does Maghrib follow sunset?
+Why do clocks have hands?
+Why do digital clocks blink after a power cut?
+Why do clocks in shops show ten past ten?
+Why do sundials work?
+Why do hourglasses use sand?
+Why did people use water clocks?
+Why did towns build clock towers?
+Why do big clocks need care?
+Why do trains run on timetables?
+Why do flights cross time zones?
+Why do we get jet lag going east?
+Why does daylight affect our mood?
+Why do we feel sleepy in the dark?
+Why do screens at night keep us awake?
+Why does the body clock shift in teenagers?
+Why do shift workers feel tired?
+Why do we need deadlines?
+Why do we underestimate how long tasks take?
+Why do we remember holidays as short?
+Why do birthdays come every year on the same date?
+Why do anniversaries matter to us?
+Why do we count years from a starting point?
+Why do historians use BC and AD or BCE and CE?
+Why do we use the Hijri year?
+Why does a century start with year one?
+Why do we have decades?
+Why do some people say time is money?
+Why do sports use stopwatches?
+Why do races measure hundredths of seconds?
+Why does light take time to travel?
+Why does time slow near very heavy objects?
+Why do GPS satellites correct their clocks?
+Why do we see the sun eight minutes late?
+Why do we see old light from stars?
+Why can we not travel back in time?
+Why does time only go forward?
+Why do we have a past and a future?
+Why do memories feel like time travel?
+Why do clocks go round in circles?
+Why do some clocks have Roman numbers?
+Why does IIII appear instead of IV on some clocks?
+Why are there sixty minutes and not a hundred?
+Why do we say o'clock?
+Why do we set reminders?
+Why do routines help us?
+Why do we feel time pressure in exams?
+Why does a minute feel long when holding our breath?
+Why do we nap after lunch in hot countries?
+Why do days feel longer in summer holidays?
+
+## Machines and Tools
+Why do levers make lifting easier?
+Why do pulleys help lift heavy things?
+Why do wheels make moving easier?
+Why do ramps help move heavy loads?
+Why do screws hold things tight?
+Why do bolts need nuts?
+Why do hammers have heavy heads?
+Why do saws have teeth?
+Why do drills make holes?
+Why do pliers grip so tightly?
+Why do spanners come in sizes?
+Why do scissors have two blades?
+Why do knives need sharpening?
+Why do axes split wood?
+Why do shovels have curved blades?
+Why do wheelbarrows have one wheel?
+Why do bicycles use chains and gears?
+Why do gears change speed?
+Why do clocks use gears?
+Why do engines need cooling?
+Why do engines need oil?
+Why do machines need maintenance?
+Why do machines get hot?
+Why do motors hum?
+Why do sewing machines make stitches?
+Why do washing machines balance their load?
+Why do blenders have sharp blades?
+Why do mixers spin fast?
+Why do pumps lift water?
+Why do hand pumps work?
+Why do water pumps need priming?
+Why do compressors get hot?
+Why do air conditioners need gas?
+Why do fridges need a compressor?
+Why do vacuum cleaners need filters?
+Why do hair dryers blow hot air?
+Why do irons have steam?
+Why do sewing needles have eyes at the tip?
+Why do zips have teeth?
+Why do locks need keys?
+Why do padlocks click shut?
+Why do safes have heavy doors?
+Why do cranes use counterweights?
+Why do bulldozers have tracks?
+Why do tanks use tracks instead of wheels?
+Why do diggers have hydraulic arms?
+Why do hydraulics lift heavy things?
+Why do car jacks lift cars?
+Why do springs bounce back?
+Why do shock absorbers smooth rides?
+Why do ball bearings reduce friction?
+Why does friction make heat?
+Why does oil reduce friction?
+Why do machines squeak?
+Why do conveyor belts move things?
+Why do factories use assembly lines?
+Why do robots weld cars?
+Why do printing machines print fast?
+Why do photocopiers copy pages?
+Why do printers run out of ink so fast?
+Why do sewing machines have bobbins?
+Why do weaving looms make cloth?
+Why do spinning wheels make thread?
+Why do flour mills grind grain?
+Why do windmills grind grain?
+Why do waterwheels turn?
+Why do steam engines work?
+Why did steam engines change the world?
+Why do jet engines push planes?
+Why do propellers push boats?
+Why do rockets push without air?
+Why do fans move air?
+Why do air coolers cool with water?
+Why do desert coolers work best in dry heat?
+Why do generators need oil changes?
+Why do solar water heaters work?
+Why do pressure gauges show numbers?
+Why do thermostats keep rooms steady?
+Why do sensors open doors?
+Why do automatic taps turn on?
+Why do vending machines know coins?
+Why do ATMs give cash safely?
+Why do scales measure weight?
+Why do measuring tapes roll back?
+Why do spirit levels show flat?
+Why do compasses help draw circles?
+Why do microscopes make tiny things big?
+Why do binoculars have two tubes?
+Why do cameras have shutters?
+Why do projectors make big pictures?
+Why do big telescopes use mirrors?
+Why do tools have rubber handles?
+Why do tools rust?
+Why do we oil tools?
+Why do machines have safety guards?
+Why do workers wear goggles?
+Why do simple machines matter?
+Why did the wheel and axle change history?
+Why do inventions often copy nature?
+
+## Sleep and Dreams
+Why do we sleep at night?
+Why do babies sleep so much?
+Why do we need eight hours of sleep?
+Why do some people need less sleep?
+Why do we feel cranky without sleep?
+Why does lack of sleep make us hungry?
+Why do we wake up at night?
+Why do we have nightmares?
+Why do children have more nightmares?
+Why do we forget dreams so fast?
+Why do dreams feel real?
+Why do dreams make no sense?
+Why do we dream about falling?
+Why do we jerk when falling asleep?
+Why do we drool in sleep?
+Why do we toss and turn?
+Why do we sleep better in the dark?
+Why do we sleep worse in a new place?
+Why do we sleep better when cool?
+Why does a warm bath help sleep?
+Why does a dark, quiet bedroom help sleep?
+Why does caffeine stop sleep?
+Why do we feel sleepy after lunch?
+Why do power naps work?
+Why do long naps make us groggy?
+Why do we sleep in cycles?
+Why do our eyes move in sleep?
+Why do we not move in dream sleep?
+Why do some people sleep with eyes open?
+Why do we grind our teeth at night?
+Why do we wake up thirsty?
+Why do we wake up with a dry mouth?
+Why do we wake up with puffy eyes?
+Why do we get bed hair?
+Why do we wake up with morning breath?
+Why do we feel cold when we sleep?
+Why do our feet stick out of the blanket?
+Why do we hug pillows?
+Why do we sleep on our side?
+Why do babies sleep on their backs?
+Why do we fall asleep watching TV?
+Why do we fall asleep in cars?
+Why does rocking help babies sleep?
+Why do lullabies work?
+Why does slow breathing help us fall asleep?
+Why do worries keep us awake?
+Why does reading before bed help?
+Why do phones before bed hurt sleep?
+Why do we wake up tired after a full night?
+Why do we feel fresh after a good sleep?
+Why does sleep help growth?
+Why does sleep help the immune system?
+Why does sleep clean the brain?
+Why does sleep help us learn?
+Why do students sleep in class?
+Why do night shifts disturb sleep?
+Why do some animals sleep standing?
+Why do dolphins sleep half at a time?
+Why do birds sleep on branches without falling?
+Why do cats sleep so much?
+Why do dogs twitch in sleep?
+Why do ducks sleep in a row?
+Why do giraffes sleep so little?
+Why do koalas sleep twenty hours?
+Why do fish sleep with eyes open?
+Why do some animals sleep in winter?
+Why is it hard to get out of bed on winter mornings?
+Why do we sleep less in summer?
+Why do we feel sleepy on rainy days?
+Why do we yawn before sleep?
+Why do we stretch when we wake?
+Why do alarms feel harsh?
+Why do sunrise alarms work?
+Why do bright mornings wake us up?
+Why do weekends shift our sleep?
+Why are all-night study sessions a bad idea?
+Why do grandparents like an afternoon nap?
+Why do people snore louder when very tired?
+Why do some people stop breathing in sleep?
+Why do we wake up confused sometimes?
+Why do we feel heavy when we first wake up?
+Why do we see shapes when we close our eyes?
+Why do we hear sounds as we fall asleep?
+Why do earplugs help light sleepers?
+Why does white noise help some people?
+Why do we feel lonely at night?
+Why do problems feel bigger at night?
+Why do ideas come before sleep?
+Why do we wake up with answers?
+Why does a regular bedtime help?
+Why do we sleep more when sick?
+Why do we feel sleepy after crying?
+Why do we feel sleepy after exercise?
+Why do we sleep well near the sound of the sea?
+Why do we dream in colour?
+Why do blind people dream?
+Why do we dream of people we know?
+Why do we dream of exams?
+Why do we sleep better after a busy day?
+Why is sleep as important as food?

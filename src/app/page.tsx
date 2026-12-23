@@ -10,6 +10,7 @@ import { marketingReport, type MarketingReport } from "@/lib/studio/marketing-re
 import { studioContext, withStudio } from "@/lib/studio/service";
 import { studioOverview } from "@/lib/studio/view";
 import { googleClientId, googleClientSecret } from "@/lib/app-keys";
+import { whyTodayView, withWhy } from "@/lib/why/engine";
 
 export const dynamic = "force-dynamic";
 
@@ -23,6 +24,7 @@ export default async function HomePage() {
     return { ...overview, earlier: earlier.map((run) => ({ id: run.id, dayKey: run.dayKey, report: run.report })), openIssues: listIssues(db, "open").length };
   });
   const { today, counts } = data;
+  const why = withWhy((whyDb) => whyTodayView(whyDb));
   let report: MarketingReport;
   const db = openStudioDb();
   try {
@@ -35,8 +37,11 @@ export default async function HomePage() {
 
   return (
     <div className="space-y-8">
-      <PageHead title="Home" detail="One topic a day, one by one from the 1000-topic list. Press Start Today Work and the agents make the video, title, tags, thumbnail and description, then upload it." />
-      <TodayWork initial={today} />
+      <PageHead
+        title="Home"
+        detail="Two channels, one button. Each day Faisal and Bunny (kids, 1000 topics) and Everyday Why (Urdu science) each get one video: the agents make the video, title, tags, thumbnail and description, then upload it to that channel's YouTube and Facebook."
+      />
+      <TodayWork initial={today} why={why} />
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
         <Stat label="Videos made" value={counts.made} />
         <Stat label="Published" value={counts.published} tone="good" />

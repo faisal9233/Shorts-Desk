@@ -1,71 +1,95 @@
 // Everyday Why scripts. One block per episode. See scripts/build-why.py for the format.
+// Every narration paragraph is written twice, sentence by sentence: "ur:" in Urdu script (captions)
+// and "hi:" in Devanagari (what the voice reads). Both must have the same number of sentences.
 
 #1
-title: Why Does the Sky Look Blue?
+title: Aasmaan Neela Kyun Hai? Asal Science | آسمان نیلا کیوں ہے؟
+title_ur: آسمان نیلا کیوں ہے؟
 category: Light and Color
-thumb: Sunlight is WHITE... so why is the sky BLUE?
+thumb_ur: سورج کی روشنی سفید... تو آسمان نیلا کیوں؟
 source: NASA Space Place, Why is the sky blue? | https://spaceplace.nasa.gov/blue-sky/
 source: NOAA SciJinks, Why is the sky blue? | https://scijinks.gov/blue-sky/
 source: Scientific American, Why is the sky blue? | https://www.scientificamerican.com/article/why-is-the-sky-blue/
 source: Sky at Night Magazine, Why is the sky blue? | https://www.skyatnightmagazine.com/space-science/why-is-the-sky-blue/
 
-== The question
-[sky: day]
-Look up on a clear afternoon, and you see it right away. The sky is blue. Not a little blue. A deep, bright, beautiful blue that stretches from one side of the world to the other. We see it so often that most of us never stop to ask a simple question. Why blue?
-[question: Sunlight is white. So where does the blue come from?]
-Here is what makes it strange. The light that lights up the sky comes from the Sun. And sunlight, when it reaches us, looks white. So if white light goes in, why does blue light come out? Why not a white sky, or a yellow sky, or a green one? In the next few minutes, we will follow a beam of sunlight on its journey through the air, and by the end, you will see the blue sky in a completely new way.
+== سوال
+[title]
+ur: کسی صاف دوپہر کو اوپر دیکھیے۔ آسمان نیلا ہے۔ ہلکا سا نیلا نہیں، بلکہ گہرا، چمکدار اور خوبصورت نیلا، جو ایک کنارے سے دوسرے کنارے تک پھیلا ہوا ہے۔ ہم یہ منظر اتنی بار دیکھتے ہیں کہ اکثر ایک سیدھا سا سوال پوچھنا ہی بھول جاتے ہیں۔ آخر نیلا ہی کیوں؟
+hi: किसी साफ़ दोपहर को ऊपर देखिए। आसमान नीला है। हल्का सा नीला नहीं, बल्कि गहरा, चमकदार और ख़ूबसूरत नीला, जो एक किनारे से दूसरे किनारे तक फैला हुआ है। हम यह मंज़र इतनी बार देखते हैं कि अक्सर एक सीधा सा सवाल पूछना ही भूल जाते हैं। आख़िर नीला ही क्यों?
+[question: سورج کی روشنی سفید ہے، تو نیلا رنگ کہاں سے آتا ہے؟]
+ur: اس سوال میں ایک عجیب بات چھپی ہے۔ آسمان کو روشن کرنے والی روشنی سورج سے آتی ہے۔ اور جب سورج کی روشنی ہم تک پہنچتی ہے، تو وہ سفید نظر آتی ہے۔ تو اگر سفید روشنی اندر جاتی ہے، تو باہر نیلی روشنی کیوں نکلتی ہے؟ آسمان سفید کیوں نہیں، پیلا کیوں نہیں، یا ہرا کیوں نہیں؟ اگلے چند منٹوں میں ہم سورج کی روشنی کی ایک کرن کے ساتھ ہوا میں سفر کریں گے۔ اور آخر تک آپ نیلے آسمان کو بالکل نئی نظر سے دیکھیں گے۔
+hi: इस सवाल में एक अजीब बात छुपी है। आसमान को रौशन करने वाली रौशनी सूरज से आती है। और जब सूरज की रौशनी हम तक पहुँचती है, तो वह सफ़ेद नज़र आती है। तो अगर सफ़ेद रौशनी अंदर जाती है, तो बाहर नीली रौशनी क्यों निकलती है? आसमान सफ़ेद क्यों नहीं, पीला क्यों नहीं, या हरा क्यों नहीं? अगले चंद मिनटों में हम सूरज की रौशनी की एक किरन के साथ हवा में सफ़र करेंगे। और आख़िर तक आप नीले आसमान को बिल्कुल नई नज़र से देखेंगे।
 
-== White light is a mix
+== سفید روشنی رنگوں کا مجموعہ ہے
 [spectrum]
-Let's start with the Sun. Sunlight looks white, but white light is not one single color. It is a mixture of many colors, all traveling together. You have probably seen this for yourself. When sunlight passes through a glass prism, or through raindrops after a storm, it spreads out into a rainbow. Red, orange, yellow, green, blue, and violet. Those colors were inside the white light all along. The prism or the raindrops simply separated them, so we could see each one on its own.
-[wave: long | short]
-Light travels as a wave, a bit like ripples moving across a pond. Each color has its own wavelength, which is the distance from the top of one wave to the top of the next. Red light has the longest waves of the colors we can see. Violet light has the shortest. Blue light is close to violet, with short, tightly packed waves. Remember this difference between long waves and short waves, because it is the key to the whole mystery.
+ur: آئیے سورج سے شروع کرتے ہیں۔ سورج کی روشنی سفید لگتی ہے، لیکن سفید روشنی کوئی ایک رنگ نہیں ہے۔ یہ بہت سے رنگوں کا ملاپ ہے، جو ایک ساتھ سفر کر رہے ہوتے ہیں۔ شاید آپ نے یہ خود بھی دیکھا ہو۔ جب سورج کی روشنی شیشے کے ایک تکونے ٹکڑے، یعنی پرزم، سے گزرتی ہے، یا بارش کے بعد پانی کے قطروں سے گزرتی ہے، تو قوس قزح بن جاتی ہے۔ سرخ، نارنجی، پیلا، ہرا، نیلا اور جامنی۔ یہ سارے رنگ پہلے سے ہی سفید روشنی کے اندر موجود تھے۔ پرزم یا بارش کے قطروں نے بس انہیں الگ الگ کر دیا، تاکہ ہم ہر رنگ کو الگ سے دیکھ سکیں۔
+hi: आइए सूरज से शुरू करते हैं। सूरज की रौशनी सफ़ेद लगती है, लेकिन सफ़ेद रौशनी कोई एक रंग नहीं है। यह बहुत से रंगों का मिलाप है, जो एक साथ सफ़र कर रहे होते हैं। शायद आपने यह ख़ुद भी देखा हो। जब सूरज की रौशनी शीशे के एक तिकोने टुकड़े, यानी प्रिज़्म, से गुज़रती है, या बारिश के बाद पानी के क़तरों से गुज़रती है, तो क़ौस-ए-क़ुज़ह बन जाती है। सुर्ख़, नारंगी, पीला, हरा, नीला और जामुनी। यह सारे रंग पहले से ही सफ़ेद रौशनी के अंदर मौजूद थे। प्रिज़्म या बारिश के क़तरों ने बस उन्हें अलग अलग कर दिया, ताकि हम हर रंग को अलग से देख सकें।
+[wave: لمبی لہریں: سرخ | چھوٹی لہریں: نیلی]
+ur: روشنی ایک لہر کی طرح سفر کرتی ہے، کچھ ویسے ہی جیسے تالاب میں پتھر پھینکنے سے لہریں چلتی ہیں۔ ہر رنگ کی اپنی ایک لہر کی لمبائی ہوتی ہے، یعنی ایک لہر کی چوٹی سے اگلی لہر کی چوٹی تک کا فاصلہ۔ جو رنگ ہم دیکھ سکتے ہیں، ان میں سرخ روشنی کی لہریں سب سے لمبی ہوتی ہیں۔ جامنی روشنی کی لہریں سب سے چھوٹی ہوتی ہیں۔ نیلی روشنی جامنی کے قریب ہے، اور اس کی لہریں بھی چھوٹی اور پاس پاس ہوتی ہیں۔ لمبی اور چھوٹی لہروں کا یہ فرق یاد رکھیے، کیونکہ پورے راز کی چابی یہی ہے۔
+hi: रौशनी एक लहर की तरह सफ़र करती है, कुछ वैसे ही जैसे तालाब में पत्थर फेंकने से लहरें चलती हैं। हर रंग की अपनी एक लहर की लंबाई होती है, यानी एक लहर की चोटी से अगली लहर की चोटी तक का फ़ासला। जो रंग हम देख सकते हैं, उनमें सुर्ख़ रौशनी की लहरें सबसे लंबी होती हैं। जामुनी रौशनी की लहरें सबसे छोटी होती हैं। नीली रौशनी जामुनी के क़रीब है, और उसकी लहरें भी छोटी और पास पास होती हैं। लंबी और छोटी लहरों का यह फ़र्क़ याद रखिए, क्योंकि पूरे राज़ की चाबी यही है।
 
-== The air is full of tiny particles
-[layers: Space | Atmosphere | Ground]
-Now our beam of sunlight reaches Earth. Before it gets to your eyes, it has to pass through the atmosphere, the layer of air that wraps around our planet. Air might look empty, but it is not. It is packed with gas molecules, mostly nitrogen and oxygen. These molecules are incredibly small, far smaller than the wavelength of visible light. And there are huge numbers of them in every breath you take.
+== ہوا چھوٹے چھوٹے ذروں سے بھری ہے
+[layers: خلا | ہوا کی تہہ | زمین]
+ur: اب ہماری روشنی کی کرن زمین تک پہنچتی ہے۔ آپ کی آنکھوں تک آنے سے پہلے اسے ہوا کی ایک موٹی تہہ سے گزرنا پڑتا ہے، جو ہماری زمین کو چاروں طرف سے لپیٹے ہوئے ہے۔ ہوا خالی لگتی ہے، لیکن خالی ہے نہیں۔ یہ گیس کے مالیکیولز سے بھری ہوئی ہے، جن میں زیادہ تر نائٹروجن اور آکسیجن ہیں۔ یہ مالیکیولز ناقابل یقین حد تک چھوٹے ہیں، روشنی کی لہر کی لمبائی سے بھی کہیں زیادہ چھوٹے۔ اور آپ کی ہر سانس میں ان کی بہت بڑی تعداد ہوتی ہے۔
+hi: अब हमारी रौशनी की किरन ज़मीन तक पहुँचती है। आपकी आँखों तक आने से पहले उसे हवा की एक मोटी तह से गुज़रना पड़ता है, जो हमारी ज़मीन को चारों तरफ़ से लपेटे हुए है। हवा ख़ाली लगती है, लेकिन ख़ाली है नहीं। यह गैस के मॉलिक्यूल्स से भरी हुई है, जिनमें ज़्यादातर नाइट्रोजन और ऑक्सीजन हैं। यह मॉलिक्यूल्स नाक़ाबिल-ए-यक़ीन हद तक छोटे हैं, रौशनी की लहर की लंबाई से भी कहीं ज़्यादा छोटे। और आपकी हर साँस में उनकी बहुत बड़ी तादाद होती है।
 [scatter]
-When sunlight meets these tiny molecules, something interesting happens. The light does not simply pass straight through. Some of it gets bounced off in a new direction. Scientists call this scattering. Imagine throwing a handful of tiny balls through a forest of even tinier pins. Most balls fly straight on, but some get knocked sideways. Light scattering in the air works in a similar way, sending some of the light off in all directions across the sky.
+ur: جب سورج کی روشنی ان ننھے مالیکیولز سے ٹکراتی ہے، تو ایک دلچسپ بات ہوتی ہے۔ روشنی سیدھی آر پار نہیں نکل جاتی۔ اس کا کچھ حصہ ٹکرا کر ایک نئی سمت میں مڑ جاتا ہے۔ سائنسدان اسے بکھرنا، یعنی سکیٹرنگ، کہتے ہیں۔ تصور کیجیے کہ آپ چھوٹی چھوٹی گیندیں، ان سے بھی چھوٹی پنوں کے جنگل میں پھینک رہے ہیں۔ زیادہ تر گیندیں سیدھی نکل جاتی ہیں، لیکن کچھ ٹکرا کر ادھر ادھر مڑ جاتی ہیں۔ ہوا میں روشنی بھی کچھ اسی طرح بکھرتی ہے، اور اس کا کچھ حصہ پورے آسمان میں ہر طرف پھیل جاتا ہے۔
+hi: जब सूरज की रौशनी इन नन्हे मॉलिक्यूल्स से टकराती है, तो एक दिलचस्प बात होती है। रौशनी सीधी आर पार नहीं निकल जाती। उसका कुछ हिस्सा टकरा कर एक नई सम्त में मुड़ जाता है। साइंसदान इसे बिखरना, यानी स्कैटरिंग, कहते हैं। तसव्वुर कीजिए कि आप छोटी छोटी गेंदें, उनसे भी छोटी पिनों के जंगल में फेंक रहे हैं। ज़्यादातर गेंदें सीधी निकल जाती हैं, लेकिन कुछ टकरा कर इधर उधर मुड़ जाती हैं। हवा में रौशनी भी कुछ इसी तरह बिखरती है, और उसका कुछ हिस्सा पूरे आसमान में हर तरफ़ फैल जाता है।
 
-== Short waves scatter more
-[compare: Red light | Blue light]
-And here is the most important part. The molecules in the air do not scatter all colors equally. They scatter short wavelengths much more strongly than long wavelengths. Blue light, with its short waves, gets scattered far more than red light, with its long waves. Red, orange and yellow light mostly travel straight through the air. Blue light gets bounced around again and again, spreading across the whole sky.
-[fact: Blue light scatters more than 5 times as much as red light]
-How big is the difference? Blue light is scattered more than five times as strongly as red light. This effect is called Rayleigh scattering, named after the British scientist Lord Rayleigh, who worked out the mathematics of it in the eighteen seventies. His work showed that the shorter the wavelength, the more strongly the light is scattered by tiny particles.
-[flow: Sunlight | Air molecules | Blue light scattered | Blue sky]
-So think about what this means. When you look at any part of the sky, away from the Sun, the light reaching your eyes is mostly scattered light. And since blue light is scattered the most, that light is mostly blue. Blue light is coming at you from every direction above. That is why the whole sky glows blue, not just the area around the Sun.
+== چھوٹی لہریں زیادہ بکھرتی ہیں
+[compare: سرخ روشنی: سیدھی گزر جاتی ہے | نیلی روشنی: ہر طرف بکھر جاتی ہے]
+ur: اور اب سب سے اہم بات۔ ہوا کے مالیکیولز سارے رنگوں کو برابر نہیں بکھیرتے۔ یہ چھوٹی لہروں کو لمبی لہروں کے مقابلے میں کہیں زیادہ بکھیرتے ہیں۔ نیلی روشنی، اپنی چھوٹی لہروں کی وجہ سے، سرخ روشنی سے کہیں زیادہ بکھرتی ہے۔ سرخ، نارنجی اور پیلی روشنی زیادہ تر ہوا میں سے سیدھی گزر جاتی ہے۔ جبکہ نیلی روشنی بار بار ٹکرا کر پورے آسمان میں پھیل جاتی ہے۔
+hi: और अब सबसे अहम बात। हवा के मॉलिक्यूल्स सारे रंगों को बराबर नहीं बिखेरते। यह छोटी लहरों को लंबी लहरों के मुक़ाबले में कहीं ज़्यादा बिखेरते हैं। नीली रौशनी, अपनी छोटी लहरों की वजह से, सुर्ख़ रौशनी से कहीं ज़्यादा बिखरती है। सुर्ख़, नारंगी और पीली रौशनी ज़्यादातर हवा में से सीधी गुज़र जाती है। जबकि नीली रौशनी बार बार टकरा कर पूरे आसमान में फैल जाती है।
+[fact: نیلی روشنی، سرخ روشنی سے پانچ گنا سے بھی زیادہ بکھرتی ہے]
+ur: یہ فرق کتنا بڑا ہے؟ نیلی روشنی، سرخ روشنی کے مقابلے میں پانچ گنا سے بھی زیادہ بکھرتی ہے۔ اس اثر کو ریلے سکیٹرنگ کہتے ہیں۔ یہ نام برطانوی سائنسدان لارڈ ریلے کے نام پر رکھا گیا، جنہوں نے اٹھارہ سو ستر کی دہائی میں اس کا حساب کتاب نکالا تھا۔ ان کے کام نے دکھایا کہ لہر جتنی چھوٹی ہو، ننھے ذرے اسے اتنا ہی زیادہ بکھیرتے ہیں۔
+hi: यह फ़र्क़ कितना बड़ा है? नीली रौशनी, सुर्ख़ रौशनी के मुक़ाबले में पाँच गुना से भी ज़्यादा बिखरती है। इस असर को रेली स्कैटरिंग कहते हैं। यह नाम बर्तानवी साइंसदान लॉर्ड रेली के नाम पर रखा गया, जिन्होंने अठारह सौ सत्तर की दहाई में इसका हिसाब किताब निकाला था। उनके काम ने दिखाया कि लहर जितनी छोटी हो, नन्हे ज़र्रे उसे उतना ही ज़्यादा बिखेरते हैं।
+[flow: سورج کی روشنی | ہوا کے مالیکیول | نیلی روشنی بکھری | نیلا آسمان]
+ur: تو ذرا سوچیے اس کا مطلب کیا ہے۔ جب آپ سورج سے ہٹ کر آسمان کے کسی بھی حصے کو دیکھتے ہیں، تو آپ کی آنکھوں تک آنے والی روشنی زیادہ تر بکھری ہوئی روشنی ہوتی ہے۔ اور چونکہ نیلی روشنی سب سے زیادہ بکھرتی ہے، اس لیے یہ روشنی زیادہ تر نیلی ہوتی ہے۔ نیلی روشنی اوپر ہر سمت سے آپ کی طرف آ رہی ہوتی ہے۔ اسی لیے پورا آسمان نیلا چمکتا ہے، صرف سورج کے آس پاس کا حصہ نہیں۔
+hi: तो ज़रा सोचिए इसका मतलब क्या है। जब आप सूरज से हट कर आसमान के किसी भी हिस्से को देखते हैं, तो आपकी आँखों तक आने वाली रौशनी ज़्यादातर बिखरी हुई रौशनी होती है। और चूँकि नीली रौशनी सबसे ज़्यादा बिखरती है, इसलिए यह रौशनी ज़्यादातर नीली होती है। नीली रौशनी ऊपर हर सम्त से आपकी तरफ़ आ रही होती है। इसीलिए पूरा आसमान नीला चमकता है, सिर्फ़ सूरज के आस पास का हिस्सा नहीं।
 
-== So why not violet?
-[question: If violet scatters even more, why isn't the sky violet?]
-But wait. If shorter waves scatter more, and violet has the shortest waves of all, shouldn't the sky be violet? This is a great question, and the answer has three parts.
-[steps: The Sun sends out less violet | Some violet is absorbed high up | Our eyes are less sensitive to violet]
-First, sunlight does not contain equal amounts of every color. The Sun sends out less violet light than blue light. Second, some of the violet light is absorbed high in the atmosphere before it reaches us. And third, the most important part, is our own eyes.
+== تو جامنی کیوں نہیں؟
+[question: اگر جامنی سب سے زیادہ بکھرتی ہے، تو آسمان جامنی کیوں نہیں؟]
+ur: لیکن رکیے۔ اگر چھوٹی لہریں زیادہ بکھرتی ہیں، اور جامنی کی لہریں سب سے چھوٹی ہیں، تو آسمان جامنی کیوں نہیں ہونا چاہیے؟ یہ بہت اچھا سوال ہے، اور اس کا جواب تین حصوں میں ہے۔
+hi: लेकिन रुकिए। अगर छोटी लहरें ज़्यादा बिखरती हैं, और जामुनी की लहरें सबसे छोटी हैं, तो आसमान जामुनी क्यों नहीं होना चाहिए? यह बहुत अच्छा सवाल है, और इसका जवाब तीन हिस्सों में है।
+[steps: سورج جامنی روشنی کم بھیجتا ہے | کچھ جامنی روشنی اوپر ہی جذب ہو جاتی ہے | ہماری آنکھیں جامنی کو کم محسوس کرتی ہیں]
+ur: پہلا، سورج کی روشنی میں سارے رنگ برابر مقدار میں نہیں ہوتے۔ سورج نیلی روشنی کے مقابلے میں جامنی روشنی کم بھیجتا ہے۔ دوسرا، کچھ جامنی روشنی ہم تک پہنچنے سے پہلے ہی فضا میں بہت اوپر جذب ہو جاتی ہے۔ اور تیسرا، جو سب سے اہم ہے، وہ ہماری اپنی آنکھیں ہیں۔
+hi: पहला, सूरज की रौशनी में सारे रंग बराबर मिक़दार में नहीं होते। सूरज नीली रौशनी के मुक़ाबले में जामुनी रौशनी कम भेजता है। दूसरा, कुछ जामुनी रौशनी हम तक पहुँचने से पहले ही फ़िज़ा में बहुत ऊपर जज़्ब हो जाती है। और तीसरा, जो सबसे अहम है, वह हमारी अपनी आँखें हैं।
 [icon: eye]
-Inside your eyes are special cells called cones, which detect color. We have three kinds of cones, and together they are much more sensitive to blue than to violet. So even though the sky really does contain scattered violet light, our eyes and brain mix all the scattered colors together, and the result we see is a clear sky blue. In a way, the blue sky is a partnership between physics in the air and biology in your eyes.
+ur: آپ کی آنکھوں کے اندر کچھ خاص خلیے ہوتے ہیں جنہیں کونز کہتے ہیں، اور یہی رنگ پہچانتے ہیں۔ ہمارے پاس تین قسم کے کونز ہیں، اور یہ مل کر جامنی کے مقابلے میں نیلے رنگ کو کہیں زیادہ محسوس کرتے ہیں۔ تو اگرچہ آسمان میں واقعی کچھ بکھری ہوئی جامنی روشنی بھی موجود ہوتی ہے، ہماری آنکھیں اور دماغ سارے بکھرے ہوئے رنگوں کو ملا دیتے ہیں۔ اور نتیجہ ہمیں ایک صاف نیلا آسمان دکھائی دیتا ہے۔ یوں سمجھیے کہ نیلا آسمان، ہوا کی فزکس اور آپ کی آنکھوں کی بیالوجی کی ایک مشترکہ کاوش ہے۔
+hi: आपकी आँखों के अंदर कुछ ख़ास ख़लिए होते हैं जिन्हें कोन्स कहते हैं, और यही रंग पहचानते हैं। हमारे पास तीन क़िस्म के कोन्स हैं, और यह मिल कर जामुनी के मुक़ाबले में नीले रंग को कहीं ज़्यादा महसूस करते हैं। तो अगरचे आसमान में वाक़ई कुछ बिखरी हुई जामुनी रौशनी भी मौजूद होती है, हमारी आँखें और दिमाग़ सारे बिखरे हुए रंगों को मिला देते हैं। और नतीजा हमें एक साफ़ नीला आसमान दिखाई देता है। यूँ समझिए कि नीला आसमान, हवा की फ़िज़िक्स और आपकी आँखों की बायोलॉजी की एक मुश्तरका काविश है।
 
-== Why sunsets turn red
+== غروب آفتاب سرخ کیوں ہوتا ہے
 [sky: sunset]
-Now we can solve another mystery. If the sky is blue during the day, why does it turn orange and red at sunset? The answer uses exactly the same physics. When the Sun is high overhead, its light takes a fairly short path through the atmosphere to reach you. But when the Sun is low on the horizon, at sunrise or sunset, its light has to travel through much more air.
-[compare: Midday: short path | Sunset: long path]
-Along that long path, most of the blue light gets scattered away to the sides, long before it reaches you. What is left is the light that scatters least: the yellows, oranges and reds. So the Sun looks orange, and the clouds and sky around it glow red and pink. Someone far away, where it is still daytime, is seeing some of that scattered blue light as part of their own blue sky.
+ur: اب ہم ایک اور راز بھی حل کر سکتے ہیں۔ اگر دن میں آسمان نیلا ہوتا ہے، تو سورج ڈوبتے وقت یہ نارنجی اور سرخ کیوں ہو جاتا ہے؟ اس کا جواب بھی بالکل یہی فزکس ہے۔ جب سورج سر کے اوپر ہوتا ہے، تو اس کی روشنی ہوا میں تھوڑا سا فاصلہ طے کر کے آپ تک پہنچتی ہے۔ لیکن جب سورج افق کے قریب ہوتا ہے، یعنی طلوع یا غروب کے وقت، تو اس کی روشنی کو کہیں زیادہ ہوا سے گزرنا پڑتا ہے۔
+hi: अब हम एक और राज़ भी हल कर सकते हैं। अगर दिन में आसमान नीला होता है, तो सूरज डूबते वक़्त यह नारंगी और सुर्ख़ क्यों हो जाता है? इसका जवाब भी बिल्कुल यही फ़िज़िक्स है। जब सूरज सर के ऊपर होता है, तो उसकी रौशनी हवा में थोड़ा सा फ़ासला तय कर के आप तक पहुँचती है। लेकिन जब सूरज उफ़ुक़ के क़रीब होता है, यानी तुलू या ग़ुरूब के वक़्त, तो उसकी रौशनी को कहीं ज़्यादा हवा से गुज़रना पड़ता है।
+[compare: دوپہر: چھوٹا راستہ | غروب: لمبا راستہ]
+ur: اس لمبے راستے میں زیادہ تر نیلی روشنی آپ تک پہنچنے سے بہت پہلے ہی ادھر ادھر بکھر جاتی ہے۔ جو بچتی ہے، وہ وہ روشنی ہے جو سب سے کم بکھرتی ہے، یعنی پیلی، نارنجی اور سرخ۔ اسی لیے سورج نارنجی نظر آتا ہے، اور اس کے آس پاس کے بادل اور آسمان سرخ اور گلابی چمکنے لگتے ہیں۔ اور مزے کی بات یہ ہے کہ دور کہیں، جہاں ابھی دن ہے، وہاں کے لوگ اسی بکھری ہوئی نیلی روشنی کو اپنے نیلے آسمان کے طور پر دیکھ رہے ہوتے ہیں۔
+hi: इस लंबे रास्ते में ज़्यादातर नीली रौशनी आप तक पहुँचने से बहुत पहले ही इधर उधर बिखर जाती है। जो बचती है, वह वो रौशनी है जो सबसे कम बिखरती है, यानी पीली, नारंगी और सुर्ख़। इसीलिए सूरज नारंगी नज़र आता है, और उसके आस पास के बादल और आसमान सुर्ख़ और गुलाबी चमकने लगते हैं। और मज़े की बात यह है कि दूर कहीं, जहाँ अभी दिन है, वहाँ के लोग इसी बिखरी हुई नीली रौशनी को अपने नीले आसमान के तौर पर देख रहे होते हैं।
 
-== The sky on other worlds
+== دوسری دنیاؤں کا آسمان
 [icon: planet]
-Here is a fun way to test our idea. If the color of the sky depends on what is in the air, then a planet with different air should have a different sky. And it does. On the Moon, there is almost no atmosphere at all. With nothing to scatter the light, the sky on the Moon is black, even in full sunlight. Astronauts walking on the Moon saw a bright Sun in a black sky.
-[compare: Earth: blue day, red sunset | Mars: dusty day, blue sunset]
-Mars is even more surprising. Its thin air is full of fine dust, which changes how the light scatters. On a typical Martian day, the sky looks a dusty, butterscotch color. But at sunset on Mars, the area around the Sun can glow blue. It is almost the opposite of what we see on Earth. Robots on Mars have taken real photographs of these blue sunsets.
+ur: ہماری بات کو جانچنے کا ایک مزے دار طریقہ بھی ہے۔ اگر آسمان کا رنگ ہوا پر منحصر ہے، تو جس سیارے کی ہوا مختلف ہو، اس کا آسمان بھی مختلف ہونا چاہیے۔ اور واقعی ایسا ہی ہے۔ چاند پر تقریبا کوئی ہوا ہے ہی نہیں۔ روشنی کو بکھیرنے کے لیے کچھ نہ ہونے کی وجہ سے چاند کا آسمان کالا ہوتا ہے، چاہے دھوپ پوری ہو۔ چاند پر چلنے والے خلابازوں نے کالے آسمان میں ایک چمکتا ہوا سورج دیکھا۔
+hi: हमारी बात को जाँचने का एक मज़ेदार तरीक़ा भी है। अगर आसमान का रंग हवा पर मुनहसिर है, तो जिस सय्यारे की हवा मुख़्तलिफ़ हो, उसका आसमान भी मुख़्तलिफ़ होना चाहिए। और वाक़ई ऐसा ही है। चाँद पर तक़रीबन कोई हवा है ही नहीं। रौशनी को बिखेरने के लिए कुछ न होने की वजह से चाँद का आसमान काला होता है, चाहे धूप पूरी हो। चाँद पर चलने वाले ख़लाबाज़ों ने काले आसमान में एक चमकता हुआ सूरज देखा।
+[compare: زمین: نیلا دن، سرخ شام | مریخ: مٹیالا دن، نیلی شام]
+ur: مریخ تو اس سے بھی زیادہ حیران کن ہے۔ اس کی پتلی ہوا باریک دھول سے بھری ہوتی ہے، جو روشنی کے بکھرنے کا انداز بدل دیتی ہے۔ مریخ پر عام دن میں آسمان ایک مٹیالے، ہلکے بھورے رنگ کا نظر آتا ہے۔ لیکن مریخ پر سورج ڈوبتے وقت سورج کے آس پاس کا حصہ نیلا چمک سکتا ہے۔ یہ تقریبا اس کا الٹ ہے جو ہم زمین پر دیکھتے ہیں۔ مریخ پر موجود روبوٹس نے ان نیلی شاموں کی اصل تصویریں بھی کھینچی ہیں۔
+hi: मिर्रीख़ तो इससे भी ज़्यादा हैरानकुन है। उसकी पतली हवा बारीक धूल से भरी होती है, जो रौशनी के बिखरने का अंदाज़ बदल देती है। मिर्रीख़ पर आम दिन में आसमान एक मटियाले, हल्के भूरे रंग का नज़र आता है। लेकिन मिर्रीख़ पर सूरज डूबते वक़्त सूरज के आस पास का हिस्सा नीला चमक सकता है। यह तक़रीबन उसका उल्टा है जो हम ज़मीन पर देखते हैं। मिर्रीख़ पर मौजूद रोबोट्स ने इन नीली शामों की असल तस्वीरें भी खींची हैं।
 
-== Everyday connections
+== روزمرہ زندگی میں
 [sky: hazy]
-Once you know about scattering, you start to notice it everywhere. On a hazy or polluted day, the sky looks pale and whitish instead of deep blue. That is because larger particles, like dust, smoke and water droplets, scatter all colors more evenly, so the colors mix back toward white. Clouds look white for the same reason. Their water droplets are much bigger than air molecules, so they scatter every color about equally.
+ur: ایک بار جب آپ روشنی کے بکھرنے کو سمجھ لیتے ہیں، تو یہ آپ کو ہر جگہ نظر آنے لگتا ہے۔ دھند والے یا آلودہ دن آسمان گہرا نیلا ہونے کے بجائے پھیکا اور سفیدی مائل لگتا ہے۔ اس کی وجہ یہ ہے کہ بڑے ذرے، جیسے دھول، دھواں اور پانی کے قطرے، سارے رنگوں کو تقریبا برابر بکھیرتے ہیں، اور رنگ مل کر دوبارہ سفید کی طرف چلے جاتے ہیں۔ بادل بھی اسی وجہ سے سفید نظر آتے ہیں۔ ان کے پانی کے قطرے ہوا کے مالیکیولز سے بہت بڑے ہوتے ہیں، اس لیے وہ ہر رنگ کو تقریبا برابر بکھیرتے ہیں۔
+hi: एक बार जब आप रौशनी के बिखरने को समझ लेते हैं, तो यह आपको हर जगह नज़र आने लगता है। धुंध वाले या आलूदा दिन आसमान गहरा नीला होने के बजाय फीका और सफ़ेदी माइल लगता है। इसकी वजह यह है कि बड़े ज़र्रे, जैसे धूल, धुआँ और पानी के क़तरे, सारे रंगों को तक़रीबन बराबर बिखेरते हैं, और रंग मिल कर दोबारा सफ़ेद की तरफ़ चले जाते हैं। बादल भी इसी वजह से सफ़ेद नज़र आते हैं। उनके पानी के क़तरे हवा के मॉलिक्यूल्स से बहुत बड़े होते हैं, इसलिए वह हर रंग को तक़रीबन बराबर बिखेरते हैं।
 [icon: mountain]
-Faraway mountains often look bluish, too. Between you and the mountain is a long stretch of air, and that air scatters blue light toward your eyes. Painters have used this trick for centuries, making distant hills bluer and paler to make a picture look deep.
+ur: دور کے پہاڑ بھی اکثر نیلے سے نظر آتے ہیں۔ آپ اور پہاڑ کے درمیان ہوا کا ایک لمبا فاصلہ ہوتا ہے، اور یہ ہوا نیلی روشنی کو آپ کی آنکھوں کی طرف بکھیرتی ہے۔ مصور صدیوں سے یہ ترکیب استعمال کرتے آئے ہیں۔ وہ دور کی پہاڑیوں کو زیادہ نیلا اور ہلکا بناتے ہیں، تاکہ تصویر میں گہرائی محسوس ہو۔
+hi: दूर के पहाड़ भी अक्सर नीले से नज़र आते हैं। आप और पहाड़ के दरमियान हवा का एक लंबा फ़ासला होता है, और यह हवा नीली रौशनी को आपकी आँखों की तरफ़ बिखेरती है। मुसव्विर सदियों से यह तरकीब इस्तेमाल करते आए हैं। वह दूर की पहाड़ियों को ज़्यादा नीला और हल्का बनाते हैं, ताकि तस्वीर में गहराई महसूस हो।
 
-== Summing up
-[steps: Sunlight is a mix of colors | Air molecules scatter short waves more | Blue light fills the sky | Our eyes see it as blue]
-So let's put it all together. Sunlight is a mix of all the colors of the rainbow. As it passes through the atmosphere, tiny gas molecules scatter the light. Short wavelengths, like blue, are scattered much more than long wavelengths, like red. That scattered blue light reaches our eyes from every part of the sky. And because our eyes are more sensitive to blue than violet, we see a beautiful blue sky. At sunset, the light travels through so much air that the blue is scattered away, leaving the warm reds and oranges.
+== خلاصہ
+[steps: سورج کی روشنی رنگوں کا ملاپ ہے | ہوا چھوٹی لہروں کو زیادہ بکھیرتی ہے | نیلی روشنی آسمان میں پھیل جاتی ہے | ہماری آنکھیں اسے نیلا دیکھتی ہیں]
+ur: تو آئیے سب کو جوڑتے ہیں۔ سورج کی روشنی قوس قزح کے سارے رنگوں کا ملاپ ہے۔ جب یہ ہوا سے گزرتی ہے، تو گیس کے ننھے مالیکیولز اسے بکھیر دیتے ہیں۔ نیلی جیسی چھوٹی لہریں، سرخ جیسی لمبی لہروں سے کہیں زیادہ بکھرتی ہیں۔ یہ بکھری ہوئی نیلی روشنی آسمان کے ہر حصے سے ہماری آنکھوں تک پہنچتی ہے۔ اور چونکہ ہماری آنکھیں جامنی سے زیادہ نیلے رنگ کو محسوس کرتی ہیں، ہمیں ایک خوبصورت نیلا آسمان نظر آتا ہے۔ شام کو روشنی اتنی زیادہ ہوا سے گزرتی ہے کہ نیلا رنگ راستے میں ہی بکھر جاتا ہے، اور گرم سرخ اور نارنجی رنگ رہ جاتے ہیں۔
+hi: तो आइए सबको जोड़ते हैं। सूरज की रौशनी क़ौस-ए-क़ुज़ह के सारे रंगों का मिलाप है। जब यह हवा से गुज़रती है, तो गैस के नन्हे मॉलिक्यूल्स उसे बिखेर देते हैं। नीली जैसी छोटी लहरें, सुर्ख़ जैसी लंबी लहरों से कहीं ज़्यादा बिखरती हैं। यह बिखरी हुई नीली रौशनी आसमान के हर हिस्से से हमारी आँखों तक पहुँचती है। और चूँकि हमारी आँखें जामुनी से ज़्यादा नीले रंग को महसूस करती हैं, हमें एक ख़ूबसूरत नीला आसमान नज़र आता है। शाम को रौशनी इतनी ज़्यादा हवा से गुज़रती है कि नीला रंग रास्ते में ही बिखर जाता है, और गर्म सुर्ख़ और नारंगी रंग रह जाते हैं।
 [sky: day]
-The next time you look up at a clear blue sky, remember that you are watching sunlight bounce off trillions of tiny molecules, all at once, right above your head. Something we see every single day turns out to be a small, quiet piece of physics.
-[quiz: Have you ever seen the sky turn green, purple or another unusual color? Tell us in the comments!]
-Have you ever seen the sky turn a surprising color, like green before a storm, or purple after sunset? Tell us what you saw in the comments. And if you enjoyed finding out why the sky is blue, subscribe to Everyday Why, for the science behind the ordinary things all around us.
+ur: اگلی بار جب آپ صاف نیلے آسمان کو دیکھیں، تو یاد رکھیے گا کہ آپ اپنے سر کے بالکل اوپر، ایک ہی وقت میں، کھربوں ننھے مالیکیولز سے ٹکراتی ہوئی سورج کی روشنی دیکھ رہے ہیں۔ جو چیز ہم روز دیکھتے ہیں، وہ دراصل فزکس کا ایک خاموش اور خوبصورت نمونہ ہے۔
+hi: अगली बार जब आप साफ़ नीले आसमान को देखें, तो याद रखिएगा कि आप अपने सर के बिल्कुल ऊपर, एक ही वक़्त में, खरबों नन्हे मॉलिक्यूल्स से टकराती हुई सूरज की रौशनी देख रहे हैं। जो चीज़ हम रोज़ देखते हैं, वह दरअसल फ़िज़िक्स का एक ख़ामोश और ख़ूबसूरत नमूना है।
+[quiz: کیا آپ نے کبھی آسمان کو ہرا، جامنی یا کسی اور عجیب رنگ میں دیکھا ہے؟ کمنٹس میں بتائیے!]
+ur: کیا آپ نے کبھی آسمان کو کسی حیران کن رنگ میں دیکھا ہے، جیسے طوفان سے پہلے ہرا، یا سورج ڈوبنے کے بعد جامنی؟ جو آپ نے دیکھا، ہمیں کمنٹس میں ضرور بتائیے۔ اور اگر آپ کو یہ جان کر مزہ آیا کہ آسمان نیلا کیوں ہے، تو ایوری ڈے وائی کو سبسکرائب کیجیے، ہمارے آس پاس کی عام چیزوں کے پیچھے چھپی سائنس کے لیے۔
+hi: क्या आपने कभी आसमान को किसी हैरानकुन रंग में देखा है, जैसे तूफ़ान से पहले हरा, या सूरज डूबने के बाद जामुनी? जो आपने देखा, हमें कमेंट्स में ज़रूर बताइए। और अगर आपको यह जान कर मज़ा आया कि आसमान नीला क्यों है, तो एवरीडे वाय को सब्सक्राइब कीजिए, हमारे आस पास की आम चीज़ों के पीछे छुपी साइंस के लिए।
 [end]

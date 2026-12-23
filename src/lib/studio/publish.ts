@@ -18,7 +18,16 @@ export type StudioUploadInstruction =
       upload: true;
       platform: "youtube";
       accessToken: string;
-      video: { title: string; description: string; tags: string[]; categoryId: string; privacyStatus: "public"; selfDeclaredMadeForKids: true; containsSyntheticMedia: true };
+      video: {
+        title: string;
+        description: string;
+        tags: string[];
+        categoryId: string;
+        privacyStatus: "public";
+        selfDeclaredMadeForKids: boolean;
+        containsSyntheticMedia: true;
+        defaultLanguage?: string;
+      };
     }
   | { upload: true; platform: "facebook"; accessToken: string; pageId: string; pageName: string; graphVersion: string; video: { title: string; description: string } };
 
@@ -117,7 +126,11 @@ export type MarketingInstruction =
       accessToken: string;
       videoId: string;
       videoUrl: string;
-      video: { title: string; description: string; tags: string[]; hashtags: string[]; categoryId: string };
+      video: { title: string; description: string; tags: string[]; hashtags: string[]; categoryId: string; defaultLanguage?: string };
+      /** Whether the Short is declared Made for Kids (the kids channel) or not (Everyday Why). */
+      madeForKids?: boolean;
+      /** The words around the links in the final description (Everyday Why writes them in Urdu). */
+      labels?: { shortLabel?: string; moreLabel?: string; chaptersLabel?: string };
       playlist: { title: string; description: string };
       short: { title: string; description: string; tags: string[] } | null;
       chapters: Chapter[];
