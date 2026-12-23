@@ -552,7 +552,7 @@ export class ShortsStore {
   listTokenMirrors(): OauthMirror[] {
     const rows = this.db
       .prepare(
-        `SELECT t.channel_id, t.payload, t.expiry, t.scope, t.updated_at, c.youtube_channel_id, c.daily_target
+        `SELECT t.channel_id, t.payload, t.expiry, t.scope, t.updated_at, c.youtube_channel_id, c.daily_target, c.name
          FROM oauth_tokens t JOIN channels c ON c.id = t.channel_id`,
       )
       .all() as Array<Record<string, unknown>>;
@@ -564,7 +564,14 @@ export class ShortsStore {
       scope: String(row.scope),
       updatedAt: String(row.updated_at),
       dailyTarget: Number(row.daily_target),
+      deskChannelName: String(row.name),
     }));
+  }
+
+  /** Forgets one channel's YouTube connection (used when the wrong channel was chosen). */
+  dropToken(channelId: string) {
+    this.db.prepare("DELETE FROM oauth_tokens WHERE channel_id = ?").run(channelId);
+    this.db.prepare("UPDATE channels SET connection_status = 'not_connected', youtube_channel_id = NULL WHERE id = ?").run(channelId);
   }
 
   restoreTokenMirror(item: OauthMirror, now = new Date()) {
