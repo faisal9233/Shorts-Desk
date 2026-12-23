@@ -93,7 +93,7 @@ def draw_block(draw, text, center_x, top, size, fill, max_width, max_lines=3, we
     """Draws wrapped text with its top at `top`; returns the bottom y."""
     if not text: return top
     target = getattr(draw, "_image", None)
-    if stroke or target is None or target.mode != "RGB":
+    if stroke or target is None or target.mode not in ("RGB", "RGBA"):
         return _draw_block_direct(draw, text, center_x, top, size, fill, max_width, max_lines, weight, stroke, stroke_fill, align)
     mask, width, pad, height = _sprite(text, size, max_width, max_lines, weight, align)
     if align == "center": x = center_x - width / 2

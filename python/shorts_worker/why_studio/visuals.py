@@ -8,6 +8,7 @@ import math, random
 import numpy as np
 from PIL import Image, ImageDraw
 
+from . import look as L
 from .text import draw_block, is_urdu, measure, font, block_height
 
 W, H = 1920, 1080
@@ -44,18 +45,20 @@ def gradient(top, bottom, size=(W, H)):
     return _bg[key]
 
 
-def base_frame(kind):
-    """The background for a scene: a sky for sky scenes, the navy studio for everything else."""
-    return Image.fromarray(gradient(NAVY, NAVY2).copy())
+def base_frame(kind, seed=0, t=0.0):
+    """The studio backdrop (deep blue light with soft out-of-focus lights), as RGBA."""
+    return L.backdrop(seed, t)
 
 
-def dust(d, t, seed=3, n=36):
+def dust(d, t, seed=3, n=22):
+    """Fine specks floating in the light."""
     rnd = random.Random(seed)
     for _ in range(n):
         x = (rnd.uniform(0, W) + t * rnd.uniform(4, 14)) % W
         y = (rnd.uniform(TOP, H) - t * rnd.uniform(2, 8)) % H
-        r = rnd.uniform(1.5, 3.5)
-        d.ellipse((x - r, y - r, x + r, y + r), fill=(60, 84, 140))
+        r = rnd.uniform(1.2, 2.6)
+        a = int(60 + 70 * (0.5 + 0.5 * math.sin(t * rnd.uniform(0.5, 1.5) + x)))
+        d.ellipse((x - r, y - r, x + r, y + r), fill=(150, 185, 255, a))
 
 
 def arrow(d, a, b, color, width=8, head=26):
@@ -67,7 +70,7 @@ def arrow(d, a, b, color, width=8, head=26):
 
 
 def rounded(d, box, fill, radius=28, outline=None, width=0):
-    d.rounded_rectangle(box, radius=radius, fill=fill, outline=outline, width=width)
+    L.card(d, box, fill, radius, outline, width)
 
 
 def label(d, text, cx, top, size=60, fill=WHITE, maxw=1500, lines=2):
@@ -91,12 +94,16 @@ def icon(d, name, cx, cy, r, t=0.0):
         for i in range(12):
             a = i * math.pi / 6 + t * 0.4
             d.line([(cx + math.cos(a) * r * 1.15, cy + math.sin(a) * r * 1.15), (cx + math.cos(a) * r * 1.45, cy + math.sin(a) * r * 1.45)], fill=YELLOW, width=int(r * 0.12))
-        d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=YELLOW)
+        L.glow(d, cx, cy, r * 2.2, (255, 190, 80))
+        L.sphere(d, cx, cy, r, (255, 205, 70))
     elif name in ("moon",):
-        d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(235, 235, 220))
-        d.ellipse((cx - r * 0.45, cy - r * 1.05, cx + r * 1.4, cy + r * 0.85), fill=NAVY)
+        L.glow(d, cx, cy, r * 1.9, (150, 170, 230))
+        L.sphere(d, cx, cy, r, (232, 232, 222))
+        for dx, dy, s in ((-0.3, -0.2, 0.18), (0.25, 0.3, 0.13), (0.35, -0.35, 0.1)):
+            d.ellipse((cx + dx * r - s * r, cy + dy * r - s * r, cx + dx * r + s * r, cy + dy * r + s * r), fill=(205, 205, 196))
     elif name in ("earth", "planet"):
-        d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(52, 120, 220))
+        L.glow(d, cx, cy, r * 1.5, (80, 150, 255))
+        L.sphere(d, cx, cy, r, (52, 120, 220))
         for dx, dy, s in ((-0.35, -0.3, 0.45), (0.3, 0.25, 0.4), (0.2, -0.45, 0.25)):
             x, y = cx + dx * r + math.sin(t * 0.5) * r * 0.05, cy + dy * r
             d.ellipse((x - s * r, y - s * r * 0.7, x + s * r, y + s * r * 0.7), fill=(80, 190, 110))
@@ -135,9 +142,10 @@ def icon(d, name, cx, cy, r, t=0.0):
             a = k * math.pi / 3 + t * 0.6
             pts = [(cx + math.cos(s) * r * 1.3 * math.cos(a) - math.sin(s) * r * 0.45 * math.sin(a), cy + math.cos(s) * r * 1.3 * math.sin(a) + math.sin(s) * r * 0.45 * math.cos(a)) for s in np.linspace(0, 2 * math.pi, 60)]
             d.line(pts + [pts[0]], fill=CYAN, width=5)
-        d.ellipse((cx - r * 0.3, cy - r * 0.3, cx + r * 0.3, cy + r * 0.3), fill=CORAL)
+        L.sphere(d, cx, cy, r * 0.3, CORAL)
     elif name in ("bulb", "idea"):
         glow = 0.6 + 0.4 * math.sin(t * 3)
+        L.glow(d, cx, cy - r * 0.25, r * (1.8 + 0.4 * glow), (255, 200, 80))
         d.ellipse((cx - r * 0.9, cy - r * 1.1, cx + r * 0.9, cy + r * 0.6), fill=mix((180, 150, 40), YELLOW, glow))
         rounded(d, (cx - r * 0.4, cy + r * 0.5, cx + r * 0.4, cy + r * 1.1), (170, 180, 200), radius=10)
     elif name in ("cloud",):
@@ -169,7 +177,7 @@ def icon(d, name, cx, cy, r, t=0.0):
         d.rectangle((cx - r, cy + r * 0.55, cx - r * 0.55, cy + r * 0.8), fill=WHITE)
         d.rectangle((cx + r * 0.55, cy + r * 0.55, cx + r, cy + r * 0.8), fill=WHITE)
     else:
-        d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=PURPLE)
+        L.sphere(d, cx, cy, r, PURPLE)
         f = font(int(r * 1.2), False, "black")
         d.text((cx, cy), "?", font=f, fill=WHITE, anchor="mm")
 
@@ -211,26 +219,25 @@ def draw_sky(img, d, args, t, dur, seed):
         icon(d, "moon", 1450, 230, 80, t)
     elif mode == "sunset":
         sy = 650 + t * 4
-        for k in range(6, 0, -1):
-            d.ellipse((1250 - 120 - k * 30, sy - 120 - k * 30, 1250 + 120 + k * 30, sy + 120 + k * 30), fill=mix(horizon, (255, 200, 120), 0.15 * (7 - k) / 6))
-        d.ellipse((1130, sy - 120, 1370, sy + 120), fill=(255, 190, 90))
+        L.glow(d, 1250, sy, 420, (255, 150, 70))
+        L.sphere(d, 1250, sy, 120, (255, 180, 90))
     else:
         sun = (255, 245, 200) if mode == "hazy" else YELLOW
-        for k in range(5, 0, -1):
-            d.ellipse((1500 - 90 - k * 22, 220 - 90 - k * 22, 1500 + 90 + k * 22, 220 + 90 + k * 22), fill=mix(top, sun, 0.12 * (6 - k) / 5))
-        d.ellipse((1410, 130, 1590, 310), fill=sun)
+        L.glow(d, 1500, 220, 380, sun)
+        L.glow(d, 1500, 220, 200, (255, 255, 235))
+        d.ellipse((1410, 130, 1590, 310), fill=(255, 250, 225))
     if mode in ("day", "hazy"):
         rnd = random.Random(seed + 1)
-        for _ in range(5):
-            x = (rnd.uniform(0, W) + t * rnd.uniform(8, 20)) % (W + 400) - 200
-            y = rnd.uniform(160, 460)
-            s = rnd.uniform(60, 110)
-            col = WHITE if mode == "day" else (235, 236, 238)
-            for dx, dy, k in ((-1.0, 0.2, 0.7), (0, 0, 1.0), (1.0, 0.2, 0.75)):
-                d.ellipse((x + dx * s - k * s, y + dy * s - k * s * 0.7, x + dx * s + k * s, y + dy * s + k * s * 0.7), fill=col)
+        for i in range(5):
+            x = (rnd.uniform(0, W) + t * rnd.uniform(8, 20)) % (W + 600) - 300
+            y = rnd.uniform(200, 470)
+            L.cloud(d, x, y, rnd.uniform(300, 520), seed + i)
+    far = mix(mix(ground, horizon, 0.55), (0, 0, 0), 0.1)
+    pts = [(x, 690 + 40 * math.sin(x / 340 + seed * 2) + 18 * math.sin(x / 90 + seed)) for x in range(0, W + 40, 20)]
+    d.polygon([(0, H)] + pts + [(W, H)], fill=far)
     hill = mix(ground, (0, 0, 0), 0.25)
-    pts = [(0, 800)] + [(x, 720 + 50 * math.sin(x / 260 + seed)) for x in range(0, W + 40, 40)] + [(W, 800)]
-    d.polygon(pts + [(W, H), (0, H)], fill=hill)
+    pts = [(x, 740 + 50 * math.sin(x / 260 + seed) + 10 * math.sin(x / 70)) for x in range(0, W + 40, 20)]
+    d.polygon([(0, H)] + pts + [(W, H)], fill=hill)
 
 
 # ---------------------------------------------------------------- diagrams
@@ -249,7 +256,8 @@ def draw_question(img, d, args, t, dur, seed):
     k = appear(t, 0, 0.7)
     r = 150 * (0.7 + 0.3 * k)
     cx = 1600 if is_urdu(args[0] if args else "") else 320
-    d.ellipse((cx - r, 470 - r, cx + r, 470 + r), fill=YELLOW)
+    L.glow(d, cx, 470, r * 2.0, (255, 180, 60))
+    L.sphere(d, cx, 470, r, YELLOW)
     d.text((cx, 470), "?", font=font(int(r * 1.5), False, "black"), fill=NAVY, anchor="mm")
     text = args[0] if args else ""
     left = 160 if cx > W / 2 else 560
@@ -264,13 +272,15 @@ def draw_spectrum(img, d, args, t, dur, seed):
     d.polygon([(80, 470), (beam_end, 455), (beam_end, 485)], fill=WHITE)
     d.line([(80, 470), (beam_end, 470)], fill=WHITE, width=18)
     px, py = 900, 470
-    d.polygon([(px - 150, py + 150), (px + 150, py + 150), (px, py - 170)], fill=(180, 220, 255), outline=WHITE, width=5)
+    d.polygon([(px - 150, py + 150), (px + 150, py + 150), (px, py - 170)], fill=(170, 215, 255, 150), outline=(235, 245, 255), width=5)
+    d.polygon([(px - 120, py + 132), (px - 20, py + 132), (px - 10, py - 110)], fill=(220, 240, 255, 70))
     fan = appear(t, 1.4, 1.6)
     for i, col in enumerate(RAINBOW):
         ang = -0.22 + i * 0.09
         length = 760 * fan
         x2, y2 = px + 60 + math.cos(ang) * length, py + math.sin(ang) * length
         d.line([(px + 60, py), (x2, y2)], fill=col, width=20)
+    if fan > 0: L.glow(d, px + 60, py, 160 * fan, (255, 255, 255))
     names = ["سرخ", "نارنجی", "پیلا", "ہرا", "نیلا", "جامنی"]
     for i, (col, name) in enumerate(zip(RAINBOW, names)):
         a = appear(t, 3.0 + i * 0.35, 0.5)
@@ -328,7 +338,7 @@ def draw_scatter(img, d, args, t, dur, seed):
     rnd = random.Random(seed)
     mols = [(rnd.uniform(700, 1500), rnd.uniform(220, 780)) for _ in range(26)]
     for (x, y) in mols:
-        d.ellipse((x - 14, y - 14, x + 14, y + 14), fill=(150, 165, 200))
+        L.sphere(d, x, y, 15, (150, 168, 210))
     k = appear(t, 0.2, 1.0)
     d.line([(60, 500), (60 + 600 * k, 500)], fill=WHITE, width=22)
     for i in range(4):
@@ -346,7 +356,8 @@ def draw_scatter(img, d, args, t, dur, seed):
         x, y = ox + math.cos(ang) * dist, oy + math.sin(ang) * dist
         if TOP < y < BOTTOM:
             r = 9
-            d.ellipse((x - r, y - r, x + r, y + r), fill=(70, 140, 255))
+            L.glow(d, x, y, 40, (70, 140, 255))
+            d.ellipse((x - r, y - r, x + r, y + r), fill=(120, 180, 255))
             tail = (ox + math.cos(ang) * max(0, dist - 70), oy + math.sin(ang) * max(0, dist - 70))
             d.line([tail, (x, y)], fill=(70, 140, 255), width=5)
 
@@ -372,7 +383,7 @@ def draw_compare(img, d, args, t, dur, seed):
         cy = TOP + 230
         if name: icon(d, name, x0 + 400, cy, 95, t)
         else:
-            d.ellipse((x0 + 400 - 95, cy - 95, x0 + 400 + 95, cy + 95), fill=mix(NAVY, tint, k))
+            L.sphere(d, x0 + 400, cy, 95, mix(NAVY, tint, k))
         draw_block(d, head, x0 + 400, TOP + 360, 66, mix(NAVY, WHITE, k), 700, 2)
         if detail: draw_block(d, detail, x0 + 400, TOP + 500, 52, mix(NAVY, tint, k), 700, 2)
     if appear(t, 1.2, 0.5) > 0:
@@ -419,7 +430,8 @@ def _boxes(d, items, t, dur, connect=True, ring=False):
         draw_block(d, text, x, y - block_height(d, text, 46, 340, 3) / 2, 46, mix(NAVY, WHITE, k), 340, 3)
     if ring and n > 1:
         a = t * 0.8
-        d.ellipse((W / 2 + 300 * math.cos(a) - 14, 490 + 300 * math.sin(a) - 14, W / 2 + 300 * math.cos(a) + 14, 490 + 300 * math.sin(a) + 14), fill=YELLOW)
+        L.glow(d, W / 2 + 300 * math.cos(a), 490 + 300 * math.sin(a), 60, (255, 200, 60))
+        L.sphere(d, W / 2 + 300 * math.cos(a), 490 + 300 * math.sin(a), 15, YELLOW)
 
 
 def draw_flow(img, d, args, t, dur, seed):
@@ -429,7 +441,7 @@ def draw_flow(img, d, args, t, dur, seed):
 
 def draw_cycle(img, d, args, t, dur, seed):
     dust(d, t, seed)
-    d.ellipse((W / 2 - 300, 190, W / 2 + 300, 790), outline=(50, 70, 120), width=6)
+    d.ellipse((W / 2 - 300, 190, W / 2 + 300, 790), outline=(70, 95, 160, 160), width=6)
     _boxes(d, args, t, dur, connect=False, ring=True)
 
 
@@ -448,7 +460,7 @@ def draw_steps(img, d, args, t, dur, seed):
         fill = mix(NAVY, (40, 58, 110) if on else NAVY2, k)
         rounded(d, (160, y, W - 160, y + row - 20), fill, radius=28, outline=mix(NAVY, YELLOW if on else (60, 80, 130), k), width=4)
         bx = W - 240 if urdu else 240
-        d.ellipse((bx - 48, y + (row - 20) / 2 - 48, bx + 48, y + (row - 20) / 2 + 48), fill=mix(NAVY, YELLOW, k))
+        L.sphere(d, bx, y + (row - 20) / 2, 48, mix(NAVY, YELLOW, k))
         d.text((bx, y + (row - 20) / 2), str(i + 1), font=font(56, False, "black"), fill=NAVY, anchor="mm")
         tx = W - 330 if urdu else 330
         draw_block(d, text, tx, y + (row - 20) / 2 - block_height(d, text, 52, 1300, 1) / 2, 52, mix(NAVY, WHITE, k), 1300, 1, align="right" if urdu else "left")
@@ -459,7 +471,7 @@ def draw_icon(img, d, args, t, dur, seed):
     name = args[0] if args else ""
     k = appear(t, 0.1, 0.8)
     bob = math.sin(t * 1.5) * 12
-    d.ellipse((W / 2 - 280, 480 - 280 + bob, W / 2 + 280, 480 + 280 + bob), fill=mix(NAVY, NAVY2, k))
+    L.glow(d, W / 2, 480 + bob, 420, mix(NAVY, (60, 100, 200), k))
     icon(d, name, W / 2, 480 + bob, 190 * (0.6 + 0.4 * k), t)
 
 
