@@ -48,7 +48,7 @@ def clean(text):
 def speak(folder, text, voice="am_michael", speed=1.0, log=print):
     """One line of speech as float32 samples at 24 kHz."""
     eng = engine(folder, log)
-    lang = "en-gb" if voice.startswith("b") else "en-us"
+    lang = {"a": "en-us", "b": "en-gb", "h": "hi"}.get(voice[:1], "en-us")
     samples, rate = eng.create(clean(text), voice=voice, speed=speed, lang=lang)
     samples = np.asarray(samples, dtype=np.float32)
     if rate != SR: raise RuntimeError(f"Kokoro gave {rate} Hz; expected {SR}.")

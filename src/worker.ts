@@ -17,7 +17,7 @@ import { produceKidsOnWorker } from "./lib/shorts/kids/produce";
 import { diagnoseKidsHost, formatKidsDiagnosis } from "./lib/shorts/kids/windows-diagnostic";
 import { readUpdateStatus } from "./lib/shorts/self-update";
 import { workerRevision } from "./lib/shorts/revision";
-import { tickStudio } from "./lib/studio/studio-runner";
+import { KIDS_PROFILE, WHY_PROFILE, tickStudio } from "./lib/studio/studio-runner";
 
 async function renderRemote(job: TopicJob) {
   const store = getStore();
@@ -132,7 +132,19 @@ async function main() {
       resetAck: () => resetAck,
       readMirror: () => getStore().readOauthMirror(),
       writeMirror: (payload) => getStore().saveOauthMirror(payload),
-      studioTick: process.env.SHORTS_STUDIO_ENGINE === "off" ? undefined : () => tickStudio({ deskUrl: validated.url, token, root: process.env.SHORTS_DESK_ROOT || process.cwd() }),
+      studioTick:
+        process.env.SHORTS_STUDIO_ENGINE === "off"
+          ? undefined
+          : async () => {
+              const root = process.env.SHORTS_DESK_ROOT || process.cwd();
+              const kids = await tickStudio({ deskUrl: validated.url, token, root, profile: KIDS_PROFILE, waitFor: [WHY_PROFILE] });
+              // Everyday Why: a second channel with its own runs, made on the same laptop when the kids studio is not rendering.
+              const why =
+                process.env.SHORTS_WHY_ENGINE === "off"
+                  ? ""
+                  : await tickStudio({ deskUrl: validated.url, token, root, profile: WHY_PROFILE, waitFor: [KIDS_PROFILE] }).catch((error: unknown) => `Everyday Why: ${error instanceof Error ? error.message : "the check stopped."}`);
+              return [kids, why].filter(Boolean).join(" ");
+            },
       onHeartbeat: (body) => {
         const pilot = getStore().listChannels().find((channel) => channel.activation === "pilot");
         if (pilot && typeof body.dailyTarget === "number") {

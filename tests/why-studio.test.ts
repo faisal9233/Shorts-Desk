@@ -1,0 +1,197 @@
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "fs";
+import { tmpdir } from "os";
+import { join } from "path";
+import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import type { StudioDb } from "@/lib/studio/db";
+import { KIDS_PROFILE, WHY_PROFILE, tickStudio } from "@/lib/studio/studio-runner";
+import { WHY_TOPICS, whyEpisodeFor } from "@/lib/why/catalog";
+import {
+  applyWhyUpdate,
+  approveRun,
+  claimWhyJob,
+  getWhyRun,
+  mayPublish,
+  openWhyDb,
+  restoreWhyRun,
+  setAutoPublish,
+  startWhyToday,
+  whyStepsOf,
+  whyTodayView,
+  type WhyEnv,
+} from "@/lib/why/engine";
+import { whyFacebookCaption, whyMeta } from "@/lib/why/meta";
+
+const ENV: WhyEnv = { youtubeConnected: true, facebookConnected: true, workerOnline: true };
+const DAY1 = new Date("2026-12-23T06:00:00Z");
+const DAY2 = new Date("2026-12-24T06:00:00Z");
+
+let dir: string;
+let db: StudioDb;
+
+beforeEach(() => {
+  dir = mkdtempSync(join(tmpdir(), "why-"));
+  process.env.SHORTS_WHY_DB = join(dir, "why-studio.sqlite");
+  db = openWhyDb();
+});
+
+afterEach(() => {
+  db.close();
+  delete process.env.SHORTS_WHY_DB;
+  rmSync(dir, { recursive: true, force: true });
+});
+
+function step(runId: string, agent: string) {
+  return whyStepsOf(db, runId).find((item) => item.agent === agent);
+}
+
+describe("Everyday Why topics and scripts", () => {
+  it("has at least 3000 unique topics, numbered in order", () => {
+    expect(WHY_TOPICS.length).toBeGreaterThanOrEqual(3000);
+    expect(new Set(WHY_TOPICS.map((topic) => topic.title.toLowerCase())).size).toBe(WHY_TOPICS.length);
+    expect(WHY_TOPICS.map((topic) => topic.no)).toEqual(WHY_TOPICS.map((_, index) => index + 1));
+    expect(new Set(WHY_TOPICS.map((topic) => topic.category)).size).toBeGreaterThanOrEqual(30);
+  });
+
+  it("the pilot is written in Urdu and Devanagari, line by line, with real sources and 8+ minutes", () => {
+    expect(WHY_TOPICS[0].title).toBe("Why does the sky look blue?");
+    const episode = whyEpisodeFor(1)!;
+    expect(episode.title_ur).toBe("آسمان نیلا کیوں ہے؟");
+    expect(episode.minutes).toBeGreaterThanOrEqual(8);
+    expect(episode.sources.length).toBeGreaterThanOrEqual(2);
+    for (const source of episode.sources) expect(source.url).toMatch(/^https:\/\//);
+    const lines = episode.chapters.flatMap((chapter) => chapter.scenes.flatMap((scene) => scene.lines));
+    expect(lines.length).toBeGreaterThan(80);
+    for (const line of lines) {
+      expect(line.ur).toMatch(/[\u0600-\u06ff]/);
+      expect(line.hi).toMatch(/[\u0900-\u097f]/);
+    }
+  });
+
+  it("writes an Urdu description with the sources, not marked for kids", () => {
+    const meta = whyMeta(WHY_TOPICS[0], whyEpisodeFor(1)!);
+    expect(meta.title.length).toBeLessThanOrEqual(100);
+    expect(meta.description).toContain("ذرائع");
+    expect(meta.description).toContain("https://spaceplace.nasa.gov/blue-sky/");
+    expect(meta.description).not.toMatch(/made for kids|faisal/i);
+    expect(meta.hashtags).toContain("#EverydayWhy");
+    const caption = whyFacebookCaption(meta, "https://www.youtube.com/watch?v=abc");
+    expect(caption).toContain("https://www.youtube.com/watch?v=abc");
+    expect(caption.split(meta.hashtags.join(" ")).length).toBe(2);
+  });
+});
+
+describe("Everyday Why daily run", () => {
+  it("makes one video a day from the next topic and hands the laptop the written script", () => {
+    const started = startWhyToday(db, ENV, DAY1);
+    expect(started.run?.topicNo).toBe(1);
+    expect(startWhyToday(db, ENV, DAY1).duplicate).toBe(true);
+    const job = claimWhyJob(db, DAY1)!;
+    expect(job.episode.title_ur).toBe("آسمان نیلا کیوں ہے؟");
+    expect(job.meta?.title).toBeTruthy();
+    expect(claimWhyJob(db, DAY1)).toBeNull();
+    // Topic 2 has no written script yet, so the next day starts nothing and says why.
+    const next = startWhyToday(db, ENV, DAY2);
+    expect(next.run).toBeNull();
+    expect(next.message).toMatch(/no written script/);
+  });
+
+  it("holds the first finished video for the owner's OK, then allows automatic publishing", () => {
+    const run = startWhyToday(db, ENV, DAY1).run!;
+    claimWhyJob(db, DAY1);
+    expect(setAutoPublish(db, true).ok).toBe(false);
+    for (const agent of ["voice", "animation", "quality"] as const) applyWhyUpdate(db, ENV, { runId: run.id, agent, status: "done" }, DAY1);
+    expect(getWhyRun(db, run.id)!.status).toBe("made");
+    expect(step(run.id, "review")?.status).toBe("blocked");
+    expect(step(run.id, "youtube")?.status).toBe("blocked");
+    expect(mayPublish(db, getWhyRun(db, run.id)!)).toBe(false);
+    expect(whyTodayView(db, DAY1).run?.approved).toBe(false);
+
+    expect(approveRun(db, run.id, DAY1).ok).toBe(true);
+    expect(mayPublish(db, getWhyRun(db, run.id)!)).toBe(true);
+    expect(step(run.id, "review")?.status).toBe("done");
+    expect(step(run.id, "youtube")?.status).toBe("waiting");
+    expect(setAutoPublish(db, true).ok).toBe(true);
+    expect(whyTodayView(db, DAY1).autoPublish).toBe(true);
+
+    applyWhyUpdate(db, ENV, { runId: run.id, agent: "youtube", status: "done", url: "https://www.youtube.com/watch?v=abc" }, DAY1);
+    applyWhyUpdate(db, ENV, { runId: run.id, agent: "facebook", status: "done", url: "https://www.facebook.com/1/videos/2" }, DAY1);
+    expect(getWhyRun(db, run.id)!.status).toBe("published");
+    expect(getWhyRun(db, run.id)!.output.youtubeUrl).toBe("https://www.youtube.com/watch?v=abc");
+  });
+
+  it("refuses to approve a video that is not finished", () => {
+    const run = startWhyToday(db, ENV, DAY1).run!;
+    expect(approveRun(db, run.id, DAY1).ok).toBe(false);
+  });
+
+  it("takes back a run the laptop kept after the desk lost its disk", () => {
+    const run = startWhyToday(db, ENV, DAY1).run!;
+    db.close();
+    rmSync(process.env.SHORTS_WHY_DB!, { force: true });
+    db = openWhyDb();
+    const laptop = { runId: run.id, day: run.dayKey, topicNo: 1, state: "made" as const, seconds: 700 };
+    expect(restoreWhyRun(db, laptop, DAY1)).toBe(true);
+    const back = getWhyRun(db, run.id)!;
+    expect(back.status).toBe("made");
+    expect(back.output.approved).toBe(false);
+    expect(step(run.id, "review")?.status).toBe("blocked");
+    expect(restoreWhyRun(db, laptop, DAY1)).toBe(false);
+  });
+});
+
+describe("Everyday Why on the laptop", () => {
+  it("asks its own desk routes and starts the Everyday Why renderer", async () => {
+    const root = join(dir, "laptop");
+    const calls: string[] = [];
+    const fetchImpl = (async (url: string) => {
+      calls.push(url);
+      const answer = url.endsWith("/next") ? { ok: true, job: { runId: "why-1", day: "2026-12-23", topic: { no: 1 } }, missing: [] } : { ok: true };
+      return new Response(JSON.stringify(answer), { status: 200 });
+    }) as typeof fetch;
+    const spawned: string[][] = [];
+    await tickStudio({
+      deskUrl: "https://desk.example",
+      token: "worker-token-0123456789",
+      root,
+      fetchImpl,
+      profile: WHY_PROFILE,
+      waitFor: [KIDS_PROFILE],
+      spawnRender: ({ command }) => {
+        spawned.push(command);
+        return 4242;
+      },
+      alive: () => false,
+      env: { SHORTS_PYTHON: "python3" } as unknown as NodeJS.ProcessEnv,
+    });
+    expect(calls).toEqual(["https://desk.example/api/why/worker/next"]);
+    expect(spawned[0]).toContain("shorts_worker.why_studio.run");
+    expect(spawned[0].join(" ")).not.toContain("worker-token");
+  });
+
+  it("waits while the kids studio is rendering", async () => {
+    const root = join(dir, "laptop");
+    const kidsRun = join(root, "data", "studio", "kids-1");
+    mkdirSync(kidsRun, { recursive: true });
+    writeFileSync(join(kidsRun, "job.json"), JSON.stringify({ runId: "kids-1" }));
+    writeFileSync(join(kidsRun, "started.json"), JSON.stringify({ pid: 99, at: 0, starts: 1 }));
+    const bodies: Array<Record<string, unknown>> = [];
+    const fetchImpl = (async (_url: string, init?: RequestInit) => {
+      bodies.push(JSON.parse(String(init?.body || "{}")) as Record<string, unknown>);
+      return new Response(JSON.stringify({ ok: true, job: null, missing: [] }), { status: 200 });
+    }) as typeof fetch;
+    const message = await tickStudio({
+      deskUrl: "https://desk.example",
+      token: "worker-token-0123456789",
+      root,
+      fetchImpl,
+      profile: WHY_PROFILE,
+      waitFor: [KIDS_PROFILE],
+      spawnRender: () => {
+        throw new Error("must not start");
+      },
+      alive: (pid) => pid === 99,
+    });
+    expect(bodies[0].busy).toBe(true);
+    expect(message).toMatch(/waits while another studio renders/);
+  });
+});

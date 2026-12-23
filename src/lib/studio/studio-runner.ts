@@ -77,8 +77,26 @@ export function studioPython(env: NodeJS.ProcessEnv = process.env, platform = pr
   return chosen.split(/\s+/).filter(Boolean);
 }
 
-export function studioFolder(root: string) {
-  return join(root, "data", "studio");
+/** One studio on the laptop: where its runs live, which Python module makes a video, and which desk routes it talks to. */
+export type StudioProfile = { name: string; folder: string; module: string; api: string; reset: boolean };
+
+export const KIDS_PROFILE: StudioProfile = { name: "Studio", folder: "studio", module: "shorts_worker.kids_studio.run", api: "/api/studio/worker", reset: true };
+export const WHY_PROFILE: StudioProfile = { name: "Everyday Why", folder: "why-studio", module: "shorts_worker.why_studio.run", api: "/api/why/worker", reset: false };
+
+export function studioFolder(root: string, profile: StudioProfile = KIDS_PROFILE) {
+  return join(root, "data", profile.folder);
+}
+
+/** True while a render of this studio is running on the laptop. Studios take turns, so two videos never render at once. */
+export function studioRendering(root: string, profile: StudioProfile, alive: (pid: number) => boolean = processAlive) {
+  const folder = studioFolder(root, profile);
+  if (!existsSync(folder)) return false;
+  return readdirSync(folder).some((name) => {
+    const dir = join(folder, name);
+    if (existsSync(join(dir, "status.json"))) return false;
+    const started = readJson<Started>(join(dir, "started.json"));
+    return Boolean(started && alive(started.pid));
+  });
 }
 
 function readJson<T>(file: string): T | null {
@@ -136,7 +154,11 @@ export async function tickStudio(input: {
   publish?: typeof publishStudioRun;
   now?: number;
   env?: NodeJS.ProcessEnv;
+  profile?: StudioProfile;
+  /** Other studios on this laptop: while one of them renders, this one starts nothing new. */
+  waitFor?: StudioProfile[];
 }): Promise<string> {
+  const profile = input.profile || KIDS_PROFILE;
   const fetchImpl = input.fetchImpl || fetch;
   const spawnRender = input.spawnRender || spawnDetached;
   const alive = input.alive || processAlive;
@@ -145,12 +167,13 @@ export async function tickStudio(input: {
   const env = input.env || process.env;
   const deskUrl = input.deskUrl.replace(/\/$/, "");
   const headers = { authorization: `Bearer ${input.token}`, "content-type": "application/json" };
-  const folder = studioFolder(input.root);
-  const resetMessage = studioResetDone(input.root) ? "" : `Studio: started fresh; removed ${resetStudioFolder(input.root, alive)} old run(s) from this laptop.`;
+  const folder = studioFolder(input.root, profile);
+  const api = `${deskUrl}${profile.api}`;
+  const resetMessage = !profile.reset || studioResetDone(input.root) ? "" : `Studio: started fresh; removed ${resetStudioFolder(input.root, alive)} old run(s) from this laptop.`;
   mkdirSync(folder, { recursive: true });
 
   const start = (runDir: string, previous: Started | null) => {
-    const command = [...studioPython(env), "-m", "shorts_worker.kids_studio.run", "--job", join(runDir, "job.json"), "--root", input.root];
+    const command = [...studioPython(env), "-m", profile.module, "--job", join(runDir, "job.json"), "--root", input.root];
     const pid = spawnRender({
       command,
       cwd: join(input.root, "python"),
@@ -159,7 +182,7 @@ export async function tickStudio(input: {
     });
     if (!pid) {
       const runId = readJson<{ runId?: string }>(join(runDir, "job.json"))?.runId || "";
-      void fetchImpl(`${deskUrl}/api/studio/worker/report`, {
+      void fetchImpl(`${api}/report`, {
         method: "POST",
         headers,
         body: JSON.stringify({ runId, agent: "voice", status: "blocked", message: `The laptop could not start Python (${studioPython(env).join(" ")}). Run the installer again, or set SHORTS_PYTHON to python.exe.` }),
@@ -171,7 +194,8 @@ export async function tickStudio(input: {
   };
 
   const messages: string[] = resetMessage ? [resetMessage] : [];
-  let busy = false;
+  let busy = (input.waitFor || []).some((other) => studioRendering(input.root, other, alive));
+  if (busy) messages.push(`${profile.name}: waits while another studio renders on this laptop.`);
   const runs = readdirSync(folder)
     .map((name) => join(folder, name))
     .filter((dir) => existsSync(join(dir, "job.json")))
@@ -207,18 +231,18 @@ export async function tickStudio(input: {
       const started = readJson<Started>(join(runDir, "started.json"));
       if (started && alive(started.pid)) {
         busy = true;
-        messages.push(`Studio ${runId}: the video is being made on this laptop.`);
+        messages.push(`${profile.name} ${runId}: the video is being made on this laptop.`);
       } else if (started && started.starts >= MAX_STARTS) {
         status = { state: "failed", reason: `The render stopped ${started.starts} times.` };
         writeJson(join(runDir, "status.json"), status);
-        await fetchImpl(`${deskUrl}/api/studio/worker/report`, {
+        await fetchImpl(`${api}/report`, {
           method: "POST",
           headers,
           body: JSON.stringify({ runId, agent: "animation", status: "failed", message: `The laptop render stopped ${started.starts} times. See render.log in the run folder.` }),
         }).catch(() => undefined);
       } else if (!busy) {
         busy = start(runDir, started);
-        messages.push(busy ? `Studio ${runId}: ${started ? "restarted" : "started"} the video render.` : `Studio ${runId}: Python could not be started.`);
+        messages.push(busy ? `${profile.name} ${runId}: ${started ? "restarted" : "started"} the video render.` : `${profile.name} ${runId}: Python could not be started.`);
       }
     }
     if (job.day && job.topic?.no) {
@@ -233,7 +257,7 @@ export async function tickStudio(input: {
   // 2. Tell the desk what this laptop keeps; it takes back runs it forgot, and hands over today's job when the laptop is free.
   const recent = known.slice(-40);
   const ask = async (restore: LaptopJobFile[]) => {
-    const response = await fetchImpl(`${deskUrl}/api/studio/worker/next`, {
+    const response = await fetchImpl(`${api}/next`, {
       method: "POST",
       headers,
       body: JSON.stringify({ busy, resetAck: STUDIO_RESET_ID, runs: recent.map((run) => run.laptop), ...(restore.length ? { restore } : {}) }),
@@ -245,7 +269,7 @@ export async function tickStudio(input: {
   if (answer?.missing?.length) {
     const restore = recent.filter((run) => answer!.missing!.includes(run.laptop.runId)).map((run) => run.job).slice(0, 10);
     answer = await ask(restore);
-    if (answer?.restored) messages.push(`Studio: gave the desk back ${answer.restored} run(s) it lost in a restart.`);
+    if (answer?.restored) messages.push(`${profile.name}: gave the desk back ${answer.restored} run(s) it lost in a restart.`);
   }
   const job = answer?.job;
   if (!busy && job?.runId && /^[\w-]{1,80}$/.test(job.runId)) {
@@ -253,7 +277,7 @@ export async function tickStudio(input: {
     mkdirSync(runDir, { recursive: true });
     writeJson(join(runDir, "job.json"), job);
     busy = start(runDir, null);
-    messages.push(busy ? `Studio ${job.runId}: started today's video.` : `Studio ${job.runId}: Python could not be started.`);
+    messages.push(busy ? `${profile.name} ${job.runId}: started today's video.` : `${profile.name} ${job.runId}: Python could not be started.`);
   }
 
   // 3. Upload finished videos (the desk decides if uploads are armed and connected).
@@ -265,7 +289,7 @@ export async function tickStudio(input: {
     }
     const thumbnail = item.status.thumbnail && existsSync(item.status.thumbnail) ? item.status.thumbnail : null;
     const short = item.status.short && existsSync(item.status.short) ? item.status.short : null;
-    const results = await publish({ deskUrl, headers, runId: item.runId, videoFile: video, thumbnailFile: thumbnail, runDir: item.dir, shortFile: short, chapters: item.status.chapters || [], fetchImpl });
+    const results = await publish({ deskUrl, api: profile.api, headers, runId: item.runId, videoFile: video, thumbnailFile: thumbnail, runDir: item.dir, shortFile: short, chapters: item.status.chapters || [], fetchImpl });
     const before = readJson<Published>(join(item.dir, "published.json"));
     const marketing = results.find((result) => result.platform === "marketing");
     const marketingTries = (before?.marketingTries || 0) + (marketing && !marketing.ok ? 1 : 0);
@@ -273,7 +297,7 @@ export async function tickStudio(input: {
     const kept = (before?.results || []).filter((old) => old.ok && old.url && !results.some((result) => result.platform === old.platform && result.ok));
     const merged = [...results.map((result) => kept.find((old) => old.platform === result.platform) || result), ...kept.filter((old) => !results.some((result) => result.platform === old.platform))];
     writeJson(join(item.dir, "published.json"), { at: now, final: publishFinal(merged, marketingTries), marketingTries, results: merged } satisfies Published);
-    messages.push(`Studio ${item.runId}: ` + results.map((result) => `${result.platform} ${result.ok ? "done" : result.message}`).join("; "));
+    messages.push(`${profile.name} ${item.runId}: ` + results.map((result) => `${result.platform} ${result.ok ? "done" : result.message}`).join("; "));
   }
   return messages.join(" ");
 }

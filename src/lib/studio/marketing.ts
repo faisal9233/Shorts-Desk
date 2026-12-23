@@ -35,17 +35,17 @@ function bodyOf(meta: VideoMeta) {
   const tags = meta.hashtags.join(" ");
   if (tags && body.endsWith(tags)) body = body.slice(0, -tags.length);
   // Older videos had planned (not measured) chapters: drop them, the real ones replace them.
-  body = body.replace(/\n*Chapters:\n(?:\d+:\d{2}(?::\d{2})? [^\n]*\n?)*/g, "\n");
+  body = body.replace(/\n*(?:Chapters|ابواب):\n(?:\d+:\d{2}(?::\d{2})? [^\n]*\n?)*/g, "\n");
   return body.replace(/\n{3,}/g, "\n\n").trim();
 }
 
 /** The full video's description after upload: the real chapters and links to the playlist and the Short. */
-export function finalDescription(meta: VideoMeta, extra: { chapters?: Chapter[]; playlistUrl?: string; shortUrl?: string }) {
+export function finalDescription(meta: VideoMeta, extra: { chapters?: Chapter[]; playlistUrl?: string; shortUrl?: string; shortLabel?: string; moreLabel?: string; chaptersLabel?: string }) {
   const lines = [bodyOf(meta)];
   const chapters = chapterLines(extra.chapters || []);
-  if (chapters.length >= 3) lines.push("", "Chapters:", ...chapters);
-  if (extra.playlistUrl) lines.push("", `▶ More videos like this: ${extra.playlistUrl}`);
-  if (extra.shortUrl) lines.push(`🎵 Sing the song in one minute: ${extra.shortUrl}`);
+  if (chapters.length >= 3) lines.push("", extra.chaptersLabel || "Chapters:", ...chapters);
+  if (extra.playlistUrl) lines.push("", `▶ ${extra.moreLabel || "More videos like this:"} ${extra.playlistUrl}`);
+  if (extra.shortUrl) lines.push(`${extra.shortLabel || "🎵 Sing the song in one minute:"} ${extra.shortUrl}`);
   if (meta.hashtags.length) lines.push("", meta.hashtags.join(" "));
   return lines.join("\n").slice(0, 4900);
 }

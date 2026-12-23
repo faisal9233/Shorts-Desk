@@ -7,7 +7,7 @@ The token is only sent to the desk, never printed.
 """
 import argparse, importlib, json, os, subprocess, sys, time, traceback, urllib.request
 
-PACKAGES = {"numpy": "numpy", "PIL": "pillow", "cv2": "opencv-python-headless", "scipy": "scipy", "piper": "piper-tts"}
+PACKAGES = {"numpy": "numpy", "PIL": "pillow", "cv2": "opencv-python-headless", "scipy": "scipy", "kokoro_onnx": "kokoro-onnx"}
 
 
 def ensure_packages(log=print):

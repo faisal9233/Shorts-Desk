@@ -1,0 +1,510 @@
+// Everyday Why topics, numbered in file order (topics-01 first). One English question per line under a "## Category".
+// A topic gets a video only when its Urdu script (with sources) is written in content/why/NNNN-NNNN.txt.
+
+## Light and Color
+Why does the sky look blue?
+Why are sunsets red and orange?
+Why are clouds white?
+Why do storm clouds look dark grey?
+Why do rainbows form after rain?
+Why is a rainbow curved?
+Why do we sometimes see a double rainbow?
+Why does the moon look bigger near the horizon?
+Why does the moon change shape?
+Why does a straw look bent in a glass of water?
+Why do stars twinkle but planets do not?
+Why is snow white when ice is clear?
+Why does the ocean look blue?
+Why do some lakes look green?
+Why do soap bubbles show colours?
+Why does oil on a wet road look like a rainbow?
+Why do mirrors swap left and right?
+Why do we see our reflection in a window at night?
+Why do shadows get longer in the evening?
+Why are shadows sometimes blue?
+Why does a diamond sparkle?
+Why does a prism split light into colours?
+Why do cat eyes glow in the dark?
+Why do photos sometimes give people red eyes?
+Why can we not see in complete darkness?
+Why do glow sticks glow?
+Why do fireflies light up?
+Why do some things glow under ultraviolet light?
+Why does a candle flame look blue at the bottom?
+Why do fireworks have different colours?
+Why is fire orange and yellow?
+Why do old photographs turn yellow?
+Why do clothes fade in the sun?
+Why does wet sand look darker than dry sand?
+Why does wet cloth look darker?
+Why are most plants green?
+Why do leaves change colour in autumn?
+Why are carrots orange?
+Why do bananas turn brown?
+Why does a cut apple turn brown?
+Why is blood red?
+Why do veins look blue through the skin?
+Why are flamingos pink?
+Why are some eyes blue and others brown?
+Why does hair turn grey?
+Why does skin get darker in the sun?
+Why do we see colours at all?
+Why do some people not see some colours?
+Why does a red apple look red?
+Why do black clothes feel hotter in the sun?
+Why does white paint look white?
+Why is glass see-through?
+Why is milk white?
+Why does frosted glass blur things?
+Why do car headlights look starry when we squint?
+Why do we see spots after looking at a bright light?
+Why do lights look like stars through wet eyelashes?
+Why does a laser make a sharp dot?
+Why do sunglasses help on bright days?
+Why do polarised sunglasses hide glare from water?
+Why do screens look strange through sunglasses?
+Why does a phone camera see the light of a TV remote?
+Why do LED bulbs use less power than old bulbs?
+Why do old bulbs get hot?
+Why does a magnifying glass make things bigger?
+Why can a magnifying glass start a fire?
+Why do glasses help people see clearly?
+Why do we see better with two eyes than one?
+Why do things far away look smaller?
+Why do railway tracks seem to meet in the distance?
+Why do mirages appear on hot roads?
+Why does the road look wet on a hot day?
+Why does hot air make things look wavy?
+Why is the sky dark at night if the universe is full of stars?
+Why do we see the moon in the daytime?
+Why does the moon look orange sometimes?
+Why does a lunar eclipse make the moon red?
+Why is it dangerous to look at the sun?
+Why do we get a halo around the moon?
+Why do we see sun dogs beside the sun?
+Why are there no green stars?
+Why does lightning look purple at times?
+Why can we see the Milky Way only from dark places?
+Why do city lights hide the stars?
+Why do cameras flash?
+Why does light travel faster than sound?
+Why do we see lightning before we hear thunder?
+Why does a pencil look broken in water?
+Why does a swimming pool look shallower than it is?
+Why do fish look bigger in a fish bowl?
+Why does a CD show rainbow colours?
+Why are peacock feathers so shiny?
+Why are butterfly wings so colourful?
+Why do some beetles look metallic?
+Why do chameleons change colour?
+Why does the sea glow at night in some places?
+Why are road signs so bright at night?
+Why do reflective jackets shine in car lights?
+Why does gold look yellow?
+Why is the sun white and not yellow?
+
+## Sound and Hearing
+Why do we hear echoes?
+Why does thunder rumble?
+Why does our voice sound different on a recording?
+Why do we hear the sea in a seashell?
+Why does sound travel through walls?
+Why is it so quiet after snow falls?
+Why do whistles make a high sound?
+Why do big drums sound deeper than small drums?
+Why does a guitar string make music?
+Why does a flute make sound?
+Why do bigger animals usually have deeper voices?
+Why does a balloon squeak when we rub it?
+Why does a train horn change pitch as it passes?
+Why does an ambulance siren sound different as it moves?
+Why do our ears pop on an aeroplane?
+Why do our ears pop in a lift?
+Why do we hear a ringing sound after a loud concert?
+Why can dogs hear sounds that we cannot?
+Why do bats use sound to see?
+Why do dolphins click?
+Why do whales sing?
+Why does a microphone squeal near a speaker?
+Why do headphones leak sound?
+Why does noise cancelling work?
+Why does chalk on a blackboard sound so bad?
+Why do we hate the sound of nails on a board?
+Why does a kettle whistle?
+Why does popcorn pop?
+Why do knuckles crack?
+Why does a whip crack?
+Why does a jet make a sonic boom?
+Why does sound not travel in space?
+Why do voices sound funny after breathing helium?
+Why do we sing better in the shower?
+Why do empty rooms echo?
+Why do some rooms sound dead and quiet?
+Why do cinemas have soft walls?
+Why does a glass ring when we rub its rim?
+Why does tapping a full glass sound different from an empty one?
+Why does a bottle hum when we blow across it?
+Why does wind howl?
+Why do wires hum in the wind?
+Why do mosquitoes buzz?
+Why do bees buzz?
+Why do crickets chirp at night?
+Why do frogs croak after rain?
+Why do birds sing in the morning?
+Why do cats purr?
+Why do our stomachs growl?
+Why do we snore?
+Why do we hiccup?
+Why do we sneeze loudly?
+Why does our voice break when we grow up?
+Why do some people speak loudly?
+Why do we lose hearing as we get older?
+Why do earphones damage hearing when too loud?
+Why can we tell where a sound comes from?
+Why do two ears help us hear direction?
+Why do we hear our heartbeat in our ears?
+Why do we hear our own chewing so loudly?
+Why does a phone ringtone sound tinny?
+Why does music give us goosebumps?
+Why do some songs get stuck in our heads?
+Why do we tap our feet to music?
+Why do babies like lullabies?
+Why does a stadium crowd sound like a roar?
+Why does traffic noise seem louder at night?
+Why does sound carry farther over water?
+Why can we hear far-away trains on cold nights?
+Why do thunderstorms sound different in the mountains?
+Why do loud sounds make us jump?
+Why does a tuning fork keep ringing?
+Why does a piano sound different from a violin playing the same note?
+Why do musical notes have names like do re mi?
+Why does a radio pick up voices from far away?
+Why does a speaker cone move?
+Why do bass sounds pass through walls more than high sounds?
+Why does a hungry stomach rumble louder at night?
+Why does a door creak?
+Why does wood crackle in a fire?
+Why does ice crack and ping in a drink?
+Why does a frozen lake make strange sounds?
+Why does rain sound relaxing?
+Why does white noise help some people sleep?
+Why do we talk louder in noisy places?
+Why can whispers be heard in some domes?
+Why do sports fans' chants sound so powerful?
+Why do clocks tick?
+Why does a car engine sound change with speed?
+Why does a motorbike sound so loud?
+Why do electric cars make almost no sound?
+Why do fans hum?
+Why does a fridge buzz?
+Why does a hard disk click?
+Why do cats hiss?
+Why do parrots copy our voices?
+Why can some birds mimic phones and car alarms?
+Why do elephants talk with very low sounds?
+Why do owls fly silently?
+Why do aeroplanes sound louder when they land?
+
+## Weather and Sky
+Why does it rain?
+Why does it snow in some places and not others?
+Why do clouds float?
+Why do clouds have different shapes?
+Why does fog form in the morning?
+Why does dew form on grass?
+Why does frost appear on cold mornings?
+Why do we get hail in summer?
+Why does lightning happen?
+Why does lightning zigzag?
+Why does thunder follow lightning?
+Why does the wind blow?
+Why is it windier at the beach?
+Why do sea breezes blow in the afternoon?
+Why do tornadoes spin?
+Why do hurricanes form over warm seas?
+Why does a hurricane have a calm eye?
+Why do monsoons come every year?
+Why does it rain more in some countries?
+Why are deserts dry?
+Why are mountains colder than valleys?
+Why is it colder at night?
+Why are cloudy nights warmer than clear nights?
+Why is summer hot and winter cold?
+Why are days longer in summer?
+Why do the seasons change?
+Why is it hot at the equator?
+Why are the poles so cold?
+Why does it feel hotter when the air is humid?
+Why do we feel cooler in the wind?
+Why does the weather forecast sometimes go wrong?
+Why does air pressure change before a storm?
+Why do our joints ache before rain, some people say?
+Why does rain smell nice?
+Why do raindrops fall at different sizes?
+Why do raindrops not fall as long streams?
+Why does snow make everything quiet?
+Why is every snowflake different?
+Why are snowflakes six-sided?
+Why does sleet happen?
+Why does freezing rain coat everything in ice?
+Why do clouds turn pink at sunrise?
+Why are some clouds very high and thin?
+Why do aeroplanes leave white lines in the sky?
+Why do some days have dust storms?
+Why does the air look hazy in summer?
+Why is smog worse in winter in some cities?
+Why do heat waves happen?
+Why do cold waves happen?
+Why does the temperature drop after rain?
+Why does it get cold before sunrise?
+Why is the coldest time just after dawn?
+Why is the hottest time of day after noon?
+Why do mountains have snow on top even in summer?
+Why do some places have two rainy seasons?
+Why do floods happen?
+Why do flash floods come so fast?
+Why do droughts happen?
+Why does El Nino change the weather?
+Why is the air thinner on mountains?
+Why do clouds form over mountains?
+Why does one side of a mountain get more rain?
+Why do thunderstorms happen in the afternoon?
+Why do rainbows appear opposite the sun?
+Why does the sky turn green before some storms?
+Why are some sunsets brighter after volcano eruptions?
+Why do we see the northern lights?
+Why are the northern lights green?
+Why does wind chill make it feel colder?
+Why do puddles dry up?
+Why does wet laundry dry faster on a windy day?
+Why does the sun feel hotter at noon?
+Why can we get sunburn on a cloudy day?
+Why is the ultraviolet index higher in summer?
+Why do weather balloons go so high?
+Why do clouds look flat at the bottom?
+Why do some clouds look like waves?
+Why does a cold front bring storms?
+Why does the weather change so fast in spring?
+Why do lakes freeze from the top down?
+Why does it snow more near some lakes?
+Why are tropical places humid?
+Why do we see our breath on cold days?
+Why do windows fog up?
+Why do cars fog up inside in the rain?
+Why does a cold drink sweat?
+Why does rain make roads slippery?
+Why do lightning rods protect buildings?
+Why is it unsafe to stand under a tree in a storm?
+Why are cars fairly safe in a lightning storm?
+Why does the air feel fresh after a storm?
+Why does weather happen only in the lowest layer of air?
+Why do clouds move?
+Why do some clouds rain and others do not?
+Why can it rain while the sun is shining?
+Why does the sky look white near the horizon?
+Why is the sky darker blue on mountains?
+Why do some winters have little snow?
+Why is the climate getting warmer?
+
+## The Human Body
+Why do we need to sleep?
+Why do we yawn?
+Why is yawning contagious?
+Why do we dream?
+Why do we get goosebumps?
+Why do we sweat?
+Why do we shiver when cold?
+Why do we get a fever when sick?
+Why do we sneeze?
+Why do we cough?
+Why does our nose run in cold weather?
+Why do our fingers wrinkle in water?
+Why do we have fingerprints?
+Why do we have eyebrows?
+Why do we blink?
+Why do onions make us cry?
+Why do we cry when we are sad?
+Why do we laugh?
+Why does tickling make us laugh?
+Why can we not tickle ourselves?
+Why do we get hungry?
+Why do we feel hungry at the same time every day?
+Why do we get thirsty?
+Why do we need water every day?
+Why do we burp?
+Why do some hiccups last for days?
+Why does our heart beat faster when we run?
+Why do we get out of breath?
+Why do muscles feel sore after exercise?
+Why do we get cramps?
+Why does our foot fall asleep?
+Why do we get pins and needles?
+Why do bruises change colour?
+Why do cuts form scabs?
+Why do scars form?
+Why do wounds itch when healing?
+Why do mosquito bites itch?
+Why does scratching feel good?
+Why do we get pimples?
+Why do we get dandruff?
+Why does hair grow?
+Why do we lose hair?
+Why do nails grow faster in summer?
+Why do we have baby teeth?
+Why do we get cavities?
+Why do we need to brush our teeth?
+Why do we have wisdom teeth?
+Why do we have a belly button?
+Why do we have an appendix?
+Why do we have about five litres of blood?
+Why do we have different blood types?
+Why do we need iron?
+Why do we need vitamins?
+Why do we need sunlight for vitamin D?
+Why does our body need salt?
+Why do we need protein?
+Why do we need sugar for energy?
+Why do we feel sleepy after a big meal?
+Why does coffee keep us awake?
+Why do we feel full?
+Why do we get headaches?
+Why do we get dizzy when we spin?
+Why do we feel sick in a car?
+Why do our ears feel blocked when we have a cold?
+Why do we lose our sense of taste with a cold?
+Why do we have a tongue?
+Why do spicy foods feel hot?
+Why does mint feel cool?
+Why do we have a sense of smell?
+Why does smell bring back memories?
+Why do we forget things?
+Why do we remember some dreams and not others?
+Why do we feel deja vu?
+Why do we talk in our sleep?
+Why do some people sleepwalk?
+Why do we have a body clock?
+Why do we feel jet lag?
+Why do teenagers sleep late?
+Why do older people need less sleep?
+Why do we grow taller?
+Why do we stop growing?
+Why are we taller in the morning?
+Why do we get wrinkles?
+Why do we age?
+Why do we have two kidneys?
+Why do we have one heart?
+Why does our heart never get tired?
+Why do we have a pulse?
+Why do we need a liver?
+Why do we have a skeleton?
+Why do bones break?
+Why do bones heal?
+Why do we have joints?
+Why do we have left- and right-handed people?
+Why do we blush?
+Why do our hands get cold first?
+Why do we get butterflies in the stomach?
+Why does our voice shake when we are nervous?
+Why do we feel pain?
+Why does the body make a fever?
+
+## Food and Cooking
+Why does bread rise?
+Why does popcorn turn inside out when it pops?
+Why does toast turn brown?
+Why does cutting onions under water stop the tears?
+Why does milk boil over?
+Why does yoghurt become sour?
+Why does milk go bad?
+Why does a fridge keep food fresh?
+Why does salt preserve food?
+Why does sugar preserve jam?
+Why does food go mouldy?
+Why does bread get stale?
+Why does honey never spoil?
+Why does rice swell when cooked?
+Why does pasta need salted water?
+Why does water boil faster with a lid on?
+Why does food cook slower on mountains?
+Why does oil splash when water touches it?
+Why do eggs turn white when cooked?
+Why do boiled eggs sometimes get a green ring?
+Why do fresh eggs sink in water?
+Why does an onion taste sweet when cooked?
+Why does garlic smell so strong?
+Why do chillies burn?
+Why does milk help with spicy food?
+Why does lemon stop a cut apple from browning?
+Why do apples float?
+Why do bananas ripen faster in a bag?
+Why do potatoes turn green?
+Why do avocados turn brown?
+Why does ice cream melt so fast?
+Why does chocolate melt in our hands?
+Why does chocolate turn white?
+Why does a fizzy drink go flat?
+Why do fizzy drinks bubble?
+Why does shaking a soda make it explode?
+Why does coffee smell so strong?
+Why does tea change colour with lemon?
+Why does sugar dissolve faster in hot tea?
+Why does salt melt ice?
+Why does butter go hard in the fridge?
+Why does cream turn into butter when shaken?
+Why does dough need kneading?
+Why does a cake rise in the oven?
+Why does baking soda make things fluffy?
+Why does a cake sink in the middle?
+Why do cookies spread in the oven?
+Why do microwaves heat food?
+Why do microwaves heat food unevenly?
+Why can we not put metal in a microwave?
+Why does a pressure cooker cook faster?
+Why do non-stick pans not stick?
+Why do iron pans need oil?
+Why does food stick to a pan?
+Why does a gas flame cook evenly?
+Why do we cook meat?
+Why does meat change colour when cooked?
+Why does marinade make meat soft?
+Why does fried food taste so good?
+Why does food taste bland when we are sick?
+Why do some people hate coriander?
+Why do we like sweet food?
+Why do we like salty snacks?
+Why does sour food make our mouth water?
+Why does bitter food taste bad to children?
+Why does cold food taste less sweet?
+Why does mango have a stone inside?
+Why do some fruits have seeds and some do not?
+Why are watermelons so watery?
+Why are lemons sour?
+Why are dates so sweet?
+Why do dried fruits last long?
+Why do pickles last for months?
+Why does vinegar smell sour?
+Why does salt make food taste better?
+Why does MSG taste savoury?
+Why do spices come from plants?
+Why is turmeric yellow?
+Why is saffron so expensive?
+Why does cinnamon smell sweet?
+Why does black pepper make us sneeze?
+Why do bubbles form when water boils?
+Why does steam burn more than boiling water?
+Why does food smell better when hot?
+Why does reheated rice sometimes make people ill?
+Why should we wash our hands before eating?
+Why should we wash fruit before eating?
+Why does freezing keep food fresh?
+Why does frozen food get freezer burn?
+Why do ice cubes stick to our fingers?
+Why is ice cloudy in the middle?
+Why does a cucumber feel cool?
+Why do carrots help our eyes, people say?
+Why does spinach have iron?
+Why do beans make gas?
+Why does corn pop but wheat does not?
+Why does flour need to be sifted?
+Why does yeast need warm water?
+Why does a roti puff up on the flame?

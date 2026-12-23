@@ -4,7 +4,9 @@ import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { deskFetch } from "@/lib/desk-fetch";
 import { AGENT_BY_ID, type AgentId, type StepStatus } from "@/lib/studio/agents";
+import type { WhyTodayView } from "@/lib/why/engine";
 import { minutesText, ProgressBar, StepBadge } from "./bits";
+import { WhyWork } from "./why-work";
 
 export type TodayView = {
   dayKey: string;
@@ -14,8 +16,10 @@ export type TodayView = {
   progress: { percent: number; minutesLeft: number; minutesTotal: number };
 };
 
-export function TodayWork({ initial }: { initial: TodayView }) {
+export function TodayWork({ initial, why }: { initial: TodayView; why: WhyTodayView }) {
   const [today, setToday] = useState(initial);
+  const [whyView, setWhyView] = useState<WhyTodayView | null>(null);
+  const whyStarted = Boolean((whyView || why).run);
   const [pending, setPending] = useState(false);
   const [notice, setNotice] = useState("");
 
@@ -23,10 +27,11 @@ export function TodayWork({ initial }: { initial: TodayView }) {
     setPending(true);
     setNotice("");
     const response = await deskFetch("/api/studio/start", { method: "POST" });
-    const body = (await response.json().catch(() => null)) as { message?: string; today?: TodayView } | null;
+    const body = (await response.json().catch(() => null)) as { message?: string; today?: TodayView; why?: WhyTodayView } | null;
     setPending(false);
     setNotice(body?.message || "Today's work could not be started.");
     if (body?.today) setToday(body.today);
+    if (body?.why) setWhyView(body.why);
   }
 
   const working = Boolean(today.run && today.run.status !== "published");
@@ -41,11 +46,13 @@ export function TodayWork({ initial }: { initial: TodayView }) {
   }, [working]);
 
   const done = today.run?.status === "published";
+  const bothStarted = Boolean(today.run) && whyStarted;
   return (
+    <>
     <section className="space-y-5 rounded-3xl border border-line bg-white p-6">
       <div className="flex flex-wrap items-start justify-between gap-4">
         <div>
-          <p className="text-xs uppercase tracking-[0.18em] text-muted">Today · {today.dayKey}</p>
+          <p className="text-xs uppercase tracking-[0.18em] text-muted">Faisal and Bunny · {today.dayKey}</p>
           <h2 className="mt-1 text-2xl font-semibold tracking-tight">
             {today.topic ? `#${today.topic.no} ${today.topic.title}` : "All topics are finished"}
           </h2>
@@ -55,8 +62,8 @@ export function TodayWork({ initial }: { initial: TodayView }) {
             </p>
           ) : null}
         </div>
-        <Button onClick={start} disabled={pending || Boolean(today.run) || !today.topic} className="h-12 px-6 text-base">
-          {pending ? "Starting…" : today.run ? (done ? "Today's video is done" : "Today's work is running") : "Start Today Work"}
+        <Button onClick={start} disabled={pending || bothStarted} className="h-12 px-6 text-base">
+          {pending ? "Starting…" : bothStarted ? (done ? "Today's videos are started" : "Today's work is running") : "Start Today Work (both channels)"}
         </Button>
       </div>
       {notice ? <p className="text-sm text-muted">{notice}</p> : null}
@@ -96,5 +103,8 @@ export function TodayWork({ initial }: { initial: TodayView }) {
         )}
       </div>
     </section>
+    {/* A new view from the Start button remounts the card with it. */}
+    <WhyWork key={whyView ? `started-${whyView.run?.id || "none"}` : "initial"} initial={whyView || why} />
+    </>
   );
 }
