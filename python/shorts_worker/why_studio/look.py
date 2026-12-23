@@ -147,19 +147,16 @@ def vignette(img):
     return ImageChops.multiply(img, _cached("vignette", _vignette))
 
 
-def _grains():
+def _grain():
+    """One fixed, very fine texture. A new grain every frame looks nice but makes the file ten times larger."""
     rnd = np.random.default_rng(7)
-    out = []
-    for _ in range(6):
-        g = rnd.normal(0, 3.2, (H // 2, W // 2)) + 8
-        g = Image.fromarray(np.clip(g, 0, 16).astype(np.uint8), "L").resize((W, H), Image.BILINEAR)
-        out.append(Image.merge("RGB", (g, g, g)))
-    return out
+    g = rnd.normal(0, 1.6, (H, W)) + 4
+    g = Image.fromarray(np.clip(g, 0, 8).astype(np.uint8), "L")
+    return Image.merge("RGB", (g, g, g))
 
 
-def grain(img, frame_no):
-    g = _cached("grain", _grains)
-    return ImageChops.add(img, g[frame_no % len(g)], scale=1.0, offset=-8)
+def grain(img, frame_no=0):
+    return ImageChops.add(img, _cached("grain", _grain), scale=1.0, offset=-4)
 
 
 # ------------------------------------------------------------------ shapes
