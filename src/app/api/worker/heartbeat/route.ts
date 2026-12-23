@@ -1,6 +1,7 @@
 import { z } from "zod";
 import { deskJson } from "@/lib/shorts/access";
 import { parseOauthBackup } from "@/lib/shorts/oauth-backup";
+import { routeMirror } from "@/lib/why/channel";
 import { getStore } from "@/lib/shorts/runtime";
 import { workerAuthorized } from "@/lib/shorts/worker-link";
 import { FACEBOOK_SETTING, restoreFacebookMirror } from "@/lib/studio/facebook";
@@ -36,7 +37,10 @@ export async function POST(request: Request) {
   if (!parsed.success) return deskJson({ ok: false, message: "Heartbeat needs a label and tool flags." }, 400);
   const store = getStore();
   const backup = parseOauthBackup(body && typeof body === "object" ? (body as { oauthBackup?: unknown }).oauthBackup : undefined);
-  for (const item of backup) store.restoreTokenMirror(item);
+  for (const item of backup) {
+    const routed = routeMirror(store, item);
+    if (routed) store.restoreTokenMirror(routed);
+  }
   restoreFacebookMirror(store, body && typeof body === "object" ? (body as { facebookBackup?: unknown }).facebookBackup : undefined);
   restoreArm(store, body && typeof body === "object" ? (body as { armBackup?: unknown }).armBackup : undefined);
   const now = new Date().toISOString();

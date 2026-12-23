@@ -8,6 +8,7 @@ export type OauthMirror = {
   scope: string;
   updatedAt: string;
   dailyTarget?: number;
+  deskChannelName?: string;
 };
 
 export function oauthBackupPath(root: string) {
@@ -27,8 +28,9 @@ export function parseOauthBackup(value: unknown): OauthMirror[] {
     const youtubeChannelId = typeof row.youtubeChannelId === "string" && row.youtubeChannelId ? row.youtubeChannelId.slice(0, 80) : null;
     const expiry = typeof row.expiry === "string" && row.expiry ? row.expiry.slice(0, 40) : null;
     const dailyTarget = typeof row.dailyTarget === "number" && Number.isInteger(row.dailyTarget) && row.dailyTarget >= 1 ? row.dailyTarget : undefined;
+    const deskChannelName = typeof row.deskChannelName === "string" && row.deskChannelName ? row.deskChannelName.slice(0, 80) : undefined;
     if (deskChannelId.length < 8 || payload.length < 16 || payload.length > 8000 || updatedAt.length < 10) continue;
-    items.push({ deskChannelId, youtubeChannelId, payload, expiry, scope, updatedAt, dailyTarget });
+    items.push({ deskChannelId, youtubeChannelId, payload, expiry, scope, updatedAt, dailyTarget, ...(deskChannelName ? { deskChannelName } : {}) });
     if (items.length === 5) break;
   }
   return items;

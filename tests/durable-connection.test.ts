@@ -52,9 +52,9 @@ describe("durable YouTube connection and daily target", () => {
     const dir = mkdtempSync(join(tmpdir(), "shorts-durable-"));
     const path = join(dir, "desk.sqlite");
     const first = ShortsStore.open(path, secret);
-    const created = first.createChannel({ name: "Everyday Why", niche: "science", dailyTarget: 10 });
+    const created = first.createChannel({ name: "Science pilot", niche: "science", dailyTarget: 10 });
     if (!created.ok) throw new Error(created.reason);
-    first.setConnection(created.channel.id, "connected", "UC-everyday-why");
+    first.setConnection(created.channel.id, "connected", "UC-science-pilot");
     first.saveToken(created.channel.id, { accessToken: "access-token-value", refreshToken: refresh, expiry: "2026-12-03T00:00:00.000Z", scope: "youtube" });
     first.setSetting("worker_last_seen", "2026-12-03T12:00:00.000Z");
     first.setSetting("upload_armed", "false");
@@ -63,14 +63,14 @@ describe("durable YouTube connection and daily target", () => {
     writeOauthBackup(dir, mirror);
     resetGeneratedWork(first, join(dir, "media"));
     expect(first.readToken(created.channel.id)?.refreshToken).toBe(refresh);
-    expect(first.getChannel(created.channel.id)?.youtubeChannelId).toBe("UC-everyday-why");
+    expect(first.getChannel(created.channel.id)?.youtubeChannelId).toBe("UC-science-pilot");
     expect(first.getChannel(created.channel.id)?.dailyTarget).toBe(10);
     expect(JSON.stringify(first.readOauthMirror())).not.toContain(refresh);
     first.close();
 
     const restarted = ShortsStore.open(path, secret);
     expect(restarted.readToken(created.channel.id)?.refreshToken).toBe(refresh);
-    expect(restarted.getChannel(created.channel.id)?.youtubeChannelId).toBe("UC-everyday-why");
+    expect(restarted.getChannel(created.channel.id)?.youtubeChannelId).toBe("UC-science-pilot");
     expect(restarted.uploadArmed()).toBe(false);
     restarted.close();
 
@@ -88,7 +88,7 @@ describe("durable YouTube connection and daily target", () => {
     expect(text).not.toContain(refresh);
     const hosted = getStore();
     const channel = hosted.listChannels()[0];
-    expect(channel?.youtubeChannelId).toBe("UC-everyday-why");
+    expect(channel?.youtubeChannelId).toBe("UC-science-pilot");
     expect(hosted.readToken(channel?.id || "")?.refreshToken).toBe(refresh);
     expect(channel?.connectionStatus).toBe("connected");
     expect(hosted.uploadArmed()).toBe(false);
@@ -101,7 +101,7 @@ describe("durable YouTube connection and daily target", () => {
     const running = describeDailyRun(hosted, new Date("2026-12-03T12:01:00.000Z"));
     expect(running.workerLabel).toBe("Running");
     expect(running.youtubeLabel).toBe("Connected");
-    expect(hosted.getChannel(channel?.id || "")?.youtubeChannelId).toBe("UC-everyday-why");
+    expect(hosted.getChannel(channel?.id || "")?.youtubeChannelId).toBe("UC-science-pilot");
   });
 
   it("refreshes an expired access token and does not treat a laptop outage as a revoked YouTube grant", async () => {
@@ -122,7 +122,7 @@ describe("durable YouTube connection and daily target", () => {
     expect(youtubeRevoked("Request unauthorized")).toBe(false);
     expect(youtubeRevoked("invalid_grant")).toBe(true);
     const { store, channel } = openStore(3);
-    store.setConnection(channel.id, "connected", "UC-everyday-why");
+    store.setConnection(channel.id, "connected", "UC-science-pilot");
     store.saveToken(channel.id, { accessToken: "access-token-value", refreshToken: refresh, scope: "youtube" });
     store.insertVideo(sample(channel.id, "approved", "2026-11-30T02:00:00.000Z"));
     recordWorkerUpload(store, { videoId: "video-12345678", ok: false, error: "Request unauthorized" });
@@ -139,7 +139,7 @@ function openStore(dailyTarget: number) {
   const dir = mkdtempSync(join(tmpdir(), "shorts-target-"));
   const store = ShortsStore.open(join(dir, "desk.sqlite"), secret);
   stores.push(store);
-  const created = store.createChannel({ name: "Everyday Why", niche: "science", dailyTarget });
+  const created = store.createChannel({ name: "Science pilot", niche: "science", dailyTarget });
   if (!created.ok) throw new Error(created.reason);
   return { store, channel: created.channel };
 }

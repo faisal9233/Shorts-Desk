@@ -5,6 +5,7 @@ import { checkConnections, type StudioEnv } from "./engine";
 import { facebookSetup, lastFacebookAttempt, readFacebook } from "./facebook";
 import { canManageYoutube } from "./marketing";
 import { googleClientId, googleClientSecret, metaAppId, metaAppSecret } from "@/lib/app-keys";
+import { kidsChannel } from "@/lib/why/channel";
 
 export type SocialState = {
   platform: "youtube" | "facebook";
@@ -26,7 +27,7 @@ export function withStudio<T>(work: (db: StudioDb) => T): T {
 /** Live connection facts: YouTube from the desk's saved OAuth token, Facebook from the studio, the laptop from its last check-in. */
 export function readSocial(db: StudioDb, now = new Date()) {
   const store = getStore();
-  const channel = store.listChannels().find((item) => item.activation === "pilot") || store.listChannels()[0];
+  const channel = kidsChannel(store);
   const youtubeConnected = Boolean(channel && store.hasToken(channel.id));
   const youtubeScope = youtubeConnected && channel ? store.readToken(channel.id)?.scope || "" : "";
   const youtubeMarketing = youtubeConnected && canManageYoutube(youtubeScope);
@@ -58,7 +59,7 @@ export function readSocial(db: StudioDb, now = new Date()) {
     youtubeChannelName: channel?.name || null,
     googleReady: Boolean(googleClientId() && googleClientSecret()),
     facebookMissing: facebookSetup({ appId: metaAppId(), appSecret: metaAppSecret() }).missing,
-    facebookPages: fb?.status === "connected" ? fb.pages : [],
+    facebookPages: fb?.status === "connected" ? fb.pages.filter((page) => page.id !== process.env.EVERYDAY_WHY_FACEBOOK_PAGE_ID?.trim() && !/everyday\s*why/i.test(page.name)) : [],
     facebookPageId: fb?.status === "connected" ? fb.pageId : null,
     uploadsArmed: store.uploadArmed(),
     youtubeMarketing,

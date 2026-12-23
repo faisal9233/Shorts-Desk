@@ -8,6 +8,9 @@ import { INSTALLER_VERSION } from "@/lib/shorts/installer";
 import { ArmForm } from "@/components/video-actions";
 import { FACEBOOK_CALLBACK_PATH } from "@/lib/studio/facebook";
 import { studioContext, withStudio } from "@/lib/studio/service";
+import { getStore } from "@/lib/shorts/runtime";
+import { WHY_ENV, readWhySocial } from "@/lib/why/channel";
+import { whyFacebookPage } from "@/lib/studio/facebook";
 
 export const dynamic = "force-dynamic";
 
@@ -21,7 +24,7 @@ const FACEBOOK_NOTES: Record<string, string> = {
 
 const linkClass = "inline-flex rounded-full bg-foreground px-4 py-2 text-sm text-white hover:opacity-90";
 
-export default async function SocialPage({ searchParams }: { searchParams: Promise<{ facebook?: string }> }) {
+export default async function SocialPage({ searchParams }: { searchParams: Promise<{ facebook?: string; youtube?: string; studio?: string }> }) {
   const query = await searchParams;
   const desk = await pageDesk();
   if (!desk) return <DeskLocked />;
@@ -29,11 +32,27 @@ export default async function SocialPage({ searchParams }: { searchParams: Promi
   const youtube = social.find((item) => item.platform === "youtube")!;
   const facebook = social.find((item) => item.platform === "facebook")!;
   const note = query.facebook ? FACEBOOK_NOTES[query.facebook] : "";
+  const store = getStore();
+  const why = readWhySocial(store);
+  const whyPage = whyFacebookPage(store);
+  const connectNote = (() => {
+    try {
+      return JSON.parse(store.setting("youtube_connect_note") || "null") as { at: string; ok: boolean; message: string } | null;
+    } catch {
+      return null;
+    }
+  })();
 
   return (
     <div className="space-y-8">
       <PageHead title="Social" detail="Connect YouTube and Facebook once. After that, every finished video is published by itself." />
       {note ? <p className="rounded-2xl border border-line bg-white p-4 text-sm">{note}</p> : null}
+      {query.youtube && connectNote ? (
+        <p className={`rounded-2xl border bg-white p-4 text-sm ${connectNote.ok ? "border-line" : "border-bad"}`}>
+          <span className={`font-medium ${connectNote.ok ? "" : "text-bad"}`}>YouTube: </span>
+          {connectNote.message}
+        </p>
+      ) : null}
       {setup.facebookAttempt && !setup.facebookAttempt.ok && !facebook.connected ? (
         <p className="rounded-2xl border border-bad bg-white p-4 text-sm">
           <span className="font-medium text-bad">Last Facebook connect ({setup.facebookAttempt.at.slice(0, 16).replace("T", " ")} UTC): </span>
@@ -83,6 +102,42 @@ export default async function SocialPage({ searchParams }: { searchParams: Promi
           )}
         </section>
       </div>
+
+      <section className="space-y-4 rounded-3xl border border-line bg-white p-6">
+        <div className="flex items-center justify-between">
+          <h2 className="text-xl font-semibold">Everyday Why (second channel)</h2>
+          <Badge tone={why.ready ? "good" : why.connected ? "warn" : "bad"}>{why.label}</Badge>
+        </div>
+        <p className="text-sm leading-6 text-muted">{why.detail}</p>
+        <dl className="grid gap-2 text-sm sm:grid-cols-2">
+          <div>
+            <dt className="text-muted">YouTube channel id on Render ({WHY_ENV.youtube})</dt>
+            <dd className="font-mono">{why.expected || "not set yet"}</dd>
+          </div>
+          <div>
+            <dt className="text-muted">Connected channel</dt>
+            <dd className="font-mono">{why.actual || "none"}</dd>
+          </div>
+          <div>
+            <dt className="text-muted">Facebook Page id on Render ({WHY_ENV.facebook})</dt>
+            <dd className="font-mono">{why.facebookPageId || "not set yet"}</dd>
+          </div>
+          <div>
+            <dt className="text-muted">Facebook Page</dt>
+            <dd>{whyPage ? `${whyPage.pageName} (shared)` : why.facebookPageId ? "Not shared yet: click Connect again on Facebook above and tick the Everyday Why Page too." : "Set the Page id first."}</dd>
+          </div>
+        </dl>
+        {!setup.googleReady ? (
+          <p className="text-sm text-bad">GOOGLE_OAUTH_CLIENT_ID and GOOGLE_OAUTH_CLIENT_SECRET are not set on Render.</p>
+        ) : (
+          <a href="/api/why/connect" className={why.connected ? "inline-flex rounded-full border border-line px-4 py-2 text-sm hover:bg-[#f6f4ef]" : linkClass}>
+            {why.connected ? "Connect Everyday Why again" : "Connect Everyday Why YouTube"}
+          </a>
+        )}
+        <p className="text-xs leading-5 text-muted">
+          Google asks which account and channel to use: pick Everyday Why. The desk checks the id and forgets any other channel at once, so Faisal &amp; Bunny videos never go to Everyday Why, and Everyday Why videos never go to Faisal &amp; Bunny. Nothing is uploaded to Everyday Why until you approve its first video.
+        </p>
+      </section>
 
       <section className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-line bg-white p-4 text-sm">
         <div>

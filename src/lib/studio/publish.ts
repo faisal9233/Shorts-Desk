@@ -8,6 +8,7 @@ import { facebookPageToken, graphVersion } from "./facebook";
 import { canManageYoutube, facebookCaption, mentionsProphet, playlistFor, shortMeta, youtubeIdOf, type Chapter } from "./marketing";
 import { lessonFor } from "./lessons";
 import { topicByNo } from "./topics";
+import { kidsChannel, uploadRefusal } from "@/lib/why/channel";
 
 export type StudioPlatform = "youtube" | "facebook";
 
@@ -81,10 +82,12 @@ export async function studioUploadInstruction(
 }
 
 /** A fresh YouTube access token from the desk's saved OAuth token, and the permissions it carries. */
-export async function youtubeAccess(store: ShortsStore, env: { clientId?: string; clientSecret?: string }, now: Date, fetchImpl?: typeof fetch) {
-  const channel = store.listChannels().find((item) => item.activation === "pilot") || store.listChannels()[0];
+export async function youtubeAccess(store: ShortsStore, env: { clientId?: string; clientSecret?: string }, now: Date, fetchImpl?: typeof fetch, deskChannelId?: string) {
+  const channel = deskChannelId ? store.getChannel(deskChannelId) : kidsChannel(store);
   const stored = channel ? store.readToken(channel.id) : null;
   if (!channel || !stored) return { ok: false as const, message: "YouTube is not connected." };
+  const refusal = uploadRefusal(store, channel.id);
+  if (refusal) return { ok: false as const, message: refusal };
   const refreshed = await refreshGoogleAccess({
     accessToken: stored.accessToken,
     refreshToken: stored.refreshToken,

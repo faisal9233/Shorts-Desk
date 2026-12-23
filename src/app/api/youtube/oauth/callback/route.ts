@@ -3,6 +3,7 @@ import { guardRead } from "@/lib/shorts/access";
 import { deskOriginFromRequest, oauthCallbackUri } from "@/lib/shorts/public-origin";
 import { fetchMineChannel } from "@/lib/shorts/youtube";
 import { googleClientId, googleClientSecret } from "@/lib/app-keys";
+import { WHY_CHANNEL_NAME, checkConnectedChannel } from "@/lib/why/channel";
 
 export async function GET(request: Request) {
   const url = new URL(request.url);
@@ -43,6 +44,15 @@ export async function GET(request: Request) {
     scope: token.scope || "youtube",
   });
   const mine = await fetchMineChannel(token.access_token).catch(() => null);
-  if (mine) store.setConnection(channelId, "connected", mine);
-  return NextResponse.redirect(new URL("/channels?oauth=connected", origin));
+  const isWhy = store.getChannel(channelId)?.name === WHY_CHANNEL_NAME;
+  const checked = checkConnectedChannel(store, channelId, mine);
+  if (!checked.ok) {
+    // The wrong channel was picked: forget this connection at once, so nothing can be uploaded to it.
+    store.dropToken(channelId);
+    store.setSetting("youtube_connect_note", JSON.stringify({ at: new Date().toISOString(), ok: false, message: checked.message }));
+    return NextResponse.redirect(new URL(`/social?youtube=wrong${isWhy ? "&studio=why" : ""}`, origin));
+  }
+  store.setConnection(channelId, "connected", mine);
+  store.setSetting("youtube_connect_note", JSON.stringify({ at: new Date().toISOString(), ok: true, message: checked.message }));
+  return NextResponse.redirect(new URL(isWhy ? "/social?youtube=connected&studio=why" : "/channels?oauth=connected", origin));
 }
