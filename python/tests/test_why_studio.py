@@ -1,0 +1,81 @@
+"""Everyday Why renderer checks that need no voice model and no video encoding."""
+import json, os, sys, unittest
+
+import numpy as np
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.dirname(HERE))
+ROOT = os.path.dirname(os.path.dirname(HERE))
+
+from shorts_worker.why_studio import visuals as V  # noqa: E402
+from shorts_worker.why_studio.episode import SR, WhyEpisode, caption_chunks, background_music  # noqa: E402
+from shorts_worker.why_studio.text import is_urdu  # noqa: E402
+
+
+def pilot(tmp):
+    with open(os.path.join(ROOT, "src", "lib", "why", "episodes.json"), encoding="utf-8") as fh:
+        ep = json.load(fh)["1"]
+    e = WhyEpisode({"episode": ep}, tmp, tmp)
+    # Silent clips sized like speech (about 2.4 words a second) stand in for the voice.
+    e.clips = {(ci, si, li): np.zeros(int(SR * len(line["ur"].split()) / 2.4), np.float32) for ci, si, li, line in e.lines()}
+    e.layout()
+    return e
+
+
+class WhyStudioTest(unittest.TestCase):
+    def setUp(self):
+        import tempfile
+        self.tmp = tempfile.mkdtemp(prefix="why-")
+
+    def test_pilot_is_long_enough_and_has_chapters(self):
+        e = pilot(self.tmp)
+        self.assertGreater(e.total, 480)
+        chapters = e.chapters()
+        self.assertGreaterEqual(len(chapters), 3)
+        self.assertEqual(chapters[0]["at"], 0)
+        self.assertTrue(all(is_urdu(c["name"]) for c in chapters))
+        start, end = e.short_window()
+        self.assertLessEqual(end - start, 58.0)
+        self.assertGreater(end - start, 20)
+
+    def test_every_scene_and_caption_draws_at_1080p(self):
+        e = pilot(self.tmp)
+        for scene in e.scenes:
+            img = e.picture(scene["t0"] + 1.5)
+            self.assertEqual(img.size, (1920, 1080))
+        self.assertTrue(all(len(c[2]) for c in e.captions))
+        self.assertTrue(all(c[0] < c[1] for c in e.captions))
+
+    def test_every_visual_kind_draws(self):
+        from PIL import Image, ImageDraw
+        args = {"sky": ["night"], "question": ["کیوں؟"], "wave": ["لمبی: سرخ", "چھوٹی: نیلی"], "layers": ["ا", "ب", "ج"],
+                "compare": ["زمین: نیلا", "مریخ: سرخ"], "fact": ["ایک بات"], "flow": ["ا", "ب", "ج"], "steps": ["ا", "ب"],
+                "icon": ["brain"], "cycle": ["ا", "ب", "ج", "د"], "bars": ["ا=3", "ب=5"], "quiz": ["سوال؟"]}
+        for kind, drawer in V.DRAWERS.items():
+            img = V.base_frame(kind)
+            d = ImageDraw.Draw(img)
+            if kind == "title": drawer(img, d, [], 2.0, 6.0, 1, "آسمان نیلا کیوں ہے؟")
+            else: drawer(img, d, args.get(kind, []), 2.0, 6.0, 1)
+            self.assertIsInstance(img, Image.Image, kind)
+
+    def test_long_sentences_split_into_short_captions(self):
+        text = "یہ ایک بہت لمبا جملہ ہے، جس میں بہت سارے الفاظ ہیں، اور یہ دو لائنوں سے زیادہ لمبا ہو سکتا ہے، اس لیے اسے چھوٹے حصوں میں توڑنا ضروری ہے، تاکہ دیکھنے والا آرام سے پڑھ سکے۔"
+        parts = caption_chunks(text, 0.0, 10.0)
+        self.assertGreaterEqual(len(parts), 1)
+        self.assertAlmostEqual(parts[-1][1], 10.0, places=3)
+        self.assertEqual(" ".join(p[2] for p in parts).replace("  ", " "), text)
+
+    def test_music_is_original_and_quiet_enough_to_mix(self):
+        music = background_music(8.0, seed=3)
+        self.assertEqual(len(music), int(8.0 * SR))
+        self.assertLessEqual(float(np.max(np.abs(music))), 1.0)
+
+    def test_kids_voices_use_kokoro_only(self):
+        from shorts_worker.kids_studio import voices
+        self.assertFalse(hasattr(voices, "MODELS"))
+        for spec in [voices.NARRATOR, voices.FAISAL, *voices.ANIMALS.values()]:
+            self.assertRegex(spec[0], r"^[ab][fm]_")
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,47 +1,33 @@
-"""Character voices with Piper (free, offline). Models are downloaded once into data/voices."""
-import hashlib, re, os, shutil, subprocess, urllib.request, wave
+"""Character voices with Kokoro (free, offline, Apache-2.0, so a monetised channel may use it).
+
+The Kokoro model files are downloaded once into data/voices/kokoro (the same files Everyday Why uses).
+The older Piper voices (lessac is research-only) are no longer used.
+"""
+import hashlib, re, os, subprocess, wave
 import numpy as np
 
+from .. import kokoro_voice
+
 SR = 22050
-HF = "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US"
-MODELS = {
-    "en_US-lessac-high": f"{HF}/lessac/high/en_US-lessac-high.onnx",
-    "en_US-libritts_r-medium": f"{HF}/libritts_r/medium/en_US-libritts_r-medium.onnx",
-}
-# who -> (model, speaker id, pitch ratio, length scale)
-NARRATOR = ("en_US-lessac-high", None, 1.0, 1.05)
-FAISAL = ("en_US-libritts_r-medium", 59, 1.08, 1.02)
+# who -> (Kokoro voice, pitch ratio, speed)
+NARRATOR = ("af_heart", 1.0, 0.95)
+FAISAL = ("am_puck", 1.1, 1.0)
 ANIMALS = {
-    "rabbit": ("en_US-libritts_r-medium", 167, 1.15, 1.0), "goat": ("en_US-libritts_r-medium", 81, 1.12, 1.05),
-    "horse": ("en_US-libritts_r-medium", 141, 1.12, 1.0), "duck": ("en_US-libritts_r-medium", 66, 1.25, 1.0),
-    "cat": ("en_US-libritts_r-medium", 43, 1.05, 1.08), "cow": ("en_US-libritts_r-medium", 132, 1.0, 1.15),
-    "sheep": ("en_US-libritts_r-medium", 38, 1.1, 1.05), "chicken": ("en_US-libritts_r-medium", 9, 1.15, 1.0),
-    "camel": ("en_US-libritts_r-medium", 132, 0.94, 1.1), "goose": ("en_US-libritts_r-medium", 66, 1.12, 1.0),
-    "parrot": ("en_US-libritts_r-medium", 9, 1.3, 0.95), "bird": ("en_US-libritts_r-medium", 167, 1.3, 0.95),
+    "rabbit": ("af_sky", 1.14, 1.0), "goat": ("am_echo", 1.1, 0.97),
+    "horse": ("am_michael", 1.06, 1.0), "duck": ("af_nicole", 1.2, 1.0),
+    "cat": ("af_bella", 1.08, 0.95), "cow": ("am_onyx", 1.0, 0.9),
+    "sheep": ("af_sarah", 1.1, 0.97), "chicken": ("af_jessica", 1.16, 1.02),
+    "camel": ("am_fenrir", 0.96, 0.92), "goose": ("af_kore", 1.12, 1.0),
+    "parrot": ("af_nova", 1.25, 1.05), "bird": ("af_river", 1.25, 1.05),
 }
 VCHAIN = ("highpass=f=75,equalizer=f=250:t=q:w=1.2:g=-2,equalizer=f=3200:t=q:w=1.5:g=2.5,"
           "equalizer=f=9000:t=q:w=1:g=-3,acompressor=threshold=0.12:ratio=3:attack=8:release=120:makeup=1.6")
 
 
-def _piper():
-    try:
-        from piper_tts import PiperVoice, SynthesisConfig  # type: ignore
-    except ImportError:
-        from piper import PiperVoice, SynthesisConfig  # type: ignore
-    return PiperVoice, SynthesisConfig
-
-
-def ensure_models(folder, log=print):
-    os.makedirs(folder, exist_ok=True)
-    for name, url in MODELS.items():
-        for suffix in (".onnx", ".onnx.json"):
-            path = os.path.join(folder, name + suffix)
-            if os.path.exists(path) and os.path.getsize(path) > 0: continue
-            log(f"Downloading the voice {name}{suffix} (one time).")
-            tmp = path + ".part"
-            with urllib.request.urlopen(url + (".json" if suffix.endswith(".json") else ""), timeout=120) as r, open(tmp, "wb") as f:
-                shutil.copyfileobj(r, f)
-            os.replace(tmp, path)
+def write_wav(path, samples, sr):
+    data = (np.clip(samples, -1, 1) * 32767).astype(np.int16)
+    with wave.open(path, "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(data.tobytes())
 
 
 def _read(path):
@@ -54,10 +40,9 @@ def _read(path):
 
 class Voices:
     def __init__(self, folder, cache, ffmpeg="ffmpeg", log=print):
-        self.folder = folder; self.cache = cache; self.ffmpeg = ffmpeg; self.log = log
+        self.folder = os.path.join(folder, "kokoro"); self.cache = cache; self.ffmpeg = ffmpeg; self.log = log
         os.makedirs(cache, exist_ok=True)
-        ensure_models(folder, log)
-        self._loaded = {}
+        kokoro_voice.ensure_files(self.folder, log)
         filters = subprocess.run([ffmpeg, "-hide_banner", "-filters"], capture_output=True, text=True).stdout
         self.rubberband = " rubberband " in filters
 
@@ -75,19 +60,16 @@ class Voices:
         return t
 
     def line(self, who, text, kind):
-        model, spk, pitch, length = self.spec(who, kind)
+        voice, pitch, speed = self.spec(who, kind)
         text = self._say(who, text)
-        key = hashlib.md5(f"{model}|{spk}|{pitch}|{length}|{text}|v1".encode()).hexdigest()[:16]
+        key = hashlib.md5(f"kokoro|{voice}|{pitch}|{speed}|{text}|v2".encode()).hexdigest()[:16]
         final = os.path.join(self.cache, key + ".wav")
         if not os.path.exists(final):
             raw = os.path.join(self.cache, key + "_raw.wav")
-            PiperVoice, SynthesisConfig = _piper()
-            if model not in self._loaded: self._loaded[model] = PiperVoice.load(os.path.join(self.folder, model + ".onnx"))
-            with wave.open(raw, "wb") as w:
-                self._loaded[model].synthesize_wav(text, w, SynthesisConfig(speaker_id=spk, length_scale=length, noise_scale=0.6, noise_w_scale=0.8))
+            write_wav(raw, kokoro_voice.speak(self.folder, text, voice=voice, speed=speed, log=self.log), kokoro_voice.SR)
             if abs(pitch - 1) < 0.005: shift = ""
             elif self.rubberband: shift = f"rubberband=pitch={pitch}:formant=preserved,"
-            else: shift = f"asetrate={int(SR * pitch)},aresample={SR},atempo={1 / pitch:.4f},"
+            else: shift = f"asetrate={int(kokoro_voice.SR * pitch)},aresample={kokoro_voice.SR},atempo={1 / pitch:.4f},"
             subprocess.run([self.ffmpeg, "-y", "-loglevel", "error", "-i", raw, "-af", shift + VCHAIN + f",aresample={SR}", "-ac", "1", final], check=True)
             os.remove(raw)
         x = _read(final)

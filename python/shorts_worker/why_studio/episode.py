@@ -92,13 +92,14 @@ class WhyEpisode:
         peak = np.max(np.abs(voice)) or 1.0
         voice = voice / peak * 0.85
         music = background_music(n / SR, seed=int(self.ep["no"]))
+        music = np.pad(music, (0, max(0, n - len(music))))[:n]
         # Duck the music under speech: quiet while talking, a little louder in the pauses.
         env = np.abs(voice)
         win = int(SR * 0.25)
         env = np.convolve(env, np.ones(win) / win, mode="same")
         env = np.clip(env / (np.percentile(env[env > 0], 90) if np.any(env > 0) else 1), 0, 1)
         gain = 0.16 - 0.10 * env
-        mixed = voice + music[:n] * gain
+        mixed = voice + music * gain
         mixed = np.clip(mixed / max(1.0, np.max(np.abs(mixed)) / 0.95), -1, 1)
         raw = os.path.join(self.dir, "mix_raw.wav")
         write_wav(raw, mixed, SR)
