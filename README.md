@@ -75,6 +75,18 @@ The Social tab connects one Facebook Page with Facebook's own login screen. The 
 
 The Page token is stored encrypted with `TOKEN_SECRET` and copied to the laptop as `data/facebook-backup.json` on each worker check-in, the same way as the YouTube token, so a Render restart does not lose it. Studio uploads go out only after the video passes the laptop's quality check and uploads are armed with `ARM UPLOADS`. YouTube uploads from the studio are public, Made for Kids, and marked as altered or synthetic content. Google keeps uploads from an unaudited API project private until the project passes YouTube's free API audit.
 
+## Everyday Why (second channel)
+
+Everyday Why is a separate Urdu science channel, not made for kids. It has its own database (`data/why-studio.sqlite`), its own topics and its own runs, and it uploads only to the Everyday Why YouTube channel and Facebook Page.
+
+- On Render, add `EVERYDAY_WHY_YOUTUBE_CHANNEL_ID` (starts with `UC`) and `EVERYDAY_WHY_FACEBOOK_PAGE_ID`. Optionally add `KIDS_YOUTUBE_CHANNEL_ID`, so the two channels can never be mixed up.
+- On the Social tab, click Connect Everyday Why YouTube and pick the Everyday Why channel. Reconnect Facebook once with both Pages ticked.
+- The Start Today Work button on Home starts one video on each channel.
+- Topics live in `content/why/topics-*.txt` (3,013 questions in 31 categories). A topic gets a video only once its Urdu script is written in `content/why/NNNN-NNNN.txt`, with at least two sources. Each sentence is written twice: `ur:` in Urdu script for the captions and `hi:` in Devanagari for the voice. Run `python scripts/build-why.py` after editing.
+- The laptop makes the video with the Kokoro voice `hf_alpha` (Apache-2.0), Noto Nastaliq Urdu captions (OFL), drawn diagrams and original music. It keeps the files in `data/why-studio/<run>/`.
+- A finished video waits for your OK: watch `video.mp4` on the laptop, then press Approve on Home. After the first approval you may tick "Publish by itself".
+- `SHORTS_WHY_ENGINE=off` in the laptop `.env` stops Everyday Why on that laptop. The two studios take turns, so only one video renders at a time.
+
 ## Windows hardware check
 
 Run this in PowerShell before installing Ollama, Piper, or ComfyUI:

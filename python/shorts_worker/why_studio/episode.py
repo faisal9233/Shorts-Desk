@@ -290,15 +290,22 @@ def balanced_width(d, text, size, width):
     return width
 
 
+_caption_layout = {}
+
+
 def draw_caption(d, text):
-    size, lines = fit(d, text, CAPTION_SIZE, CAPTION_WIDTH, 2)
-    lines = wrap(d, text, size, balanced_width(d, text, size, CAPTION_WIDTH))
+    if text not in _caption_layout:
+        size, lines = fit(d, text, CAPTION_SIZE, CAPTION_WIDTH, 2)
+        width = balanced_width(d, text, size, CAPTION_WIDTH)
+        lines = wrap(d, text, size, width)
+        widest = max(measure(d, line, size)[0] for line in lines)
+        _caption_layout[text] = (size, len(lines), width, widest)
+    size, count, width, widest = _caption_layout[text]
     lh = line_height(size, is_urdu(text))
-    h = lh * len(lines) + 24
-    top = 1060 - h
-    widest = max(measure(d, line, size)[0] for line in lines)
-    d.rounded_rectangle((W / 2 - widest / 2 - 40, top, W / 2 + widest / 2 + 40, 1060), radius=26, fill=(5, 10, 25))
-    draw_block(d, text, W / 2, top + 12, size, V.WHITE, balanced_width(d, text, size, CAPTION_WIDTH) + 2, 2)
+    h = lh * count + 44
+    top = 1062 - h
+    d.rounded_rectangle((W / 2 - widest / 2 - 40, top, W / 2 + widest / 2 + 40, 1062), radius=26, fill=(5, 10, 25))
+    draw_block(d, text, W / 2, top + 26, size, V.WHITE, width + 2, 2)
 
 
 def background_music(seconds, seed=1, sr=SR):

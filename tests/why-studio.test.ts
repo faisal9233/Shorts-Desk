@@ -161,7 +161,7 @@ describe("Everyday Why on the laptop", () => {
         return 4242;
       },
       alive: () => false,
-      env: { SHORTS_PYTHON: "python3" },
+      env: { SHORTS_PYTHON: "python3" } as unknown as NodeJS.ProcessEnv,
     });
     expect(calls).toEqual(["https://desk.example/api/why/worker/next"]);
     expect(spawned[0]).toContain("shorts_worker.why_studio.run");
