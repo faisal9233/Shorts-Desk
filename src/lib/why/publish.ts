@@ -10,6 +10,7 @@ import { whyEpisodeFor, whyTopicByNo } from "./catalog";
 import { findWhyChannel, readWhySocial } from "./channel";
 import { getWhyRun, markWhyStep, mayPublish, whyStepsOf, type WhyEnv } from "./engine";
 import { WHY_LABELS, whyFacebookCaption, whyPlaylist, whyShortMeta } from "./meta";
+import { youtubeTags } from "../studio/youtube-tags";
 
 type Keys = { clientId?: string; clientSecret?: string };
 
@@ -59,7 +60,7 @@ export async function whyUploadInstruction(
       video: {
         title: meta.title.slice(0, 100),
         description: meta.description.slice(0, 4900),
-        tags: meta.tags,
+        tags: youtubeTags(meta.tags),
         categoryId: "27",
         privacyStatus: "public",
         selfDeclaredMadeForKids: false,
@@ -121,7 +122,7 @@ export async function whyMarketingInstruction(
     accessToken: access.accessToken,
     videoId,
     videoUrl: run.output.youtubeUrl,
-    video: { title: meta.title.slice(0, 100), description: meta.description, tags: meta.tags, hashtags: meta.hashtags, categoryId: "27", defaultLanguage: "ur" },
+    video: { title: meta.title.slice(0, 100), description: meta.description, tags: youtubeTags(meta.tags), hashtags: meta.hashtags, categoryId: "27", defaultLanguage: "ur" },
     playlist: whyPlaylist(topic),
     short: input.short ? whyShortMeta(topic, episode, meta, run.output.youtubeUrl) : null,
     chapters: input.chapters,

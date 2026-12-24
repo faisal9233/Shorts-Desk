@@ -9,6 +9,7 @@ import { canManageYoutube, facebookCaption, mentionsProphet, playlistFor, shortM
 import { lessonFor } from "./lessons";
 import { topicByNo } from "./topics";
 import { kidsChannel, uploadRefusal } from "@/lib/why/channel";
+import { youtubeTags } from "./youtube-tags";
 
 export type StudioPlatform = "youtube" | "facebook";
 
@@ -67,7 +68,7 @@ export async function studioUploadInstruction(
       video: {
         title: meta.title.slice(0, 100),
         description: meta.description.slice(0, 4900),
-        tags: meta.tags,
+        tags: youtubeTags(meta.tags),
         categoryId: "27",
         privacyStatus: "public",
         selfDeclaredMadeForKids: true,
@@ -176,7 +177,7 @@ export async function studioMarketingInstruction(
     accessToken: access.accessToken,
     videoId,
     videoUrl: run.output.youtubeUrl,
-    video: { title: meta.title.slice(0, 100), description: meta.description, tags: meta.tags, hashtags: meta.hashtags, categoryId: "27" },
+    video: { title: meta.title.slice(0, 100), description: meta.description, tags: youtubeTags(meta.tags), hashtags: meta.hashtags, categoryId: "27" },
     playlist: playlistFor(topic),
     short: short ? shortMeta(topic, meta, run.output.youtubeUrl) : null,
     chapters: input.chapters,

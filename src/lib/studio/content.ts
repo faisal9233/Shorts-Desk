@@ -1,5 +1,6 @@
 import { lessonFor } from "./lessons";
 import { learnPoints, type StudioTopic } from "./topics";
+import { youtubeTags } from "./youtube-tags";
 
 export const CHANNEL_NAME = "Faisal & Bunny";
 
@@ -113,6 +114,7 @@ export function writeScript(topic: StudioTopic): VideoScript {
   return { topicNo: topic.no, title: topic.title, friend: topic.friend, minutes, parts, quiz, lesson: `Today we learned about ${topic.title.toLowerCase()}.` };
 }
 
+
 export type VideoMeta = { title: string; description: string; tags: string[]; hashtags: string[] };
 
 /** What the video teaches, in the words the lesson uses (each letter, number or word), for the description. */
@@ -173,15 +175,7 @@ export function writeMeta(topic: StudioTopic, script: VideoScript = writeScript(
     ...learnPoints(topic),
     ...points,
   ];
-  const tags: string[] = [];
-  let length = 0;
-  for (const item of raw) {
-    const tag = item.replace(/[<>",]/g, "").trim().slice(0, 60);
-    if (!tag || tags.some((t) => t.toLowerCase() === tag.toLowerCase())) continue;
-    if (length + tag.length + 1 > 480) break;
-    tags.push(tag);
-    length += tag.length + 1;
-  }
+  const tags = youtubeTags(raw);
   return { title, description, tags, hashtags };
 }
 

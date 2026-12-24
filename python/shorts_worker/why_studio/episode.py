@@ -9,6 +9,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
 from .. import kokoro_voice
+from . import look as L
 from . import visuals as V
 from .text import block_height, draw_block, fit, font, is_urdu, line_height, measure, wrap
 
@@ -20,6 +21,7 @@ GAP, SCENE_GAP, CHAPTER_GAP, LEAD, END = 0.34, 0.55, 0.45, 2.6, 7.0
 CAPTION_SIZE, CAPTION_WIDTH = 50, 1640
 MIN_SECONDS = 480
 SHORT_MAX = 58.0
+CROSSFADE = 0.5
 
 
 class WhyEpisode:
@@ -77,7 +79,7 @@ class WhyEpisode:
                     t += length + GAP
                 if kind == "end": t += END
                 else: t += SCENE_GAP
-                self.scenes.append({"t0": start, "t1": t, "kind": kind, "args": scene["visual"]["args"], "chapter": ci, "seed": ci * 31 + si * 7 + 5})
+                self.scenes.append({"t0": start, "t1": t, "kind": kind, "args": scene["visual"]["args"], "chapter": ci, "seed": ci * 31 + si * 7 + 5, "i": len(self.scenes)})
         self.total = t + 0.4
         self.scenes[-1]["t1"] = self.total
 
@@ -127,22 +129,34 @@ class WhyEpisode:
             if c[0] <= t < c[1]: return c[2]
         return None
 
+    def scene_frame(self, scene, local):
+        """One scene at `local` seconds: backdrop, the drawing with its shadow, then the slow camera move."""
+        dur = scene["t1"] - scene["t0"]
+        frame = V.base_frame(scene["kind"], scene["chapter"], scene["t0"] + local)
+        layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        d = ImageDraw.Draw(layer)
+        drawer = V.DRAWERS.get(scene["kind"])
+        if scene["kind"] == "title": V.draw_title(layer, d, scene["args"], local, dur, scene["seed"], self.ep["title_ur"])
+        elif drawer: drawer(layer, d, scene["args"], local, dur, scene["seed"])
+        if scene["kind"] != "sky": L.drop_shadow(frame, layer)
+        frame.alpha_composite(layer)
+        return L.camera(frame.convert("RGB"), local, dur, scene["seed"])
+
     def picture(self, t, captions=True, chrome=True):
         scene = self.scene_at(t)
         local = t - scene["t0"]
-        img = V.base_frame(scene["kind"])
+        img = self.scene_frame(scene, local)
+        if local < CROSSFADE and scene.get("i", 0) > 0:
+            prev = self.scenes[scene["i"] - 1]
+            before = self.scene_frame(prev, prev["t1"] - prev["t0"] + local)
+            img = Image.blend(before, img, V.ease(local / CROSSFADE))
+        img = L.vignette(L.grade(L.bloom(img)))
         d = ImageDraw.Draw(img)
-        drawer = V.DRAWERS.get(scene["kind"])
-        if scene["kind"] == "title": V.draw_title(img, d, scene["args"], local, scene["t1"] - scene["t0"], scene["seed"], self.ep["title_ur"])
-        elif drawer: drawer(img, d, scene["args"], local, scene["t1"] - scene["t0"], scene["seed"])
         if chrome: self.chrome(d, t)
         if captions:
             text = self.caption_at(t)
             if text: draw_caption(d, text)
-        if local < 0.3:  # a quick dip between scenes
-            k = 1 - local / 0.3
-            img = Image.blend(img, Image.new("RGB", img.size, V.NAVY), k * 0.85)
-        return img
+        return L.grain(img, int(t * FPS))
 
     def chrome(self, d, t):
         d.text((48, 50), "EVERYDAY WHY", font=font(34, False, "black"), fill=V.CYAN, anchor="lm", stroke_width=4, stroke_fill=V.NAVY)
@@ -304,7 +318,13 @@ def draw_caption(d, text):
     lh = line_height(size, is_urdu(text))
     h = lh * count + 44
     top = 1062 - h
-    d.rounded_rectangle((W / 2 - widest / 2 - 40, top, W / 2 + widest / 2 + 40, 1062), radius=26, fill=(5, 10, 25))
+    box = (int(W / 2 - widest / 2 - 40), int(top), int(W / 2 + widest / 2 + 40), 1062)
+    img = d._image
+    w, hh = box[2] - box[0], box[3] - box[1]
+    mask = L._shapes.get_or(("caption", w, hh), lambda: L._aa_round_mask(w, hh, 26))
+    region = img.crop(box)
+    glass = Image.blend(region, Image.new("RGB", region.size, (4, 8, 22)), 0.8)
+    img.paste(glass, box[:2], mask)
     draw_block(d, text, W / 2, top + 26, size, V.WHITE, width + 2, 2)
 
 
