@@ -141,7 +141,10 @@ describe("Everyday Why daily run", () => {
     db.close();
     rmSync(process.env.SHORTS_WHY_DB!, { force: true });
     db = openWhyDb();
-    const laptop = { runId: run.id, day: run.dayKey, topicNo: 1, state: "made" as const, seconds: 700 };
+    // A run from the old science list (another title, or none) is not taken back as Lahore.
+    expect(restoreWhyRun(db, { runId: run.id, day: run.dayKey, topicNo: 1, state: "made" as const, seconds: 700 }, DAY1)).toBe(false);
+    expect(restoreWhyRun(db, { runId: run.id, day: run.dayKey, topicNo: 1, state: "made" as const, title: "آسمان نیلا کیوں ہے؟" }, DAY1)).toBe(false);
+    const laptop = { runId: run.id, day: run.dayKey, topicNo: 1, state: "made" as const, title: "لاہور: ایک شہر، ہزار راز", seconds: 700 };
     expect(restoreWhyRun(db, laptop, DAY1)).toBe(true);
     const back = getWhyRun(db, run.id)!;
     expect(back.status).toBe("made");

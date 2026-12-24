@@ -233,6 +233,8 @@ export function restoreWhyRun(db: StudioDb, laptop: LaptopRun, now = new Date())
   const topic = whyTopicByNo(laptop.topicNo);
   const episode = whyEpisodeFor(laptop.topicNo);
   if (!topic || !episode) return false;
+  // A run made from an older topic list (the science series) must not come back under a new place's name.
+  if (laptop.title !== episode.title_ur) return false;
   const status: WhyRunStatus = laptop.state === "rendering" || laptop.state === "failed" ? "working" : laptop.state;
   db.prepare("INSERT INTO runs (id, day_key, topic_no, status, started_at, finished_at) VALUES (?, ?, ?, ?, ?, ?)").run(
     laptop.runId,

@@ -268,7 +268,7 @@ export function claimLaptopJob(db: StudioDb, now = new Date()) {
 // so after a restart the desk learns its runs back from the laptop instead of starting over.
 
 export type LaptopRunState = "rendering" | "made" | "published" | "failed";
-export type LaptopRun = { runId: string; day: string; topicNo: number; state: LaptopRunState; youtubeUrl?: string; facebookUrl?: string; shortUrl?: string; seconds?: number };
+export type LaptopRun = { runId: string; day: string; topicNo: number; state: LaptopRunState; title?: string; youtubeUrl?: string; facebookUrl?: string; shortUrl?: string; seconds?: number };
 export type LaptopJob = { runId: string; day: string; topic: { no: number }; script?: VideoScript; meta?: VideoMeta; thumbnailSvg?: string };
 
 /** Runs the laptop has that this desk does not know (it restarted since). */

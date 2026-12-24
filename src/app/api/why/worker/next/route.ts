@@ -8,6 +8,7 @@ const LaptopRun = z.object({
   day: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
   topicNo: z.number().int().positive(),
   state: z.enum(["rendering", "made", "published", "failed"]),
+  title: z.string().max(200).optional(),
   youtubeUrl: z.string().url().max(400).optional(),
   facebookUrl: z.string().url().max(400).optional(),
   shortUrl: z.string().url().max(400).optional(),
