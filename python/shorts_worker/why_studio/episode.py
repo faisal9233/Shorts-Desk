@@ -11,6 +11,7 @@ from PIL import Image, ImageDraw, ImageFilter
 from .. import kokoro_voice
 from . import look as L
 from . import visuals as V
+from .suspense import suspense_score
 from .text import block_height, draw_block, fit, font, is_urdu, line_height, measure, wrap
 
 W, H, FPS = 1920, 1080, 30
@@ -22,6 +23,8 @@ CAPTION_SIZE, CAPTION_WIDTH = 50, 1640
 MIN_SECONDS = 480
 SHORT_MAX = 58.0
 CROSSFADE = 0.5
+# Documentary episodes ("style": "documentary"): slower, with room to breathe and a card on each chapter.
+DOC_SPEED, DOC_CHAPTER_GAP, DOC_CARD, DOC_QUESTION_PAUSE = 0.9, 1.3, 2.8, 0.45
 
 
 class WhyEpisode:
@@ -31,6 +34,7 @@ class WhyEpisode:
         self.dir = workdir
         self.voice_dir = voice_dir
         self.progress = progress
+        self.doc = self.ep.get("style") == "documentary"
         os.makedirs(workdir, exist_ok=True)
 
     # ------------------------------------------------------------ voice and timeline
@@ -52,7 +56,8 @@ class WhyEpisode:
             if os.path.exists(path):
                 clip = np.load(path)
             else:
-                clip = kokoro_voice.speak(self.voice_dir, line["hi"], voice=VOICE, speed=SPEED, log=lambda m: self.progress("voice", 0, m))
+                speed = line.get("speed", DOC_SPEED if self.doc else SPEED)
+                clip = kokoro_voice.speak(self.voice_dir, line["hi"], voice=self.ep.get("voice", VOICE), speed=speed, log=lambda m: self.progress("voice", 0, m))
                 if len(clip) < SR * 0.2: raise RuntimeError(f"The voice came out empty for: {line['ur'][:40]}")
                 np.save(path, clip)
             self.clips[(ci, si, li)] = clip
@@ -63,23 +68,27 @@ class WhyEpisode:
     def layout(self):
         """Places every voice clip, caption and scene on one timeline."""
         t = 0.0
-        self.scenes, self.captions, self.voice_at, self.chapter_marks = [], [], [], []
+        self.scenes, self.captions, self.voice_at, self.chapter_marks, self.hits = [], [], [], [], []
         for ci, chapter in enumerate(self.ep["chapters"]):
-            if ci: t += CHAPTER_GAP
+            if ci: t += DOC_CHAPTER_GAP if self.doc else CHAPTER_GAP
             self.chapter_marks.append((t, chapter["name"]))
             for si, scene in enumerate(chapter["scenes"]):
                 start = t
                 kind = scene["visual"]["kind"]
                 if kind == "title": t += LEAD
+                if self.doc and ci and si == 0: t += DOC_CARD
                 for li, line in enumerate(scene["lines"]):
                     clip = self.clips[(ci, si, li)]
                     length = len(clip) / SR
                     self.voice_at.append((t, (ci, si, li)))
+                    if line.get("hit"): self.hits.append(max(0.0, t - 0.15))
                     self.captions.extend(caption_chunks(line["ur"], t, t + length))
-                    t += length + GAP
+                    pause = line.get("pause", DOC_QUESTION_PAUSE if self.doc and line["ur"].rstrip().endswith(("؟", "?", "…", "...")) else 0.0)
+                    t += length + GAP + pause
                 if kind == "end": t += END
                 else: t += SCENE_GAP
-                self.scenes.append({"t0": start, "t1": t, "kind": kind, "args": scene["visual"]["args"], "chapter": ci, "seed": ci * 31 + si * 7 + 5, "i": len(self.scenes)})
+                self.scenes.append({"t0": start, "t1": t, "kind": kind, "args": scene["visual"]["args"], "chapter": ci, "seed": ci * 31 + si * 7 + 5, "i": len(self.scenes),
+                                    "card": self.doc and ci > 0 and si == 0})
         self.total = t + 0.4
         self.scenes[-1]["t1"] = self.total
 
@@ -93,15 +102,20 @@ class WhyEpisode:
             voice[i:i + len(clip)] += clip[: max(0, n - i)]
         peak = np.max(np.abs(voice)) or 1.0
         voice = voice / peak * 0.85
-        music = background_music(n / SR, seed=int(self.ep["no"]))
-        music = np.pad(music, (0, max(0, n - len(music))))[:n]
+        if self.doc: voice = documentary_voice(voice, self.dir)
+        if self.doc:
+            bed, fx = suspense_score(n / SR, [m[0] for m in self.chapter_marks], getattr(self, "hits", []), seed=int(self.ep.get("no", 1)), sr=SR)
+        else:
+            bed, fx = background_music(n / SR, seed=int(self.ep["no"])), np.zeros(n, np.float32)
+        music = np.pad(bed, (0, max(0, n - len(bed))))[:n]
+        fx = np.pad(fx, (0, max(0, n - len(fx))))[:n]
         # Duck the music under speech: quiet while talking, a little louder in the pauses.
         env = np.abs(voice)
         win = int(SR * 0.25)
         env = np.convolve(env, np.ones(win) / win, mode="same")
         env = np.clip(env / (np.percentile(env[env > 0], 90) if np.any(env > 0) else 1), 0, 1)
-        gain = 0.16 - 0.10 * env
-        mixed = voice + music * gain
+        gain = (0.30 - 0.19 * env) if self.doc else (0.16 - 0.10 * env)
+        mixed = voice + music * gain + fx * (0.75 - 0.4 * env)
         mixed = np.clip(mixed / max(1.0, np.max(np.abs(mixed)) / 0.95), -1, 1)
         raw = os.path.join(self.dir, "mix_raw.wav")
         write_wav(raw, mixed, SR)
@@ -149,6 +163,8 @@ class WhyEpisode:
             prev = self.scenes[scene["i"] - 1]
             before = self.scene_frame(prev, prev["t1"] - prev["t0"] + local)
             img = Image.blend(before, img, V.ease(local / CROSSFADE))
+        if scene.get("card") and local < DOC_CARD + 0.6:
+            img = self.chapter_card(img, scene["chapter"], local)
         img = L.vignette(L.grade(L.bloom(img)))
         d = ImageDraw.Draw(img)
         if chrome: self.chrome(d, t)
@@ -156,6 +172,21 @@ class WhyEpisode:
             text = self.caption_at(t)
             if text: draw_caption(d, text)
         return L.grain(img, int(t * FPS))
+
+    def chapter_card(self, img, chapter, local):
+        """The opening card of a chapter: its number and name over a darkened frame, then it gives way."""
+        fade_in, fade_out = V.ease(local / 0.35), 1 - V.ease((local - DOC_CARD + 0.2) / 0.8)
+        k = min(fade_in, fade_out)
+        if k <= 0: return img
+        dark = Image.new("RGB", img.size, V.BG)
+        out = Image.blend(img, dark, 0.92 * k)
+        d = ImageDraw.Draw(out)
+        name = self.ep["chapters"][chapter]["name"]
+        grow = V.ease((local - 0.2) / 1.2)
+        d.text((W / 2, 380), f"{chapter + 1:02d}", font=font(120, False, "black"), fill=V.mix(V.BG, V.ACC, k), anchor="mm")
+        d.line([(W / 2 - 220 * grow, 470), (W / 2 + 220 * grow, 470)], fill=V.mix(V.BG, V.DIM, k), width=2)
+        draw_block(d, name, W / 2, 500, 88, V.mix(V.BG, V.TXT, k * V.ease((local - 0.3) / 0.6)), 1500, 1)
+        return out
 
     def chrome(self, d, t):
         """Documentary furniture: a hairline progress bar, the chapter number and name, the channel mark."""
@@ -220,7 +251,7 @@ class WhyEpisode:
         return [{"at": at, "name": name} for at, name in kept] if len(kept) >= 3 else []
 
     def thumbnail(self, out_path):
-        pick = next((s for s in self.scenes if s["kind"] in ("sky", "spectrum", "compare", "scatter", "wave")), self.scenes[0])
+        pick = next((s for s in self.scenes if s["kind"] in ("monument", "sky", "spectrum", "compare", "scatter", "wave")), self.scenes[0])
         img = self.picture(pick["t0"] + min(4.0, (pick["t1"] - pick["t0"]) * 0.6), captions=False, chrome=False)
         img = img.crop((420, 0, W, H)).resize((W - 420, H))
         canvas = Image.new("RGB", (W, H), V.NAVY); canvas.paste(img, (-60, 0)); img = canvas
@@ -368,6 +399,21 @@ def background_music(seconds, seed=1, sr=SR):
                 if start < n: out[start:e] += note[: e - start]
         pos += len(b); k += 1
     return out / (np.max(np.abs(out)) or 1)
+
+
+def documentary_voice(voice, workdir):
+    """A broadcast voice chain: clean the lows, a little warmth and presence, gentle compression and a small room."""
+    raw, done = os.path.join(workdir, "voice_raw.wav"), os.path.join(workdir, "voice_doc.wav")
+    write_wav(raw, voice, SR)
+    chain = ("highpass=f=75,equalizer=f=170:t=q:w=1.2:g=2.5,equalizer=f=3200:t=q:w=1.5:g=2,"
+             "acompressor=threshold=-20dB:ratio=3:attack=8:release=150:makeup=2,aecho=0.85:0.45:32|57:0.10|0.06")
+    res = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af", chain, "-ar", str(SR), "-ac", "1", done], capture_output=True, text=True)
+    if res.returncode != 0: raise RuntimeError("FFmpeg could not finish the voice: " + res.stderr[-300:])
+    with wave.open(done) as w:
+        out = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
+    os.remove(raw); os.remove(done)
+    out = np.pad(out, (0, max(0, len(voice) - len(out))))[: len(voice)]
+    return out / (np.max(np.abs(out)) or 1) * 0.85
 
 
 def write_wav(path, samples, sr):

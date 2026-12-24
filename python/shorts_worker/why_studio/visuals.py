@@ -349,7 +349,7 @@ def draw_title(img, d, args, t, dur, seed, title=""):
     draw_block(d, title, cx, cy - h / 2 - 20, 84, mix(BG, TXT, appear(t, 0.6, 0.9)), 640, 3)
     a = appear(t, 1.2, 0.8)
     line(d, [(cx - 120 * a, cy + h / 2 + 20), (cx + 120 * a, cy + h / 2 + 20)], ACC, 2, a)
-    kicker(d, "EVERYDAY WHY", cx, cy + h / 2 + 55, ACC, a, "mm")
+    kicker(d, args[0] if args else "EVERYDAY WHY", cx, cy + h / 2 + 55, ACC, a, "mm")
 
 
 def draw_question(img, d, args, t, dur, seed):
@@ -358,7 +358,7 @@ def draw_question(img, d, args, t, dur, seed):
     h = block_height(d, text, 76, 1400, 3)
     top = 470 - h / 2
     corners(d, (220, top - 80, W - 220, top + h + 60), ACC, 34, 3, k)
-    kicker(d, "THE QUESTION", W / 2, top - 40, ACC, k, "mm")
+    kicker(d, args[1] if len(args) > 1 else "THE QUESTION", W / 2, top - 40, ACC, k, "mm")
     draw_block(d, text, W / 2, top + 10, 76, mix(BG, TXT, appear(t, 0.4, 0.8)), 1400, 3)
 
 
@@ -489,7 +489,7 @@ def draw_fact(img, d, args, t, dur, seed):
     h = block_height(d, text, 76, 1360, 3)
     top = 480 - h / 2
     corners(d, (200, top - 90, W - 200, top + h + 70), WARM, 34, 3, k)
-    kicker(d, "KEY FACT", W / 2, top - 50, WARM, k, "mm")
+    kicker(d, args[1] if len(args) > 1 else "KEY FACT", W / 2, top - 50, WARM, k, "mm")
     draw_block(d, text, W / 2, top, 76, mix(BG, TXT, appear(t, 0.4, 0.8)), 1360, 3)
 
 
@@ -623,7 +623,7 @@ def draw_end(img, d, args, t, dur, seed):
     bw, bh = 250 * pulse, 56 * pulse
     d.rounded_rectangle((W / 2 - bw, 520 - bh, W / 2 + bw, 520 + bh), radius=int(bh), fill=(220, 40, 40, int(230 * a)))
     d.text((W / 2, 520), "SUBSCRIBE", font=font(52, False, "black"), fill=rgba(WHITE, a), anchor="mm")
-    draw_block(d, "ہر روز ایک نیا سوال، ایک نیا جواب", W / 2, 640, 50, mix(BG, ACC, appear(t, 1.0, 0.6)), 1500, 1)
+    draw_block(d, args[0] if args else "ہر روز ایک نیا سوال، ایک نیا جواب", W / 2, 640, 50, mix(BG, ACC, appear(t, 1.0, 0.6)), 1500, 1)
 
 
 DRAWERS = {
@@ -633,3 +633,6 @@ DRAWERS = {
 }
 # Scenes that paint the whole picture themselves.
 FULL_BLEED = {"sky"}
+
+from .places import DRAWERS as _PLACE_DRAWERS  # noqa: E402  (places draws with the helpers above)
+DRAWERS.update(_PLACE_DRAWERS)
