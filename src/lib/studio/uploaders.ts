@@ -2,6 +2,7 @@ import { readFileSync, writeFileSync } from "fs";
 import { readFile } from "fs/promises";
 import { basename, join } from "path";
 import { finalDescription, type Chapter } from "./marketing";
+import { youtubeTags } from "./youtube-tags";
 import type { MarketingInstruction, StudioPlatform, StudioUploadInstruction } from "./publish";
 
 /** Runs on the laptop. Uploads the finished file with the one-time token the desk handed over. */
@@ -40,7 +41,7 @@ export async function uploadStudioYoutube(input: {
       "X-Upload-Content-Type": "video/mp4",
       "X-Upload-Content-Length": String(bytes.length),
     },
-    body: JSON.stringify({ snippet: { ...snippet, defaultLanguage: language, defaultAudioLanguage: language }, status: { privacyStatus, selfDeclaredMadeForKids, containsSyntheticMedia } }),
+    body: JSON.stringify({ snippet: { ...snippet, tags: youtubeTags(snippet.tags), defaultLanguage: language, defaultAudioLanguage: language }, status: { privacyStatus, selfDeclaredMadeForKids, containsSyntheticMedia } }),
   });
   const location = start.headers.get("location");
   if (!start.ok || !googleHost(location)) {
@@ -194,7 +195,7 @@ export async function runStudioMarketing(input: { instruction: Marketing; runDir
           snippet: {
             title: job.video.title,
             description,
-            tags: job.video.tags,
+            tags: youtubeTags(job.video.tags),
             categoryId: job.video.categoryId,
             defaultLanguage: job.video.defaultLanguage || "en",
             defaultAudioLanguage: job.video.defaultLanguage || "en",

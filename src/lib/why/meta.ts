@@ -1,3 +1,4 @@
+import { youtubeTags } from "../studio/youtube-tags";
 import type { VideoMeta } from "@/lib/studio/content";
 import type { WhyEpisode, WhyTopic } from "./catalog";
 import { WHY_CHANNEL_NAME } from "./channel";
@@ -50,8 +51,7 @@ export function whyMeta(topic: WhyTopic, episode: WhyEpisode): VideoMeta {
     "everyday science",
     "why",
   ].filter((tag, index, all) => all.indexOf(tag) === index);
-  let budget = 450;
-  const kept = tags.filter((tag) => (budget -= tag.length + 1) > 0);
+  const kept = youtubeTags(tags);
   return { title: episode.title.slice(0, 100), description: description.slice(0, 4900), tags: kept, hashtags };
 }
 
@@ -74,7 +74,7 @@ export function whyShortMeta(topic: WhyTopic, episode: WhyEpisode, meta: VideoMe
     "",
     ["#shorts", ...meta.hashtags].slice(0, 5).join(" "),
   ].join("\n");
-  return { title, description, tags: meta.tags };
+  return { title, description, tags: youtubeTags(meta.tags) };
 }
 
 export const WHY_LABELS = { chaptersLabel: "ابواب:", moreLabel: "اسی طرح کی مزید ویڈیوز:", shortLabel: "⏱ ایک منٹ میں:" };

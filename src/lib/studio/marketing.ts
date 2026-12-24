@@ -1,5 +1,6 @@
 import { CHANNEL_NAME, type VideoMeta } from "./content";
 import type { StudioTopic } from "./topics";
+import { youtubeTags } from "./youtube-tags";
 
 /**
  * The Marketing Agent's words. Shared by the desk (which plans the work) and the laptop (which does it),
@@ -64,7 +65,7 @@ export function shortMeta(topic: Pick<StudioTopic, "title" | "friend">, meta: Vi
     "",
     [...SHORT_HASHTAGS, ...meta.hashtags.filter((tag) => !SHORT_HASHTAGS.includes(tag))].slice(0, 5).join(" "),
   ].join("\n");
-  return { title, description, tags: meta.tags };
+  return { title, description, tags: youtubeTags(meta.tags) };
 }
 
 /** The Facebook post: the description with the YouTube link near the top. */
