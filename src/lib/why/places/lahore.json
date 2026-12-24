@@ -53,6 +53,10 @@
   {
    "name": "Map data: Natural Earth (public domain)",
    "url": "https://www.naturalearthdata.com/"
+  },
+  {
+   "name": "Photos: Wikimedia Commons (free licences, credited on screen)",
+   "url": "https://commons.wikimedia.org/"
   }
  ],
  "chapters": [
@@ -61,10 +65,12 @@
    "scenes": [
     {
      "visual": {
-      "kind": "question",
+      "kind": "photo",
       "args": [
-       "ایک شہر... جو بار بار اجڑا، اور ہر بار پہلے سے بڑا ہو کر لوٹا۔",
-       "COLD OPEN"
+       "Badshahi Mosque night || Lahore Fort night || Lahore night",
+       "",
+       "",
+       "badshahi"
       ]
      },
      "lines": [
@@ -204,11 +210,12 @@
    "scenes": [
     {
      "visual": {
-      "kind": "monument",
+      "kind": "photo",
       "args": [
-       "fort",
+       "Lahore Fort Alamgiri Gate || Lahore Fort || Hathi Pol Lahore Fort",
        "شاہی قلعہ",
-       "UNESCO 1981"
+       "UNESCO 1981",
+       "fort"
       ]
      },
      "lines": [
@@ -261,10 +268,12 @@
     },
     {
      "visual": {
-      "kind": "fact",
+      "kind": "photo",
       "args": [
-       "شیش محل: دیواروں اور چھت پر شیشے کا باریک کام",
-       "SHEESH MAHAL · 1631"
+       "Sheesh Mahal Lahore Fort || Sheesh Mahal Lahore mirror work",
+       "شیش محل",
+       "SHEESH MAHAL · 1631",
+       "fort"
       ]
      },
      "lines": [
@@ -299,11 +308,12 @@
    "scenes": [
     {
      "visual": {
-      "kind": "monument",
+      "kind": "photo",
       "args": [
-       "badshahi",
+       "Badshahi Mosque Lahore || Badshahi Mosque courtyard || Badshahi Mosque night",
        "بادشاہی مسجد",
-       "1671 – 1673"
+       "1671 – 1673",
+       "badshahi"
       ]
      },
      "lines": [
@@ -378,11 +388,12 @@
    "scenes": [
     {
      "visual": {
-      "kind": "monument",
+      "kind": "photo",
       "args": [
-       "gate",
+       "Delhi Gate Lahore || Walled City of Lahore",
        "دہلی دروازہ",
-       "WALLED CITY OF LAHORE"
+       "WALLED CITY OF LAHORE",
+       "gate"
       ]
      },
      "lines": [
@@ -402,11 +413,12 @@
     },
     {
      "visual": {
-      "kind": "monument",
+      "kind": "photo",
       "args": [
-       "wazirkhan",
+       "Wazir Khan Mosque || Wazir Khan Mosque tiles",
        "مسجد وزیر خان",
-       "1634 – 1635"
+       "1634 – 1635",
+       "wazirkhan"
       ]
      },
      "lines": [
@@ -449,11 +461,12 @@
    "scenes": [
     {
      "visual": {
-      "kind": "monument",
+      "kind": "photo",
       "args": [
-       "tomb",
+       "Tomb of Anarkali Lahore",
        "انارکلی کا مقبرہ",
-       "1599 · 1615"
+       "1599 · 1615",
+       "tomb"
       ]
      },
      "lines": [
@@ -561,11 +574,12 @@
    "scenes": [
     {
      "visual": {
-      "kind": "monument",
+      "kind": "photo",
       "args": [
-       "shalimar",
+       "Shalimar Gardens Lahore || Shalimar Gardens Lahore fountains",
        "شالامار باغ",
-       "1641 – 1642"
+       "1641 – 1642",
+       "shalimar"
       ]
      },
      "lines": [
@@ -643,11 +657,12 @@
    "scenes": [
     {
      "visual": {
-      "kind": "monument",
+      "kind": "photo",
       "args": [
-       "minar",
+       "Minar-e-Pakistan || Minar-e-Pakistan night",
        "مینار پاکستان",
-       "~70 m"
+       "~70 m",
+       "minar"
       ]
      },
      "lines": [
@@ -783,5 +798,6 @@
    ]
   }
  ],
- "words": 1174
+ "words": 1174,
+ "place": "Lahore, Pakistan"
 }

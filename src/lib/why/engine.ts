@@ -5,7 +5,7 @@ import { openStudioDb, type StudioDb } from "@/lib/studio/db";
 import { dayKey, type LaptopRun } from "@/lib/studio/engine";
 import type { VideoMeta } from "@/lib/studio/content";
 import { WHY_TOPICS, whyEpisodeFor, whyTopicByNo, writtenScripts, type WhyEpisode, type WhyTopic } from "./catalog";
-import { whyMeta } from "./meta";
+import { whyMeta, withPhotoCredits } from "./meta";
 
 /**
  * Everyday Why's daily work. It mirrors the kids studio (one video a day, made on the laptop, uploaded to
@@ -284,6 +284,7 @@ export type WhyUpdate = {
   video?: { file?: string; seconds?: number };
   url?: string;
   playlistUrl?: string;
+  credits?: string[];
 };
 
 const LAPTOP_AGENTS: WhyAgentId[] = ["voice", "animation", "quality", "youtube", "facebook", "marketing"];
@@ -294,6 +295,7 @@ export function applyWhyUpdate(db: StudioDb, env: WhyEnv, update: WhyUpdate, now
   if (!LAPTOP_AGENTS.includes(update.agent)) return { ok: false as const, message: "The worker cannot report for that agent." };
   setStep(db, run.id, update.agent, update.status, update.message || "", now);
   if (update.video) saveOutput(db, run.id, { video: update.video });
+  if (update.credits?.length && run.output.meta) saveOutput(db, run.id, { meta: withPhotoCredits(run.output.meta, update.credits) });
   if (update.url && update.agent === "youtube") saveOutput(db, run.id, { youtubeUrl: update.url });
   if (update.url && update.agent === "facebook") saveOutput(db, run.id, { facebookUrl: update.url });
   if (update.url && update.agent === "marketing") saveOutput(db, run.id, { shortUrl: update.url });

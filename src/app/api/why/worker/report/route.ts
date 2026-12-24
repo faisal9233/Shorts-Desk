@@ -13,6 +13,7 @@ const Update = z.object({
   video: z.object({ file: z.string().max(400).optional(), seconds: z.number().nonnegative().optional() }).optional(),
   url: z.string().url().max(400).optional(),
   playlistUrl: z.string().url().max(400).optional(),
+  credits: z.array(z.string().min(1).max(300)).max(60).optional(),
 });
 
 /** The laptop reports each agent's progress on Everyday Why's video. */

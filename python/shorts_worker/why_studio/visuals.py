@@ -632,7 +632,7 @@ DRAWERS = {
     "steps": draw_steps, "icon": draw_icon, "cycle": draw_cycle, "bars": draw_bars, "quiz": draw_quiz, "end": draw_end,
 }
 # Scenes that paint the whole picture themselves.
-FULL_BLEED = {"sky"}
+FULL_BLEED = {"sky", "photo"}
 
 from .places import DRAWERS as _PLACE_DRAWERS  # noqa: E402  (places draws with the helpers above)
 DRAWERS.update(_PLACE_DRAWERS)

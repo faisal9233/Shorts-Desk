@@ -92,6 +92,25 @@ class WhyEpisode:
         self.total = t + 0.4
         self.scenes[-1]["t1"] = self.total
 
+    def prepare_photos(self):
+        """Downloads the real photos the script asks for (kept on disk) and notes their credits."""
+        from . import photos
+        folder = os.path.join(self.dir, "photos")
+        self.credits = []
+        todo = [s for s in self.scenes if s["kind"] == "photo" and not s["args"][0].startswith("[")]
+        for n, scene in enumerate(todo):
+            shots = []
+            for j, query in enumerate(q.strip() for q in scene["args"][0].split("||")):
+                pick = 0
+                if "#" in query: query, pick = query.split("#", 1)[0].strip(), int(query.split("#", 1)[1])
+                path, credit = photos.fetch(query, folder, pick, log=lambda m: self.progress("photos", 0, m))
+                if path:
+                    shots.append({"path": path, "credit": photos.credit_line(credit)})
+                    self.credits.append({"title": credit["title"], "artist": credit["artist"], "licence": credit["licence"], "page": credit["page"]})
+            scene["args"] = [json.dumps(shots, ensure_ascii=False)] + list(scene["args"][1:]) if shots else ["-"] + list(scene["args"][1:])
+            self.progress("photos", int((n + 1) * 100 / max(1, len(todo))), f"Found photos for {n + 1} of {len(todo)} scenes.")
+        return self.credits
+
     # ------------------------------------------------------------ sound
     def mix_audio(self):
         n = int(self.total * SR) + SR
@@ -165,7 +184,7 @@ class WhyEpisode:
             img = Image.blend(before, img, V.ease(local / CROSSFADE))
         if scene.get("card") and local < DOC_CARD + 0.6:
             img = self.chapter_card(img, scene["chapter"], local)
-        img = L.vignette(L.grade(L.bloom(img)))
+        img = L.vignette(L.grade(img if scene["kind"] == "photo" else L.bloom(img)))
         d = ImageDraw.Draw(img)
         if chrome: self.chrome(d, t)
         if captions:
@@ -251,7 +270,7 @@ class WhyEpisode:
         return [{"at": at, "name": name} for at, name in kept] if len(kept) >= 3 else []
 
     def thumbnail(self, out_path):
-        pick = next((s for s in self.scenes if s["kind"] in ("monument", "sky", "spectrum", "compare", "scatter", "wave")), self.scenes[0])
+        pick = next((s for s in self.scenes if s["kind"] in ("photo", "monument", "sky", "spectrum", "compare", "scatter", "wave")), self.scenes[0])
         img = self.picture(pick["t0"] + min(4.0, (pick["t1"] - pick["t0"]) * 0.6), captions=False, chrome=False)
         img = img.crop((420, 0, W, H)).resize((W - 420, H))
         canvas = Image.new("RGB", (W, H), V.NAVY); canvas.paste(img, (-60, 0)); img = canvas

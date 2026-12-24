@@ -448,3 +448,68 @@ def draw_counter(img, d, args, t, dur, seed):
 
 
 DRAWERS = {"map": draw_map, "monument": draw_monument, "timeline": draw_timeline, "counter": draw_counter}
+
+
+# ---------------------------------------------------------------- real photographs
+_photo_cache = {}
+
+
+def _photo(path):
+    """A photo graded for the documentary look, a little larger than the screen so it can drift."""
+    if path in _photo_cache: return _photo_cache[path]
+    import numpy as np
+    from PIL import ImageEnhance, ImageOps
+    img = Image.open(path).convert("RGB")
+    img = ImageOps.fit(img, (2112, 1188), Image.LANCZOS)
+    img = ImageEnhance.Color(img).enhance(0.85)
+    img = ImageEnhance.Contrast(img).enhance(1.08)
+    a = np.asarray(img).astype(np.float32) / 255
+    lum = a.mean(axis=2, keepdims=True)
+    a = a * 0.9 + (np.array([0.0, 0.02, 0.05]) * (1 - lum))          # cool shadows
+    rows = np.linspace(0, 1, a.shape[0])[:, None, None]
+    shade = 1 - 0.55 * np.clip((0.22 - rows) / 0.22, 0, 1) - 0.75 * np.clip((rows - 0.68) / 0.32, 0, 1) ** 1.3
+    img = Image.fromarray((np.clip(a * shade, 0, 1) * 255).astype(np.uint8))
+    if len(_photo_cache) > 3: _photo_cache.clear()
+    _photo_cache[path] = img
+    return img
+
+
+def _drift(img, t, length, seed):
+    k = V.ease(t / max(1.0, length)) if length else 0
+    zoom = 1.0 + 0.06 * k
+    w, h = 1920 / zoom, 1080 / zoom
+    dx = (1 if seed % 2 else -1) * 70 * (k - 0.5)
+    x0 = (2112 - w) / 2 + dx
+    y0 = (1188 - h) / 2 + (seed % 3 - 1) * 20 * k
+    return img.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + w, y0 + h))
+
+
+def draw_photo(img, d, args, t, dur, seed):
+    """args: the photos (resolved by the episode), a name, a note, and the drawing to use when offline."""
+    shots = json.loads(args[0]) if args and args[0].startswith("[") else []
+    name = args[1] if len(args) > 1 else ""
+    note = args[2] if len(args) > 2 else ""
+    if not shots:
+        if len(args) > 3 and args[3] in BUILDERS:
+            return draw_monument(img, d, [args[3], name, note], t, dur, seed)
+        return
+    n = len(shots)
+    seg = dur / n
+    i = min(n - 1, int(t // seg))
+    local = t - i * seg
+    frame = _drift(_photo(shots[i]["path"]), local, seg + 0.8, seed + i)
+    if i > 0 and local < 0.8:
+        before = _drift(_photo(shots[i - 1]["path"]), seg + local, seg + 0.8, seed + i - 1)
+        frame = Image.blend(before, frame, V.ease(local / 0.8))
+    img.paste(frame.convert("RGBA"), (0, 0))
+    a = min(V.appear(t, 0.8, 0.7), 1 - V.appear(t, dur - 1.0, 0.6))
+    if name and a > 0:
+        V.line(d, [(80, 150), (80 + 90 * a, 150)], V.ACC, 3)
+        draw_block(d, name, 80, 160, 60, V.mix((0, 0, 0), V.TXT, a), 900, 1, align="left")
+        if note: V.kicker(d, note, 84, 290, V.WARM, a)
+    credit = shots[i].get("credit")
+    if credit:
+        d.text((W - 40, H - 26), credit, font=font(16, False, "bold"), fill=V.rgba(V.TXT, 0.55), anchor="rm")
+
+
+DRAWERS["photo"] = draw_photo
