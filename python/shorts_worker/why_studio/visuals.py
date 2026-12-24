@@ -1,7 +1,9 @@
-"""The moving pictures of Everyday Why: diagrams and scenes drawn with Pillow, nothing taken from anywhere.
+"""The pictures of Everyday Why, in a documentary style: thin glowing lines, outline symbols, labels with
+leader lines and real measurements on a dark, quiet background. No cartoon shapes.
 
-Every drawer is draw(img, d, args, t, dur, rng_seed): it paints the area above the captions at time t
-(seconds since the scene started) of a scene lasting dur seconds.
+Every drawer is draw(img, d, args, t, dur, seed): it paints the area above the subtitles on a transparent
+layer at time t (seconds since the scene started) of a scene lasting dur seconds. The glow comes from the
+bloom pass in look.py, so lines here are simply drawn bright.
 """
 import math, random
 
@@ -12,11 +14,22 @@ from . import look as L
 from .text import draw_block, is_urdu, measure, font, block_height
 
 W, H = 1920, 1080
-TOP, BOTTOM = 120, 850          # the picture area; captions sit below BOTTOM
-NAVY, NAVY2 = (11, 21, 48), (22, 42, 88)
-WHITE, MUTED = (245, 247, 252), (160, 176, 210)
-YELLOW, CYAN, CORAL, GREEN, PURPLE, ORANGE = (255, 200, 61), (79, 209, 255), (255, 107, 107), (95, 220, 140), (176, 132, 255), (255, 150, 70)
+TOP, BOTTOM = 120, 850          # the picture area; subtitles sit below BOTTOM
+
+BG = (8, 11, 16)
+NAVY = BG                        # fades start from the background colour
+NAVY2 = (18, 28, 42)
+WHITE = TXT = (232, 238, 245)
+DIM = MUTED = (128, 144, 160)
+LINE = (70, 90, 110)
+ACC = CYAN = (90, 200, 255)
+WARM = ORANGE = (255, 170, 80)
+YELLOW = (255, 206, 90)
+CORAL = (255, 110, 100)
+GREEN = (110, 220, 150)
+PURPLE = (170, 140, 255)
 RAINBOW = [(235, 64, 52), (255, 140, 40), (255, 214, 50), (80, 200, 90), (60, 120, 255), (140, 80, 220)]
+ACCENTS = [ACC, WARM, GREEN, PURPLE, CORAL, YELLOW]
 
 
 def ease(x):
@@ -32,49 +45,13 @@ def mix(a, b, k):
     return tuple(int(a[i] + (b[i] - a[i]) * k) for i in range(3))
 
 
-_bg = {}
+def rgba(c, k=1.0):
+    return tuple(c[:3]) + (int(255 * max(0.0, min(1.0, k))),)
 
 
-def gradient(top, bottom, size=(W, H)):
-    key = (top, bottom, size)
-    if key not in _bg:
-        h = size[1]
-        k = np.linspace(0, 1, h)[:, None]
-        rows = (np.array(top)[None, :] * (1 - k) + np.array(bottom)[None, :] * k).astype(np.uint8)
-        _bg[key] = np.repeat(rows[:, None, :], size[0], axis=1)
-    return _bg[key]
-
-
-def base_frame(kind, seed=0, t=0.0):
-    """The studio backdrop (deep blue light with soft out-of-focus lights), as RGBA."""
+def base_frame(kind="", seed=0, t=0.0):
+    """The documentary backdrop, as RGBA."""
     return L.backdrop(seed, t)
-
-
-def dust(d, t, seed=3, n=22):
-    """Fine specks floating in the light."""
-    rnd = random.Random(seed)
-    for _ in range(n):
-        x = (rnd.uniform(0, W) + t * rnd.uniform(4, 14)) % W
-        y = (rnd.uniform(TOP, H) - t * rnd.uniform(2, 8)) % H
-        r = rnd.uniform(1.2, 2.6)
-        a = int(60 + 70 * (0.5 + 0.5 * math.sin(t * rnd.uniform(0.5, 1.5) + x)))
-        d.ellipse((x - r, y - r, x + r, y + r), fill=(150, 185, 255, a))
-
-
-def arrow(d, a, b, color, width=8, head=26):
-    d.line([a, b], fill=color, width=width)
-    ang = math.atan2(b[1] - a[1], b[0] - a[0])
-    p1 = (b[0] - head * math.cos(ang - 0.45), b[1] - head * math.sin(ang - 0.45))
-    p2 = (b[0] - head * math.cos(ang + 0.45), b[1] - head * math.sin(ang + 0.45))
-    d.polygon([b, p1, p2], fill=color)
-
-
-def rounded(d, box, fill, radius=28, outline=None, width=0):
-    L.card(d, box, fill, radius, outline, width)
-
-
-def label(d, text, cx, top, size=60, fill=WHITE, maxw=1500, lines=2):
-    return draw_block(d, text, cx, top, size, fill, maxw, lines)
 
 
 def split_label(text):
@@ -86,100 +63,207 @@ def split_label(text):
     return text.strip(), ""
 
 
-# ---------------------------------------------------------------- icons
-def icon(d, name, cx, cy, r, t=0.0):
-    """Simple drawn icons. Unknown names get a badge with a question mark."""
-    name = (name or "").lower()
-    if name in ("sun",):
+# ---------------------------------------------------------------- drawing helpers
+_widths = {}
+
+
+def text_width(d, text, size, weight="bold"):
+    key = (text, size, weight)
+    if key not in _widths: _widths[key] = measure(d, text, size, weight)[0]
+    return _widths[key]
+
+
+def ring(d, cx, cy, r, col, width=3, k=1.0):
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=rgba(col, k), width=width)
+
+
+def dot(d, cx, cy, r, col, k=1.0):
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=rgba(col, k))
+
+
+def line(d, pts, col, width=3, k=1.0):
+    d.line(pts, fill=rgba(col, k), width=width, joint="curve")
+
+
+def partial(d, pts, frac, col, width=3, k=1.0):
+    """Draws the first `frac` of a polyline, so lines can be drawn on."""
+    if frac <= 0 or len(pts) < 2: return None
+    seg = [math.hypot(b[0] - a[0], b[1] - a[1]) for a, b in zip(pts, pts[1:])]
+    goal = sum(seg) * min(1.0, frac)
+    out = [pts[0]]
+    for (a, b), s in zip(zip(pts, pts[1:]), seg):
+        if goal >= s:
+            out.append(b); goal -= s
+        else:
+            f = goal / s if s else 0
+            out.append((a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f)); break
+    line(d, out, col, width, k)
+    return out[-1]
+
+
+def dashed(d, a, b, col, dash=14, gap=10, width=2, k=1.0):
+    length = math.hypot(b[0] - a[0], b[1] - a[1]) or 1
+    ux, uy = (b[0] - a[0]) / length, (b[1] - a[1]) / length
+    s = 0.0
+    while s < length:
+        e = min(length, s + dash)
+        d.line([(a[0] + ux * s, a[1] + uy * s), (a[0] + ux * e, a[1] + uy * e)], fill=rgba(col, k), width=width)
+        s += dash + gap
+
+
+def arrow(d, a, b, color, width=3, head=18, k=1.0):
+    line(d, [a, b], color, width, k)
+    ang = math.atan2(b[1] - a[1], b[0] - a[0])
+    p1 = (b[0] - head * math.cos(ang - 0.42), b[1] - head * math.sin(ang - 0.42))
+    p2 = (b[0] - head * math.cos(ang + 0.42), b[1] - head * math.sin(ang + 0.42))
+    d.line([p1, b, p2], fill=rgba(color, k), width=width, joint="curve")
+
+
+def corners(d, box, col, size=26, width=3, k=1.0):
+    """HUD corner marks round a box."""
+    x0, y0, x1, y1 = box
+    for (x, y, sx, sy) in ((x0, y0, 1, 1), (x1, y0, -1, 1), (x0, y1, 1, -1), (x1, y1, -1, -1)):
+        d.line([(x, y + sy * size), (x, y), (x + sx * size, y)], fill=rgba(col, k), width=width)
+
+
+def frame_box(d, box, col, k=1.0, fill_alpha=0.10, width=2, radius=14):
+    """A thin outlined panel with a faint tint."""
+    d.rounded_rectangle(box, radius=radius, fill=tuple(col[:3]) + (int(255 * fill_alpha * k),), outline=rgba(col, 0.75 * k), width=width)
+
+
+def label(d, text, cx, top, size=60, fill=TXT, maxw=1500, lines=2):
+    return draw_block(d, text, cx, top, size, fill, maxw, lines)
+
+
+def kicker(d, text, x, y, col=ACC, k=1.0, anchor="lm"):
+    """A small Latin caption in capitals, like a documentary lower-third."""
+    d.text((x, y), text, font=font(26, False, "black"), fill=rgba(col, k), anchor=anchor)
+
+
+def tag(d, px, py, tx, ty, text, col=ACC, k=1.0, size=40):
+    """A label with a leader line: a ring on the thing, a thin line, then the words on an underline."""
+    if k <= 0 or not text: return
+    ring(d, px, py, 8, col, 3, k)
+    line(d, [(px, py), (tx, ty)], DIM, 2, k)
+    w = min(520, text_width(d, text, size) + 24)
+    x2 = tx - w if tx < px else tx + w
+    line(d, [(tx, ty), (x2, ty)], DIM, 2, k)
+    h = block_height(d, text, size, 520, 1)
+    draw_block(d, text, (tx + x2) / 2, ty - h - 4, size, mix(BG, TXT, k), 520, 1)
+
+
+# ---------------------------------------------------------------- outline symbols
+def heart_points(cx, cy, r, n=60):
+    pts = []
+    for i in range(n + 1):
+        s = i / n * 2 * math.pi
+        x = 16 * math.sin(s) ** 3
+        y = 13 * math.cos(s) - 5 * math.cos(2 * s) - 2 * math.cos(3 * s) - math.cos(4 * s)
+        pts.append((cx + x * r / 17, cy - y * r / 17))
+    return pts
+
+
+def icon(d, name, cx, cy, r, t=0.0, col=ACC, k=1.0):
+    """Outline symbols drawn with thin bright lines."""
+    name = (name or "").lower().strip()
+    if r < 4: return
+    w = max(3, int(r * 0.035))
+    thin = max(2, w - 1)
+    if name == "sun":
+        ring(d, cx, cy, r * 0.55, WARM, w, k)
         for i in range(12):
-            a = i * math.pi / 6 + t * 0.4
-            d.line([(cx + math.cos(a) * r * 1.15, cy + math.sin(a) * r * 1.15), (cx + math.cos(a) * r * 1.45, cy + math.sin(a) * r * 1.45)], fill=YELLOW, width=int(r * 0.12))
-        L.glow(d, cx, cy, r * 2.2, (255, 190, 80))
-        L.sphere(d, cx, cy, r, (255, 205, 70))
-    elif name in ("moon",):
-        L.glow(d, cx, cy, r * 1.9, (150, 170, 230))
-        L.sphere(d, cx, cy, r, (232, 232, 222))
-        for dx, dy, s in ((-0.3, -0.2, 0.18), (0.25, 0.3, 0.13), (0.35, -0.35, 0.1)):
-            d.ellipse((cx + dx * r - s * r, cy + dy * r - s * r, cx + dx * r + s * r, cy + dy * r + s * r), fill=(205, 205, 196))
-    elif name in ("earth", "planet"):
-        L.glow(d, cx, cy, r * 1.5, (80, 150, 255))
-        L.sphere(d, cx, cy, r, (52, 120, 220))
-        for dx, dy, s in ((-0.35, -0.3, 0.45), (0.3, 0.25, 0.4), (0.2, -0.45, 0.25)):
-            x, y = cx + dx * r + math.sin(t * 0.5) * r * 0.05, cy + dy * r
-            d.ellipse((x - s * r, y - s * r * 0.7, x + s * r, y + s * r * 0.7), fill=(80, 190, 110))
+            a = i * math.pi / 6 + t * 0.2
+            line(d, [(cx + math.cos(a) * r * 0.75, cy + math.sin(a) * r * 0.75), (cx + math.cos(a) * r * 0.98, cy + math.sin(a) * r * 0.98)], WARM, w, k)
+    elif name == "moon":
+        d.arc((cx - r * 0.7, cy - r * 0.7, cx + r * 0.7, cy + r * 0.7), 70, 290, fill=rgba(TXT, k), width=w)
+        d.arc((cx - r * 0.35, cy - r * 0.62, cx + r * 0.75, cy + r * 0.62), 105, 255, fill=rgba(TXT, k), width=w)
+    elif name in ("earth", "planet", "globe"):
+        ring(d, cx, cy, r * 0.8, col, w, k)
+        for f in (0.35, 0.7):
+            d.ellipse((cx - r * 0.8 * f, cy - r * 0.8, cx + r * 0.8 * f, cy + r * 0.8), outline=rgba(col, 0.55 * k), width=thin)
+        for f in (-0.4, 0, 0.4):
+            y = cy + f * r * 0.8
+            half = math.sqrt(max(0, (r * 0.8) ** 2 - (f * r * 0.8) ** 2))
+            line(d, [(cx - half, y), (cx + half, y)], col, thin, 0.55 * k)
         if name == "planet":
-            d.arc((cx - r * 1.7, cy - r * 0.45, cx + r * 1.7, cy + r * 0.45), 200, 340, fill=(255, 214, 140), width=int(r * 0.12))
-    elif name in ("eye",):
-        blink = 1.0 if (t % 4) > 0.2 else 0.15
-        d.ellipse((cx - r * 1.5, cy - r * 0.8 * blink, cx + r * 1.5, cy + r * 0.8 * blink), fill=WHITE)
+            d.arc((cx - r * 1.25, cy - r * 0.32, cx + r * 1.25, cy + r * 0.32), 195, 345, fill=rgba(WARM, k), width=w)
+    elif name == "eye":
+        blink = 1.0 if (t % 5) > 0.18 else 0.15
+        h = r * 0.42 * blink
+        us = np.linspace(-1, 1, 41)
+        line(d, [(cx + r * u, cy - h * (1 - u * u)) for u in us], TXT, w, k)
+        line(d, [(cx + r * u, cy + h * (1 - u * u)) for u in us], TXT, w, k)
         if blink > 0.5:
-            d.ellipse((cx - r * 0.6, cy - r * 0.6, cx + r * 0.6, cy + r * 0.6), fill=(60, 120, 255))
-            d.ellipse((cx - r * 0.28, cy - r * 0.28, cx + r * 0.28, cy + r * 0.28), fill=(10, 10, 20))
-            d.ellipse((cx + r * 0.12, cy - r * 0.35, cx + r * 0.3, cy - r * 0.17), fill=WHITE)
+            ring(d, cx, cy, r * 0.3, col, w, k)
+            dot(d, cx, cy, r * 0.11, col, k)
     elif name in ("mountain", "mountains"):
-        for k, (col, dx, s) in enumerate((((120, 150, 200), -0.5, 1.0), ((150, 175, 220), 0.45, 0.8), ((90, 115, 170), 0.0, 1.2))):
-            x = cx + dx * r
-            d.polygon([(x - r * s, cy + r * 0.8), (x, cy - r * s * 0.9), (x + r * s, cy + r * 0.8)], fill=col)
-            d.polygon([(x - r * s * 0.22, cy - r * s * 0.7), (x, cy - r * s * 0.9), (x + r * s * 0.22, cy - r * s * 0.7)], fill=WHITE)
+        pts = [(cx - r, cy + r * 0.6), (cx - r * 0.45, cy - r * 0.35), (cx - r * 0.15, cy + r * 0.05), (cx + r * 0.25, cy - r * 0.7), (cx + r, cy + r * 0.6)]
+        line(d, pts, TXT, w, k)
+        line(d, [(cx - r * 1.1, cy + r * 0.6), (cx + r * 1.1, cy + r * 0.6)], DIM, thin, k)
     elif name in ("drop", "water"):
-        d.polygon([(cx, cy - r * 1.2), (cx - r * 0.75, cy + r * 0.1), (cx + r * 0.75, cy + r * 0.1)], fill=CYAN)
-        d.ellipse((cx - r * 0.78, cy - r * 0.45, cx + r * 0.78, cy + r * 0.9), fill=CYAN)
+        pts = []
+        for a in np.linspace(0, 2 * math.pi, 50):
+            pts.append((cx + r * 0.5 * math.sin(a) * math.sin(a / 2), cy - r * 0.75 * math.cos(a / 2) + r * 0.2))
+        line(d, pts, col, w, k)
     elif name in ("ice", "cube"):
-        d.polygon([(cx - r, cy - r * 0.4), (cx, cy - r), (cx + r, cy - r * 0.4), (cx, cy + r * 0.2)], fill=(200, 235, 255))
-        d.polygon([(cx - r, cy - r * 0.4), (cx, cy + r * 0.2), (cx, cy + r), (cx - r, cy + r * 0.4)], fill=(150, 210, 245))
-        d.polygon([(cx + r, cy - r * 0.4), (cx, cy + r * 0.2), (cx, cy + r), (cx + r, cy + r * 0.4)], fill=(120, 190, 235))
-    elif name in ("brain",):
-        for dx, dy in ((-0.45, -0.2), (0.0, -0.45), (0.45, -0.2), (-0.35, 0.3), (0.35, 0.3)):
-            d.ellipse((cx + dx * r - r * 0.55, cy + dy * r - r * 0.45, cx + dx * r + r * 0.55, cy + dy * r + r * 0.45), fill=(255, 160, 190), outline=(200, 90, 130), width=6)
-    elif name in ("heart",):
-        beat = 1 + 0.06 * math.sin(t * 6)
-        rr = r * beat
-        d.ellipse((cx - rr, cy - rr * 0.7, cx, cy + rr * 0.3), fill=CORAL)
-        d.ellipse((cx, cy - rr * 0.7, cx + rr, cy + rr * 0.3), fill=CORAL)
-        d.polygon([(cx - rr * 0.97, cy - rr * 0.05), (cx + rr * 0.97, cy - rr * 0.05), (cx, cy + rr * 1.05)], fill=CORAL)
+        s = r * 0.6
+        line(d, [(cx - s, cy - s * 0.3), (cx, cy - s * 0.8), (cx + s, cy - s * 0.3), (cx, cy + s * 0.2), (cx - s, cy - s * 0.3)], col, w, k)
+        line(d, [(cx - s, cy - s * 0.3), (cx - s, cy + s * 0.7), (cx, cy + s * 1.2), (cx + s, cy + s * 0.7), (cx + s, cy - s * 0.3)], col, w, k)
+        line(d, [(cx, cy + s * 0.2), (cx, cy + s * 1.2)], col, w, k)
+    elif name == "brain":
+        d.ellipse((cx - r * 0.75, cy - r * 0.6, cx + r * 0.05, cy + r * 0.55), outline=rgba(col, k), width=w)
+        d.ellipse((cx - r * 0.05, cy - r * 0.6, cx + r * 0.75, cy + r * 0.55), outline=rgba(col, k), width=w)
+        for i in range(3):
+            y = cy - r * 0.3 + i * r * 0.28
+            d.arc((cx - r * 0.6, y - r * 0.15, cx - r * 0.1, y + r * 0.15), 200, 340, fill=rgba(col, 0.6 * k), width=thin)
+            d.arc((cx + r * 0.1, y - r * 0.15, cx + r * 0.6, y + r * 0.15), 200, 340, fill=rgba(col, 0.6 * k), width=thin)
+    elif name == "heart":
+        beat = 1 + 0.05 * math.sin(t * 6)
+        line(d, heart_points(cx, cy, r * 0.8 * beat), CORAL, w, k)
     elif name in ("atom", "molecule"):
-        for k in range(3):
-            a = k * math.pi / 3 + t * 0.6
-            pts = [(cx + math.cos(s) * r * 1.3 * math.cos(a) - math.sin(s) * r * 0.45 * math.sin(a), cy + math.cos(s) * r * 1.3 * math.sin(a) + math.sin(s) * r * 0.45 * math.cos(a)) for s in np.linspace(0, 2 * math.pi, 60)]
-            d.line(pts + [pts[0]], fill=CYAN, width=5)
-        L.sphere(d, cx, cy, r * 0.3, CORAL)
+        for i in range(3):
+            a = i * math.pi / 3 + t * 0.4
+            pts = [(cx + math.cos(s) * r * 0.9 * math.cos(a) - math.sin(s) * r * 0.32 * math.sin(a), cy + math.cos(s) * r * 0.9 * math.sin(a) + math.sin(s) * r * 0.32 * math.cos(a)) for s in np.linspace(0, 2 * math.pi, 60)]
+            line(d, pts, col, thin, k)
+        dot(d, cx, cy, r * 0.1, WARM, k)
     elif name in ("bulb", "idea"):
-        glow = 0.6 + 0.4 * math.sin(t * 3)
-        L.glow(d, cx, cy - r * 0.25, r * (1.8 + 0.4 * glow), (255, 200, 80))
-        d.ellipse((cx - r * 0.9, cy - r * 1.1, cx + r * 0.9, cy + r * 0.6), fill=mix((180, 150, 40), YELLOW, glow))
-        rounded(d, (cx - r * 0.4, cy + r * 0.5, cx + r * 0.4, cy + r * 1.1), (170, 180, 200), radius=10)
-    elif name in ("cloud",):
-        for dx, dy, s in ((-0.5, 0.1, 0.55), (0.0, -0.2, 0.7), (0.5, 0.1, 0.55)):
-            d.ellipse((cx + dx * r - s * r, cy + dy * r - s * r, cx + dx * r + s * r, cy + dy * r + s * r), fill=WHITE)
+        d.arc((cx - r * 0.5, cy - r * 0.85, cx + r * 0.5, cy + r * 0.15), 140, 400, fill=rgba(YELLOW, k), width=w)
+        for i in range(3): line(d, [(cx - r * 0.25, cy + r * (0.25 + i * 0.12)), (cx + r * 0.25, cy + r * (0.25 + i * 0.12))], TXT, w, k)
+    elif name == "cloud":
+        for (dx, dy, s, a0, a1) in ((-0.45, 0.1, 0.35, 90, 280), (0.0, -0.1, 0.45, 180, 360), (0.45, 0.1, 0.35, 250, 450)):
+            d.arc((cx + dx * r - s * r, cy + dy * r - s * r, cx + dx * r + s * r, cy + dy * r + s * r), a0, a1, fill=rgba(TXT, k), width=w)
+        line(d, [(cx - r * 0.45, cy + r * 0.45), (cx + r * 0.45, cy + r * 0.45)], TXT, w, k)
     elif name in ("fire", "flame"):
-        f = 1 + 0.08 * math.sin(t * 9)
-        d.polygon([(cx, cy - r * 1.3 * f), (cx - r * 0.8, cy + r * 0.2), (cx, cy + r), (cx + r * 0.8, cy + r * 0.2)], fill=ORANGE)
-        d.polygon([(cx, cy - r * 0.5 * f), (cx - r * 0.4, cy + r * 0.4), (cx, cy + r * 0.9), (cx + r * 0.4, cy + r * 0.4)], fill=YELLOW)
+        f = 1 + 0.06 * math.sin(t * 8)
+        pts = [(cx + r * 0.45 * math.sin(a) * math.sin(a / 2), cy + r * 0.55 - r * 1.1 * f * (1 - math.cos(a / 2)) / 2) for a in np.linspace(0, 2 * math.pi, 50)]
+        line(d, pts, WARM, w, k)
     elif name in ("clock", "time"):
-        d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=WHITE, outline=CYAN, width=10)
-        a = t * 1.2
-        d.line([(cx, cy), (cx + math.cos(a) * r * 0.75, cy + math.sin(a) * r * 0.75)], fill=NAVY, width=10)
-        d.line([(cx, cy), (cx + math.cos(a / 12) * r * 0.45, cy + math.sin(a / 12) * r * 0.45)], fill=CORAL, width=14)
+        ring(d, cx, cy, r * 0.8, col, w, k)
+        for i in range(12):
+            a = i * math.pi / 6
+            line(d, [(cx + math.cos(a) * r * 0.68, cy + math.sin(a) * r * 0.68), (cx + math.cos(a) * r * 0.76, cy + math.sin(a) * r * 0.76)], DIM, 2, k)
+        a = t * 0.8 - math.pi / 2
+        line(d, [(cx, cy), (cx + math.cos(a) * r * 0.62, cy + math.sin(a) * r * 0.62)], TXT, w, k)
+        line(d, [(cx, cy), (cx + math.cos(a / 12) * r * 0.4, cy + math.sin(a / 12) * r * 0.4)], WARM, w + 1, k)
     elif name in ("thermometer", "heat", "cold"):
-        rounded(d, (cx - r * 0.25, cy - r * 1.2, cx + r * 0.25, cy + r * 0.6), WHITE, radius=int(r * 0.25))
-        level = 0.5 + 0.4 * math.sin(t)
-        d.rectangle((cx - r * 0.12, cy + r * 0.5 - level * r * 1.5, cx + r * 0.12, cy + r * 0.6), fill=CORAL)
-        d.ellipse((cx - r * 0.45, cy + r * 0.4, cx + r * 0.45, cy + r * 1.3), fill=CORAL)
+        d.rounded_rectangle((cx - r * 0.14, cy - r * 0.85, cx + r * 0.14, cy + r * 0.45), radius=int(r * 0.14), outline=rgba(TXT, k), width=w)
+        ring(d, cx, cy + r * 0.6, r * 0.24, TXT, w, k)
+        level = 0.5 + 0.3 * math.sin(t)
+        line(d, [(cx, cy + r * 0.5), (cx, cy + r * 0.45 - level * r * 1.1)], CORAL, max(3, int(r * 0.1)), k)
     elif name in ("plant", "leaf", "tree"):
-        d.line([(cx, cy + r), (cx, cy - r * 0.2)], fill=(60, 160, 80), width=int(r * 0.15))
-        sway = math.sin(t) * 0.1
-        d.ellipse((cx - r * (1.0 + sway), cy - r * 0.9, cx, cy), fill=GREEN)
-        d.ellipse((cx, cy - r * 1.1, cx + r * (1.0 - sway), cy - r * 0.2), fill=GREEN)
-    elif name in ("magnet",):
-        d.arc((cx - r, cy - r, cx + r, cy + r), 180, 360, fill=CORAL, width=int(r * 0.45))
-        d.rectangle((cx - r, cy, cx - r * 0.55, cy + r * 0.8), fill=CORAL)
-        d.rectangle((cx + r * 0.55, cy, cx + r, cy + r * 0.8), fill=CORAL)
-        d.rectangle((cx - r, cy + r * 0.55, cx - r * 0.55, cy + r * 0.8), fill=WHITE)
-        d.rectangle((cx + r * 0.55, cy + r * 0.55, cx + r, cy + r * 0.8), fill=WHITE)
+        line(d, [(cx, cy + r * 0.8), (cx, cy - r * 0.4)], GREEN, w, k)
+        sway = math.sin(t) * 0.06
+        for s in (-1, 1):
+            pts = [(cx + s * r * (0.6 + sway) * math.sin(a), cy - r * 0.1 - r * 0.45 * (1 - math.cos(a)) / 2) for a in np.linspace(0, math.pi, 20)]
+            line(d, pts, GREEN, w, k)
+    elif name == "magnet":
+        d.arc((cx - r * 0.6, cy - r * 0.6, cx + r * 0.6, cy + r * 0.6), 180, 360, fill=rgba(CORAL, k), width=w)
+        d.arc((cx - r * 0.3, cy - r * 0.3, cx + r * 0.3, cy + r * 0.3), 180, 360, fill=rgba(CORAL, k), width=w)
+        for s in (-1, 1):
+            line(d, [(cx + s * r * 0.6, cy), (cx + s * r * 0.6, cy + r * 0.6), (cx + s * r * 0.3, cy + r * 0.6), (cx + s * r * 0.3, cy)], CORAL, w, k)
     else:
-        L.sphere(d, cx, cy, r, PURPLE)
-        f = font(int(r * 1.2), False, "black")
-        d.text((cx, cy), "?", font=f, fill=WHITE, anchor="mm")
+        ring(d, cx, cy, r * 0.75, col, w, k)
+        d.text((cx, cy), "?", font=font(int(r * 0.9), False, "black"), fill=rgba(col, k), anchor="mm")
 
 
 def guess_icon(text):
@@ -195,217 +279,226 @@ def guess_icon(text):
     return None
 
 
-# ---------------------------------------------------------------- skies
+# ---------------------------------------------------------------- sky: a real sky gradient with the sun's path
 SKIES = {
-    "day": ((40, 110, 210), (150, 205, 255), (60, 130, 80)),
-    "sunset": ((40, 40, 110), (255, 140, 70), (70, 40, 70)),
-    "night": ((5, 8, 25), (25, 35, 80), (20, 30, 40)),
-    "hazy": ((170, 185, 200), (225, 228, 230), (120, 130, 120)),
+    "day": ((22, 70, 150), (120, 175, 225)),
+    "sunset": ((20, 24, 60), (235, 120, 60)),
+    "night": ((4, 6, 14), (14, 22, 44)),
+    "hazy": ((120, 140, 165), (205, 210, 212)),
 }
+HORIZON = 720
+
+
+def _sky_ramp(top, bottom):
+    def make():
+        k = np.linspace(0, 1, HORIZON)[:, None] ** 1.4
+        rows = np.array(top)[None, :] * (1 - k) + np.array(bottom)[None, :] * k
+        return Image.fromarray(np.repeat(rows[:, None, :], W, axis=1).astype(np.uint8), "RGB")
+    return L._cached(("sky", top, bottom), make)
+
+
+def _horizon_glow(colour):
+    def make():
+        band = Image.new("RGBA", (W, 70), tuple(colour) + (0,))
+        band.putalpha(Image.fromarray(np.linspace(120, 0, 70).astype(np.uint8)[:, None].repeat(W, 1)))
+        return band
+    return L._cached(("horizon", colour), make)
 
 
 def draw_sky(img, d, args, t, dur, seed):
     mode = (args[0] if args else "day").lower()
-    top, horizon, ground = SKIES.get(mode, SKIES["day"])
-    img.paste(Image.fromarray(gradient(top, horizon, (W, 760))), (0, 0))
-    d.rectangle((0, 760, W, H), fill=mix(horizon, (20, 20, 30), 0.65))
+    top, horizon = SKIES.get(mode, SKIES["day"])
+    img.paste(_sky_ramp(top, horizon), (0, 0))
+    d.rectangle((0, HORIZON, W, H), fill=rgba(BG))
+    L.over(img, _horizon_glow(horizon), 0, HORIZON)
+    line(d, [(0, HORIZON), (W, HORIZON)], TXT, 2, 0.5)
     if mode == "night":
         rnd = random.Random(seed)
-        for _ in range(140):
-            x, y = rnd.uniform(0, W), rnd.uniform(0, 600)
-            tw = 0.5 + 0.5 * math.sin(t * rnd.uniform(1, 3) + x)
-            r = 1.5 + tw * 1.5
-            d.ellipse((x - r, y - r, x + r, y + r), fill=mix((120, 120, 160), WHITE, tw))
-        icon(d, "moon", 1450, 230, 80, t)
-    elif mode == "sunset":
-        sy = 650 + t * 4
-        L.glow(d, 1250, sy, 420, (255, 150, 70))
-        L.sphere(d, 1250, sy, 120, (255, 180, 90))
-    else:
-        sun = (255, 245, 200) if mode == "hazy" else YELLOW
-        L.glow(d, 1500, 220, 380, sun)
-        L.glow(d, 1500, 220, 200, (255, 255, 235))
-        d.ellipse((1410, 130, 1590, 310), fill=(255, 250, 225))
-    if mode in ("day", "hazy"):
-        rnd = random.Random(seed + 1)
-        for i in range(5):
-            x = (rnd.uniform(0, W) + t * rnd.uniform(8, 20)) % (W + 600) - 300
-            y = rnd.uniform(200, 470)
-            L.cloud(d, x, y, rnd.uniform(300, 520), seed + i)
-    far = mix(mix(ground, horizon, 0.55), (0, 0, 0), 0.1)
-    pts = [(x, 690 + 40 * math.sin(x / 340 + seed * 2) + 18 * math.sin(x / 90 + seed)) for x in range(0, W + 40, 20)]
-    d.polygon([(0, H)] + pts + [(W, H)], fill=far)
-    hill = mix(ground, (0, 0, 0), 0.25)
-    pts = [(x, 740 + 50 * math.sin(x / 260 + seed) + 10 * math.sin(x / 70)) for x in range(0, W + 40, 20)]
-    d.polygon([(0, H)] + pts + [(W, H)], fill=hill)
+        for _ in range(220):
+            x, y = rnd.uniform(0, W), rnd.uniform(0, HORIZON - 40)
+            tw = 0.4 + 0.6 * (0.5 + 0.5 * math.sin(t * rnd.uniform(0.6, 2) + x))
+            dot(d, x, y, rnd.uniform(0.8, 2.0), TXT, tw)
+        kicker(d, "NIGHT SKY", 80, HORIZON + 50, DIM, appear(t, 1.0, 0.8))
+        return
+    cx, R = W / 2, 760
+    path = [(cx + math.cos(a) * R, HORIZON + 40 - math.sin(a) * R * 0.78) for a in np.linspace(math.pi * 0.98, math.pi * 0.02, 70)]
+    for a_, b_ in zip(path[::2], path[1::2]): line(d, [a_, b_], TXT, 2, 0.3)
+    pos = {"sunset": 0.06, "hazy": 0.30, "day": 0.40}.get(mode, 0.4) + 0.015 * t / max(1.0, dur)
+    a = math.pi * (1 - pos)
+    sx, sy = cx + math.cos(a) * R, HORIZON + 40 - math.sin(a) * R * 0.78
+    L.glow(d, sx, sy, 320, (255, 210, 150) if mode != "sunset" else (255, 140, 70))
+    L.glow(d, sx, sy, 120, (255, 250, 235))
+    dot(d, sx, sy, 32, (255, 250, 238))
+    k = appear(t, 1.0, 0.8)
+    altitude = max(1, round(math.degrees(math.atan2(HORIZON + 40 - sy, 760 * 0.78))))
+    kicker(d, {"sunset": "SUNSET", "hazy": "HAZY DAY", "day": "CLEAR DAY"}.get(mode, "SKY"), 80, HORIZON + 50, TXT, k)
+    kicker(d, f"SUN ALTITUDE ~{altitude}°", 80, HORIZON + 90, DIM, k)
 
 
-# ---------------------------------------------------------------- diagrams
+# ---------------------------------------------------------------- scenes
 def draw_title(img, d, args, t, dur, seed, title=""):
-    dust(d, t, seed)
-    k = appear(t, 0.2, 0.8)
-    q = font(int(260 * (0.6 + 0.4 * k)), False, "black")
-    d.text((W / 2, 330), "?", font=q, fill=mix(NAVY, YELLOW, k), anchor="mm")
-    draw_block(d, title, W / 2, 470, 96, mix(NAVY, WHITE, appear(t, 0.6, 0.8)), 1600, 2)
-    f = font(44, False, "bold")
-    d.text((W / 2, 760), "EVERYDAY WHY", font=f, fill=mix(NAVY, CYAN, appear(t, 1.2, 0.8)), anchor="mm")
+    k = appear(t, 0.2, 0.9)
+    cx, cy, R = W / 2, 480, 380
+    d.arc((cx - R - 30, cy - R - 30, cx + R + 30, cy + R + 30), -90, -90 + 360 * appear(t, 0.1, 1.6), fill=rgba(ACC, 0.8), width=3)
+    ring(d, cx, cy, R, LINE, 2, 0.5 * k)
+    for i in range(48):
+        a = i * math.pi / 24 + t * 0.04
+        r1, r2 = (R + 6, R + 16) if i % 4 else (R, R + 24)
+        line(d, [(cx + math.cos(a) * r1, cy + math.sin(a) * r1), (cx + math.cos(a) * r2, cy + math.sin(a) * r2)], DIM, 2, 0.6 * k)
+    h = block_height(d, title, 84, 640, 3)
+    draw_block(d, title, cx, cy - h / 2 - 20, 84, mix(BG, TXT, appear(t, 0.6, 0.9)), 640, 3)
+    a = appear(t, 1.2, 0.8)
+    line(d, [(cx - 120 * a, cy + h / 2 + 20), (cx + 120 * a, cy + h / 2 + 20)], ACC, 2, a)
+    kicker(d, "EVERYDAY WHY", cx, cy + h / 2 + 55, ACC, a, "mm")
 
 
 def draw_question(img, d, args, t, dur, seed):
-    dust(d, t, seed)
-    k = appear(t, 0, 0.7)
-    r = 150 * (0.7 + 0.3 * k)
-    cx = 1600 if is_urdu(args[0] if args else "") else 320
-    L.glow(d, cx, 470, r * 2.0, (255, 180, 60))
-    L.sphere(d, cx, 470, r, YELLOW)
-    d.text((cx, 470), "?", font=font(int(r * 1.5), False, "black"), fill=NAVY, anchor="mm")
     text = args[0] if args else ""
-    left = 160 if cx > W / 2 else 560
-    right = 1360 if cx > W / 2 else 1780
-    draw_block(d, text, (left + right) / 2, 330, 76, mix(NAVY, WHITE, appear(t, 0.3, 0.8)), right - left, 3)
+    k = appear(t, 0.1, 0.8)
+    h = block_height(d, text, 76, 1400, 3)
+    top = 470 - h / 2
+    corners(d, (220, top - 80, W - 220, top + h + 60), ACC, 34, 3, k)
+    kicker(d, "THE QUESTION", W / 2, top - 40, ACC, k, "mm")
+    draw_block(d, text, W / 2, top + 10, 76, mix(BG, TXT, appear(t, 0.4, 0.8)), 1400, 3)
 
 
 def draw_spectrum(img, d, args, t, dur, seed):
-    dust(d, t, seed)
-    k = appear(t, 0.2, 1.2)
-    beam_end = 300 + 560 * k
-    d.polygon([(80, 470), (beam_end, 455), (beam_end, 485)], fill=WHITE)
-    d.line([(80, 470), (beam_end, 470)], fill=WHITE, width=18)
-    px, py = 900, 470
-    d.polygon([(px - 150, py + 150), (px + 150, py + 150), (px, py - 170)], fill=(170, 215, 255, 150), outline=(235, 245, 255), width=5)
-    d.polygon([(px - 120, py + 132), (px - 20, py + 132), (px - 10, py - 110)], fill=(220, 240, 255, 70))
-    fan = appear(t, 1.4, 1.6)
-    for i, col in enumerate(RAINBOW):
-        ang = -0.22 + i * 0.09
-        length = 760 * fan
-        x2, y2 = px + 60 + math.cos(ang) * length, py + math.sin(ang) * length
-        d.line([(px + 60, py), (x2, y2)], fill=col, width=20)
-    if fan > 0: L.glow(d, px + 60, py, 160 * fan, (255, 255, 255))
+    px, py = 860, 470
+    partial(d, [(60, py), (px - 40, py)], appear(t, 0.2, 1.0), TXT, 4)
+    tri = [(px - 140, py + 150), (px + 140, py + 150), (px, py - 165), (px - 140, py + 150)]
+    d.polygon(tri[:3], fill=(200, 230, 255, 22))
+    partial(d, tri, appear(t, 0.0, 1.2), TXT, 3)
+    fan = appear(t, 1.3, 1.6)
     names = ["سرخ", "نارنجی", "پیلا", "ہرا", "نیلا", "جامنی"]
-    for i, (col, name) in enumerate(zip(RAINBOW, names)):
-        a = appear(t, 3.0 + i * 0.35, 0.5)
-        if a <= 0: continue
-        ang = -0.22 + i * 0.09
-        x2, y2 = px + 60 + math.cos(ang) * 800, py + math.sin(ang) * 800
-        draw_block(d, name, min(x2 + 70, W - 90), y2 - 40, 44, mix(NAVY, col, a), 220, 1)
+    nms = [700, 620, 580, 530, 470, 420]
+    for i, col in enumerate(RAINBOW):
+        ang = -0.2 + i * 0.08
+        if fan > 0: line(d, [(px + 50, py), (px + 50 + math.cos(ang) * 820 * fan, py + math.sin(ang) * 820 * fan)], col, 4)
+        a = appear(t, 2.8 + i * 0.3, 0.5)
+        if a > 0:
+            xe, ye = min(px + 50 + math.cos(ang) * 860 + 40, W - 200), py + math.sin(ang) * 860
+            draw_block(d, names[i], xe, ye - 34, 38, mix(BG, col, a), 200, 1)
+            d.text((xe + 70, ye + 4), f"{nms[i]} nm", font=font(22, False, "bold"), fill=rgba(DIM, a), anchor="lm")
+    kicker(d, "WHITE LIGHT  >  PRISM  >  SPECTRUM", 80, 800, DIM, appear(t, 0.6, 0.6))
 
 
 def draw_wave(img, d, args, t, dur, seed):
-    dust(d, t, seed)
     rows = args or ["Long", "Short"]
     for i, text in enumerate(rows[:3]):
         head, detail = split_label(text)
-        y = 330 + i * 300
+        y = 320 + i * 300
         low = (head + detail).lower()
         short = any(w in low for w in ("short", "چھوٹ", "نیل", "blue", "جامنی"))
-        color = (60, 120, 255) if short else (235, 64, 52)
+        color = (90, 150, 255) if short else (240, 90, 70)
         if "جامنی" in low or "violet" in low: color = PURPLE
         wl = 120 if short else 380
-        k = appear(t, 0.3 + i * 0.6, 1.0)
-        x_end = 160 + 1180 * k
-        pts = [(x, y + 80 * math.sin(2 * math.pi * (x - t * 160) / wl)) for x in range(160, int(x_end), 6)]
-        if len(pts) > 1: d.line(pts, fill=color, width=10)
+        k = appear(t, 0.3 + i * 0.6, 1.2)
+        line(d, [(140, y), (1360, y)], LINE, 1, 0.6 * k)
+        pts = [(x, y + 70 * math.sin(2 * math.pi * (x - t * 140) / wl)) for x in range(140, int(140 + 1220 * k), 5)]
+        if len(pts) > 1: line(d, pts, color, 4)
         if k > 0.9:
-            x0 = 400
-            d.line([(x0, y - 120), (x0 + wl, y - 120)], fill=WHITE, width=4)
-            for x in (x0, x0 + wl): d.line([(x, y - 135), (x, y - 105)], fill=WHITE, width=4)
+            x0 = 420
+            line(d, [(x0, y - 110), (x0 + wl, y - 110)], TXT, 2)
+            for x in (x0, x0 + wl): line(d, [(x, y - 122), (x, y - 98)], TXT, 2)
+            d.text((x0 + wl / 2, y - 138), "λ", font=font(30, False, "black"), fill=rgba(TXT), anchor="mm")
         a = appear(t, 0.8 + i * 0.6, 0.6)
-        draw_block(d, head, 1620, y - 70, 60, mix(NAVY, color, a), 520, 1)
-        if detail: draw_block(d, detail, 1620, y + 40, 46, mix(NAVY, WHITE, a), 520, 1)
+        draw_block(d, head, 1640, y - 64, 54, mix(BG, color, a), 480, 1)
+        if detail: draw_block(d, detail, 1640, y + 26, 42, mix(BG, DIM, a), 480, 1)
 
 
 def draw_layers(img, d, args, t, dur, seed):
-    dust(d, t, seed)
     items = args or ["", "", ""]
     n = len(items)
-    colors = [mix((15, 20, 60), (40, 110, 210), i / max(1, n - 1)) for i in range(n)]
-    colors[-1] = (70, 120, 80) if n > 1 else colors[-1]
-    h = (BOTTOM - TOP - 40) / n
+    urdu = is_urdu("".join(items))
+    h = (BOTTOM - TOP - 60) / n
+    tints = [mix((40, 50, 110), (80, 160, 255), i / max(1, n - 1)) for i in range(n)]
+    if n > 1: tints[-1] = (90, 160, 120)
     for i, text in enumerate(items):
-        k = appear(t, 0.3 + i * 0.7, 0.7)
+        k = appear(t, 0.3 + i * 0.6, 0.7)
         if k <= 0: continue
-        y0 = TOP + 20 + i * h
-        rounded(d, (220, y0 + 8, 220 + 1480 * k, y0 + h - 8), colors[i], radius=26)
-        if k > 0.6: draw_block(d, text, W / 2, y0 + h / 2 - 50, 64, WHITE, 1300, 1)
+        y0 = TOP + 30 + i * h
+        d.rectangle((160, y0, W - 160, y0 + h - 6), fill=tuple(tints[i]) + (int(36 * k),))
+        dashed(d, (160, y0 + h - 6), (W - 160, y0 + h - 6), tints[i], 16, 10, 2, k)
+        draw_block(d, text, W - 240 if urdu else 240, y0 + h / 2 - 40, 56, mix(BG, TXT, k), 900, 1, align="right" if urdu else "left")
+        kicker(d, f"{i + 1:02d}", 200 if urdu else W - 200, y0 + 30, tints[i], k, "lm" if urdu else "rm")
     if n >= 2:
-        k = appear(t, 0.3 + n * 0.7, 1.2)
-        x = 1500 - 300 * k
-        arrow(d, (1600, TOP + 30), (x, TOP + 30 + (BOTTOM - TOP - 120) * k), YELLOW, 10, 34)
+        k = appear(t, 0.3 + n * 0.6, 1.4)
+        end = partial(d, [(1500, TOP + 20), (1180, BOTTOM - 40)], k, WARM, 4)
+        if end and k > 0.05:
+            L.glow(d, end[0], end[1], 60, WARM)
+            dot(d, end[0], end[1], 7, (255, 240, 220))
 
 
 def draw_scatter(img, d, args, t, dur, seed):
-    dust(d, t, seed)
     rnd = random.Random(seed)
-    mols = [(rnd.uniform(700, 1500), rnd.uniform(220, 780)) for _ in range(26)]
-    for (x, y) in mols:
-        L.sphere(d, x, y, 15, (150, 168, 210))
-    k = appear(t, 0.2, 1.0)
-    d.line([(60, 500), (60 + 600 * k, 500)], fill=WHITE, width=22)
+    mols = [(rnd.uniform(760, 1520), rnd.uniform(240, 780)) for _ in range(24)]
+    k = appear(t, 0.1, 0.8)
+    for (x, y) in mols: ring(d, x, y, 9, DIM, 2, k)
+    partial(d, [(60, 500), (700, 500)], appear(t, 0.3, 1.0), (255, 240, 210), 4)
     for i in range(4):
         x = (t * 520 + i * 470) % 1900
-        if x > 650:
-            d.line([(x, 500), (x + 60, 500)], fill=(255, 120, 80), width=12)
+        if 700 < x < 1600:
+            L.glow(d, x, 500, 40, WARM); dot(d, x, 500, 5, (255, 230, 200))
     rnd2 = random.Random(seed + 7)
-    for i in range(70):
+    for i in range(80):
         start = rnd2.uniform(0.8, max(1.0, dur))
         ox, oy = mols[rnd2.randrange(len(mols))]
         ang = rnd2.uniform(0, 2 * math.pi)
         age = t - start
-        if age < 0 or age > 2.2: continue
-        dist = age * 260
+        if age < 0 or age > 1.8: continue
+        dist = age * 280
         x, y = ox + math.cos(ang) * dist, oy + math.sin(ang) * dist
-        if TOP < y < BOTTOM:
-            r = 9
-            L.glow(d, x, y, 40, (70, 140, 255))
-            d.ellipse((x - r, y - r, x + r, y + r), fill=(120, 180, 255))
-            tail = (ox + math.cos(ang) * max(0, dist - 70), oy + math.sin(ang) * max(0, dist - 70))
-            d.line([tail, (x, y)], fill=(70, 140, 255), width=5)
+        tail = (ox + math.cos(ang) * max(0, dist - 90), oy + math.sin(ang) * max(0, dist - 90))
+        line(d, [tail, (x, y)], ACC, 3, 1 - age / 1.8)
+    mx, my = min(mols, key=lambda p: p[1])
+    tag(d, mx, my, mx - 240, 190, "ہوا کا مالیکیول", ACC, appear(t, 1.5, 0.6))
+    kicker(d, "RAYLEIGH SCATTERING", 80, 200, DIM, appear(t, 0.8, 0.6))
 
 
 def draw_compare(img, d, args, t, dur, seed):
-    dust(d, t, seed)
     items = (args + ["", ""])[:2]
     urdu = is_urdu("".join(items))
     order = [1, 0] if urdu else [0, 1]
+    line(d, [(W / 2, TOP + 40), (W / 2, BOTTOM - 40)], LINE, 2, appear(t, 0.1, 0.6))
     for slot, idx in enumerate(order):
         text = items[idx]
         head, detail = split_label(text)
-        k = appear(t, 0.2 + idx * 0.9, 0.7)
+        k = appear(t, 0.2 + idx * 0.8, 0.7)
         if k <= 0: continue
-        x0 = 140 + slot * 840
+        cx = W / 4 + slot * W / 2
         low = text.lower()
-        tint = CYAN
-        for keys, col in (((
-            "سرخ", "red", "غروب", "sunset", "مریخ", "mars", "گرم", "hot"), CORAL), (("نیل", "blue", "دوپہر", "midday", "زمین", "earth", "ٹھنڈ", "cold"), CYAN)):
+        tint = ACC
+        for keys, col in ((("سرخ", "red", "غروب", "sunset", "مریخ", "mars", "گرم", "hot"), WARM), (("نیل", "blue", "دوپہر", "midday", "زمین", "earth", "ٹھنڈ", "cold"), ACC)):
             if any(w in low for w in keys): tint = col; break
-        rounded(d, (x0, TOP + 40 + (1 - k) * 60, x0 + 800, BOTTOM - 20), mix(NAVY, mix(NAVY2, tint, 0.28), k), radius=40, outline=mix(NAVY, tint, k), width=6)
         name = guess_icon(text)
-        cy = TOP + 230
-        if name: icon(d, name, x0 + 400, cy, 95, t)
+        if name: icon(d, name, cx, TOP + 180, 110, t, tint, k)
         else:
-            L.sphere(d, x0 + 400, cy, 95, mix(NAVY, tint, k))
-        draw_block(d, head, x0 + 400, TOP + 360, 66, mix(NAVY, WHITE, k), 700, 2)
-        if detail: draw_block(d, detail, x0 + 400, TOP + 500, 52, mix(NAVY, tint, k), 700, 2)
-    if appear(t, 1.2, 0.5) > 0:
-        d.text((W / 2, 480), "VS", font=font(64, False, "black"), fill=YELLOW, anchor="mm")
+            ring(d, cx, TOP + 180, 80, tint, 3, k); dot(d, cx, TOP + 180, 10, tint, k)
+        draw_block(d, head, cx, TOP + 340, 64, mix(BG, TXT, k), 760, 2)
+        line(d, [(cx - 70 * k, TOP + 460), (cx + 70 * k, TOP + 460)], tint, 3, k)
+        if detail: draw_block(d, detail, cx, TOP + 490, 48, mix(BG, tint, k), 760, 2)
+    a = appear(t, 1.0, 0.5)
+    if a > 0:
+        d.ellipse((W / 2 - 34, 450 - 34, W / 2 + 34, 450 + 34), fill=rgba(BG), outline=rgba(DIM, a), width=2)
+        d.text((W / 2, 450), "VS", font=font(26, False, "black"), fill=rgba(DIM, a), anchor="mm")
 
 
 def draw_fact(img, d, args, t, dur, seed):
-    dust(d, t, seed)
     text = args[0] if args else ""
     k = appear(t, 0.1, 0.8)
-    icon(d, "bulb", W / 2, 260, 90 * (0.7 + 0.3 * k), t)
-    rounded(d, (200, 400, W - 200, 800), mix(NAVY, NAVY2, k), radius=44, outline=mix(NAVY, YELLOW, k), width=6)
-    h = block_height(d, text, 80, 1360, 3)
-    draw_block(d, text, W / 2, 600 - h / 2, 80, mix(NAVY, WHITE, appear(t, 0.5, 0.8)), 1360, 3)
+    h = block_height(d, text, 76, 1360, 3)
+    top = 480 - h / 2
+    corners(d, (200, top - 90, W - 200, top + h + 70), WARM, 34, 3, k)
+    kicker(d, "KEY FACT", W / 2, top - 50, WARM, k, "mm")
+    draw_block(d, text, W / 2, top, 76, mix(BG, TXT, appear(t, 0.4, 0.8)), 1360, 3)
 
 
-def _boxes(d, items, t, dur, connect=True, ring=False):
+def _nodes(d, items, t, dur, ring_layout=False):
     n = len(items)
     urdu = is_urdu("".join(items))
     gap = (dur * 0.7) / max(1, n)
-    if ring:
-        cx, cy, R = W / 2, 490, 300
+    if ring_layout:
+        cx, cy, R = W / 2, 480, 300
         spots = [(cx + R * math.cos(-math.pi / 2 + i * 2 * math.pi / n), cy + R * math.sin(-math.pi / 2 + i * 2 * math.pi / n)) for i in range(n)]
     else:
         per = min(n, 4)
@@ -414,69 +507,73 @@ def _boxes(d, items, t, dur, connect=True, ring=False):
         for i in range(n):
             r_, c_ = divmod(i, per)
             if urdu: c_ = per - 1 - c_
-            spots.append((W / 2 + (c_ - (per - 1) / 2) * 440, 300 + r_ * 300 + (0 if rows > 1 else 170)))
+            spots.append((W / 2 + (c_ - (per - 1) / 2) * 440, 320 + r_ * 300 + (0 if rows > 1 else 150)))
+    bw, bh = 170, 95
     for i, (text, (x, y)) in enumerate(zip(items, spots)):
         k = appear(t, 0.3 + i * gap, 0.6)
         if k <= 0: continue
-        if connect and i > 0:
+        col = ACCENTS[i % len(ACCENTS)]
+        if i > 0 and not ring_layout:
             px, py = spots[i - 1]
             dx, dy = x - px, y - py
             dist = math.hypot(dx, dy) or 1
-            a = (px + dx / dist * 190, py + dy / dist * 110)
-            b = (px + dx / dist * (190 + (dist - 380) * k), py + dy / dist * (110 + (dist - 220) * k))
-            arrow(d, a, b, YELLOW, 8, 26)
-        col = mix(NAVY, [CYAN, YELLOW, CORAL, GREEN, PURPLE, ORANGE][i % 6], k)
-        rounded(d, (x - 190, y - 105, x + 190, y + 105), mix(NAVY, NAVY2, k), radius=30, outline=col, width=6)
-        draw_block(d, text, x, y - block_height(d, text, 46, 340, 3) / 2, 46, mix(NAVY, WHITE, k), 340, 3)
-    if ring and n > 1:
-        a = t * 0.8
-        L.glow(d, W / 2 + 300 * math.cos(a), 490 + 300 * math.sin(a), 60, (255, 200, 60))
-        L.sphere(d, W / 2 + 300 * math.cos(a), 490 + 300 * math.sin(a), 15, YELLOW)
+            a = (px + dx / dist * (bw + 10), py + dy / dist * (bh * 0.4))
+            b = (x - dx / dist * (bw + 14), y - dy / dist * (bh * 0.4))
+            arrow(d, a, (a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k), DIM, 2, 14)
+            if k >= 1:
+                f = (t * 0.6 + i * 0.3) % 1.0
+                L.glow(d, a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f, 30, col)
+        frame_box(d, (x - bw, y - bh, x + bw, y + bh), col, k)
+        kicker(d, f"{i + 1:02d}", x - bw + 4, y - bh - 22, col, k)
+        draw_block(d, text, x, y - block_height(d, text, 44, 300, 3) / 2, 44, mix(BG, TXT, k), 300, 3)
+    if ring_layout and n > 1:
+        a = t * 0.6
+        L.glow(d, W / 2 + 300 * math.cos(a), 480 + 300 * math.sin(a), 50, ACC)
+        dot(d, W / 2 + 300 * math.cos(a), 480 + 300 * math.sin(a), 7, (220, 245, 255))
 
 
 def draw_flow(img, d, args, t, dur, seed):
-    dust(d, t, seed)
-    _boxes(d, args, t, dur)
+    _nodes(d, args, t, dur)
 
 
 def draw_cycle(img, d, args, t, dur, seed):
-    dust(d, t, seed)
-    d.ellipse((W / 2 - 300, 190, W / 2 + 300, 790), outline=(70, 95, 160, 160), width=6)
-    _boxes(d, args, t, dur, connect=False, ring=True)
+    ring(d, W / 2, 480, 300, LINE, 2, appear(t, 0.1, 0.6))
+    _nodes(d, args, t, dur, ring_layout=True)
 
 
 def draw_steps(img, d, args, t, dur, seed):
-    dust(d, t, seed)
     n = max(1, len(args))
     urdu = is_urdu("".join(args))
     gap = (dur * 0.75) / n
-    row = min(160, (BOTTOM - TOP - 40) / n)
+    row = min(150, (BOTTOM - TOP - 40) / n)
     current = min(n - 1, int(max(0, t - 0.3) / gap)) if gap > 0 else 0
     for i, text in enumerate(args):
         k = appear(t, 0.3 + i * gap, 0.5)
         if k <= 0: continue
         y = TOP + 40 + i * row
         on = i == current
-        fill = mix(NAVY, (40, 58, 110) if on else NAVY2, k)
-        rounded(d, (160, y, W - 160, y + row - 20), fill, radius=28, outline=mix(NAVY, YELLOW if on else (60, 80, 130), k), width=4)
-        bx = W - 240 if urdu else 240
-        L.sphere(d, bx, y + (row - 20) / 2, 48, mix(NAVY, YELLOW, k))
-        d.text((bx, y + (row - 20) / 2), str(i + 1), font=font(56, False, "black"), fill=NAVY, anchor="mm")
+        d.text((W - 230 if urdu else 230, y + row / 2 - 10), f"{i + 1:02d}", font=font(48, False, "black"), fill=rgba(ACC if on else DIM, k), anchor="mm")
         tx = W - 330 if urdu else 330
-        draw_block(d, text, tx, y + (row - 20) / 2 - block_height(d, text, 52, 1300, 1) / 2, 52, mix(NAVY, WHITE, k), 1300, 1, align="right" if urdu else "left")
+        draw_block(d, text, tx, y + row / 2 - 10 - block_height(d, text, 52, 1250, 1) / 2, 52, mix(BG, TXT if on else DIM, k), 1250, 1, align="right" if urdu else "left")
+        line(d, [(180, y + row - 14), (W - 180, y + row - 14)], LINE, 1, k)
+        if on:
+            bar_x = W - 168 if urdu else 168
+            line(d, [(bar_x, y + 14), (bar_x, y + row - 30)], ACC, 5, k)
 
 
 def draw_icon(img, d, args, t, dur, seed):
-    dust(d, t, seed)
     name = args[0] if args else ""
-    k = appear(t, 0.1, 0.8)
-    bob = math.sin(t * 1.5) * 12
-    L.glow(d, W / 2, 480 + bob, 420, mix(NAVY, (60, 100, 200), k))
-    icon(d, name, W / 2, 480 + bob, 190 * (0.6 + 0.4 * k), t)
+    k = appear(t, 0.1, 0.9)
+    cx, cy = W / 2, 470
+    d.arc((cx - 300, cy - 300, cx + 300, cy + 300), t * 20, t * 20 + 250 * k, fill=rgba(LINE, 0.9), width=2)
+    d.arc((cx - 340, cy - 340, cx + 340, cy + 340), -t * 14, -t * 14 + 120 * k, fill=rgba(ACC, 0.7), width=2)
+    for i in range(4):
+        a = i * math.pi / 2
+        line(d, [(cx + math.cos(a) * 360, cy + math.sin(a) * 360), (cx + math.cos(a) * 390, cy + math.sin(a) * 390)], DIM, 2, k)
+    icon(d, name, cx, cy, 230 * (0.8 + 0.2 * k), t, ACC, k)
 
 
 def draw_bars(img, d, args, t, dur, seed):
-    dust(d, t, seed)
     items = []
     for part in args:
         if "=" in part:
@@ -486,44 +583,47 @@ def draw_bars(img, d, args, t, dur, seed):
     if not items: return
     top = max(v for _, v in items) or 1
     urdu = is_urdu("".join(n for n, _ in items))
-    row = min(150, (BOTTOM - TOP - 40) / len(items))
+    row = min(140, (BOTTOM - TOP - 40) / len(items))
+    x_axis = 1320 if urdu else 600
+    line(d, [(x_axis, TOP + 30), (x_axis, TOP + 40 + row * len(items))], LINE, 2)
     for i, (name, value) in enumerate(items):
         k = appear(t, 0.4 + i * 0.5, 1.0)
         y = TOP + 40 + i * row
-        length = 1000 * (value / top) * k
-        col = [CYAN, YELLOW, CORAL, GREEN, PURPLE, ORANGE][i % 6]
-        if urdu:
-            d.rounded_rectangle((1340 - length, y + 20, 1340, y + row - 30), radius=18, fill=col)
-            draw_block(d, name, 1780, y + 10, 48, WHITE, 400, 1, align="right")
-        else:
-            d.rounded_rectangle((580, y + 20, 580 + length, y + row - 30), radius=18, fill=col)
-            draw_block(d, name, 140, y + 10, 48, WHITE, 400, 1, align="left")
+        length = 900 * (value / top) * k
+        col = ACCENTS[i % len(ACCENTS)]
+        box = (x_axis - length, y + 24, x_axis, y + row - 34) if urdu else (x_axis, y + 24, x_axis + length, y + row - 34)
+        if length > 4:
+            d.rectangle(box, fill=tuple(col) + (50,), outline=rgba(col), width=2)
+            vx = box[0] - 16 if urdu else box[2] + 16
+            d.text((vx, (box[1] + box[3]) / 2), f"{value:g}", font=font(30, False, "black"), fill=rgba(col, k), anchor="rm" if urdu else "lm")
+        if urdu: draw_block(d, name, 1780, y + 20, 46, TXT, 420, 1, align="right")
+        else: draw_block(d, name, 140, y + 20, 46, TXT, 420, 1, align="left")
 
 
 def draw_quiz(img, d, args, t, dur, seed):
-    dust(d, t, seed)
     k = appear(t, 0.1, 0.7)
-    rounded(d, (W / 2 - 260, 170, W / 2 + 260, 270), mix(NAVY, YELLOW, k), radius=50)
-    d.text((W / 2, 220), "YOUR TURN", font=font(54, False, "black"), fill=NAVY, anchor="mm")
     text = args[0] if args else ""
-    draw_block(d, text, W / 2, 340, 70, mix(NAVY, WHITE, appear(t, 0.5, 0.8)), 1500, 3)
-    bx, by = W / 2, 720
+    h = block_height(d, text, 70, 1500, 3)
+    top = 450 - h / 2
+    d.rounded_rectangle((W / 2 - 150, top - 120, W / 2 + 150, top - 64), radius=28, outline=rgba(YELLOW, k), width=2)
+    kicker(d, "YOUR TURN", W / 2, top - 92, YELLOW, k, "mm")
+    draw_block(d, text, W / 2, top, 70, mix(BG, TXT, appear(t, 0.5, 0.8)), 1500, 3)
     a = appear(t, 1.2, 0.6)
-    rounded(d, (bx - 120, by - 70, bx + 120, by + 50), mix(NAVY, CYAN, a), radius=30)
-    d.polygon([(bx - 40, by + 48), (bx - 80, by + 100), (bx + 10, by + 48)], fill=mix(NAVY, CYAN, a))
-    for i in range(3):
-        d.ellipse((bx - 60 + i * 60 - 12, by - 22, bx - 60 + i * 60 + 12, by + 2), fill=NAVY)
+    bx, by = W / 2, top + h + 110
+    d.rounded_rectangle((bx - 70, by - 40, bx + 70, by + 30), radius=18, outline=rgba(ACC, a), width=3)
+    line(d, [(bx - 30, by + 30), (bx - 46, by + 58), (bx - 6, by + 30)], ACC, 3, a)
+    for i in range(3): dot(d, bx - 34 + i * 34, by - 5, 6, ACC, a)
 
 
 def draw_end(img, d, args, t, dur, seed):
-    dust(d, t, seed)
     k = appear(t, 0.1, 0.8)
-    draw_block(d, "دیکھنے کا شکریہ!", W / 2, 240, 96, mix(NAVY, WHITE, k), 1500, 1)
-    pulse = 1 + 0.04 * math.sin(t * 5)
-    bw, bh = 300 * pulse, 70 * pulse
-    rounded(d, (W / 2 - bw, 520 - bh, W / 2 + bw, 520 + bh), mix(NAVY, (230, 33, 23), appear(t, 0.6, 0.6)), radius=int(bh))
-    d.text((W / 2, 520), "SUBSCRIBE", font=font(64, False, "black"), fill=WHITE, anchor="mm")
-    draw_block(d, "ہر روز ایک نیا سوال، ایک نیا جواب", W / 2, 640, 54, mix(NAVY, CYAN, appear(t, 1.0, 0.6)), 1500, 1)
+    draw_block(d, "دیکھنے کا شکریہ!", W / 2, 250, 92, mix(BG, TXT, k), 1500, 1)
+    a = appear(t, 0.6, 0.6)
+    pulse = 1 + 0.03 * math.sin(t * 4)
+    bw, bh = 250 * pulse, 56 * pulse
+    d.rounded_rectangle((W / 2 - bw, 520 - bh, W / 2 + bw, 520 + bh), radius=int(bh), fill=(220, 40, 40, int(230 * a)))
+    d.text((W / 2, 520), "SUBSCRIBE", font=font(52, False, "black"), fill=rgba(WHITE, a), anchor="mm")
+    draw_block(d, "ہر روز ایک نیا سوال، ایک نیا جواب", W / 2, 640, 50, mix(BG, ACC, appear(t, 1.0, 0.6)), 1500, 1)
 
 
 DRAWERS = {
@@ -531,3 +631,5 @@ DRAWERS = {
     "layers": draw_layers, "scatter": draw_scatter, "compare": draw_compare, "fact": draw_fact, "flow": draw_flow,
     "steps": draw_steps, "icon": draw_icon, "cycle": draw_cycle, "bars": draw_bars, "quiz": draw_quiz, "end": draw_end,
 }
+# Scenes that paint the whole picture themselves.
+FULL_BLEED = {"sky"}

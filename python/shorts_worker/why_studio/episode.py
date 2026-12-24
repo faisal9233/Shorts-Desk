@@ -138,7 +138,6 @@ class WhyEpisode:
         drawer = V.DRAWERS.get(scene["kind"])
         if scene["kind"] == "title": V.draw_title(layer, d, scene["args"], local, dur, scene["seed"], self.ep["title_ur"])
         elif drawer: drawer(layer, d, scene["args"], local, dur, scene["seed"])
-        if scene["kind"] != "sky": L.drop_shadow(frame, layer)
         frame.alpha_composite(layer)
         return L.camera(frame.convert("RGB"), local, dur, scene["seed"])
 
@@ -159,21 +158,21 @@ class WhyEpisode:
         return L.grain(img, int(t * FPS))
 
     def chrome(self, d, t):
-        d.text((48, 50), "EVERYDAY WHY", font=font(34, False, "black"), fill=V.CYAN, anchor="lm", stroke_width=4, stroke_fill=V.NAVY)
+        """Documentary furniture: a hairline progress bar, the chapter number and name, the channel mark."""
         start, name = self.chapter_at(t)
-        d.rectangle((0, 0, W, 8), fill=(30, 45, 85))
-        d.rectangle((0, 0, W * min(1, t / self.total), 8), fill=V.YELLOW)
+        index = max(i for i, mark in enumerate(self.chapter_marks) if mark[0] <= t) if self.chapter_marks[0][0] <= t else 0
+        d.rectangle((0, 0, W, 3), fill=(30, 40, 55))
+        d.rectangle((0, 0, W * min(1, t / self.total), 3), fill=V.ACC)
         for at, _ in self.chapter_marks[1:]:
             x = W * at / self.total
-            d.rectangle((x - 2, 0, x + 2, 14), fill=V.WHITE)
+            d.rectangle((x - 1, 0, x + 1, 8), fill=V.DIM)
+        if self.scene_at(t)["kind"] in ("title", "end"): return
         since = t - start
-        if since < 4.0 and self.scene_at(t)["kind"] not in ("title", "end"):
-            k = V.ease(since / 0.5) * (1 - V.ease((since - 3.4) / 0.6))
-            width, _ = measure(d, name, 46)
-            x1 = W - 40
-            x0 = x1 - width - 80
-            d.rounded_rectangle((x0 + (1 - k) * 300, 26, x1 + (1 - k) * 300, 112), radius=24, fill=V.mix(V.NAVY, V.YELLOW, k))
-            draw_block(d, name, x1 - 40 + (1 - k) * 300, 30, 46, V.NAVY, width + 10, 1, align="right")
+        k = V.ease(since / 0.6)
+        d.text((80, 64), f"{index + 1:02d}", font=font(30, False, "black"), fill=V.mix(V.BG, V.ACC, k), anchor="lm")
+        d.line([(124, 64), (124 + 56 * k, 64)], fill=V.mix(V.BG, V.DIM, k), width=2)
+        draw_block(d, name, W - 80, 40, 38, V.mix(V.BG, V.TXT, k), 900, 1, align="right")
+        d.text((80, 1040), "EVERYDAY WHY", font=font(20, False, "black"), fill=V.DIM, anchor="lm")
 
     def frame(self, n):
         return self.picture(n / FPS)
@@ -233,8 +232,8 @@ class WhyEpisode:
         text = self.ep.get("thumb_ur") or self.ep["title_ur"]
         top = 560 - block_height(d, text, 116, 980, 3) / 2
         draw_block(d, text, 1840, top, 116, V.YELLOW, 980, 3, align="right", stroke=6, stroke_fill=V.NAVY)
-        d.rounded_rectangle((60, 60, 520, 150), radius=30, fill=V.CYAN)
-        d.text((290, 105), "EVERYDAY WHY", font=font(46, False, "black"), fill=V.NAVY, anchor="mm")
+        d.rounded_rectangle((60, 60, 520, 150), radius=30, outline=V.ACC, width=4)
+        d.text((290, 105), "EVERYDAY WHY", font=font(46, False, "black"), fill=V.ACC, anchor="mm")
         img.resize((1280, 720), Image.LANCZOS).save(out_path, optimize=True)
         return out_path
 
@@ -308,6 +307,7 @@ _caption_layout = {}
 
 
 def draw_caption(d, text):
+    """Subtitles the documentary way: no box, white Nastaliq with a soft dark shadow underneath."""
     if text not in _caption_layout:
         size, lines = fit(d, text, CAPTION_SIZE, CAPTION_WIDTH, 2)
         width = balanced_width(d, text, size, CAPTION_WIDTH)
@@ -316,16 +316,21 @@ def draw_caption(d, text):
         _caption_layout[text] = (size, len(lines), width, widest)
     size, count, width, widest = _caption_layout[text]
     lh = line_height(size, is_urdu(text))
-    h = lh * count + 44
-    top = 1062 - h
-    box = (int(W / 2 - widest / 2 - 40), int(top), int(W / 2 + widest / 2 + 40), 1062)
+    h = lh * count
+    top = 1020 - h
     img = d._image
-    w, hh = box[2] - box[0], box[3] - box[1]
-    mask = L._shapes.get_or(("caption", w, hh), lambda: L._aa_round_mask(w, hh, 26))
-    region = img.crop(box)
-    glass = Image.blend(region, Image.new("RGB", region.size, (4, 8, 22)), 0.8)
-    img.paste(glass, box[:2], mask)
-    draw_block(d, text, W / 2, top + 26, size, V.WHITE, width + 2, 2)
+    shadow = L._shapes.get_or(("subshadow", text), lambda: _caption_shadow(text, size, width, widest, h))
+    img.paste((0, 0, 0), (int(W / 2 - shadow.width / 2), int(top - 40)), shadow)
+    draw_block(d, text, W / 2, top, size, V.TXT, width + 2, 2)
+
+
+def _caption_shadow(text, size, width, widest, h):
+    pad = 40
+    m = Image.new("L", (int(widest + 2 * pad + 40), int(h + 2 * pad)), 0)
+    md = ImageDraw.Draw(m)
+    draw_block(md, text, m.width / 2, pad, size, 255, width + 2, 2)
+    m = m.filter(ImageFilter.GaussianBlur(9))
+    return m.point(lambda v: min(255, int(v * 2.2)))
 
 
 def background_music(seconds, seed=1, sr=SR):
