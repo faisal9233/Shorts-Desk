@@ -7,7 +7,7 @@ The token is only sent to the desk, never printed.
 """
 import argparse, importlib, json, os, subprocess, sys, time, traceback, urllib.request
 
-PACKAGES = {"numpy": "numpy", "PIL": "pillow", "kokoro_onnx": "kokoro-onnx"}
+PACKAGES = {"numpy": "numpy", "PIL": "pillow", "scipy": "scipy", "kokoro_onnx": "kokoro-onnx"}
 API = "/api/why/worker"
 
 
@@ -81,9 +81,12 @@ def main(argv=None):
         from .episode import WhyEpisode, quality_check
         ep = WhyEpisode(job, work, os.path.join(args.root, "data", "voices", "kokoro"), progress=lambda stage, pct, msg: rep.progress(stage, pct, msg))
         ep.narrate()
+        credits = ep.prepare_photos()
+        if any(s["kind"] == "photo" for s in ep.scenes):
+            rep.send("voice", "active", f"Downloaded {len(credits)} freely licensed photos from Wikimedia Commons.")
         ep.mix_audio()
         rep.send("voice", "done", f"Recorded the Urdu narration (voice Alpha). The video is {ep.total / 60:.1f} minutes.")
-        rep.send("animation", "active", "Drawing the diagrams and the Urdu captions.")
+        rep.send("animation", "active", "Drawing the pictures, maps and the Urdu captions.")
         thumb = ep.thumbnail(os.path.join(work, "thumbnail.png"))
         video = ep.render(os.path.join(work, "video.mp4"))
         rep.send("animation", "done", f"Rendered the 1920x1080 video ({ep.total / 60:.1f} minutes).")
@@ -101,7 +104,9 @@ def main(argv=None):
             passed += f" A {end - start:.0f}-second Short is ready too."
         except Exception as error:
             print(f"The Short was not made: {type(error).__name__}: {error}", flush=True)
-        rep.send("quality", "done", passed, video={"file": os.path.basename(video), "seconds": qc["seconds"]})
+        lines = [f"{c['title'].replace('File:', '')}: {c['artist']}, {c['licence']}, {c['page']}" for c in credits]
+        lines = [line[:300] for line in lines]
+        rep.send("quality", "done", passed, video={"file": os.path.basename(video), "seconds": qc["seconds"]}, **({"credits": lines} if lines else {}))
         for spare in ("mix.m4a",):
             try: os.remove(os.path.join(work, spare))
             except OSError: pass

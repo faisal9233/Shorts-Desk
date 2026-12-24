@@ -66,7 +66,7 @@ export const MARKETING_TRIES = 6;
 type Started = { pid: number; at: number; starts: number };
 type Status = { state: "done" | "failed"; at?: number; video?: string; thumbnail?: string; short?: string; chapters?: Chapter[]; seconds?: number; reason?: string };
 type LaptopJobFile = { runId: string; day?: string; topic?: { no: number } } & Record<string, unknown>;
-type LaptopRunReport = { runId: string; day: string; topicNo: number; state: "rendering" | "made" | "published" | "failed"; seconds?: number; youtubeUrl?: string; facebookUrl?: string; shortUrl?: string };
+type LaptopRunReport = { runId: string; day: string; topicNo: number; state: "rendering" | "made" | "published" | "failed"; title?: string; seconds?: number; youtubeUrl?: string; facebookUrl?: string; shortUrl?: string };
 type Published = { at: number; final: boolean; marketingTries?: number; results: Array<{ platform: string; ok: boolean; message: string; url?: string }> };
 
 export type SpawnRender = (input: { command: string[]; cwd: string; env: NodeJS.ProcessEnv; logFile: string }) => number | null;
@@ -250,7 +250,8 @@ export async function tickStudio(input: {
         (published?.results || []).filter((result) => result.ok && result.url).map((result) => [result.platform === "marketing" ? "shortUrl" : `${result.platform}Url`, result.url]),
       );
       const state = status?.state === "failed" ? "failed" : status?.state === "done" ? (published?.final ? "published" : "made") : "rendering";
-      known.push({ dir: runDir, job, laptop: { runId, day: job.day, topicNo: job.topic.no, state, ...(status?.seconds ? { seconds: status.seconds } : {}), ...urls } });
+      const title = (job.episode as { title_ur?: unknown } | undefined)?.title_ur;
+      known.push({ dir: runDir, job, laptop: { runId, day: job.day, topicNo: job.topic.no, state, ...(typeof title === "string" ? { title: title.slice(0, 200) } : {}), ...(status?.seconds ? { seconds: status.seconds } : {}), ...urls } });
     }
   }
 

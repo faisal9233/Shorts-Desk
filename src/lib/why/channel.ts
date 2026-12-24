@@ -22,7 +22,7 @@ export const kidsYoutubeId = () => read(WHY_ENV.kidsYoutube);
 export function ensureWhyChannel(store: ShortsStore) {
   const found = store.listChannels().find((channel) => channel.name === WHY_CHANNEL_NAME);
   if (found) return found;
-  const made = store.createChannel({ name: WHY_CHANNEL_NAME, niche: "everyday science explainers", dailyTarget: 1 });
+  const made = store.createChannel({ name: WHY_CHANNEL_NAME, niche: "Urdu documentaries about places of the world", dailyTarget: 1 });
   if (!made.ok) throw new Error(made.reason);
   return made.channel;
 }

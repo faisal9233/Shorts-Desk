@@ -79,3 +79,38 @@ class WhyStudioTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class DocumentaryTest(unittest.TestCase):
+    def test_photo_scenes_use_downloaded_photos_or_fall_back_to_drawings(self):
+        import tempfile
+        from PIL import Image
+        tmp = tempfile.mkdtemp(prefix="why-doc-")
+        e = pilot(tmp)
+        self.assertTrue(e.doc)
+        photo = os.path.join(tmp, "p.jpg")
+        Image.new("RGB", (2400, 1400), (120, 90, 60)).save(photo)
+        from shorts_worker.why_studio import photos
+        calls = []
+
+        def fake_fetch(query, folder, pick=0, log=print):
+            calls.append(query)
+            if "Badshahi" in query: return photo, {"title": "File:B.jpg", "artist": "A", "licence": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:B.jpg"}
+            return None, None
+        real, photos.fetch = photos.fetch, fake_fetch
+        try:
+            credits = e.prepare_photos()
+        finally:
+            photos.fetch = real
+        self.assertTrue(calls)
+        self.assertTrue(credits)
+        for scene in [s for s in e.scenes if s["kind"] == "photo"]:
+            img = e.picture(scene["t0"] + 3)
+            self.assertEqual(img.size, (1920, 1080))
+            self.assertGreater(np.asarray(img).std(), 3)
+
+    def test_suspense_score_has_booms_at_chapters(self):
+        from shorts_worker.why_studio.suspense import suspense_score
+        bed, fx = suspense_score(40, [0, 20], [10], sr=8000)
+        self.assertEqual(len(bed), 40 * 8000)
+        self.assertGreater(np.abs(fx[20 * 8000: 21 * 8000]).max(), 0.5)

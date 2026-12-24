@@ -19,7 +19,7 @@ import {
   whyTodayView,
   type WhyEnv,
 } from "@/lib/why/engine";
-import { whyFacebookCaption, whyMeta } from "@/lib/why/meta";
+import { whyFacebookCaption, whyMeta, withPhotoCredits } from "@/lib/why/meta";
 
 const ENV: WhyEnv = { youtubeConnected: true, facebookConnected: true, workerOnline: true };
 const DAY1 = new Date("2026-12-23T06:00:00Z");
@@ -52,15 +52,22 @@ describe("Everyday Why topics and scripts", () => {
     expect(new Set(WHY_TOPICS.map((topic) => topic.category)).size).toBeGreaterThanOrEqual(30);
   });
 
-  it("the pilot is written in Urdu and Devanagari, line by line, with real sources and 8+ minutes", () => {
-    expect(WHY_TOPICS[0].title).toBe("Why does the sky look blue?");
+  it("the pilot is a Lahore documentary in Urdu and Devanagari, line by line, with real sources", () => {
+    expect(WHY_TOPICS[0].title).toBe("Lahore, Pakistan");
+    expect(WHY_TOPICS.length).toBeGreaterThan(5000);
+    expect(new Set(WHY_TOPICS.map((topic) => topic.title)).size).toBe(WHY_TOPICS.length);
     const episode = whyEpisodeFor(1)!;
-    expect(episode.title_ur).toBe("آسمان نیلا کیوں ہے؟");
-    expect(episode.minutes).toBeGreaterThanOrEqual(8);
+    expect(episode.title_ur).toBe("لاہور: ایک شہر، ہزار راز");
+    expect(episode.style).toBe("documentary");
+    expect(episode.words).toBeGreaterThan(1000);
     expect(episode.sources.length).toBeGreaterThanOrEqual(2);
     for (const source of episode.sources) expect(source.url).toMatch(/^https:\/\//);
     const lines = episode.chapters.flatMap((chapter) => chapter.scenes.flatMap((scene) => scene.lines));
-    expect(lines.length).toBeGreaterThan(80);
+    expect(lines.length).toBeGreaterThan(70);
+    const photos = episode.chapters.flatMap((chapter) => chapter.scenes).filter((scene) => scene.visual.kind === "photo");
+    expect(photos.length).toBeGreaterThan(5);
+    // Each photo scene has a drawing to fall back to when the laptop is offline.
+    for (const scene of photos) expect(scene.visual.args[3]).toBeTruthy();
     for (const line of lines) {
       expect(line.ur).toMatch(/[\u0600-\u06ff]/);
       expect(line.hi).toMatch(/[\u0900-\u097f]/);
@@ -71,7 +78,12 @@ describe("Everyday Why topics and scripts", () => {
     const meta = whyMeta(WHY_TOPICS[0], whyEpisodeFor(1)!);
     expect(meta.title.length).toBeLessThanOrEqual(100);
     expect(meta.description).toContain("ذرائع");
-    expect(meta.description).toContain("https://spaceplace.nasa.gov/blue-sky/");
+    expect(meta.description).toContain("https://whc.unesco.org/en/list/171");
+    expect(meta.description).not.toMatch(/سائنس/);
+    const credited = withPhotoCredits(meta, ["Badshahi Mosque.jpg: Someone, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Badshahi_Mosque.jpg"]);
+    expect(credited.description).toContain("CC BY-SA 4.0");
+    expect(withPhotoCredits(credited, ["Another.jpg: X, CC0, https://commons.wikimedia.org/wiki/File:Another.jpg"]).description).toBe(credited.description);
+    expect(credited.description.length).toBeLessThanOrEqual(5000);
     expect(meta.description).not.toMatch(/made for kids|faisal/i);
     expect(meta.hashtags).toContain("#EverydayWhy");
     const caption = whyFacebookCaption(meta, "https://www.youtube.com/watch?v=abc");
@@ -86,7 +98,7 @@ describe("Everyday Why daily run", () => {
     expect(started.run?.topicNo).toBe(1);
     expect(startWhyToday(db, ENV, DAY1).duplicate).toBe(true);
     const job = claimWhyJob(db, DAY1)!;
-    expect(job.episode.title_ur).toBe("آسمان نیلا کیوں ہے؟");
+    expect(job.episode.title_ur).toBe("لاہور: ایک شہر، ہزار راز");
     expect(job.meta?.title).toBeTruthy();
     expect(claimWhyJob(db, DAY1)).toBeNull();
     // Topic 2 has no written script yet, so the next day starts nothing and says why.
@@ -129,7 +141,10 @@ describe("Everyday Why daily run", () => {
     db.close();
     rmSync(process.env.SHORTS_WHY_DB!, { force: true });
     db = openWhyDb();
-    const laptop = { runId: run.id, day: run.dayKey, topicNo: 1, state: "made" as const, seconds: 700 };
+    // A run from the old science list (another title, or none) is not taken back as Lahore.
+    expect(restoreWhyRun(db, { runId: run.id, day: run.dayKey, topicNo: 1, state: "made" as const, seconds: 700 }, DAY1)).toBe(false);
+    expect(restoreWhyRun(db, { runId: run.id, day: run.dayKey, topicNo: 1, state: "made" as const, title: "آسمان نیلا کیوں ہے؟" }, DAY1)).toBe(false);
+    const laptop = { runId: run.id, day: run.dayKey, topicNo: 1, state: "made" as const, title: "لاہور: ایک شہر، ہزار راز", seconds: 700 };
     expect(restoreWhyRun(db, laptop, DAY1)).toBe(true);
     const back = getWhyRun(db, run.id)!;
     expect(back.status).toBe("made");

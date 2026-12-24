@@ -5,7 +5,7 @@ import { WHY_CHANNEL_NAME } from "./channel";
 
 /** Title, description, tags and hashtags for an Everyday Why video. The words come from the written script. */
 
-export const WHY_HASHTAGS = ["#EverydayWhy", "#ScienceInUrdu", "#UrduScience"];
+export const WHY_HASHTAGS = ["#EverydayWhy", "#UrduDocumentary", "#History"];
 
 function hashtag(text: string) {
   return `#${text.replace(/[^A-Za-z0-9]+/g, "")}`;
@@ -29,9 +29,9 @@ export function whyMeta(topic: WhyTopic, episode: WhyEpisode): VideoMeta {
     "ذرائع (Sources):",
     ...episode.sources.map((source) => `• ${source.name}: ${source.url}`),
     "",
-    `${WHY_CHANNEL_NAME}: روزمرہ چیزوں کے پیچھے چھپی سائنس، آسان اردو میں۔ ہر روز ایک نیا سوال۔`,
-    "آواز کمپیوٹر سے بنائی گئی ہے (Kokoro text-to-speech)۔ تصویریں اور موسیقی اسی چینل کی اپنی بنائی ہوئی ہیں۔",
-    `${topic.title} — explained in Urdu.`,
+    `${WHY_CHANNEL_NAME}: دنیا کے شہروں اور جگہوں کی کہانیاں اور راز، اردو میں۔ ہر روز ایک نئی جگہ۔`,
+    "آواز کمپیوٹر سے بنائی گئی ہے (Kokoro text-to-speech)۔ موسیقی، نقشے اور گرافکس اسی چینل کے اپنے بنائے ہوئے ہیں۔ تصویریں Wikimedia Commons سے، آزاد لائسنس کے ساتھ؛ ہر تصویر کا کریڈٹ اسکرین پر اور نیچے دیا گیا ہے۔",
+    `${topic.title}: history, mysteries and landmarks, a documentary in Urdu.`,
     "",
     hashtags.join(" "),
   ].join("\n");
@@ -42,14 +42,14 @@ export function whyMeta(topic: WhyTopic, episode: WhyEpisode): VideoMeta {
     .filter((word) => word.length > 3 && !["does", "what", "when", "where", "which", "there", "their", "they", "have", "with", "from", "into", "that", "this"].includes(word));
   const tags = [
     WHY_CHANNEL_NAME,
-    "science in urdu",
-    "urdu science",
-    "سائنس",
+    "urdu documentary",
+    "history in urdu",
+    "تاریخ",
     topic.category.toLowerCase(),
     topic.title.toLowerCase().replace(/[?]/g, ""),
     ...words,
-    "everyday science",
-    "why",
+    "travel documentary",
+    "city history",
   ].filter((tag, index, all) => all.indexOf(tag) === index);
   const kept = youtubeTags(tags);
   return { title: episode.title.slice(0, 100), description: description.slice(0, 4900), tags: kept, hashtags };
@@ -58,7 +58,7 @@ export function whyMeta(topic: WhyTopic, episode: WhyEpisode): VideoMeta {
 export function whyPlaylist(topic: WhyTopic) {
   return {
     title: `${topic.category} | ${WHY_CHANNEL_NAME} (Urdu)`.slice(0, 150),
-    description: `${WHY_CHANNEL_NAME}: every ${topic.category} video, explained in Urdu. A new question every day.`,
+    description: `${WHY_CHANNEL_NAME}: documentaries in Urdu about the cities and places of ${topic.category}. A new place every day.`,
   };
 }
 
@@ -70,7 +70,7 @@ export function whyShortMeta(topic: WhyTopic, episode: WhyEpisode, meta: VideoMe
     "",
     `پوری ویڈیو یہاں دیکھیں: ${videoUrl}`,
     "",
-    `${WHY_CHANNEL_NAME} کو سبسکرائب کیجیے، ہر روز ایک نیا سوال۔`,
+    `${WHY_CHANNEL_NAME} کو سبسکرائب کیجیے، ہر روز ایک نئی جگہ، ایک نیا راز۔`,
     "",
     ["#shorts", ...meta.hashtags].slice(0, 5).join(" "),
   ].join("\n");
@@ -78,6 +78,19 @@ export function whyShortMeta(topic: WhyTopic, episode: WhyEpisode, meta: VideoMe
 }
 
 export const WHY_LABELS = { chaptersLabel: "ابواب:", moreLabel: "اسی طرح کی مزید ویڈیوز:", shortLabel: "⏱ ایک منٹ میں:" };
+
+/** The photo credits the laptop found, added once to the description (YouTube allows 5,000 characters). */
+export function withPhotoCredits(meta: VideoMeta, credits: string[]): VideoMeta {
+  const label = "تصویروں کے کریڈٹ (Photo credits):";
+  const unique = credits.filter((line, index, all) => line.trim() && all.indexOf(line) === index);
+  if (!unique.length || meta.description.includes(label)) return meta;
+  let description = `${meta.description}\n\n${label}`;
+  for (const line of unique) {
+    if (description.length + line.length + 3 > 4900) break;
+    description += `\n• ${line}`;
+  }
+  return { ...meta, description };
+}
 
 /** The Facebook post: the description, the YouTube link, then the hashtags once at the end. */
 export function whyFacebookCaption(meta: VideoMeta, youtubeUrl?: string) {

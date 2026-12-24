@@ -2,15 +2,18 @@ import episodesJson from "./episodes.json";
 import topicsJson from "./topics.json";
 
 /**
- * Everyday Why's topic list and its written scripts, both built by scripts/build-why.py
- * from content/why. A topic gets a video only once its script is written (with sources).
+ * Everyday Why's topic list (places of the world, Lahore first) and its written scripts, both built by
+ * scripts/build-why-places.py from Natural Earth and src/lib/why/places. A place gets a video only once
+ * its script is written (with sources).
  */
 
-export type WhyTopic = { no: number; title: string; category: string };
-export type WhyLine = { ur: string; hi: string };
+export type WhyTopic = { no: number; title: string; category: string; lat?: number; lon?: number };
+export type WhyLine = { ur: string; hi: string; speed?: number; pause?: number; hit?: boolean };
 export type WhyScene = { visual: { kind: string; args: string[] }; lines: WhyLine[] };
 export type WhyEpisode = {
   no: number;
+  place?: string;
+  style?: string;
   title: string;
   title_ur: string;
   category: string;

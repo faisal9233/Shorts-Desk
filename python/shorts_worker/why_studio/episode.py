@@ -11,6 +11,7 @@ from PIL import Image, ImageDraw, ImageFilter
 from .. import kokoro_voice
 from . import look as L
 from . import visuals as V
+from .suspense import suspense_score
 from .text import block_height, draw_block, fit, font, is_urdu, line_height, measure, wrap
 
 W, H, FPS = 1920, 1080, 30
@@ -22,6 +23,8 @@ CAPTION_SIZE, CAPTION_WIDTH = 50, 1640
 MIN_SECONDS = 480
 SHORT_MAX = 58.0
 CROSSFADE = 0.5
+# Documentary episodes ("style": "documentary"): slower, with room to breathe and a card on each chapter.
+DOC_SPEED, DOC_CHAPTER_GAP, DOC_CARD, DOC_QUESTION_PAUSE = 0.9, 1.3, 2.8, 0.45
 
 
 class WhyEpisode:
@@ -31,6 +34,7 @@ class WhyEpisode:
         self.dir = workdir
         self.voice_dir = voice_dir
         self.progress = progress
+        self.doc = self.ep.get("style") == "documentary"
         os.makedirs(workdir, exist_ok=True)
 
     # ------------------------------------------------------------ voice and timeline
@@ -52,7 +56,8 @@ class WhyEpisode:
             if os.path.exists(path):
                 clip = np.load(path)
             else:
-                clip = kokoro_voice.speak(self.voice_dir, line["hi"], voice=VOICE, speed=SPEED, log=lambda m: self.progress("voice", 0, m))
+                speed = line.get("speed", DOC_SPEED if self.doc else SPEED)
+                clip = kokoro_voice.speak(self.voice_dir, line["hi"], voice=self.ep.get("voice", VOICE), speed=speed, log=lambda m: self.progress("voice", 0, m))
                 if len(clip) < SR * 0.2: raise RuntimeError(f"The voice came out empty for: {line['ur'][:40]}")
                 np.save(path, clip)
             self.clips[(ci, si, li)] = clip
@@ -63,25 +68,48 @@ class WhyEpisode:
     def layout(self):
         """Places every voice clip, caption and scene on one timeline."""
         t = 0.0
-        self.scenes, self.captions, self.voice_at, self.chapter_marks = [], [], [], []
+        self.scenes, self.captions, self.voice_at, self.chapter_marks, self.hits = [], [], [], [], []
         for ci, chapter in enumerate(self.ep["chapters"]):
-            if ci: t += CHAPTER_GAP
+            if ci: t += DOC_CHAPTER_GAP if self.doc else CHAPTER_GAP
             self.chapter_marks.append((t, chapter["name"]))
             for si, scene in enumerate(chapter["scenes"]):
                 start = t
                 kind = scene["visual"]["kind"]
                 if kind == "title": t += LEAD
+                if self.doc and ci and si == 0: t += DOC_CARD
                 for li, line in enumerate(scene["lines"]):
                     clip = self.clips[(ci, si, li)]
                     length = len(clip) / SR
                     self.voice_at.append((t, (ci, si, li)))
+                    if line.get("hit"): self.hits.append(max(0.0, t - 0.15))
                     self.captions.extend(caption_chunks(line["ur"], t, t + length))
-                    t += length + GAP
+                    pause = line.get("pause", DOC_QUESTION_PAUSE if self.doc and line["ur"].rstrip().endswith(("؟", "?", "…", "...")) else 0.0)
+                    t += length + GAP + pause
                 if kind == "end": t += END
                 else: t += SCENE_GAP
-                self.scenes.append({"t0": start, "t1": t, "kind": kind, "args": scene["visual"]["args"], "chapter": ci, "seed": ci * 31 + si * 7 + 5, "i": len(self.scenes)})
+                self.scenes.append({"t0": start, "t1": t, "kind": kind, "args": scene["visual"]["args"], "chapter": ci, "seed": ci * 31 + si * 7 + 5, "i": len(self.scenes),
+                                    "card": self.doc and ci > 0 and si == 0})
         self.total = t + 0.4
         self.scenes[-1]["t1"] = self.total
+
+    def prepare_photos(self):
+        """Downloads the real photos the script asks for (kept on disk) and notes their credits."""
+        from . import photos
+        folder = os.path.join(self.dir, "photos")
+        self.credits = []
+        todo = [s for s in self.scenes if s["kind"] == "photo" and not s["args"][0].startswith("[")]
+        for n, scene in enumerate(todo):
+            shots = []
+            for j, query in enumerate(q.strip() for q in scene["args"][0].split("||")):
+                pick = 0
+                if "#" in query: query, pick = query.split("#", 1)[0].strip(), int(query.split("#", 1)[1])
+                path, credit = photos.fetch(query, folder, pick, log=lambda m: self.progress("photos", 0, m))
+                if path:
+                    shots.append({"path": path, "credit": photos.credit_line(credit)})
+                    self.credits.append({"title": credit["title"], "artist": credit["artist"], "licence": credit["licence"], "page": credit["page"]})
+            scene["args"] = [json.dumps(shots, ensure_ascii=False)] + list(scene["args"][1:]) if shots else ["-"] + list(scene["args"][1:])
+            self.progress("photos", int((n + 1) * 100 / max(1, len(todo))), f"Found photos for {n + 1} of {len(todo)} scenes.")
+        return self.credits
 
     # ------------------------------------------------------------ sound
     def mix_audio(self):
@@ -93,15 +121,20 @@ class WhyEpisode:
             voice[i:i + len(clip)] += clip[: max(0, n - i)]
         peak = np.max(np.abs(voice)) or 1.0
         voice = voice / peak * 0.85
-        music = background_music(n / SR, seed=int(self.ep["no"]))
-        music = np.pad(music, (0, max(0, n - len(music))))[:n]
+        if self.doc: voice = documentary_voice(voice, self.dir)
+        if self.doc:
+            bed, fx = suspense_score(n / SR, [m[0] for m in self.chapter_marks], getattr(self, "hits", []), seed=int(self.ep.get("no", 1)), sr=SR)
+        else:
+            bed, fx = background_music(n / SR, seed=int(self.ep["no"])), np.zeros(n, np.float32)
+        music = np.pad(bed, (0, max(0, n - len(bed))))[:n]
+        fx = np.pad(fx, (0, max(0, n - len(fx))))[:n]
         # Duck the music under speech: quiet while talking, a little louder in the pauses.
         env = np.abs(voice)
         win = int(SR * 0.25)
         env = np.convolve(env, np.ones(win) / win, mode="same")
         env = np.clip(env / (np.percentile(env[env > 0], 90) if np.any(env > 0) else 1), 0, 1)
-        gain = 0.16 - 0.10 * env
-        mixed = voice + music * gain
+        gain = (0.30 - 0.19 * env) if self.doc else (0.16 - 0.10 * env)
+        mixed = voice + music * gain + fx * (0.75 - 0.4 * env)
         mixed = np.clip(mixed / max(1.0, np.max(np.abs(mixed)) / 0.95), -1, 1)
         raw = os.path.join(self.dir, "mix_raw.wav")
         write_wav(raw, mixed, SR)
@@ -138,7 +171,6 @@ class WhyEpisode:
         drawer = V.DRAWERS.get(scene["kind"])
         if scene["kind"] == "title": V.draw_title(layer, d, scene["args"], local, dur, scene["seed"], self.ep["title_ur"])
         elif drawer: drawer(layer, d, scene["args"], local, dur, scene["seed"])
-        if scene["kind"] != "sky": L.drop_shadow(frame, layer)
         frame.alpha_composite(layer)
         return L.camera(frame.convert("RGB"), local, dur, scene["seed"])
 
@@ -150,7 +182,9 @@ class WhyEpisode:
             prev = self.scenes[scene["i"] - 1]
             before = self.scene_frame(prev, prev["t1"] - prev["t0"] + local)
             img = Image.blend(before, img, V.ease(local / CROSSFADE))
-        img = L.vignette(L.grade(L.bloom(img)))
+        if scene.get("card") and local < DOC_CARD + 0.6:
+            img = self.chapter_card(img, scene["chapter"], local)
+        img = L.vignette(L.grade(img if scene["kind"] == "photo" else L.bloom(img)))
         d = ImageDraw.Draw(img)
         if chrome: self.chrome(d, t)
         if captions:
@@ -158,22 +192,37 @@ class WhyEpisode:
             if text: draw_caption(d, text)
         return L.grain(img, int(t * FPS))
 
+    def chapter_card(self, img, chapter, local):
+        """The opening card of a chapter: its number and name over a darkened frame, then it gives way."""
+        fade_in, fade_out = V.ease(local / 0.35), 1 - V.ease((local - DOC_CARD + 0.2) / 0.8)
+        k = min(fade_in, fade_out)
+        if k <= 0: return img
+        dark = Image.new("RGB", img.size, V.BG)
+        out = Image.blend(img, dark, 0.92 * k)
+        d = ImageDraw.Draw(out)
+        name = self.ep["chapters"][chapter]["name"]
+        grow = V.ease((local - 0.2) / 1.2)
+        d.text((W / 2, 380), f"{chapter + 1:02d}", font=font(120, False, "black"), fill=V.mix(V.BG, V.ACC, k), anchor="mm")
+        d.line([(W / 2 - 220 * grow, 470), (W / 2 + 220 * grow, 470)], fill=V.mix(V.BG, V.DIM, k), width=2)
+        draw_block(d, name, W / 2, 500, 88, V.mix(V.BG, V.TXT, k * V.ease((local - 0.3) / 0.6)), 1500, 1)
+        return out
+
     def chrome(self, d, t):
-        d.text((48, 50), "EVERYDAY WHY", font=font(34, False, "black"), fill=V.CYAN, anchor="lm", stroke_width=4, stroke_fill=V.NAVY)
+        """Documentary furniture: a hairline progress bar, the chapter number and name, the channel mark."""
         start, name = self.chapter_at(t)
-        d.rectangle((0, 0, W, 8), fill=(30, 45, 85))
-        d.rectangle((0, 0, W * min(1, t / self.total), 8), fill=V.YELLOW)
+        index = max(i for i, mark in enumerate(self.chapter_marks) if mark[0] <= t) if self.chapter_marks[0][0] <= t else 0
+        d.rectangle((0, 0, W, 3), fill=(30, 40, 55))
+        d.rectangle((0, 0, W * min(1, t / self.total), 3), fill=V.ACC)
         for at, _ in self.chapter_marks[1:]:
             x = W * at / self.total
-            d.rectangle((x - 2, 0, x + 2, 14), fill=V.WHITE)
+            d.rectangle((x - 1, 0, x + 1, 8), fill=V.DIM)
+        if self.scene_at(t)["kind"] in ("title", "end"): return
         since = t - start
-        if since < 4.0 and self.scene_at(t)["kind"] not in ("title", "end"):
-            k = V.ease(since / 0.5) * (1 - V.ease((since - 3.4) / 0.6))
-            width, _ = measure(d, name, 46)
-            x1 = W - 40
-            x0 = x1 - width - 80
-            d.rounded_rectangle((x0 + (1 - k) * 300, 26, x1 + (1 - k) * 300, 112), radius=24, fill=V.mix(V.NAVY, V.YELLOW, k))
-            draw_block(d, name, x1 - 40 + (1 - k) * 300, 30, 46, V.NAVY, width + 10, 1, align="right")
+        k = V.ease(since / 0.6)
+        d.text((80, 64), f"{index + 1:02d}", font=font(30, False, "black"), fill=V.mix(V.BG, V.ACC, k), anchor="lm")
+        d.line([(124, 64), (124 + 56 * k, 64)], fill=V.mix(V.BG, V.DIM, k), width=2)
+        draw_block(d, name, W - 80, 40, 38, V.mix(V.BG, V.TXT, k), 900, 1, align="right")
+        d.text((80, 1040), "EVERYDAY WHY", font=font(20, False, "black"), fill=V.DIM, anchor="lm")
 
     def frame(self, n):
         return self.picture(n / FPS)
@@ -221,7 +270,7 @@ class WhyEpisode:
         return [{"at": at, "name": name} for at, name in kept] if len(kept) >= 3 else []
 
     def thumbnail(self, out_path):
-        pick = next((s for s in self.scenes if s["kind"] in ("sky", "spectrum", "compare", "scatter", "wave")), self.scenes[0])
+        pick = next((s for s in self.scenes if s["kind"] in ("photo", "monument", "sky", "spectrum", "compare", "scatter", "wave")), self.scenes[0])
         img = self.picture(pick["t0"] + min(4.0, (pick["t1"] - pick["t0"]) * 0.6), captions=False, chrome=False)
         img = img.crop((420, 0, W, H)).resize((W - 420, H))
         canvas = Image.new("RGB", (W, H), V.NAVY); canvas.paste(img, (-60, 0)); img = canvas
@@ -233,8 +282,8 @@ class WhyEpisode:
         text = self.ep.get("thumb_ur") or self.ep["title_ur"]
         top = 560 - block_height(d, text, 116, 980, 3) / 2
         draw_block(d, text, 1840, top, 116, V.YELLOW, 980, 3, align="right", stroke=6, stroke_fill=V.NAVY)
-        d.rounded_rectangle((60, 60, 520, 150), radius=30, fill=V.CYAN)
-        d.text((290, 105), "EVERYDAY WHY", font=font(46, False, "black"), fill=V.NAVY, anchor="mm")
+        d.rounded_rectangle((60, 60, 520, 150), radius=30, outline=V.ACC, width=4)
+        d.text((290, 105), "EVERYDAY WHY", font=font(46, False, "black"), fill=V.ACC, anchor="mm")
         img.resize((1280, 720), Image.LANCZOS).save(out_path, optimize=True)
         return out_path
 
@@ -308,6 +357,7 @@ _caption_layout = {}
 
 
 def draw_caption(d, text):
+    """Subtitles the documentary way: no box, white Nastaliq with a soft dark shadow underneath."""
     if text not in _caption_layout:
         size, lines = fit(d, text, CAPTION_SIZE, CAPTION_WIDTH, 2)
         width = balanced_width(d, text, size, CAPTION_WIDTH)
@@ -316,16 +366,21 @@ def draw_caption(d, text):
         _caption_layout[text] = (size, len(lines), width, widest)
     size, count, width, widest = _caption_layout[text]
     lh = line_height(size, is_urdu(text))
-    h = lh * count + 44
-    top = 1062 - h
-    box = (int(W / 2 - widest / 2 - 40), int(top), int(W / 2 + widest / 2 + 40), 1062)
+    h = lh * count
+    top = 1020 - h
     img = d._image
-    w, hh = box[2] - box[0], box[3] - box[1]
-    mask = L._shapes.get_or(("caption", w, hh), lambda: L._aa_round_mask(w, hh, 26))
-    region = img.crop(box)
-    glass = Image.blend(region, Image.new("RGB", region.size, (4, 8, 22)), 0.8)
-    img.paste(glass, box[:2], mask)
-    draw_block(d, text, W / 2, top + 26, size, V.WHITE, width + 2, 2)
+    shadow = L._shapes.get_or(("subshadow", text), lambda: _caption_shadow(text, size, width, widest, h))
+    img.paste((0, 0, 0), (int(W / 2 - shadow.width / 2), int(top - 40)), shadow)
+    draw_block(d, text, W / 2, top, size, V.TXT, width + 2, 2)
+
+
+def _caption_shadow(text, size, width, widest, h):
+    pad = 40
+    m = Image.new("L", (int(widest + 2 * pad + 40), int(h + 2 * pad)), 0)
+    md = ImageDraw.Draw(m)
+    draw_block(md, text, m.width / 2, pad, size, 255, width + 2, 2)
+    m = m.filter(ImageFilter.GaussianBlur(9))
+    return m.point(lambda v: min(255, int(v * 2.2)))
 
 
 def background_music(seconds, seed=1, sr=SR):
@@ -363,6 +418,21 @@ def background_music(seconds, seed=1, sr=SR):
                 if start < n: out[start:e] += note[: e - start]
         pos += len(b); k += 1
     return out / (np.max(np.abs(out)) or 1)
+
+
+def documentary_voice(voice, workdir):
+    """A broadcast voice chain: clean the lows, a little warmth and presence, gentle compression and a small room."""
+    raw, done = os.path.join(workdir, "voice_raw.wav"), os.path.join(workdir, "voice_doc.wav")
+    write_wav(raw, voice, SR)
+    chain = ("highpass=f=75,equalizer=f=170:t=q:w=1.2:g=2.5,equalizer=f=3200:t=q:w=1.5:g=2,"
+             "acompressor=threshold=-20dB:ratio=3:attack=8:release=150:makeup=2,aecho=0.85:0.45:32|57:0.10|0.06")
+    res = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af", chain, "-ar", str(SR), "-ac", "1", done], capture_output=True, text=True)
+    if res.returncode != 0: raise RuntimeError("FFmpeg could not finish the voice: " + res.stderr[-300:])
+    with wave.open(done) as w:
+        out = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
+    os.remove(raw); os.remove(done)
+    out = np.pad(out, (0, max(0, len(voice) - len(out))))[: len(voice)]
+    return out / (np.max(np.abs(out)) or 1) * 0.85
 
 
 def write_wav(path, samples, sr):

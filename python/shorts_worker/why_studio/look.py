@@ -1,7 +1,7 @@
 """The cinematic finish of Everyday Why: depth, light and texture laid over the drawn diagrams.
 
 Everything here is made on the laptop with numpy and Pillow; nothing is downloaded. The slow parts
-(the backdrop, the bokeh, the vignette, the grain, shapes and shading) are built once and reused, so
+(the backdrop, the vignette, the grain, shapes and shading) are built once and reused, so
 a frame costs only a few image operations.
 """
 import math, random
@@ -48,44 +48,23 @@ def _cached(key, make):
 
 # ------------------------------------------------------------------ backdrop
 def _backdrop_base():
-    """Deep blue studio: a vertical ramp with a soft pool of light up and to the right."""
+    """Documentary studio: near-black blue, one soft pool of light, and a very faint measuring grid."""
     y = np.linspace(0, 1, H)[:, None, None]
     x = np.linspace(0, 1, W)[None, :, None]
-    top, bottom = np.array([7, 12, 30.0]), np.array([14, 26, 58.0])
-    img = top * (1 - y) + bottom * y
-    d = np.sqrt(((x - 0.64) * 1.7) ** 2 + (y - 0.30) ** 2)
-    img = img + np.array([34, 56, 112.0]) * np.clip(1 - d / 0.95, 0, 1) ** 2.2
-    d2 = np.sqrt(((x - 0.12) * 1.7) ** 2 + (y - 0.95) ** 2)
-    img = img + np.array([40, 20, 70.0]) * np.clip(1 - d2 / 0.7, 0, 1) ** 2.4
-    rgb = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8), "RGB")
-    return rgb.convert("RGBA")
-
-
-def _bokeh(seed):
-    """Out-of-focus lights, bigger than the frame so the camera can drift over them."""
-    bw, bh = int(W * 1.12), int(H * 1.12)
-    small = Image.new("RGBA", (bw // 2, bh // 2), (0, 0, 0, 0))
-    d = ImageDraw.Draw(small)
-    rnd = random.Random(seed * 97 + 11)
-    colors = [(79, 209, 255), (120, 150, 255), (176, 132, 255), (255, 200, 120)]
-    for _ in range(34):
-        r = rnd.uniform(6, 48)
-        x, y = rnd.uniform(0, bw / 2), rnd.uniform(0, bh / 2)
-        c = rnd.choice(colors)
-        a = int(rnd.uniform(10, 34))
-        d.ellipse((x - r, y - r, x + r, y + r), fill=c + (a,))
-        d.ellipse((x - r * 0.8, y - r * 0.8, x + r * 0.8, y + r * 0.8), fill=c + (int(a * 0.6),))
-    small = small.filter(ImageFilter.GaussianBlur(3))
-    return small.resize((bw, bh), Image.BICUBIC)
-
-
-def backdrop(seed, t):
-    base = _cached("base", _backdrop_base).copy()
-    lights = _cached(("bokeh", seed % 5), lambda: _bokeh(seed % 5))
-    ox = int((lights.width - W) / 2 + math.sin(t * 0.07 + seed) * (lights.width - W) * 0.45)
-    oy = int((lights.height - H) / 2 + math.cos(t * 0.05 + seed * 0.7) * (lights.height - H) * 0.45)
-    base.alpha_composite(lights.crop((ox, oy, ox + W, oy + H)))
+    img = np.array([8, 11, 16.0]) * (1 - 0.3 * y)
+    d = np.sqrt(((x - 0.55) * 1.6) ** 2 + (y - 0.45) ** 2)
+    img = img + np.array([12, 22, 34.0]) * np.clip(1 - d / 0.85, 0, 1) ** 2
+    base = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8), "RGB").convert("RGBA")
+    grid = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    g = ImageDraw.Draw(grid)
+    for gx in range(0, W, 80): g.line([(gx, 0), (gx, H)], fill=(140, 170, 200, 9))
+    for gy in range(0, H, 80): g.line([(0, gy), (W, gy)], fill=(140, 170, 200, 9))
+    base.alpha_composite(grid)
     return base
+
+
+def backdrop(seed=0, t=0.0):
+    return _cached("base", _backdrop_base).copy()
 
 
 # ------------------------------------------------------------------ depth
