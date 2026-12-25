@@ -459,15 +459,26 @@ def _photo(path):
     if path in _photo_cache: return _photo_cache[path]
     import numpy as np
     from PIL import ImageEnhance, ImageOps
-    img = Image.open(path).convert("RGB")
-    img = ImageOps.fit(img, (2112, 1188), Image.LANCZOS)
+    from PIL import ImageFilter
+    src = Image.open(path).convert("RGB")
+    if src.width / src.height >= 1.3:
+        img = ImageOps.fit(src, (2112, 1188), Image.LANCZOS)
+    else:
+        # A tall photo: shown whole over a blurred, darkened copy of itself, as documentaries do.
+        img = ImageOps.fit(src, (2112, 1188), Image.LANCZOS).filter(ImageFilter.GaussianBlur(40))
+        img = Image.blend(img, Image.new("RGB", img.size, (0, 0, 0)), 0.45)
+        fg = ImageOps.contain(src, (2112, 1120), Image.LANCZOS)
+        img.paste(fg, ((2112 - fg.width) // 2, (1188 - fg.height) // 2))
+    if src.width < 1600:  # small source: soften the upscale and restore a little crispness
+        img = img.filter(ImageFilter.UnsharpMask(radius=2, percent=60, threshold=3))
     img = ImageEnhance.Color(img).enhance(0.85)
     img = ImageEnhance.Contrast(img).enhance(1.08)
     a = np.asarray(img).astype(np.float32) / 255
     lum = a.mean(axis=2, keepdims=True)
     a = a * 0.9 + (np.array([0.0, 0.02, 0.05]) * (1 - lum))          # cool shadows
     rows = np.linspace(0, 1, a.shape[0])[:, None, None]
-    shade = 1 - 0.55 * np.clip((0.22 - rows) / 0.22, 0, 1) - 0.75 * np.clip((rows - 0.68) / 0.32, 0, 1) ** 1.3
+    cols = np.linspace(0, 1, a.shape[1])[None, :, None]
+    shade = 1 - 0.6 * np.clip((0.32 - rows) / 0.32, 0, 1) * np.clip((0.6 - cols) / 0.6, 0.35, 1) - 0.75 * np.clip((rows - 0.68) / 0.32, 0, 1) ** 1.3
     img = Image.fromarray((np.clip(a * shade, 0, 1) * 255).astype(np.uint8))
     if len(_photo_cache) > 3: _photo_cache.clear()
     _photo_cache[path] = img
@@ -503,6 +514,9 @@ def draw_photo(img, d, args, t, dur, seed):
         frame = Image.blend(before, frame, V.ease(local / 0.8))
     img.paste(frame.convert("RGBA"), (0, 0))
     a = min(V.appear(t, 0.8, 0.7), 1 - V.appear(t, dur - 1.0, 0.6))
+    if shots[i].get("label"):
+        name = shots[i]["label"]
+        a = min(a, V.appear(local, 0.6, 0.6), 1 - V.appear(local, seg - 0.7, 0.5))
     if name and a > 0:
         V.line(d, [(80, 150), (80 + 90 * a, 150)], V.ACC, 3)
         draw_block(d, name, 80, 160, 60, V.mix((0, 0, 0), V.TXT, a), 900, 1, align="left")
