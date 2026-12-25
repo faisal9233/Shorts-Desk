@@ -69,6 +69,7 @@ class WhyEpisode:
         """Places every voice clip, caption and scene on one timeline."""
         t = 0.0
         self.scenes, self.captions, self.voice_at, self.chapter_marks, self.hits = [], [], [], [], []
+        self.whooshes, self.thuds = [], []
         for ci, chapter in enumerate(self.ep["chapters"]):
             if ci: t += DOC_CHAPTER_GAP if self.doc else CHAPTER_GAP
             self.chapter_marks.append((t, chapter["name"]))
@@ -77,18 +78,26 @@ class WhyEpisode:
                 kind = scene["visual"]["kind"]
                 if kind == "title": t += LEAD
                 if self.doc and ci and si == 0: t += DOC_CARD
+                spans = []
+                if kind == "board": self.whooshes.append(max(0.0, t - 0.25))
                 for li, line in enumerate(scene["lines"]):
                     clip = self.clips[(ci, si, li)]
                     length = len(clip) / SR
                     self.voice_at.append((t, (ci, si, li)))
+                    spans.append((t - start, length, line["ur"]))
                     if line.get("hit"): self.hits.append(max(0.0, t - 0.15))
+                    if kind == "board":
+                        shot = (json.loads(scene["visual"]["args"][0]) or [{}])[0] if scene["visual"]["args"][0].startswith("[") else {}
+                        if shot.get("stamp"):
+                            from .board import word_time
+                            self.thuds.append(word_time(line["ur"], shot.get("at"), t, length))
                     self.captions.extend(caption_chunks(line["ur"], t, t + length))
                     pause = line.get("pause", DOC_QUESTION_PAUSE if self.doc and line["ur"].rstrip().endswith(("؟", "?", "…", "...")) else 0.0)
                     t += length + GAP + pause
                 if kind == "end": t += END
                 else: t += SCENE_GAP
                 self.scenes.append({"t0": start, "t1": t, "kind": kind, "args": scene["visual"]["args"], "chapter": ci, "seed": ci * 31 + si * 7 + 5, "i": len(self.scenes),
-                                    "card": self.doc and ci > 0 and si == 0})
+                                    "card": self.doc and ci > 0 and si == 0, "spans": spans})
         self.total = t + 0.4
         self.scenes[-1]["t1"] = self.total
 
@@ -128,6 +137,12 @@ class WhyEpisode:
             bed, fx = background_music(n / SR, seed=int(self.ep["no"])), np.zeros(n, np.float32)
         music = np.pad(bed, (0, max(0, n - len(bed))))[:n]
         fx = np.pad(fx, (0, max(0, n - len(fx))))[:n]
+        if getattr(self, "whooshes", None) or getattr(self, "thuds", None):
+            from .board import thud, whoosh
+            for j, at in enumerate(self.whooshes):
+                w = whoosh(SR, seed=j); i = int(at * SR); fx[i:i + len(w)] += w[: max(0, n - i)] * 0.55
+            for j, at in enumerate(self.thuds):
+                w = thud(SR, seed=j); i = int(at * SR); fx[i:i + len(w)] += w[: max(0, n - i)] * 0.9
         # Duck the music under speech: quiet while talking, a little louder in the pauses.
         env = np.abs(voice)
         win = int(SR * 0.25)
@@ -170,6 +185,7 @@ class WhyEpisode:
         d = ImageDraw.Draw(layer)
         drawer = V.DRAWERS.get(scene["kind"])
         if scene["kind"] == "title": V.draw_title(layer, d, scene["args"], local, dur, scene["seed"], self.ep["title_ur"])
+        elif scene["kind"] == "board": drawer(layer, d, scene["args"], local, dur, scene["seed"], spans=scene.get("spans"))
         elif drawer: drawer(layer, d, scene["args"], local, dur, scene["seed"])
         frame.alpha_composite(layer)
         return L.camera(frame.convert("RGB"), local, dur, scene["seed"])
@@ -184,7 +200,7 @@ class WhyEpisode:
             img = Image.blend(before, img, V.ease(local / CROSSFADE))
         if scene.get("card") and local < DOC_CARD + 0.6:
             img = self.chapter_card(img, scene["chapter"], local)
-        img = L.vignette(L.grade(img if scene["kind"] == "photo" else L.bloom(img)))
+        img = L.vignette(L.grade(img if scene["kind"] in ("photo", "board") else L.bloom(img)))
         d = ImageDraw.Draw(img)
         if chrome: self.chrome(d, t)
         if captions:
@@ -270,8 +286,13 @@ class WhyEpisode:
         return [{"at": at, "name": name} for at, name in kept] if len(kept) >= 3 else []
 
     def thumbnail(self, out_path):
-        pick = next((s for s in self.scenes if s["kind"] in ("photo", "monument", "sky", "spectrum", "compare", "scatter", "wave")), self.scenes[0])
-        img = self.picture(pick["t0"] + min(4.0, (pick["t1"] - pick["t0"]) * 0.6), captions=False, chrome=False)
+        pick = next((s for s in self.scenes if s["kind"] in ("board", "photo", "monument", "sky", "spectrum", "compare", "scatter", "wave")), self.scenes[0])
+        shot = (json.loads(pick["args"][0]) or [{}])[0] if pick["kind"] == "board" and pick["args"][0].startswith("[") else None
+        if shot and shot.get("path"):
+            from PIL import ImageOps
+            img = L.vignette(L.grade(ImageOps.fit(Image.open(shot["path"]).convert("RGB"), (W, H), Image.LANCZOS)))
+        else:
+            img = self.picture(pick["t0"] + min(4.0, (pick["t1"] - pick["t0"]) * 0.6), captions=False, chrome=False)
         img = img.crop((420, 0, W, H)).resize((W - 420, H))
         canvas = Image.new("RGB", (W, H), V.NAVY); canvas.paste(img, (-60, 0)); img = canvas
         shade = Image.new("RGB", img.size, V.NAVY)

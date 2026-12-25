@@ -114,3 +114,28 @@ class DocumentaryTest(unittest.TestCase):
         bed, fx = suspense_score(40, [0, 20], [10], sr=8000)
         self.assertEqual(len(bed), 40 * 8000)
         self.assertGreater(np.abs(fx[20 * 8000: 21 * 8000]).max(), 0.5)
+
+
+class BoardTest(unittest.TestCase):
+    def test_board_scene_pins_a_print_and_stamps_on_the_word(self):
+        import tempfile
+        from PIL import Image
+        tmp = tempfile.mkdtemp(prefix="why-board-")
+        photo = os.path.join(tmp, "p.jpg")
+        Image.new("RGB", (1600, 1000), (150, 110, 70)).save(photo)
+        shot = {"path": photo, "credit": "Photo: A / CC BY-SA 4.0", "stamp": "1566", "at": "چھیاسٹھ", "label": "شاہی قلعہ"}
+        line = {"ur": "اکبر نے پندرہ سو چھیاسٹھ میں اسے بنوایا۔", "hi": "अकबर ने पंद्रह सौ छियासठ में इसे बनवाया।"}
+        ep = {"no": 1, "style": "documentary", "title_ur": "ٹیسٹ", "chapters": [{"name": "ایک", "scenes": [{"visual": {"kind": "board", "args": [json.dumps([shot], ensure_ascii=False)]}, "lines": [line]}]}]}
+        e = WhyEpisode({"episode": ep}, tmp, tmp)
+        e.clips = {(0, 0, 0): np.zeros(SR * 4, np.float32)}
+        e.layout()
+        self.assertEqual(len(e.whooshes), 1)
+        self.assertEqual(len(e.thuds), 1)
+        self.assertTrue(0 < e.thuds[0] < 4)
+        before, after = e.picture(e.thuds[0] - 0.3), e.picture(e.thuds[0] + 0.3)
+        self.assertEqual(after.size, (1920, 1080))
+        # The yellow stamp appears in the top right once its word is spoken.
+        def yellow(img):
+            a = np.asarray(img)[120:420, 1300:1900].astype(int)
+            return ((a[..., 0] > 200) & (a[..., 1] > 150) & (a[..., 2] < 120)).mean()
+        self.assertGreater(yellow(after), yellow(before) + 0.02)

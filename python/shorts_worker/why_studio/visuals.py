@@ -636,3 +636,6 @@ FULL_BLEED = {"sky", "photo"}
 
 from .places import DRAWERS as _PLACE_DRAWERS  # noqa: E402  (places draws with the helpers above)
 DRAWERS.update(_PLACE_DRAWERS)
+from .board import draw_board  # noqa: E402
+DRAWERS["board"] = draw_board
+FULL_BLEED.add("board")
