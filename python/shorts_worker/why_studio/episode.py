@@ -138,6 +138,9 @@ class WhyEpisode:
             bed, fx = suspense_score(n / SR, [m[0] for m in self.chapter_marks], getattr(self, "hits", []), seed=int(self.ep.get("no", 1)), sr=SR)
         else:
             bed, fx = background_music(n / SR, seed=int(self.ep["no"])), np.zeros(n, np.float32)
+        if self.ep.get("music"):  # real tracks, one per chapter, chosen for its mood
+            from .music import chapter_music
+            bed = chapter_music(n / SR, [m[0] for m in self.chapter_marks], self.ep["music"], SR) * 2.2
         music = np.pad(bed, (0, max(0, n - len(bed))))[:n]
         fx = np.pad(fx, (0, max(0, n - len(fx))))[:n]
         if getattr(self, "whooshes", None) or getattr(self, "thuds", None):

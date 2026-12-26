@@ -83,7 +83,7 @@ def shot_frame(path, depth_path, t, dur, seed):
 CLIP_FPS = 6.0  # the animated clips have 16 frames; played slowly, forward then back, blended between frames
 
 
-@lru_cache(maxsize=3)
+@lru_cache(maxsize=4)
 def _clip(folder):
     import os
     names = sorted(n for n in os.listdir(folder) if n.endswith(".png"))
@@ -126,7 +126,14 @@ def draw_cine(img, d, args, t, dur, seed, spans=None):
     shots = json.loads(args[0]) if args and args[0].startswith("[") else []
     if not shots: return
     shot = shots[0]
-    if shot.get("clip"): arr = clip_frame(shot["clip"], t, dur, seed)
+    if shot.get("clips") and len(shot["clips"]) > 1:  # a long line cuts to a second clip halfway, with a short dissolve
+        half, k = dur / 2, 0.35
+        second = clip_frame(shot["clips"][1], max(0.0, t - half), dur - half, seed + 1)
+        if t >= half + k: arr = second
+        else:
+            arr = clip_frame(shot["clips"][0], t, half + k, seed)
+            if t > half: arr = arr * (1 - (t - half) / k) + second * ((t - half) / k)
+    elif shot.get("clip"): arr = clip_frame(shot["clip"], t, dur, seed)
     else: arr = shot_frame(shot["path"], shot.get("depth"), t, dur, seed)
     img.paste(Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8)).convert("RGBA"), (0, 0))
     dust = Image.new("RGBA", (W, H), (0, 0, 0, 0))

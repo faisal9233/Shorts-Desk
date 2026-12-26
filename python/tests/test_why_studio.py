@@ -174,3 +174,20 @@ class CineTest(unittest.TestCase):
         a, b = cine.clip_frame(folder, 0.0, 6, 1), cine.clip_frame(folder, 1.0, 6, 1)
         self.assertEqual(a.shape, (1080, 1920, 3))
         self.assertGreater(b[540, 960, 0], a[540, 960, 0] + 40)  # moved on six frames
+
+
+class MusicTest(unittest.TestCase):
+    def test_chapter_music_crossfades_tracks_at_chapter_marks(self):
+        import subprocess, tempfile
+        from shorts_worker.why_studio.music import chapter_music
+        tmp = tempfile.mkdtemp(prefix="why-music-")
+        files = []
+        for i, hz in enumerate((220, 440)):
+            f = os.path.join(tmp, f"{i}.wav")
+            subprocess.run(["ffmpeg", "-loglevel", "error", "-f", "lavfi", "-i", f"sine=frequency={hz}:duration=6", f], check=True)
+            files.append({"file": f, "start": 0})
+        x = chapter_music(10, [0, 5], files, 8000)
+        self.assertEqual(len(x), 80000)
+        def hz(a): return np.argmax(np.abs(np.fft.rfft(a))) * 8000 / len(a)
+        self.assertAlmostEqual(hz(x[8000:24000]), 220, delta=5)
+        self.assertAlmostEqual(hz(x[56000:72000]), 440, delta=5)  # the second chapter's track, looped past its end
