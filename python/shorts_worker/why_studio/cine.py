@@ -22,9 +22,15 @@ BAR = 104                      # letterbox bar height
 MOVES = ("push", "drift_l", "drift_r", "rise", "pull")
 
 
+def _cv2():
+    import cv2
+    cv2.setNumThreads(1)  # frames already render in parallel processes
+    return cv2
+
+
 @lru_cache(maxsize=4)
 def _plate(path, depth_path):
-    import cv2
+    cv2 = _cv2()
     src = ImageOps.fit(Image.open(path).convert("RGB"), (CW, CH), Image.LANCZOS)
     img = np.asarray(src, np.float32)
     if depth_path:
@@ -58,7 +64,7 @@ def camera(move, u):
 
 def shot_frame(path, depth_path, t, dur, seed):
     """One frame of the moving still, as a W x H RGB array."""
-    import cv2
+    cv2 = _cv2()
     img, depth = _plate(path, depth_path)
     gx, gy = _grid()
     u = V.ease(min(1.0, max(0.0, t / max(1.0, dur + 0.8))))
