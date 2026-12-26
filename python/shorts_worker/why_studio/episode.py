@@ -27,6 +27,9 @@ CROSSFADE = 0.5
 DOC_SPEED, DOC_CHAPTER_GAP, DOC_CARD, DOC_QUESTION_PAUSE = 0.9, 1.3, 2.8, 0.45
 
 
+STAMPED = ("board", "cine")  # one shot per scene, a stamp on the spoken word
+
+
 class WhyEpisode:
     def __init__(self, job, workdir, voice_dir, progress=lambda stage, pct, msg: None):
         self.job = job
@@ -79,14 +82,14 @@ class WhyEpisode:
                 if kind == "title": t += LEAD
                 if self.doc and ci and si == 0: t += DOC_CARD
                 spans = []
-                if kind == "board": self.whooshes.append(max(0.0, t - 0.25))
+                if kind in STAMPED: self.whooshes.append(max(0.0, t - 0.25))
                 for li, line in enumerate(scene["lines"]):
                     clip = self.clips[(ci, si, li)]
                     length = len(clip) / SR
                     self.voice_at.append((t, (ci, si, li)))
                     spans.append((t - start, length, line["ur"]))
                     if line.get("hit"): self.hits.append(max(0.0, t - 0.15))
-                    if kind == "board":
+                    if kind in STAMPED:
                         shot = (json.loads(scene["visual"]["args"][0]) or [{}])[0] if scene["visual"]["args"][0].startswith("[") else {}
                         if shot.get("stamp"):
                             from .board import word_time
@@ -185,9 +188,10 @@ class WhyEpisode:
         d = ImageDraw.Draw(layer)
         drawer = V.DRAWERS.get(scene["kind"])
         if scene["kind"] == "title": V.draw_title(layer, d, scene["args"], local, dur, scene["seed"], self.ep["title_ur"])
-        elif scene["kind"] == "board": drawer(layer, d, scene["args"], local, dur, scene["seed"], spans=scene.get("spans"))
+        elif scene["kind"] in STAMPED: drawer(layer, d, scene["args"], local, dur, scene["seed"], spans=scene.get("spans"))
         elif drawer: drawer(layer, d, scene["args"], local, dur, scene["seed"])
         frame.alpha_composite(layer)
+        if scene["kind"] == "cine": return frame.convert("RGB")  # it moves its own camera
         return L.camera(frame.convert("RGB"), local, dur, scene["seed"])
 
     def picture(self, t, captions=True, chrome=True):
@@ -200,7 +204,7 @@ class WhyEpisode:
             img = Image.blend(before, img, V.ease(local / CROSSFADE))
         if scene.get("card") and local < DOC_CARD + 0.6:
             img = self.chapter_card(img, scene["chapter"], local)
-        img = L.vignette(L.grade(img if scene["kind"] in ("photo", "board") else L.bloom(img)))
+        img = L.vignette(L.grade(img if scene["kind"] in ("photo", "board", "cine") else L.bloom(img)))
         d = ImageDraw.Draw(img)
         if chrome: self.chrome(d, t)
         if captions:
@@ -286,8 +290,8 @@ class WhyEpisode:
         return [{"at": at, "name": name} for at, name in kept] if len(kept) >= 3 else []
 
     def thumbnail(self, out_path):
-        pick = next((s for s in self.scenes if s["kind"] in ("board", "photo", "monument", "sky", "spectrum", "compare", "scatter", "wave")), self.scenes[0])
-        shot = (json.loads(pick["args"][0]) or [{}])[0] if pick["kind"] == "board" and pick["args"][0].startswith("[") else None
+        pick = next((s for s in self.scenes if s["kind"] in ("cine", "board", "photo", "monument", "sky", "spectrum", "compare", "scatter", "wave")), self.scenes[0])
+        shot = (json.loads(pick["args"][0]) or [{}])[0] if pick["kind"] in STAMPED and pick["args"][0].startswith("[") else None
         if shot and shot.get("path"):
             from PIL import ImageOps
             img = L.vignette(L.grade(ImageOps.fit(Image.open(shot["path"]).convert("RGB"), (W, H), Image.LANCZOS)))

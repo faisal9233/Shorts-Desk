@@ -139,3 +139,27 @@ class BoardTest(unittest.TestCase):
             a = np.asarray(img)[120:420, 1300:1900].astype(int)
             return ((a[..., 0] > 200) & (a[..., 1] > 150) & (a[..., 2] < 120)).mean()
         self.assertGreater(yellow(after), yellow(before) + 0.02)
+
+
+class CineTest(unittest.TestCase):
+    def test_cine_scene_fills_the_frame_moves_and_tags_ai_shots(self):
+        import tempfile
+        from PIL import Image
+        tmp = tempfile.mkdtemp(prefix="why-cine-")
+        photo = os.path.join(tmp, "p.png")
+        # Stripes, so any camera move changes the pixels.
+        stripes = ((np.indices((900, 1600)).sum(0) // 40) % 2 * 200 + 20).astype(np.uint8)
+        Image.fromarray(np.stack([stripes] * 3, -1)).save(photo)
+        depth = os.path.join(tmp, "p.depth.npy")
+        np.save(depth, np.tile(np.linspace(0, 1, 900, dtype=np.float32)[:, None], (1, 1600)))
+        shot = {"path": photo, "depth": depth, "ai": True, "stamp": "1640", "at": "چالیس"}
+        line = {"ur": "یہ سولہ سو چالیس کی بات ہے۔", "hi": "यह सोलह सौ चालीस की बात है।"}
+        ep = {"no": 1, "style": "documentary", "title_ur": "ٹیسٹ", "chapters": [{"name": "ایک", "scenes": [{"visual": {"kind": "cine", "args": [json.dumps([shot])]}, "lines": [line]}]}]}
+        e = WhyEpisode({"episode": ep}, tmp, tmp)
+        e.clips = {(0, 0, 0): np.zeros(SR * 5, np.float32)}
+        e.layout()
+        self.assertEqual(len(e.thuds), 1)
+        a, b = np.asarray(e.picture(1.0)).astype(int), np.asarray(e.picture(4.5)).astype(int)
+        self.assertEqual(a.shape, (1080, 1920, 3))
+        self.assertGreater(np.abs(a[300:700] - b[300:700]).mean(), 2)  # the camera moved
+        self.assertLess(a[:60].mean(), 40)  # letterbox bar

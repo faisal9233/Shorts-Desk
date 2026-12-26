@@ -639,3 +639,6 @@ DRAWERS.update(_PLACE_DRAWERS)
 from .board import draw_board  # noqa: E402
 DRAWERS["board"] = draw_board
 FULL_BLEED.add("board")
+from .cine import draw_cine  # noqa: E402
+DRAWERS["cine"] = draw_cine
+FULL_BLEED.add("cine")
