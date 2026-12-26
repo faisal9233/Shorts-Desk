@@ -93,7 +93,9 @@ def draw_cine(img, d, args, t, dur, seed, spans=None):
     shot = shots[0]
     arr = shot_frame(shot["path"], shot.get("depth"), t, dur, seed)
     img.paste(Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8)).convert("RGBA"), (0, 0))
-    _dust(d, t, seed)
+    dust = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    _dust(ImageDraw.Draw(dust), t, seed)
+    img.alpha_composite(dust)  # drawn straight on the layer, the specks would punch see-through holes
     d.rectangle((0, 0, W, BAR), fill=(0, 0, 0, 255))
     d.rectangle((0, H - BAR, W, H), fill=(0, 0, 0, 255))
     if shot.get("ai"):
