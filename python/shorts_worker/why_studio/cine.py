@@ -80,6 +80,35 @@ def shot_frame(path, depth_path, t, dur, seed):
     return out
 
 
+CLIP_FPS = 6.0  # the animated clips have 16 frames; played slowly, forward then back, blended between frames
+
+
+@lru_cache(maxsize=3)
+def _clip(folder):
+    import os
+    names = sorted(n for n in os.listdir(folder) if n.endswith(".png"))
+    return [np.asarray(Image.open(os.path.join(folder, n)).convert("RGB"), np.float32) for n in names]
+
+
+def clip_frame(folder, t, dur, seed):
+    """One frame of an animated clip: smooth back-and-forth playback with a slow push-in, scaled to the frame."""
+    cv2 = _cv2()
+    frames = _clip(folder)
+    n = len(frames)
+    pos = (t * CLIP_FPS) % (2 * (n - 1))
+    if pos > n - 1: pos = 2 * (n - 1) - pos
+    i = int(pos); k = pos - i
+    a = frames[i] if k == 0 or i + 1 >= n else frames[i] * (1 - k) + frames[i + 1] * k
+    h, w = a.shape[:2]
+    u = V.ease(min(1.0, max(0.0, t / max(1.0, dur + 0.8))))
+    z = 1.0 + 0.06 * u if seed % 2 else 1.06 - 0.05 * u
+    cw, ch = w / z, h / z
+    m = np.float32([[cw / W, 0, (w - cw) / 2], [0, ch / H, (h - ch) / 2]])
+    out = cv2.warpAffine(a, m, (W, H), flags=cv2.INTER_CUBIC | cv2.WARP_INVERSE_MAP, borderMode=cv2.BORDER_REFLECT)
+    blur = cv2.GaussianBlur(out, (0, 0), 2.0)
+    return cv2.addWeighted(out, 1.5, blur, -0.5, 0)  # undo some of the softness of scaling up
+
+
 def _dust(d, t, seed, a=1.0):
     rng = np.random.default_rng(seed)
     n = 26
@@ -97,15 +126,17 @@ def draw_cine(img, d, args, t, dur, seed, spans=None):
     shots = json.loads(args[0]) if args and args[0].startswith("[") else []
     if not shots: return
     shot = shots[0]
-    arr = shot_frame(shot["path"], shot.get("depth"), t, dur, seed)
+    if shot.get("clip"): arr = clip_frame(shot["clip"], t, dur, seed)
+    else: arr = shot_frame(shot["path"], shot.get("depth"), t, dur, seed)
     img.paste(Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8)).convert("RGBA"), (0, 0))
     dust = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     _dust(ImageDraw.Draw(dust), t, seed)
     img.alpha_composite(dust)  # drawn straight on the layer, the specks would punch see-through holes
     d.rectangle((0, 0, W, BAR), fill=(0, 0, 0, 255))
     d.rectangle((0, H - BAR, W, H), fill=(0, 0, 0, 255))
-    if shot.get("ai"):
-        d.text((W - 40, BAR + 30), "AI RECONSTRUCTION", font=font(20, False, "black"), fill=(255, 255, 255, 150), anchor="rm")
+    tag = "AI RECONSTRUCTION" if shot.get("ai") else ("AI-ANIMATED PHOTO" if shot.get("clip") else "")
+    if tag:
+        d.text((W - 40, BAR + 30), tag, font=font(20, False, "black"), fill=(255, 255, 255, 150), anchor="rm")
     label = shot.get("label")
     if label:
         a = min(V.appear(t, 0.6, 0.4), 1 - V.appear(t, dur - 0.6, 0.4))

@@ -163,3 +163,14 @@ class CineTest(unittest.TestCase):
         self.assertEqual(a.shape, (1080, 1920, 3))
         self.assertGreater(np.abs(a[300:700] - b[300:700]).mean(), 2)  # the camera moved
         self.assertLess(a[:60].mean(), 40)  # letterbox bar
+
+    def test_clip_scene_plays_animated_frames_at_1080p(self):
+        import tempfile
+        from PIL import Image
+        from shorts_worker.why_studio import cine
+        folder = tempfile.mkdtemp(prefix="why-clip-")
+        for i in range(16):
+            Image.new("RGB", (640, 360), (i * 15, 80, 120)).save(os.path.join(folder, f"{i:03d}.png"))
+        a, b = cine.clip_frame(folder, 0.0, 6, 1), cine.clip_frame(folder, 1.0, 6, 1)
+        self.assertEqual(a.shape, (1080, 1920, 3))
+        self.assertGreater(b[540, 960, 0], a[540, 960, 0] + 40)  # moved on six frames
