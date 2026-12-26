@@ -1,0 +1,129 @@
+"""The cinematic look: each line fills the screen with one picture that moves like footage.
+
+A depth map (near = 1) turns a still into a 2.5D shot: near things slide more than far things as
+the camera pushes, drifts or rises, so a photo reads as a moving camera. Letterbox bars, floating
+dust and a slow grade finish it. A shot made by an image model carries a small "AI RECONSTRUCTION"
+tag; real photos carry their credit. Stamps (a year, a number) land on the spoken word.
+
+args[0] is a JSON list with one shot: {path, depth?, credit, label?, stamp?, at?, ai?}."""
+import json, math
+from functools import lru_cache
+
+import numpy as np
+from PIL import Image, ImageDraw, ImageOps
+
+from . import visuals as V
+from .board import NAME_BAR, STAMP_BG, STAMP_INK, word_time
+from .text import font
+
+W, H = V.W, V.H
+CW, CH = 2208, 1242            # the picture, 15% larger than the frame so the camera can travel
+BAR = 104                      # letterbox bar height
+MOVES = ("push", "drift_l", "drift_r", "rise", "pull")
+
+
+@lru_cache(maxsize=4)
+def _plate(path, depth_path):
+    import cv2
+    src = ImageOps.fit(Image.open(path).convert("RGB"), (CW, CH), Image.LANCZOS)
+    img = np.asarray(src, np.float32)
+    if depth_path:
+        d = np.load(depth_path).astype(np.float32)
+        d = cv2.resize(d, (CW, CH), interpolation=cv2.INTER_LINEAR)
+        d = (d - d.min()) / (np.ptp(d) or 1)
+        d = cv2.GaussianBlur(d, (0, 0), 6)
+    else:
+        d = np.tile(np.linspace(0.2, 0.8, CH, dtype=np.float32)[:, None], (1, CW))  # lower = nearer
+    return img, d
+
+
+@lru_cache(maxsize=1)
+def _grid():
+    ys, xs = np.mgrid[0:H, 0:W].astype(np.float32)
+    return xs - W / 2, ys - H / 2
+
+
+def move_for(seed):
+    return MOVES[(seed * 7 + 3) % len(MOVES)]
+
+
+def camera(move, u):
+    """Zoom, shift (in picture px) and parallax strength at progress u (0..1, eased)."""
+    if move == "push":   return 1.0 + 0.10 * u, (0.0, 0.0), (0.0, 0.0, 0.10 * u)
+    if move == "pull":   return 1.10 - 0.09 * u, (0.0, 0.0), (0.0, 0.0, -0.08 * u)
+    if move == "drift_l": return 1.04, (70 - 140 * u, 0.0), (36 * (0.5 - u), 0.0, 0.03)
+    if move == "drift_r": return 1.04, (-70 + 140 * u, 0.0), (-36 * (0.5 - u), 0.0, 0.03)
+    return 1.05, (0.0, 50 - 100 * u), (0.0, 26 * (0.5 - u), 0.04)  # rise
+
+
+def shot_frame(path, depth_path, t, dur, seed):
+    """One frame of the moving still, as a W x H RGB array."""
+    import cv2
+    img, depth = _plate(path, depth_path)
+    gx, gy = _grid()
+    u = V.ease(min(1.0, max(0.0, t / max(1.0, dur + 0.8))))
+    zoom, (sx, sy), (px, py, pz) = camera(move_for(seed), u)
+    cx, cy = CW / 2 + sx, CH / 2 + sy
+    bx, by = cx + gx / zoom, cy + gy / zoom
+    dn = cv2.remap(depth, bx, by, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT) - 0.5
+    # Near things (dn > 0) move with the camera more, and grow more on a push.
+    k = 1.0 / (1.0 + pz * dn)
+    mx = cx + gx / zoom * k - px * dn
+    my = cy + gy / zoom * k - py * dn
+    out = cv2.remap(img, mx.astype(np.float32), my.astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    return out
+
+
+def _dust(d, t, seed, a=1.0):
+    rng = np.random.default_rng(seed)
+    n = 26
+    xs, ys = rng.uniform(0, W, n), rng.uniform(BAR, H - BAR, n)
+    vx, vy = rng.uniform(-14, 14, n), rng.uniform(-22, -6, n)
+    r = rng.uniform(1.2, 3.2, n)
+    for i in range(n):
+        x = (xs[i] + vx[i] * t) % W
+        y = BAR + (ys[i] - BAR + vy[i] * t) % (H - 2 * BAR)
+        k = 0.5 + 0.5 * math.sin(t * 1.3 + i)
+        d.ellipse((x - r[i], y - r[i], x + r[i], y + r[i]), fill=(255, 240, 215, int(70 * k * a)))
+
+
+def draw_cine(img, d, args, t, dur, seed, spans=None):
+    shots = json.loads(args[0]) if args and args[0].startswith("[") else []
+    if not shots: return
+    shot = shots[0]
+    arr = shot_frame(shot["path"], shot.get("depth"), t, dur, seed)
+    img.paste(Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8)).convert("RGBA"), (0, 0))
+    _dust(d, t, seed)
+    d.rectangle((0, 0, W, BAR), fill=(0, 0, 0, 255))
+    d.rectangle((0, H - BAR, W, H), fill=(0, 0, 0, 255))
+    if shot.get("ai"):
+        d.text((W - 40, BAR + 30), "AI RECONSTRUCTION", font=font(20, False, "black"), fill=(255, 255, 255, 150), anchor="rm")
+    label = shot.get("label")
+    if label:
+        a = min(V.appear(t, 0.6, 0.4), 1 - V.appear(t, dur - 0.6, 0.4))
+        if a > 0:
+            f = font(44, True)
+            tw = d.textbbox((0, 0), label, font=f, direction="rtl", language="ur")
+            w = tw[2] - tw[0] + 60
+            bx, by = 80, H - BAR - 210
+            d.rectangle((bx, by, bx + int(w * a), by + 74), fill=NAME_BAR + (int(230 * a),))
+            if a > 0.6:
+                d.text((bx + w - 30, by + 34), label, font=f, fill=(255, 255, 255, int(255 * (a - 0.6) / 0.4)), anchor="rm", direction="rtl", language="ur")
+    stamp = shot.get("stamp")
+    if stamp and spans:
+        o, length, text = spans[0]
+        st = word_time(text, shot.get("at"), o, length)
+        if t >= st:
+            p = min(1.0, (t - st) / 0.14)
+            sc = 1.6 - 0.6 * V.ease(p)
+            f = font(int(104 * sc), False, "black")
+            box = d.textbbox((0, 0), stamp, font=f)
+            layer = Image.new("RGBA", (box[2] - box[0] + 64, box[3] - box[1] + 54), (0, 0, 0, 0))
+            ld = ImageDraw.Draw(layer)
+            ld.rectangle((0, 0, layer.width, layer.height), fill=STAMP_BG + (int(235 * p),))
+            ld.text((32 - box[0], 27 - box[1]), stamp, font=f, fill=STAMP_INK + (int(255 * p),))
+            layer = layer.rotate(-2.0, resample=Image.BICUBIC, expand=True)
+            img.alpha_composite(layer, (int(W - 100 - layer.width), int(BAR + 70)))
+    credit = shot.get("credit")
+    if credit and not shot.get("ai"):
+        d.text((W - 40, H - BAR - 18), credit, font=font(15, False, "bold"), fill=(255, 255, 255, 120), anchor="rm")
