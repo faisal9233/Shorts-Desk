@@ -83,28 +83,64 @@ def shot_frame(path, depth_path, t, dur, seed):
 CLIP_FPS = 6.0  # the animated clips have 16 frames; played slowly, forward then back, blended between frames
 
 
-@lru_cache(maxsize=4)
+@lru_cache(maxsize=3)
 def _clip(folder):
+    """The clip's frames as uint8 arrays (an upscaled copy in <folder>_hd or a sibling t2v_hd folder is used when it exists)."""
     import os
-    names = sorted(n for n in os.listdir(folder) if n.endswith(".png"))
-    return [np.asarray(Image.open(os.path.join(folder, n)).convert("RGB"), np.float32) for n in names]
+    hd = folder.replace("/t2v/", "/t2v_hd/")
+    if hd != folder and os.path.isdir(hd) and len(os.listdir(hd)) >= len(os.listdir(folder)): folder = hd
+    names = sorted(n for n in os.listdir(folder) if n.endswith((".png", ".jpg")))
+    return [np.asarray(Image.open(os.path.join(folder, n)).convert("RGB")) for n in names]
+
+
+FLOW_W = 480  # optical flow is measured on a small copy, then scaled up
+
+
+@lru_cache(maxsize=3)
+def _flows(folder):
+    """Forward motion between neighbouring frames, so in-between frames are moved, not cross-faded (no ghosting blur)."""
+    cv2 = _cv2()
+    frames = _clip(folder)
+    h, w = frames[0].shape[:2]
+    sh = round(FLOW_W * h / w)
+    grey = [cv2.cvtColor(cv2.resize(f, (FLOW_W, sh), interpolation=cv2.INTER_AREA), cv2.COLOR_RGB2GRAY) for f in frames]
+    dis = cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM)
+    return [dis.calc(grey[i], grey[i + 1], None) for i in range(len(frames) - 1)], w / FLOW_W
+
+
+def _between(folder, i, k):
+    """Frame i moved k of the way towards frame i + 1."""
+    cv2 = _cv2()
+    frames = _clip(folder)
+    if k < 0.02 or i + 1 >= len(frames): return frames[i].astype(np.float32)
+    if k > 0.98: return frames[i + 1].astype(np.float32)
+    flows, scale = _flows(folder)
+    h, w = frames[i].shape[:2]
+    flow = cv2.resize(flows[i], (w, h), interpolation=cv2.INTER_LINEAR) * scale
+    gy, gx = np.mgrid[0:h, 0:w].astype(np.float32)
+    k = float(k)
+    f32 = np.float32
+    a = cv2.remap(frames[i], (gx - k * flow[..., 0]).astype(f32), (gy - k * flow[..., 1]).astype(f32), cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
+    b = cv2.remap(frames[i + 1], (gx + (1 - k) * flow[..., 0]).astype(f32), (gy + (1 - k) * flow[..., 1]).astype(f32), cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
+    wb = k * k / (k * k + (1 - k) * (1 - k))  # lean on the nearer frame: a half-and-half mix is what looks soft
+    return a.astype(np.float32) * (1 - wb) + b.astype(np.float32) * wb
 
 
 def clip_frame(folder, t, dur, seed):
     """One frame of an animated clip: smooth back-and-forth playback with a slow push-in, scaled to the frame."""
     cv2 = _cv2()
-    frames = _clip(folder)
-    n = len(frames)
+    n = len(_clip(folder))
     pos = (t * CLIP_FPS) % (2 * (n - 1))
     if pos > n - 1: pos = 2 * (n - 1) - pos
-    i = int(pos); k = pos - i
-    a = frames[i] if k == 0 or i + 1 >= n else frames[i] * (1 - k) + frames[i + 1] * k
+    i = min(int(pos), n - 1); k = pos - i
+    a = _between(folder, i, k)
     h, w = a.shape[:2]
     u = V.ease(min(1.0, max(0.0, t / max(1.0, dur + 0.8))))
     z = 1.0 + 0.06 * u if seed % 2 else 1.06 - 0.05 * u
     cw, ch = w / z, h / z
     m = np.float32([[cw / W, 0, (w - cw) / 2], [0, ch / H, (h - ch) / 2]])
     out = cv2.warpAffine(a, m, (W, H), flags=cv2.INTER_CUBIC | cv2.WARP_INVERSE_MAP, borderMode=cv2.BORDER_REFLECT)
+    if w >= W: return out  # already full size and sharp
     blur = cv2.GaussianBlur(out, (0, 0), 2.0)
     return cv2.addWeighted(out, 1.5, blur, -0.5, 0)  # undo some of the softness of scaling up
 
