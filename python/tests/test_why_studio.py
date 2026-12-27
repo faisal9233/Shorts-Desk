@@ -171,9 +171,11 @@ class CineTest(unittest.TestCase):
         folder = tempfile.mkdtemp(prefix="why-clip-")
         for i in range(16):
             Image.new("RGB", (640, 360), (i * 15, 80, 120)).save(os.path.join(folder, f"{i:03d}.png"))
-        a, b = cine.clip_frame(folder, 0.0, 6, 1), cine.clip_frame(folder, 1.0, 6, 1)
+        a, b = cine.clip_frame(folder, 0.0, 6, 1), cine.clip_frame(folder, 3.0, 6, 1)
+        c = cine.clip_frame(folder, 5.9, 6, 1)
+        self.assertGreater(c[540, 960, 0], b[540, 960, 0] + 40)  # still moving forward, never back
         self.assertEqual(a.shape, (1080, 1920, 3))
-        self.assertGreater(b[540, 960, 0], a[540, 960, 0] + 40)  # moved on six frames
+        self.assertGreater(b[540, 960, 0], a[540, 960, 0] + 40)  # moved forward
 
 
 class MusicTest(unittest.TestCase):

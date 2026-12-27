@@ -80,7 +80,7 @@ def shot_frame(path, depth_path, t, dur, seed):
     return out
 
 
-CLIP_FPS = 6.0  # the animated clips have 16 frames; played slowly, forward then back, blended between frames
+CLIP_FPS = 8.0  # the clips are made at 8 frames a second; never played faster than that
 
 
 @lru_cache(maxsize=3)
@@ -130,8 +130,9 @@ def clip_frame(folder, t, dur, seed):
     """One frame of an animated clip: smooth back-and-forth playback with a slow push-in, scaled to the frame."""
     cv2 = _cv2()
     n = len(_clip(folder))
-    pos = (t * CLIP_FPS) % (2 * (n - 1))
-    if pos > n - 1: pos = 2 * (n - 1) - pos
+    # Forward only, stretched over the whole shot like slow motion: a clip that runs backwards looks fake.
+    rate = (n - 1) / max(dur, (n - 1) / CLIP_FPS)
+    pos = min(n - 1.0, max(0.0, t) * rate)
     i = min(int(pos), n - 1); k = pos - i
     a = _between(folder, i, k)
     h, w = a.shape[:2]
