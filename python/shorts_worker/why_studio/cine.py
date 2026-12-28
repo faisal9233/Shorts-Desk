@@ -2,8 +2,8 @@
 
 A depth map (near = 1) turns a still into a 2.5D shot: near things slide more than far things as
 the camera pushes, drifts or rises, so a photo reads as a moving camera. Letterbox bars, floating
-dust and a slow grade finish it. A shot made by an image model carries a small "AI RECONSTRUCTION"
-tag; real photos carry their credit. Stamps (a year, a number) land on the spoken word.
+dust and a slow grade finish it. Nothing is written on the picture but the label and the stamp
+(AI shots are disclosed in the description); real photos carry their credit, which their licence asks for. Stamps (a year, a number) land on the spoken word.
 
 args[0] is a JSON list with one shot: {path, depth?, credit, label?, stamp?, at?, ai?}."""
 import json, math
@@ -178,9 +178,7 @@ def draw_cine(img, d, args, t, dur, seed, spans=None):
     img.alpha_composite(dust)  # drawn straight on the layer, the specks would punch see-through holes
     d.rectangle((0, 0, W, BAR), fill=(0, 0, 0, 255))
     d.rectangle((0, H - BAR, W, H), fill=(0, 0, 0, 255))
-    tag = "AI RECONSTRUCTION" if shot.get("ai") else ("AI-ANIMATED PHOTO" if shot.get("clip") else "")
-    if tag:
-        d.text((W - 40, BAR + 30), tag, font=font(20, False, "black"), fill=(255, 255, 255, 150), anchor="rm")
+    # No marks on the picture: that AI made a shot is said in the description and in YouTube's altered-content setting.
     label = shot.get("label")
     if label:
         a = min(V.appear(t, 0.6, 0.4), 1 - V.appear(t, dur - 0.6, 0.4))

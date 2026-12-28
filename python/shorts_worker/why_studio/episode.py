@@ -245,7 +245,6 @@ class WhyEpisode:
         d.text((80, 64), f"{index + 1:02d}", font=font(30, False, "black"), fill=V.mix(V.BG, V.ACC, k), anchor="lm")
         d.line([(124, 64), (124 + 56 * k, 64)], fill=V.mix(V.BG, V.DIM, k), width=2)
         draw_block(d, name, W - 80, 40, 38, V.mix(V.BG, V.TXT, k), 900, 1, align="right")
-        d.text((80, 1040), "EVERYDAY WHY", font=font(20, False, "black"), fill=V.DIM, anchor="lm")
 
     def frame(self, n):
         return self.picture(n / FPS)
@@ -332,7 +331,6 @@ class WhyEpisode:
         draw_block(d, self.ep["title_ur"], 540, 230, 96, V.YELLOW, 880, 2)
         d.rounded_rectangle((90, 1450, 990, 1620), radius=44, fill=(230, 33, 23, 245))
         draw_block(d, "پوری ویڈیو چینل پر دیکھیں", 540, 1478, 62, V.WHITE, 840, 1)
-        d.text((540, 1700), "EVERYDAY WHY", font=font(54, False, "black"), fill=V.CYAN, anchor="mm")
         layer.save(overlay)
         graph = ("[0:v]split=2[a][b];[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=24:2[bg];"
                  "[b]scale=1080:-2[fg];[bg][fg]overlay=0:(H-h)/2+60[v];[v][1:v]overlay=0:0[out]")
