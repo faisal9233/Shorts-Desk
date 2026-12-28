@@ -85,9 +85,9 @@ CLIP_FPS = 8.0  # the clips are made at 8 frames a second; never played faster t
 
 @lru_cache(maxsize=3)
 def _clip(folder):
-    """The clip's frames as uint8 arrays (an upscaled copy in <folder>_hd or a sibling t2v_hd folder is used when it exists)."""
+    """The clip's frames as uint8 arrays (an upscaled copy in a sibling <parent>_hd folder is used when it exists)."""
     import os
-    hd = folder.replace("/t2v/", "/t2v_hd/")
+    hd = os.path.join(os.path.dirname(folder.rstrip("/")) + "_hd", os.path.basename(folder.rstrip("/")))  # clips/L001 -> clips_hd/L001
     if hd != folder and os.path.isdir(hd) and len(os.listdir(hd)) >= len(os.listdir(folder)): folder = hd
     names = sorted(n for n in os.listdir(folder) if n.endswith((".png", ".jpg")))
     return [np.asarray(Image.open(os.path.join(folder, n)).convert("RGB")) for n in names]
