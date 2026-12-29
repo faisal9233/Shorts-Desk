@@ -52,11 +52,14 @@ describe("Everyday Why topics and scripts", () => {
     expect(new Set(WHY_TOPICS.map((topic) => topic.category)).size).toBeGreaterThanOrEqual(30);
   });
 
-  it("the pilot is a Lahore documentary in Urdu and Devanagari, line by line, with real sources", () => {
-    expect(WHY_TOPICS[0].title).toBe("Lahore, Pakistan");
+  it("starts with Pakpattan, then Lahore: Urdu and Devanagari documentaries, line by line, with real sources", () => {
+    expect(WHY_TOPICS[0].title).toBe("Pakpattan, Pakistan");
+    expect(whyEpisodeFor(1)?.title_ur).toBe("پاکپتن کی سیر: صوفیوں کا شہر");
+    expect(whyEpisodeFor(1)!.words).toBeGreaterThan(1000);
+    expect(WHY_TOPICS[1].title).toBe("Lahore, Pakistan");
     expect(WHY_TOPICS.length).toBeGreaterThan(5000);
     expect(new Set(WHY_TOPICS.map((topic) => topic.title)).size).toBe(WHY_TOPICS.length);
-    const episode = whyEpisodeFor(1)!;
+    const episode = whyEpisodeFor(2)!;
     expect(episode.title_ur).toBe("لاہور کی سیر: ایک شہر، ہزار رنگ");
     expect(episode.style).toBe("documentary");
     expect(episode.words).toBeGreaterThan(1000);
@@ -71,7 +74,7 @@ describe("Everyday Why topics and scripts", () => {
     for (const scene of shots) expect(JSON.parse(scene.visual.args[0])[0].prompt).toBeTruthy();
     for (const chapter of episode.chapters) expect(chapter.mood).toBeTruthy();
     // Karachi follows, and Pakistan comes before the rest of Asia, then the world.
-    expect(whyEpisodeFor(2)?.place).toBe("Karachi, Pakistan");
+    expect(whyEpisodeFor(3)?.place).toBe("Karachi, Pakistan");
     const firstAbroad = WHY_TOPICS.findIndex((topic) => topic.category !== "Pakistan");
     expect(WHY_TOPICS.slice(firstAbroad).findIndex((topic) => topic.category === "Pakistan")).toBe(-1);
     expect(["Japan", "India", "China", "Bangladesh", "Indonesia"]).toContain(WHY_TOPICS[firstAbroad].category);
@@ -82,7 +85,7 @@ describe("Everyday Why topics and scripts", () => {
   });
 
   it("writes an Urdu description with the sources, not marked for kids", () => {
-    const meta = whyMeta(WHY_TOPICS[0], whyEpisodeFor(1)!);
+    const meta = whyMeta(WHY_TOPICS[1], whyEpisodeFor(2)!);
     expect(meta.title.length).toBeLessThanOrEqual(100);
     expect(meta.description).toContain("ذرائع");
     expect(meta.description).toContain("https://whc.unesco.org/en/list/171");
@@ -94,6 +97,7 @@ describe("Everyday Why topics and scripts", () => {
     expect(meta.description).not.toMatch(/made for kids|faisal/i);
     expect(meta.hashtags).toContain("#EverydayWhy");
     expect(meta.description).toContain("AI-generated");
+    expect(meta.description).toContain("Facts checked): December 2026");
     expect(meta.tags).toContain("lahore history");
     const caption = whyFacebookCaption(meta, "https://www.youtube.com/watch?v=abc");
     expect(caption).toContain("https://www.youtube.com/watch?v=abc");
@@ -107,7 +111,7 @@ describe("Everyday Why daily run", () => {
     expect(started.run?.topicNo).toBe(1);
     expect(startWhyToday(db, ENV, DAY1).duplicate).toBe(true);
     const job = claimWhyJob(db, DAY1)!;
-    expect(job.episode.title_ur).toBe("لاہور کی سیر: ایک شہر، ہزار رنگ");
+    expect(job.episode.title_ur).toBe("پاکپتن کی سیر: صوفیوں کا شہر");
     expect(job.meta?.title).toBeTruthy();
     expect(claimWhyJob(db, DAY1)).toBeNull();
     // Every written topic follows in order, one a day; the first topic without a script starts nothing and says why.
@@ -166,10 +170,25 @@ describe("Everyday Why daily run", () => {
     const laptop = { runId: run.id, day: run.dayKey, topicNo: 1, state: "made" as const, title: "لاہور کی سیر: ایک شہر، ہزار رنگ", seconds: 700 };
     expect(restoreWhyRun(db, laptop, DAY1)).toBe(true);
     const back = getWhyRun(db, run.id)!;
+    // Number 1 was Lahore's on the old list; the title finds Lahore's place now.
+    expect(back.topicNo).toBe(2);
     expect(back.status).toBe("made");
     expect(back.output.approved).toBe(false);
     expect(step(run.id, "review")?.status).toBe("blocked");
     expect(restoreWhyRun(db, laptop, DAY1)).toBe(false);
+  });
+
+  it("keeps saved runs on the same city when Pakpattan moved every topic one place down", () => {
+    const run = startWhyToday(db, ENV, DAY1).run!;
+    db.prepare("UPDATE runs SET topic_no = 1").run();
+    db.prepare("UPDATE topic_progress SET topic_no = 1").run();
+    db.prepare("DELETE FROM settings WHERE key = 'topic_order'").run();
+    db.close();
+    db = openWhyDb();
+    expect(getWhyRun(db, run.id)!.topicNo).toBe(2);
+    db.close();
+    db = openWhyDb();
+    expect(getWhyRun(db, run.id)!.topicNo).toBe(2);
   });
 });
 

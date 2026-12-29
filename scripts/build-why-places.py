@@ -2,7 +2,8 @@
 
   python scripts/build-why-places.py
 
-Topics: every populated place in Natural Earth (public domain). Pakistan comes first (Lahore #1, Karachi #2, ...),
+Topics: every populated place in Natural Earth (public domain), plus EXTRA places it lacks. Pakistan comes first
+(Pakpattan #1, Lahore #2, Karachi #3, ...),
 then every city of Asia, then Europe, Africa, North America, South America and Oceania. Inside each continent the
 capitals and world cities come first, then the rest by population. Each topic is "City, Country"; the country is
 its playlist. scripts/why-continents.json gives each Natural Earth country its continent.
@@ -20,8 +21,10 @@ OUT_EPISODES = os.path.join(ROOT, "src", "lib", "why", "episodes.json")
 PLACES = os.path.join(ROOT, "src", "lib", "why", "places")
 CONTINENTS = os.path.join(ROOT, "scripts", "why-continents.json")
 ORDER = ["Asia", "Europe", "Africa", "North America", "South America", "Oceania"]
-FIRST = ["Lahore", "Karachi", "Islamabad", "Rawalpindi", "Peshawar", "Multan", "Faisalabad", "Quetta", "Hyderabad", "Gujranwala", "Sialkot", "Bahawalpur"]
+FIRST = ["Pakpattan", "Lahore", "Karachi", "Islamabad", "Rawalpindi", "Peshawar", "Multan", "Faisalabad", "Quetta", "Hyderabad", "Gujranwala", "Sialkot", "Bahawalpur"]
 WPM = 125
+# Places Natural Earth does not list. Population: 2023 census, Pakistan Bureau of Statistics.
+EXTRA = [{"name": "Pakpattan", "country": "Pakistan", "pop": 221280, "capital": False, "world": False, "lat": 30.344, "lon": 73.387}]
 
 
 def load():
@@ -41,6 +44,7 @@ def topics():
         rows.append({"name": name, "country": country, "pop": p.get("pop_max") or 0,
                      "capital": bool(p.get("adm0cap")), "world": bool(p.get("worldcity") or p.get("megacity")),
                      "lat": round(p["latitude"], 3), "lon": round(p["longitude"], 3)})
+    rows += [dict(r) for r in EXTRA if (r["name"], r["country"]) not in seen]
     pk = [r for r in rows if r["country"] == "Pakistan"]
     first = [next(r for r in pk if r["name"] == n) for n in FIRST if any(r["name"] == n for r in pk)]
     rest_pk = sorted((r for r in pk if r not in first), key=lambda r: -r["pop"])

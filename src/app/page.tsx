@@ -39,7 +39,7 @@ export default async function HomePage() {
     <div className="space-y-8">
       <PageHead
         title="Home"
-        detail="Two channels, one button. Each day Faisal and Bunny (kids, 1000 topics) and Everyday Why (Urdu science) each get one video: the agents make the video, title, tags, thumbnail and description, then upload it to that channel's YouTube and Facebook."
+        detail="Two channels, two buttons. Each day press 1. Start Kids Channel for Faisal and Bunny (kids, 1000 topics), then, once that video is done, 2. Start City Series for Everyday Why (Urdu city tours). The agents make each video, title, tags, thumbnail and description, then upload it to that channel's YouTube and Facebook."
       />
       <TodayWork initial={today} why={why} />
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">

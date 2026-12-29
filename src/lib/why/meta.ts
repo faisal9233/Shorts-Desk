@@ -33,6 +33,7 @@ export function whyMeta(topic: WhyTopic, episode: WhyEpisode): VideoMeta {
     "",
     "ذرائع (Sources):",
     ...episode.sources.map((source) => `• ${source.name}: ${source.url}`),
+    ...(episode.checked ? [`معلومات کی آخری جانچ (Facts checked): ${checkedText(episode.checked)}`] : []),
     "",
     `${WHY_CHANNEL_NAME}: دنیا کے شہروں کی سیر، ان کی تاریخ، آج کے حالات اور دلچسپ باتیں، اردو میں۔`,
     ...(episode.ai
@@ -119,4 +120,11 @@ export function whyFacebookCaption(meta: VideoMeta, youtubeUrl?: string) {
   if (youtubeUrl) parts.push("", `یوٹیوب پر دیکھیں اور سبسکرائب کیجیے: ${youtubeUrl}`);
   parts.push("", meta.hashtags.join(" "));
   return parts.join("\n").slice(0, 5000);
+}
+
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+
+function checkedText(checked: string) {
+  const [year, month] = checked.split("-").map(Number);
+  return MONTHS[month - 1] ? `${MONTHS[month - 1]} ${year}` : checked;
 }

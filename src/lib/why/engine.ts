@@ -50,10 +50,34 @@ export function whyDbPath(root = process.cwd()) {
   return process.env.SHORTS_WHY_DB || join(root, "data", "why-studio.sqlite");
 }
 
+/** The topic list's numbering. 2: Pakpattan became #1, so every earlier topic moved one place down. */
+const TOPIC_ORDER = "2";
+
 export function openWhyDb(file = whyDbPath()) {
   const db = openStudioDb(file);
   db.exec("CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY, value TEXT NOT NULL);");
+  renumberTopics(db);
   return db;
+}
+
+/** Keeps saved runs on the same city when the topic list is renumbered (order 1 → 2: every number + 1). */
+function renumberTopics(db: StudioDb) {
+  const row = db.prepare("SELECT value FROM settings WHERE key = 'topic_order'").get() as { value: string } | undefined;
+  if (row?.value === TOPIC_ORDER) return;
+  const saved = (db.prepare("SELECT COUNT(*) AS n FROM runs").get() as { n: number }).n + (db.prepare("SELECT COUNT(*) AS n FROM topic_progress").get() as { n: number }).n;
+  db.exec("BEGIN");
+  try {
+    if (saved > 0 && !row) {
+      db.exec("UPDATE runs SET topic_no = topic_no + 1");
+      db.exec("UPDATE topic_progress SET topic_no = -(topic_no + 1)");
+      db.exec("UPDATE topic_progress SET topic_no = -topic_no");
+    }
+    db.prepare("INSERT INTO settings (key, value) VALUES ('topic_order', ?) ON CONFLICT(key) DO UPDATE SET value = excluded.value").run(TOPIC_ORDER);
+    db.exec("COMMIT");
+  } catch (error) {
+    db.exec("ROLLBACK");
+    throw error;
+  }
 }
 
 export function withWhy<T>(work: (db: StudioDb) => T): T {
@@ -230,11 +254,11 @@ export function claimWhyJob(db: StudioDb, now = new Date()) {
 /** After a desk restart (Render's disk is wiped), the laptop gives back the runs it keeps. */
 export function restoreWhyRun(db: StudioDb, laptop: LaptopRun, now = new Date()) {
   if (getWhyRun(db, laptop.runId) || whyRunForDay(db, laptop.day)) return false;
-  const topic = whyTopicByNo(laptop.topicNo);
-  const episode = whyEpisodeFor(laptop.topicNo);
+  // The laptop may hold a number from an older topic list: find the run's place by its title, never by number alone.
+  const no = whyEpisodeFor(laptop.topicNo)?.title_ur === laptop.title ? laptop.topicNo : WHY_TOPICS.find((t) => whyEpisodeFor(t.no)?.title_ur === laptop.title)?.no;
+  const topic = no ? whyTopicByNo(no) : null;
+  const episode = no ? whyEpisodeFor(no) : null;
   if (!topic || !episode) return false;
-  // A run made from an older topic list (the science series) must not come back under a new place's name.
-  if (laptop.title !== episode.title_ur) return false;
   const status: WhyRunStatus = laptop.state === "rendering" || laptop.state === "failed" ? "working" : laptop.state;
   db.prepare("INSERT INTO runs (id, day_key, topic_no, status, started_at, finished_at) VALUES (?, ?, ?, ?, ?, ?)").run(
     laptop.runId,

@@ -2,7 +2,10 @@
 import json, os
 REPO = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'src', 'lib', 'why', 'places')
 
-def build(head, mapargs, chapters, sources, out):
+CHECKED = "2026-12"  # the month the facts in these scripts were checked against their sources
+
+
+def build(head, mapargs, chapters, sources, out, checked=CHECKED):
     chs, words = [], 0
     for name, mood, lines in chapters:
         scenes = []
@@ -21,6 +24,6 @@ def build(head, mapargs, chapters, sources, out):
                 if x.get(k): sh[k] = x[k]
             scenes.append({"visual": {"kind": "cine", "args": [json.dumps([sh], ensure_ascii=False)]}, "lines": [ln]})
         chs.append({"name": name, "mood": mood, "scenes": scenes})
-    ep = {**head, "style": "documentary", "ai": True, "sources": [{"name": n, "url": u} for n, u in sources], "chapters": chs}
+    ep = {**head, "style": "documentary", "ai": True, "sources": [{"name": n, "url": u} for n, u in sources], "checked": checked, "chapters": chs}
     json.dump(ep, open(os.path.join(REPO, out), 'w'), ensure_ascii=False, indent=1)
     print(out, 'words', words, 'lines', sum(len(l) for _, _, l in chapters))

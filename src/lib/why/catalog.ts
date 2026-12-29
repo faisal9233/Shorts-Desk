@@ -21,6 +21,8 @@ export type WhyEpisode = {
   category: string;
   thumb_ur: string;
   sources: Array<{ name: string; url: string }>;
+  /** The month its facts were last checked against the sources, "YYYY-MM". */
+  checked?: string;
   chapters: Array<{ name: string; mood?: string; scenes: WhyScene[] }>;
   words: number;
   minutes: number;

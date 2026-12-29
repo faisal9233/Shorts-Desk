@@ -7,7 +7,7 @@ import type { WhyTodayView } from "@/lib/why/engine";
 import { ProgressBar, StepBadge } from "./bits";
 
 /** Everyday Why's day on the Home page: progress, each agent's line, and the owner's OK before the upload. */
-export function WhyWork({ initial }: { initial: WhyTodayView }) {
+export function WhyWork({ initial, kidsBusy }: { initial: WhyTodayView; kidsBusy: boolean }) {
   const [why, setWhy] = useState(initial);
   const [notice, setNotice] = useState("");
   const [pending, setPending] = useState(false);
@@ -33,6 +33,7 @@ export function WhyWork({ initial }: { initial: WhyTodayView }) {
     if (json?.why) setWhy(json.why);
   }
 
+  const started = Boolean(why.run);
   const waitingForOk = why.run?.status === "made" && !why.run.approved && !why.autoPublish;
   return (
     <section className="space-y-5 rounded-3xl border border-line bg-white p-6">
@@ -50,6 +51,10 @@ export function WhyWork({ initial }: { initial: WhyTodayView }) {
           ) : null}
         </div>
         <div className="flex flex-col items-end gap-2 text-sm">
+          <Button onClick={() => post("/api/why/start", {})} disabled={pending || started} className="h-12 px-6 text-base">
+            {pending ? "Starting…" : started ? (why.run?.status === "published" ? "Today's city video is done" : "City video is being made") : "2. Start City Series"}
+          </Button>
+          {!started && kidsBusy ? <span className="text-xs text-muted">The kids video is still being made. Press this once it is done.</span> : null}
           <label className="flex items-center gap-2">
             <input
               type="checkbox"
@@ -107,7 +112,7 @@ export function WhyWork({ initial }: { initial: WhyTodayView }) {
           ))}
         </ol>
       ) : (
-        <p className="text-sm text-muted">Not started today. The Start button above starts both channels.</p>
+        <p className="text-sm text-muted">Not started today. Press 2. Start City Series after the kids video is done.</p>
       )}
     </section>
   );
