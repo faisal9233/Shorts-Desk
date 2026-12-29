@@ -110,11 +110,20 @@ describe("Everyday Why daily run", () => {
     expect(job.episode.title_ur).toBe("لاہور کی سیر: ایک شہر، ہزار رنگ");
     expect(job.meta?.title).toBeTruthy();
     expect(claimWhyJob(db, DAY1)).toBeNull();
-    // Topic 2 (Karachi) is written too; a later topic without a script starts nothing and says why.
+    // Every written topic follows in order, one a day; the first topic without a script starts nothing and says why.
     expect(startWhyToday(db, ENV, DAY2).run?.topicNo).toBe(2);
-    const next = startWhyToday(db, ENV, new Date("2026-12-25T06:00:00Z"));
-    expect(next.run).toBeNull();
-    expect(next.message).toMatch(/no written script/);
+    let written = 0;
+    while (whyEpisodeFor(WHY_TOPICS[written].no)) written++;
+    expect(written).toBeGreaterThanOrEqual(4);
+    for (let n = 3; n <= written + 1; n++) {
+      const day = new Date(DAY1.getTime() + (n - 1) * 86_400_000);
+      const next = startWhyToday(db, ENV, day);
+      if (n <= written) expect(next.run?.topicNo).toBe(n);
+      else {
+        expect(next.run).toBeNull();
+        expect(next.message).toMatch(/no written script/);
+      }
+    }
   });
 
   it("holds the first finished video for the owner's OK, then allows automatic publishing", () => {
