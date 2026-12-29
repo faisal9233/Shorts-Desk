@@ -1,0 +1,1214 @@
+{
+ "title": "Multan ki Sair: Auliya, Aam aur Garmi | ملتان کی سیر: اولیاء، آم اور گرمی",
+ "title_ur": "ملتان کی سیر: اولیاء، آم اور گرمی",
+ "thumb_ur": "ملتان: اولیاء کا شہر",
+ "place": "Multan, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Graana, Hussain Agahi market, Multan",
+   "url": "https://graana.com/blog/hussain-agahi-market-your-complete-shopping-guide-in-multan"
+  },
+  {
+   "name": "APP, Camel skin lamps illuminating homes worldwide",
+   "url": "https://www.app.com.pk/?p=910143"
+  },
+  {
+   "name": "Dawn, Multan's camel skin lamps",
+   "url": "https://www.dawn.com/news/1373150"
+  },
+  {
+   "name": "Dawn, New international terminal at Multan airport (9 March 2015)",
+   "url": "https://www.dawn.com/news/1168400"
+  },
+  {
+   "name": "Wikipedia, M-5 motorway (Multan–Sukkur, 392 km)",
+   "url": "https://en.wikipedia.org/wiki/M-5_motorway_(Pakistan)"
+  },
+  {
+   "name": "Dawn, M-5 motorway opened to light traffic (2019)",
+   "url": "https://www.dawn.com/news/1504924"
+  },
+  {
+   "name": "Wikipedia, Nishtar Medical University (1951, university 2017)",
+   "url": "https://en.wikipedia.org/wiki/Nishtar_Medical_University"
+  },
+  {
+   "name": "Wikipedia, Multan Cricket Stadium (first Test August 2001)",
+   "url": "https://en.wikipedia.org/wiki/Multan_Cricket_Stadium"
+  },
+  {
+   "name": "ESPNcricinfo, Pakistan v Bangladesh, Multan, August 2001",
+   "url": "https://www.espncricinfo.com/ci/engine/match/63946.html"
+  },
+  {
+   "name": "Dawn, Multan Sultans seal maiden PSL title (24 June 2021)",
+   "url": "https://www.dawn.com/news/1631329"
+  },
+  {
+   "name": "Wikipedia, Multan (Sun Temple, Mallian campaign, City of Saints, 1818 and 1848)",
+   "url": "https://en.wikipedia.org/wiki/Multan"
+  },
+  {
+   "name": "Wikipedia, History of Multan",
+   "url": "https://en.wikipedia.org/wiki/History_of_Multan"
+  },
+  {
+   "name": "District Government Multan, Our History",
+   "url": "https://multan.punjab.gov.pk/history_mtn"
+  },
+  {
+   "name": "City Population (Pakistan Bureau of Statistics), Multan City tehsil, 2023 (2,555,486)",
+   "url": "https://citypopulation.de/en/pakistan/punjab/admin/multan/72102__multan_city/"
+  },
+  {
+   "name": "Wikipedia, Multan District (2023: 5,362,305)",
+   "url": "https://en.wikipedia.org/wiki/Multan_District"
+  },
+  {
+   "name": "SOCH / Google Arts & Culture, The tomb from a distance",
+   "url": "https://artsandculture.google.com/story/TQVhiTKMueHZyw"
+  },
+  {
+   "name": "The Express Tribune, on the Persian saying about Multan",
+   "url": "https://tribune.com.pk/story/345771/entertainment"
+  },
+  {
+   "name": "Wikipedia, Mausoleums of Multan",
+   "url": "https://en.wikipedia.org/wiki/Mausoleums_of_Multan"
+  },
+  {
+   "name": "Wikipedia, shrine in Multan completed in 1262",
+   "url": "https://en.wikipedia.org/wiki/Shrine_of_Bahauddin_Zakariya"
+  },
+  {
+   "name": "Wikipedia, Tomb of Shah Rukn-e-Alam",
+   "url": "https://en.wikipedia.org/wiki/Tomb_of_Shah_Rukn-e-Alam"
+  },
+  {
+   "name": "Auqaf Punjab, Hazrat Shah Rukn-e-Alam, Multan",
+   "url": "https://auqaf.punjab.gov.pk/node/104"
+  },
+  {
+   "name": "Wikipedia, Multan Fort",
+   "url": "https://en.wikipedia.org/wiki/Multan_Fort"
+  },
+  {
+   "name": "District Government Multan, Multan Fort",
+   "url": "https://multan.punjab.gov.pk/node/144"
+  },
+  {
+   "name": "Wikipedia, Clock Tower, Multan (1884–1888, Northbrook Tower)",
+   "url": "https://en.wikipedia.org/wiki/Clock_Tower,_Multan"
+  },
+  {
+   "name": "District Government Multan, Ghanta Ghar",
+   "url": "https://multan.punjab.gov.pk/node/145"
+  },
+  {
+   "name": "Lonely Planet, Institute of Blue Pottery Development, Multan",
+   "url": "https://www.lonelyplanet.com/points-of-interest/institute-of-blue-pottery-development/450441"
+  },
+  {
+   "name": "Dunya News, PM inaugurates Multan Metro Bus Service (24 January 2017)",
+   "url": "https://dunyanews.tv/en/Pakistan/371872-pm-inaugurates-multan-metro-bus-service"
+  },
+  {
+   "name": "Wikipedia, Multan Metrobus (18.5 km, 21 stations)",
+   "url": "https://en.wikipedia.org/wiki/Multan_Metrobus"
+  },
+  {
+   "name": "Wikipedia, Climate of Multan (27 May 2010)",
+   "url": "https://en.wikipedia.org/wiki/Climate_of_Multan"
+  },
+  {
+   "name": "MNS University of Agriculture, Multan: the mango city",
+   "url": "https://mnsuam.edu.pk/index.php/about-multan"
+  },
+  {
+   "name": "The News, The soughaat from Pakistan",
+   "url": "https://www.thenews.com.pk/tns/detail/743301-the-soughaat-from-pakistan"
+  },
+  {
+   "name": "Dawn, Exploring the legends of sohan halwah",
+   "url": "https://www.dawn.com/news/1156561/exploring-the-legends-of-sohan-halwah"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "سورج اور مٹی کا شہر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"blazing sun over an old city of brick domes, heat haze shimmering, wide shot\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دوپہر ہے، اور سورج پوری طاقت سے چمک رہا ہے۔",
+       "hi": "दोपहर है, और सूरज पूरी ताक़त से चमक रहा है।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"blue tiled domes of old sufi shrines glowing in dusty golden air, slow drone push\", \"people\": false, \"prompt2\": \"close up of blue and white glazed tiles on an old brick wall, sunlight\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گرد آلود ہوا میں نیلے اور سفید گنبد چمک رہے ہیں۔",
+       "hi": "गर्द आलूद हवा में नीले और सफ़ेद गुंबद चमक रहे हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dust storm rolling over an old city at dusk, orange sky, dramatic\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک پرانی فارسی کہاوت ہے کہ ملتان چار چیزوں سے بھرا ہے: گرد، گرما، گدا اور گورستان۔",
+       "hi": "एक पुरानी फ़ारसी कहावत है कि मुल्तान चार चीज़ों से भरा है: गर्द, गर्मा, गदा और गोरिस्तान।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old sufi shrine courtyard at sunset with pigeons and oil lamps, peaceful, no people\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یعنی دھول، گرمی، فقیر اور قبرستان۔ مگر یہاں فقیر کا مطلب صوفی بزرگ بھی لیا جاتا ہے۔",
+       "hi": "यानी धूल, गर्मी, फ़क़ीर और क़ब्रिस्तान। मगर यहाँ फ़क़ीर का मतलब सूफ़ी बुज़ुर्ग भी लिया जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dense old neighbourhood of brick houses with a few old graves between them, afternoon, no people\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پرانے قبرستانوں میں سے بہت سے، اب گھروں اور بازاروں میں بدل چکے ہیں۔",
+       "hi": "और पुराने क़ब्रिस्तानों में से बहुत से, अब घरों और बाज़ारों में बदल चुके हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of an old city with a huge octagonal brick tomb on a mound, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے اولیاء کے شہر کی سیر پر۔ ملتان۔",
+       "hi": "आज हम चलेंगे औलिया के शहर की सैर पर। मुल्तान।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.20,71.47",
+       "ملتان",
+       "PAK",
+       "لاہور@31.55,74.34",
+       "کراچی@24.86,67.01",
+       "~چناب@30.40,71.30"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ملتان پنجاب کے جنوب میں ہے، دریائے چناب کے قریب، پاکستان کے بالکل بیچ میں۔",
+       "hi": "मुल्तान पंजाब के दक्षिण में है, दरियाए चनाब के क़रीब, पाकिस्तान के बिलकुल बीच में।"
+      },
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں ملتان سٹی تحصیل کی آبادی پچیس لاکھ سے زیادہ تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में मुल्तान सिटी तहसील की आबादी पच्चीस लाख से ज़्यादा थी।"
+      },
+      {
+       "ur": "اور پورے ضلع کی تقریباً ترپن لاکھ۔",
+       "hi": "और पूरे ज़िले की तक़रीबन तिरपन लाख।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"two old men in white shalwar kameez and turbans seen from behind talking on a bench in an old bazaar, warm light\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں سرائیکی زبان بولی جاتی ہے، جو اپنی مٹھاس کے لیے مشہور ہے۔",
+       "hi": "यहाँ सराइकी ज़बान बोली जाती है, जो अपनी मिठास के लिए मशहूर है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ہزاروں سال پرانی کہانی",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient mud brick city on a high mound by a river, painting style, dusty light, wide shot\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ملتان کو دنیا کے پرانے ترین آباد شہروں میں گنا جاتا ہے۔",
+       "hi": "मुल्तान को दुनिया के पुराने तरीन आबाद शहरों में गिना जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient temple with a tall golden spire glowing in sunrise above a walled city, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پرانے زمانے میں یہاں سورج کا ایک بہت مشہور مندر تھا، جس کی شہرت دور دور تک تھی۔",
+       "hi": "पुराने ज़माने में यहाँ सूरज का एक बहुत मशहूर मंदिर था, जिसकी शोहरत दूर दूर तक थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient greek soldiers with shields and spears seen from behind attacking a mud brick city wall, dust, painting style\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سکندرِ اعظم کی فوج نے اپنی مہم کے دوران اس علاقے کے ایک شہر کو گھیرا۔",
+       "hi": "सिकंदर ए आज़म की फ़ौज ने अपनी मुहिम के दौरान इस इलाक़े के एक शहर को घेरा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"single arrow stuck in an ancient bronze shield lying on dusty ground, close up, dramatic light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ اسی لڑائی میں سکندر کو ایک تیر لگا اور وہ بری طرح زخمی ہوا۔",
+       "hi": "कहा जाता है कि इसी लड़ाई में सिकंदर को एक तीर लगा और वह बुरी तरह ज़ख़्मी हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"arab cavalry with banners seen from far behind riding across a desert plain towards a walled city, painting style\", \"people\": true, \"stamp\": \"712\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سات سو بارہ عیسوی میں عرب لشکر سندھ سے ہوتا ہوا یہاں پہنچا، اور ملتان فتح کر لیا۔",
+       "hi": "सात सौ बारह ईसवी में अरब लश्कर सिंध से होता हुआ यहाँ पहुँचा, और मुल्तान फ़तह कर लिया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy medieval caravan market with camels, sacks of spices and cloth, painting style, no faces\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کے بعد صدیوں تک ملتان برصغیر کے بڑے تجارتی مرکزوں میں رہا۔",
+       "hi": "इसके बाद सदियों तक मुल्तान बर्रे सग़ीर के बड़े तिजारती मरकज़ों में रहा।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "اولیاء کا شہر",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"lone traveller in a long robe seen from far behind walking towards a city at sunset, painting style\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گیارہویں اور بارہویں صدی میں بہت سے صوفی بزرگ ملتان آئے۔",
+       "hi": "ग्यारहवीं और बारहवीं सदी में बहुत से सूफ़ी बुज़ुर्ग मुल्तान आए।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"many domes of old shrines rising above old city rooftops, sunrise, aerial\", \"people\": false, \"label\": \"مدینۃ الاولیاء\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی لیے ملتان کو مدینۃ الاولیاء، یعنی اولیاء کا شہر کہا جاتا ہے۔",
+       "hi": "इसी लिए मुल्तान को मदीनतुल औलिया, यानी औलिया का शहर कहा जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old square brick mausoleum with a white dome inside a walled fort area, morning light, no people\", \"people\": false, \"label\": \"شیخ بہاء الدین\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ان میں سب سے بڑے نام شیخ بہاء الدین کا ہے، جو سہروردی سلسلے کے بزرگ تھے۔",
+       "hi": "इनमें सबसे बड़े नाम शैख़ बहाउद्दीन का है, जो सुहरवर्दी सिलसिले के बुज़ुर्ग थे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"inside of an old mausoleum, tall walls with blue tiles and a high dome, light from small windows\", \"people\": false, \"stamp\": \"1262\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ان کا مزار بارہ سو باسٹھ میں مکمل ہوا، اور کہا جاتا ہے کہ اس کا خرچ انہوں نے خود اٹھایا تھا۔",
+       "hi": "उनका मज़ार बारह सौ बासठ में मुकम्मल हुआ, और कहा जाता है कि इसका ख़र्च उन्होंने ख़ुद उठाया था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small old shrine with a green dome and blue tiles in a busy old neighbourhood, afternoon\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور شہر میں شاہ شمس کا مزار بھی ہے، جو تیرہویں صدی میں یہاں آئے۔",
+       "hi": "और शहर में शाह शम्स का मज़ार भी है, जो तेरहवीं सदी में यहाँ आए।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "شاہ رکنِ عالم کا مقبرہ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"huge octagonal brick tomb with a large white dome on a high mound, blue sky, wide shot\", \"people\": false, \"label\": \"شاہ رکنِ عالم\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "قلعے کے ٹیلے پر ایک بہت بڑا آٹھ کونوں والا مقبرہ کھڑا ہے۔",
+       "hi": "क़िले के टीले पर एक बहुत बड़ा आठ कोनों वाला मक़बरा खड़ा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"close up of intricate carved brick and blue tile patterns on an old tomb wall\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ شیخ بہاء الدین کے پوتے، شاہ رکنِ عالم کا مزار ہے۔",
+       "hi": "यह शैख़ बहाउद्दीन के पोते, शाह रुक्न ए आलम का मज़ार है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"medieval builders seen from far laying red bricks on a huge round wall, scaffolding, dust, painting style\", \"people\": true, \"stamp\": \"1320\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ اسے تیرہ سو بیس سے تیرہ سو چوبیس کے بیچ غیاث الدین تغلق نے اپنے لیے بنوایا تھا۔",
+       "hi": "कहा जाता है कि इसे तेरह सौ बीस से तेरह सौ चौबीस के बीच ग़ियासुद्दीन तुग़लक़ ने अपने लिए बनवाया था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"medieval royal court with carpets, pillars and a throne, no faces visible, warm candle light, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس وقت وہ دیپالپور کے گورنر تھے، اور بعد میں دہلی کے سلطان بنے۔",
+       "hi": "उस वक़्त वह दीपालपुर के गवर्नर थे, और बाद में दिल्ली के सुल्तान बने।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"light falling through a small window onto a green cloth covered grave inside a huge dome, peaceful\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر بعد میں یہ صوفی بزرگ کے خاندان کو دے دیا گیا، اور تیرہ سو تیس میں انہیں یہاں دفن کیا گیا۔",
+       "hi": "मगर बाद में यह सूफ़ी बुज़ुर्ग के ख़ानदान को दे दिया गया, और तेरह सौ तीस में उन्हें यहाँ दफ़न किया गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"octagonal tomb silhouetted against an orange sunset sky, birds flying, slow push\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسے تغلق طرزِ تعمیر کی سب سے پرانی مثال مانا جاتا ہے، اور یہ ملتان کی پہچان بن چکا ہے۔",
+       "hi": "इसे तुग़लक़ तर्ज़ ए तामीर की सबसे पुरानी मिसाल माना जाता है, और यह मुल्तान की पहचान बन चुका है।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "قلعہ اور محاصرہ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old fort mound with remains of thick brick walls and a gate, trees, afternoon\", \"people\": false, \"label\": \"قلعہ کہنہ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ مقبرے ایک پرانے قلعے کی جگہ پر ہیں، جسے قلعہ کہنہ یا قاسم باغ بھی کہتے ہیں۔",
+       "hi": "यह मक़बरे एक पुराने क़िले की जगह पर हैं, जिसे क़िला कोहना या क़ासिम बाग़ भी कहते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"19th century soldiers with muskets on a fort wall seen from behind, smoke, painting style\", \"people\": true, \"stamp\": \"1818\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اٹھارہ سو اٹھارہ سے ملتان پر سکھوں کی حکومت رہی۔",
+       "hi": "अठारह सौ अठारह से मुल्तान पर सिखों की हुकूमत रही।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old cannons firing at a fort wall from a distance, smoke clouds, dramatic, painting style\", \"people\": false, \"stamp\": \"1849\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر اٹھارہ سو اڑتالیس اور انچاس میں انگریزوں نے شہر کا محاصرہ کیا۔",
+       "hi": "फिर अठारह सौ अड़तालीस और उनचास में अंग्रेज़ों ने शहर का मुहासरा किया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old brick fort gate standing alone with crumbling walls, overcast, no people\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لڑائی میں قلعے کا زیادہ تر حصہ تباہ ہو گیا۔ آج اس کا ایک دروازہ اور کچھ دیواریں باقی ہیں۔",
+       "hi": "लड़ाई में क़िले का ज़्यादा तर हिस्सा तबाह हो गया। आज इसका एक दरवाज़ा और कुछ दीवारें बाक़ी हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ruined old haveli walls covered in dust after a battle, smoke, sepia, no people\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی محاصرے میں ایک پرانی حویلی بھی برباد ہوئی، جس کی جگہ بعد میں گھنٹہ گھر بنا۔",
+       "hi": "इसी मुहासरे में एक पुरानी हवेली भी बर्बाद हुई, जिसकी जगह बाद में घंटा घर बना।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "گھنٹہ گھر اور پرانا شہر",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"red brick clock tower with arches in a busy old city square, morning light, people far away\", \"people\": true, \"label\": \"گھنٹہ گھر\", \"stamp\": \"1884\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ گھنٹہ گھر اٹھارہ سو چوراسی میں بننا شروع ہوا، اور چار سال میں مکمل ہوا۔",
+       "hi": "यह घंटा घर अठारह सौ चौरासी में बनना शुरू हुआ, और चार साल में मुकम्मल हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"vintage sepia photograph look of a colonial clock tower with horse carts in front\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کا پہلا نام نارتھ بروک ٹاور تھا، ایک انگریز وائسرائے کے نام پر۔",
+       "hi": "इसका पहला नाम नॉर्थब्रुक टावर था, एक अंग्रेज़ वायसराय के नाम पर।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old city gate with a high arch, rickshaws and bicycles passing through, afternoon\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کے آس پاس پرانا شہر ہے، جس کے گرد کبھی دروازوں والی فصیل تھی۔",
+       "hi": "इसके आस पास पुराना शहर है, जिसके गिर्द कभी दरवाज़ों वाली फ़सील थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"narrow old lane with small workshops, a craftsman's hands hammering copper, warm light\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تنگ گلیوں میں کاریگر صدیوں پرانے ہنر آج بھی زندہ رکھے ہوئے ہیں۔",
+       "hi": "तंग गलियों में कारीगर सदियों पुराने हुनर आज भी ज़िंदा रखे हुए हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"crowded old bazaar lane with cloth shops, hanging lamps and shoppers seen from behind, evening\", \"people\": true, \"label\": \"حسین آگاہی\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "قلعے کے قریب حسین آگاہی بازار ہے، جس کا نام ایک بزرگ سید حسین شاہ بخاری کے لقب پر رکھا گیا۔",
+       "hi": "क़िले के क़रीब हुसैन आगाही बाज़ार है, जिसका नाम एक बुज़ुर्ग सय्यद हुसैन शाह बुख़ारी के लक़ब पर रखा गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rows of colourful embroidered leather khussa shoes on display in a small shop, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں ملتانی کھسے، کڑھائی والے کپڑے اور ہر طرح کا سامان ملتا ہے۔",
+       "hi": "यहाँ मुल्तानी खुस्से, कढ़ाई वाले कपड़े और हर तरह का सामान मिलता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "نیلے رنگ کا ہنر",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rows of blue and white hand painted pottery vases and plates on shelves in a small shop\", \"people\": false, \"label\": \"کاشی کاری\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ملتان کی ایک خاص پہچان، نیلے رنگ کے برتن اور ٹائلیں ہیں۔ اسے کاشی کاری کہتے ہیں۔",
+       "hi": "मुल्तान की एक ख़ास पहचान, नीले रंग के बर्तन और टाइलें हैं। इसे काशी कारी कहते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.20,71.47",
+       "ملتان",
+       "PAK",
+       "لاہور@31.55,74.34",
+       "کراچی@24.86,67.01",
+       "~چناب@30.40,71.30"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ فن چین سے ایران کے راستے برصغیر پہنچا۔",
+       "hi": "यह फ़न चीन से ईरान के रास्ते बर्रे सग़ीर पहुँचा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"artisan's hand painting blue floral patterns with a fine brush on a white clay pot, close up\", \"people\": true, \"prompt2\": \"pottery glowing inside a hot kiln, orange fire, close up\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کاریگر ہاتھ سے پھول بوٹے بناتے ہیں، پھر انہیں بھٹی میں پکاتے ہیں۔",
+       "hi": "कारीगर हाथ से फूल बूटे बनाते हैं, फिर इन्हें भट्टी में पकाते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"students seen from behind painting pottery at long tables in a workshop, daylight\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر میں بلیو پاٹری کا ایک ادارہ بھی ہے، جہاں نئے کاریگر یہ ہنر سیکھتے ہیں۔",
+       "hi": "शहर में ब्लू पॉटरी का एक इदारा भी है, जहाँ नए कारीगर यह हुनर सीखते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"glowing translucent lamps with painted golden floral patterns hanging in a dim shop, warm light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور ملتان کا ایک اور انوکھا ہنر، اونٹ کی کھال کے لیمپ۔",
+       "hi": "और मुल्तान का एक और अनोखा हुनर, ऊँट की खाल के लैंप।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old craftsman's hands painting fine golden patterns on a lamp with a thin brush, close up\", \"people\": true, \"stamp\": \"1910\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ انیس سو دس میں استاد عبداللہ نقاش نے ان پر رنگین نقش بنانے شروع کیے۔",
+       "hi": "कहा जाता है कि उन्नीस सौ दस में उस्ताद अब्दुल्लाह नक़्क़ाश ने इन पर रंगीन नक़्श बनाने शुरू किए।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"clay moulds and tools on a workshop table, warm window light, no people\", \"people\": false, \"stamp\": \"3\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک لیمپ پر تین کاریگر کام کرتے ہیں: سانچہ بنانے والا، کھال والا، اور نقاش۔",
+       "hi": "एक लैंप पर तीन कारीगर काम करते हैं: साँचा बनाने वाला, खाल वाला, और नक़्क़ाश।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"a single painted lamp glowing in an empty old workshop at night, quiet\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر اب یہ ہنر کم ہوتا جا رہا ہے، اور صرف چند خاندان اسے زندہ رکھے ہوئے ہیں۔",
+       "hi": "मगर अब यह हुनर कम होता जा रहा है, और सिर्फ़ चंद ख़ानदान इसे ज़िंदा रखे हुए हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "آج کا ملتان",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"modern city road with traffic, shops and new buildings at evening, light trails\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اب چلتے ہیں آج کے ملتان کی طرف۔",
+       "hi": "अब चलते हैं आज के मुल्तान की तरफ़।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"red metro bus on an elevated track curving above a busy city road, afternoon\", \"people\": false, \"stamp\": \"2017\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "چوبیس جنوری دو ہزار سترہ کو یہاں میٹرو بس چلی۔",
+       "hi": "चौबीस जनवरी दो हज़ार सत्रह को यहाँ मेट्रो बस चली।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"long elevated concrete bus corridor stretching across a city, aerial drone shot, sunset\", \"people\": false, \"stamp\": \"18.5 km\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کا راستہ ساڑھے اٹھارہ کلومیٹر لمبا ہے، جس میں ساڑھے بارہ کلومیٹر اونچے پل پر ہے۔",
+       "hi": "इसका रास्ता साढ़े अठारह किलोमीटर लंबा है, जिसमें साढ़े बारह किलोमीटर ऊँचे पुल पर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"modern glass bus station on an elevated track, passengers seen from behind waiting\", \"people\": true, \"stamp\": \"21\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور اس پر اکیس اسٹیشن ہیں۔",
+       "hi": "और इस पर इक्कीस स्टेशन हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"modern airport terminal building with a wide glass front at sunset, plane on the apron\", \"people\": false, \"stamp\": \"2015\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "نو مارچ دو ہزار پندرہ کو ملتان ایئرپورٹ کا نیا انٹرنیشنل ٹرمینل کھلا۔",
+       "hi": "नौ मार्च दो हज़ार पंद्रह को मुल्तान एयरपोर्ट का नया इंटरनेशनल टर्मिनल खुला।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"wide six lane motorway stretching straight through flat farmland, few cars, aerial\", \"people\": false, \"stamp\": \"392 km\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور ملتان سے سکھر تک تین سو بانوے کلومیٹر لمبی موٹروے بنی، جو دو ہزار انیس میں ٹریفک کے لیے کھلی۔",
+       "hi": "और मुल्तान से सक्खर तक तीन सौ बानवे किलोमीटर लंबी मोटरवे बनी, जो दो हज़ार उन्नीस में ट्रैफ़िक के लिए खुली।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"large red brick hospital and college building with lawns, medical students seen from behind walking\", \"people\": true, \"stamp\": \"1951\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر کا نشتر میڈیکل کالج انیس سو اکیاون میں بنا، اور دو ہزار سترہ میں یونیورسٹی بن گیا۔",
+       "hi": "शहर का निश्तर मेडिकल कॉलेज उन्नीस सौ इक्यावन में बना, और दो हज़ार सत्रह में यूनिवर्सिटी बन गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"thermometer in bright sun showing extreme heat, shimmering hot road behind, close up\", \"people\": false, \"stamp\": \"50°C\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گرمی یہاں کا سب سے بڑا امتحان ہے۔ ستائیس مئی دو ہزار دس کو درجہ حرارت تقریباً پچاس ڈگری تک جا پہنچا۔",
+       "hi": "गर्मी यहाँ का सबसे बड़ा इम्तिहान है। सत्ताईस मई दो हज़ार दस को दर्जा हरारत तक़रीबन पचास डिग्री तक जा पहुँचा।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"brown dust storm sweeping over city rooftops, trees bending in the wind, dramatic\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور گرمیوں میں گرد کے طوفان بھی اکثر آتے ہیں۔",
+       "hi": "और गर्मियों में गर्द के तूफ़ान भी अक्सर आते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کرکٹ کا شوق",
+   "mood": "festive",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"boys playing cricket on a dusty ground at sunset, seen from far behind, long shadows\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ملتان والوں کو کرکٹ کا بھی بہت شوق ہے۔",
+       "hi": "मुल्तान वालों को क्रिकेट का भी बहुत शौक़ है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cricket stadium with floodlights and a green field, players in white far away, sunny\", \"people\": false, \"stamp\": \"2001\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ملتان کرکٹ اسٹیڈیم میں پہلا ٹیسٹ اگست دو ہزار ایک میں ہوا، اور پاکستان نے بنگلہ دیش کو ایک اننگز اور دو سو چونسٹھ رنز سے ہرایا۔",
+       "hi": "मुल्तान क्रिकेट स्टेडियम में पहला टेस्ट अगस्त दो हज़ार एक में हुआ, और पाकिस्तान ने बांग्लादेश को एक इनिंग्ज़ और दो सौ चौंसठ रन से हराया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cricket team seen from behind lifting a trophy under fireworks in a stadium at night\", \"people\": true, \"stamp\": \"2021\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور چوبیس جون دو ہزار اکیس کو، شہر کی ٹیم ملتان سلطانز نے پہلی بار پی ایس ایل جیتی۔",
+       "hi": "और चौबीस जून दो हज़ार इक्कीस को, शहर की टीम मुल्तान सुल्तान्ज़ ने पहली बार पी एस एल जीती।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fans seen from behind celebrating in a city street at night with flags and car horns\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "فائنل میں انہوں نے پشاور زلمی کو سینتالیس رنز سے ہرایا۔",
+       "hi": "फ़ाइनल में उन्होंने पेशावर ज़ल्मी को सैंतालीस रन से हराया।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "آموں کا شہر",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"golden ripe mangoes hanging from a tree in a sunny orchard, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر یہی گرمی ملتان کو ایک تحفہ بھی دیتی ہے۔ آم۔",
+       "hi": "मगर यही गर्मी मुल्तान को एक तोहफ़ा भी देती है। आम।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"huge mango orchard with rows of green trees, aerial drone shot, summer\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ملتان کو آموں کا شہر بھی کہا جاتا ہے۔",
+       "hi": "मुल्तान को आमों का शहर भी कहा जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"researcher's hands examining a mango leaf in a greenhouse, close up, daylight\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر میں زراعت کی ایک یونیورسٹی بھی ہے، جو آموں اور دوسری فصلوں پر تحقیق کرتی ہے۔",
+       "hi": "शहर में ज़राअत की एक यूनिवर्सिटी भी है, जो आमों और दूसरी फ़सलों पर तहक़ीक़ करती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"wooden crates full of different yellow and green mangoes at a fruit market, close up\", \"people\": false, \"prompt2\": \"hands cutting a ripe mango into cubes on a plate, juicy, close up\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں انور رٹول، لنگڑا، دسہری اور چونسا جیسے آم ہوتے ہیں۔",
+       "hi": "यहाँ अनवर रटौल, लंगड़ा, दसहरी और चौसा जैसे आम होते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy fruit market with piles of mangoes and traders seen from behind, morning\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گرمیوں میں یہاں کی منڈیاں آموں کی خوشبو سے بھر جاتی ہیں۔",
+       "hi": "गर्मियों में यहाँ की मंडियाँ आमों की ख़ुशबू से भर जाती हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ملتان کے ذائقے",
+   "mood": "festive",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"round discs of brown sohan halwa topped with almonds and pistachios on a tray, close up\", \"people\": false, \"label\": \"سوہن حلوہ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور ملتان کی سب سے مشہور سوغات، سوہن حلوہ۔",
+       "hi": "और मुल्तान की सबसे मशहूर सौग़ात, सोहन हलवा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"sohan halwa being packed into round tin boxes in a sweet shop, hands only\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ شہر کی سب سے مشہور مٹھائی ہے، اور ہر بڑے بازار میں اس کی دکانیں ملتی ہیں۔",
+       "hi": "यह शहर की सबसे मशहूर मिठाई है, और हर बड़े बाज़ार में इसकी दुकानें मिलती हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"big iron pan with thick sweet mixture being stirred over a fire, steam, close up\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کی ابتدا پر کئی کہانیاں ہیں، مگر آج یہ ملتان کی پہچان ہے۔",
+       "hi": "इसकी इब्तिदा पर कई कहानियाँ हैं, मगर आज यह मुल्तान की पहचान है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ ملتان",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old city of domes at sunset with a huge octagonal tomb, golden dust in the air, aerial\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جس نے سکندر کی فوج بھی دیکھی، عرب لشکر بھی، اور صوفیوں کی محبت بھی۔",
+       "hi": "एक शहर जिसने सिकंदर की फ़ौज भी देखी, अरब लश्कर भी, और सूफ़ियों की मोहब्बत भी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"friends seen from behind sharing mangoes on a charpai under a tree in the evening\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جہاں گرمی سخت ہے، مگر لوگوں کی زبان میٹھی۔",
+       "hi": "जहाँ गर्मी सख़्त है, मगर लोगों की ज़बान मीठी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tomb dome lit up at night against a dark blue sky, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا ملتان۔",
+       "hi": "यह था मुल्तान।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"road through mango orchards at dawn with mist, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

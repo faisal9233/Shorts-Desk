@@ -1,0 +1,51 @@
+"""Fails if a city script names a prophet, or uses a word made from a prophet's name (house rule for every channel).
+
+  python scripts/why-cities/check_names.py
+"""
+import glob, json, os, re, sys
+
+PLACES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "src", "lib", "why", "places")
+UR = ["محمد", "احمد", "مصطفی", "مصطفٰی", "رسول", "نبی", "پیغمبر", "آدم", "ادریس", "نوح", "ہود", "صالح", "ابراہیم", "اسماعیل", "اسحاق",
+      "یعقوب", "یوسف", "لوط", "شعیب", "ایوب", "ذوالکفل", "موسی", "موسیٰ", "ہارون", "داؤد", "داود", "سلیمان", "سلیمانکی", "الیاس",
+      "الیسع", "یونس", "زکریا", "یحیی", "یحییٰ", "عیسی", "عیسیٰ", "مسیح", "عزیر"]
+LATIN = ["muhammad", "mohammad", "mohammed", "ahmad", "ahmed", "mustafa", "prophet", "adam", "idris", "nuh", "noah", "hud", "salih",
+         "ibrahim", "abraham", "ismail", "ishmael", "ishaq", "isaac", "yaqub", "jacob", "yusuf", "joseph", "lut", "lot", "shuaib",
+         "ayub", "job", "musa", "moses", "harun", "aaron", "dawood", "dawud", "david", "suleman", "sulaiman", "solomon", "sulemanki",
+         "ilyas", "elijah", "yunus", "jonah", "zakariya", "zakaria", "zachariah", "yahya", "john the baptist", "isa", "jesus", "christ"]
+HI = ["मुहम्मद", "मोहम्मद", "अहमद", "मुस्तफ़ा", "रसूल", "नबी", "पैग़म्बर", "आदम", "नूह", "इब्राहीम", "इस्माईल", "याक़ूब", "यूसुफ़",
+      "मूसा", "हारून", "दाऊद", "सुलेमान", "सुलैमान", "यूनुस", "ज़करिया", "ज़कारिया", "ईसा", "मसीह", "अय्यूब"]
+
+
+def words(text):
+    return re.findall(r"[\w\u0600-\u06ff\u0900-\u097f]+", text.lower())
+
+
+def hits(text):
+    found = []
+    low = text.lower()
+    tokens = set(words(text))
+    # Whole words only: "مصالحے" (spices) and "موسیقی" (music) are not names.
+    for name in UR + HI:
+        if name in tokens or any(t.startswith(name) and t[len(name):] in ("کی", "کے", "को", "की", "के") for t in tokens): found.append(name)
+    for name in LATIN:
+        if (" " in name and name in low) or name in tokens: found.append(name)
+    return found
+
+
+bad = 0
+for path in sorted(glob.glob(os.path.join(PLACES, "*.json"))):
+    ep = json.load(open(path, encoding="utf-8"))
+    texts = [ep.get("title", ""), ep.get("title_ur", ""), ep.get("thumb_ur", "")]
+    texts += [c["name"] for c in ep["chapters"]]
+    texts += [src["name"] for src in ep.get("sources", [])]  # shown in the description; the links themselves stay as they are
+    for c in ep["chapters"]:
+        for s in c["scenes"]:
+            texts += [l["ur"] for l in s["lines"]] + [l["hi"] for l in s["lines"]]
+            texts += [a for a in s["visual"].get("args", []) if isinstance(a, str)]
+    for t in texts:
+        h = hits(t)
+        if h:
+            bad += 1
+            print(f"{os.path.basename(path)}: {h}: {t[:140]}")
+print("names found:", bad)
+sys.exit(1 if bad else 0)

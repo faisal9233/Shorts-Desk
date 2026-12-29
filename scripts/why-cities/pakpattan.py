@@ -72,7 +72,7 @@ chapters = [
   ("شہر سے باہر نکلیں تو ہر طرف ہریالی ہے۔", "शहर से बाहर निकलें तो हर तरफ़ हरियाली है।", "endless green fields with a straight canal running through them, aerial drone shot, sunny", 0, {}),
   ("یہاں کی زیادہ تر آبادی کھیتی باڑی سے روزی کماتی ہے۔", "यहाँ की ज़्यादा तर आबादी खेती बाड़ी से रोज़ी कमाती है।", "farmer seen from behind walking through a wheat field with a tractor far away, morning light", 1, {}),
   ("گندم، کپاس، گنا، چاول اور سورج مکھی یہاں کی بڑی فصلیں ہیں۔", "गेहूँ, कपास, गन्ना, चावल और सूरजमुखी यहाँ की बड़ी फ़सलें हैं।", "field of sunflowers in bright sunlight with blue sky, slow push", 0, {"b": "open cotton bolls on plants in a field, close up"}),
-  ("ان کھیتوں کو پانی پاکپتن نہر دیتی ہے، جو سلیمانکی ہیڈورکس سے نکلتی ہے۔", "इन खेतों को पानी पाकपत्तन नहर देती है, जो सुलेमानकी हेडवर्क्स से निकलती है।", "wide irrigation canal with flowing water and trees on both banks, small bridge, afternoon", 0, {"label": "پاکپتن نہر"}),
+  ("ان کھیتوں کو پانی پاکپتن نہر دیتی ہے، جو ستلج پر بنے ایک ہیڈورکس سے نکلتی ہے۔", "इन खेतों को पानी पाकपत्तन नहर देती है, जो सतलुज पर बने एक हेडवर्क्स से निकलती है।", "wide irrigation canal with flowing water and trees on both banks, small bridge, afternoon", 0, {"label": "پاکپتن نہر"}),
   ("کچھ کسان اب کپاس کی جگہ آلو اور مکئی بھی اگانے لگے ہیں۔", "कुछ किसान अब कपास की जगह आलू और मक्की भी उगाने लगे हैं।", "potatoes being dug from soil in a field, hands only, close up, morning", 1, {}),
   ("دریائے ستلج کے کنارے یہ علاقہ نیلی بار کہلاتا ہے، اور کہا جاتا ہے کہ یہ نام دریا کے نیلے پانی سے پڑا۔", "दरियाए सतलुज के किनारे यह इलाक़ा नीली बार कहलाता है, और कहा जाता है कि यह नाम दरिया के नीले पानी से पड़ा।", "wide river with bluish water flowing past sandy banks and green fields, aerial, clear day", 0, {"label": "نیلی بار"}),
   ("یہیں کی مشہور نیلی راوی بھینس، دودھ کے لیے پورے پاکستان میں پسند کی جاتی ہے۔", "यहीं की मशहूर नीली रावी भैंस, दूध के लिए पूरे पाकिस्तान में पसंद की जाती है।", "black water buffaloes with white markings on the forehead standing in shallow river water, morning", 0, {"b": "buffaloes resting under a tree near a village pond, afternoon"}),
@@ -113,7 +113,7 @@ sources = [
  ("Fordham Medieval Sourcebook, Ibn Battuta: Travels in Asia and Africa", "https://sourcebooks.web.fordham.edu/source/1354-ibnbattuta.asp"),
  ("SikhiWiki, Bani Baba Farid", "https://www.sikhiwiki.org/index.php/Bani_Baba_Farid"),
  ("District Government Pakpattan, Agriculture", "https://pakpattan.punjab.gov.pk/node/6"),
- ("Wikipedia, Pakpattan Canal (from Sulemanki Headworks)", "https://en.wikipedia.org/wiki/Pakpattan_Canal"),
+ ("Wikipedia, Pakpattan Canal", "https://en.wikipedia.org/wiki/Pakpattan_Canal"),
  ("Dawn, Farmers turn to potato and maize", "https://www.dawn.com/news/1630476"),
  ("Wikipedia, Harappa", "https://en.wikipedia.org/wiki/Harappa"),
 ]

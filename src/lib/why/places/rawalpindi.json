@@ -19,11 +19,11 @@
    "url": "https://www.dawn.com/news/1199360"
   },
   {
-   "name": "Wikipedia, Ayub National Park (Topi Rakh, 1959)",
+   "name": "Wikipedia, the national park in Rawalpindi (Topi Rakh, 1959)",
    "url": "https://en.wikipedia.org/wiki/Ayub_National_Park"
   },
   {
-   "name": "The Express Tribune, Ayub Park's charm endures (313 acres)",
+   "name": "The Express Tribune, the park's charm endures (313 acres)",
    "url": "https://tribune.com.pk/story/2586983/ayub-parks-charm-endures-fares-dont"
   },
   {
@@ -714,13 +714,13 @@
      "visual": {
       "kind": "cine",
       "args": [
-       "[{\"prompt\": \"large green park with tall old trees, a lake and walking paths, morning light, aerial\", \"people\": false, \"label\": \"ایوب پارک\"}]"
+       "[{\"prompt\": \"large green park with tall old trees, a lake and walking paths, morning light, aerial\", \"people\": false, \"label\": \"نیشنل پارک\"}]"
       ]
      },
      "lines": [
       {
-       "ur": "شہر میں سانس لینے کی جگہ بھی ہے۔ ایوب نیشنل پارک۔",
-       "hi": "शहर में साँस लेने की जगह भी है। अय्यूब नेशनल पार्क।"
+       "ur": "شہر میں سانس لینے کی جگہ بھی ہے۔ ایک بڑا نیشنل پارک۔",
+       "hi": "शहर में साँस लेने की जगह भी है। एक बड़ा नेशनल पार्क।"
       }
      ]
     },
