@@ -2,9 +2,10 @@
 
   python scripts/build-why-places.py
 
-Topics: every populated place in Natural Earth (public domain), Pakistan first with Lahore at #1,
-then the world's capitals and big cities, then the rest by population. Each topic is "City, Country";
-the country is its playlist.
+Topics: every populated place in Natural Earth (public domain). Pakistan comes first (Lahore #1, Karachi #2, ...),
+then every city of Asia, then Europe, Africa, North America, South America and Oceania. Inside each continent the
+capitals and world cities come first, then the rest by population. Each topic is "City, Country"; the country is
+its playlist. scripts/why-continents.json gives each Natural Earth country its continent.
 
 Episodes: every src/lib/why/places/<name>.json with a "place" that matches a topic ("Lahore, Pakistan").
 A topic gets a video only once its script is written, with sources. Photos are not stored here: the laptop
@@ -17,6 +18,8 @@ URL = "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geo
 OUT_TOPICS = os.path.join(ROOT, "src", "lib", "why", "topics.json")
 OUT_EPISODES = os.path.join(ROOT, "src", "lib", "why", "episodes.json")
 PLACES = os.path.join(ROOT, "src", "lib", "why", "places")
+CONTINENTS = os.path.join(ROOT, "scripts", "why-continents.json")
+ORDER = ["Asia", "Europe", "Africa", "North America", "South America", "Oceania"]
 FIRST = ["Lahore", "Karachi", "Islamabad", "Rawalpindi", "Peshawar", "Multan", "Faisalabad", "Quetta", "Hyderabad", "Gujranwala", "Sialkot", "Bahawalpur"]
 WPM = 125
 
@@ -41,10 +44,12 @@ def topics():
     pk = [r for r in rows if r["country"] == "Pakistan"]
     first = [next(r for r in pk if r["name"] == n) for n in FIRST if any(r["name"] == n for r in pk)]
     rest_pk = sorted((r for r in pk if r not in first), key=lambda r: -r["pop"])
-    world = [r for r in rows if r["country"] != "Pakistan"]
-    big = sorted((r for r in world if r["capital"] or r["world"]), key=lambda r: -r["pop"])
-    other = sorted((r for r in world if not (r["capital"] or r["world"])), key=lambda r: -r["pop"])
-    ordered = first + rest_pk[:20] + big + rest_pk[20:] + other
+    with open(CONTINENTS, encoding="utf-8") as fh: continent = json.load(fh)
+    ordered = first + rest_pk
+    for name in ORDER:
+        part = [r for r in rows if r["country"] != "Pakistan" and continent.get(r["country"]) == name]
+        ordered += sorted((r for r in part if r["capital"] or r["world"]), key=lambda r: -r["pop"])
+        ordered += sorted((r for r in part if not (r["capital"] or r["world"])), key=lambda r: -r["pop"])
     return [{"no": i + 1, "title": f"{r['name']}, {r['country']}", "category": r["country"], "lat": r["lat"], "lon": r["lon"]} for i, r in enumerate(ordered)]
 
 

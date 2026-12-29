@@ -57,17 +57,24 @@ describe("Everyday Why topics and scripts", () => {
     expect(WHY_TOPICS.length).toBeGreaterThan(5000);
     expect(new Set(WHY_TOPICS.map((topic) => topic.title)).size).toBe(WHY_TOPICS.length);
     const episode = whyEpisodeFor(1)!;
-    expect(episode.title_ur).toBe("لاہور: ایک شہر، ہزار راز");
+    expect(episode.title_ur).toBe("لاہور کی سیر: ایک شہر، ہزار رنگ");
     expect(episode.style).toBe("documentary");
     expect(episode.words).toBeGreaterThan(1000);
     expect(episode.sources.length).toBeGreaterThanOrEqual(2);
     for (const source of episode.sources) expect(source.url).toMatch(/^https:\/\//);
     const lines = episode.chapters.flatMap((chapter) => chapter.scenes.flatMap((scene) => scene.lines));
     expect(lines.length).toBeGreaterThan(70);
-    const photos = episode.chapters.flatMap((chapter) => chapter.scenes).filter((scene) => scene.visual.kind === "photo");
-    expect(photos.length).toBeGreaterThan(5);
-    // Each photo scene has a drawing to fall back to when the laptop is offline.
-    for (const scene of photos) expect(scene.visual.args[3]).toBeTruthy();
+    // Every picture is an AI clip made from a written prompt; each chapter names a music mood.
+    expect(episode.ai).toBe(true);
+    const shots = episode.chapters.flatMap((chapter) => chapter.scenes).filter((scene) => scene.visual.kind === "cine");
+    expect(shots.length).toBeGreaterThan(60);
+    for (const scene of shots) expect(JSON.parse(scene.visual.args[0])[0].prompt).toBeTruthy();
+    for (const chapter of episode.chapters) expect(chapter.mood).toBeTruthy();
+    // Karachi follows, and Pakistan comes before the rest of Asia, then the world.
+    expect(whyEpisodeFor(2)?.place).toBe("Karachi, Pakistan");
+    const firstAbroad = WHY_TOPICS.findIndex((topic) => topic.category !== "Pakistan");
+    expect(WHY_TOPICS.slice(firstAbroad).findIndex((topic) => topic.category === "Pakistan")).toBe(-1);
+    expect(["Japan", "India", "China", "Bangladesh", "Indonesia"]).toContain(WHY_TOPICS[firstAbroad].category);
     for (const line of lines) {
       expect(line.ur).toMatch(/[\u0600-\u06ff]/);
       expect(line.hi).toMatch(/[\u0900-\u097f]/);
@@ -86,6 +93,8 @@ describe("Everyday Why topics and scripts", () => {
     expect(credited.description.length).toBeLessThanOrEqual(5000);
     expect(meta.description).not.toMatch(/made for kids|faisal/i);
     expect(meta.hashtags).toContain("#EverydayWhy");
+    expect(meta.description).toContain("AI-generated");
+    expect(meta.tags).toContain("lahore history");
     const caption = whyFacebookCaption(meta, "https://www.youtube.com/watch?v=abc");
     expect(caption).toContain("https://www.youtube.com/watch?v=abc");
     expect(caption.split(meta.hashtags.join(" ")).length).toBe(2);
@@ -98,11 +107,12 @@ describe("Everyday Why daily run", () => {
     expect(started.run?.topicNo).toBe(1);
     expect(startWhyToday(db, ENV, DAY1).duplicate).toBe(true);
     const job = claimWhyJob(db, DAY1)!;
-    expect(job.episode.title_ur).toBe("لاہور: ایک شہر، ہزار راز");
+    expect(job.episode.title_ur).toBe("لاہور کی سیر: ایک شہر، ہزار رنگ");
     expect(job.meta?.title).toBeTruthy();
     expect(claimWhyJob(db, DAY1)).toBeNull();
-    // Topic 2 has no written script yet, so the next day starts nothing and says why.
-    const next = startWhyToday(db, ENV, DAY2);
+    // Topic 2 (Karachi) is written too; a later topic without a script starts nothing and says why.
+    expect(startWhyToday(db, ENV, DAY2).run?.topicNo).toBe(2);
+    const next = startWhyToday(db, ENV, new Date("2026-12-25T06:00:00Z"));
     expect(next.run).toBeNull();
     expect(next.message).toMatch(/no written script/);
   });
@@ -144,7 +154,7 @@ describe("Everyday Why daily run", () => {
     // A run from the old science list (another title, or none) is not taken back as Lahore.
     expect(restoreWhyRun(db, { runId: run.id, day: run.dayKey, topicNo: 1, state: "made" as const, seconds: 700 }, DAY1)).toBe(false);
     expect(restoreWhyRun(db, { runId: run.id, day: run.dayKey, topicNo: 1, state: "made" as const, title: "آسمان نیلا کیوں ہے؟" }, DAY1)).toBe(false);
-    const laptop = { runId: run.id, day: run.dayKey, topicNo: 1, state: "made" as const, title: "لاہور: ایک شہر، ہزار راز", seconds: 700 };
+    const laptop = { runId: run.id, day: run.dayKey, topicNo: 1, state: "made" as const, title: "لاہور کی سیر: ایک شہر، ہزار رنگ", seconds: 700 };
     expect(restoreWhyRun(db, laptop, DAY1)).toBe(true);
     const back = getWhyRun(db, run.id)!;
     expect(back.status).toBe("made");

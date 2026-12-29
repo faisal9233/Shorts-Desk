@@ -1,10 +1,10 @@
 {
- "no": 1,
+ "title": "Lahore ki Sair: Ek Shehar, Hazaar Rang | لاہور کی سیر: ایک شہر، ہزار رنگ",
+ "title_ur": "لاہور کی سیر: ایک شہر، ہزار رنگ",
+ "thumb_ur": "لاہور: تاریخ، کھانا، بسنت اور میٹرو",
+ "place": "Lahore, Pakistan",
  "style": "documentary",
- "title": "Lahore: Ek Shehar, Hazaar Raaz | لاہور: ایک شہر، ہزار راز",
- "title_ur": "لاہور: ایک شہر، ہزار راز",
- "category": "Cities",
- "thumb_ur": "انارکلی کے مقبرے میں دفن کون ہے؟",
+ "ai": true,
  "sources": [
   {
    "name": "UNESCO World Heritage, Fort and Shalamar Gardens in Lahore",
@@ -20,111 +20,220 @@
   },
   {
    "name": "Wikipedia, Wazir Khan Mosque",
-   "url": "https://en.wikipedia.com/wiki/Wazir_Khan_Mosque"
-  },
-  {
-   "name": "Wikipedia, Walled City of Lahore",
-   "url": "https://en.wikipedia.org/wiki/Walled_City_of_Lahore"
+   "url": "https://en.wikipedia.org/wiki/Wazir_Khan_Mosque"
   },
   {
    "name": "Wikipedia, Tomb of Anarkali",
    "url": "https://en.wikipedia.org/wiki/Tomb_of_Anarkali"
   },
   {
-   "name": "Wikipedia, Shalimar Gardens, Lahore",
+   "name": "Wikipedia, Shalamar Gardens, Lahore",
    "url": "https://en.wikipedia.org/wiki/Shalamar_Gardens,_Lahore"
   },
   {
-   "name": "Wikipedia, Minar-e-Pakistan",
-   "url": "https://en.wikipedia.org/wiki/Minar-e-Pakistan"
+   "name": "Wikipedia, Anarkali Bazaar",
+   "url": "https://en.wikipedia.org/wiki/Anarkali_Bazaar"
   },
   {
-   "name": "Dawn, Harking back: Why Akbar made Lahore capital of Mughal India",
-   "url": "https://www.dawn.com/news/1492530"
+   "name": "Wikipedia, Government College University, Lahore",
+   "url": "https://en.wikipedia.org/wiki/Government_College_University,_Lahore"
+  },
+  {
+   "name": "Wikipedia, University of the Punjab",
+   "url": "https://en.wikipedia.org/wiki/University_of_the_Punjab"
+  },
+  {
+   "name": "Wikipedia, Lahore Literary Festival",
+   "url": "https://en.wikipedia.org/wiki/Lahore_Literary_Festival"
+  },
+  {
+   "name": "Wikipedia, Bagh-e-Jinnah, Lahore",
+   "url": "https://en.wikipedia.org/wiki/Bagh-e-Jinnah,_Lahore"
+  },
+  {
+   "name": "Wikipedia, Lahore Zoo",
+   "url": "https://en.wikipedia.org/wiki/Lahore_Zoo"
+  },
+  {
+   "name": "Wikipedia, Lahore Qalandars (PSL titles 2022, 2023, 2025)",
+   "url": "https://en.wikipedia.org/wiki/Lahore_Qalandars"
+  },
+  {
+   "name": "Wikipedia, Lahore Metrobus (opened February 2013)",
+   "url": "https://en.wikipedia.org/wiki/Lahore_Metrobus"
+  },
+  {
+   "name": "Wikipedia, Climate of Lahore (record 48.3 °C, 1944)",
+   "url": "https://en.wikipedia.org/wiki/Climate_of_Lahore"
+  },
+  {
+   "name": "Wikipedia, Data Darbar",
+   "url": "https://en.wikipedia.org/wiki/Data_Darbar"
   },
   {
    "name": "City Population (Pakistan Bureau of Statistics), Lahore district, 2023 census",
    "url": "https://citypopulation.de/en/pakistan/admin/punjab/716__lahore"
   },
   {
-   "name": "Aga Khan Development Network, Walled City of Lahore",
-   "url": "https://the.akdn/en/where-we-work/south-asia/pakistan/walled-city-of-lahore-conservation-pakistan"
+   "name": "Pakistan Today, Orange Line ridership (Jan 2026)",
+   "url": "https://www.pakistantoday.com.pk/2026/01/18/lahores-orange-line-records-270m-passenger-journeys-since-launch"
+  },
+  {
+   "name": "Dawn, PM inaugurates renovated Gaddafi Stadium (Feb 2025)",
+   "url": "https://www.dawn.com/news/1890422"
+  },
+  {
+   "name": "Business Standard, Gaddafi Stadium upgraded in 117 days (PCB)",
+   "url": "https://www.business-standard.com/cricket/champions-trophy/gaddafi-stadium-upgraded-and-ready-for-international-cricket-pcb-125020601544_1.html"
+  },
+  {
+   "name": "NPR, Kites fly in Lahore after a 2-decade ban (Feb 2026)",
+   "url": "https://www.npr.org/2026/02/14/g-s1-109711/pakistan-basant-kites-spring-festival-lahore"
+  },
+  {
+   "name": "Dawn, Basant for 3 days and in Lahore only",
+   "url": "https://www.dawn.com/news/1960635/basant-for-3-days-and-in-lahore-only"
+  },
+  {
+   "name": "Dawn, Lahore again ranked most-polluted city globally (Nov 2025)",
+   "url": "https://www.dawn.com/news/1955124"
+  },
+  {
+   "name": "Dawn, Fort Road Food Street revitalised (Dec 2025)",
+   "url": "https://www.dawn.com/news/1962704"
   },
   {
    "name": "Map data: Natural Earth (public domain)",
    "url": "https://www.naturalearthdata.com/"
   },
   {
-   "name": "Photos: Wikimedia Commons (free licences, credited on screen)",
-   "url": "https://commons.wikimedia.org/"
+   "name": "All clips are AI-generated reconstructions (not real footage), made with AnimateDiff-Lightning and epiCRealism",
+   "url": "https://huggingface.co/ByteDance/AnimateDiff-Lightning"
+  },
+  {
+   "name": "Music: Free Music Archive tracks released under CC0",
+   "url": "https://huggingface.co/datasets/Lucasgitguy-co/FMA-CC0-Text-to-Music"
   }
  ],
  "chapters": [
   {
-   "name": "ایک شہر، ہزار راز",
+   "name": "ایک شہر، ہزار رنگ",
+   "mood": "mystery",
    "scenes": [
     {
      "visual": {
-      "kind": "photo",
+      "kind": "cine",
       "args": [
-       "Badshahi Mosque night || Lahore Fort night || Lahore night",
-       "",
-       "",
-       "badshahi"
+       "[{\"prompt\": \"aerial night shot over an old south asian city, glowing street lights, mist, slow drone push\", \"people\": false}]"
       ]
      },
      "lines": [
       {
        "ur": "رات کا وقت ہے۔",
        "hi": "रात का वक़्त है।",
-       "speed": 0.84,
-       "pause": 0.5
-      },
-      {
-       "ur": "دریائے راوی کے کنارے، ایک پرانا شہر خاموش کھڑا ہے۔",
-       "hi": "दरियाए रावी के किनारे, एक पुराना शहर ख़ामोश खड़ा है।"
-      },
-      {
-       "ur": "اس شہر نے بادشاہوں کو آتے دیکھا... اور جاتے بھی دیکھا۔",
-       "hi": "इस शहर ने बादशाहों को आते देखा... और जाते भी देखा।",
-       "pause": 0.6
-      },
-      {
-       "ur": "اور اس کی دیواروں کے پیچھے کچھ ایسے راز ہیں، جن کا پورا جواب آج تک کسی کے پاس نہیں۔",
-       "hi": "और इसकी दीवारों के पीछे कुछ ऐसे राज़ हैं, जिनका पूरा जवाब आज तक किसी के पास नहीं।",
+       "speed": 0.86,
        "pause": 0.5
       }
      ]
     },
     {
      "visual": {
-      "kind": "fact",
+      "kind": "cine",
       "args": [
-       "ایک مقبرہ، جس میں دفن کون ہے، کوئی یقین سے نہیں جانتا",
-       "MYSTERY"
+       "[{\"prompt\": \"busy night street in lahore pakistan, rickshaws and motorbikes with light trails, pakistani men in shalwar kameez walking, neon shop signs in urdu\", \"people\": true}]"
       ]
      },
      "lines": [
       {
-       "ur": "یہاں ایک مقبرہ ہے، جس کے اندر کون دفن ہے، کوئی یقین سے نہیں جانتا۔",
-       "hi": "यहाँ एक मक़बरा है, जिसके अंदर कौन दफ़्न है, कोई यक़ीन से नहीं जानता।",
-       "hit": true,
-       "pause": 0.4
-      },
+       "ur": "ایک شہر، جو کبھی سوتا نہیں۔",
+       "hi": "एक शहर, जो कभी सोता नहीं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"baker pulling fresh naan out of a clay tandoor oven at dawn, steam and firelight, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
       {
-       "ur": "ایک باغ ہے، جس میں چار سو دس فوارے لگائے گئے... بجلی کے بغیر۔",
-       "hi": "एक बाग़ है, जिसमें चार सौ दस फ़व्वारे लगाए गए... बिजली के बग़ैर।",
+       "ur": "یہاں صبح کا آغاز گرم نان کی خوشبو سے ہوتا ہے۔",
+       "hi": "यहाँ सुबह का आग़ाज़ गर्म नान की ख़ुशबू से होता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"crowded colourful bazaar in lahore at noon, pakistani shoppers, women in colourful shalwar kameez and dupatta, men in kurta, fabric shops, bright sunlight\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دوپہر بازاروں کے شور میں گزرتی ہے۔",
+       "hi": "दोपहर बाज़ारों के शोर में गुज़रती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"huge red sandstone mughal mosque with three white marble onion domes and four tall red minarets at golden sunset, birds flying, long shadows\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور شام... پرانی عمارتوں کے سائے میں۔",
+       "hi": "और शाम... पुरानी इमारतों के साये में।",
        "pause": 0.5
-      },
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old pakistani man with a white beard and white turban sitting on a rooftop in old lahore, quietly drinking tea from a small cup, looking at the city, warm evening light\", \"people\": true, \"prompt2\": \"old pakistani man with a white beard and white turban sitting on a rooftop in old lahore, quietly drinking tea from a small cup, looking at the city, warm evening light, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
       {
-       "ur": "اور ایک میدان ہے، جہاں ایک دن ایسا فیصلہ ہوا، جس نے دنیا کا نقشہ بدل دیا۔",
-       "hi": "और एक मैदान है, जहाँ एक दिन ऐसा फ़ैसला हुआ, जिसने दुनिया का नक़्शा बदल दिया।",
-       "pause": 0.7
-      },
+       "ur": "یہ وہ شہر ہے، جس کے بارے میں کہا جاتا ہے: جس نے لاہور نہیں دیکھا، وہ پیدا ہی نہیں ہوا۔",
+       "hi": "यह वो शहर है, जिसके बारे में कहा जाता है: जिसने लाहौर नहीं देखा, वो पैदा ही नहीं हुआ।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"drone flying low over flat rooftops of an old walled city at sunrise, kites on rooftops, pigeons\", \"people\": false, \"prompt2\": \"drone flying low over flat rooftops of an old walled city at sunrise, kites on rooftops, pigeons, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
       {
-       "ur": "یہ کہانی ہے... لاہور کی۔",
-       "hi": "यह कहानी है... लाहौर की।",
-       "speed": 0.82,
+       "ur": "آج ہم اسی شہر کی سیر کو چلتے ہیں۔ تاریخ بھی، آج کی زندگی بھی، کھانا بھی، اور وہ سب جو اس شہر کو لاہور بناتا ہے۔",
+       "hi": "आज हम इसी शहर की सैर को चलते हैं। तारीख़ भी, आज की ज़िंदगी भी, खाना भी, और वो सब जो इस शहर को लाहौर बनाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"massive mughal fort gate of red brick with two octagonal towers and white domed pavilions on top, camera slowly pushing towards the gate, dawn mist\", \"people\": false, \"stamp\": \"LAHORE\", \"at\": \"لاہور\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "چلیے... لاہور چلتے ہیں۔",
+       "hi": "चलिए... लाहौर चलते हैं।",
+       "speed": 0.86,
        "hit": true,
        "pause": 1.0
       }
@@ -133,23 +242,9 @@
    ]
   },
   {
-   "name": "نقشے پر لاہور",
+   "name": "ایک نظر میں",
+   "mood": "modern",
    "scenes": [
-    {
-     "visual": {
-      "kind": "title",
-      "args": [
-       "31.55°N   74.34°E"
-      ]
-     },
-     "lines": [
-      {
-       "ur": "لاہور۔ وہ شہر، جسے بہت سے لوگ پاکستان کا دل کہتے ہیں۔",
-       "hi": "लाहौर। वह शहर, जिसे बहुत से लोग पाकिस्तान का दिल कहते हैं।",
-       "pause": 0.4
-      }
-     ]
-    },
     {
      "visual": {
       "kind": "map",
@@ -164,41 +259,68 @@
      },
      "lines": [
       {
-       "ur": "نقشے پر دیکھیں تو لاہور پاکستان کے مشرق میں ہے، انڈیا کی سرحد سے بہت قریب۔",
-       "hi": "नक़्शे पर देखें तो लाहौर पाकिस्तान के मशरिक़ में है, इंडिया की सरहद से बहुत क़रीब।"
+       "ur": "نقشے پر دیکھیں تو لاہور پاکستان کے مشرق میں ہے، انڈیا کی سرحد کے بالکل قریب، دریائے راوی کے کنارے۔",
+       "hi": "नक़्शे पर देखें तो लाहौर पाकिस्तान के मशरिक़ में है, इंडिया की सरहद के बिल्कुल क़रीब, दरियाए रावी के किनारे।"
       },
       {
-       "ur": "اس کے ساتھ دریائے راوی بہتا ہے، اور صدیوں تک یہی دریا اس شہر کی زندگی رہا۔",
-       "hi": "इसके साथ दरियाए रावी बहता है, और सदियों तक यही दरिया इस शहर की ज़िंदगी रहा।"
-      },
-      {
-       "ur": "یہ صوبہ پنجاب کا دارالحکومت ہے، اور کراچی کے بعد پاکستان کا دوسرا سب سے بڑا شہر۔",
-       "hi": "यह सूबा पंजाब का दारुलहुकूमत है, और कराची के बाद पाकिस्तान का दूसरा सबसे बड़ा शहर।"
+       "ur": "یہ پنجاب کا دارالحکومت ہے، اور کراچی کے بعد پاکستان کا دوسرا سب سے بڑا شہر۔",
+       "hi": "यह पंजाब का दारुलहुकूमत है, और कराची के बाद पाकिस्तान का दूसरा सबसे बड़ा शहर।"
       }
      ]
     },
     {
      "visual": {
-      "kind": "counter",
+      "kind": "cine",
       "args": [
-       "13004135",
-       "لاہور ضلع کی آبادی",
-       "CENSUS 2023"
+       "[{\"prompt\": \"aerial view of a huge dense south asian city stretching to the horizon, traffic on wide roads, hazy afternoon\", \"people\": false, \"prompt2\": \"aerial view of a huge dense south asian city stretching to the horizon, traffic on wide roads, hazy afternoon, a different angle, closer view\", \"label\": \"مردم شماری 2023\", \"stamp\": \"13,004,135\", \"at\": \"لوگ\"}]"
       ]
      },
      "lines": [
       {
-       "ur": "دو ہزار تئیس کی مردم شماری کے مطابق، لاہور ضلع میں تقریباً ایک کروڑ تیس لاکھ لوگ رہتے ہیں۔",
-       "hi": "दो हज़ार तेईस की मर्दुमशुमारी के मुताबिक़, लाहौर ज़िले में तक़रीबन एक करोड़ तीस लाख लोग रहते हैं।"
-      },
+       "ur": "دو ہزار تئیس کی مردم شماری کے مطابق، لاہور ضلع میں ایک کروڑ تیس لاکھ سے زیادہ لوگ رہتے ہیں۔",
+       "hi": "दो हज़ार तेईस की मर्दुमशुमारी के मुताबिक़, लाहौर ज़िले में एक करोड़ तीस लाख से ज़्यादा लोग रहते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"group of friends laughing and talking at a roadside tea stall in pakistan, steam from tea cups\", \"people\": false, \"prompt2\": \"group of friends laughing and talking at a roadside tea stall in pakistan, steam from tea cups, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
       {
-       "ur": "یعنی دنیا کے بہت سے ملکوں کی پوری آبادی سے بھی زیادہ لوگ، صرف ایک شہر میں۔",
-       "hi": "यानी दुनिया के बहुत से मुल्कों की पूरी आबादी से भी ज़्यादा लोग, सिर्फ़ एक शहर में।",
-       "pause": 0.4
-      },
+       "ur": "یہاں زیادہ تر لوگ پنجابی بولتے ہیں، اور اردو ہر جگہ سمجھی جاتی ہے۔",
+       "hi": "यहाँ ज़्यादातर लोग पंजाबी बोलते हैं, और उर्दू हर जगह समझी जाती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green and white pakistani flags waving over a crowded square in lahore at sunset, pakistani people celebrating\", \"people\": true}]"
+      ]
+     },
+     "lines": [
       {
-       "ur": "لیکن لاہور کو سمجھنا ہے، تو آج کے شہر کو نہیں... ساڑھے چار سو سال پرانی ایک دیوار کو دیکھنا ہوگا۔",
-       "hi": "लेकिन लाहौर को समझना है, तो आज के शहर को नहीं... साढ़े चार सौ साल पुरानी एक दीवार को देखना होगा।",
+       "ur": "لوگ پیار سے اسے کہتے ہیں: پاکستان کا دل۔",
+       "hi": "लोग प्यार से इसे कहते हैं: पाकिस्तान का दिल।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"lush green mughal garden in lahore with tall trees and a water channel, pakistani men in shalwar kameez walking on paths, morning light\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور ایک اور نام بھی ہے: باغوں کا شہر۔",
+       "hi": "और एक और नाम भी है: बाग़ों का शहर।",
        "pause": 0.6
       }
      ]
@@ -206,97 +328,267 @@
    ]
   },
   {
-   "name": "قلعے کا راز",
+   "name": "مغلوں کا لاہور",
+   "mood": "epic",
    "scenes": [
     {
      "visual": {
-      "kind": "photo",
+      "kind": "cine",
       "args": [
-       "Lahore Fort Alamgiri Gate || Lahore Fort || Hathi Pol Lahore Fort",
-       "شاہی قلعہ",
-       "UNESCO 1981",
-       "fort"
+       "[{\"prompt\": \"mughal emperor's royal procession with decorated elephants and horsemen entering a walled city, dust, golden light, 16th century\", \"people\": false, \"prompt2\": \"mughal emperor's royal procession with decorated elephants and horsemen entering a walled city, dust, golden light, 16th century, a different angle, closer view\"}]"
       ]
      },
      "lines": [
       {
-       "ur": "یہ ہے لاہور کا شاہی قلعہ۔",
-       "hi": "यह है लाहौर का शाही क़िला।",
+       "ur": "لاہور کی کہانی ہزار سال سے بھی پرانی ہے، لیکن اس کی سب سے مشہور شان مغلوں کے دور سے آتی ہے۔",
+       "hi": "लाहौर की कहानी हज़ार साल से भी पुरानी है, लेकिन इसकी सबसे मशहूर शान मुग़लों के दौर से आती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hundreds of south asian workers in turbans and dhotis building a massive red brick fort wall, wooden scaffolding, ox carts, 16th century mughal india\", \"people\": true, \"prompt2\": \"hundreds of south asian workers in turbans and dhotis building a massive red brick fort wall, wooden scaffolding, ox carts, 16th century mughal india, a different angle, closer view\", \"label\": \"شاہی قلعہ\", \"stamp\": \"1566\", \"at\": \"چھیاسٹھ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بادشاہ اکبر نے، پندرہ سو چھیاسٹھ کے قریب، شاہی قلعے کو پکی اینٹوں سے دوبارہ بنوایا۔",
+       "hi": "बादशाह अकबर ने, पंद्रह सौ छियासठ के क़रीब, शाही क़िले को पक्की ईंटों से दोबारा बनवाया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mughal court in an open red sandstone hall with scalloped arches, nobles in turbans bowing, incense smoke\", \"people\": false, \"prompt2\": \"mughal court in an open red sandstone hall with scalloped arches, nobles in turbans bowing, incense smoke, a different angle, closer view\", \"stamp\": \"1584 – 1598\", \"at\": \"دارالحکومت\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور کچھ برسوں تک، لاہور پوری مغل سلطنت کا دارالحکومت رہا۔",
+       "hi": "और कुछ बरसों तक, लाहौर पूरी मुग़ल सल्तनत का दारुलहुकूमत रहा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"palace hall whose walls and ceiling are covered with thousands of tiny mirror pieces, candle light sparkling\", \"people\": false, \"label\": \"شیش محل\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر شاہ جہاں نے قلعے میں شیش محل بنوایا۔",
+       "hi": "फिर शाहजहाँ ने क़िले में शीश महल बनवाया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"a single oil lamp flame in a dark mirrored room, thousands of reflections like stars, slow camera orbit\", \"people\": false, \"prompt2\": \"a single oil lamp flame in a dark mirrored room, thousands of reflections like stars, slow camera orbit, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہتے ہیں، اندھیرے میں ایک چراغ جلے تو پورا کمرہ ستاروں کی طرح چمک اٹھتا ہے۔",
+       "hi": "कहते हैं, अंधेरे में एक चिराग़ जले तो पूरा कमरा सितारों की तरह चमक उठता है।",
        "speed": 0.86,
        "pause": 0.4
-      },
-      {
-       "ur": "اس جگہ پر قلعہ بہت پرانا ہے، لیکن پہلے اس کی دیواریں کچی مٹی کی تھیں۔",
-       "hi": "इस जगह पर क़िला बहुत पुराना है, लेकिन पहले इसकी दीवारें कच्ची मिट्टी की थीं।"
-      },
-      {
-       "ur": "پھر سن پندرہ سو چھیاسٹھ کے قریب، مغل بادشاہ اکبر نے اسے پکی اینٹوں سے دوبارہ بنوایا۔",
-       "hi": "फिर सन पंद्रह सौ छियासठ के क़रीब, मुग़ल बादशाह अकबर ने इसे पक्की ईंटों से दोबारा बनवाया।"
-      },
-      {
-       "ur": "قلعے میں ایک خاص سیڑھی بھی ہے، جس کے قدم اتنے چوڑے اور نیچے ہیں کہ شاہی ہاتھی ان پر چڑھ سکتے تھے۔",
-       "hi": "क़िले में एक ख़ास सीढ़ी भी है, जिसके क़दम इतने चौड़े और नीचे हैं कि शाही हाथी उन पर चढ़ सकते थे।"
       }
      ]
     },
     {
      "visual": {
-      "kind": "timeline",
+      "kind": "cine",
       "args": [
-       "1566|اکبر کا پکا قلعہ",
-       "1584|لاہور دارالحکومت",
-       "1598|دارالحکومت کا دور ختم",
-       "1628|شاہ جہاں کا کام شروع",
-       "1645|کام مکمل"
+       "[{\"prompt\": \"huge red sandstone mughal mosque with three white marble onion domes and four tall red minarets, wide shot, pigeons flying across the courtyard\", \"people\": false, \"prompt2\": \"huge red sandstone mughal mosque with three white marble onion domes and four tall red minarets, wide shot, pigeons flying across the courtyard, a different angle, closer view\", \"label\": \"بادشاہی مسجد\", \"stamp\": \"1673\", \"at\": \"تہتر\"}]"
       ]
      },
      "lines": [
       {
-       "ur": "اور پھر ایک بڑا فیصلہ ہوا۔",
-       "hi": "और फिर एक बड़ा फ़ैसला हुआ।",
-       "pause": 0.4
-      },
-      {
-       "ur": "پندرہ سو چوراسی سے پندرہ سو اٹھانوے تک، تقریباً چودہ سال، لاہور پوری مغل سلطنت کا دارالحکومت رہا۔",
-       "hi": "पंद्रह सौ चौरासी से पंद्रह सौ अट्ठानवे तक, तक़रीबन चौदह साल, लाहौर पूरी मुग़ल सल्तनत का दारुलहुकूमत रहा।"
-      },
-      {
-       "ur": "بعد میں شاہ جہاں نے، سولہ سو اٹھائیس سے سولہ سو پینتالیس تک، قلعے میں سنگ مرمر کی نئی عمارتیں بنوائیں۔",
-       "hi": "बाद में शाहजहाँ ने, सोलह सौ अट्ठाईस से सोलह सौ पैंतालीस तक, क़िले में संगेमरमर की नई इमारतें बनवाईं।"
+       "ur": "قلعے کے سامنے کھڑی ہے بادشاہی مسجد، جو اورنگزیب نے سولہ سو تہتر میں مکمل کروائی۔",
+       "hi": "क़िले के सामने खड़ी है बादशाही मस्जिद, जो औरंगज़ेब ने सोलह सौ तिहत्तर में मुकम्मल करवाई।"
       }
      ]
     },
     {
      "visual": {
-      "kind": "photo",
+      "kind": "cine",
       "args": [
-       "Sheesh Mahal Lahore Fort || Sheesh Mahal Lahore mirror work",
-       "شیش محل",
-       "SHEESH MAHAL · 1631",
-       "fort"
+       "[{\"prompt\": \"aerial drone shot rising over a vast mosque courtyard with thousands of worshippers, red sandstone, white domes\", \"people\": false}]"
       ]
      },
      "lines": [
       {
-       "ur": "ان میں سب سے مشہور ہے شیش محل، جو تقریباً سولہ سو اکتیس میں بنا۔",
-       "hi": "इनमें सबसे मशहूर है शीश महल, जो तक़रीबन सोलह सौ इकत्तीस में बना।"
-      },
+       "ur": "تین سو سال سے زیادہ، یہ دنیا کی سب سے بڑی مسجد رہی۔",
+       "hi": "तीन सौ साल से ज़्यादा, यह दुनिया की सबसे बड़ी मस्जिद रही।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small elegant red sandstone mausoleum with a white marble dome beside a great mughal mosque, flower garden in front, empty, nobody, soft light\", \"people\": false, \"label\": \"مزارِ اقبال\"}]"
+      ]
+     },
+     "lines": [
       {
-       "ur": "اس کی دیواروں اور چھت پر شیشے کے چھوٹے چھوٹے ٹکڑے جڑے ہیں۔",
-       "hi": "इसकी दीवारों और छत पर शीशे के छोटे छोटे टुकड़े जड़े हैं।"
-      },
+       "ur": "اور اس کے پہلو میں ہے شاعرِ مشرق علامہ اقبال کا مزار۔",
+       "hi": "और इसके पहलू में है शायरे-मशरिक़ अल्लामा इक़बाल का मज़ार।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mughal terraced garden with long marble water channels and rows of many small fountains spraying, white pavilions, a few pakistani visitors walking\", \"people\": true, \"prompt2\": \"mughal terraced garden with long marble water channels and rows of many small fountains spraying, white pavilions, a few pakistani visitors walking, a different angle, closer view\", \"label\": \"شالامار باغ\", \"stamp\": \"410\", \"at\": \"فوارے\"}]"
+      ]
+     },
+     "lines": [
       {
-       "ur": "کہا جاتا ہے کہ اندھیرے میں ایک چراغ جلایا جائے، تو پورا کمرہ ستاروں کی طرح چمک اٹھتا ہے۔",
-       "hi": "कहा जाता है कि अंधेरे में एक चिराग़ जलाया जाए, तो पूरा कमरा सितारों की तरह चमक उठता है।",
-       "pause": 0.4
-      },
+       "ur": "شہر کے مشرق میں شالامار باغ ہے، جس میں سیکڑوں فوارے، بجلی کے بغیر چلتے تھے۔",
+       "hi": "शहर के मशरिक़ में शालामार बाग़ है, जिसमें सैकड़ों फ़व्वारे, बिजली के बग़ैर चलते थे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"slow cinematic pan across a mughal fort's white marble pavilion and gardens, tourists walking\", \"people\": false, \"prompt2\": \"slow cinematic pan across a mughal fort's white marble pavilion and gardens, tourists walking, a different angle, closer view\", \"stamp\": \"UNESCO 1981\", \"at\": \"ورثہ\"}]"
+      ]
+     },
+     "lines": [
       {
-       "ur": "انیس سو اکیاسی میں یونیسکو نے اس قلعے کو عالمی ورثہ قرار دیا۔",
-       "hi": "उन्नीस सौ इक्यासी में यूनेस्को ने इस क़िले को आलमी विरसा क़रार दिया।"
-      },
+       "ur": "انیس سو اکیاسی میں، یونیسکو نے قلعہ اور شالامار، دونوں کو عالمی ورثہ قرار دیا۔",
+       "hi": "उन्नीस सौ इक्यासी में, यूनेस्को ने क़िला और शालामार, दोनों को आलमी विरसा क़रार दिया।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "اندرونِ شہر",
+   "mood": "folk",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old brick city gate of lahore with a high arch, pakistani people and rickshaws passing through, morning sun\", \"people\": true, \"prompt2\": \"old brick city gate of lahore with a high arch, pakistani people and rickshaws passing through, morning sun, a different angle, closer view\", \"label\": \"دہلی دروازہ\", \"stamp\": \"13\", \"at\": \"تیرہ\"}]"
+      ]
+     },
+     "lines": [
       {
-       "ur": "لیکن قلعے کے بڑے دروازے کے بالکل سامنے کچھ اور بنایا گیا... جو تین سو سال سے زیادہ عرصے تک دنیا میں اپنی مثال آپ رہا۔",
-       "hi": "लेकिन क़िले के बड़े दरवाज़े के बिल्कुल सामने कुछ और बनाया गया... जो तीन सौ साल से ज़्यादा अरसे तक दुनिया में अपनी मिसाल आप रहा।",
+       "ur": "اب چلتے ہیں پرانے شہر کے اندر۔ کبھی یہ پورا شہر ایک دیوار کے اندر تھا، اور اندر جانے کے لیے تیرہ دروازے تھے۔",
+       "hi": "अब चलते हैं पुराने शहर के अंदर। कभी यह पूरा शहर एक दीवार के अंदर था, और अंदर जाने के लिए तेरह दरवाज़े थे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"very narrow old alley in walled city lahore with wooden balconies overhead, a pakistani man in shalwar kameez walking away, sunlight beams\", \"people\": true, \"prompt2\": \"very narrow old alley in walled city lahore with wooden balconies overhead, a pakistani man in shalwar kameez walking away, sunlight beams, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اندر کی گلیاں اتنی تنگ ہیں کہ کہیں کہیں دو لوگ بھی مشکل سے گزرتے ہیں۔",
+       "hi": "अंदर की गलियाँ इतनी तंग हैं कि कहीं कहीं दो लोग भी मुश्किल से गुज़रते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"carved wooden jharokha balcony on an old haveli, pigeons taking off, warm light\", \"people\": false, \"prompt2\": \"carved wooden jharokha balcony on an old haveli, pigeons taking off, warm light, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لکڑی کے جھروکے، پرانی حویلیاں، اور ہر موڑ پر ایک نئی آواز۔",
+       "hi": "लकड़ी के झरोखे, पुरानी हवेलियाँ, और हर मोड़ पर एक नई आवाज़।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"craftsman hammering a copper pot in a tiny workshop, sparks of light, close up of hands\", \"people\": false, \"prompt2\": \"craftsman hammering a copper pot in a tiny workshop, sparks of light, close up of hands, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں ہنر نسل در نسل چلتا ہے: تانبے کے برتن، کڑھائی، اور ہاتھ سے بنے جوتے۔",
+       "hi": "यहाँ हुनर नस्ल दर नस्ल चलता है: तांबे के बर्तन, कढ़ाई, और हाथ से बने जूते।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mosque facade covered in colourful glazed tile mosaics and floral frescoes, small minarets, pigeons\", \"people\": false, \"prompt2\": \"mosque facade covered in colourful glazed tile mosaics and floral frescoes, small minarets, pigeons, a different angle, closer view\", \"label\": \"مسجد وزیر خان\", \"stamp\": \"1634\", \"at\": \"چونتیس\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی علاقے میں مسجد وزیر خان ہے، جس کی تعمیر سولہ سو چونتیس میں شروع ہوئی۔",
+       "hi": "इसी इलाक़े में मस्जिद वज़ीर ख़ान है, जिसकी तामीर सोलह सौ चौंतीस में शुरू हुई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"extreme close up of colourful persian floral tile work on an old wall, slow camera slide\", \"people\": false, \"prompt2\": \"extreme close up of colourful persian floral tile work on an old wall, slow camera slide, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کی دیواروں پر رنگین نقش، تقریباً چار سو سال بعد آج بھی چمکتے ہیں۔",
+       "hi": "इसकी दीवारों पर रंगीन नक़्श, तक़रीबन चार सौ साल बाद आज भी चमकते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"pakistani man in kurta releasing a flock of pigeons from a rooftop at sunset over old lahore, birds circling\", \"people\": true, \"prompt2\": \"pakistani man in kurta releasing a flock of pigeons from a rooftop at sunset over old lahore, birds circling, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شام ہوتے ہی چھتوں پر کبوتر اڑائے جاتے ہیں، اور چائے کے کپ کھنکتے ہیں۔",
+       "hi": "शाम होते ही छतों पर कबूतर उड़ाए जाते हैं, और चाय के कप खनकते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dark old palace corridor at night, a single oil lamp flickering, shadows moving\", \"people\": false, \"prompt2\": \"dark old palace corridor at night, a single oil lamp flickering, shadows moving, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لیکن ان دیواروں کے پاس، ایک ایسی کہانی بھی دفن ہے، جس کا جواب آج تک نہیں ملا۔",
+       "hi": "लेकिन इन दीवारों के पास, एक ऐसी कहानी भी दफ़्न है, जिसका जवाब आज तक नहीं मिला।",
+       "speed": 0.86,
        "pause": 0.6
       }
      ]
@@ -304,500 +596,887 @@
    ]
   },
   {
-   "name": "تین سو سال کا ریکارڈ",
+   "name": "انارکلی کا راز",
+   "mood": "mystery",
    "scenes": [
     {
      "visual": {
-      "kind": "photo",
+      "kind": "cine",
       "args": [
-       "Badshahi Mosque Lahore || Badshahi Mosque courtyard || Badshahi Mosque night",
-       "بادشاہی مسجد",
-       "1671 – 1673",
-       "badshahi"
+       "[{\"prompt\": \"silhouette of a graceful dancer in a flowing dress in a candlelit mughal hall seen through marble arches\", \"people\": false}]"
       ]
      },
      "lines": [
       {
-       "ur": "یہ ہے بادشاہی مسجد۔",
-       "hi": "यह है बादशाही मस्जिद।",
+       "ur": "انارکلی۔",
+       "hi": "अनारकली।",
        "speed": 0.86,
        "pause": 0.4
-      },
-      {
-       "ur": "مغل بادشاہ اورنگزیب نے اسے سولہ سو اکہتر سے سولہ سو تہتر تک، صرف تقریباً دو سال میں بنوایا۔",
-       "hi": "मुग़ल बादशाह औरंगज़ेब ने इसे सोलह सौ इकहत्तर से सोलह सौ तिहत्तर तक, सिर्फ़ तक़रीबन दो साल में बनवाया।"
-      },
-      {
-       "ur": "یہ قلعے کے عالمگیری دروازے کے بالکل سامنے کھڑی ہے۔",
-       "hi": "यह क़िले के आलमगीरी दरवाज़े के बिल्कुल सामने खड़ी है।"
       }
      ]
     },
     {
      "visual": {
-      "kind": "compare",
+      "kind": "cine",
       "args": [
-       "سرخ پتھر: دیواریں اور صحن",
-       "سفید سنگ مرمر: تین گنبد"
+       "[{\"prompt\": \"young mughal prince in a jewelled turban looking out of a palace window at night, moonlight\", \"people\": false, \"prompt2\": \"young mughal prince in a jewelled turban looking out of a palace window at night, moonlight, a different angle, closer view\"}]"
       ]
      },
      "lines": [
       {
-       "ur": "اس کی دیواریں سرخ پتھر کی ہیں، اور اوپر سفید سنگ مرمر کے تین گنبد ہیں۔",
-       "hi": "इसकी दीवारें सुर्ख़ पत्थर की हैं, और ऊपर सफ़ेद संगेमरमर के तीन गुंबद हैं।"
-      },
-      {
-       "ur": "اس کے صحن کے چاروں کونوں پر اونچے مینار کھڑے ہیں۔",
-       "hi": "इसके सहन के चारों कोनों पर ऊँचे मीनार खड़े हैं।"
+       "ur": "کہانی کہتی ہے کہ وہ دربار کی ایک کنیز تھی، اور شہزادہ سلیم اس سے محبت کرتا تھا۔",
+       "hi": "कहानी कहती है कि वो दरबार की एक कनीज़ थी, और शहज़ादा सलीम उससे मोहब्बत करता था।"
       }
      ]
     },
     {
      "visual": {
-      "kind": "fact",
+      "kind": "cine",
       "args": [
-       "تین سو سال سے زیادہ: دنیا کی سب سے بڑی مسجد",
-       "RECORD"
+       "[{\"prompt\": \"bricks being laid one by one in a dark archway by candle light, ominous, close up\", \"people\": false, \"prompt2\": \"bricks being laid one by one in a dark archway by candle light, ominous, close up, a different angle, closer view\"}]"
       ]
      },
      "lines": [
       {
-       "ur": "جب یہ بنی، تو یہ دنیا کی سب سے بڑی مسجد تھی۔",
-       "hi": "जब यह बनी, तो यह दुनिया की सबसे बड़ी मस्जिद थी।",
+       "ur": "اور کہانی کے مطابق، بادشاہ نے اسے زندہ دیوار میں چنوا دیا۔",
+       "hi": "और कहानी के मुताबिक़, बादशाह ने उसे ज़िंदा दीवार में चुनवा दिया।",
        "hit": true
-      },
-      {
-       "ur": "اور تین سو سال سے زیادہ عرصے تک یہ ریکارڈ اسی کے پاس رہا۔",
-       "hi": "और तीन सौ साल से ज़्यादा अरसे तक यह रिकॉर्ड इसी के पास रहा।"
-      },
-      {
-       "ur": "اندازوں کے مطابق اس کے صحن اور ہال میں ایک ساتھ تقریباً ایک لاکھ لوگ سما سکتے ہیں۔",
-       "hi": "अंदाज़ों के मुताबिक़ इसके सहन और हॉल में एक साथ तक़रीबन एक लाख लोग समा सकते हैं।"
-      },
-      {
-       "ur": "مگر اصل لاہور ان بڑی عمارتوں میں نہیں... وہ ان کے پیچھے، تنگ گلیوں میں چھپا ہے۔",
-       "hi": "मगर असल लाहौर इन बड़ी इमारतों में नहीं... वह इनके पीछे, तंग गलियों में छुपा है।",
-       "pause": 0.6
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "دیواروں والا شہر",
-   "scenes": [
-    {
-     "visual": {
-      "kind": "photo",
-      "args": [
-       "Delhi Gate Lahore || Walled City of Lahore",
-       "دہلی دروازہ",
-       "WALLED CITY OF LAHORE",
-       "gate"
-      ]
-     },
-     "lines": [
-      {
-       "ur": "پرانا لاہور ایک دیوار کے اندر بسا ہوا شہر تھا۔",
-       "hi": "पुराना लाहौर एक दीवार के अंदर बसा हुआ शहर था।"
-      },
-      {
-       "ur": "اس دیوار میں تیرہ دروازے تھے، اور ہر دروازے کا اپنا نام، اپنی کہانی۔",
-       "hi": "इस दीवार में तेरह दरवाज़े थे, और हर दरवाज़े का अपना नाम, अपनी कहानी।"
-      },
-      {
-       "ur": "ان میں سب سے مشہور ہے دہلی دروازہ، کیونکہ یہیں سے دہلی جانے والا راستہ نکلتا تھا۔",
-       "hi": "इनमें सबसे मशहूर है दिल्ली दरवाज़ा, क्योंकि यहीं से दिल्ली जाने वाला रास्ता निकलता था।"
       }
      ]
     },
     {
      "visual": {
-      "kind": "photo",
+      "kind": "cine",
       "args": [
-       "Wazir Khan Mosque || Wazir Khan Mosque tiles",
-       "مسجد وزیر خان",
-       "1634 – 1635",
-       "wazirkhan"
+       "[{\"prompt\": \"old archive room with stacks of handwritten manuscripts, dust floating in a shaft of light\", \"people\": false, \"prompt2\": \"old archive room with stacks of handwritten manuscripts, dust floating in a shaft of light, a different angle, closer view\"}]"
       ]
      },
      "lines": [
       {
-       "ur": "دہلی دروازے سے اندر چلیں، تو تقریباً ڈھائی سو میٹر بعد ایک حیرت انگیز عمارت آتی ہے۔",
-       "hi": "दिल्ली दरवाज़े से अंदर चलें, तो तक़रीबन ढाई सौ मीटर बाद एक हैरतअंगेज़ इमारत आती है।",
-       "pause": 0.3
-      },
-      {
-       "ur": "یہ مسجد وزیر خان ہے، جو سولہ سو چونتیس کے آس پاس بنی۔",
-       "hi": "यह मस्जिद वज़ीर ख़ान है, जो सोलह सौ चौंतीस के आसपास बनी।"
-      },
-      {
-       "ur": "اسے لاہور کے گورنر حکیم علم الدین نے بنوایا، جنہیں وزیر خان کہا جاتا تھا۔",
-       "hi": "इसे लाहौर के गवर्नर हकीम इल्मुद्दीन ने बनवाया, जिन्हें वज़ीर ख़ान कहा जाता था।"
-      },
-      {
-       "ur": "اس کی دیواریں رنگ برنگی ٹائلوں سے سجی ہیں، جنہیں کاشی کاری کہتے ہیں۔",
-       "hi": "इसकी दीवारें रंग बिरंगी टाइलों से सजी हैं, जिन्हें काशीकारी कहते हैं।"
-      },
-      {
-       "ur": "بہت سے ماہرین اسے مغل دور کی سب سے زیادہ سجی ہوئی مسجد کہتے ہیں۔",
-       "hi": "बहुत से माहिरीन इसे मुग़ल दौर की सबसे ज़्यादा सजी हुई मस्जिद कहते हैं।"
-      },
-      {
-       "ur": "آج آغا خان ٹرسٹ اور پنجاب حکومت مل کر اس پرانے شہر کو بحال کر رہے ہیں۔",
-       "hi": "आज आग़ा ख़ान ट्रस्ट और पंजाब हुकूमत मिलकर इस पुराने शहर को बहाल कर रहे हैं।"
-      },
-      {
-       "ur": "لیکن اسی شہر میں ایک ایسا مقبرہ بھی ہے... جس کا راز آج تک نہیں کھلا۔",
-       "hi": "लेकिन इसी शहर में एक ऐसा मक़बरा भी है... जिसका राज़ आज तक नहीं खुला।",
-       "pause": 0.7
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "انارکلی کا معمہ",
-   "scenes": [
-    {
-     "visual": {
-      "kind": "photo",
-      "args": [
-       "Tomb of Anarkali Lahore",
-       "انارکلی کا مقبرہ",
-       "1599 · 1615",
-       "tomb"
-      ]
-     },
-     "lines": [
-      {
-       "ur": "یہ آٹھ کونوں والا ایک مغل مقبرہ ہے۔",
-       "hi": "यह आठ कोनों वाला एक मुग़ल मक़बरा है।"
-      },
-      {
-       "ur": "آج یہ پنجاب سیکرٹریٹ کے اندر ہے، اور اس میں پنجاب کا پرانا سرکاری ریکارڈ رکھا جاتا ہے۔",
-       "hi": "आज यह पंजाब सेक्रेटेरिएट के अंदर है, और इसमें पंजाब का पुराना सरकारी रिकॉर्ड रखा जाता है।"
-      },
-      {
-       "ur": "عام کہانی کہتی ہے کہ یہاں انارکلی دفن ہے۔",
-       "hi": "आम कहानी कहती है कि यहाँ अनारकली दफ़्न है।",
-       "pause": 0.4
+       "ur": "لیکن مورخ کہتے ہیں: اس کہانی کا کوئی پکا ثبوت نہیں ملتا۔",
+       "hi": "लेकिन मुअर्रिख़ कहते हैं: इस कहानी का कोई पक्का सबूत नहीं मिलता।"
       }
      ]
     },
     {
      "visual": {
-      "kind": "steps",
+      "kind": "cine",
       "args": [
-       "شہزادہ سلیم اور انارکلی",
-       "بادشاہ اکبر کی ناراضگی",
-       "دیوار میں چنوا دینے کی کہانی"
+       "[{\"prompt\": \"octagonal mughal tomb with a dome among trees, quiet, overcast light, slow push\", \"people\": false, \"prompt2\": \"octagonal mughal tomb with a dome among trees, quiet, overcast light, slow push, a different angle, closer view\"}]"
       ]
      },
      "lines": [
       {
-       "ur": "کہانی یہ ہے کہ شہزادہ سلیم، جو بعد میں بادشاہ جہانگیر بنے، انارکلی نام کی ایک کنیز سے محبت کرتے تھے۔",
-       "hi": "कहानी यह है कि शहज़ादा सलीम, जो बाद में बादशाह जहाँगीर बने, अनारकली नाम की एक कनीज़ से मोहब्बत करते थे।"
-      },
-      {
-       "ur": "کہا جاتا ہے کہ بادشاہ اکبر کو یہ پسند نہیں آیا۔",
-       "hi": "कहा जाता है कि बादशाह अकबर को यह पसंद नहीं आया।"
-      },
-      {
-       "ur": "اور انارکلی کو زندہ دیوار میں چنوا دیا گیا۔",
-       "hi": "और अनारकली को ज़िंदा दीवार में चुनवा दिया गया।",
-       "speed": 0.84,
-       "hit": true,
-       "pause": 0.6
+       "ur": "لاہور میں انارکلی کے نام سے ایک مقبرہ آج بھی ہے، اور کچھ مورخ مانتے ہیں کہ اس میں جہانگیر کی ایک بیوی، صاحبِ جمال، دفن ہیں۔",
+       "hi": "लाहौर में अनारकली के नाम से एक मक़बरा आज भी है, और कुछ मुअर्रिख़ मानते हैं कि इसमें जहाँगीर की एक बीवी, साहिबे-जमाल, दफ़्न हैं।"
       }
      ]
     },
     {
      "visual": {
-      "kind": "compare",
+      "kind": "cine",
       "args": [
-       "کہانی: انارکلی",
-       "تاریخ: صاحب جمال؟"
+       "[{\"prompt\": \"candle flame blowing out in a dark room, smoke curling\", \"people\": false}]"
       ]
      },
      "lines": [
       {
-       "ur": "لیکن بہت سے تاریخ دان اس کہانی کو نہیں مانتے۔",
-       "hi": "लेकिन बहुत से तारीख़दान इस कहानी को नहीं मानते।",
-       "pause": 0.3
-      },
-      {
-       "ur": "اکبر اور سلیم تو تاریخ میں موجود ہیں، لیکن انارکلی کے ہونے کا پکا ثبوت نہیں ملتا۔",
-       "hi": "अकबर और सलीम तो तारीख़ में मौजूद हैं, लेकिन अनारकली के होने का पक्का सबूत नहीं मिलता।"
-      },
-      {
-       "ur": "کچھ مورخین کہتے ہیں کہ یہ قبر جہانگیر کی ایک بیوی صاحب جمال کی ہے، جن کا انتقال پندرہ سو ننانوے میں لاہور میں ہوا۔",
-       "hi": "कुछ मुअर्रिख़ीन कहते हैं कि यह क़ब्र जहाँगीर की एक बीवी साहिब जमाल की है, जिनका इंतक़ाल पंद्रह सौ निन्यानवे में लाहौर में हुआ।"
-      },
-      {
-       "ur": "اور قبر پر دو تاریخیں لکھی ہیں: پندرہ سو ننانوے، اور سولہ سو پندرہ۔",
-       "hi": "और क़ब्र पर दो तारीख़ें लिखी हैं: पंद्रह सौ निन्यानवे, और सोलह सौ पंद्रह।"
-      }
-     ]
-    },
-    {
-     "visual": {
-      "kind": "question",
-      "args": [
-       "تو اس مقبرے میں آخر دفن کون ہے؟",
-       "UNSOLVED"
-      ]
-     },
-     "lines": [
-      {
-       "ur": "تو اس مقبرے میں آخر کون دفن ہے؟",
-       "hi": "तो इस मक़बरे में आख़िर कौन दफ़्न है?",
-       "speed": 0.84
-      },
-      {
-       "ur": "سچ یہ ہے... کوئی یقین سے نہیں جانتا۔",
-       "hi": "सच यह है... कोई यक़ीन से नहीं जानता।",
-       "speed": 0.84,
-       "pause": 0.9
-      },
-      {
-       "ur": "اور اب ایک ایسی جگہ، جہاں پانی کسی موٹر کے بغیر، چار سو دس فواروں سے اچھلتا تھا۔",
-       "hi": "और अब एक ऐसी जगह, जहाँ पानी किसी मोटर के बग़ैर, चार सौ दस फ़व्वारों से उछलता था।",
-       "pause": 0.6
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "چار سو دس فوارے",
-   "scenes": [
-    {
-     "visual": {
-      "kind": "photo",
-      "args": [
-       "Shalimar Gardens Lahore || Shalimar Gardens Lahore fountains",
-       "شالامار باغ",
-       "1641 – 1642",
-       "shalimar"
-      ]
-     },
-     "lines": [
-      {
-       "ur": "یہ شالامار باغ ہے، جسے شاہ جہاں نے سولہ سو اکتالیس میں بنوانا شروع کیا۔",
-       "hi": "यह शालामार बाग़ है, जिसे शाहजहाँ ने सोलह सौ इकतालीस में बनवाना शुरू किया।"
-      },
-      {
-       "ur": "یہ باغ تین منزلوں میں بنا ہے، اور ہر منزل دوسری سے چار پانچ میٹر اونچی ہے۔",
-       "hi": "यह बाग़ तीन मंज़िलों में बना है, और हर मंज़िल दूसरी से चार पाँच मीटर ऊँची है।"
-      },
-      {
-       "ur": "یونیسکو نے قلعے اور شالامار کو ایک ساتھ عالمی ورثہ قرار دیا، حالانکہ دونوں کے بیچ تقریباً سات کلومیٹر کا فاصلہ ہے۔",
-       "hi": "यूनेस्को ने क़िले और शालामार को एक साथ आलमी विरसा क़रार दिया, हालाँकि दोनों के बीच तक़रीबन सात किलोमीटर का फ़ासला है।"
-      }
-     ]
-    },
-    {
-     "visual": {
-      "kind": "bars",
-      "args": [
-       "اوپر والی منزل=105",
-       "درمیانی منزل=152",
-       "نچلی منزل=153"
-      ]
-     },
-     "lines": [
-      {
-       "ur": "ان تینوں منزلوں میں کل چار سو دس فوارے ہیں۔",
-       "hi": "इन तीनों मंज़िलों में कुल चार सौ दस फ़व्वारे हैं।",
-       "hit": true
-      },
-      {
-       "ur": "اوپر ایک سو پانچ، درمیان میں ایک سو باون، اور نیچے ایک سو تریپن۔",
-       "hi": "ऊपर एक सौ पाँच, दरमियान में एक सौ बावन, और नीचे एक सौ तिरपन।"
-      }
-     ]
-    },
-    {
-     "visual": {
-      "kind": "flow",
-      "args": [
-       "رہٹ سے پانی اوپر",
-       "اونچے حوض",
-       "مٹی کی نالیاں",
-       "چار سو دس فوارے"
-      ]
-     },
-     "lines": [
-      {
-       "ur": "نہ بجلی تھی، نہ موٹر۔",
-       "hi": "न बिजली थी, न मोटर।",
-       "pause": 0.3
-      },
-      {
-       "ur": "پانی رہٹ کے ذریعے اوپر حوضوں تک پہنچایا جاتا، اور وہاں سے مٹی کی نالیوں میں بہہ کر فواروں تک جاتا۔",
-       "hi": "पानी रहट के ज़रिये ऊपर हौज़ों तक पहुँचाया जाता, और वहाँ से मिट्टी की नालियों में बह कर फ़व्वारों तक जाता।"
-      },
-      {
-       "ur": "لیکن انیس سو ننانوے میں سڑک چوڑی کرنے کے لیے، پانی کے اس پرانے نظام کے تین میں سے دو حصے گرا دیے گئے۔",
-       "hi": "लेकिन उन्नीस सौ निन्यानवे में सड़क चौड़ी करने के लिए, पानी के इस पुराने निज़ाम के तीन में से दो हिस्से गिरा दिए गए।",
-       "pause": 0.5
-      },
-      {
-       "ur": "اور اب... وہ میدان، جہاں سے ایک نئے ملک کی کہانی شروع ہوئی۔",
-       "hi": "और अब... वह मैदान, जहाँ से एक नए मुल्क की कहानी शुरू हुई।",
-       "pause": 0.6
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "تئیس مارچ انیس سو چالیس",
-   "scenes": [
-    {
-     "visual": {
-      "kind": "photo",
-      "args": [
-       "Minar-e-Pakistan || Minar-e-Pakistan night",
-       "مینار پاکستان",
-       "~70 m",
-       "minar"
-      ]
-     },
-     "lines": [
-      {
-       "ur": "تئیس مارچ، انیس سو چالیس۔",
-       "hi": "तेईस मार्च, उन्नीस सौ चालीस।",
-       "speed": 0.82,
-       "hit": true,
-       "pause": 0.5
-      },
-      {
-       "ur": "لاہور کے منٹو پارک میں ایک بڑا جلسہ ہوا، اور ایک قرارداد منظور ہوئی، جسے قرارداد لاہور کہا جاتا ہے۔",
-       "hi": "लाहौर के मिंटो पार्क में एक बड़ा जलसा हुआ, और एक क़रारदाद मंज़ूर हुई, जिसे क़रारदादे लाहौर कहा जाता है।"
-      },
-      {
-       "ur": "اس کے سات سال بعد، انیس سو سینتالیس میں، پاکستان بنا۔",
-       "hi": "इसके सात साल बाद, उन्नीस सौ सैंतालीस में, पाकिस्तान बना।"
-      }
-     ]
-    },
-    {
-     "visual": {
-      "kind": "timeline",
-      "args": [
-       "1940|قرارداد لاہور",
-       "1947|پاکستان",
-       "1960|مینار کی تعمیر شروع",
-       "1968|مینار مکمل"
-      ]
-     },
-     "lines": [
-      {
-       "ur": "اسی جگہ پر انیس سو ساٹھ میں ایک مینار بننا شروع ہوا۔",
-       "hi": "इसी जगह पर उन्नीस सौ साठ में एक मीनार बनना शुरू हुआ।"
-      },
-      {
-       "ur": "اس کا ڈیزائن نصرالدین مراد خان نے بنایا۔",
-       "hi": "इसका डिज़ाइन नसीरुद्दीन मुराद ख़ान ने बनाया।"
-      },
-      {
-       "ur": "انیس سو اڑسٹھ میں مکمل ہونے والا مینار پاکستان، اپنی بنیاد سمیت تقریباً ستر میٹر اونچا ہے۔",
-       "hi": "उन्नीस सौ अड़सठ में मुकम्मल होने वाला मीनारे पाकिस्तान, अपनी बुनियाद समेत तक़रीबन सत्तर मीटर ऊँचा है।"
-      },
-      {
-       "ur": "اور آج منٹو پارک کو گریٹر اقبال پارک کہا جاتا ہے۔",
-       "hi": "और आज मिंटो पार्क को ग्रेटर इक़बाल पार्क कहा जाता है।"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "خلاصہ",
-   "scenes": [
-    {
-     "visual": {
-      "kind": "steps",
-      "args": [
-       "شاہی قلعہ: ساڑھے چار سو سال",
-       "بادشاہی مسجد: تین سو سال کا ریکارڈ",
-       "انارکلی: ایک ان سلجھا راز",
-       "شالامار: چار سو دس فوارے",
-       "مینار پاکستان: ایک نئے ملک کی یاد"
-      ]
-     },
-     "lines": [
-      {
-       "ur": "تو یہ تھا لاہور۔",
-       "hi": "तो यह था लाहौर।",
+       "ur": "سچ کیا ہے؟ آج تک کوئی یقین سے نہیں کہہ سکتا۔",
+       "hi": "सच क्या है? आज तक कोई यक़ीन से नहीं कह सकता।",
        "speed": 0.86,
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "بازاروں کا شہر",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"crowded old bazaar street in lahore packed with pakistani shoppers, women in dupatta, colourful clothes hanging, urdu shop signs\", \"people\": true, \"label\": \"انارکلی بازار\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر اس نام کا ایک زندہ نشان ہے: انارکلی بازار۔",
+       "hi": "मगर इस नाम का एक ज़िंदा निशान है: अनारकली बाज़ार।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"glass bangles stall glittering, hands of a pakistani woman with henna choosing colourful glass bangles, close up\", \"people\": true, \"prompt2\": \"glass bangles stall glittering, hands of a pakistani woman with henna choosing colourful glass bangles, close up, a different angle, closer view\", \"stamp\": \"200+\", \"at\": \"سال\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ جنوبی ایشیا کے پرانے بازاروں میں سے ایک ہے، کم از کم دو سو سال پرانا۔",
+       "hi": "यह जुनूबी एशिया के पुराने बाज़ारों में से एक है, कम अज़ कम दो सौ साल पुराना।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"shopkeeper and customer bargaining and laughing in a fabric shop, rolls of colourful cloth\", \"people\": false, \"prompt2\": \"shopkeeper and customer bargaining and laughing in a fabric shop, rolls of colourful cloth, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کپڑے، چوڑیاں، جوتے، کتابیں... یہاں ہر چیز ملتی ہے، اور ہر چیز پر بھاؤ تاؤ بھی ہوتا ہے۔",
+       "hi": "कपड़े, चूड़ियाँ, जूते, किताबें... यहाँ हर चीज़ मिलती है, और हर चीज़ पर भाव ताव भी होता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"close up of glittering gold embroidery and sequins on colourful bridal dresses hanging in a lahore bazaar shop at night, fairy lights bokeh\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شادیوں کا موسم ہو تو بازار رات گئے تک جاگتے ہیں۔",
+       "hi": "शादियों का मौसम हो तो बाज़ार रात गए तक जागते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"modern shopping mall interior in lahore with escalators and bright stores, pakistani families walking, women in shalwar kameez, glossy floor\", \"people\": true, \"prompt2\": \"modern shopping mall interior in lahore with escalators and bright stores, pakistani families walking, women in shalwar kameez, glossy floor, a different angle, closer view\", \"label\": \"لبرٹی مارکیٹ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور نئے لاہور میں، گلبرگ کی لبرٹی مارکیٹ اور بڑے بڑے شاپنگ مال ہیں۔",
+       "hi": "और नए लाहौर में, गुलबर्ग की लिबर्टी मार्केट और बड़े बड़े शॉपिंग मॉल हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "علم اور فن",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old colonial university building in lahore with a gothic clock tower, pakistani students walking on a lawn, girls in shalwar kameez, autumn light\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لاہور صرف بازاروں کا نہیں، علم کا شہر بھی ہے۔",
+       "hi": "लाहौर सिर्फ़ बाज़ारों का नहीं, इल्म का शहर भी है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tall gothic clock tower of an old college against blue sky, birds, slow tilt up\", \"people\": false, \"prompt2\": \"tall gothic clock tower of an old college against blue sky, birds, slow tilt up, a different angle, closer view\", \"label\": \"جی سی یونیورسٹی\", \"stamp\": \"1864\", \"at\": \"چونسٹھ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گورنمنٹ کالج یہاں اٹھارہ سو چونسٹھ میں قائم ہوا، اور آج یونیورسٹی ہے۔",
+       "hi": "गवर्नमेंट कॉलेज यहाँ अट्ठारह सौ चौंसठ में क़ायम हुआ, और आज यूनिवर्सिटी है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"two pakistani university students seen from the side, reading books at a long wooden table in a large old library, warm lamps, medium shot\", \"people\": true, \"stamp\": \"1882\", \"at\": \"بیاسی\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پنجاب یونیورسٹی، اٹھارہ سو بیاسی میں۔",
+       "hi": "और पंजाब यूनिवर्सिटी, अट्ठारह सौ बयासी में।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"theatre stage with musicians playing sitar and tabla under spotlights, audience silhouettes\", \"people\": false, \"prompt2\": \"theatre stage with musicians playing sitar and tabla under spotlights, audience silhouettes, a different angle, closer view\", \"label\": \"الحمرا\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مال روڈ پر الحمرا آرٹس کونسل ہے، جہاں ڈرامے، موسیقی اور نمائشیں ہوتی ہیں۔",
+       "hi": "माल रोड पर अलहमरा आर्ट्स काउंसिल है, जहाँ ड्रामे, मौसीक़ी और नुमाइशें होती हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"book festival in lahore, long tables of urdu books under a tent, a few visitors browsing seen from behind, warm afternoon light, wide shot\", \"people\": true, \"prompt2\": \"close up of hands turning the pages of an urdu book at a book festival stall in lahore, piles of books, warm light, only hands visible\", \"stamp\": \"2013\", \"at\": \"تیرہ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تیرہ سے یہاں لاہور لٹریری فیسٹیول ہوتا ہے، جس میں دنیا بھر سے لکھاری آتے ہیں۔",
+       "hi": "दो हज़ार तेरह से यहाँ लाहौर लिटरेरी फ़ेस्टिवल होता है, जिसमें दुनिया भर से लिखारी आते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"vintage film studio with an old movie camera and spotlights, actors on a set, film grain\", \"people\": false, \"prompt2\": \"vintage film studio with an old movie camera and spotlights, actors on a set, film grain, a different angle, closer view\", \"label\": \"لالی وُڈ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پاکستانی فلموں کی دنیا کو، لاہور کی وجہ سے ہی لالی وُڈ کہا جاتا ہے۔",
+       "hi": "और पाकिस्तानी फ़िल्मों की दुनिया को, लाहौर की वजह से ही लॉलीवुड कहा जाता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "باغوں کا شہر",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tree-lined avenue with old banyan trees, sunlight through leaves, cyclists passing\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لاہور کی سڑکوں کے بیچ، ہریالی کے جزیرے ہیں۔",
+       "hi": "लाहौर की सड़कों के बीच, हरियाली के जज़ीरे हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"large old public garden with huge trees, flower beds, families on the grass, morning mist\", \"people\": false, \"prompt2\": \"large old public garden with huge trees, flower beds, families on the grass, morning mist, a different angle, closer view\", \"label\": \"باغِ جناح\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "باغِ جناح، جو انگریزوں کے دور میں لارنس گارڈن کے نام سے بنا۔",
+       "hi": "बाग़े-जिन्नाह, जो अंग्रेज़ों के दौर में लॉरेंस गार्डन के नाम से बना।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"pakistani men in shalwar kameez walking away along a path in a misty park at sunrise in lahore, seen from behind, wide shot\", \"people\": true, \"prompt2\": \"pakistani men in shalwar kameez walking away along a path in a misty park at sunrise in lahore, seen from behind, wide shot, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "صبح سویرے یہاں لوگ سیر کرتے، دوڑتے اور ورزش کرتے نظر آتے ہیں۔",
+       "hi": "सुबह सवेरे यहाँ लोग सैर करते, दौड़ते और वर्ज़िश करते नज़र आते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"pakistani children with their parents watching giraffes in an old zoo, trees, sunny day\", \"people\": true, \"prompt2\": \"pakistani children with their parents watching giraffes in an old zoo, trees, sunny day, a different angle, closer view\", \"label\": \"لاہور چڑیا گھر\", \"stamp\": \"1872\", \"at\": \"بہتر\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لاہور چڑیا گھر اٹھارہ سو بہتر میں قائم ہوا، اور یہ برصغیر کے پرانے چڑیا گھروں میں سے ایک ہے۔",
+       "hi": "लाहौर चिड़ियाघर अट्ठारह सौ बहत्तर में क़ायम हुआ, और यह बर्रे-सग़ीर के पुराने चिड़ियाघरों में से एक है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"pakistani boys jumping and splashing into a canal on a hot summer day, trees along the banks, slow motion splash\", \"people\": true, \"prompt2\": \"pakistani boys jumping and splashing into a canal on a hot summer day, trees along the banks, slow motion splash, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور شہر کے بیچ سے ایک نہر گزرتی ہے، جو گرمیوں میں بچوں کا سوئمنگ پول بن جاتی ہے۔",
+       "hi": "और शहर के बीच से एक नहर गुज़रती है, जो गर्मियों में बच्चों का स्विमिंग पूल बन जाती है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کھیل اور میلے",
+   "mood": "festive",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"pakistani boy batting in a game of street cricket in a narrow lane of old lahore, wide shot, friends watching from a distance\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لاہوری ہر چیز دل سے مناتے ہیں۔ اور سب سے زیادہ... کرکٹ۔",
+       "hi": "लाहौरी हर चीज़ दिल से मनाते हैं। और सबसे ज़्यादा... क्रिकेट।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"packed cricket stadium at night under bright floodlights, pakistani fans waving green flags, fireworks\", \"people\": true, \"prompt2\": \"packed cricket stadium at night under bright floodlights, pakistani fans waving green flags, fireworks, a different angle, closer view\", \"label\": \"قذافی اسٹیڈیم\", \"stamp\": \"2025\", \"at\": \"پچیس\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "قذافی اسٹیڈیم، جو فروری دو ہزار پچیس میں نیا بن کر کھلا۔",
+       "hi": "क़द्दाफ़ी स्टेडियम, जो फ़रवरी दो हज़ार पच्चीस में नया बन कर खुला।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"time lapse of pakistani construction workers and cranes building a modern stadium roof\", \"people\": true, \"prompt2\": \"time lapse of pakistani construction workers and cranes building a modern stadium roof, a different angle, closer view\", \"stamp\": \"117 DAYS\", \"at\": \"دن\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کرکٹ بورڈ کے مطابق، یہ کام صرف ایک سو سترہ دن میں مکمل ہوا۔",
+       "hi": "क्रिकेट बोर्ड के मुताबिक़, यह काम सिर्फ़ एक सौ सत्रह दिन में मुकम्मल हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cricket team celebrating with a trophy on a stage, confetti falling, stadium lights\", \"people\": false, \"prompt2\": \"cricket team celebrating with a trophy on a stage, confetti falling, stadium lights, a different angle, closer view\", \"stamp\": \"2022 · 2023 · 2025\", \"at\": \"بار\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور شہر کی ٹیم لاہور قلندرز، پی ایس ایل کا ٹائٹل تین بار جیت چکی ہے۔",
+       "hi": "और शहर की टीम लाहौर क़लंदर्स, पी एस एल का टाइटल तीन बार जीत चुकी है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hundreds of colourful paper kites flying over old lahore rooftops on a clear day, pakistani families on rooftops cheering\", \"people\": true, \"prompt2\": \"hundreds of colourful paper kites flying over old lahore rooftops on a clear day, pakistani families on rooftops cheering, a different angle, closer view\", \"stamp\": \"BASANT 2026\", \"at\": \"بسنت\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر آیا فروری دو ہزار چھبیس، اور تقریباً انیس سال بعد، لاہور میں بسنت لوٹ آئی۔",
+       "hi": "फिर आया फ़रवरी दो हज़ार छब्बीस, और तक़रीबन उन्नीस साल बाद, लाहौर में बसंत लौट आई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"pakistani man in yellow kurta playing a big dhol drum on a rooftop, young men dancing bhangra, kites in the sky\", \"people\": true, \"prompt2\": \"pakistani man in yellow kurta playing a big dhol drum on a rooftop, young men dancing bhangra, kites in the sky, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تین دن تک چھتوں پر پتنگیں اڑیں، ڈھول بجے، اور آسمان رنگوں سے بھر گیا۔ سخت قوانین کے ساتھ۔",
+       "hi": "तीन दिन तक छतों पर पतंगें उड़ीं, ढोल बजे, और आसमान रंगों से भर गया। सख़्त क़वानीन के साथ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"pakistani rangers in black uniforms marching with high kicks at a border gate at sunset, crowds with green flags cheering on stands\", \"people\": true, \"prompt2\": \"pakistani rangers in black uniforms marching with high kicks at a border gate at sunset, crowds with green flags cheering on stands, a different angle, closer view\", \"label\": \"واہگہ بارڈر\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور شہر سے کچھ ہی دور، واہگہ بارڈر پر، ہر شام پرچم اتارنے کی تقریب ہوتی ہے، جسے دیکھنے ہزاروں لوگ آتے ہیں۔",
+       "hi": "और शहर से कुछ ही दूर, वाहगा बॉर्डर पर, हर शाम परचम उतारने की तक़रीब होती है, जिसे देखने हज़ारों लोग आते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "آج کا لاہور",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"modern city skyline with glass buildings and flyovers at blue hour, traffic light trails, time lapse\", \"people\": false, \"prompt2\": \"modern city skyline with glass buildings and flyovers at blue hour, traffic light trails, time lapse, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لیکن لاہور صرف یادوں میں نہیں جیتا۔ یہ تیزی سے بدل رہا ہے۔",
+       "hi": "लेकिन लाहौर सिर्फ़ यादों में नहीं जीता। यह तेज़ी से बदल रहा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"red articulated bus on a dedicated elevated bus lane in a busy city, passengers at a station\", \"people\": false, \"stamp\": \"METRO BUS 2013\", \"at\": \"بس\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تیرہ میں یہاں میٹرو بس چلی، فیروزپور روڈ پر۔",
+       "hi": "दो हज़ार तेरह में यहाँ मेट्रो बस चली, फ़ीरोज़पुर रोड पर।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"modern orange metro train gliding on an elevated track above a city road at dusk\", \"people\": false, \"prompt2\": \"modern orange metro train gliding on an elevated track above a city road at dusk, a different angle, closer view\", \"stamp\": \"ORANGE LINE 2020\", \"at\": \"اورنج\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور اکتوبر دو ہزار بیس میں، پاکستان کی پہلی میٹرو ٹرین، اورنج لائن۔",
+       "hi": "और अक्टूबर दो हज़ार बीस में, पाकिस्तान की पहली मेट्रो ट्रेन, ऑरेंज लाइन।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"orange metro train arriving at an elevated station in lahore, pakistani commuters waiting on the platform seen from behind, wide shot\", \"people\": true, \"prompt2\": \"orange metro train arriving at an elevated station in lahore, pakistani commuters waiting on the platform seen from behind, wide shot, a different angle, closer view\", \"stamp\": \"~250,000\", \"at\": \"لاکھ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "چلانے والوں کے مطابق، اب روزانہ تقریباً ڈھائی لاکھ لوگ اس میں سفر کرتے ہیں۔",
+       "hi": "चलाने वालों के मुताबिक़, अब रोज़ाना तक़रीबन ढाई लाख लोग इसमें सफ़र करते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"construction cranes and new high rise apartment buildings at sunset, aerial drone shot\", \"people\": false, \"prompt2\": \"construction cranes and new high rise apartment buildings at sunset, aerial drone shot, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر کے کناروں پر نئی آبادیاں، چوڑی سڑکیں، اور اونچی عمارتیں بن رہی ہیں۔",
+       "hi": "शहर के किनारों पर नई आबादियाँ, चौड़ी सड़कें, और ऊँची इमारतें बन रही हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"heat haze shimmering over a lahore road in harsh midday sun, a pakistani man in shalwar kameez shading his face with his hand\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لیکن ہر شہر کا ایک مشکل موسم بھی ہوتا ہے۔",
+       "hi": "लेकिन हर शहर का एक मुश्किल मौसम भी होता है।",
        "pause": 0.4
-      },
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"pakistani street vendor selling sugarcane juice from a cart in scorching heat, people under umbrellas, hot sun flare\", \"people\": true, \"prompt2\": \"pakistani street vendor selling sugarcane juice from a cart in scorching heat, people under umbrellas, hot sun flare, a different angle, closer view\", \"stamp\": \"48.3°C\", \"at\": \"ڈگری۔\"}]"
+      ]
+     },
+     "lines": [
       {
-       "ur": "ایک قلعہ، جو ساڑھے چار سو سال سے کھڑا ہے۔",
-       "hi": "एक क़िला, जो साढ़े चार सौ साल से खड़ा है।"
-      },
+       "ur": "مئی اور جون میں گرمی پینتالیس ڈگری سے اوپر چلی جاتی ہے۔ ریکارڈ ہے اڑتالیس اعشاریہ تین ڈگری۔",
+       "hi": "मई और जून में गर्मी पैंतालीस डिग्री से ऊपर चली जाती है। रिकॉर्ड है अड़तालीस अशारिया तीन डिग्री।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"heavy monsoon rain on a city street, rickshaws driving through flooded road, splashing water\", \"people\": false, \"prompt2\": \"heavy monsoon rain on a city street, rickshaws driving through flooded road, splashing water, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
       {
-       "ur": "ایک مسجد، جو تین سو سال سے زیادہ دنیا میں سب سے بڑی رہی۔",
-       "hi": "एक मस्जिद, जो तीन सौ साल से ज़्यादा दुनिया में सबसे बड़ी रही।"
-      },
+       "ur": "پھر جولائی میں مون سون کی بارش آتی ہے، اور سڑکیں ندیاں بن جاتی ہیں۔",
+       "hi": "फिर जुलाई में मॉनसून की बारिश आती है, और सड़कें नदियाँ बन जाती हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"thick grey smog covering a city at dawn, a minaret fading into haze, car headlights\", \"people\": false}]"
+      ]
+     },
+     "lines": [
       {
-       "ur": "ایک مقبرہ، جس کا راز آج بھی نہیں کھلا۔",
-       "hi": "एक मक़बरा, जिसका राज़ आज भी नहीं खुला।"
-      },
+       "ur": "اور سردیوں میں، شہر سموگ میں ڈوب جاتا ہے۔",
+       "hi": "और सर्दियों में, शहर स्मॉग में डूब जाता है।",
+       "speed": 0.86
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"pakistani men in shalwar kameez wearing face masks walking on a street in lahore in thick grey smog, dim sun, rickshaws in the haze\", \"people\": true, \"prompt2\": \"pakistani men in shalwar kameez wearing face masks walking on a street in lahore in thick grey smog, dim sun, rickshaws in the haze, a different angle, closer view\", \"stamp\": \"AQI 475\", \"at\": \"پچھتر\"}]"
+      ]
+     },
+     "lines": [
       {
-       "ur": "ایک باغ، جس کا پانی بجلی کے بغیر چلتا تھا۔",
-       "hi": "एक बाग़, जिसका पानी बिजली के बग़ैर चलता था।"
-      },
+       "ur": "نومبر دو ہزار پچیس میں ایک دن، لاہور کا ایئر کوالٹی انڈیکس چار سو پچھتر تک پہنچ گیا، اور یہ دنیا کا سب سے آلودہ شہر قرار پایا۔",
+       "hi": "नवंबर दो हज़ार पच्चीस में एक दिन, लाहौर का एयर क्वालिटी इंडेक्स चार सौ पचहत्तर तक पहुँच गया, और यह दुनिया का सबसे आलूदा शहर क़रार पाया।",
+       "pause": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "لاہور کے ذائقے",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"steam rising from big cooking pots in a busy old food street in lahore at night, pakistani cooks, lanterns\", \"people\": true}]"
+      ]
+     },
+     "lines": [
       {
-       "ur": "اور ایک مینار، جو ایک نئے ملک کی شروعات کی یاد ہے۔",
-       "hi": "और एक मीनार, जो एक नए मुल्क की शुरुआत की याद है।",
+       "ur": "اور اب، وہ بات جس کے بغیر لاہور کی کہانی ادھوری ہے۔",
+       "hi": "और अब, वो बात जिसके बग़ैर लाहौर की कहानी अधूरी है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"pakistani cook tossing food in a huge sizzling karahi over high flames, sparks, slow motion\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کھانا۔",
+       "hi": "खाना।",
+       "speed": 0.86,
+       "hit": true,
+       "pause": 0.4
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"puffy puri bread frying in hot oil in a big pan, served with chickpea curry and halwa, close up\", \"people\": false, \"prompt2\": \"puffy puri bread frying in hot oil in a big pan, served with chickpea curry and halwa, close up, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "صبح کی شروعات اکثر حلوہ پوری سے ہوتی ہے: گرم پوریاں، چنے، اور سوجی کا حلوہ۔",
+       "hi": "सुबह की शुरुआत अक्सर हलवा पूरी से होती है: गर्म पूरियाँ, चने, और सूजी का हलवा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"large copper pot of slow-cooked dark red nihari being ladled by a pakistani cook, steam, ginger and green chillies on top\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر نہاری، جو رات بھر دھیمی آنچ پر پکتی ہے۔",
+       "hi": "फिर निहारी, जो रात भर धीमी आँच पर पकती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tall glass of frothy lassi with a lump of butter on top being poured, close up, slow motion\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور ساتھ ایک بڑا گلاس لسی، اوپر مکھن کے ساتھ۔",
+       "hi": "और साथ एक बड़ा गिलास लस्सी, ऊपर मक्खन के साथ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"chicken tikka and seekh kebab skewers grilling on glowing charcoal, smoke and sparks, a pakistani cook fanning the coals\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شام کو کوئلوں پر تکے اور سیخ کباب سنکتے ہیں۔",
+       "hi": "शाम को कोयलों पर तिक्के और सीख़ कबाब सिंकते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"spicy batter-fried fish pieces frying in a big wok at a roadside stall at night, customers waiting\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سردیوں میں لاہوری مچھلی کے لیے لمبی قطاریں لگتی ہیں۔",
+       "hi": "सर्दियों में लाहौरी मछली के लिए लंबी क़तारें लगती हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"night food street in lahore with colourful old havelis, tables outside, pakistani families eating, string lights\", \"people\": true, \"prompt2\": \"night food street in lahore with colourful old havelis, tables outside, pakistani families eating, string lights, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گوالمنڈی اور فورٹ روڈ کی فوڈ اسٹریٹس رات گئے تک جاگتی ہیں۔",
+       "hi": "गवालमंडी और फ़ोर्ट रोड की फ़ूड स्ट्रीट्स रात गए तक जागती हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rooftop restaurant at night with lanterns overlooking an illuminated huge red sandstone mughal mosque with three white marble onion domes and four tall red minarets\", \"people\": false, \"prompt2\": \"rooftop restaurant at night with lanterns overlooking an illuminated huge red sandstone mughal mosque with three white marble onion domes and four tall red minarets, a different angle, closer view\", \"stamp\": \"DEC 2025\", \"at\": \"سجاوٹ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دسمبر دو ہزار پچیس میں، فورٹ روڈ فوڈ اسٹریٹ کی نئی سجاوٹ مکمل ہوئی، اور چھتوں سے بادشاہی مسجد کا منظر سامنے ہوتا ہے۔",
+       "hi": "दिसंबर दो हज़ार पच्चीस में, फ़ोर्ट रोड फ़ूड स्ट्रीट की नई सजावट मुकम्मल हुई, और छतों से बादशाही मस्जिद का मंज़र सामने होता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"close up of hands pouring milk tea from height into a small glass at a roadside tea stall, steam, night, only hands visible\", \"people\": true, \"prompt2\": \"close up of hands pouring milk tea from height into a small glass at a roadside tea stall, steam, night, only hands visible, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور آخر میں، ایک کپ گرم دودھ پتی۔ لاہور کا دن ایسے ہی ختم ہوتا ہے۔",
+       "hi": "और आख़िर में, एक कप गर्म दूध पत्ती। लाहौर का दिन ऐसे ही ख़त्म होता है।",
+       "pause": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "زندہ دلانِ لاہور",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"three elderly pakistani men with grey beards in shalwar kameez laughing together on a park bench\", \"people\": true, \"prompt2\": \"three elderly pakistani men with grey beards in shalwar kameez laughing together on a park bench, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اگر لاہور کو ایک لفظ میں بیان کرنا ہو، تو وہ لفظ ہے: زندہ دلی۔",
+       "hi": "अगर लाहौर को एक लफ़्ज़ में बयान करना हो, तो वो लफ़्ज़ है: ज़िंदादिली।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"pakistani family in shalwar kameez sharing a meal together on a rooftop at sunset, children running, smiles\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کے لوگوں کو زندہ دلانِ لاہور کہا جاتا ہے۔",
+       "hi": "यहाँ के लोगों को ज़िंदादिलाने-लाहौर कहा जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"pakistani host serving biryani to guests at a crowded table at home, laughter, warm light\", \"people\": true, \"prompt2\": \"pakistani host serving biryani to guests at a crowded table at home, laughter, warm light, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مہمان کو کھانا کھلائے بغیر جانے نہیں دیتے، اور ہر بات میں مذاق ڈھونڈ لیتے ہیں۔",
+       "hi": "मेहमान को खाना खिलाए बग़ैर जाने नहीं देते, और हर बात में मज़ाक़ ढूँढ लेते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"white marble shrine courtyard at night lit with lights, crowds of pakistani visitors, pigeons\", \"people\": true, \"prompt2\": \"white marble shrine courtyard at night lit with lights, crowds of pakistani visitors, pigeons, a different angle, closer view\", \"label\": \"داتا دربار\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر کے بیچ داتا دربار ہے، صوفی بزرگ علی ہجویری کا مزار، جہاں ہر روز ہزاروں لوگ آتے ہیں۔",
+       "hi": "शहर के बीच दाता दरबार है, सूफ़ी बुज़ुर्ग अली हजवेरी का मज़ार, जहाँ हर रोज़ हज़ारों लोग आते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "آخری بات",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"slow aerial shot over an old city at sunset, domes and minarets in golden light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تو یہ ہے لاہور۔",
+       "hi": "तो यह है लाहौर।",
+       "speed": 0.86
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"orange metro train passing in front of an old mughal monument at dusk\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر، جس نے بادشاہ بھی دیکھے، اور میٹرو ٹرین بھی۔",
+       "hi": "एक शहर, जिसने बादशाह भी देखे, और मेट्रो ट्रेन भी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"a single colourful kite flying against an orange sunset sky above rooftops\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جہاں صبح نان کی خوشبو ہے، اور رات کو پتنگوں کی ڈور۔",
+       "hi": "जहाँ सुबह नान की ख़ुशबू है, और रात को पतंगों की डोर।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"waves rolling onto a sandy beach at sunset with a big city skyline in the distance\", \"people\": false, \"prompt2\": \"waves rolling onto a sandy beach at sunset with a big city skyline in the distance, a different angle, closer view\", \"stamp\": \"NEXT: KARACHI\", \"at\": \"کراچی\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اگلی بار ہم چلیں گے سمندر کے کنارے، پاکستان کے سب سے بڑے شہر... کراچی۔",
+       "hi": "अगली बार हम चलेंगे समंदर के किनारे, पाकिस्तान के सबसे बड़े शहर... कराची।",
        "pause": 0.5
       }
      ]
     },
     {
      "visual": {
-      "kind": "quiz",
+      "kind": "cine",
       "args": [
-       "آپ کے خیال میں انارکلی کے مقبرے میں کون دفن ہے؟ کمنٹس میں لکھیں!"
+       "[{\"prompt\": \"night city lights twinkling seen from a rooftop, slow pull back, calm\", \"people\": false}]"
       ]
      },
      "lines": [
       {
-       "ur": "اب آپ بتائیے۔",
-       "hi": "अब आप बताइए।",
-       "pause": 0.3
-      },
-      {
-       "ur": "آپ کے خیال میں انارکلی کے مقبرے میں کون دفن ہے؟ اپنا جواب کمنٹس میں ضرور لکھیں۔",
-       "hi": "आपके ख़याल में अनारकली के मक़बरे में कौन दफ़्न है? अपना जवाब कमेंट्स में ज़रूर लिखें।"
-      }
-     ]
-    },
-    {
-     "visual": {
-      "kind": "end",
-      "args": [
-       "اگلی ویڈیو میں: ایک اور شہر، ایک اور راز"
-      ]
-     },
-     "lines": [
-      {
-       "ur": "اگلی ویڈیو میں ہم ایک اور شہر کا راز کھولیں گے۔",
-       "hi": "अगली वीडियो में हम एक और शहर का राज़ खोलेंगे।"
-      },
-      {
-       "ur": "تب تک کے لیے، خدا حافظ۔",
-       "hi": "तब तक के लिए, ख़ुदा हाफ़िज़।"
+       "ur": "تب تک کے لیے... خدا حافظ۔",
+       "hi": "तब तक के लिए... ख़ुदा हाफ़िज़।",
+       "speed": 0.86,
+       "pause": 1.5
       }
      ]
     }
    ]
   }
- ],
- "words": 1174,
- "place": "Lahore, Pakistan"
+ ]
 }

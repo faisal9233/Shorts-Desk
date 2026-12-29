@@ -14,12 +14,14 @@ export type WhyEpisode = {
   no: number;
   place?: string;
   style?: string;
+  /** True when the pictures are AI video clips (said so in the description and to YouTube). */
+  ai?: boolean;
   title: string;
   title_ur: string;
   category: string;
   thumb_ur: string;
   sources: Array<{ name: string; url: string }>;
-  chapters: Array<{ name: string; scenes: WhyScene[] }>;
+  chapters: Array<{ name: string; mood?: string; scenes: WhyScene[] }>;
   words: number;
   minutes: number;
 };

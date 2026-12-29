@@ -79,13 +79,23 @@ def main(argv=None):
         ensure_packages(log=lambda message: tell(message + " The first time this can take 5-10 minutes."))
         check_text_layout()
         from .episode import WhyEpisode, quality_check
+        from . import aiclips
+        ai_shots = aiclips.shots(job["episode"])
+        if ai_shots: aiclips.attach(job["episode"], work)
         ep = WhyEpisode(job, work, os.path.join(args.root, "data", "voices", "kokoro"), progress=lambda stage, pct, msg: rep.progress(stage, pct, msg))
         ep.narrate()
         credits = ep.prepare_photos()
         if any(s["kind"] == "photo" for s in ep.scenes):
             rep.send("voice", "active", f"Downloaded {len(credits)} freely licensed photos from Wikimedia Commons.")
+        from . import music
+        music_credits = music.prepare(ep.ep, int(job.get("topic", {}).get("no") or job["episode"].get("no") or 0), os.path.join(args.root, "data", "music"))
         ep.mix_audio()
         rep.send("voice", "done", f"Recorded the Urdu narration (voice Alpha). The video is {ep.total / 60:.1f} minutes.")
+        if ai_shots:
+            rep.send("animation", "active", f"Making {len(ai_shots)} AI video clips on this laptop. This takes many hours; the kids video always goes first.")
+            made = aiclips.make_clips(job["episode"], work, os.path.join(args.root, "data", "models", "why"), job["episode"].get("place") or str(job["episode"].get("no", "")),
+                                      progress=lambda pct, msg: rep.progress("animation", min(pct, 99), msg), log=lambda msg: rep.send("animation", "active", msg))
+            rep.send("animation", "active", f"All {made['clips']} AI clips are ready" + (f" ({made['redone']} made again for a clearer face)." if made["redone"] else "."))
         rep.send("animation", "active", "Drawing the pictures, maps and the Urdu captions.")
         thumb = ep.thumbnail(os.path.join(work, "thumbnail.png"))
         video = ep.render(os.path.join(work, "video.mp4"))
@@ -105,7 +115,7 @@ def main(argv=None):
         except Exception as error:
             print(f"The Short was not made: {type(error).__name__}: {error}", flush=True)
         lines = [f"{c['title'].replace('File:', '')}: {c['artist']}, {c['licence']}, {c['page']}" for c in credits]
-        lines = [line[:300] for line in lines]
+        lines = [line[:300] for line in lines] + [line[:300] for line in music_credits]
         rep.send("quality", "done", passed, video={"file": os.path.basename(video), "seconds": qc["seconds"]}, **({"credits": lines} if lines else {}))
         for spare in ("mix.m4a",):
             try: os.remove(os.path.join(work, spare))

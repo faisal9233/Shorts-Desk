@@ -12,9 +12,20 @@ from shorts_worker.why_studio.episode import SR, WhyEpisode, caption_chunks, bac
 from shorts_worker.why_studio.text import is_urdu  # noqa: E402
 
 
-def pilot(tmp):
+def pilot(tmp, photo=False):
+    """The Lahore episode with tiny stand-in AI clips (a few frames each), optionally with one real-photo scene first."""
+    from PIL import Image
+    from shorts_worker.why_studio import aiclips
     with open(os.path.join(ROOT, "src", "lib", "why", "episodes.json"), encoding="utf-8") as fh:
         ep = json.load(fh)["1"]
+    if photo:
+        ep["chapters"][0]["scenes"].insert(0, {"visual": {"kind": "photo", "args": ["Badshahi Mosque night || Lahore Fort night", "", "", "badshahi"]},
+                                                "lines": [{"ur": "یہ بادشاہی مسجد ہے۔", "hi": "यह बादशाही मस्जिद है।"}]})
+    aiclips.attach(ep, tmp)
+    for i, (name, _, _) in enumerate(aiclips.shots(ep)):
+        folder = os.path.join(tmp, "clips", name)
+        os.makedirs(folder, exist_ok=True)
+        for k in range(3): Image.new("RGB", (96, 54), (40 + (i * 7) % 150, 60 + k * 20, 90)).save(os.path.join(folder, f"{k:03d}.png"))
     e = WhyEpisode({"episode": ep}, tmp, tmp)
     # Silent clips sized like speech (about 2.4 words a second) stand in for the voice.
     e.clips = {(ci, si, li): np.zeros(int(SR * len(line["ur"].split()) / 2.4), np.float32) for ci, si, li, line in e.lines()}
@@ -86,7 +97,7 @@ class DocumentaryTest(unittest.TestCase):
         import tempfile
         from PIL import Image
         tmp = tempfile.mkdtemp(prefix="why-doc-")
-        e = pilot(tmp)
+        e = pilot(tmp, photo=True)
         self.assertTrue(e.doc)
         photo = os.path.join(tmp, "p.jpg")
         Image.new("RGB", (2400, 1400), (120, 90, 60)).save(photo)
@@ -193,3 +204,27 @@ class MusicTest(unittest.TestCase):
         def hz(a): return np.argmax(np.abs(np.fft.rfft(a))) * 8000 / len(a)
         self.assertAlmostEqual(hz(x[8000:24000]), 220, delta=5)
         self.assertAlmostEqual(hz(x[56000:72000]), 440, delta=5)  # the second chapter's track, looped past its end
+
+
+class AiClipsAndMusicTest(unittest.TestCase):
+    def test_prompt_shots_get_clip_folders_and_city_seeds(self):
+        import json
+        from shorts_worker.why_studio import aiclips
+        shot = lambda **k: {"visual": {"kind": "cine", "args": [json.dumps([k])]}, "lines": []}
+        ep = {"chapters": [{"name": "a", "scenes": [shot(prompt="sea", people=False), {"visual": {"kind": "map", "args": []}, "lines": []},
+                                                     shot(prompt="bazaar", people=True, prompt2="hands", stamp="1839")]}]}
+        self.assertEqual(aiclips.shots(ep), [("L000", "sea", False), ("L001", "bazaar", True), ("L001b", "hands", True)])
+        aiclips.attach(ep, "/w")
+        second = json.loads(ep["chapters"][0]["scenes"][2]["visual"]["args"][0])[0]
+        self.assertEqual(second["clips"], ["/w/clips/L001", "/w/clips/L001b"])
+        self.assertEqual(second["stamp"], "1839")
+        self.assertNotEqual(aiclips.seed_for("Karachi, Pakistan", "L001"), aiclips.seed_for("Lahore, Pakistan", "L001"))
+        self.assertEqual(aiclips.seed_for("Karachi, Pakistan", "L001"), aiclips.seed_for("karachi", "L001"))
+
+    def test_every_video_gets_its_own_music(self):
+        from shorts_worker.why_studio import music
+        moods = ["mystery", "modern", "epic", "emotional", "mystery", "epic", "warm", "emotional", "festive", "modern", "mystery", "upbeat", "emotional"]
+        picks = [[r["id"] for r in music.choose(moods, n)] for n in range(1, 30)]
+        for ids in picks: self.assertEqual(len(set(ids)), len(moods))
+        for a, b in zip(picks, picks[1:]): self.assertFalse(set(a) & set(b))
+        for r in music.load_catalog(): self.assertIn(r["licence"], ("CC0 1.0", "CC BY 4.0", "CC BY 3.0", "Public domain"))
