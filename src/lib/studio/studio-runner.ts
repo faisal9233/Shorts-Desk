@@ -63,7 +63,7 @@ const KEEP_VIDEO_DAYS = 7;
 /** The Marketing Agent is tried this many times (10 minutes apart) before the video counts as finished without it. */
 export const MARKETING_TRIES = 6;
 
-type Started = { pid: number; at: number; starts: number };
+type Started = { pid: number; at: number; starts: number; paused?: boolean };
 type Status = { state: "done" | "failed"; at?: number; video?: string; thumbnail?: string; short?: string; chapters?: Chapter[]; seconds?: number; reason?: string };
 type LaptopJobFile = { runId: string; day?: string; topic?: { no: number } } & Record<string, unknown>;
 type LaptopRunReport = { runId: string; day: string; topicNo: number; state: "rendering" | "made" | "published" | "failed"; title?: string; seconds?: number; youtubeUrl?: string; facebookUrl?: string; shortUrl?: string };
@@ -85,6 +85,26 @@ export const WHY_PROFILE: StudioProfile = { name: "Everyday Why", folder: "why-s
 
 export function studioFolder(root: string, profile: StudioProfile = KIDS_PROFILE) {
   return join(root, "data", profile.folder);
+}
+
+/**
+ * Stops this studio's running render so another studio can go first (the kids video never waits for Everyday Why).
+ * The run is marked paused: it starts again later and resumes, and the pause does not count as a failed start.
+ */
+export function pauseStudio(root: string, profile: StudioProfile, alive: (pid: number) => boolean = processAlive, stop: (pid: number) => void = stopRender) {
+  const folder = studioFolder(root, profile);
+  if (!existsSync(folder)) return 0;
+  let paused = 0;
+  for (const name of readdirSync(folder)) {
+    const dir = join(folder, name);
+    if (existsSync(join(dir, "status.json"))) continue;
+    const started = readJson<Started>(join(dir, "started.json"));
+    if (!started || !alive(started.pid)) continue;
+    stop(started.pid);
+    writeJson(join(dir, "started.json"), { ...started, paused: true } satisfies Started);
+    paused += 1;
+  }
+  return paused;
 }
 
 /** True while a render of this studio is running on the laptop. Studios take turns, so two videos never render at once. */
@@ -157,6 +177,9 @@ export async function tickStudio(input: {
   profile?: StudioProfile;
   /** Other studios on this laptop: while one of them renders, this one starts nothing new. */
   waitFor?: StudioProfile[];
+  /** Other studios this one goes before: when this one has a video to make, their render is paused (it resumes later). */
+  preempt?: StudioProfile[];
+  stop?: (pid: number) => void;
 }): Promise<string> {
   const profile = input.profile || KIDS_PROFILE;
   const fetchImpl = input.fetchImpl || fetch;
@@ -172,7 +195,7 @@ export async function tickStudio(input: {
   const resetMessage = !profile.reset || studioResetDone(input.root) ? "" : `Studio: started fresh; removed ${resetStudioFolder(input.root, alive)} old run(s) from this laptop.`;
   mkdirSync(folder, { recursive: true });
 
-  const start = (runDir: string, previous: Started | null) => {
+  const launch = (runDir: string, previous: Started | null) => {
     const command = [...studioPython(env), "-m", profile.module, "--job", join(runDir, "job.json"), "--root", input.root];
     const pid = spawnRender({
       command,
@@ -189,12 +212,21 @@ export async function tickStudio(input: {
       }).catch(() => undefined);
       return false;
     }
-    writeJson(join(runDir, "started.json"), { pid, at: now, starts: (previous?.starts || 0) + 1 } satisfies Started);
+    writeJson(join(runDir, "started.json"), { pid, at: now, starts: (previous?.starts || 0) + (previous?.paused ? 0 : 1) } satisfies Started);
     return true;
   };
 
   const messages: string[] = resetMessage ? [resetMessage] : [];
-  let busy = (input.waitFor || []).some((other) => studioRendering(input.root, other, alive));
+  const preempt = input.preempt || [];
+  // Before this studio starts a render, a studio it goes before is paused (its work is kept and resumes later).
+  const start = (runDir: string, previous: Started | null) => {
+    for (const other of preempt) {
+      const paused = pauseStudio(input.root, other, alive, input.stop || stopRender);
+      if (paused) messages.push(`${other.name}: paused so ${profile.name} goes first; it resumes afterwards.`);
+    }
+    return launch(runDir, previous);
+  };
+  let busy = (input.waitFor || []).filter((other) => !preempt.includes(other)).some((other) => studioRendering(input.root, other, alive));
   if (busy) messages.push(`${profile.name}: waits while another studio renders on this laptop.`);
   const runs = readdirSync(folder)
     .map((name) => join(folder, name))

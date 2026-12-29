@@ -4,7 +4,7 @@ import { join } from "path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { openStudioDb, type StudioDb } from "@/lib/studio/db";
 import { getRun, laptopNext, listRuns, restoreLaptopRun, startToday, stepsOf, topicStatus, type StudioEnv } from "@/lib/studio/engine";
-import { publishFinal, STUDIO_RESET_ID, studioPython, studioResetDone, tickStudio } from "@/lib/studio/studio-runner";
+import { KIDS_PROFILE, publishFinal, STUDIO_RESET_ID, studioPython, studioResetDone, tickStudio, WHY_PROFILE } from "@/lib/studio/studio-runner";
 
 const ENV: StudioEnv = { youtubeConnected: true, facebookConnected: true, workerOnline: true };
 const DAY1 = new Date("2026-12-13T06:00:00Z");
@@ -98,6 +98,46 @@ describe("laptop side", () => {
     const second = desk.calls.at(-1)!;
     expect(second.body?.busy).toBe(true);
     expect(second.body?.runs).toEqual([{ runId: "run-1", day: "2026-12-13", topicNo: 7, state: "rendering" }]);
+  });
+
+  it("pauses an Everyday Why render when the kids video is due, and the paused render resumes without counting as a failure", async () => {
+    const root = join(dir, "laptop");
+    const whyRun = join(root, "data", "why-studio", "why-1");
+    mkdirSync(whyRun, { recursive: true });
+    writeFileSync(join(whyRun, "job.json"), JSON.stringify({ runId: "why-1", day: "2026-12-13", topic: { no: 2 } }));
+    writeFileSync(join(whyRun, "started.json"), JSON.stringify({ pid: 777, at: 1, starts: 1 }));
+    const running = new Set([777]);
+    const stopped: number[] = [];
+    const desk = fakeDesk([{ ok: true, job: { runId: "kids-1", day: "2026-12-13", topic: { no: 7 } }, missing: [] }]);
+    const message = await tickStudio({
+      deskUrl: "https://desk.example",
+      token: TOKEN,
+      root,
+      fetchImpl: desk.fetchImpl,
+      spawnRender: () => (running.add(4242), 4242),
+      alive: (pid) => running.has(pid),
+      stop: (pid) => (stopped.push(pid), running.delete(pid)),
+      profile: KIDS_PROFILE,
+      waitFor: [WHY_PROFILE],
+      preempt: [WHY_PROFILE],
+    });
+    expect(desk.calls[0].body?.busy).toBe(false);
+    expect(stopped).toEqual([777]);
+    expect(message).toContain("Everyday Why: paused");
+    expect(message).toContain("started today's video");
+    expect(JSON.parse(readFileSync(join(whyRun, "started.json"), "utf8")).paused).toBe(true);
+
+    // While the kids video renders, Everyday Why waits; once it is done, the paused run starts again with the same count.
+    const why = fakeDesk([{ ok: true, job: null, missing: [] }, { ok: true, job: null, missing: [] }]);
+    const waiting = await tickStudio({ deskUrl: "https://desk.example", token: TOKEN, root, fetchImpl: why.fetchImpl, spawnRender: () => 1, alive: (pid) => running.has(pid), profile: WHY_PROFILE, waitFor: [KIDS_PROFILE] });
+    expect(waiting).toContain("waits while another studio renders");
+    running.delete(4242);
+    writeFileSync(join(root, "data", "studio", "kids-1", "status.json"), JSON.stringify({ state: "failed", at: Date.now() / 1000 }));
+    const resumed = await tickStudio({ deskUrl: "https://desk.example", token: TOKEN, root, fetchImpl: why.fetchImpl, spawnRender: () => 888, alive: (pid) => running.has(pid), profile: WHY_PROFILE, waitFor: [KIDS_PROFILE] });
+    expect(resumed).toContain("why-1: restarted");
+    const started = JSON.parse(readFileSync(join(whyRun, "started.json"), "utf8"));
+    expect(started.pid).toBe(888);
+    expect(started.starts).toBe(1);
   });
 
   it("restarts a render the laptop lost, gives the desk back forgotten runs, and uploads a finished video", async () => {

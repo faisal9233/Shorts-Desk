@@ -137,7 +137,7 @@ async function main() {
           ? undefined
           : async () => {
               const root = process.env.SHORTS_DESK_ROOT || process.cwd();
-              const kids = await tickStudio({ deskUrl: validated.url, token, root, profile: KIDS_PROFILE, waitFor: [WHY_PROFILE] });
+              const kids = await tickStudio({ deskUrl: validated.url, token, root, profile: KIDS_PROFILE, waitFor: [WHY_PROFILE], preempt: [WHY_PROFILE] });
               // Everyday Why: a second channel with its own runs, made on the same laptop when the kids studio is not rendering.
               const why =
                 process.env.SHORTS_WHY_ENGINE === "off"
