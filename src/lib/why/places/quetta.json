@@ -1,0 +1,1089 @@
+{
+ "title": "Quetta ki Sair: Paharon mein Qila | کوئٹہ کی سیر: پہاڑوں میں قلعہ",
+ "title_ur": "کوئٹہ کی سیر: پہاڑوں میں قلعہ",
+ "thumb_ur": "کوئٹہ: پھلوں کا باغ",
+ "place": "Quetta, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Dawn, Welcome to Quetta, from 'Little London'",
+   "url": "https://www.dawn.com/news/1930401"
+  },
+  {
+   "name": "Grace's Guide, Bolan Railway (Mushkaf-Bolan route, 1897)",
+   "url": "https://gracesguide.co.uk/Bolan_Railway"
+  },
+  {
+   "name": "Dawn, Quetta thirsts for solutions as groundwater depletes",
+   "url": "https://www.dawn.com/news/1967981"
+  },
+  {
+   "name": "Wikipedia, Quetta (elevation 1,680 m, languages)",
+   "url": "https://en.wikipedia.org/wiki/Quetta"
+  },
+  {
+   "name": "Wikipedia, History of Quetta (name, Shalkot, Miri Fort)",
+   "url": "https://en.wikipedia.org/wiki/History_of_Quetta"
+  },
+  {
+   "name": "Pashtun History, History of Quetta or Kwatta'h (name as 'mound')",
+   "url": "https://pashtunhistory.com/?p=858"
+  },
+  {
+   "name": "City Population (Pakistan Bureau of Statistics), Quetta City incl. Sariab, 2023 (1,933,454)",
+   "url": "https://citypopulation.de/en/pakistan/balochistan/admin/quetta/22101__quetta_city"
+  },
+  {
+   "name": "Wikipedia, Quetta District (2023: 2,595,492)",
+   "url": "https://en.wikipedia.org/wiki/Quetta_District"
+  },
+  {
+   "name": "Wikipedia, Baluchistan Agency (Sandeman, treaty with Kalat)",
+   "url": "https://en.wikipedia.org/wiki/Baluchistan_Agency"
+  },
+  {
+   "name": "Dawn, Heritage: imperial grit, spies and locomotives",
+   "url": "https://www.dawn.com/news/1527473"
+  },
+  {
+   "name": "UK Parliament Hansard, railway through the Bolan Pass reached Quetta (1886–87)",
+   "url": "https://api.parliament.uk/historic-hansard/commons/1886/sep/10/india-the-afghan-frontier-the-railway-to"
+  },
+  {
+   "name": "Wikipedia, Quetta railway station",
+   "url": "https://en.wikipedia.org/wiki/Quetta_railway_station"
+  },
+  {
+   "name": "Wikipedia, Command and Staff College Quetta (1905 Deolali, Quetta 1907)",
+   "url": "https://en.wikipedia.org/wiki/Command_and_Staff_College_Quetta"
+  },
+  {
+   "name": "Wikipedia, 1935 Quetta earthquake",
+   "url": "https://en.wikipedia.org/wiki/1935_Quetta_earthquake"
+  },
+  {
+   "name": "Dawn, the 1935 Quetta earthquake (02:33, 31 May 1935)",
+   "url": "https://www.dawn.com/news/1068419"
+  },
+  {
+   "name": "Dawn, Quetta's water crisis worsens as groundwater depletes",
+   "url": "https://www.dawn.com/news/1964668"
+  },
+  {
+   "name": "Dawn, Quetta valley wells may run dry soon (April 2026)",
+   "url": "https://www.dawn.com/news/1994905"
+  },
+  {
+   "name": "Dawn, Holding on to Hanna (lake built 1894)",
+   "url": "https://www.dawn.com/news/1055386/holding-on-to-hanna"
+  },
+  {
+   "name": "Wikipedia, Hanna Lake",
+   "url": "https://en.wikipedia.org/wiki/Hanna_Lake"
+  },
+  {
+   "name": "Dawn, Heavy snowfall in Balochistan (Hanna and Urak)",
+   "url": "https://www.dawn.com/news/1968535/heavy-snowfall-hinders-routine-life-across-balochistan"
+  },
+  {
+   "name": "Wikipedia, Hazarganji-Chiltan National Park (1980)",
+   "url": "https://en.wikipedia.org/wiki/Hazarganji-Chiltan_National_Park"
+  },
+  {
+   "name": "The News, Chiltan National Park markhor population rises to 2,000",
+   "url": "https://thenews.com.pk/print/804600-chiltan-national-park-markhor-population-rises-to-2-000-in-6-years"
+  },
+  {
+   "name": "Wikivoyage, Quetta (fruit garden of Pakistan)",
+   "url": "https://en.wikivoyage.org/wiki/Quetta"
+  },
+  {
+   "name": "Arab News, Dry fruit market in Quetta in winter",
+   "url": "https://www.arabnews.pk/node/2420506"
+  },
+  {
+   "name": "Arab News, Kandahari pomegranate trade",
+   "url": "https://www.arabnews.com/node/2414431"
+  },
+  {
+   "name": "Dawn, Cuisine: meat up in Quetta (sajji)",
+   "url": "https://www.dawn.com/news/1327326"
+  },
+  {
+   "name": "The Express Tribune, Sajji and other Balochi delights",
+   "url": "https://tribune.com.pk/story/1658297/entertainment"
+  },
+  {
+   "name": "Dawn, Quetta cafes in Islamabad",
+   "url": "https://www.dawn.com/news/1920932"
+  },
+  {
+   "name": "The Friday Times, Quetta's tea culture comes to Peshawar",
+   "url": "https://www.thefridaytimes.com/02-Oct-2020/quetta-s-tea-culture-comes-to-peshawar"
+  },
+  {
+   "name": "Dawn, Finding everyone's cup of tea (badami and chilgoza tea)",
+   "url": "https://www.dawn.com/news/1443571"
+  },
+  {
+   "name": "Dawn, Mercury drops as Siberian winds lash Balochistan (December 2026)",
+   "url": "https://www.dawn.com/news/2053157/mercury-drops-as-siberian-winds-lash-balochistan"
+  },
+  {
+   "name": "Wikipedia, Climate of Quetta",
+   "url": "https://en.wikipedia.org/wiki/Climate_of_Quetta"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "پہاڑوں میں گھرا شہر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"snow covered brown mountain peaks around a valley city at sunrise, cold blue light, wide shot\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سردیوں کی ایک صبح، پہاڑوں کی چوٹیوں پر برف چمک رہی ہے۔",
+       "hi": "सर्दियों की एक सुबह, पहाड़ों की चोटियों पर बर्फ़ चमक रही है।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"steaming kettles on a coal stove in a small tea house at dawn, steam, close up\", \"people\": false, \"prompt2\": \"city rooftops in a valley with smoke from chimneys on a cold morning\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "نیچے وادی میں دھواں اٹھ رہا ہے، اور چائے کے ہوٹلوں میں کیتلیاں ابل رہی ہیں۔",
+       "hi": "नीचे वादी में धुआँ उठ रहा है, और चाय के होटलों में केतलियाँ उबल रही हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"valley completely ringed by rugged mountains, drone rising slowly, morning haze\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "چاروں طرف پہاڑ ہیں، جیسے کسی نے ایک قلعہ بنا دیا ہو۔",
+       "hi": "चारों तरफ़ पहाड़ हैं, जैसे किसी ने एक क़िला बना दिया हो।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old mud walls of a fort on a mound with mountains behind, golden light, no people\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور شاید اسی لیے اس شہر کا نام ہی قلعہ ہے۔",
+       "hi": "और शायद इसी लिए इस शहर का नाम ही क़िला है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a city in a high valley surrounded by mountains and orchards, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے پاکستان کے پھلوں کے باغ کی سیر پر۔ کوئٹہ۔",
+       "hi": "आज हम चलेंगे पाकिस्तान के फलों के बाग़ की सैर पर। क्वेटा।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.18,67.00",
+       "کوئٹہ",
+       "PAK",
+       "کراچی@24.86,67.01",
+       "لاہور@31.55,74.34",
+       "افغانستان@31.60,65.70"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کوئٹہ بلوچستان کا دارالحکومت ہے، افغانستان کی سرحد کے قریب۔",
+       "hi": "क्वेटा बलूचिस्तान का दारुल हुकूमत है, अफ़ग़ानिस्तान की सरहद के क़रीब।"
+      },
+      {
+       "ur": "یہ سطح سمندر سے تقریباً سولہ سو اسی میٹر اونچا ہے، یعنی پاکستان کا سب سے اونچا بڑا شہر۔",
+       "hi": "यह सतह ए समुंदर से तक़रीबन सोलह सौ अस्सी मीटर ऊँचा है, यानी पाकिस्तान का सबसे ऊँचा बड़ा शहर।"
+      },
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں کوئٹہ شہر کی آبادی تقریباً انیس لاکھ تھی، اور پورے ضلع کی تقریباً چھبیس لاکھ۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में क्वेटा शहर की आबादी तक़रीबन उन्नीस लाख थी, और पूरे ज़िले की तक़रीबन छब्बीस लाख।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy mountain city bazaar with people in shawls and caps seen from behind, morning sun\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں پشتو، بلوچی، براہوی، ہزارگی اور اردو، سب زبانیں ایک ہی بازار میں سنائی دیتی ہیں۔",
+       "hi": "यहाँ पश्तो, बलूची, ब्राहुई, हज़ारगी और उर्दू, सब ज़बानें एक ही बाज़ार में सुनाई देती हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "شال سے کوئٹہ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient caravan route through a dry mountain valley, camels far away, painting style\", \"people\": true, \"label\": \"شال کوٹ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پرانے زمانے میں اس جگہ کو شال یا شال کوٹ کہا جاتا تھا۔",
+       "hi": "पुराने ज़माने में इस जगह को शाल या शालकोट कहा जाता था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old mud brick citadel on a hill above a small town, dusty evening light\", \"people\": false, \"label\": \"کوټه = قلعہ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کوئٹہ کا نام پشتو لفظ کوټه سے مانا جاتا ہے، جس کا مطلب ہے قلعہ۔",
+       "hi": "क्वेटा का नाम पश्तो लफ़्ज़ कोटा से माना जाता है, जिसका मतलब है क़िला।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mound with old walls on top in a flat valley, mountains behind, wide shot\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کچھ لوگ کہتے ہیں اس کا مطلب ٹیلہ بھی ہے، کیونکہ پرانا شہر ایک ٹیلے پر تھا۔",
+       "hi": "कुछ लोग कहते हैं इसका मतलब टीला भी है, क्योंकि पुराना शहर एक टीले पर था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"thick mud walls of an old fort with a gate, sunlight and shadows, no people\", \"people\": false, \"label\": \"میری قلعہ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس ٹیلے پر میری قلعہ کھڑا تھا، جو پرانی بستی کا مرکز تھا۔",
+       "hi": "इस टीले पर मीरी क़िला खड़ा था, जो पुरानी बस्ती का मरकज़ था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.18,67.00",
+       "کوئٹہ",
+       "PAK",
+       "کراچی@24.86,67.01",
+       "لاہور@31.55,74.34",
+       "افغانستان@31.60,65.70"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ جگہ صدیوں سے افغانستان، ایران اور برصغیر کے بیچ قافلوں کا راستہ تھی۔",
+       "hi": "यह जगह सदियों से अफ़ग़ानिस्तान, ईरान और बर्रे सग़ीर के बीच क़ाफ़िलों का रास्ता थी।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "انگریز اور ریل",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"19th century soldiers in red coats seen from far marching through a mountain pass, painting style\", \"people\": true, \"stamp\": \"1876\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اٹھارہ سو چھہتر میں کوئٹہ انگریزوں کے قبضے میں آیا۔",
+       "hi": "अठारह सौ छिहत्तर में क्वेटा अंग्रेज़ों के क़ब्ज़े में आया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old colonial military barracks with long verandas and mountains behind, sepia photograph look\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک انگریز افسر رابرٹ سنڈیمن نے قلات کے خان سے معاہدہ کیا، اور یہاں ایک بڑی چھاؤنی بنی۔",
+       "hi": "एक अंग्रेज़ अफ़सर रॉबर्ट सैंडेमन ने क़लात के ख़ान से मुआहिदा किया, और यहाँ एक बड़ी छावनी बनी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"steam train crossing an old stone bridge in a narrow rocky mountain pass, smoke, dramatic\", \"people\": false, \"stamp\": \"1887\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر پہاڑوں کو کاٹ کر، درۂ بولان سے ریل کی پٹری بچھائی گئی، جو اٹھارہ سو ستاسی میں کوئٹہ پہنچی۔",
+       "hi": "फिर पहाड़ों को काट कर, दर्रा ए बोलान से रेल की पटरी बिछाई गई, जो अठारह सौ सत्तासी में क्वेटा पहुँची।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"workers seen from far laying railway tracks along a cliff, tents and tools, sepia\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ اس زمانے کے مشکل ترین ریلوے کاموں میں سے ایک تھا۔",
+       "hi": "यह उस ज़माने के मुश्किल तरीन रेलवे कामों में से एक था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"railway line winding through a deep gorge with tunnels and bridges, aerial, afternoon\", \"people\": false, \"stamp\": \"1897\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بعد میں اٹھارہ سو ستانوے میں مشکاف بولان والا نیا راستہ کھلا، جو ہر موسم میں چل سکتا تھا۔",
+       "hi": "बाद में अठारह सौ सत्तानवे में मुश्काफ़ बोलान वाला नया रास्ता खुला, जो हर मौसम में चल सकता था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old colonial college building with a clock and lawns, mountains behind, afternoon\", \"people\": false, \"label\": \"اسٹاف کالج\", \"stamp\": \"1907\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو سات میں فوج کا اسٹاف کالج بھی یہاں آ گیا، جو دو سال پہلے بمبئی کے پاس شروع ہوا تھا۔",
+       "hi": "उन्नीस सौ सात में फ़ौज का स्टाफ़ कॉलेज भी यहाँ आ गया, जो दो साल पहले बम्बई के पास शुरू हुआ था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"neat lawns and a stone gate of an old military college, flag waving, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج بھی یہ پاکستان آرمی کا مشہور کمانڈ اینڈ اسٹاف کالج ہے۔",
+       "hi": "आज भी यह पाकिस्तान आर्मी का मशहूर कमांड एंड स्टाफ़ कॉलेज है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "وہ رات",
+   "mood": "sad",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dark quiet town under a starry sky, mountains black, still, no people\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر کوئٹہ کی کہانی میں ایک بہت دکھ بھری رات بھی ہے۔",
+       "hi": "मगर क्वेटा की कहानी में एक बहुत दुख भरी रात भी है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old clock on a wall shaking at night, dust falling, close up, dim light\", \"people\": false, \"stamp\": \"31 May 1935\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اکتیس مئی انیس سو پینتیس۔ رات کے تقریباً ڈھائی بجے، زمین زور سے ہلی۔",
+       "hi": "इकत्तीस मई उन्नीस सौ पैंतीस। रात के तक़रीबन ढाई बजे, ज़मीन ज़ोर से हिली।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ruins of collapsed mud brick houses at dawn, dust in the air, black and white, no people\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر کا بڑا حصہ چند لمحوں میں ملبے میں بدل گیا۔",
+       "hi": "शहर का बड़ा हिस्सा चंद लम्हों में मलबे में बदल गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"single oil lamp burning beside rubble at night, quiet, sad mood\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اندازوں کے مطابق تیس ہزار سے ساٹھ ہزار تک لوگ جان سے گئے۔",
+       "hi": "अंदाज़ों के मुताबिक़ तीस हज़ार से साठ हज़ार तक लोग जान से गए।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"empty broken street of a colonial town with fallen walls, sepia, morning fog\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "صرف سول لائنز کے علاقے میں ہی پندرہ ہزار تک لوگوں کے مرنے کا اندازہ ہے، اور قلات کے علاقے میں آٹھ ہزار سے زیادہ۔",
+       "hi": "सिर्फ़ सिविल लाइंस के इलाक़े में ही पंद्रह हज़ार तक लोगों के मरने का अंदाज़ा है, और क़लात के इलाक़े में आठ हज़ार से ज़्यादा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"black and white photo look of rescue workers seen from far among ruins, 1935\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار پانچ تک، یہ جنوبی ایشیا کا سب سے ہلاکت خیز زلزلہ مانا جاتا تھا۔",
+       "hi": "दो हज़ार पाँच तक, यह जुनूबी एशिया का सबसे हलाकत ख़ेज़ ज़लज़ला माना जाता था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"sunrise over a rebuilt city in a mountain valley, birds flying, hopeful\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر شہر دوبارہ بنایا گیا، اور آج کا کوئٹہ اسی ملبے سے اٹھا ہے۔",
+       "hi": "फिर शहर दोबारा बनाया गया, और आज का क्वेटा उसी मलबे से उठा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"quiet tree lined colonial road with old bungalows and mountains behind, autumn leaves\", \"people\": false, \"label\": \"لٹل لندن\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بعد کے برسوں میں صاف ستھری سڑکوں اور باغوں کی وجہ سے، کچھ لوگ اسے لٹل لندن بھی کہنے لگے۔",
+       "hi": "बाद के बरसों में साफ़ सुथरी सड़कों और बाग़ों की वजह से, कुछ लोग इसे लिटिल लंदन भी कहने लगे।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ہنہ جھیل",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"turquoise lake between bare brown mountains, calm water, blue sky, wide shot\", \"people\": false, \"label\": \"ہنہ جھیل\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر سے کچھ دور، پہاڑوں کے بیچ نیلے پانی کی ایک جھیل ہے۔ ہنہ جھیل۔",
+       "hi": "शहर से कुछ दूर, पहाड़ों के बीच नीले पानी की एक झील है। हन्ना झील।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old stone dam wall holding back a mountain lake, sunlight on water\", \"people\": false, \"stamp\": \"1894\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ جھیل انگریزوں نے اٹھارہ سو چورانوے میں بنائی تھی، پانی جمع کرنے اور زمین کو سیراب کرنے کے لیے۔",
+       "hi": "यह झील अंग्रेज़ों ने अठारह सौ चौरानवे में बनाई थी, पानी जमा करने और ज़मीन को सेराब करने के लिए।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small colourful paddle boats on a mountain lake, families seen from far on the shore\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کشتیاں چلتی ہیں، اور گھرانے چھٹی کے دن پکنک منانے آتے ہیں۔",
+       "hi": "यहाँ कश्तियाँ चलती हैं, और घराने छुट्टी के दिन पिकनिक मनाने आते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"reflection of brown mountains in still turquoise water, early morning, symmetrical\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جھیل کے کنارے پہاڑ بالکل ننگے اور بھورے ہیں، اور ان کے بیچ نیلا پانی کسی تصویر جیسا لگتا ہے۔",
+       "hi": "झील के किनारे पहाड़ बिलकुल नंगे और भूरे हैं, और उनके बीच नीला पानी किसी तस्वीर जैसा लगता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dry cracked lake bed with a stranded boat and mountains behind, harsh sun\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر خشک سالی کے برسوں میں یہ جھیل کئی بار سوکھ بھی چکی ہے۔",
+       "hi": "मगर ख़ुश्क साली के बरसों में यह झील कई बार सूख भी चुकी है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"snow covered valley with leafless fruit trees and a winding road, soft winter light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سردیوں میں ہنہ اور اوڑک کی وادیوں پر برف بھی پڑتی ہے۔",
+       "hi": "सर्दियों में हन्ना और ऊड़क की वादियों पर बर्फ़ भी पड़ती है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "چلتن کے پہاڑ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rugged rocky mountains with juniper bushes and a dirt track, bright sunlight, wide shot\", \"people\": false, \"label\": \"ہزار گنجی چلتن\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر کے جنوب مغرب میں تقریباً بیس کلومیٹر دور ہزار گنجی چلتن نیشنل پارک ہے۔",
+       "hi": "शहर के जुनूब मग़रिब में तक़रीबन बीस किलोमीटर दूर हज़ार गंजी चिल्तन नेशनल पार्क है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"wild goat with long curved horns standing on a rocky ledge, mountains behind, telephoto\", \"people\": false, \"stamp\": \"1980\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ انیس سو اسی میں ایک نایاب پہاڑی بکرے کو بچانے کے لیے بنایا گیا۔",
+       "hi": "यह उन्नीस सौ अस्सी में एक नायाब पहाड़ी बकरे को बचाने के लिए बनाया गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"deep rocky gorge with juniper shrubs and steep cliffs, morning shadows, wide shot\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں جونیپر کی جھاڑیاں، پتھریلی ڈھلانیں اور گہری گھاٹیاں ہیں، جہاں یہ بکرے آسانی سے چھپ جاتے ہیں۔",
+       "hi": "यहाँ जूनिपर की झाड़ियाँ, पथरीली ढलानें और गहरी घाटियाँ हैं, जहाँ यह बकरे आसानी से छुप जाते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"two wild goats climbing a steep rocky slope, dust, sunny, wildlife documentary style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسے چلتن کا جنگلی بکرا کہتے ہیں، اور کچھ ماہرین اسے مارخور کی ایک قسم مانتے ہیں۔",
+       "hi": "इसे चिल्तन का जंगली बकरा कहते हैं, और कुछ माहिरीन इसे मारख़ोर की एक क़िस्म मानते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"herd of wild goats grazing on a mountain slope at sunset, golden light\", \"people\": false, \"stamp\": \"900 → 2000\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک رپورٹ کے مطابق، دو ہزار چودہ میں یہاں ایسے تقریباً نو سو جانور تھے، جو بعد میں تقریباً دو ہزار ہو گئے۔",
+       "hi": "एक रिपोर्ट के मुताबिक़, दो हज़ार चौदह में यहाँ ऐसे तक़रीबन नौ सौ जानवर थे, जो बाद में तक़रीबन दो हज़ार हो गए।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پھلوں کا باغ",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"apple orchard with red apples on trees in a mountain valley, autumn sun, close up\", \"people\": false, \"label\": \"پھلوں کا باغ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کوئٹہ کو پاکستان کا پھلوں کا باغ کہا جاتا ہے۔",
+       "hi": "क्वेटा को पाकिस्तान का फलों का बाग़ कहा जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"baskets of red apples, grapes and apricots at a fruit stall, colourful, close up\", \"people\": false, \"prompt2\": \"hands picking ripe apples from a tree branch, close up\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کے سیب ملک کے بہترین سیبوں میں گنے جاتے ہیں، اور انگور، خوبانی اور آلو بخارے بھی ہوتے ہیں۔",
+       "hi": "यहाँ के सेब मुल्क के बेहतरीन सेबों में गिने जाते हैं, और अंगूर, ख़ुबानी और आलू बुख़ारे भी होते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dry fruit shop with heaps of almonds, pine nuts, walnuts and figs in sacks, warm light\", \"people\": false, \"stamp\": \"8\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سردیوں میں خشک میوے کی منڈی گرم ہو جاتی ہے، جہاں آٹھ طرح کے بادام تک بکتے ہیں۔",
+       "hi": "सर्दियों में ख़ुश्क मेवे की मंडी गर्म हो जाती है, जहाँ आठ तरह के बादाम तक बिकते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"big red pomegranates cut open showing seeds on a wooden cart, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور قندھاری انار کی بھی یہاں بہت مانگ ہے۔",
+       "hi": "और क़ंधारी अनार की भी यहाँ बहुत माँग है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"long line of trucks waiting at a border crossing in a dusty mountain landscape, seen from far\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر جب چمن کی سرحد پر تجارت رکتی ہے، تو ان کی قیمتیں بھی اوپر نیچے ہوتی ہیں۔",
+       "hi": "मगर जब चमन की सरहद पर तिजारत रुकती है, तो इनकी क़ीमतें भी ऊपर नीचे होती हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"loaded trucks seen from far on a mountain highway, dust, afternoon\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کیونکہ یہ شہر ایران اور افغانستان کے ساتھ تجارت کا ایک بڑا راستہ ہے۔",
+       "hi": "क्योंकि यह शहर ईरान और अफ़ग़ानिस्तान के साथ तिजारत का एक बड़ा रास्ता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "سجی اور کوئٹہ کی چائے",
+   "mood": "festive",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"whole lamb leg pieces roasting on skewers around an open fire, slow, glowing coals, close up\", \"people\": false, \"label\": \"سجی\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور اب کھانے کی باری۔ بلوچستان کی سب سے مشہور ڈش، سجی۔",
+       "hi": "और अब खाने की बारी। बलूचिस्तान की सबसे मशहूर डिश, सज्जी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"salt being sprinkled on roasting meat beside a fire, close up, smoke\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گوشت کو آگ کے گرد آہستہ آہستہ بھونا جاتا ہے۔ کوئٹہ میں اس میں مصالحہ بہت کم، زیادہ تر صرف نمک ہوتا ہے۔",
+       "hi": "गोश्त को आग के गिर्द आहिस्ता आहिस्ता भूना जाता है। क्वेटा में इसमें मसाला बहुत कम, ज़्यादा तर सिर्फ़ नमक होता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"plate of roasted sajji with rice and naan on a table, steam, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کوئٹہ کی لہڑی سجی خاص طور پر مشہور ہے، اور اب یہ ڈش کراچی اور دوسرے شہروں تک پہنچ چکی ہے۔",
+       "hi": "क्वेटा की लहड़ी सज्जी ख़ास तौर पर मशहूर है, और अब यह डिश कराची और दूसरे शहरों तक पहुँच चुकी है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small glass cups of strong milky tea on a metal tray, steam, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور کوئٹہ کی چائے تو اب پورے ملک میں مشہور ہے۔",
+       "hi": "और क्वेटा की चाय तो अब पूरे मुल्क में मशहूर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"roadside tea cafe with plastic chairs and string lights at night, customers seen from behind\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسلام آباد اور پشاور میں بھی کوئٹہ کیفے ملتے ہیں، جہاں لوگ کھلی ہوا میں بیٹھ کر چائے پیتے ہیں۔",
+       "hi": "इस्लामाबाद और पेशावर में भी क्वेटा कैफ़े मिलते हैं, जहाँ लोग खुली हवा में बैठ कर चाय पीते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"students seen from behind sitting on benches at a roadside tea stall in the evening, warm light\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ چائے عام طور پر بڑے کیفے سے کافی سستی ہوتی ہے، اسی لیے طالب علموں اور مزدوروں میں بہت پسند کی جاتی ہے۔",
+       "hi": "यह चाय आम तौर पर बड़े कैफ़े से काफ़ी सस्ती होती है, इसी लिए तालिब इल्मों और मज़दूरों में बहुत पसंद की जाती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tea being poured from a kettle into a cup with crushed nuts on top, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کچھ جگہوں پر بادام والی اور چلغوزے والی چائے بھی ملتی ہے۔",
+       "hi": "कुछ जगहों पर बादाम वाली और चिलग़ोज़े वाली चाय भी मिलती है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "آج کا کوئٹہ",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy main road of a mountain city with shops, cars and rickshaws, mountains behind, afternoon\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج کوئٹہ بلوچستان کا سب سے بڑا شہر ہے، یونیورسٹیوں، اسپتالوں اور بازاروں کے ساتھ۔",
+       "hi": "आज क्वेटा बलूचिस्तान का सबसे बड़ा शहर है, यूनिवर्सिटियों, अस्पतालों और बाज़ारों के साथ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"frost on a car window and icy street at dawn in a mountain city, breath visible, cold blue\", \"people\": false, \"stamp\": \"-6°C\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر سردی یہاں کا بڑا امتحان ہے۔ دسمبر دو ہزار چھبیس میں سائبیریا کی ٹھنڈی ہواؤں نے پارہ منفی چھ ڈگری تک گرا دیا۔",
+       "hi": "मगर सर्दी यहाँ का बड़ा इम्तिहान है। दिसंबर दो हज़ार छब्बीस में साइबेरिया की ठंडी हवाओं ने पारा मनफ़ी छह डिग्री तक गिरा दिया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"children seen from behind playing in fresh snow in a street with mountains behind\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں زیادہ تر برف دسمبر، جنوری اور فروری میں پڑتی ہے۔",
+       "hi": "यहाँ ज़्यादा तर बर्फ़ दिसंबर, जनवरी और फ़रवरी में पड़ती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old water tanker truck filling plastic drums on a dusty street, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پانی کی کمی ایک بڑا مسئلہ ہے۔ ماہرین کے مطابق زیر زمین پانی ہر سال کئی میٹر نیچے جا رہا ہے۔",
+       "hi": "और पानी की कमी एक बड़ा मसला है। माहिरीन के मुताबिक़ ज़ेरे ज़मीन पानी हर साल कई मीटर नीचे जा रहा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tube well pumping water into a channel in a dry orchard, afternoon, no people\", \"people\": false, \"stamp\": \"30,000+\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "صوبے کے محکمہ زراعت کے مطابق آس پاس تیس ہزار سے زیادہ غیر قانونی ٹیوب ویل پانی کھینچ رہے ہیں۔",
+       "hi": "सूबे के महकमा ए ज़राअत के मुताबिक़ आस पास तीस हज़ार से ज़्यादा ग़ैर क़ानूनी ट्यूब वेल पानी खींच रहे हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small stone check dam in a dry mountain stream bed with a little water, sunny\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ماہرین کہتے ہیں کہ بارش کا پانی جمع کرنا اور چھوٹے ڈیم بنانا اب بہت ضروری ہے۔",
+       "hi": "माहिरीन कहते हैं कि बारिश का पानी जमा करना और छोटे डैम बनाना अब बहुत ज़रूरी है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ کوئٹہ",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"city lights in a valley at dusk surrounded by dark mountains, aerial, slow\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جو قلعے کے نام سے پیدا ہوا، زلزلے میں گرا، اور پھر اٹھ کھڑا ہوا۔",
+       "hi": "एक शहर जो क़िले के नाम से पैदा हुआ, ज़लज़ले में गिरा, और फिर उठ खड़ा हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"friends seen from behind sharing tea around a small fire on a cold night\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جہاں سردی سخت ہے، مگر چائے اور مہمان نوازی گرم۔",
+       "hi": "जहाँ सर्दी सख़्त है, मगर चाय और मेहमान नवाज़ी गर्म।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"snowy mountain peak glowing pink at sunset above a valley, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا کوئٹہ۔",
+       "hi": "यह था क्वेटा।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"road winding through a mountain pass at dawn with mist, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
