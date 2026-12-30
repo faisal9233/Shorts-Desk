@@ -13046,8 +13046,8 @@
       },
       "lines": [
        {
-        "ur": "یاد رہے، کنری، نوکوٹ اور مٹھی کی سیر ہم پہلے کر چکے ہیں۔",
-        "hi": "याद रहे, कुनरी, नौकोट और मिट्ठी की सैर हम पहले कर चुके हैं।"
+        "ur": "یاد رہے، عمرکوٹ، کنری اور مٹھی کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, उमरकोट, कुनरी और मिट्ठी की सैर हम पहले कर चुके हैं।"
        }
       ]
      }
@@ -56683,6 +56683,271 @@
   "words": 215,
   "minutes": 1.7
  },
+ "302": {
+  "title": "Kot Ghulam Muhammad ki Sair: Naam Badalne wala Qasba | کوٹ غلام محمد کی سیر: نام بدلنے والا قصبہ",
+  "title_ur": "کوٹ غلام محمد کی سیر: نام بدلنے والا قصبہ",
+  "thumb_ur": "کوٹ غلام محمد",
+  "place": "Kot Ghulam Muhammad, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Kot Ghulam Muhammad Tehsil (Jamesabad; 45 km; sugar mill)",
+    "url": "https://en.wikipedia.org/wiki/Kot_Ghulam_Muhammad_Tehsil"
+   },
+   {
+    "name": "CityPopulation.de, Kot Ghulam Muhammad town (2023)",
+    "url": "https://citypopulation.de/en/pakistan/sindh/mirpur_khas/8130405__kot_ghulam_muhammad"
+   },
+   {
+    "name": "CityPopulation.de, Kot Ghulam Muhammad taluka (2023: 310,142)",
+    "url": "https://www.citypopulation.de/en/pakistan/sindh/admin/mirpur_khas/81304__kot_ghulam_muhammad"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "نام بدلنے والا قصبہ",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"sugarcane and cotton fields around a small town, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "میرپورخاص کے جنوب میں گنے اور کپاس کے کھیتوں کے بیچ ایک قصبہ۔",
+        "hi": "मीरपुरख़ास के जुनूब में गन्ने और कपास के खेतों के बीच एक क़स्बा।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old colonial era signboard, sepia\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انگریزوں کے دور میں اس کا نام جیمس آباد تھا۔",
+        "hi": "अंग्रेज़ों के दौर में इसका नाम जेम्साबाद था।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town among fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے کوٹ غلام محمد کی سیر پر۔",
+        "hi": "आज हम चलेंगे कोट ग़ुलाम मुहम्मद की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "25.29,69.25",
+        "کوٹ غلام محمد",
+        "PAK",
+        "میرپورخاص@25.53,69.01",
+        "ڈگری@25.16,69.11",
+        "نوکوٹ@24.86,69.40"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کوٹ غلام محمد سندھ کے ضلع میرپورخاص کا ایک قصبہ، اور اپنے تعلقے کا صدر مقام ہے۔ یہ میرپورخاص شہر سے تقریباً پینتالیس کلومیٹر جنوب میں ہے۔",
+        "hi": "कोट ग़ुलाम मुहम्मद सिंध के ज़िले मीरपुरख़ास का एक क़स्बा, और अपने तअल्लुक़े का सदर मक़ाम है। यह मीरपुरख़ास शहर से तक़रीबन पैंतालीस किलोमीटर जुनूब में है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town bazaar, people seen from far\", \"people\": true, \"stamp\": \"~30,000\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں قصبے کی آبادی تقریباً تیس ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में क़स्बे की आबादी तक़रीबन तीस हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages among fields, aerial\", \"people\": false, \"stamp\": \"taluka 310,142\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پورے تعلقے کی آبادی تقریباً تین لاکھ دس ہزار تھی۔",
+        "hi": "और पूरे तअल्लुक़े की आबादी तक़रीबन तीन लाख दस हज़ार थी।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "جیمس آباد سے کوٹ غلام محمد",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old colonial map, sepia\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق جیمس آباد کا نام ایک انگریز افسر کے نام پر رکھا گیا تھا۔",
+        "hi": "एक ज़रिये के मुताबिक़ जेम्साबाद का नाम एक अंग्रेज़ अफ़सर के नाम पर रखा गया था।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "25.29,69.25",
+        "کوٹ غلام محمد",
+        "PAK",
+        "میرپورخاص@25.53,69.01",
+        "ڈگری@25.16,69.11",
+        "نوکوٹ@24.86,69.40"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بعد میں سندھ حکومت نے قصبے اور تعلقے کا نام بدل کر بیسویں صدی کے شروع کے ایک سندھی وکیل کے نام پر رکھ دیا۔",
+        "hi": "बाद में सिंध हुकूमत ने क़स्बे और तअल्लुक़े का नाम बदल कर बीसवीं सदी के शुरू के एक सिंधी वकील के नाम पर रख दिया।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "گنے کی مٹھاس",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"sugar mill with trucks of sugarcane, seen from far\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کی معیشت کھیتی باڑی پر چلتی ہے۔ قصبے میں ایک شوگر مل، کپاس کے کارخانے اور آٹے کی چکیاں ہیں۔",
+        "hi": "यहाँ की मईशत खेती बाड़ी पर चलती है। क़स्बे में एक शुगर मिल, कपास के कारख़ाने और आटे की चक्कियाँ हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "25.29,69.25",
+        "کوٹ غلام محمد",
+        "PAK",
+        "میرپورخاص@25.53,69.01",
+        "ڈگری@25.16,69.11",
+        "نوکوٹ@24.86,69.40"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، میرپورخاص، ڈگری اور نوکوٹ کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, मीरपुरख़ास, डिगरी और नौकोट की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ کوٹ غلام محمد",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"fields at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ناموں والا، گنے کے کھیتوں کا قصبہ۔",
+        "hi": "दो नामों वाला, गन्ने के खेतों का क़स्बा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا کوٹ غلام محمد۔",
+        "hi": "यह था कोट ग़ुलाम मुहम्मद।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"canal road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 302,
+  "category": "Pakistan",
+  "words": 185,
+  "minutes": 1.5
+ },
  "207": {
   "title": "Kotli ki Sair: Poonch Darya ka Kinara | کوٹلی کی سیر: پونچھ دریا کا کنارہ",
   "title_ur": "کوٹلی کی سیر: پونچھ دریا کا کنارہ",
@@ -80856,6 +81121,261 @@
   "category": "Pakistan",
   "words": 213,
   "minutes": 1.7
+ },
+ "301": {
+  "title": "Pad Idan ki Sair: Rail ka Junction | پڈ عیدن کی سیر: ریل کا جنکشن",
+  "title_ur": "پڈ عیدن کی سیر: ریل کا جنکشن",
+  "thumb_ur": "پڈ عیدن",
+  "place": "Pad Idan, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "CityPopulation.de, Padidan (1972–2023)",
+    "url": "https://citypopulation.de/en/pakistan/sindh/naushahro_feroze/8140507__padidan"
+   },
+   {
+    "name": "Wikipedia, Pad Idan Junction railway station",
+    "url": "https://en.wikipedia.org/wiki/Pad_Idan_Junction_railway_station"
+   },
+   {
+    "name": "Wikipedia, Padidan (station 1916; closed branch)",
+    "url": "https://en.wikipedia.org/wiki/Padidan"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "ریل کا جنکشن",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old railway station platform with long tracks, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کراچی سے پشاور جانے والی بڑی ریلوے لائن پر ایک اسٹیشن، جو کبھی جنکشن تھا۔",
+        "hi": "कराची से पेशावर जाने वाली बड़ी रेलवे लाइन पर एक स्टेशन, जो कभी जंक्शन था।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"abandoned branch railway tracks in grass\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں سے کبھی ایک الگ لائن نکلتی تھی، جو اب بند ہو چکی ہے۔",
+        "hi": "यहाँ से कभी एक अलग लाइन निकलती थी, जो अब बंद हो चुकी है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a small town by a railway line, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے پڈ عیدن کی سیر پر۔",
+        "hi": "आज हम चलेंगे पड ईदन की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "26.78,68.30",
+        "پڈ عیدن",
+        "PAK",
+        "مورو@26.66,68.00",
+        "محراب پور@27.10,68.42",
+        "نوشہرو فیروز@26.84,68.12"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پڈ عیدن سندھ کے ضلع نوشہرو فیروز کا ایک قصبہ ہے۔",
+        "hi": "पड ईदन सिंध के ज़िले नौशहरो फ़िरोज़ का एक क़स्बा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town bazaar, people seen from far\", \"people\": true, \"stamp\": \"27,092\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً ستائیس ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन सत्ताईस हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "26.78,68.30",
+        "پڈ عیدن",
+        "PAK",
+        "مورو@26.66,68.00",
+        "محراب پور@27.10,68.42",
+        "نوشہرو فیروز@26.84,68.12"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو بہتر میں یہ تقریباً سوا آٹھ ہزار تھی، انیس سو اٹھانوے میں ساڑھے سترہ ہزار، اور دو ہزار سترہ میں تقریباً سوا پچیس ہزار۔",
+        "hi": "उन्नीस सौ बहत्तर में यह तक़रीबन सवा आठ हज़ार थी, उन्नीस सौ अट्ठानवे में साढ़े सत्रह हज़ार, और दो हज़ार सत्रह में तक़रीबन सवा पच्चीस हज़ार।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ریلوے کی کہانی",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"vintage steam train at a small station, sepia\", \"people\": false, \"stamp\": \"1916\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پڈ عیدن کا ریلوے اسٹیشن کراچی پشاور ریلوے لائن پر ہے۔ ایک ذریعے کے مطابق یہ انیس سو سولہ میں بنا۔",
+        "hi": "पड ईदन का रेलवे स्टेशन कराची पेशावर रेलवे लाइन पर है। एक ज़रिये के मुताबिक़ यह उन्नीस सौ सोलह में बना।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "26.78,68.30",
+        "پڈ عیدن",
+        "PAK",
+        "مورو@26.66,68.00",
+        "محراب پور@27.10,68.42",
+        "نوشہرو فیروز@26.84,68.12"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسے پڈ عیدن جنکشن بھی کہتے ہیں۔ یہاں سے ایک لائن نوشہرو فیروز اور مورو کی طرف جاتی تھی، جو اب بند ہے۔",
+        "hi": "इसे पड ईदन जंक्शन भी कहते हैं। यहाँ से एक लाइन नौशहरो फ़िरोज़ और मोरो की तरफ़ जाती थी, जो अब बंद है।"
+       },
+       {
+        "ur": "یاد رہے، مورو، کنڈیارو اور محراب پور کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, मोरो, कंडियारो और मेहराबपुर की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "قصبے کی زندگی",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"train passing a town, seen from far\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج پڈ عیدن آس پاس کے گاؤں کا بازار ہے، اور ریل کی سیٹی آج بھی یہاں سنائی دیتی ہے۔",
+        "hi": "आज पड ईदन आस पास के गाँव का बाज़ार है, और रेल की सीटी आज भी यहाँ सुनाई देती है।",
+        "hit": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ پڈ عیدن",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"railway tracks at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ریل کی پٹری کے ساتھ بسا ایک قصبہ۔",
+        "hi": "रेल की पटरी के साथ बसा एक क़स्बा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا پڈ عیدن۔",
+        "hi": "यह था पड ईदन।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"railway at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 301,
+  "category": "Pakistan",
+  "words": 190,
+  "minutes": 1.5
  },
  "161": {
   "title": "Paharpur ki Sair: Naya Zila | پہاڑپور کی سیر: نیا ضلع",

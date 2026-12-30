@@ -1,0 +1,251 @@
+{
+ "title": "Pad Idan ki Sair: Rail ka Junction | پڈ عیدن کی سیر: ریل کا جنکشن",
+ "title_ur": "پڈ عیدن کی سیر: ریل کا جنکشن",
+ "thumb_ur": "پڈ عیدن",
+ "place": "Pad Idan, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "CityPopulation.de, Padidan (1972–2023)",
+   "url": "https://citypopulation.de/en/pakistan/sindh/naushahro_feroze/8140507__padidan"
+  },
+  {
+   "name": "Wikipedia, Pad Idan Junction railway station",
+   "url": "https://en.wikipedia.org/wiki/Pad_Idan_Junction_railway_station"
+  },
+  {
+   "name": "Wikipedia, Padidan (station 1916; closed branch)",
+   "url": "https://en.wikipedia.org/wiki/Padidan"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "ریل کا جنکشن",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old railway station platform with long tracks, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کراچی سے پشاور جانے والی بڑی ریلوے لائن پر ایک اسٹیشن، جو کبھی جنکشن تھا۔",
+       "hi": "कराची से पेशावर जाने वाली बड़ी रेलवे लाइन पर एक स्टेशन, जो कभी जंक्शन था।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"abandoned branch railway tracks in grass\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں سے کبھی ایک الگ لائن نکلتی تھی، جو اب بند ہو چکی ہے۔",
+       "hi": "यहाँ से कभी एक अलग लाइन निकलती थी, जो अब बंद हो चुकी है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a small town by a railway line, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے پڈ عیدن کی سیر پر۔",
+       "hi": "आज हम चलेंगे पड ईदन की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "26.78,68.30",
+       "پڈ عیدن",
+       "PAK",
+       "مورو@26.66,68.00",
+       "محراب پور@27.10,68.42",
+       "نوشہرو فیروز@26.84,68.12"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پڈ عیدن سندھ کے ضلع نوشہرو فیروز کا ایک قصبہ ہے۔",
+       "hi": "पड ईदन सिंध के ज़िले नौशहरो फ़िरोज़ का एक क़स्बा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small town bazaar, people seen from far\", \"people\": true, \"stamp\": \"27,092\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً ستائیس ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन सत्ताईस हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "26.78,68.30",
+       "پڈ عیدن",
+       "PAK",
+       "مورو@26.66,68.00",
+       "محراب پور@27.10,68.42",
+       "نوشہرو فیروز@26.84,68.12"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو بہتر میں یہ تقریباً سوا آٹھ ہزار تھی، انیس سو اٹھانوے میں ساڑھے سترہ ہزار، اور دو ہزار سترہ میں تقریباً سوا پچیس ہزار۔",
+       "hi": "उन्नीस सौ बहत्तर में यह तक़रीबन सवा आठ हज़ार थी, उन्नीस सौ अट्ठानवे में साढ़े सत्रह हज़ार, और दो हज़ार सत्रह में तक़रीबन सवा पच्चीस हज़ार।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ریلوے کی کہانی",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"vintage steam train at a small station, sepia\", \"people\": false, \"stamp\": \"1916\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پڈ عیدن کا ریلوے اسٹیشن کراچی پشاور ریلوے لائن پر ہے۔ ایک ذریعے کے مطابق یہ انیس سو سولہ میں بنا۔",
+       "hi": "पड ईदन का रेलवे स्टेशन कराची पेशावर रेलवे लाइन पर है। एक ज़रिये के मुताबिक़ यह उन्नीस सौ सोलह में बना।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "26.78,68.30",
+       "پڈ عیدن",
+       "PAK",
+       "مورو@26.66,68.00",
+       "محراب پور@27.10,68.42",
+       "نوشہرو فیروز@26.84,68.12"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسے پڈ عیدن جنکشن بھی کہتے ہیں۔ یہاں سے ایک لائن نوشہرو فیروز اور مورو کی طرف جاتی تھی، جو اب بند ہے۔",
+       "hi": "इसे पड ईदन जंक्शन भी कहते हैं। यहाँ से एक लाइन नौशहरो फ़िरोज़ और मोरो की तरफ़ जाती थी, जो अब बंद है।"
+      },
+      {
+       "ur": "یاد رہے، مورو، کنڈیارو اور محراب پور کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, मोरो, कंडियारो और मेहराबपुर की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "قصبے کی زندگی",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"train passing a town, seen from far\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج پڈ عیدن آس پاس کے گاؤں کا بازار ہے، اور ریل کی سیٹی آج بھی یہاں سنائی دیتی ہے۔",
+       "hi": "आज पड ईदन आस पास के गाँव का बाज़ार है, और रेल की सीटी आज भी यहाँ सुनाई देती है।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ پڈ عیدن",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"railway tracks at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ریل کی پٹری کے ساتھ بسا ایک قصبہ۔",
+       "hi": "रेल की पटरी के साथ बसा एक क़स्बा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا پڈ عیدن۔",
+       "hi": "यह था पड ईदन।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"railway at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
