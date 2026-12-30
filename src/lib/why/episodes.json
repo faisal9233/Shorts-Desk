@@ -1,4 +1,1044 @@
 {
+ "12": {
+  "title": "Bahawalpur ki Sair: Nawabon aur Sehra ka Shehar | بہاولپور کی سیر: نوابوں اور صحرا کا شہر",
+  "title_ur": "بہاولپور کی سیر: نوابوں اور صحرا کا شہر",
+  "thumb_ur": "بہاولپور: نوابوں کا شہر",
+  "place": "Bahawalpur, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "World Heritage Site, Uch Sharif monuments (restoration and funds)",
+    "url": "https://www.worldheritagesite.org/tentative/id/1883"
+   },
+   {
+    "name": "Wikipedia, Bahawalpur Central Library (Sadiq Reading Library, 1924)",
+    "url": "https://en.wikipedia.org/wiki/Bahawalpur_Central_Library"
+   },
+   {
+    "name": "Dawn, Heritage: Bahawalpur's best kept secrets (museum beside the library)",
+    "url": "https://www.dawn.com/news/1338803"
+   },
+   {
+    "name": "Wikipedia, Bahawalpur Zoo (1942)",
+    "url": "https://en.wikipedia.org/wiki/Bahawalpur_Zoo"
+   },
+   {
+    "name": "Graana, Bahawalpur: the city of Nawabs and palaces (Darbar Mahal 1905)",
+    "url": "https://graana.com/blog/bahawalpur-the-city-of-nawabs-palaces"
+   },
+   {
+    "name": "State Bank of Pakistan, Bahawalpur field office introduction (cotton, crafts)",
+    "url": "https://www.sbp.org.pk/sbp_bsc/FieldOff/Blp/blp-intro.pdf"
+   },
+   {
+    "name": "Destinations.com.pk, Bahawalpur guide (khussas, chunri)",
+    "url": "https://destinations.com.pk/bahawalpur-guide/"
+   },
+   {
+    "name": "APP, Bahawalpur: where the sands preserve a kingdom of palaces and forts",
+    "url": "https://www.app.com.pk/?p=1267252"
+   },
+   {
+    "name": "Wikipedia, Bahawalpur (founded 1748, Shikarpur, Derawar)",
+    "url": "https://en.wikipedia.org/wiki/Bahawalpur"
+   },
+   {
+    "name": "Wikipedia, Bahawalpur princely state (accession 7 October 1947, merger 14 October 1955)",
+    "url": "https://en.wikipedia.org/wiki/Bahawalpur_(princely_state)"
+   },
+   {
+    "name": "The News, Retracing Bahawalpur's glorious past",
+    "url": "https://www.thenews.com.pk/tns/detail/693852-retracing-bahawalpurs-glorious-past"
+   },
+   {
+    "name": "City Population (Pakistan Bureau of Statistics), Bahawalpur City 2023 (815,202)",
+    "url": "https://www.citypopulation.de/en/pakistan/punjab/admin/bahawalpur/70305__bahawalpur_city"
+   },
+   {
+    "name": "Wikipedia, Bahawalpur District (2023: 4,284,964)",
+    "url": "https://en.wikipedia.org/wiki/Bahawalpur_District"
+   },
+   {
+    "name": "Zameen, Noor Mahal Bahawalpur (1872–1875)",
+    "url": "https://www.zameen.com/blog/noor-mahal-bahawalpur.html"
+   },
+   {
+    "name": "Dawn, 12 places you didn't know existed in Bahawalpur",
+    "url": "https://www.dawn.com/news/1220298/12-places-you-didnt-know-existed-in-bahawalpur"
+   },
+   {
+    "name": "Islamia University of Bahawalpur, Bahawalpur the city",
+    "url": "https://iub.edu.pk/bahawalpur-the-city"
+   },
+   {
+    "name": "Dawn, Derawar Fort: living to tell the tale (about 40 bastions, 30 feet high)",
+    "url": "https://www.dawn.com/news/638006/derawar-fort-living-to-tell-the-tale"
+   },
+   {
+    "name": "Wikipedia, Derawar Fort",
+    "url": "https://en.wikipedia.org/wiki/Derawar_Fort"
+   },
+   {
+    "name": "Wikipedia, Cholistan Desert",
+    "url": "https://en.wikipedia.org/wiki/Cholistan_Desert"
+   },
+   {
+    "name": "TDCP, Cholistan Jeep Rally (first held 2005)",
+    "url": "https://www.slideshare.net/slideshow/tdcp-jeep-rally-2016/55769162"
+   },
+   {
+    "name": "Dawn, Cholistan Jeep Rally to begin on Feb 4 (20th edition, 2026)",
+    "url": "https://www.dawn.com/news/1955793"
+   },
+   {
+    "name": "Wikipedia, Lal Suhanra National Park",
+    "url": "https://en.wikipedia.org/wiki/Lal_Suhanra_National_Park"
+   },
+   {
+    "name": "Wikipedia, Uch",
+    "url": "https://en.wikipedia.org/wiki/Uch"
+   },
+   {
+    "name": "Wikipedia, Tomb of Bibi Jawindi",
+    "url": "https://en.wikipedia.org/wiki/Tomb_of_Bibi_Jawindi"
+   },
+   {
+    "name": "UNESCO, Uch monuments on the Tentative List (2004)",
+    "url": "https://whc.unesco.org/en/tentativelists/1883"
+   },
+   {
+    "name": "Dawn, Uch Sharif: where the shrine culture began",
+    "url": "https://www.dawn.com/news/639694/uch-sharif-where-the-shrine-culture-began"
+   },
+   {
+    "name": "Wikipedia, Government Sadiq Egerton College Bahawalpur (college 1886)",
+    "url": "https://en.wikipedia.org/wiki/Government_Sadiq_Egerton_College_Bahawalpur"
+   },
+   {
+    "name": "Dawn, Sadiq Egerton College turns 125",
+    "url": "https://www.dawn.com/news/532583"
+   },
+   {
+    "name": "Wikipedia, Islamia University of Bahawalpur (Jamia Abbasia 1925, renamed 1975)",
+    "url": "https://en.wikipedia.org/wiki/Islamia_University_of_Bahawalpur"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "صحرا کے کنارے نوابوں کا شہر",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"golden sand dunes at sunset with long shadows, a camel caravan far away, wide shot\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "صحرا میں سورج ڈوب رہا ہے، اور ریت کے ٹیلے سنہرے ہو گئے ہیں۔",
+        "hi": "सहरा में सूरज डूब रहा है, और रेत के टीले सुनहरे हो गए हैं।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"huge desert fort with tall round bastions rising from the sand at sunset, slow drone push\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دور ایک بہت بڑا قلعہ کھڑا ہے، جس کی دیواریں آسمان تک جاتی لگتی ہیں۔",
+        "hi": "दूर एक बहुत बड़ा क़िला खड़ा है, जिसकी दीवारें आसमान तक जाती लगती हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"white palace with domes and arches lit up at night, reflections, wide shot\", \"people\": false, \"prompt2\": \"close up of carved white columns and arches of a palace, soft light\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پاس کے شہر میں سفید محل چمک رہے ہیں، جیسے کسی کہانی کی کتاب سے نکلے ہوں۔",
+        "hi": "और पास के शहर में सफ़ेद महल चमक रहे हैं, जैसे किसी कहानी की किताब से निकले हों।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a green city next to a desert with palaces, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے نوابوں کے شہر کی سیر پر۔ بہاولپور۔",
+        "hi": "आज हम चलेंगे नवाबों के शहर की सैर पर। बहावलपुर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.40,71.68",
+        "بہاولپور",
+        "PAK",
+        "ملتان@30.20,71.47",
+        "کراچی@24.86,67.01",
+        "قلعہ دراوڑ@28.77,71.33"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بہاولپور جنوبی پنجاب میں ہے، دریائے ستلج کے قریب، اور اس کے جنوب میں چولستان کا صحرا شروع ہوتا ہے۔",
+        "hi": "बहावलपुर जुनूबी पंजाब में है, दरियाए सतलुज के क़रीब, और इसके जुनूब में चोलिस्तान का सहरा शुरू होता है।"
+       },
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً آٹھ لاکھ پندرہ ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन आठ लाख पंद्रह हज़ार थी।"
+       },
+       {
+        "ur": "اور پورے ضلع کی تقریباً بیالیس لاکھ۔",
+        "hi": "और पूरे ज़िले की तक़रीबन बयालीस लाख।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"quiet tree lined city road with old buildings and rickshaws, morning, people seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں سرائیکی، پنجابی اور اردو بولی جاتی ہے۔",
+        "hi": "यहाँ सराइकी, पंजाबी और उर्दू बोली जाती है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "نوابوں کی ریاست",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"royal camp with tents and flags by a river, horses, painting style, golden light\", \"people\": true, \"label\": \"بہاولپور\", \"stamp\": \"1748\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سترہ سو اڑتالیس میں عباسی خاندان کے نواب بہاول خان نے یہ شہر بسایا، اور اسی کے نام پر اس کا نام بہاولپور پڑا۔",
+        "hi": "सत्रह सौ अड़तालीस में अब्बासी ख़ानदान के नवाब बहावल ख़ान ने यह शहर बसाया, और उसी के नाम पर इसका नाम बहावलपुर पड़ा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.40,71.68",
+        "بہاولپور",
+        "PAK",
+        "ملتان@30.20,71.47",
+        "کراچی@24.86,67.01",
+        "قلعہ دراوڑ@28.77,71.33"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ خاندان سندھ کے شکارپور سے آیا تھا۔",
+        "hi": "यह ख़ानदान सिंध के शिकारपुर से आया था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"desert fort walls glowing orange, a road leading from it towards green fields, aerial\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس سے پہلے نوابوں کا مرکز صحرا کا قلعہ دراوڑ تھا۔ پھر بہاولپور ان کا دارالحکومت بن گیا۔",
+        "hi": "इससे पहले नवाबों का मरकज़ सहरा का क़िला दरावड़ था। फिर बहावलपुर उनका दारुल हुकूमत बन गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old state soldiers in ceremonial uniforms seen from far on parade, sepia photograph look\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انگریزوں کے زمانے میں بھی بہاولپور ایک الگ نوابی ریاست رہی، جس کا اپنا نظام اور اپنی فوج تھی۔",
+        "hi": "अंग्रेज़ों के ज़माने में भी बहावलपुर एक अलग नवाबी रियासत रही, जिसका अपना निज़ाम और अपनी फ़ौज थी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old document with a wax seal and a fountain pen on a desk, close up, warm light\", \"people\": false, \"stamp\": \"1947\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سات اکتوبر انیس سو سینتالیس کو ریاست نے پاکستان کے ساتھ الحاق کیا۔",
+        "hi": "सात अक्तूबर उन्नीस सौ सैंतालीस को रियासत ने पाकिस्तान के साथ इलहाक़ किया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.40,71.68",
+        "بہاولپور",
+        "PAK",
+        "ملتان@30.20,71.47",
+        "کراچی@24.86,67.01",
+        "قلعہ دراوڑ@28.77,71.33"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور چودہ اکتوبر انیس سو پچپن کو یہ مغربی پاکستان میں ضم ہو گئی۔",
+        "hi": "और चौदह अक्तूबर उन्नीस सौ पचपन को यह मग़रिबी पाकिस्तान में ज़म हो गई।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "نور محل",
+    "mood": "warm",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"white neoclassical palace with a central dome and green lawns, morning sun, wide shot\", \"people\": false, \"label\": \"نور محل\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شہر کی سب سے مشہور عمارت ہے، نور محل۔",
+        "hi": "शहर की सबसे मशहूर इमारत है, नूर महल।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"vintage sepia photo look of a palace under construction with scaffolding\", \"people\": false, \"stamp\": \"1872\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ اٹھارہ سو بہتر سے اٹھارہ سو پچھتر کے بیچ، اس وقت کے نواب نے بنوایا۔",
+        "hi": "यह अठारह सौ बहत्तर से अठारह सौ पचहत्तर के बीच, उस वक़्त के नवाब ने बनवाया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"grand palace hall with chandeliers, tall columns and a painted ceiling, no people\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس میں یورپی اور مقامی طرزِ تعمیر دونوں کا رنگ ہے، اونچے ستون، گنبد، اور بڑے بڑے ہال۔",
+        "hi": "इसमें यूरोपी और मक़ामी तर्ज़ ए तामीर दोनों का रंग है, ऊँचे सुतून, गुंबद, और बड़े बड़े हॉल।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"long dining table with old silverware in a palace room, soft window light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ ریاست کے مہمانوں اور درباروں کے لیے استعمال ہوتا تھا۔",
+        "hi": "यह रियासत के मेहमानों और दरबारों के लिए इस्तेमाल होता था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"red and white palace with domes behind trees, evening light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شہر میں دربار محل اور نوابوں کے دوسرے کئی محل بھی ہیں۔",
+        "hi": "शहर में दरबार महल और नवाबों के दूसरे कई महल भी हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"red brick palace with white domes and arches, sunny afternoon, wide shot\", \"people\": false, \"stamp\": \"1905\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کہا جاتا ہے کہ دربار محل انیس سو پانچ میں ایک نواب نے اپنی بیگم کے لیے بنوایا تھا۔",
+        "hi": "कहा जाता है कि दरबार महल उन्नीस सौ पाँच में एक नवाब ने अपनी बेगम के लिए बनवाया था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"closed ornate iron gate in front of a palace with a guard post, afternoon, no faces\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج یہ محل زیادہ تر فوج کی نگرانی میں ہیں، اس لیے انہیں اندر سے دیکھنا آسان نہیں۔",
+        "hi": "आज यह महल ज़्यादा तर फ़ौज की निगरानी में हैं, इसलिए इन्हें अंदर से देखना आसान नहीं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "قلعہ دراوڑ",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"massive square fort with many round bastions in the middle of a flat desert, aerial\", \"people\": false, \"label\": \"قلعہ دراوڑ\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شہر سے دور، چولستان کے صحرا میں قلعہ دراوڑ کھڑا ہے۔",
+        "hi": "शहर से दूर, चोलिस्तान के सहरा में क़िला दरावड़ खड़ा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"close up of a tall round brick bastion with patterns, blue sky, low angle\", \"people\": false, \"stamp\": \"40\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس کے تقریباً چالیس برج ہیں، اور ہر برج تقریباً تیس فٹ اونچا ہے۔",
+        "hi": "इसके तक़रीबन चालीस बुर्ज हैं, और हर बुर्ज तक़रीबन तीस फ़ुट ऊँचा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old fort wall with crumbling bricks and sand piled against it, harsh sun, no people\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کہا جاتا ہے کہ پہلا قلعہ صدیوں پہلے بنا تھا، اور عباسی نوابوں نے اسے دوبارہ تعمیر کیا۔",
+        "hi": "कहा जाता है कि पहला क़िला सदियों पहले बना था, और अब्बासी नवाबों ने इसे दोबारा तामीर किया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient desert fortress under construction with workers seen from far, painting style, dust\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کچھ روایتوں کے مطابق اسے پہلی بار نویں صدی میں بھٹی قبیلے کے ایک راجہ، رائے ججا نے بنوایا۔",
+        "hi": "कुछ रिवायतों के मुताबिक़ इसे पहली बार नवीं सदी में भट्टी क़बीले के एक राजा, राय जज्जा ने बनवाया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"white mosque with three domes near desert fort walls, clear blue sky, no people\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "قلعے کے پاس ایک سفید مسجد بھی ہے، اور نوابوں کا شاہی قبرستان بھی۔",
+        "hi": "क़िले के पास एक सफ़ेद मस्जिद भी है, और नवाबों का शाही क़ब्रिस्तान भी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"fort seen far away through heat haze over sand dunes, camel in the foreground, silhouette\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "صحرا کی ریت میں دور سے یہ قلعہ کسی خواب جیسا لگتا ہے۔",
+        "hi": "सहरा की रेत में दूर से यह क़िला किसी ख़्वाब जैसा लगता है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "چولستان",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.40,71.68",
+        "بہاولپور",
+        "PAK",
+        "ملتان@30.20,71.47",
+        "کراچی@24.86,67.01",
+        "قلعہ دراوڑ@28.77,71.33"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "چولستان پاکستان کے بڑے صحراؤں میں سے ایک ہے، جو سرحد پار راجستھان کے صحرا تک پھیلا ہے۔",
+        "hi": "चोलिस्तान पाकिस्तान के बड़े सहराओं में से एक है, जो सरहद पार राजस्थान के सहरा तक फैला है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"herders seen from far with camels and goats around a small pond in the desert, sunset\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں لوگ اونٹ، بکریاں اور گائیں پالتے ہیں، اور بارش کا پانی جمع کر کے گزارا کرتے ہیں۔",
+        "hi": "यहाँ लोग ऊँट, बकरियाँ और गाएँ पालते हैं, और बारिश का पानी जमा कर के गुज़ारा करते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"shallow rainwater pond in sandy desert with animal footprints, morning light\", \"people\": false, \"label\": \"ٹوبا\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بارش کا پانی جمع کرنے والے ان تالابوں کو ٹوبا کہا جاتا ہے۔",
+        "hi": "बारिश का पानी जमा करने वाले इन तालाबों को टोबा कहा जाता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"rally jeeps racing across desert sand kicking up dust clouds, dramatic, wide shot\", \"people\": false, \"stamp\": \"2005\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور ہر سال فروری میں یہاں چولستان جیپ ریلی ہوتی ہے، جو دو ہزار پانچ میں شروع ہوئی۔",
+        "hi": "और हर साल फ़रवरी में यहाँ चोलिस्तान जीप रैली होती है, जो दो हज़ार पाँच में शुरू हुई।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"crowd seen from far on sand dunes watching jeeps pass, flags, festive\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ریلی قلعہ دراوڑ کے پاس سے شروع ہوتی ہے، اور اس کا مقصد جنوبی پنجاب میں سیاحت بڑھانا ہے۔",
+        "hi": "रैली क़िला दरावड़ के पास से शुरू होती है, और इसका मक़सद जुनूबी पंजाब में सियाहत बढ़ाना है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"jeep parked at night in the desert with a campfire and stars, quiet\", \"people\": false, \"stamp\": \"20\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "فروری دو ہزار چھبیس میں اس ریلی کا بیسواں ایڈیشن ہوا۔",
+        "hi": "फ़रवरी दो हज़ार छब्बीस में इस रैली का बीसवाँ एडिशन हुआ।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "لال سوہانرا",
+    "mood": "warm",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"wide grassland with scattered trees and a lake, deer far away, morning mist\", \"people\": false, \"label\": \"لال سوہانرا\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شہر کے قریب لال سوہانرا نیشنل پارک ہے، جو جنوبی ایشیا کے بڑے نیشنل پارکوں میں گنا جاتا ہے۔",
+        "hi": "शहर के क़रीब लाल सुहानरा नेशनल पार्क है, जो जुनूबी एशिया के बड़े नेशनल पार्कों में गिना जाता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"wetland with birds flying over reeds at sunrise, golden light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسے یونیسکو نے بایوسفیئر ریزرو بھی مانا ہے۔",
+        "hi": "इसे यूनेस्को ने बायोस्फ़ियर रिज़र्व भी माना है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"edge where green forest meets sand dunes beside a lake, aerial\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں جنگل، جھیل اور صحرا، تینوں ایک ہی جگہ ملتے ہیں۔",
+        "hi": "यहाँ जंगल, झील और सहरा, तीनों एक ही जगह मिलते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"blackbuck antelopes with spiral horns grazing in a fenced grassland, telephoto\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور یہاں کالے ہرن جیسے نایاب جانوروں کو بچانے کی کوشش کی جاتی ہے۔",
+        "hi": "और यहाँ काले हिरन जैसे नायाब जानवरों को बचाने की कोशिश की जाती है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "اُچ کے مقبرے",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.40,71.68",
+        "بہاولپور",
+        "PAK",
+        "ملتان@30.20,71.47",
+        "کراچی@24.86,67.01",
+        "قلعہ دراوڑ@28.77,71.33"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بہاولپور سے تقریباً پچھتر کلومیٹر دور ایک بہت پرانا شہر ہے، اُچ شریف۔",
+        "hi": "बहावलपुर से तक़रीबन पचहत्तर किलोमीटर दूर एक बहुत पुराना शहर है, उच शरीफ़।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"half ruined octagonal tomb covered in blue and white glazed tiles, sunset, no people\", \"people\": false, \"label\": \"بی بی جیوندی\", \"stamp\": \"1494\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں بی بی جیوندی کا مقبرہ ہے، جو پندرہویں صدی کے آخر میں بنا۔",
+        "hi": "यहाँ बीबी जियोंदी का मक़बरा है, जो पंद्रहवीं सदी के आख़िर में बना।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"close up of shiny blue glazed bricks and a small corner turret on an old tomb\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آٹھ کونوں والی اس عمارت پر نیلی اور سفید چمکدار اینٹیں لگی ہیں، اور ہر کونے پر ایک چھوٹا مینار۔",
+        "hi": "आठ कोनों वाली इस इमारत पर नीली और सफ़ेद चमकदार ईंटें लगी हैं, और हर कोने पर एक छोटा मीनार।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"broken half of a tomb wall standing alone against the sky, dramatic light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس کا آدھا حصہ دریا کے سیلاب میں بہہ گیا تھا، مگر باقی آج بھی کھڑا ہے۔",
+        "hi": "इसका आधा हिस्सा दरिया के सैलाब में बह गया था, मगर बाक़ी आज भी खड़ा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old town on a mound with many small domes and narrow lanes, aerial, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اُچ برصغیر کے پرانے ترین شہروں میں سے ہے، اور یہاں صوفیوں کی خانقاہوں کی روایت بہت پرانی ہے۔",
+        "hi": "उच बर्रे सग़ीर के पुराने तरीन शहरों में से है, और यहाँ सूफ़ियों की ख़ानक़ाहों की रिवायत बहुत पुरानी है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"cracked glazed tiles on an old tomb wall with a wooden support beam, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بی بی جیوندی کے مقبرے کی کچھ مرمت ہوئی ہے، مگر پیسے کی کمی کی وجہ سے باقی کئی مقبروں پر کام شروع نہیں ہو سکا۔",
+        "hi": "बीबी जियोंदी के मक़बरे की कुछ मरम्मत हुई है, मगर पैसे की कमी की वजह से बाक़ी कई मक़बरों पर काम शुरू नहीं हो सका।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"group of old domed tombs on a mound at sunrise, birds, wide shot\", \"people\": false, \"stamp\": \"UNESCO\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اُچ کی یادگاریں دو ہزار چار سے یونیسکو کی عارضی فہرست میں شامل ہیں۔",
+        "hi": "उच की यादगारें दो हज़ार चार से यूनेस्को की आरज़ी फ़ेहरिस्त में शामिल हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "کتابیں، چڑیا گھر اور کھیت",
+    "mood": "warm",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"grand old library building with a dome and arched windows, gardens in front, morning\", \"people\": false, \"label\": \"سینٹرل لائبریری\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شہر کے بیچ ایک خوبصورت پرانی لائبریری ہے، سینٹرل لائبریری، جسے صادق ریڈنگ لائبریری بھی کہتے ہیں۔",
+        "hi": "शहर के बीच एक ख़ूबसूरत पुरानी लाइब्रेरी है, सेंट्रल लाइब्रेरी, जिसे सादिक़ रीडिंग लाइब्रेरी भी कहते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"tall wooden shelves full of old books in a quiet reading hall, light through windows\", \"people\": false, \"stamp\": \"1924\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ انیس سو چوبیس کے قریب قائم ہوئی، اور اسے پنجاب کی بڑی پبلک لائبریریوں میں گنا جاتا ہے۔",
+        "hi": "यह उन्नीस सौ चौबीस के क़रीब क़ायम हुई, और इसे पंजाब की बड़ी पब्लिक लाइब्रेरियों में गिना जाता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"museum glass cases with old coins, swords and manuscripts, soft spotlight\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس کے بالکل ساتھ بہاولپور میوزیم ہے، جہاں ریاست اور علاقے کی تاریخ سے جڑی چیزیں رکھی ہیں۔",
+        "hi": "इसके बिलकुल साथ बहावलपुर म्यूज़ियम है, जहाँ रियासत और इलाक़े की तारीख़ से जुड़ी चीज़ें रखी हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"children seen from behind looking at deer in a green zoo enclosure, sunny\", \"people\": true, \"stamp\": \"1942\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور انیس سو بیالیس میں ریاست کے نواب نے یہاں ایک چڑیا گھر بھی بنوایا، جو آج بھی کھلا ہے۔",
+        "hi": "और उन्नीस सौ बयालीस में रियासत के नवाब ने यहाँ एक चिड़िया घर भी बनवाया, जो आज भी खुला है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"white cotton field ready for picking with date palms in the distance, golden light\", \"people\": false, \"prompt2\": \"bunches of ripe dates hanging from a palm tree, close up\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شہر کے آس پاس کپاس کے بڑے کھیت ہیں، اور کھجور، آم اور کینو کے باغ بھی۔",
+        "hi": "शहर के आस पास कपास के बड़े खेत हैं, और खजूर, आम और कीनू के बाग़ भी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"hands embroidering colourful mirror work on cloth, close up, warm light, no face\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور یہاں کی زیادہ تر دستکاری چولستان میں بنتی ہے: کڑھائی، مٹی کے نازک برتن، اور اونٹ کے بالوں سے بنی فلاسی۔",
+        "hi": "और यहाँ की ज़्यादा तर दस्तकारी चोलिस्तान में बनती है: कढ़ाई, मिट्टी के नाज़ुक बर्तन, और ऊँट के बालों से बनी फ़लासी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"colourful embroidered khussa shoes and bright tie dye scarves hanging in a market shop\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کے ہاتھ کے بنے کھسے اور رنگین چنری بھی بازاروں میں بہت ملتے ہیں۔",
+        "hi": "यहाँ के हाथ के बने खुस्से और रंगीन चुनरी भी बाज़ारों में बहुत मिलते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "علم کا شہر",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"students seen from behind walking in a leafy old college campus, morning\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بہاولپور تعلیم کا بھی پرانا مرکز ہے۔",
+        "hi": "बहावलपुर तालीम का भी पुराना मरकज़ है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old colonial college building with arches and a clock, lawns, afternoon\", \"people\": false, \"stamp\": \"1886\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "صادق ایجرٹن کالج کو اٹھارہ سو چھیاسی میں کالج کا درجہ ملا۔",
+        "hi": "सादिक़ एजर्टन कॉलेज को अठारह सौ छियासी में कॉलेज का दर्जा मिला।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old domed academic building with arches and a courtyard, warm light, no people\", \"people\": false, \"stamp\": \"1925\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور انیس سو پچیس میں یہاں جامعہ عباسیہ قائم ہوا، جو مصر کی جامعہ الازہر کی طرز پر بنا تھا۔",
+        "hi": "और उन्नीस सौ पच्चीस में यहाँ जामिया अब्बासिया क़ायम हुआ, जो मिस्र की जामिया अल अज़हर की तर्ज़ पर बना था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"large modern university campus with wide roads and buildings, students seen from far\", \"people\": true, \"stamp\": \"1975\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو پچھتر میں یہی ادارہ اسلامیہ یونیورسٹی بہاولپور بنا، جو آج جنوبی پنجاب کی بڑی یونیورسٹیوں میں ہے۔",
+        "hi": "उन्नीस सौ पचहत्तर में यही इदारा इस्लामिया यूनिवर्सिटी बहावलपुर बना, जो आज जुनूबी पंजाब की बड़ी यूनिवर्सिटियों में है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ بہاولپور",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"white palace at dusk with desert dunes visible on the horizon, aerial\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جہاں صحرا اور محل، دونوں ساتھ ساتھ رہتے ہیں۔",
+        "hi": "एक शहर जहाँ सहरा और महल, दोनों साथ साथ रहते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"camel walking slowly on a dune ridge at sunset, silhouette\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جہاں نوابوں کی کہانیاں، اور ریت کی خاموشی، آج بھی سنائی دیتی ہے۔",
+        "hi": "जहाँ नवाबों की कहानियाँ, और रेत की ख़ामोशी, आज भी सुनाई देती है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"fort bastions glowing in last light, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا بہاولپور۔",
+        "hi": "यह था बहावलपुर।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"desert road stretching to the horizon at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 12,
+  "category": "Pakistan",
+  "words": 893,
+  "minutes": 7.1
+ },
  "8": {
   "title": "Faisalabad ki Sair: Pakistan ka Manchester | فیصل آباد کی سیر: پاکستان کا مانچسٹر",
   "title_ur": "فیصل آباد کی سیر: پاکستان کا مانچسٹر",
