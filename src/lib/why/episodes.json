@@ -52988,8 +52988,8 @@
       },
       "lines": [
        {
-        "ur": "مٹھی میں ہندو اور مسلمان صدیوں سے ساتھ رہتے آئے ہیں۔",
-        "hi": "मिट्ठी में हिंदू और मुसलमान सदियों से साथ रहते आए हैं।",
+        "ur": "مٹھی میں ہندو اور مسلمان بہت عرصے سے ساتھ رہتے آئے ہیں۔",
+        "hi": "मिट्ठी में हिंदू और मुसलमान बहुत अरसे से साथ रहते आए हैं।",
         "hit": true
        }
       ]
@@ -53112,7 +53112,7 @@
   ],
   "no": 195,
   "category": "Pakistan",
-  "words": 196,
+  "words": 197,
   "minutes": 1.6
  },
  "95": {
@@ -67973,6 +67973,297 @@
   "category": "Pakistan",
   "words": 210,
   "minutes": 1.7
+ },
+ "198": {
+  "title": "Rajanpur ki Sair: Darya aur Pahar ke Beech | راجن پور کی سیر: دریا اور پہاڑ کے بیچ",
+  "title_ur": "راجن پور کی سیر: دریا اور پہاڑ کے بیچ",
+  "thumb_ur": "راجن پور",
+  "place": "Rajanpur, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Rajanpur District Government, Our History (founding 1732–33)",
+    "url": "https://rajanpur.punjab.gov.pk/our_history"
+   },
+   {
+    "name": "Wikipedia, Rajanpur District (1 July 1982; west of Indus; 2023)",
+    "url": "https://en.wikipedia.org/wiki/Rajanpur_District"
+   },
+   {
+    "name": "Wikipedia, Rajanpur (2023: 137,553)",
+    "url": "https://en.wikipedia.org/wiki/Rajanpur"
+   },
+   {
+    "name": "Dawn, Harand fort report",
+    "url": "https://www.dawn.com/news/1878939"
+   },
+   {
+    "name": "Urban Unit, Archaeology & Heritage Regional Development Report DG Khan",
+    "url": "https://urbanunit.gov.pk/Download/publications/Files/22/2024/Archaeology%20%26%20Heritage%20Regional%20Development%20Report%20DG%20Khan%20Revised.pdf"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "دریا اور پہاڑ کے بیچ",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"wide river on one side and brown mountains on the other, aerial, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مشرق میں دریائے سندھ۔ مغرب میں بھورے پہاڑ۔ اور بیچ میں ایک لمبی زرخیز پٹی۔",
+        "hi": "मशरिक़ में दरियाए सिंध। मग़रिब में भूरे पहाड़। और बीच में एक लंबी ज़रख़ेज़ पट्टी।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.10,70.33",
+        "راجن پور",
+        "PAK",
+        "جام پور@29.64,70.60",
+        "ڈیرہ غازی خان@30.05,70.63",
+        "ہڑند@29.46,70.12"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پنجاب کا سب سے جنوبی ضلع۔",
+        "hi": "पंजाब का सबसे जुनूबी ज़िला।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town among fields near mountains, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے راجن پور کی سیر پر۔",
+        "hi": "आज हम चलेंगे राजनपुर की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.10,70.33",
+        "راجن پور",
+        "PAK",
+        "جام پور@29.64,70.60",
+        "ڈیرہ غازی خان@30.05,70.63",
+        "ہڑند@29.46,70.12"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "راجن پور پنجاب کے ضلع راجن پور کا صدر مقام ہے۔ یہ پورا ضلع دریائے سندھ کے مغرب میں ہے۔",
+        "hi": "राजनपुर पंजाब के ज़िले राजनपुर का सदर मक़ाम है। यह पूरा ज़िला दरियाए सिंध के मग़रिब में है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy city bazaar, people seen from far\", \"people\": true, \"stamp\": \"137,553\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ ساڑھے سینتیس ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख साढ़े सैंतीस हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages along a river, aerial\", \"people\": false, \"stamp\": \"~2.3 million\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پورے ضلع کی آبادی تقریباً تئیس لاکھ سے زیادہ۔",
+        "hi": "और पूरे ज़िले की आबादी तक़रीबन तेईस लाख से ज़्यादा।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "شیخ راجن",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old town founded on a plain, painting style\", \"people\": false, \"stamp\": \"1732–33 · 1770?\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ضلع کی سرکاری ویب سائٹ کے مطابق اس شہر کو شیخ راجن شاہ نے سترہ سو بتیس تینتیس میں بسایا۔ ایک اور ذریعہ سترہ سو ستر بتاتا ہے۔",
+        "hi": "ज़िले की सरकारी वेबसाइट के मुताबिक़ इस शहर को शेख़ राजन शाह ने सत्रह सौ बत्तीस तैंतीस में बसाया। एक और ज़रिया सत्रह सौ सत्तर बताता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.10,70.33",
+        "راجن پور",
+        "PAK",
+        "جام پور@29.64,70.60",
+        "ڈیرہ غازی خان@30.05,70.63",
+        "ہڑند@29.46,70.12"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یکم جولائی انیس سو بیاسی کو یہ ڈیرہ غازی خان ضلع سے الگ ہو کر نیا ضلع بنا۔",
+        "hi": "यकुम जुलाई उन्नीस सौ बयासी को यह डेरा ग़ाज़ी ख़ान ज़िले से अलग हो कर नया ज़िला बना।"
+       },
+       {
+        "ur": "یاد رہے، ڈیرہ غازی خان اور جام پور کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, डेरा ग़ाज़ी ख़ान और जाम पुर की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ہڑند کا قلعہ",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old ruined fort at the foot of dry mountains\", \"people\": false, \"label\": \"Harand Fort\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پہاڑوں کے دامن میں ہڑند کا پرانا قلعہ ہے۔",
+        "hi": "पहाड़ों के दामन में हड़ंद का पुराना क़िला है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"crumbling fort walls, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس کی تاریخ پر مختلف رائے ہیں۔ ایک ذریعہ کہتا ہے کہ سکھوں نے اسے دوبارہ بنایا، اور ایک ماہرین کی ٹیم اسے ڈھائی ہزار سال پرانی ایرانی سلطنت کی ایک آخری چوکی سمجھتی ہے۔",
+        "hi": "इसकी तारीख़ पर मुख़्तलिफ़ राय हैं। एक ज़रिया कहता है कि सिखों ने इसे दोबारा बनाया, और एक माहिरीन की टीम इसे ढाई हज़ार साल पुरानी ईरानी सल्तनत की एक आख़िरी चौकी समझती है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"fort wall with cracks and scaffolding\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس چوبیس کے ایک سروے نے اسے فوری مرمت کے قابل قرار دیا۔",
+        "hi": "दो हज़ार तेईस चौबीस के एक सर्वे ने इसे फ़ौरी मरम्मत के क़ाबिल क़रार दिया।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ راجن پور",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountains at sunset over fields\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دریا اور پہاڑ کے بیچ، پنجاب کا آخری کنارہ۔",
+        "hi": "दरिया और पहाड़ के बीच, पंजाब का आख़िरी किनारा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا راجن پور۔",
+        "hi": "यह था राजनपुर।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"road to mountains at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 198,
+  "category": "Pakistan",
+  "words": 221,
+  "minutes": 1.8
  },
  "152": {
   "title": "Ratodero ki Sair: Mithai se Chawal Tak | رتوڈیرو کی سیر: مٹھائی سے چاول تک",
@@ -86145,6 +86436,275 @@
   "category": "Pakistan",
   "words": 710,
   "minutes": 5.7
+ },
+ "197": {
+  "title": "Ubauro ki Sair: Oonchi Zameen ka Qasba | اوباوڑو کی سیر: اونچی زمین کا قصبہ",
+  "title_ur": "اوباوڑو کی سیر: اونچی زمین کا قصبہ",
+  "thumb_ur": "اوباوڑو",
+  "place": "Ubauro, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Ubauro (1972–2023; Baloch tribes; Mughal boundary; walled town; tomb)",
+    "url": "https://en.wikipedia.org/wiki/Ubauro"
+   },
+   {
+    "name": "CityPopulation.de, Ubauro",
+    "url": "https://citypopulation.de/en/pakistan/sindh/ghotki/8030503__ubāuro"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "اونچی زمین کا قصبہ",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"flooded flat land with a raised village, painting style, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دریائے سندھ کے سیلاب۔ صدیوں سے یہاں کے لوگ ان سے بچنے کے لیے اونچی زمین ڈھونڈتے رہے۔",
+        "hi": "दरियाए सिंध के सैलाब। सदियों से यहाँ के लोग उनसे बचने के लिए ऊँची ज़मीन ढूँढते रहे।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old walled town on a mound, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق یہ قصبہ ایسی ہی اونچی زمین پر، دیواروں کے اندر بسا تھا۔",
+        "hi": "एक ज़रिये के मुताबिक़ यह क़स्बा ऐसी ही ऊँची ज़मीन पर, दीवारों के अंदर बसा था।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town among green fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے اوباوڑو کی سیر پر۔",
+        "hi": "आज हम चलेंगे उबावड़ो की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "28.16,69.73",
+        "اوباوڑو",
+        "PAK",
+        "گھوٹکی@28.01,69.32",
+        "ڈہرکی@28.04,69.70",
+        "صادق آباد@28.31,70.13"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اوباوڑو سندھ کے ضلع گھوٹکی کا ایک قصبہ، اور تعلقہ اوباوڑو کا صدر مقام ہے، پنجاب کی سرحد کے قریب۔",
+        "hi": "उबावड़ो सिंध के ज़िले घोटकी का एक क़स्बा, और तअल्लुक़ा उबावड़ो का सदर मक़ाम है, पंजाब की सरहद के क़रीब।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"50,981\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً اکاون ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन इक्यावन हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "28.16,69.73",
+        "اوباوڑو",
+        "PAK",
+        "گھوٹکی@28.01,69.32",
+        "ڈہرکی@28.04,69.70",
+        "صادق آباد@28.31,70.13"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو بہتر میں یہاں صرف تقریباً تین ہزار سات سو لوگ تھے۔ یعنی پچاس سال میں تقریباً چودہ گنا۔",
+        "hi": "उन्नीस सौ बहत्तर में यहाँ सिर्फ़ तक़रीबन तीन हज़ार सात सौ लोग थे। यानी पचास साल में तक़रीबन चौदह गुना।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"elders seen from behind at a tea stall\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کے زیادہ تر لوگ سندھی بولتے ہیں۔",
+        "hi": "यहाँ के ज़्यादातर लोग सिंधी बोलते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "سرحد کا قصبہ",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old Mughal era map, sepia\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق مغل دور کی کتابوں میں ملتان کے صوبے کی جنوبی حد اوباوڑو کے بالکل جنوب میں تھی۔",
+        "hi": "एक ज़रिये के मुताबिक़ मुग़ल दौर की किताबों में मुल्तान के सूबे की जुनूबी हद उबावड़ो के बिल्कुल जुनूब में थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old camel caravan, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اٹھارویں صدی میں یہ علاقہ بلوچ قبیلوں کا گھر تھا۔",
+        "hi": "अठारहवीं सदी में यह इलाक़ा बलोच क़बीलों का घर था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old tiled tomb with a dome\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں ایک بزرگ کا مشہور مقبرہ بھی ہے، جو اس قصبے کی سب سے جانی پہچانی جگہ ہے۔",
+        "hi": "यहाँ एक बुज़ुर्ग का मशहूर मक़बरा भी है, जो इस क़स्बे की सबसे जानी पहचानी जगह है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "28.16,69.73",
+        "اوباوڑو",
+        "PAK",
+        "گھوٹکی@28.01,69.32",
+        "ڈہرکی@28.04,69.70",
+        "صادق آباد@28.31,70.13"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، گھوٹکی، ڈہرکی اور میرپور ماتھیلو کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, घोटकी, डहरकी और मीरपुर माथेलो की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ اوباوڑو",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"fields at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک چھوٹا سا قصبہ جو سندھ اور پنجاب کے بیچ، تیزی سے بڑا ہوا۔",
+        "hi": "एक छोटा सा क़स्बा जो सिंध और पंजाब के बीच, तेज़ी से बड़ा हुआ।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا اوباوڑو۔",
+        "hi": "यह था उबावड़ो।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 197,
+  "category": "Pakistan",
+  "words": 195,
+  "minutes": 1.6
  },
  "93": {
   "title": "Umarkot ki Sair: Sehra ka Qila | عمرکوٹ کی سیر: صحرا کا قلعہ",
