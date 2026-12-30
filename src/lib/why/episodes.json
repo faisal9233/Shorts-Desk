@@ -11195,6 +11195,832 @@
   "words": 884,
   "minutes": 7.1
  },
+ "21": {
+  "title": "Mirpur Khas ki Sair: Aamon ka Shehar | میرپور خاص کی سیر: آموں کا شہر",
+  "title_ur": "میرپور خاص کی سیر: آموں کا شہر",
+  "thumb_ur": "میرپور خاص: سندھڑی آم",
+  "place": "Mirpur Khas, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Chitorri (22 km; 35 acres; 12 tombs)",
+    "url": "https://en.wikipedia.org/wiki/Chitorri"
+   },
+   {
+    "name": "Express Tribune, The grandeur of Chitori",
+    "url": "https://tribune.com.pk/story/2315607/the-grandeur-of-chitori"
+   },
+   {
+    "name": "The News (TNS), Crumbling glory",
+    "url": "https://www.thenews.com.pk/tns/detail/562715-crumbling-glory-2"
+   },
+   {
+    "name": "Wikipedia, Mirpur Khas (2023: 267,833)",
+    "url": "https://en.wikipedia.org/wiki/Mirpur_Khas"
+   },
+   {
+    "name": "Wikipedia, Mirpur Khas District (2023: 1,681,386)",
+    "url": "https://en.wikipedia.org/wiki/Mirpur_Khas_District"
+   },
+   {
+    "name": "Wikipedia, Talpur dynasty (1801; city founded 1806)",
+    "url": "https://en.wikipedia.org/wiki/Talpur_dynasty"
+   },
+   {
+    "name": "Wikipedia, Ali Murad Talpur",
+    "url": "https://en.wikipedia.org/wiki/Ali_Murad_Talpur"
+   },
+   {
+    "name": "Wikipedia, Battle of Hyderabad (Dubbo), 24 March 1843",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Hyderabad"
+   },
+   {
+    "name": "Wikipedia, British conquest of Sindh",
+    "url": "https://en.wikipedia.org/wiki/British_conquest_of_Sindh"
+   },
+   {
+    "name": "Wikipedia, Kahu-Jo-Darro (5th century; Cousens 1909; bricks as ballast)",
+    "url": "https://en.wikipedia.org/wiki/Kahu-Jo-Darro"
+   },
+   {
+    "name": "The Pioneer, The lost stupa (relic casket)",
+    "url": "https://www.dailypioneer.com/2023/sunday-edition/the-lost-stupa.html"
+   },
+   {
+    "name": "The News (TNS), Preserving heritage",
+    "url": "https://www.thenews.com.pk/tns/detail/914072-preserving-heritage"
+   },
+   {
+    "name": "Dawn, A Sindhri empire",
+    "url": "https://www.dawn.com/news/1640951/a-sindhri-empire"
+   },
+   {
+    "name": "The News (TNS), Khas aam",
+    "url": "https://www.thenews.com.pk/tns/detail/1090866-khas-aam"
+   },
+   {
+    "name": "Express Tribune, The king's festival: Sindh Mango Festival",
+    "url": "https://tribune.com.pk/story/718023/entertainment"
+   },
+   {
+    "name": "Dawn, Mirpurkhas mango festival cancelled (2026)",
+    "url": "https://www.dawn.com/news/2005514"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "آموں کی خوشبو",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mango orchard with heavy ripe yellow mangoes hanging from branches, warm summer light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جون کی گرمی ہے، اور ہوا میں پکے ہوئے آموں کی میٹھی خوشبو پھیلی ہے۔",
+        "hi": "जून की गर्मी है, और हवा में पके हुए आमों की मीठी ख़ुशबू फैली है।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"workers seen from behind picking mangoes into wooden crates under trees\", \"people\": true, \"prompt2\": \"close up of a ripe yellow mango with a drop of dew\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "درختوں کے نیچے لکڑی کی پیٹیاں رکھی ہیں، اور مزدور احتیاط سے آم توڑ رہے ہیں۔",
+        "hi": "दरख़्तों के नीचे लकड़ी की पेटियाँ रखी हैं, और मज़दूर एहतियात से आम तोड़ रहे हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"large eroded brick mound in a dry field at sunset, mysterious mood\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور کچھ ہی دور، ریت کا ایک بڑا ٹیلہ ہے، جس کے نیچے ڈیڑھ ہزار سال پرانا ایک راز دبا ہے۔",
+        "hi": "और कुछ ही दूर, रेत का एक बड़ा टीला है, जिसके नीचे डेढ़ हज़ार साल पुराना एक राज़ दबा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town surrounded by green orchards and fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے آموں کے شہر کی سیر پر۔ میرپور خاص۔",
+        "hi": "आज हम चलेंगे आमों के शहर की सैर पर। मीरपुर ख़ास।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "25.53,69.01",
+        "میرپور خاص",
+        "PAK",
+        "حیدرآباد@25.39,68.37",
+        "کراچی@24.86,67.01",
+        "تھر@24.70,70.20"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "میرپور خاص سندھ میں، حیدرآباد سے مشرق کی طرف ہے۔",
+        "hi": "मीरपुर ख़ास सिंध में, हैदराबाद से मशरिक़ की तरफ़ है।"
+       },
+       {
+        "ur": "اس کے آگے تھر کا ریگستان شروع ہو جاتا ہے، اس لیے اسے تھر کا دروازہ بھی کہا جا سکتا ہے۔",
+        "hi": "इसके आगे थर का रेगिस्तान शुरू हो जाता है, इसलिए इसे थर का दरवाज़ा भी कहा जा सकता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar with fruit carts and rickshaws, people seen from far, afternoon\", \"people\": true, \"stamp\": \"267,833\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً دو لاکھ اڑسٹھ ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन दो लाख अड़सठ हज़ार थी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"village road with bullock cart and green fields, morning, people seen from far\", \"people\": true, \"stamp\": \"1,681,386\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پورے ضلع میں تقریباً سولہ لاکھ اسی ہزار لوگ رہتے ہیں۔",
+        "hi": "और पूरे ज़िले में तक़रीबन सोलह लाख अस्सी हज़ार लोग रहते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"colorful market street with shops and people in traditional clothes seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں سندھی کے علاوہ کئی اور زبانیں بھی بولی جاتی ہیں، اور ہندو اور مسلمان صدیوں سے ساتھ رہتے آئے ہیں۔",
+        "hi": "यहाँ सिंधी के अलावा कई और ज़बानें भी बोली जाती हैं, और हिंदू और मुसलमान सदियों से साथ रहते आए हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "کاہو جو دڑو",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"remains of an ancient brick stupa mound in a dry landscape, aerial, morning\", \"people\": false, \"label\": \"کاہو جو دڑو\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شہر کے پاس ایک پرانی جگہ ہے، کاہو جو دڑو۔",
+        "hi": "शहर के पास एक पुरानी जगह है, काहू जो दड़ो।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"reconstruction painting of a tall brick buddhist stupa with decorations, soft light\", \"people\": false, \"stamp\": \"~1600 saal\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں بدھ مت کا ایک بڑا سٹوپا تھا، جو تقریباً سولہ سو سال پہلے، پانچویں صدی میں بنا۔",
+        "hi": "यहाँ बुद्ध मत का एक बड़ा स्तूपा था, जो तक़रीबन सोलह सौ साल पहले, पाँचवीं सदी में बना।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"early 1900s excavation with workers seen from far at a brick mound, sepia photograph look\", \"people\": true, \"stamp\": \"1909\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو نو میں ایک انگریز ماہر آثار، ہنری کزنز، نے یہاں کھدائی کی۔",
+        "hi": "उन्नीस सौ नौ में एक अंग्रेज़ माहिर ए आसार, हेनरी कज़ंस, ने यहाँ खुदाई की।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"large brick mound overgrown with bushes, early morning fog\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس وقت یہ سٹوپا اینٹوں کا ایک بڑا ٹیلہ بن چکا تھا، جس کے اندر کیا ہے، کسی کو معلوم نہیں تھا۔",
+        "hi": "उस वक़्त यह स्तूपा ईंटों का एक बड़ा टीला बन चुका था, जिसके अंदर क्या है, किसी को मालूम नहीं था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small ancient carved stone casket on a museum cloth, close up, soft light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سٹوپا کے اندر سے پتھر کا ایک صندوقچہ اور راکھ ملی۔",
+        "hi": "स्तूपा के अंदर से पत्थर का एक संदूक़चा और राख मिली।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"terracotta relief panel of a seated meditating figure in a museum, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور یہاں سے پکی مٹی کی بہت سی خوبصورت تختیاں ملیں، جن پر بدھ کی بیٹھی ہوئی شکلیں بنی تھیں۔",
+        "hi": "और यहाँ से पक्की मिट्टी की बहुत सी ख़ूबसूरत तख़्तियाँ मिलीं, जिन पर बुद्ध की बैठी हुई शक्लें बनी थीं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"museum gallery with terracotta artifacts in glass cases, no people\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج یہ تختیاں دنیا کے بڑے بڑے میوزیموں میں رکھی ہیں۔",
+        "hi": "आज यह तख़्तियाँ दुनिया के बड़े बड़े म्यूज़ियमों में रखी हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old railway track with broken bricks used as ballast, close up, sad mood\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مگر افسوس، انگریز دور میں ریلوے کے ٹھیکیداروں نے اس سٹوپا کی بہت سی اینٹیں اٹھا کر ریل کی پٹری کے نیچے ڈال دیں۔",
+        "hi": "मगर अफ़सोस, अंग्रेज़ दौर में रेलवे के ठेकेदारों ने इस स्तूपा की बहुत सी ईंटें उठा कर रेल की पटरी के नीचे डाल दीं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"3d digital reconstruction of an ancient stupa on a computer screen, dark room\", \"people\": false, \"stamp\": \"2022\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار بائیس میں ممبئی کے ایک میوزیم نے ایک کتاب شائع کی، جس میں کمپیوٹر کی مدد سے اس سٹوپا کی پرانی شکل دوبارہ بنائی گئی۔",
+        "hi": "दो हज़ार बाईस में मुंबई के एक म्यूज़ियम ने एक किताब शाए की, जिसमें कंप्यूटर की मदद से इस स्तूपा की पुरानी शक्ल दोबारा बनाई गई।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "تالپوروں کا دارالحکومت",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"royal court of sindh with nobles in turbans seen from far, painting style\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اٹھارہویں صدی کے آخر میں سندھ پر تالپور خاندان کی حکومت قائم ہوئی۔",
+        "hi": "अठारहवीं सदी के आख़िर में सिंध पर तालपुर ख़ानदान की हुकूमत क़ायम हुई।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "25.53,69.01",
+        "میرپور خاص",
+        "PAK",
+        "حیدرآباد@25.39,68.37",
+        "کراچی@24.86,67.01",
+        "تھر@24.70,70.20"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس خاندان کی ایک شاخ کو اٹھارہ سو ایک میں یہ علاقہ ملا۔",
+        "hi": "इस ख़ानदान की एक शाख़ को अठारह सौ एक में यह इलाक़ा मिला।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"new town with mud walls and a small palace being built, painting style, warm light\", \"people\": true, \"label\": \"میرپور خاص\", \"stamp\": \"1806\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور اٹھارہ سو چھ میں میر علی مراد تالپور نے یہاں ایک نیا شہر بسایا، اور اسے اپنا دارالحکومت بنایا۔",
+        "hi": "और अठारह सौ छह में मीर अली मुराद तालपुर ने यहाँ एक नया शहर बसाया, और इसे अपना दारुल हुकूमत बनाया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old gate of a town with sindhi style decoration, afternoon light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کہا جاتا ہے کہ شہر کا نام بھی میروں کے نام پر پڑا، میرپور۔ یعنی میروں کا شہر۔",
+        "hi": "कहा जाता है कि शहर का नाम भी मीरों के नाम पर पड़ा, मीरपुर। यानी मीरों का शहर।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"painting style battle scene with soldiers and smoke on a plain, dramatic\", \"people\": true, \"stamp\": \"1843\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر اٹھارہ سو تینتالیس میں انگریز آئے۔ میانی اور دبہ کی لڑائیوں میں تالپوروں کو شکست ہوئی۔",
+        "hi": "फिर अठारह सौ तैंतालीस में अंग्रेज़ आए। मियानी और दब्बा की लड़ाइयों में तालपुरों को शिकस्त हुई।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"empty throne room with dust and light through a window, sad mood\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور یوں تقریباً ساٹھ سال کی تالپور حکومت ختم ہوئی، اور سندھ انگریزوں کے قبضے میں چلا گیا۔",
+        "hi": "और यूँ तक़रीबन साठ साल की तालपुर हुकूमत ख़त्म हुई, और सिंध अंग्रेज़ों के क़ब्ज़े में चला गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old sindhi style building with carved wooden balconies, afternoon light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مگر تالپوروں کی بنائی ہوئی عمارتیں اور ان کے مقبرے آج بھی اس دور کی یاد دلاتے ہیں۔",
+        "hi": "मगर तालपुरों की बनाई हुई इमारतें और उनके मक़बरे आज भी उस दौर की याद दिलाते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "چتوڑی کے مقبرے",
+    "mood": "sad",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"domed sandstone tombs in a dry open landscape, aerial, golden light\", \"people\": false, \"label\": \"چتوڑی\", \"stamp\": \"22 km\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "میرپور خاص سے تقریباً بائیس کلومیٹر شمال مشرق میں، ایک پرانا قبرستان ہے۔ چتوڑی۔",
+        "hi": "मीरपुर ख़ास से तक़रीबन बाईस किलोमीटर उत्तर पूरब में, एक पुराना क़ब्रिस्तान है। चतोड़ी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"row of old domed tombs with carved stone canopies, afternoon light\", \"people\": false, \"stamp\": \"35 acres\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تالپور میروں کا خاندانی قبرستان ہے، اور تقریباً پینتیس ایکڑ پر پھیلا ہے۔",
+        "hi": "यह तालपुर मीरों का ख़ानदानी क़ब्रिस्तान है, और तक़रीबन पैंतीस एकड़ पर फैला है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"close up of finely carved yellow sandstone with floral patterns, side light\", \"people\": false, \"stamp\": \"12\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں بارہ گنبد والے مقبرے ہیں۔ نو پیلے پتھر کے، اور تین پکی اینٹوں کے۔",
+        "hi": "यहाँ बारह गुंबद वाले मक़बरे हैं। नौ पीले पत्थर के, और तीन पक्की ईंटों के।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"single elegant stone tomb with a dome under a clear blue sky\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انہی میں اس شہر کے بانی میر علی مراد تالپور کا مقبرہ بھی ہے۔",
+        "hi": "इन्हीं में इस शहर के बानी मीर अली मुराद तालपुर का मक़बरा भी है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"two old tombs side by side with long shadows at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور ٹنڈو اللہ یار بسانے والے میر اللہ یار تالپور بھی یہیں دفن ہیں۔",
+        "hi": "और टंडो अल्लाह यार बसाने वाले मीर अल्लाह यार तालपुर भी यहीं दफ़्न हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"carved stone pillar with mixed islamic and rajasthani patterns, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ان مقبروں میں اسلامی فن اور راجستھانی طرز کی نقش نگاری ایک ساتھ نظر آتی ہے۔",
+        "hi": "इन मक़बरों में इस्लामी फ़न और राजस्थानी तर्ज़ की नक़्श निगारी एक साथ नज़र आती है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"crumbling tomb wall with eroded stone and weeds, grey sky\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مگر آج ان میں سے کئی مقبرے خستہ حال ہیں، اور بارش کے پانی نے انہیں نقصان پہنچایا ہے۔",
+        "hi": "मगर आज इनमें से कई मक़बरे ख़स्ता हाल हैं, और बारिश के पानी ने इन्हें नुक़सान पहुँचाया है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "آموں کا بادشاہ",
+    "mood": "festive",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"huge piles of mangoes in a market with traders seen from far, sunny\", \"people\": true, \"label\": \"آم\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج میرپور خاص کو سندھ کا آموں کا دارالحکومت کہا جاتا ہے۔",
+        "hi": "आज मीरपुर ख़ास को सिंध का आमों का दारुल हुकूमत कहा जाता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"large golden yellow sindhri mango on a plate, close up, studio light\", \"people\": false, \"label\": \"سندھڑی\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کا سب سے مشہور آم ہے سندھڑی۔",
+        "hi": "यहाँ का सबसे मशहूर आम है सिंधड़ी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"cut mango showing bright orange flesh, macro, warm light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ بڑا، لمبا اور سنہری رنگ کا آم ہوتا ہے، اور اس کا گودا بہت میٹھا ہوتا ہے۔",
+        "hi": "यह बड़ा, लंबा और सुनहरी रंग का आम होता है, और इसका गूदा बहुत मीठा होता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"young mango sapling in a research farm with labels, sepia photograph look\", \"people\": false, \"stamp\": \"~1932\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کہا جاتا ہے کہ انیس سو بتیس کے قریب جنوبی ہند سے ایک قسم کا پودا یہاں کے ایک تحقیقی فارم میں لایا گیا، اور سندھڑی گاؤں میں اگایا گیا۔",
+        "hi": "कहा जाता है कि उन्नीस सौ बत्तीस के क़रीब जुनूबी हिंद से एक क़िस्म का पौधा यहाँ के एक तहक़ीक़ी फ़ार्म में लाया गया, और सिंधड़ी गाँव में उगाया गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"boxes of mangoes being loaded into a cargo container, workers seen from behind\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی گاؤں کے نام پر یہ آم سندھڑی کہلایا، اور آج یہ دنیا بھر میں جاتا ہے۔",
+        "hi": "इसी गाँव के नाम पर यह आम सिंधड़ी कहलाया, और आज यह दुनिया भर में जाता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"exhibition hall with tables full of different mango varieties with labels, visitors seen from far\", \"people\": true, \"stamp\": \"1965\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو پینسٹھ سے یہاں ہر سال آم کا میلہ لگتا آیا ہے، جس میں سینکڑوں قسم کے آم سجائے جاتے ہیں۔",
+        "hi": "उन्नीस सौ पैंसठ से यहाँ हर साल आम का मेला लगता आया है, जिसमें सैंकड़ों क़िस्म के आम सजाए जाते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"farmer's hands placing a perfect mango on a display table with a ribbon, close up\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "میلے میں کسان اپنے بہترین آم لاتے ہیں، اور لوگ دور دور سے انہیں دیکھنے اور چکھنے آتے ہیں۔",
+        "hi": "मेले में किसान अपने बेहतरीन आम लाते हैं, और लोग दूर दूर से इन्हें देखने और चखने आते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"empty exhibition hall with folded tables, quiet\", \"people\": false, \"stamp\": \"2026\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مگر دو ہزار چھبیس میں یہ میلہ منسوخ کر دیا گیا۔",
+        "hi": "मगर दो हज़ार छब्बीस में यह मेला मंसूख़ कर दिया गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"roadside stall with stacked mango crates at sunset, warm light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر بھی ہر گرمیوں میں یہاں کے باغ، منڈیاں اور سڑکیں آموں سے بھر جاتی ہیں۔",
+        "hi": "फिर भी हर गर्मियों में यहाँ के बाग़, मंडियाँ और सड़कें आमों से भर जाती हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "تھر کا دروازہ",
+    "mood": "warm",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"golden sand dunes with sparse bushes and a camel far away, sunset\", \"people\": false, \"label\": \"تھر\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "میرپور خاص سے آگے، ریت کے ٹیلوں کا سمندر شروع ہوتا ہے۔ تھر۔",
+        "hi": "मीरपुर ख़ास से आगे, रेत के टीलों का समंदर शुरू होता है। थर।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"bus loaded with luggage on the roof leaving a town toward the desert, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "تھر جانے والے بہت سے لوگ پہلے یہیں رکتے ہیں، سامان خریدتے ہیں، اور پھر آگے بڑھتے ہیں۔",
+        "hi": "थर जाने वाले बहुत से लोग पहले यहीं रुकते हैं, सामान ख़रीदते हैं, और फिर आगे बढ़ते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"colorful embroidered cloth with mirror work hanging in a shop, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کے بازاروں میں تھر کی رنگین کڑھائی والی چیزیں بھی ملتی ہیں۔",
+        "hi": "यहाँ के बाज़ारों में थर की रंगीन कढ़ाई वाली चीज़ें भी मिलती हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"sharp line where green fields meet sandy desert, aerial, afternoon\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "نہری پانی کی وجہ سے شہر کے آس پاس کی زمین سرسبز ہے، مگر چند کلومیٹر آگے ریگستان شروع ہو جاتا ہے۔",
+        "hi": "नहरी पानी की वजह से शहर के आस पास की ज़मीन सरसब्ज़ है, मगर चंद किलोमीटर आगे रेगिस्तान शुरू हो जाता है।",
+        "hit": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ میرپور خاص",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient mound and mango trees together at golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جو تالپور میروں نے بسایا، اور جس کی مٹی میں بدھ مت کا پرانا سٹوپا دبا ہے۔",
+        "hi": "एक शहर जो तालपुर मीरों ने बसाया, और जिसकी मिट्टी में बुद्ध मत का पुराना स्तूपा दबा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"hands holding a cut mango with juice dripping, close up, warm light\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جہاں گرمیوں میں ہر طرف آموں کی خوشبو ہوتی ہے۔",
+        "hi": "जहाँ गर्मियों में हर तरफ़ आमों की ख़ुशबू होती है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town lights at dusk with orchards dark around, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا میرپور خاص۔",
+        "hi": "यह था मीरपुर ख़ास।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"road between mango orchards at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 21,
+  "category": "Pakistan",
+  "words": 787,
+  "minutes": 6.3
+ },
  "7": {
   "title": "Multan ki Sair: Auliya, Aam aur Garmi | ملتان کی سیر: اولیاء، آم اور گرمی",
   "title_ur": "ملتان کی سیر: اولیاء، آم اور گرمی",
