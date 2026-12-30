@@ -1,0 +1,246 @@
+{
+ "title": "Jiwani ki Sair: Pakistan ka Aakhri Sahil | جیوانی کی سیر: پاکستان کا آخری ساحلی قصبہ",
+ "title_ur": "جیوانی کی سیر: آخری ساحلی قصبہ",
+ "thumb_ur": "جیوانی",
+ "place": "Jiwani, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Jiwani (Gwadar Bay; WWII airfield; 1972 and 2023)",
+   "url": "https://en.wikipedia.org/wiki/Jiwani"
+  },
+  {
+   "name": "Wikipedia, Jiwani Airport (inactive)",
+   "url": "https://en.wikipedia.org/wiki/Jiwani_Airport"
+  },
+  {
+   "name": "Wikipedia, Jiwani Tehsil (2023)",
+   "url": "https://en.wikipedia.org/wiki/Jiwani_Tehsil"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "پاکستان کا آخری ساحلی قصبہ",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"wide bay with calm sea and desert cliffs, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بحیرہ عرب کا کنارہ، ایک لمبی خلیج، اور اس کے اس پار ایران۔",
+       "hi": "बहीरा अरब का किनारा, एक लंबी ख़लीज, और उसके उस पार ईरान।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old abandoned airstrip by the sea\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "خلیج کے مشرقی سرے پر ایک قصبہ ہے، جہاں ایک پرانا ہوائی اڈہ بھی ہے۔",
+       "hi": "ख़लीज के मशरिक़ी सिरे पर एक क़स्बा है, जहाँ एक पुराना हवाई अड्डा भी है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a coastal town on a peninsula, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے جیوانی کی سیر پر۔",
+       "hi": "आज हम चलेंगे जीवानी की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "25.05,61.75",
+       "جیوانی",
+       "PAK",
+       "گوادر@25.13,62.33",
+       "چابہار@25.29,60.64",
+       "تربت@26.00,63.04"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جیوانی بلوچستان کے ضلع گوادر کا ایک ساحلی قصبہ ہے، گوادر اور ایران کے شہر چابہار کے بیچ۔",
+       "hi": "जीवानी बलूचिस्तान के ज़िले गवादर का एक साहिली क़स्बा है, गवादर और ईरान के शहर चाबहार के बीच।"
+      },
+      {
+       "ur": "یہ خلیج گوادر کے مشرقی سرے پر ہے۔ یہ خلیج پاکستان اور ایران دونوں میں آتی ہے۔",
+       "hi": "यह ख़लीज गवादर के मशरिक़ी सिरे पर है। यह ख़लीज पाकिस्तान और ईरान दोनों में आती है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fishing town street, people seen from far\", \"people\": true, \"stamp\": \"5,350 → 25,332\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو بہتر میں یہاں تقریباً پانچ ہزار تین سو لوگ تھے۔ دو ہزار تئیس کی مردم شماری میں یہ تقریباً سوا پچیس ہزار ہو گئے۔",
+       "hi": "उन्नीस सौ बहत्तर में यहाँ तक़रीबन पाँच हज़ार तीन सौ लोग थे। दो हज़ार तेईस की मर्दुम शुमारी में यह तक़रीबन सवा पच्चीस हज़ार हो गए।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "جنگ کا ہوائی اڈہ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"vintage propeller planes on a desert airstrip, sepia\", \"people\": false, \"label\": \"World War II\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دوسری عالمی جنگ میں جیوانی اتحادی فوجوں کا ہوائی اڈہ تھا۔",
+       "hi": "दूसरी आलमी जंग में जीवानी इत्तेहादी फ़ौजों का हवाई अड्डा था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cracked old runway in the desert\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس دور کے کچھ ہوائی پٹیوں کے نشان آج بھی موجود ہیں۔ جیوانی کا ہوائی اڈہ اب استعمال میں نہیں۔",
+       "hi": "उस दौर की कुछ हवाई पट्टियों के निशान आज भी मौजूद हैं। जीवानी का हवाई अड्डा अब इस्तेमाल में नहीं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "سمندر کی زندگی",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fishing boats leaving a beach at dawn, people seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کی زندگی سمندر کے ساتھ چلتی ہے، اور ماہی گیر کشتیاں صبح سویرے نکلتی ہیں۔",
+       "hi": "यहाँ की ज़िंदगी समंदर के साथ चलती है, और माही गीर कश्तियाँ सुबह सवेरे निकलती हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "25.05,61.75",
+       "جیوانی",
+       "PAK",
+       "گوادر@25.13,62.33",
+       "چابہار@25.29,60.64",
+       "تربت@26.00,63.04"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، گوادر، پسنی اور تربت کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, गवादर, पसनी और तुरबत की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ جیوانی",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"sunset over the sea from cliffs\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پاکستان کے مغربی ساحل پر، سمندر اور صحرا کے بیچ ایک قصبہ۔",
+       "hi": "पाकिस्तान के मग़रिबी साहिल पर, समंदर और सहरा के बीच एक क़स्बा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"coastal town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا جیوانی۔",
+       "hi": "यह था जीवानी।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"coastal road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

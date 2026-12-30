@@ -1,0 +1,256 @@
+{
+ "title": "Murree ki Sair: Badlon ka Shehar | مری کی سیر: بادلوں کا شہر",
+ "title_ur": "مری کی سیر: بادلوں کا شہر",
+ "thumb_ur": "مری",
+ "place": "Murree, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Murree (1851; 2,291 m; 2023: 25,186)",
+   "url": "https://en.wikipedia.org/wiki/Murree"
+  },
+  {
+   "name": "Wikivoyage, Murree (summer headquarters until 1864)",
+   "url": "https://en.wikivoyage.org/wiki/Murree"
+  },
+  {
+   "name": "FIBIS wiki, Murree",
+   "url": "https://wiki.fibis.org/w/Murree"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "بادلوں کا شہر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"pine forest hills covered in clouds, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دیودار کے جنگل، بادلوں میں لپٹی سڑکیں، اور سردیوں میں برف۔",
+       "hi": "देवदार के जंगल, बादलों में लिपटी सड़कें, और सर्दियों में बर्फ़।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old colonial building on a hilltop, sepia\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تقریباً پونے دو سو سال پہلے یہاں ایک پہاڑی شہر بسایا گیا۔",
+       "hi": "तक़रीबन पौने दो सौ साल पहले यहाँ एक पहाड़ी शहर बसाया गया।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a hill town on a ridge among pines, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے مری کی سیر پر۔",
+       "hi": "आज हम चलेंगे मरी की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "33.91,73.39",
+       "مری",
+       "PAK",
+       "اسلام آباد@33.69,73.05",
+       "راولپنڈی@33.60,73.04",
+       "ایبٹ آباد@34.15,73.21"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مری پنجاب کا ایک پہاڑی شہر ہے، اسلام آباد اور راولپنڈی کے شمال مشرق میں۔",
+       "hi": "मरी पंजाब का एक पहाड़ी शहर है, इस्लामाबाद और रावलपिंडी के शुमाल मशरिक़ में।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"view down from a ridge into deep valleys\", \"people\": false, \"stamp\": \"2,291 m\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ سمندر سے تقریباً دو ہزار دو سو اکانوے میٹر کی اوسط بلندی پر ہے۔",
+       "hi": "यह समंदर से तक़रीबन दो हज़ार दो सौ इक्यानवे मीटर की औसत बुलंदी पर है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"crowded hill street seen from far\", \"people\": true, \"stamp\": \"25,186\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس میں شہر کی آبادی تقریباً سوا پچیس ہزار تھی۔ لیکن گرمیوں اور سردیوں میں سیاحوں کی تعداد اس سے کہیں زیادہ ہو جاتی ہے۔",
+       "hi": "दो हज़ार तेईस में शहर की आबादी तक़रीबन सवा पच्चीस हज़ार थी। लेकिन गर्मियों और सर्दियों में सय्याहों की तादाद इससे कहीं ज़्यादा हो जाती है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "انگریزوں کا پہاڑی شہر",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"colonial era hill station street, painting style\", \"people\": false, \"stamp\": \"1851\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اٹھارہ سو اکاون میں یہاں انگریز فوجیوں کے لیے ایک صحت گاہ کے طور پر شہر کی تعمیر شروع ہوئی۔",
+       "hi": "अठारह सौ इक्यावन में यहाँ अंग्रेज़ फ़ौजियों के लिए एक सेहत गाह के तौर पर शहर की तामीर शुरू हुई।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old church spire among pine trees\", \"people\": false, \"stamp\": \"1864\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے کے مطابق اٹھارہ سو چونسٹھ تک یہ پنجاب کی انگریز حکومت کا گرمیوں کا صدر مقام بھی رہا۔",
+       "hi": "एक ज़रिये के मुताबिक़ अठारह सौ चौंसठ तक यह पंजाब की अंग्रेज़ हुकूमत का गर्मियों का सदर मक़ाम भी रहा।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "مال روڈ",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"evening crowd on a hill town mall road, seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج مری بہت سے سیاحوں کی پسندیدہ جگہ ہے۔ مال روڈ پر شام کو بہت رونق ہوتی ہے۔",
+       "hi": "आज मरी बहुत से सय्याहों की पसंदीदा जगह है। माल रोड पर शाम को बहुत रौनक़ होती है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "33.91,73.39",
+       "مری",
+       "PAK",
+       "اسلام آباد@33.69,73.05",
+       "راولپنڈی@33.60,73.04",
+       "ایبٹ آباد@34.15,73.21"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، اسلام آباد، راولپنڈی اور ایبٹ آباد کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, इस्लामाबाद, रावलपिंडी और एबटाबाद की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ مری",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hills at sunset with clouds\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بادلوں، دیوداروں اور پرانی عمارتوں کا شہر۔",
+       "hi": "बादलों, देवदारों और पुरानी इमारतों का शहर।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hill town lights at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا مری۔",
+       "hi": "यह था मरी।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"winding mountain road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
