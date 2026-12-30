@@ -239,13 +239,13 @@
      "visual": {
       "kind": "cine",
       "args": [
-       "[{\"prompt\": \"women in colorful clothes seen from far picking chillies in a field\", \"people\": true}]"
+       "[{\"prompt\": \"workers in colorful clothes seen from far picking chillies in a field\", \"people\": true}]"
       ]
      },
      "lines": [
       {
-       "ur": "کھیتوں میں مرچ چننے کا کام زیادہ تر عورتیں کرتی ہیں، جو رنگین کپڑوں میں دور سے پھولوں کی طرح لگتی ہیں۔",
-       "hi": "खेतों में मिर्च चुनने का काम ज़्यादा तर औरतें करती हैं, जो रंगीन कपड़ों में दूर से फूलों की तरह लगती हैं।"
+       "ur": "کھیتوں میں مرچ چننے والے مزدور رنگین کپڑوں میں دور سے پھولوں کی طرح لگتے ہیں۔",
+       "hi": "खेतों में मिर्च चुनने वाले मज़दूर रंगीन कपड़ों में दूर से फूलों की तरह लगते हैं।"
       }
      ]
     }
