@@ -1,0 +1,289 @@
+{
+ "title": "Sakrand ki Sair: Ganna, Aam aur Kela | سکرنڈ کی سیر: گنا، آم اور کیلا",
+ "title_ur": "سکرنڈ کی سیر: گنا، آم اور کیلا",
+ "thumb_ur": "سکرنڈ",
+ "place": "Sakrand, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Sakrand Taluka (18 km from Nawabshah; 1858; 1912; crops; cattle market)",
+   "url": "https://en.wikipedia.org/wiki/Sakrand_Taluka"
+  },
+  {
+   "name": "CityPopulation.de, Sakrand taluka (2023: 427,669)",
+   "url": "https://citypopulation.de/en/pakistan/sindh/admin/shaheed_benazir_abad/81504__sakrand"
+  },
+  {
+   "name": "CityPopulation.de, Sakrand town",
+   "url": "https://www.citypopulation.de/en/pakistan/sindh/shaheed_benazir_abad/8150403__sakrand/"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "گنا، آم اور کیلا",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"sugarcane fields and mango orchards, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سندھ کے بیچوں بیچ، ہرے کھیتوں اور باغوں کا ایک علاقہ۔",
+       "hi": "सिंध के बीचों बीच, हरे खेतों और बाग़ों का एक इलाक़ा।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"banana plants with bunches, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کی مٹی گنا، آم اور کیلا اگاتی ہے۔",
+       "hi": "यहाँ की मिट्टी गन्ना, आम और केला उगाती है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town among green fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے سکرنڈ کی سیر پر۔",
+       "hi": "आज हम चलेंगे सकरंड की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "26.14,68.27",
+       "سکرنڈ",
+       "PAK",
+       "نواب شاہ@26.24,68.41",
+       "مورو@26.66,68.00",
+       "حیدرآباد@25.40,68.37"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سکرنڈ سندھ کے ضلع شہید بینظیر آباد کا ایک قصبہ اور تعلقہ ہے، نواب شاہ شہر سے تقریباً اٹھارہ کلومیٹر دور۔",
+       "hi": "सकरंड सिंध के ज़िले शहीद बेनज़ीराबाद का एक क़स्बा और तअल्लुक़ा है, नवाबशाह शहर से तक़रीबन अठारह किलोमीटर दूर।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"~72,040\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے کے مطابق دو ہزار تئیس میں قصبے کی آبادی تقریباً بہتر ہزار تھی۔",
+       "hi": "एक ज़रिये के मुताबिक़ दो हज़ार तेईस में क़स्बे की आबादी तक़रीबन बहत्तर हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among fields, aerial\", \"people\": false, \"stamp\": \"427,669\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پورے تعلقے کی آبادی تقریباً چار لاکھ اٹھائیس ہزار۔",
+       "hi": "और पूरे तअल्लुक़े की आबादी तक़रीबन चार लाख अट्ठाईस हज़ार।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "تاریخ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"colonial revenue office, sepia\", \"people\": false, \"stamp\": \"1858\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے کے مطابق انگریز حکومت نے اٹھارہ سو اٹھاون میں یہ تعلقہ قائم کیا۔",
+       "hi": "एक ज़रिये के मुताबिक़ अंग्रेज़ हुकूमत ने अठारह सौ अट्ठावन में यह तअल्लुक़ा क़ायम किया।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "26.14,68.27",
+       "سکرنڈ",
+       "PAK",
+       "نواب شاہ@26.24,68.41",
+       "مورو@26.66,68.00",
+       "حیدرآباد@25.40,68.37"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یکم نومبر انیس سو بارہ کو جب نواب شاہ ضلع بنا، تو سکرنڈ اس میں شامل ہوا۔",
+       "hi": "यकुम नवंबर उन्नीस सौ बारह को जब नवाबशाह ज़िला बना, तो सकरंड उसमें शामिल हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old government building, sepia\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ پہلے یہ نواب شاہ کا ایک سب ڈویژن ہیڈکوارٹر بھی تھا۔",
+       "hi": "कहा जाता है कि पहले यह नवाबशाह का एक सब डिवीज़न हेडक्वार्टर भी था।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کھیتی اور مویشی",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cattle market with cows and buffaloes, people seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ علاقہ کھیتی باڑی کا مرکز ہے، اور ایک ذریعے کے مطابق یہاں ضلع کی سب سے بڑی مویشی منڈی لگتی ہے۔",
+       "hi": "यह इलाक़ा खेती बाड़ी का मरकज़ है, और एक ज़रिये के मुताबिक़ यहाँ ज़िले की सबसे बड़ी मवेशी मंडी लगती है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"agricultural training farm with demonstration plots\", \"people\": false, \"label\": \"Agricultural Training Institute\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کسانوں کی تربیت کے لیے ایک زرعی تربیتی ادارہ بھی ہے۔",
+       "hi": "यहाँ किसानों की तरबियत के लिए एक ज़रई तरबियती इदारा भी है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "26.14,68.27",
+       "سکرنڈ",
+       "PAK",
+       "نواب شاہ@26.24,68.41",
+       "مورو@26.66,68.00",
+       "حیدرآباد@25.40,68.37"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، اسی علاقے کے مورو کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, इसी इलाक़े के मोरो की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ سکرنڈ",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"sugarcane field at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک قصبہ جس کی مٹی میٹھی ہے، گنے کی طرح۔",
+       "hi": "एक क़स्बा जिसकी मिट्टी मीठी है, गन्ने की तरह।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا سکرنڈ۔",
+       "hi": "यह था सकरंड।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
