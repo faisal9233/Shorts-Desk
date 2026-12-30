@@ -1,0 +1,372 @@
+{
+ "title": "Bhawana ki Sair: Chenab ka Kinara | بھوانہ کی سیر: چناب کا کنارہ",
+ "title_ur": "بھوانہ کی سیر: چناب کا کنارہ",
+ "thumb_ur": "بھوانہ",
+ "place": "Bhawana, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Bhawana (Chenab left bank; 157 m; Kalri bridge)",
+   "url": "https://en.wikipedia.org/wiki/Bhawana"
+  },
+  {
+   "name": "Wikipedia, Bhawana Tehsil (2023: 428,617; tehsil February 2009)",
+   "url": "https://en.wikipedia.org/wiki/Bhawana_Tehsil"
+  },
+  {
+   "name": "Wikipedia, Chiniot District (July 2009)",
+   "url": "https://en.wikipedia.org/wiki/Chiniot_District"
+  },
+  {
+   "name": "Graana, Exploring Bhawana (Tuzk-e-Baburi)",
+   "url": "https://graana.com/blog/exploring-bhawana"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "چناب کا بایاں کنارہ",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"quiet small town beside a wide river at dawn\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دریائے چناب کے بائیں کنارے پر، جھنگ اور چنیوٹ کے بیچ، ایک پرسکون قصبہ ہے۔",
+       "hi": "दरियाए चनाब के बाएँ किनारे पर, झंग और चिनियोट के बीच, एक पुरसुकून क़स्बा है।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old persian manuscript with miniature painting border, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ اس علاقے کا ذکر مغل بادشاہ بابر کی یادداشتوں، تزک بابری، میں بھی آتا ہے۔",
+       "hi": "कहा जाता है कि इस इलाक़े का ज़िक्र मुग़ल बादशाह बाबर की याद दाश्तों, तुज़्क ए बाबरी, में भी आता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"village houses among wheat fields, aerial, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کے دس میں سے نو لوگ آج بھی دیہات میں رہتے ہیں۔",
+       "hi": "यहाँ के दस में से नौ लोग आज भी देहात में रहते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a small town by a river with fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے بھوانہ کی سیر پر۔",
+       "hi": "आज हम चलेंगे भवाना की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.57,72.65",
+       "بھوانہ",
+       "PAK",
+       "چنیوٹ@31.72,72.98",
+       "جھنگ@31.27,72.32",
+       "فیصل آباد@31.42,73.08"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بھوانہ پنجاب کے ضلع چنیوٹ کی ایک تحصیل اور قصبہ ہے۔",
+       "hi": "भवाना पंजाब के ज़िले चिनियोट की एक तहसील और क़स्बा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"carved wooden balcony of an old mansion, warm light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، چنیوٹ کی سیر ہم پہلے کر چکے ہیں۔ لکڑی کے کام اور عمر حیات محل والا شہر۔",
+       "hi": "याद रहे, चिनियोट की सैर हम पहले कर चुके हैं। लकड़ी के काम और उमर हयात महल वाला शहर।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.57,72.65",
+       "بھوانہ",
+       "PAK",
+       "چنیوٹ@31.72,72.98",
+       "جھنگ@31.27,72.32",
+       "فیصل آباد@31.42,73.08"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بھوانہ جھنگ چنیوٹ روڈ پر ہے، اور سمندر سے تقریباً ایک سو ستاون میٹر اونچا ہے۔",
+       "hi": "भवाना झंग चिनियोट रोड पर है, और समुंदर से तक़रीबन एक सौ सत्तावन मीटर ऊँचा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages spread across green farmland, aerial\", \"people\": false, \"stamp\": \"428,617\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں تحصیل کی آبادی تقریباً چار لاکھ اٹھائیس ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में तहसील की आबादी तक़रीबन चार लाख अट्ठाईस हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"farmers seen from far walking along a canal bank, afternoon\", \"people\": true, \"stamp\": \"39,270 / 389,347\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ان میں سے صرف تقریباً انتالیس ہزار شہر میں، اور تین لاکھ نواسی ہزار سے زیادہ دیہات میں رہتے ہیں۔",
+       "hi": "इनमें से सिर्फ़ तक़रीबन उनतालीस हज़ार शहर में, और तीन लाख नवासी हज़ार से ज़्यादा देहात में रहते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.57,72.65",
+       "بھوانہ",
+       "PAK",
+       "چنیوٹ@31.72,72.98",
+       "جھنگ@31.27,72.32",
+       "فیصل آباد@31.42,73.08"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تحصیل کا رقبہ تقریباً آٹھ سو اناسی مربع کلومیٹر ہے۔",
+       "hi": "तहसील का रक़बा तक़रीबन आठ सौ उनासी मुरब्बा किलोमीटर है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "نئی تحصیل",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old government office building with files, sepia look\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پہلے بھوانہ ضلع جھنگ میں چنیوٹ تحصیل کی ایک ذیلی تحصیل تھا۔",
+       "hi": "पहले भवाना ज़िला झंग में चिनियोट तहसील की एक ज़ैली तहसील था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.57,72.65",
+       "بھوانہ",
+       "PAK",
+       "چنیوٹ@31.72,72.98",
+       "جھنگ@31.27,72.32",
+       "فیصل آباد@31.42,73.08"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "فروری دو ہزار نو میں اسے پوری تحصیل کا درجہ ملا۔",
+       "hi": "फ़रवरी दो हज़ार नौ में इसे पूरी तहसील का दर्जा मिला।",
+       "hit": true
+      },
+      {
+       "ur": "اور جولائی دو ہزار نو میں جب چنیوٹ الگ ضلع بنا، تو بھوانہ اس کا حصہ بن گیا۔",
+       "hi": "और जुलाई दो हज़ार नौ में जब चिनियोट अलग ज़िला बना, तो भवाना इसका हिस्सा बन गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"new houses being built at the edge of a village\", \"people\": false, \"stamp\": \"+2.3%/yr\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سترہ سے دو ہزار تئیس کے بیچ تحصیل کی آبادی ہر سال تقریباً دو اعشاریہ تین فیصد بڑھی۔",
+       "hi": "दो हज़ार सत्रह से दो हज़ार तेईस के बीच तहसील की आबादी हर साल तक़रीबन दो दशमलव तीन फ़ीसद बढ़ी।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "دریا پر پل",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"wide river with a small ferry boat carrying people, morning haze\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بھوانہ کے لوگوں کے لیے دریائے چناب ہمیشہ ایک رکاوٹ بھی رہا ہے۔",
+       "hi": "भवाना के लोगों के लिए दरियाए चनाब हमेशा एक रुकावट भी रहा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"new concrete bridge over a wide river with traffic, aerial\", \"people\": false, \"stamp\": \"Rs 250m\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر تقریباً پچیس کروڑ روپے کی لاگت سے ایک پل بنا، جو بھوانہ کو دریا کے پار کلری سے جوڑتا ہے۔",
+       "hi": "फिर तक़रीबन पच्चीस करोड़ रुपये की लागत से एक पुल बना, जो भवाना को दरिया के पार कलरी से जोड़ता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tractor trolley crossing a bridge with grain sacks\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اب کسان اپنی فصلیں آسانی سے منڈیوں تک لے جا سکتے ہیں۔",
+       "hi": "अब किसान अपनी फ़सलें आसानी से मंडियों तक ले जा सकते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green wheat field near a river bank, golden light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دریا کے کنارے کی زرخیز زمین پر گندم، چاول اور چارہ اگتا ہے۔",
+       "hi": "दरिया के किनारे की ज़रख़ेज़ ज़मीन पर गेहूँ, चावल और चारा उगता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ بھوانہ",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"river at sunset with fields\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک قصبہ جو چناب کے کنارے دیہات کے بیچ بسا ہے، اور جس کی پہچان اس کے کھیت اور کسان ہیں۔",
+       "hi": "एक क़स्बा जो चनाब के किनारे देहात के बीच बसा है, और जिसकी पहचान इसके खेत और किसान हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا بھوانہ۔",
+       "hi": "यह था भवाना।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"river road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
