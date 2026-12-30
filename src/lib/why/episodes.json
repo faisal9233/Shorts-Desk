@@ -9417,6 +9417,316 @@
   "words": 757,
   "minutes": 6.1
  },
+ "76": {
+  "title": "Dhirkot ki Sair: Deodar ke Jungle | دھیرکوٹ کی سیر: دیودار کے جنگل",
+  "title_ur": "دھیرکوٹ کی سیر: دیودار کے جنگل",
+  "thumb_ur": "دھیرکوٹ",
+  "place": "Dhirkot, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Dhirkot Tehsil (1,676 m; 2017: 130,035; deodar; apples and apricots; Kohala–Dhirkot road)",
+    "url": "https://en.wikipedia.org/wiki/Dhirkot_Tehsil"
+   },
+   {
+    "name": "Wikipedia, Bagh District",
+    "url": "https://en.wikipedia.org/wiki/Bagh_District"
+   },
+   {
+    "name": "Graana, A tourist guide to Bagh Azad Kashmir",
+    "url": "https://www.graana.com/blog/a-tourist-guide-to-bagh-azad-kashmir"
+   },
+   {
+    "name": "Wikipedia, 2005 Kashmir earthquake",
+    "url": "https://en.wikipedia.org/wiki/2005_Kashmir_earthquake"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "دیودار کا جنگل",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"winding mountain road through dense pine forest, morning mist\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کوہالہ کا پل پار کر کے پہاڑی سڑک اوپر چڑھتی ہے۔ ہر موڑ پر ہوا ٹھنڈی اور درخت گھنے ہوتے جاتے ہیں۔",
+        "hi": "कोहाला का पुल पार कर के पहाड़ी सड़क ऊपर चढ़ती है। हर मोड़ पर हवा ठंडी और दरख़्त घने होते जाते हैं।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small hill town among tall cedar trees, soft light\", \"people\": false, \"stamp\": \"1,676 m\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "تقریباً ساڑھے پانچ ہزار فٹ کی بلندی پر، دیودار کے جنگلوں کے بیچ، ایک پہاڑی قصبہ آتا ہے۔",
+        "hi": "तक़रीबन साढ़े पाँच हज़ार फ़ुट की बुलंदी पर, देवदार के जंगलों के बीच, एक पहाड़ी क़स्बा आता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a hill town on a forested ridge, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے دھیرکوٹ کی سیر پر۔",
+        "hi": "आज हम चलेंगे धीरकोट की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "34.04,73.58",
+        "دھیرکوٹ",
+        "PAK",
+        "کوہالہ@34.10,73.50",
+        "باغ@33.98,73.78",
+        "مظفرآباد@34.37,73.47"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دھیرکوٹ آزاد کشمیر کے ضلع باغ کی ایک تحصیل ہے۔",
+        "hi": "धीरकोट आज़ाद कश्मीर के ज़िले बाग़ की एक तहसील है।"
+       },
+       {
+        "ur": "یہ کوہالہ سے تقریباً پچیس کلومیٹر، اور اسلام آباد سے تقریباً ایک سو بتیس کلومیٹر دور ہے۔",
+        "hi": "यह कोहाला से तक़रीबन पच्चीस किलोमीटर, और इस्लामाबाद से तक़रीबन एक सौ बत्तीस किलोमीटर दूर है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"houses scattered on green mountain slopes, aerial\", \"people\": false, \"stamp\": \"130,035\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار سترہ کی مردم شماری میں تحصیل کی آبادی تقریباً ایک لاکھ تیس ہزار تھی۔",
+        "hi": "दो हज़ार सत्रह की मर्दुम शुमारी में तहसील की आबादी तक़रीबन एक लाख तीस हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villagers seen from far walking on a mountain path\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کے لوگ پہاڑی ڈھلوانوں پر چھوٹے چھوٹے گاؤں میں رہتے ہیں۔",
+        "hi": "यहाँ के लोग पहाड़ी ढलवानों पर छोटे छोटे गाँव में रहते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "کشمیر کا راستہ",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountain road with a small bazaar on a ridge\", \"people\": false, \"label\": \"کوہالہ دھیرکوٹ روڈ\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کوہالہ دھیرکوٹ روڈ اسی تحصیل کے چمن کوٹ علاقے سے گزرتی ہے۔",
+        "hi": "कोहाला धीरकोट रोड इसी तहसील के चमन कोट इलाक़े से गुज़रती है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "34.04,73.58",
+        "دھیرکوٹ",
+        "PAK",
+        "کوہالہ@34.10,73.50",
+        "باغ@33.98,73.78",
+        "مظفرآباد@34.37,73.47"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ سڑک اسلام آباد اور مظفرآباد کو آزاد کشمیر کے چار ضلعوں سے جوڑتی ہے۔",
+        "hi": "यह सड़क इस्लामाबाद और मुज़फ़्फ़राबाद को आज़ाद कश्मीर के चार ज़िलों से जोड़ती है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"two rivers meeting in a mountain valley\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، مظفرآباد کی سیر ہم پہلے کر چکے ہیں۔ دریاؤں کے سنگم والا شہر۔",
+        "hi": "याद रहे, मुज़फ़्फ़राबाद की सैर हम पहले कर चुके हैं। दरियाओं के संगम वाला शहर।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"rebuilt houses on a mountain slope, calm morning\", \"people\": false, \"stamp\": \"2005\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار پانچ کے زلزلے میں باغ ضلع بھی بہت متاثر ہوا تھا۔ لوگوں نے پھر سے گھر بنائے اور زندگی کو دوبارہ شروع کیا۔",
+        "hi": "दो हज़ार पाँच के ज़लज़ले में बाग़ ज़िला भी बहुत मुतास्सिर हुआ था। लोगों ने फिर से घर बनाए और ज़िंदगी को दोबारा शुरू किया।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "سیب اور خوبانی",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"red apples hanging on a tree in a hill orchard\", \"people\": false, \"label\": \"سیب · خوبانی\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دھیرکوٹ پھلوں کے لیے مشہور ہے، خاص طور پر سیب اور خوبانی۔",
+        "hi": "धीरकोट फलों के लिए मशहूर है, ख़ास तौर पर सेब और ख़ूबानी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"family seen from far picnicking on a green mountain meadow\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گرمیوں میں یہاں کی ٹھنڈی ہوا اور سبزہ میدانی علاقوں کے لوگوں کو اپنی طرف کھینچتا ہے۔",
+        "hi": "गर्मियों में यहाँ की ठंडी हवा और सब्ज़ा मैदानी इलाक़ों के लोगों को अपनी तरफ़ खींचता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"sunlight through tall cedar trees\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دیودار کے جنگل یہاں کی سب سے بڑی خوبصورتی ہیں۔",
+        "hi": "देवदार के जंगल यहाँ की सबसे बड़ी ख़ूबसूरती हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ دھیرکوٹ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountain ridge at sunset with forest\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک پہاڑی قصبہ، جو دیودار کے جنگلوں، سیب کے باغوں اور کشمیر کے راستے پر بسا ہے۔",
+        "hi": "एक पहाड़ी क़स्बा, जो देवदार के जंगलों, सेब के बाग़ों और कश्मीर के रास्ते पर बसा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"hill town lights at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا دھیرکوٹ۔",
+        "hi": "यह था धीरकोट।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountain road at dawn through mist, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 76,
+  "category": "Pakistan",
+  "words": 240,
+  "minutes": 1.9
+ },
  "65": {
   "title": "Digri ki Sair: Ganne ka Shehar | ڈگری کی سیر: گنے کا شہر",
   "title_ur": "ڈگری کی سیر: گنے کا شہر",
