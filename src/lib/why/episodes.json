@@ -2897,6 +2897,749 @@
   "words": 858,
   "minutes": 6.9
  },
+ "28": {
+  "title": "Dera Ghazi Khan ki Sair: Darya aur Pahar ke Beech | ڈیرہ غازی خان کی سیر: دریا اور پہاڑ کے بیچ",
+  "title_ur": "ڈیرہ غازی خان کی سیر: دریا اور پہاڑ کے بیچ",
+  "thumb_ur": "ڈیرہ غازی خان: دریا میں ڈوبا شہر",
+  "place": "Dera Ghazi Khan, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Dera Ghazi Khan (2023: 494,464; 2017: 399,064)",
+    "url": "https://en.wikipedia.org/wiki/Dera_Ghazi_Khan"
+   },
+   {
+    "name": "Wikipedia, Dera Ghazi Khan District",
+    "url": "https://en.wikipedia.org/wiki/Dera_Ghazi_Khan_District"
+   },
+   {
+    "name": "District Government D.G. Khan, Our history (Haji Khan; Ghazi Khan d. 1494)",
+    "url": "https://dgkhan.punjab.gov.pk/history"
+   },
+   {
+    "name": "Geosciences (MDPI), Remote sensing and the 1909 Indus flood and the city of Dera Ghazi Khan",
+    "url": "https://www.mdpi.com/2076-3263/9/1/21"
+   },
+   {
+    "name": "Harappa.com, 1909 Indus flood and the city of Dera Ghazi Khan",
+    "url": "https://www.harappa.com/content/remote-sensing-and-historical-morphodynamics-alluvial-plains-1909-indus-flood-and-city-dera"
+   },
+   {
+    "name": "Papers Past, New Zealand Herald, 20 Aug 1909 (town slipping into the Indus)",
+    "url": "https://paperspast.natlib.govt.nz/newspapers/NZH19090820.2.47"
+   },
+   {
+    "name": "Dawn, Indus continues to devour land in three districts",
+    "url": "https://www.dawn.com/news/1840681"
+   },
+   {
+    "name": "Wikipedia, Fort Munro",
+    "url": "https://en.wikipedia.org/wiki/Fort_Munro"
+   },
+   {
+    "name": "Wikipedia, Sakhi Sarwar",
+    "url": "https://en.wikipedia.org/wiki/Sakhi_Sarwar"
+   },
+   {
+    "name": "Urban Unit, Archaeology & heritage regional development report, D.G. Khan",
+    "url": "https://urbanunit.gov.pk/Download/publications/Files/22/2024/Archaeology%20%26%20Heritage%20Regional%20Development%20Report%20DG%20Khan%20Revised.pdf"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "دریا میں ڈوبتا شہر",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"huge muddy river in flood under dark clouds, wide shot, dramatic\", \"people\": false, \"stamp\": \"1909\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اگست انیس سو نو۔ دریائے سندھ میں سیلاب آیا ہوا ہے۔",
+        "hi": "अगस्त उन्नीस सौ नौ। दरियाए सिंध में सैलाब आया हुआ है।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"riverbank collapsing with old brick houses falling into water, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کنارے پر ایک پرانا شہر ہے، اور دریا ہر دن اس کا پچاس سے سو فٹ حصہ نگل رہا ہے۔",
+        "hi": "किनारे पर एक पुराना शहर है, और दरिया हर दिन उसका पचास से सौ फ़ुट हिस्सा निगल रहा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"people seen from far carrying belongings away from a flooded town, sepia look\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "چار سو سال پرانا شہر دیکھتے ہی دیکھتے پانی میں چلا گیا۔ اور لوگوں کو ایک نیا شہر بسانا پڑا۔",
+        "hi": "चार सौ साल पुराना शहर देखते ही देखते पानी में चला गया। और लोगों को एक नया शहर बसाना पड़ा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a city on a plain with mountains far to the west, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے ڈیرہ غازی خان کی سیر پر۔",
+        "hi": "आज हम चलेंगे डेरा ग़ाज़ी ख़ान की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.05,70.63",
+        "ڈیرہ غازی خان",
+        "PAK",
+        "ملتان@30.20,71.47",
+        "فورٹ منرو@29.95,69.98",
+        "سخی سرور@29.99,70.30"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ڈیرہ غازی خان پنجاب کے جنوب مغرب میں، دریائے سندھ کے مغربی کنارے پر ہے۔",
+        "hi": "डेरा ग़ाज़ी ख़ान पंजाब के जुनूब मग़रिब में, दरियाए सिंध के मग़रिबी किनारे पर है।"
+       },
+       {
+        "ur": "اس کے مشرق میں دریا ہے، اور مغرب میں اونچے بھورے پہاڑوں کا ایک لمبا سلسلہ۔",
+        "hi": "इसके मशरिक़ में दरिया है, और मग़रिब में ऊँचे भूरे पहाड़ों का एक लंबा सिलसिला।"
+       },
+       {
+        "ur": "یہ تین صوبوں کے سنگم کے پاس ہے، پنجاب، بلوچستان اور خیبر پختونخوا۔",
+        "hi": "यह तीन सूबों के संगम के पास है, पंजाब, बलूचिस्तान और ख़ैबर पख़्तूनख़्वा।"
+       },
+       {
+        "ur": "یہ ڈیرہ غازی خان ڈویژن کا صدر مقام ہے، جس میں راجن پور، لیہ اور مظفر گڑھ کے اضلاع بھی آتے ہیں۔",
+        "hi": "यह डेरा ग़ाज़ी ख़ान डिवीज़न का सदर मक़ाम है, जिसमें राजनपुर, लैया और मुज़फ़्फ़रगढ़ के ज़िले भी आते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy city chowk with rickshaws and shops, people seen from far, afternoon\", \"people\": true, \"stamp\": \"494,464\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً چار لاکھ چورانوے ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन चार लाख चौरानवे हज़ार थी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"new housing at the edge of a city with fields beyond, aerial\", \"people\": false, \"stamp\": \"399,064 → 494,464\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار سترہ میں یہ تقریباً تین لاکھ ننانوے ہزار تھی، یعنی شہر تیزی سے بڑھ رہا ہے۔",
+        "hi": "दो हज़ार सत्रह में यह तक़रीबन तीन लाख निन्यानवे हज़ार थी, यानी शहर तेज़ी से बढ़ रहा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"men seen from far in turbans and shawls at a village gathering, evening\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں سرائیکی اور بلوچی زبانیں بولی جاتی ہیں، اور بلوچ قبیلے بڑی تعداد میں آباد ہیں۔",
+        "hi": "यहाँ सराइकी और बलूची ज़बानें बोली जाती हैं, और बलूच क़बीले बड़ी तादाद में आबाद हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old haveli with a large courtyard and charpais, afternoon light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کے بلوچ قبیلوں میں لغاری، کھوسہ اور مزاری جیسے نام مشہور ہیں، جن کے سردار پاکستان کی سیاست میں بھی رہے۔",
+        "hi": "यहाँ के बलूच क़बीलों में लग़ारी, खोसा और मज़ारी जैसे नाम मशहूर हैं, जिनके सरदार पाकिस्तान की सियासत में भी रहे।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "غازی خان کا ڈیرہ",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"tribal chieftain seen from far behind on a horse in a desert plain, painting style\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پندرہویں صدی میں یہاں ایک بلوچ سردار، حاجی خان میرانی، رہتے تھے۔",
+        "hi": "पंद्रहवीं सदी में यहाँ एक बलूच सरदार, हाजी ख़ान मीरानी, रहते थे।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small mud brick settlement on a riverbank with tents, painting style, warm light\", \"people\": true, \"label\": \"ڈیرہ غازی خان\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انہوں نے دریا کے کنارے ایک بستی بسائی، اور اس کا نام اپنے بیٹے غازی خان کے نام پر رکھا۔",
+        "hi": "उन्होंने दरिया के किनारे एक बस्ती बसाई, और इसका नाम अपने बेटे ग़ाज़ी ख़ान के नाम पर रखा।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"families seen from far with camels arriving at a river plain, painting style\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس دور میں اس علاقے میں کئی بلوچ قبیلے آ کر بسے تھے، اور دریا کے کنارے ڈیرے ڈال رہے تھے۔",
+        "hi": "उस दौर में इस इलाक़े में कई बलूच क़बीले आ कर बसे थे, और दरिया के किनारे डेरे डाल रहे थे।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"camp with tents and horses by a river at dusk, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ڈیرہ کا مطلب ہے پڑاؤ یا ٹھکانہ۔ یعنی غازی خان کا ٹھکانہ۔",
+        "hi": "डेरा का मतलब है पड़ाव या ठिकाना। यानी ग़ाज़ी ख़ान का ठिकाना।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old weathered tomb in a quiet village, soft light\", \"people\": false, \"stamp\": \"1494\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "غازی خان کی قبر پر لکھی تاریخ کے مطابق ان کا انتقال چودہ سو چورانوے میں ہوا۔",
+        "hi": "ग़ाज़ी ख़ान की क़ब्र पर लिखी तारीख़ के मुताबिक़ उनका इंतक़ाल चौदह सौ चौरानवे में हुआ।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.05,70.63",
+        "ڈیرہ غازی خان",
+        "PAK",
+        "ملتان@30.20,71.47",
+        "فورٹ منرو@29.95,69.98",
+        "سخی سرور@29.99,70.30"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ان کا مقبرہ چوٹی نام کے ایک گاؤں میں بتایا جاتا ہے۔",
+        "hi": "उनका मक़बरा चोटी नाम के एक गाँव में बताया जाता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old mud fort walls with a gateway at sunset, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ان کے بعد بھی میرانی خاندان کئی نسلوں تک یہاں کا حکمران رہا، پھر یہ علاقہ کئی حکمرانوں کے ہاتھوں سے گزرا۔",
+        "hi": "उनके बाद भी मीरानी ख़ानदान कई नस्लों तक यहाँ का हुक्मरान रहा, फिर यह इलाक़ा कई हुक्मरानों के हाथों से गुज़रा।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "سیلاب اور نیا شہر",
+    "mood": "sad",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old town on a riverbank with boats, painting style, peaceful\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پرانا ڈیرہ غازی خان دریائے سندھ کے بالکل کنارے پر تھا۔",
+        "hi": "पुराना डेरा ग़ाज़ी ख़ान दरियाए सिंध के बिल्कुल किनारे पर था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"riverbank eroding with soil falling into fast water, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دریا اپنا راستہ بدلتا رہتا تھا، اور کنارے کو کاٹتا رہتا تھا۔",
+        "hi": "दरिया अपना रास्ता बदलता रहता था, और किनारे को काटता रहता था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"flooded ruined houses with only rooftops visible, grey sky, sad\", \"people\": false, \"stamp\": \"1909\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو نو کے سیلاب میں دریا نے پورا شہر بہا دیا۔",
+        "hi": "उन्नीस सौ नौ के सैलाब में दरिया ने पूरा शहर बहा दिया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old newspaper page with headlines, sepia, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس وقت کے اخباروں میں لکھا گیا کہ شہر ہر روز تھوڑا تھوڑا دریا میں گر رہا ہے، اور لوگ اپنا سامان لے کر بھاگ رہے ہیں۔",
+        "hi": "उस वक़्त के अख़बारों में लिखा गया कि शहर हर रोज़ थोड़ा थोड़ा दरिया में गिर रहा है, और लोग अपना सामान ले कर भाग रहे हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"satellite image of a braided river with sand bars, top view\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج سائنسدان سیٹلائٹ تصویروں اور پرانے نقشوں سے یہ پتا لگاتے ہیں کہ دریا نے اپنا راستہ کیسے بدلا۔",
+        "hi": "आज साइंसदान सैटेलाइट तस्वीरों और पुराने नक़्शों से यह पता लगाते हैं कि दरिया ने अपना रास्ता कैसे बदला।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"planned town with straight streets being built, sepia photograph look\", \"people\": true, \"stamp\": \"1910–11\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس کے بعد دریا سے کچھ دور، نئی جگہ پر ایک نیا شہر بسایا گیا، جو انیس سو دس گیارہ کے آس پاس بنا۔",
+        "hi": "इसके बाद दरिया से कुछ दूर, नई जगह पर एक नया शहर बसाया गया, जो उन्नीस सौ दस ग्यारह के आस पास बना।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial grid of straight city streets with blocks, daylight\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی لیے آج کے ڈیرہ غازی خان کی سڑکیں سیدھی اور منظم ہیں، جیسے کسی نقشے پر بنائی گئی ہوں۔",
+        "hi": "इसी लिए आज के डेरा ग़ाज़ी ख़ान की सड़कें सीधी और मुनज़्ज़म हैं, जैसे किसी नक़्शे पर बनाई गई हों।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"street sign with a block number on a city corner, daylight\", \"people\": false, \"label\": \"Block\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شہر کو بلاکوں میں تقسیم کیا گیا، اور آج بھی بہت سے لوگ اپنے پتے بلاک کے نام سے بتاتے ہیں۔",
+        "hi": "शहर को ब्लॉकों में तक़सीम किया गया, और आज भी बहुत से लोग अपने पते ब्लॉक के नाम से बताते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"farmer seen from behind looking at a collapsed field edge by a river\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مگر دریا کا خطرہ آج بھی ختم نہیں ہوا۔ آج بھی کٹاؤ سے آس پاس کے گاؤں کی زمینیں دریا میں چلی جاتی ہیں۔",
+        "hi": "मगर दरिया का ख़तरा आज भी ख़त्म नहीं हुआ। आज भी कटाव से आस पास के गाँव की ज़मीनें दरिया में चली जाती हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "فورٹ منرو",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"winding mountain road climbing brown mountains with hairpin bends, aerial\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گرمیوں میں ڈیرہ غازی خان بہت گرم ہوتا ہے۔ مگر کچھ ہی گھنٹے دور، پہاڑوں پر ٹھنڈک ہے۔",
+        "hi": "गर्मियों में डेरा ग़ाज़ी ख़ान बहुत गर्म होता है। मगर कुछ ही घंटे दूर, पहाड़ों पर ठंडक है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small hill town with green trees on a mountain top, misty morning\", \"people\": false, \"label\": \"فورٹ منرو\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ ہے فورٹ منرو، انہی پہاڑوں میں ایک ٹھنڈا پہاڑی مقام۔",
+        "hi": "यह है फ़ोर्ट मुनरो, इन्हीं पहाड़ों में एक ठंडा पहाड़ी मक़ाम।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"view from a mountain top down to many hairpin road loops, sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ڈیرہ غازی خان سے یہاں جانے والی سڑک تیز موڑوں سے بھری ہے، اور اوپر سے نیچے کا منظر سانس روک دیتا ہے۔",
+        "hi": "डेरा ग़ाज़ी ख़ान से यहाँ जाने वाली सड़क तेज़ मोड़ों से भरी है, और ऊपर से नीचे का मंज़र साँस रोक देता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old colonial rest house with a sloping roof among pine trees\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انگریزوں نے انیسویں صدی کے آخر میں اسے گرمیوں کے ٹھکانے کے طور پر بسایا۔",
+        "hi": "अंग्रेज़ों ने उन्नीसवीं सदी के आख़िर में इसे गर्मियों के ठिकाने के तौर पर बसाया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old map with a hill station marked, parchment, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس کا نام ملتان ڈویژن کے کمشنر کرنل منرو کے نام پر رکھا گیا۔",
+        "hi": "इसका नाम मुल्तान डिवीज़न के कमिश्नर कर्नल मुनरो के नाम पर रखा गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.05,70.63",
+        "ڈیرہ غازی خان",
+        "PAK",
+        "ملتان@30.20,71.47",
+        "فورٹ منرو@29.95,69.98",
+        "سخی سرور@29.99,70.30"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تقریباً اٹھارہ سو سے انیس سو ستر میٹر کی اونچائی پر ہے۔",
+        "hi": "यह तक़रीबन अठारह सौ से उन्नीस सौ सत्तर मीटर की ऊँचाई पर है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"light snow on a mountain road with families seen from far, winter\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سردیوں میں یہاں کبھی کبھار برف بھی پڑتی ہے، اور لوگ پنجاب کے میدانوں سے برف دیکھنے آتے ہیں۔",
+        "hi": "सर्दियों में यहाँ कभी कभार बर्फ़ भी पड़ती है, और लोग पंजाब के मैदानों से बर्फ़ देखने आते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"families seen from far having tea at a mountain viewpoint, cool breeze\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گرمیوں میں یہاں ٹھنڈی ہوا چلتی ہے، اور خاندان پکنک منانے آتے ہیں۔",
+        "hi": "गर्मियों में यहाँ ठंडी हवा चलती है, और ख़ानदान पिकनिक मनाने आते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "سخی سرور",
+    "mood": "warm",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.05,70.63",
+        "ڈیرہ غازی خان",
+        "PAK",
+        "ملتان@30.20,71.47",
+        "فورٹ منرو@29.95,69.98",
+        "سخی سرور@29.99,70.30"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ڈیرہ غازی خان سے تقریباً پینتیس کلومیٹر دور، پہاڑوں کے دامن میں ایک قصبہ ہے، سخی سرور۔",
+        "hi": "डेरा ग़ाज़ी ख़ान से तक़रीबन पैंतीस किलोमीटर दूर, पहाड़ों के दामन में एक क़स्बा है, सख़ी सरवर।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"shrine with a dome at the foot of barren brown mountains, golden light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں ایک صوفی بزرگ کا مزار ہے، جسے کچھ ذرائع تیرہویں صدی کا بتاتے ہیں۔",
+        "hi": "यहाँ एक सूफ़ी बुज़ुर्ग का मज़ार है, जिसे कुछ ज़राए तेरहवीं सदी का बताते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"crowd seen from far at a festival with colorful flags and stalls\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ہر سال مارچ میں یہاں ایک بڑا میلہ لگتا ہے، اور دور دور سے لوگ آتے ہیں۔",
+        "hi": "हर साल मार्च में यहाँ एक बड़ा मेला लगता है, और दूर दूर से लोग आते हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"decorated camels at a village fair with drums, people seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "میلے میں ڈھول بجتے ہیں، جانوروں کی منڈی لگتی ہے، اور رنگ برنگے جھنڈے لہراتے ہیں۔",
+        "hi": "मेले में ढोल बजते हैं, जानवरों की मंडी लगती है, और रंग बिरंगे झंडे लहराते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"golden wheat field at harvest with people seen from far, warm light\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پرانے زمانے میں اس میلے میں مختلف مذاہب کے لوگ ایک ساتھ آتے تھے، خاص کر گندم کی کٹائی کے موسم میں۔",
+        "hi": "पुराने ज़माने में इस मेले में मुख़्तलिफ़ मज़ाहिब के लोग एक साथ आते थे, ख़ास कर गेहूँ की कटाई के मौसम में।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ ڈیرہ غازی خان",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"river at sunset with a city skyline far away\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جسے دریا نے بہا دیا، مگر لوگوں نے دوبارہ بسا لیا۔",
+        "hi": "एक शहर जिसे दरिया ने बहा दिया, मगर लोगों ने दोबारा बसा लिया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"road sign with the city name at dusk, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جہاں ایک بلوچ سردار کے بیٹے کا نام آج بھی ہر سائن بورڈ پر لکھا ہے۔",
+        "hi": "जहाँ एक बलूच सरदार के बेटे का नाम आज भी हर साइन बोर्ड पर लिखा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountains glowing at dusk with farmland in front\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جس کے ایک طرف دریا ہے، دوسری طرف پہاڑ، اور بیچ میں محنتی لوگ۔",
+        "hi": "जिसके एक तरफ़ दरिया है, दूसरी तरफ़ पहाड़, और बीच में मेहनती लोग।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountain road lights at night, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا ڈیرہ غازی خان۔",
+        "hi": "यह था डेरा ग़ाज़ी ख़ान।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"road toward mountains at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 28,
+  "category": "Pakistan",
+  "words": 757,
+  "minutes": 6.1
+ },
  "8": {
   "title": "Faisalabad ki Sair: Pakistan ka Manchester | فیصل آباد کی سیر: پاکستان کا مانچسٹر",
   "title_ur": "فیصل آباد کی سیر: پاکستان کا مانچسٹر",
