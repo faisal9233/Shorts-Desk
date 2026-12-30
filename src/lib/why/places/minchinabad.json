@@ -1,0 +1,284 @@
+{
+ "title": "Minchinabad ki Sair: Ek Colonel ka Naam | منچن آباد کی سیر: ایک کرنل کا نام",
+ "title_ur": "منچن آباد کی سیر: ایک کرنل کا نام",
+ "thumb_ur": "منچن آباد",
+ "place": "Minchinabad, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Minchinabad (Col. Minchin 1866–1876; 1972; 2023: 67,164)",
+   "url": "https://en.wikipedia.org/wiki/Minchinabad"
+  },
+  {
+   "name": "CityPopulation.de, Minchinabad",
+   "url": "https://citypopulation.de/en/pakistan/punjab/bahawalnagar/7020507__minchinābād/"
+  },
+  {
+   "name": "Wikipedia, Minchinabad Tehsil (2023: 603,125)",
+   "url": "https://en.wikipedia.org/wiki/Minchinabad_Tehsil"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "ایک کرنل کا نام",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"flat farmland near a river, colonial era signpost, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ریاست بہاولپور کا ایک کونا، ستلج کے قریب۔ اور ایک شہر جو ایک انگریز افسر کے نام پر ہے۔",
+       "hi": "रियासत बहावलपुर का एक कोना, सतलज के क़रीब। और एक शहर जो एक अंग्रेज़ अफ़सर के नाम पर है।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small town growing among fields\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو بہتر میں یہاں صرف سات ہزار لوگ تھے۔ آج نو گنا سے زیادہ۔",
+       "hi": "उन्नीस सौ बहत्तर में यहाँ सिर्फ़ सात हज़ार लोग थे। आज नौ गुना से ज़्यादा।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town among green fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے منچن آباد کی سیر پر۔",
+       "hi": "आज हम चलेंगे मिंचिनाबाद की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.16,73.57",
+       "منچن آباد",
+       "PAK",
+       "بہاولنگر@29.99,73.25",
+       "پاکپتن@30.34,73.39",
+       "چشتیاں@29.80,72.86"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "منچن آباد پنجاب کے ضلع بہاولنگر کا ایک شہر اور تحصیل کا صدر مقام ہے۔",
+       "hi": "मिंचिनाबाद पंजाब के ज़िले बहावलनगर का एक शहर और तहसील का सदर मक़ाम है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"67,164\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً سڑسٹھ ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन सड़सठ हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old small town, sepia\", \"people\": false, \"stamp\": \"1972: 7,112\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو بہتر میں یہ صرف تقریباً سات ہزار ایک سو تھی۔",
+       "hi": "उन्नीस सौ बहत्तर में यह सिर्फ़ तक़रीबन सात हज़ार एक सौ थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among fields, aerial\", \"people\": false, \"stamp\": \"603,125\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پوری تحصیل کی آبادی تقریباً چھ لاکھ تین ہزار ہے۔",
+       "hi": "और पूरी तहसील की आबादी तक़रीबन छह लाख तीन हज़ार है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کرنل منچن",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"colonial officer's desk with papers, sepia, no face\", \"people\": false, \"label\": \"Col. C. C. Minchin\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس شہر کا نام کرنل چارلس چیری منچن کے نام پر ہے۔",
+       "hi": "इस शहर का नाम कर्नल चार्ल्स चेरी मिंचिन के नाम पर है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"princely state palace, sepia\", \"people\": false, \"stamp\": \"1866–1876\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "وہ اٹھارہ سو چھیاسٹھ سے اٹھارہ سو چھہتر تک ریاست بہاولپور میں انگریزوں کے پولیٹیکل ایجنٹ رہے۔",
+       "hi": "वह अठारह सौ छियासठ से अठारह सौ छिहत्तर तक रियासत बहावलपुर में अंग्रेज़ों के पॉलिटिकल एजेंट रहे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old town street being laid out, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی دور میں، اٹھارہ سو ساٹھ اور ستر کی دہائیوں میں، یہ جگہ تیزی سے بسی۔",
+       "hi": "उसी दौर में, अठारह सौ साठ और सत्तर की दहाइयों में, यह जगह तेज़ी से बसी।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ستلج کا کنارہ",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"wheat fields with farmers seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "منچن آباد ستلج کے قریب کا زرخیز علاقہ ہے، جہاں گندم، کپاس اور گنا اگتا ہے۔",
+       "hi": "मिंचिनाबाद सतलज के क़रीब का ज़रख़ेज़ इलाक़ा है, जहाँ गेहूँ, कपास और गन्ना उगता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.16,73.57",
+       "منچن آباد",
+       "PAK",
+       "بہاولنگر@29.99,73.25",
+       "پاکپتن@30.34,73.39",
+       "چشتیاں@29.80,72.86"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، بہاولنگر ضلع کے فورٹ عباس، چشتیاں اور ہارون آباد کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, बहावलनगर ज़िले के फ़ोर्ट अब्बास, चिश्तियाँ और हारूनाबाद की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ منچن آباد",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fields at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جو ایک انگریز کا نام رکھتا ہے، لیکن اپنی مٹی سے پہچانا جاتا ہے۔",
+       "hi": "एक शहर जो एक अंग्रेज़ का नाम रखता है, लेकिन अपनी मिट्टी से पहचाना जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا منچن آباد۔",
+       "hi": "यह था मिंचिनाबाद।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
