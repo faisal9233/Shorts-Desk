@@ -1,0 +1,279 @@
+{
+ "title": "Matli ki Sair: Soomron ka Doosra Darul Hukumat | ماتلی کی سیر: سومروں کا دوسرا دارالحکومت",
+ "title_ur": "ماتلی کی سیر: سومروں کا دوسرا دارالحکومت",
+ "thumb_ur": "ماتلی",
+ "place": "Matli, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Matli (Soomra second capital; crops; 1998–2023)",
+   "url": "https://en.wikipedia.org/wiki/Matli"
+  },
+  {
+   "name": "CityPopulation.de, Matli",
+   "url": "https://citypopulation.de/en/pakistan/sindh/badin/8010301__mātli"
+  },
+  {
+   "name": "CityPopulation.de, Matli taluka (2023: 471,100)",
+   "url": "https://citypopulation.de/en/pakistan/sindh/admin/badin/80103__matli"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "سومروں کا دوسرا دارالحکومت",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient Sindhi town with mud walls, painting style, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "صدیوں پہلے سندھ پر ایک مقامی خاندان کی حکومت تھی، جنہیں سومرو کہتے تھے۔",
+       "hi": "सदियों पहले सिंध पर एक मक़ामी ख़ानदान की हुकूमत थी, जिन्हें सूमरो कहते थे।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old ruins on a plain, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ ان کا دوسرا دارالحکومت یہیں تھا۔",
+       "hi": "कहा जाता है कि उनका दूसरा दारुलहुकूमत यहीं था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town among rice and sunflower fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے ماتلی کی سیر پر۔",
+       "hi": "आज हम चलेंगे मातली की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "25.04,68.66",
+       "ماتلی",
+       "PAK",
+       "بدین@24.66,68.84",
+       "ٹنڈو باگو@24.79,68.97",
+       "حیدرآباد@25.40,68.37"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ماتلی سندھ کے ضلع بدین کا ایک شہر، اور ماتلی تعلقے کا صدر مقام ہے۔",
+       "hi": "मातली सिंध के ज़िले बदीन का एक शहर, और मातली तअल्लुक़े का सदर मक़ाम है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"74,402\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً چوہتر ہزار چار سو تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन चौहत्तर हज़ार चार सौ थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "25.04,68.66",
+       "ماتلی",
+       "PAK",
+       "بدین@24.66,68.84",
+       "ٹنڈو باگو@24.79,68.97",
+       "حیدرآباد@25.40,68.37"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو اٹھانوے میں یہ تقریباً تینتالیس ہزار تھی، اور دو ہزار سترہ میں ساڑھے باسٹھ ہزار۔",
+       "hi": "उन्नीस सौ अट्ठानवे में यह तक़रीबन तैंतालीस हज़ार थी, और दो हज़ार सत्रह में साढ़े बासठ हज़ार।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among green fields, aerial\", \"people\": false, \"stamp\": \"471,100\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پورے تعلقے کی آبادی تقریباً چار لاکھ اکہتر ہزار ہے۔",
+       "hi": "और पूरे तअल्लुक़े की आबादी तक़रीबन चार लाख इकहत्तर हज़ार है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "سومرو دور",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient city ruins with brick mounds\", \"people\": false, \"label\": \"Mansura\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سومرو خاندان کا پہلا مرکز منصورہ، یعنی برہمن آباد، تھا۔",
+       "hi": "सूमरो ख़ानदान का पहला मरकज़ मंसूरा, यानी ब्रह्मनाबाद, था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "25.04,68.66",
+       "ماتلی",
+       "PAK",
+       "بدین@24.66,68.84",
+       "ٹنڈو باگو@24.79,68.97",
+       "حیدرآباد@25.40,68.37"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے کے مطابق اس کے بعد ماتلی ان کا دوسرا دارالحکومت بنا۔",
+       "hi": "एक ज़रिये के मुताबिक़ उसके बाद मातली उनका दूसरा दारुलहुकूमत बना।"
+      },
+      {
+       "ur": "یاد رہے، بدین، ٹنڈو باگو اور ٹنڈو محمد خان کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, बदीन, टंडो बागो और टंडो मुहम्मद ख़ान की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "سورج مکھی اور چاول",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"golden sunflower field with farmers seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ماتلی اپنی کھیتی کے لیے جانا جاتا ہے۔ یہاں چاول، کپاس، سورج مکھی اور گنا اگتا ہے۔",
+       "hi": "आज मातली अपनी खेती के लिए जाना जाता है। यहाँ चावल, कपास, सूरजमुखी और गन्ना उगता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"close up of sunflowers in sunlight\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سورج مکھی کے پیلے کھیت یہاں کا ایک خوبصورت منظر ہیں۔",
+       "hi": "सूरजमुखी के पीले खेत यहाँ का एक ख़ूबसूरत मंज़र हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ ماتلی",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"sunflower fields at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک پرانا دارالحکومت، جو آج سورج مکھی کے رنگ میں رنگا ہے۔",
+       "hi": "एक पुराना दारुलहुकूमत, जो आज सूरजमुखी के रंग में रंगा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا ماتلی۔",
+       "hi": "यह था मातली।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
