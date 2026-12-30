@@ -1,0 +1,284 @@
+{
+ "title": "Topi ki Sair: Pahaaron mein University | ٹوپی کی سیر: پہاڑوں میں یونیورسٹی",
+ "title_ur": "ٹوپی کی سیر: پہاڑوں میں یونیورسٹی",
+ "thumb_ur": "ٹوپی",
+ "place": "Topi, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Topi, Khyber Pakhtunkhwa (2023: 74,867; Tarbela)",
+   "url": "https://en.wikipedia.org/wiki/Topi,_Khyber_Pakhtunkhwa"
+  },
+  {
+   "name": "Wikipedia, GIK Institute (1993; 400-acre campus)",
+   "url": "https://en.wikipedia.org/wiki/GIKI"
+  },
+  {
+   "name": "CityPopulation.de, Topi tehsil (2023: 382,562)",
+   "url": "https://www.citypopulation.de/en/pakistan/khyberpakhtunkhwa/admin/swabi/62102__topi"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "پہاڑوں میں یونیورسٹی",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"university campus at the foot of mountains, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پہاڑوں کے دامن میں چار سو ایکڑ کا ایک کیمپس۔ ہاسٹل، لیبارٹریاں، اور ملک بھر سے آئے طالب علم۔",
+       "hi": "पहाड़ों के दामन में चार सौ एकड़ का एक कैंपस। हॉस्टल, लेबोरेटरियाँ, और मुल्क भर से आए तालिब ए इल्म।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"huge earth-fill dam with a reservoir, aerial\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور اس کے قریب ہی دنیا کے بڑے مٹی کے ڈیموں میں سے ایک۔",
+       "hi": "और उसके क़रीब ही दुनिया के बड़े मिट्टी के डैमों में से एक।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town near hills and a lake, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے ٹوپی کی سیر پر۔",
+       "hi": "आज हम चलेंगे टोपी की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.07,72.62",
+       "ٹوپی",
+       "PAK",
+       "صوابی@34.12,72.47",
+       "تربیلا@34.09,72.70",
+       "ہری پور@33.99,72.93"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ٹوپی خیبر پختونخوا کے ضلع صوابی کا ایک شہر اور تحصیل ہے۔",
+       "hi": "टोपी ख़ैबर पख़्तूनख़्वा के ज़िले सवाबी का एक शहर और तहसील है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"74,867\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً پچہتر ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन पचहत्तर हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among fields, aerial\", \"people\": false, \"stamp\": \"382,562\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پوری تحصیل کی آبادی تقریباً تین لاکھ تراسی ہزار۔",
+       "hi": "और पूरी तहसील की आबादी तक़रीबन तीन लाख तिरासी हज़ार।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.07,72.62",
+       "ٹوپی",
+       "PAK",
+       "صوابی@34.12,72.47",
+       "تربیلا@34.09,72.70",
+       "ہری پور@33.99,72.93"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، صوابی کی سیر ہم پہلے کر چکے ہیں۔ ہنڈ کا پرانا دارالحکومت۔",
+       "hi": "याद रहे, सवाबी की सैर हम पहले कर चुके हैं। हुंड का पुराना दारुल हुकूमत।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "جی آئی کے انسٹیٹیوٹ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"modern university buildings with students seen from far\", \"people\": true, \"label\": \"GIK Institute\", \"stamp\": \"1993\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو ترانوے میں یہاں انجینئرنگ کی ایک بڑی نجی یونیورسٹی بنی، جو جی آئی کے انسٹیٹیوٹ کے نام سے مشہور ہے۔",
+       "hi": "उन्नीस सौ तिरानवे में यहाँ इंजीनियरिंग की एक बड़ी निजी यूनिवर्सिटी बनी, जो जी आई के इंस्टीट्यूट के नाम से मशहूर है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"campus aerial with green lawns\", \"people\": false, \"stamp\": \"400 acres\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسے ملک کے ایک سابق صدر نے قائم کیا، اور اس کا کیمپس تقریباً چار سو ایکڑ پر پھیلا ہے۔",
+       "hi": "इसे मुल्क के एक साबिक़ सदर ने क़ायम किया, और इसका कैंपस तक़रीबन चार सौ एकड़ पर फैला है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"engineering lab with machines\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج یہ پاکستان کی مشہور انجینئرنگ یونیورسٹیوں میں گنی جاتی ہے۔",
+       "hi": "आज यह पाकिस्तान की मशहूर इंजीनियरिंग यूनिवर्सिटियों में गिनी जाती है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "تربیلا ڈیم",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dam spillway with water rushing\", \"people\": false, \"label\": \"Tarbela\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تربیلا ڈیم کا ایک حصہ ضلع صوابی میں، ٹوپی کے پاس ہے، اور دوسرا حصہ ہری پور ضلع میں۔",
+       "hi": "तरबेला डैम का एक हिस्सा ज़िला सवाबी में, टोपी के पास है, और दूसरा हिस्सा हरीपुर ज़िले में।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"power station below a dam\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دریائے سندھ پر بنا یہ ڈیم ملک کو پانی اور بجلی دونوں دیتا ہے۔",
+       "hi": "दरियाए सिंध पर बना यह डैम मुल्क को पानी और बिजली दोनों देता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ ٹوپی",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"lake at sunset with hills\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جہاں ایک طرف علم کا کیمپس ہے، اور دوسری طرف دریا کا بڑا بند۔",
+       "hi": "एक शहर जहाँ एक तरफ़ इल्म का कैंपस है, और दूसरी तरफ़ दरिया का बड़ा बंद।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا ٹوپی۔",
+       "hi": "यह था टोपी।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hill road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
