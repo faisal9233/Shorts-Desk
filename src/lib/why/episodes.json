@@ -10595,6 +10595,294 @@
   "words": 242,
   "minutes": 1.9
  },
+ "171": {
+  "title": "Chuharkana ki Sair: Sacha Sauda | چوہڑکانہ کی سیر: سچا سودا",
+  "title_ur": "چوہڑکانہ کی سیر: سچا سودا",
+  "thumb_ur": "چوہڑکانہ",
+  "place": "Chuhar Kana, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia (es), Chuharkana (renamed Farooqabad; Virk villages; 2010 estimate)",
+    "url": "https://es.wikipedia.com/wiki/Chuharkana"
+   },
+   {
+    "name": "Wikipedia, Farooqabad (Sacha Sauda pilgrims)",
+    "url": "https://en.wikipedia.org/wiki/Farooqabad"
+   },
+   {
+    "name": "Wikipedia, Sheikhupura District (2023: 4,049,418)",
+    "url": "https://en.wikipedia.org/wiki/Sheikhupura_District"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "سچا سودا",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"people seen from far sharing food under a tree, painting style, morning\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک پرانی کہانی ہے کہ ایک نوجوان کو کاروبار کے لیے کچھ پیسے دیے گئے۔ اور اس نے وہ پیسے بھوکوں کو کھانا کھلانے پر لگا دیے۔",
+        "hi": "एक पुरानी कहानी है कि एक नौजवान को कारोबार के लिए कुछ पैसे दिए गए। और उसने वह पैसे भूखों को खाना खिलाने पर लगा दिए।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"white gurdwara domes in soft light\", \"people\": false, \"label\": \"سچا سودا\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور کہا، یہی سچا سودا ہے۔",
+        "hi": "और कहा, यही सच्चा सौदा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town among rice fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے چوہڑکانہ کی سیر پر، جو اب فاروق آباد کہلاتا ہے۔",
+        "hi": "आज हम चलेंगे चूहड़काना की सैर पर, जो अब फ़ारूक़ाबाद कहलाता है।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "31.72,73.83",
+        "چوہڑکانہ",
+        "PAK",
+        "شیخوپورہ@31.71,73.98",
+        "ننکانہ صاحب@31.45,73.71",
+        "سانگلہ ہل@31.71,73.38"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "چوہڑکانہ پنجاب کے ضلع شیخوپورہ کا ایک قصبہ ہے۔ پنجاب حکومت نے بعد میں اس کا نام فاروق آباد رکھا۔",
+        "hi": "चूहड़काना पंजाब के ज़िले शेख़ूपुरा का एक क़स्बा है। पंजाब हुकूमत ने बाद में इसका नाम फ़ारूक़ाबाद रखा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"~77,734 (2010)\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک پرانے اندازے کے مطابق دو ہزار دس میں یہاں تقریباً اٹھہتر ہزار لوگ تھے۔",
+        "hi": "एक पुराने अंदाज़े के मुताबिक़ दो हज़ार दस में यहाँ तक़रीबन अठहत्तर हज़ार लोग थे।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages among rice fields, aerial\", \"people\": false, \"stamp\": \"4,049,418\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پورے شیخوپورہ ضلع کی آبادی تقریباً چالیس لاکھ ہے۔",
+        "hi": "और पूरे शेख़ूपुरा ज़िले की आबादी तक़रीबन चालीस लाख है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "گوردوارہ سچا سودا",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"gurdwara complex with white domes and a pool\", \"people\": false, \"label\": \"Sacha Sauda\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "فاروق آباد کے علاقے میں سکھوں کا مقدس مقام سچا سودا ہے، جو اسی پرانی کہانی سے جڑا ہے۔",
+        "hi": "फ़ारूक़ाबाद के इलाक़े में सिखों का मुक़द्दस मक़ाम सच्चा सौदा है, जो इसी पुरानी कहानी से जुड़ा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"pilgrims seen from far walking into a gurdwara\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دنیا بھر سے سکھ یاتری یہاں آتے ہیں۔",
+        "hi": "दुनिया भर से सिख यात्री यहाँ आते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old village with mud houses, sepia\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق یہ قصبہ شیخوپورہ کے ان تقریباً ڈیڑھ سو گاؤں میں سے ایک تھا جہاں ورک جٹ آباد تھے۔",
+        "hi": "एक ज़रिये के मुताबिक़ यह क़स्बा शेख़ूपुरा के उन तक़रीबन डेढ़ सौ गाँव में से एक था जहाँ विर्क जट आबाद थे।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "31.72,73.83",
+        "چوہڑکانہ",
+        "PAK",
+        "شیخوپورہ@31.71,73.98",
+        "ننکانہ صاحب@31.45,73.71",
+        "سانگلہ ہل@31.71,73.38"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، قریب کے ننکانہ صاحب کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, क़रीब के ननकाना साहिब की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "چاول کا علاقہ",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"rice paddies with farmers seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شیخوپورہ کا یہ علاقہ چاول کی کاشت کے لیے مشہور ہے۔",
+        "hi": "शेख़ूपुरा का यह इलाक़ा चावल की काश्त के लिए मशहूर है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small railway station with a train\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "قصبہ آس پاس کے گاؤں کا بازار ہے، جہاں سے چاول اور گندم منڈی جاتے ہیں۔",
+        "hi": "क़स्बा आस पास के गाँव का बाज़ार है, जहाँ से चावल और गेहूँ मंडी जाते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ چوہڑکانہ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"gurdwara domes at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک قصبہ جس کی پہچان ایک سچے سودے کی کہانی ہے۔",
+        "hi": "एक क़स्बा जिसकी पहचान एक सच्चे सौदे की कहानी है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا چوہڑکانہ۔",
+        "hi": "यह था चूहड़काना।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 171,
+  "category": "Pakistan",
+  "words": 206,
+  "minutes": 1.6
+ },
  "46": {
   "title": "Chunian ki Sair: Insaan ka Lagaya Jangal | چونیاں کی سیر: انسان کا لگایا جنگل",
   "title_ur": "چونیاں کی سیر: انسان کا لگایا جنگل",
@@ -12246,6 +12534,299 @@
   "category": "Pakistan",
   "words": 269,
   "minutes": 2.2
+ },
+ "172": {
+  "title": "Darya Khan ki Sair: Darya ke Naam ka Shehar | دریا خان کی سیر: دریا کے نام کا شہر",
+  "title_ur": "دریا خان کی سیر: دریا کے نام کا شہر",
+  "thumb_ur": "دریا خان",
+  "place": "Darya Khan, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Darya Khan (railway; 1928 school; 1972; 2023: 68,622)",
+    "url": "https://en.wikipedia.org/wiki/Darya_Khan"
+   },
+   {
+    "name": "CityPopulation.de, Darya Khan tehsil (2023: 421,309)",
+    "url": "https://www.citypopulation.de/en/pakistan/punjab/admin/bhakkar/70404__darya_khan"
+   },
+   {
+    "name": "Wikipedia, Bhakkar District",
+    "url": "https://en.wikipedia.org/wiki/Bhakkar_District"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "دریا کے نام کا شہر",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"wide river with sandbanks at sunrise\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دریائے سندھ کا مغربی کنارہ۔ اور ایک شہر، جس کے نام میں ہی دریا ہے۔",
+        "hi": "दरियाए सिंध का मग़रिबी किनारा। और एक शहर, जिसके नाम में ही दरिया है।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old railway station, sepia\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انگریزوں کے دور میں یہاں ریل پہنچی، اور قصبہ بڑھنے لگا۔",
+        "hi": "अंग्रेज़ों के दौर में यहाँ रेल पहुँची, और क़स्बा बढ़ने लगा।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town near a wide river, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے دریا خان کی سیر پر۔",
+        "hi": "आज हम चलेंगे दरिया ख़ान की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "31.79,71.10",
+        "دریا خان",
+        "PAK",
+        "بھکر@31.63,71.06",
+        "ڈی آئی خان@31.83,70.90",
+        "پہاڑپور@32.10,70.97"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دریا خان پنجاب کے ضلع بھکر میں، دریائے سندھ کے قریب، تحصیل دریا خان کا صدر مقام ہے۔",
+        "hi": "दरिया ख़ान पंजाब के ज़िले भक्कर में, दरियाए सिंध के क़रीब, तहसील दरिया ख़ान का सदर मक़ाम है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"68,622\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ساڑھے اڑسٹھ ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन साढ़े अड़सठ हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "31.79,71.10",
+        "دریا خان",
+        "PAK",
+        "بھکر@31.63,71.06",
+        "ڈی آئی خان@31.83,70.90",
+        "پہاڑپور@32.10,70.97"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو بہتر میں یہ تقریباً ساڑھے سولہ ہزار تھی۔ یعنی پچاس سال میں چار گنا۔",
+        "hi": "उन्नीस सौ बहत्तर में यह तक़रीबन साढ़े सोलह हज़ार थी। यानी पचास साल में चार गुना।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages among fields, aerial\", \"people\": false, \"stamp\": \"421,309\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پوری تحصیل کی آبادی تقریباً چار لاکھ اکیس ہزار ہے۔",
+        "hi": "और पूरी तहसील की आबादी तक़रीबन चार लाख इक्कीस हज़ार है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ریل اور اسکول",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"steam train arriving at a small station, sepia\", \"people\": false, \"label\": \"North-Western Railway\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انگریزوں نے یہاں نارتھ ویسٹرن ریلوے کی لائن پر ایک اسٹیشن بنایا۔",
+        "hi": "अंग्रेज़ों ने यहाँ नॉर्थ वेस्टर्न रेलवे की लाइन पर एक स्टेशन बनाया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old school building with arches, sepia\", \"people\": false, \"stamp\": \"1928\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور انیس سو اٹھائیس میں لڑکوں کا ایک سیکنڈری اسکول۔",
+        "hi": "और उन्नीस सौ अट्ठाईस में लड़कों का एक सेकंडरी स्कूल।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "31.79,71.10",
+        "دریا خان",
+        "PAK",
+        "بھکر@31.63,71.06",
+        "ڈی آئی خان@31.83,70.90",
+        "پہاڑپور@32.10,70.97"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، بھکر شہر کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, भक्कर शहर की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "تھل اور دریا",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"sand dunes on one side, green fields on the other, aerial\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بھکر ضلع کا ایک حصہ تھل کا ریتلا علاقہ ہے، اور دوسرا دریا کے کنارے کی زرخیز زمین۔",
+        "hi": "भक्कर ज़िले का एक हिस्सा थल का रेतीला इलाक़ा है, और दूसरा दरिया के किनारे की ज़रख़ेज़ ज़मीन।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"chickpea field with farmers seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں چنا، گندم اور گنا اگتا ہے۔",
+        "hi": "यहाँ चना, गेहूँ और गन्ना उगता है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ دریا خان",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"river at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جو دریا کے نام پر ہے، اور دریا کے ساتھ جیتا ہے۔",
+        "hi": "एक शहर जो दरिया के नाम पर है, और दरिया के साथ जीता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا دریا خان۔",
+        "hi": "यह था दरिया ख़ान।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"river road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 172,
+  "category": "Pakistan",
+  "words": 182,
+  "minutes": 1.5
  },
  "106": {
   "title": "Daska ki Sair: Kisanon ke Auzar | ڈسکہ کی سیر: کسانوں کے اوزار",
