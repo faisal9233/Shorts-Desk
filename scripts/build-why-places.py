@@ -5,8 +5,8 @@
 Topics: every populated place in Natural Earth (public domain), plus EXTRA places it lacks. Pakistan comes first
 (Pakpattan #1, Lahore #2, Karachi #3, ...), then every other Pakistani town of 15,000 people or more from
 scripts/why-pakistan-more.json (GeoNames, CC BY 4.0, via the geonamescache package), largest first,
-then every city of Asia, then Europe, Africa, North America, South America and Oceania. Inside each continent the
-capitals and world cities come first, then the rest by population. Each topic is "City, Country"; the country is
+then every city of Asia, then Europe, Africa, North America, South America and Oceania. Inside each continent it goes
+country by country, nearest to Pakistan first; inside a country the capital comes first, then the rest by population. Each topic is "City, Country"; the country is
 its playlist. scripts/why-continents.json gives each Natural Earth country its continent.
 
 Episodes: every src/lib/why/places/<name>.json with a "place" that matches a topic ("Lahore, Pakistan").
@@ -41,6 +41,14 @@ def load():
     with urllib.request.urlopen(URL, timeout=120) as r: return json.loads(r.read())
 
 
+def distance(a, b):
+    """Great-circle distance in km."""
+    import math
+    la1, lo1, la2, lo2 = map(math.radians, (a["lat"], a["lon"], b["lat"], b["lon"]))
+    h = math.sin((la2 - la1) / 2) ** 2 + math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2
+    return 12742 * math.asin(math.sqrt(h))
+
+
 def topics():
     rows, seen = [], set()
     for f in load()["features"]:
@@ -61,10 +69,16 @@ def topics():
     more_pk = [{"name": r["name"], "country": "Pakistan", "pop": r["pop"], "lat": r["lat"], "lon": r["lon"]}
                for r in sorted(more, key=lambda r: -r["pop"]) if r["name"] not in have]
     ordered = first + rest_pk + more_pk
+    home = next(r for r in rows if r["country"] == "Pakistan" and r["capital"])
     for name in ORDER:
         part = [r for r in rows if r["country"] != "Pakistan" and continent.get(r["country"]) == name]
-        ordered += sorted((r for r in part if r["capital"] or r["world"]), key=lambda r: -r["pop"])
-        ordered += sorted((r for r in part if not (r["capital"] or r["world"])), key=lambda r: -r["pop"])
+        # Country by country, nearest to Pakistan first (by the country's capital, or its largest city);
+        # inside a country the capital first, then every other city, largest first.
+        by_country = {}
+        for r in part: by_country.setdefault(r["country"], []).append(r)
+        def anchor(cities): return next((r for r in cities if r["capital"]), max(cities, key=lambda r: r["pop"]))
+        for country in sorted(by_country, key=lambda c: (distance(home, anchor(by_country[c])), c)):
+            ordered += sorted(by_country[country], key=lambda r: (not r["capital"], -r["pop"]))
     return [{"no": i + 1, "title": f"{SHOWN.get((r['name'], r['country']), r['name'])}, {r['country']}", "category": r["country"], "lat": r["lat"], "lon": r["lon"]} for i, r in enumerate(ordered)]
 
 

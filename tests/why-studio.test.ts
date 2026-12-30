@@ -77,7 +77,10 @@ describe("Everyday Why topics and scripts", () => {
     expect(whyEpisodeFor(3)?.place).toBe("Karachi, Pakistan");
     const firstAbroad = WHY_TOPICS.findIndex((topic) => topic.category !== "Pakistan");
     expect(WHY_TOPICS.slice(firstAbroad).findIndex((topic) => topic.category === "Pakistan")).toBe(-1);
-    expect(["Japan", "India", "China", "Bangladesh", "Indonesia"]).toContain(WHY_TOPICS[firstAbroad].category);
+    // Asia goes country by country, nearest first: Afghanistan, with Kabul (its capital) first.
+    expect(WHY_TOPICS[firstAbroad].title).toBe("Kabul, Afghanistan");
+    const countries = WHY_TOPICS.slice(firstAbroad, firstAbroad + 1745).map((topic) => topic.category);
+    expect(countries.filter((c, i) => c !== countries[i - 1]).length).toBe(new Set(countries).size); // each country in one block
     for (const line of lines) {
       expect(line.ur).toMatch(/[\u0600-\u06ff]/);
       expect(line.hi).toMatch(/[\u0900-\u097f]/);
