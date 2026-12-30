@@ -5002,6 +5002,853 @@
   "words": 938,
   "minutes": 7.5
  },
+ "25": {
+  "title": "Gujrat ki Sair: Sohni aur Pankhon ka Shehar | گجرات کی سیر: سوہنی اور پنکھوں کا شہر",
+  "title_ur": "گجرات کی سیر: سوہنی اور پنکھوں کا شہر",
+  "thumb_ur": "گجرات: کچا گھڑا",
+  "place": "Gujrat, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Gujrat, Pakistan (2023: 574,240)",
+    "url": "https://en.wikipedia.org/wiki/Gujrat,_Pakistan"
+   },
+   {
+    "name": "Wikipedia, Gujrat District (2023: 3,219,375)",
+    "url": "https://en.wikipedia.org/wiki/Gujrat_District"
+   },
+   {
+    "name": "CityPopulation.de, Gujrat District",
+    "url": "https://www.citypopulation.de/en/pakistan/punjab/admin/709__gujrat"
+   },
+   {
+    "name": "Wikipedia, Gujrat Fort (chronogram; dates vary)",
+    "url": "https://en.wikipedia.org/wiki/Gujrat_Fort"
+   },
+   {
+    "name": "PakHeritage, Gujrat Fort",
+    "url": "https://pakheritage.org/gujrat-fort/"
+   },
+   {
+    "name": "District Government Gujrat, Our history (Jahangir; Mela Shah Jahangir)",
+    "url": "https://gujrat.punjab.gov.pk/node/107"
+   },
+   {
+    "name": "Wikipedia, Sohni Mahiwal",
+    "url": "https://en.wikipedia.org/wiki/Sohni_Mahiwal"
+   },
+   {
+    "name": "World History Encyclopedia, Battle of Chillianwala (13 Jan 1849)",
+    "url": "https://www.worldhistory.org/article/2140/battle-of-chillianwala"
+   },
+   {
+    "name": "Wikipedia, Battle of Gujrat (21 Feb 1849)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Gujrat"
+   },
+   {
+    "name": "National Army Museum, Second Sikh War",
+    "url": "https://www.nam.ac.uk/explore/second-sikh-war"
+   },
+   {
+    "name": "Dawn, Fan manufacturing hub",
+    "url": "https://www.dawn.com/news/1199495/fan-manufacturing-hub"
+   },
+   {
+    "name": "State Bank of Pakistan, Fan industry report",
+    "url": "https://www.sbp.org.pk/departments/ihfd/Sub-Segment%20Booklets/Fan%20Industry%20Report.pdf"
+   },
+   {
+    "name": "TDAP, Report on wooden furniture (2023)",
+    "url": "https://tdap.gov.pk/wp-content/uploads/2023/10/Report-on-Wooden-Furniture-Updated-on-17-Oct-2023.pdf"
+   },
+   {
+    "name": "The News, Pottery industry on brink of collapse",
+    "url": "https://www.thenews.com.pk/print/1215640-pottery-industry-on-brink-of-collapse"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "کچا گھڑا",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"dark river at night with moonlight on fast waves, mysterious\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "رات کا اندھیرا ہے، اور دریائے چناب کی لہریں تیز ہیں۔",
+        "hi": "रात का अंधेरा है, और दरियाए चनाब की लहरें तेज़ हैं।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"silhouette of a woman seen from far behind holding a clay pot at a riverbank at night\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک لڑکی مٹی کا گھڑا لے کر دریا میں اترتی ہے، دوسرے کنارے تک جانے کے لیے۔",
+        "hi": "एक लड़की मिट्टी का घड़ा ले कर दरिया में उतरती है, दूसरे किनारे तक जाने के लिए।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"rows of ceiling fans being assembled in a workshop, warm light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ سوہنی کی کہانی ہے، اور اس کی جڑیں جس شہر سے جڑی ہیں، وہ آج پنکھوں اور فرنیچر کا شہر ہے۔",
+        "hi": "यह सोहनी की कहानी है, और इसकी जड़ें जिस शहर से जुड़ी हैं, वह आज पंखों और फ़र्नीचर का शहर है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a punjabi city with fields and a river nearby, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے گجرات کی سیر پر۔",
+        "hi": "आज हम चलेंगे गुजरात की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.57,74.08",
+        "گجرات",
+        "PAK",
+        "لاہور@31.55,74.34",
+        "جہلم@32.93,73.73",
+        "چلیانوالہ@32.66,73.60"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ گجرات پاکستان کے پنجاب میں ہے، بھارت کی ریاست گجرات نہیں۔ دونوں کے نام ملتے جلتے ہیں، مگر یہ الگ جگہیں ہیں۔",
+        "hi": "यह गुजरात पाकिस्तान के पंजाब में है, भारत की रियासत गुजरात नहीं। दोनों के नाम मिलते जुलते हैं, मगर यह अलग जगहें हैं।"
+       },
+       {
+        "ur": "یہ شہر دو بڑے دریاؤں، جہلم اور چناب کے بیچ کی زمین پر ہے۔",
+        "hi": "यह शहर दो बड़े दरियाओं, जेहलम और चनाब के बीच की ज़मीन पर है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy grand trunk road with colorful trucks and buses, aerial, afternoon\", \"people\": false, \"label\": \"G.T. Road\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "لاہور سے پشاور جانے والی جی ٹی روڈ بھی اسی شہر سے گزرتی ہے۔",
+        "hi": "लाहौर से पेशावर जाने वाली जी टी रोड भी इसी शहर से गुज़रती है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy city chowk with traffic and shops, people seen from far, afternoon\", \"people\": true, \"stamp\": \"574,240\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً پانچ لاکھ چوہتر ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन पाँच लाख चौहत्तर हज़ार थी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"green wheat fields with village houses and a canal, morning\", \"people\": false, \"stamp\": \"3,219,375\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پورے ضلع میں تقریباً بتیس لاکھ لوگ رہتے ہیں۔",
+        "hi": "और पूरे ज़िले में तक़रीबन बत्तीस लाख लोग रहते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.57,74.08",
+        "گجرات",
+        "PAK",
+        "لاہور@31.55,74.34",
+        "جہلم@32.93,73.73",
+        "چلیانوالہ@32.66,73.60"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ضلع میں کھاریاں اور سرائے عالمگیر جیسے قصبے بھی ہیں۔",
+        "hi": "ज़िले में खारियाँ और सराय आलमगीर जैसे क़स्बे भी हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"large modern houses in a village among green fields, aerial, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس علاقے کے بہت سے لوگ یورپ اور دوسرے ملکوں میں کام کرتے ہیں، اور گاؤں میں ان کے بنائے بڑے بڑے گھر نظر آتے ہیں۔",
+        "hi": "इस इलाक़े के बहुत से लोग यूरोप और दूसरे मुल्कों में काम करते हैं, और गाँव में उनके बनाए बड़े बड़े घर नज़र आते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"government building with a clock tower and trees, daylight\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج گجرات ایک ڈویژن کا صدر مقام بھی ہے۔",
+        "hi": "आज गुजरात एक डिवीज़न का सदर मक़ाम भी है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "اکبر کا قلعہ",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient mound with pottery shards in a field, soft light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک روایت کے مطابق یہ علاقہ بہت پرانا ہے، اور اسے صدیوں پہلے آباد کیا گیا۔",
+        "hi": "एक रिवायत के मुताबिक़ यह इलाक़ा बहुत पुराना है, और इसे सदियों पहले आबाद किया गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mughal emperor's procession seen from far with elephants, painting style\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مگر شہر کی موجودہ شکل مغل بادشاہ اکبر کے دور میں بنی۔",
+        "hi": "मगर शहर की मौजूदा शक्ल मुग़ल बादशाह अकबर के दौर में बनी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old brick fort gate with arches in an old city, afternoon light\", \"people\": false, \"label\": \"گجرات\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اکبر نے یہاں ایک قلعہ بنوایا، اور گوجر لوگوں کو یہاں بسایا۔ اسی سے نام پڑا، گجرات۔",
+        "hi": "अकबर ने यहाँ एक क़िला बनवाया, और गूजर लोगों को यहाँ बसाया। इसी से नाम पड़ा, गुजरात।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"herders seen from far with cattle on a dusty plain at sunset, painting style\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گوجر پرانے زمانے سے مویشی پالنے والے لوگ تھے، اور ان کے نام پر اس خطے میں کئی جگہیں ہیں۔",
+        "hi": "गूजर पुराने ज़माने से मवेशी पालने वाले लोग थे, और उनके नाम पर इस ख़ित्ते में कई जगहें हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"persian calligraphy verse on an old stone, close up, side light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "قلعے کی تعمیر کی تاریخ ایک فارسی مصرعے میں چھپی ہے۔ 'گجرات بسائی اکبر آباد'۔",
+        "hi": "क़िले की तामीर की तारीख़ एक फ़ारसी मिसरे में छुपी है। 'गुजरात बसाई अकबराबाद'।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.57,74.08",
+        "گجرات",
+        "PAK",
+        "لاہور@31.55,74.34",
+        "جہلم@32.93,73.73",
+        "چلیانوالہ@32.66,73.60"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس مصرعے کے حروف کے عدد جوڑنے سے پندرہ سو اسی کا سال نکلتا ہے، اگرچہ کچھ ذرائع اور تاریخیں بھی بتاتے ہیں۔",
+        "hi": "इस मिसरे के हुरूफ़ के अदद जोड़ने से पंद्रह सौ अस्सी का साल निकलता है, अगरचे कुछ ज़राए और तारीख़ें भी बताते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"narrow old city lanes around old brick walls, people seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج قلعے کا بہت کم حصہ بچا ہے، مگر پرانے شہر کی گلیاں اب بھی اسی کے گرد بنی ہیں۔",
+        "hi": "आज क़िले का बहुत कम हिस्सा बचा है, मगर पुराने शहर की गलियाँ अब भी इसी के गिर्द बनी हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "بادشاہ کا راز",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"royal caravan seen from far descending from green mountains, painting style\", \"people\": true, \"stamp\": \"1627\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سولہ سو ستائیس میں مغل بادشاہ جہانگیر کشمیر سے واپس آ رہا تھا۔",
+        "hi": "सोलह सौ सत्ताईस में मुग़ल बादशाह जहांगीर कश्मीर से वापस आ रहा था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"empty royal tent at dusk with lamps, sad mood\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "راستے میں اس کا انتقال ہو گیا۔",
+        "hi": "रास्ते में उसका इंतक़ाल हो गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"guards seen from far standing silently outside a tent at night\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پنجاب حکومت کی ویب سائٹ کے مطابق یہ خبر کچھ دیر کے لیے چھپائی گئی، تاکہ کوئی بغاوت نہ ہو۔",
+        "hi": "पंजाब हुकूमत की वेबसाइट के मुताबिक़ यह ख़बर कुछ देर के लिए छुपाई गई, ताकि कोई बग़ावत न हो।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.57,74.08",
+        "گجرات",
+        "PAK",
+        "لاہور@31.55,74.34",
+        "جہلم@32.93,73.73",
+        "چلیانوالہ@32.66,73.60"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور کہا جاتا ہے کہ اس کے جسم کے کچھ اندرونی حصے گجرات میں دفن کیے گئے، اور باقی جسم لاہور لے جایا گیا۔",
+        "hi": "और कहा जाता है कि उसके जिस्म के कुछ अंदरूनी हिस्से गुजरात में दफ़्न किए गए, और बाक़ी जिस्म लाहौर ले जाया गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"grand red sandstone mughal tomb with minarets in a garden, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جہانگیر کا مقبرہ آج لاہور کے پاس شاہدرہ میں ہے، جس کی سیر ہم لاہور کی قسط میں کر چکے ہیں۔",
+        "hi": "जहांगीर का मक़बरा आज लाहौर के पास शाहदरा में है, जिसकी सैर हम लाहौर की क़िस्त में कर चुके हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"village fair with stalls, swings and people seen from far, afternoon\", \"people\": true, \"label\": \"میلہ شاہ جہانگیر\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج بھی اس یاد میں یہاں ہر سال ایک میلہ لگتا ہے، جسے میلہ شاہ جہانگیر کہتے ہیں۔",
+        "hi": "आज भी इस याद में यहाँ हर साल एक मेला लगता है, जिसे मेला शाह जहांगीर कहते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"colorful sweets stall at a village fair, close up, warm light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "میلے میں کشتی، جھولے، مٹھائیاں اور لوک گیت ہوتے ہیں، اور آس پاس کے گاؤں سے لوگ آتے ہیں۔",
+        "hi": "मेले में कुश्ती, झूले, मिठाइयाँ और लोक गीत होते हैं, और आस पास के गाँव से लोग आते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "سوہنی مہینوال",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"potter's wheel spinning with wet clay, hands of an old man, close up\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کہانی کے مطابق سوہنی گجرات کے ایک کمہار کی بیٹی تھی۔",
+        "hi": "कहानी के मुताबिक़ सोहनी गुजरात के एक कुम्हार की बेटी थी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"painted clay pots with floral designs drying in the sun, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "وہ خود بھی برتنوں پر خوبصورت نقش بناتی تھی، اور اس کے باپ کے برتن دور دور تک مشہور تھے۔",
+        "hi": "वह ख़ुद भी बर्तनों पर ख़ूबसूरत नक़्श बनाती थी, और उसके बाप के बर्तन दूर दूर तक मशहूर थे।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"young man seen from far behind herding buffaloes along a river, sunset\", \"people\": true, \"label\": \"مہینوال\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بخارا سے ایک تاجر آیا، جو اس کی محبت میں یہیں رہ گیا، اور بھینسیں چرانے لگا۔ لوگ اسے مہینوال کہنے لگے۔",
+        "hi": "बुख़ारा से एक ताजिर आया, जो उसकी मोहब्बत में यहीं रह गया, और भैंसें चराने लगा। लोग उसे महीनवाल कहने लगे।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"red bridal dupatta hanging in a dim room, sad\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مگر سوہنی کی شادی کسی اور سے کر دی گئی۔",
+        "hi": "मगर सोहनी की शादी किसी और से कर दी गई।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"clay pot floating on dark river water under moonlight\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر بھی وہ ہر رات ایک پکے ہوئے گھڑے کے سہارے چناب تیر کر مہینوال سے ملنے جاتی۔",
+        "hi": "फिर भी वह हर रात एक पके हुए घड़े के सहारे चनाब तैर कर महीनवाल से मिलने जाती।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"unbaked clay pot dissolving in water, close up, dramatic\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک رات کسی نے اس کا پکا گھڑا بدل کر کچا گھڑا رکھ دیا۔",
+        "hi": "एक रात किसी ने उसका पक्का घड़ा बदल कर कच्चा घड़ा रख दिया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"dark river surface with ripples fading, moonlight, sad\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گھڑا پانی میں گھل گیا، اور سوہنی دریا میں ڈوب گئی۔",
+        "hi": "घड़ा पानी में घुल गया, और सोहनी दरिया में डूब गई।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"folk singer seen from behind with a tumbi instrument under a tree, evening\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ ایک لوک کہانی ہے، اور اس کے کئی روپ ہیں۔ مگر آج بھی پنجاب میں یہ گیتوں میں زندہ ہے۔",
+        "hi": "यह एक लोक कहानी है, और इसके कई रूप हैं। मगर आज भी पंजाब में यह गीतों में ज़िंदा है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "دو لڑائیاں",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"painting style of two armies on a plain with smoke and banners, dramatic\", \"people\": true, \"stamp\": \"1849\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اٹھارہ سو انچاس میں گجرات کے علاقے میں دو بڑی لڑائیاں ہوئیں، انگریزوں اور سکھوں کے بیچ۔",
+        "hi": "अठारह सौ उनचास में गुजरात के इलाक़े में दो बड़ी लड़ाइयाँ हुईं, अंग्रेज़ों और सिखों के बीच।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.57,74.08",
+        "گجرات",
+        "PAK",
+        "لاہور@31.55,74.34",
+        "جہلم@32.93,73.73",
+        "چلیانوالہ@32.66,73.60"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پہلی، تیرہ جنوری کو چلیانوالہ میں۔ یہ بہت خونریز تھی، مگر اس میں کوئی واضح فاتح نہ بنا۔",
+        "hi": "पहली, तेरह जनवरी को चिलियांवाला में। यह बहुत ख़ूनरेज़ थी, मगर इसमें कोई वाज़ेह फ़ातेह न बना।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"tall old stone obelisk memorial in an open field, cloudy sky\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "چلیانوالہ میں آج بھی ایک یادگار کھڑی ہے، جو اس دن مارے گئے فوجیوں کی یاد دلاتی ہے۔",
+        "hi": "चिलियांवाला में आज भी एक यादगार खड़ी है, जो उस दिन मारे गए फ़ौजियों की याद दिलाती है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"cannons firing on an open field with smoke clouds, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دوسری، اکیس فروری کو گجرات کے پاس۔ اس میں انگریزوں کو فیصلہ کن فتح ملی۔",
+        "hi": "दूसरी, इक्कीस फ़रवरी को गुजरात के पास। इसमें अंग्रेज़ों को फ़ैसला कुन फ़तह मिली।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old colonial map of punjab with new borders, parchment\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی سال انگریزوں نے پورا پنجاب اپنی سلطنت میں شامل کر لیا۔",
+        "hi": "इसी साल अंग्रेज़ों ने पूरा पंजाब अपनी सल्तनत में शामिल कर लिया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"empty wide field at sunset with long grass moving in wind\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یوں گجرات کے میدان پنجاب کی تاریخ کا ایک بڑا موڑ بن گئے۔",
+        "hi": "यूँ गुजरात के मैदान पंजाब की तारीख़ का एक बड़ा मोड़ बन गए।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "پنکھوں کا شہر",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"rows of shiny new ceiling fans hanging in a showroom\", \"people\": false, \"label\": \"City of Fans\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج گجرات کو پنکھوں کا شہر کہا جاتا ہے۔",
+        "hi": "आज गुजरात को पंखों का शहर कहा जाता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"workers seen from behind assembling fan motors on a production line\", \"people\": true, \"stamp\": \"350+\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پاکستان میں بننے والے زیادہ تر پنکھے یہیں بنتے ہیں، اور یہاں ساڑھے تین سو سے زیادہ کارخانے ہیں۔",
+        "hi": "पाकिस्तान में बनने वाले ज़्यादा तर पंखे यहीं बनते हैं, और यहाँ साढ़े तीन सौ से ज़्यादा कारख़ाने हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"stacked boxes of fans in a warehouse ready for shipping\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں چھت کے پنکھے، پیڈسٹل پنکھے اور ایگزاسٹ پنکھے سب بنتے ہیں، اور یہ کئی ملکوں کو بھی بھیجے جاتے ہیں۔",
+        "hi": "यहाँ छत के पंखे, पेडेस्टल पंखे और एग्ज़ॉस्ट पंखे सब बनते हैं, और यह कई मुल्कों को भी भेजे जाते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"carpenter's hands carving a wooden chair leg, sawdust, warm light\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کا لکڑی کا فرنیچر بھی مشہور ہے۔ اس کے بھی ساڑھے تین سو سے زیادہ یونٹ ہیں۔",
+        "hi": "यहाँ का लकड़ी का फ़र्नीचर भी मशहूर है। इसके भी साढ़े तीन सौ से ज़्यादा यूनिट हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"intricately carved wooden bed headboard, close up, warm light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کے کاریگر ٹھوس لکڑی پر ہاتھ سے نقش و نگار بناتے ہیں، اور یہ ہنر نسلوں سے چلا آ رہا ہے۔",
+        "hi": "यहाँ के कारीगर ठोस लकड़ी पर हाथ से नक़्श ओ निगार बनाते हैं, और यह हुनर नस्लों से चला आ रहा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"abandoned pottery kiln with broken pots, dusty light, sad mood\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کبھی یہاں کے مٹی کے برتن بھی بہت مشہور تھے، مگر ایک رپورٹ کے مطابق اب ان کے زیادہ تر کارخانے بند ہو چکے ہیں۔",
+        "hi": "कभी यहाँ के मिट्टी के बर्तन भी बहुत मशहूर थे, मगर एक रिपोर्ट के मुताबिक़ अब इनके ज़्यादा तर कारख़ाने बंद हो चुके हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"close up of hands shaping clay on a wheel, warm light\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یوں سوہنی کے کمہار باپ کی کہانی سے لے کر آج تک، یہ شہر ہاتھ کے ہنر کا شہر رہا ہے۔",
+        "hi": "यूँ सोहनी के कुम्हार बाप की कहानी से ले कर आज तक, यह शहर हाथ के हुनर का शहर रहा है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ گجرات",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"river chenab at sunset with a clay pot on the bank\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جو اکبر نے بسایا، جہاں جہانگیر کا راز دفن ہے، اور جس کے پاس چناب سوہنی کی کہانی سناتا ہے۔",
+        "hi": "एक शहर जो अकबर ने बसाया, जहाँ जहांगीर का राज़ दफ़्न है, और जिसके पास चनाब सोहनी की कहानी सुनाता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"fan factory lights at night, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا گجرات۔",
+        "hi": "यह था गुजरात।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"road between green fields at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 25,
+  "category": "Pakistan",
+  "words": 816,
+  "minutes": 6.5
+ },
  "10": {
   "title": "Hyderabad ki Sair: Hawaon aur Churiyon ka Shehar | حیدرآباد کی سیر: ہواؤں اور چوڑیوں کا شہر",
   "title_ur": "حیدرآباد کی سیر: ہواؤں اور چوڑیوں کا شہر",
