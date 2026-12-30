@@ -3,7 +3,7 @@ import { getStore } from "@/lib/shorts/runtime";
 import { startWhyToday, whyTodayView, withWhy } from "@/lib/why/engine";
 import { whyEnv } from "@/lib/why/publish";
 
-/** The city series button: starts today's Everyday Why video only, from the next city with a written script. */
+/** The city series button: starts today's Dunya Ki Sair video only, from the next city with a written script. */
 export async function POST(request: Request) {
   const access = await guardAction(request);
   if (access instanceof Response) return access;

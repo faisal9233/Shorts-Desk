@@ -3,7 +3,7 @@ import { guardNavigation } from "@/lib/shorts/access";
 import { deskOriginFromRequest } from "@/lib/shorts/public-origin";
 import { ensureWhyChannel } from "@/lib/why/channel";
 
-/** Starts the Google connection for the Everyday Why channel (its own record, never the kids channel). */
+/** Starts the Google connection for the Dunya Ki Sair channel (its own record, never the kids channel). */
 export async function GET(request: Request) {
   const access = await guardNavigation(request);
   if (access instanceof Response) return access;

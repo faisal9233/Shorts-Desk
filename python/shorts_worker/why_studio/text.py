@@ -1,4 +1,4 @@
-"""Fonts and text for Everyday Why: Urdu (Noto Nastaliq, right to left) and Latin (Inter)."""
+"""Fonts and text for Dunya Ki Sair: Urdu (Noto Nastaliq, right to left) and Latin (Inter)."""
 import os
 from collections import OrderedDict
 

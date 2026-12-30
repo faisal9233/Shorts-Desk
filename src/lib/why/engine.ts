@@ -8,7 +8,7 @@ import { nextWrittenEpisode, WHY_TOPICS, whyEpisodeFor, whyTopicByNo, writtenScr
 import { whyMeta, withPhotoCredits } from "./meta";
 
 /**
- * Everyday Why's daily work. It mirrors the kids studio (one video a day, made on the laptop, uploaded to
+ * Dunya Ki Sair's daily work. It mirrors the kids studio (one video a day, made on the laptop, uploaded to
  * YouTube and Facebook) but keeps its own database, its own topics and one extra rule: a finished video
  * waits for the owner's OK until the owner turns on automatic publishing.
  */
@@ -25,8 +25,8 @@ export const WHY_AGENTS: readonly WhyAgent[] = [
   { id: "animation", name: "Animation Agent", role: "Draws the diagrams and Urdu captions and renders 1920x1080.", minutes: 45 },
   { id: "quality", name: "Quality Agent", role: "Checks length (8+ minutes), sound level and picture; cuts the Short.", minutes: 3 },
   { id: "review", name: "Owner Review", role: "Waits for your OK before the upload, until auto-publish is on.", minutes: 1 },
-  { id: "youtube", name: "YouTube Agent", role: "Uploads to the Everyday Why channel (not made for kids).", minutes: 5 },
-  { id: "facebook", name: "Facebook Agent", role: "Posts the video on the Everyday Why page.", minutes: 5 },
+  { id: "youtube", name: "YouTube Agent", role: "Uploads to the Dunya Ki Sair channel (not made for kids).", minutes: 5 },
+  { id: "facebook", name: "Facebook Agent", role: "Posts the video on the Dunya Ki Sair page.", minutes: 5 },
   { id: "marketing", name: "Marketing Agent", role: "Adds the playlist, the Short and the real chapters.", minutes: 5 },
 ];
 const BY_ID = new Map(WHY_AGENTS.map((agent) => [agent.id, agent]));
@@ -208,12 +208,12 @@ function setTopic(db: StudioDb, no: number, status: "in_progress" | "done", runI
 export function startWhyToday(db: StudioDb, env: WhyEnv, now = new Date()): { run: WhyRun | null; duplicate: boolean; message: string } {
   const key = dayKey(now);
   const existing = whyRunForDay(db, key);
-  if (existing) return { run: existing, duplicate: true, message: "Everyday Why: today's video is already in progress." };
+  if (existing) return { run: existing, duplicate: true, message: "Dunya Ki Sair: today's video is already in progress." };
   const topic = nextWhyTopic(db);
-  if (!topic) return { run: null, duplicate: false, message: "Everyday Why: every topic is finished. Add more topics." };
+  if (!topic) return { run: null, duplicate: false, message: "Dunya Ki Sair: every topic is finished. Add more topics." };
   const episode = whyEpisodeFor(topic.no);
   if (!episode) {
-    return { run: null, duplicate: false, message: `Everyday Why: topic #${topic.no} (${topic.title}) has no written script yet, so no video was started. Ask for the next scripts.` };
+    return { run: null, duplicate: false, message: `Dunya Ki Sair: topic #${topic.no} (${topic.title}) has no written script yet, so no video was started. Ask for the next scripts.` };
   }
   const id = randomUUID();
   db.prepare("INSERT INTO runs (id, day_key, topic_no, status, started_at) VALUES (?, ?, ?, 'working', ?)").run(id, key, topic.no, now.toISOString());
@@ -228,7 +228,7 @@ export function startWhyToday(db: StudioDb, env: WhyEnv, now = new Date()): { ru
   setStep(db, id, "voice", "waiting", env.workerOnline ? "Queued for the laptop." : "Waiting for the laptop to come online.", now);
   setStep(db, id, "review", "waiting", autoPublish(db) ? "Automatic publishing is on." : "After the quality check, the video waits for your OK.", now);
   writeWhyReport(db, id);
-  return { run: getWhyRun(db, id), duplicate: false, message: `Everyday Why: started #${topic.no} ${topic.title}.` };
+  return { run: getWhyRun(db, id), duplicate: false, message: `Dunya Ki Sair: started #${topic.no} ${topic.title}.` };
 }
 
 export type WhyJob = { runId: string; day: string; topic: WhyTopic; episode: WhyEpisode; meta?: VideoMeta; next?: { ur: string; hi: string } };
@@ -336,8 +336,8 @@ export function applyWhyUpdate(db: StudioDb, env: WhyEnv, update: WhyUpdate, now
       setStep(db, run.id, "review", "blocked", reviewMessage(run.id), now);
       for (const agent of ["youtube", "facebook"] as const) setStep(db, run.id, agent, "blocked", "Waiting for your OK on the Home page.", now);
     }
-    if (!env.youtubeConnected) setStep(db, run.id, "youtube", "blocked", "The video is ready, but the Everyday Why channel is not connected.", now);
-    if (!env.facebookConnected) setStep(db, run.id, "facebook", "blocked", "The video is ready, but the Everyday Why page is not connected.", now);
+    if (!env.youtubeConnected) setStep(db, run.id, "youtube", "blocked", "The video is ready, but the Dunya Ki Sair channel is not connected.", now);
+    if (!env.facebookConnected) setStep(db, run.id, "facebook", "blocked", "The video is ready, but the Dunya Ki Sair page is not connected.", now);
   }
   settle(db, run.id, now);
   return { ok: true as const, run: getWhyRun(db, run.id) };
@@ -378,7 +378,7 @@ export function writeWhyReport(db: StudioDb, runId: string) {
   const topic = whyTopicByNo(run.topicNo);
   const steps = whyStepsOf(db, runId);
   const lines = [
-    `Everyday Why report for ${run.dayKey}`,
+    `Dunya Ki Sair report for ${run.dayKey}`,
     `Topic #${run.topicNo}: ${topic?.title || "Unknown"} (${topic?.category || ""})`,
     `Progress: ${whyProgress(steps).percent}% done.`,
     "",
@@ -402,7 +402,7 @@ export function whyCounts(db: StudioDb) {
   };
 }
 
-/** The small, client-safe shape of Everyday Why's day. */
+/** The small, client-safe shape of Dunya Ki Sair's day. */
 export function whyTodayView(db: StudioDb, now = new Date()) {
   const run = whyRunForDay(db, dayKey(now));
   const steps = run ? whyStepsOf(db, run.id) : null;

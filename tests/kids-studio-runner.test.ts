@@ -100,7 +100,7 @@ describe("laptop side", () => {
     expect(second.body?.runs).toEqual([{ runId: "run-1", day: "2026-12-13", topicNo: 7, state: "rendering" }]);
   });
 
-  it("pauses an Everyday Why render when the kids video is due, and the paused render resumes without counting as a failure", async () => {
+  it("pauses an Dunya Ki Sair render when the kids video is due, and the paused render resumes without counting as a failure", async () => {
     const root = join(dir, "laptop");
     const whyRun = join(root, "data", "why-studio", "why-1");
     mkdirSync(whyRun, { recursive: true });
@@ -124,11 +124,11 @@ describe("laptop side", () => {
     });
     expect(desk.calls[0].body?.busy).toBe(false);
     expect(stopped).toEqual([777]);
-    expect(message).toContain("Everyday Why: paused");
+    expect(message).toContain("Dunya Ki Sair: paused");
     expect(message).toContain("started today's video");
     expect(JSON.parse(readFileSync(join(whyRun, "started.json"), "utf8")).paused).toBe(true);
 
-    // While the kids video renders, Everyday Why waits; once it is done, the paused run starts again with the same count.
+    // While the kids video renders, Dunya Ki Sair waits; once it is done, the paused run starts again with the same count.
     const why = fakeDesk([{ ok: true, job: null, missing: [] }, { ok: true, job: null, missing: [] }]);
     const waiting = await tickStudio({ deskUrl: "https://desk.example", token: TOKEN, root, fetchImpl: why.fetchImpl, spawnRender: () => 1, alive: (pid) => running.has(pid), profile: WHY_PROFILE, waitFor: [KIDS_PROFILE] });
     expect(waiting).toContain("waits while another studio renders");
@@ -141,7 +141,7 @@ describe("laptop side", () => {
     expect(started.starts).toBe(1);
   });
 
-  it("starts Everyday Why fresh once: the old test videos are deleted and never handed back to the desk", async () => {
+  it("starts Dunya Ki Sair fresh once: the old test videos are deleted and never handed back to the desk", async () => {
     const root = join(dir, "why-fresh");
     const old = join(root, "data", "why-studio", "lahore-test");
     mkdirSync(old, { recursive: true });
@@ -153,7 +153,7 @@ describe("laptop side", () => {
     writeFileSync(join(root, "data", "studio-reset.json"), JSON.stringify({ id: STUDIO_RESET_ID }));
     const desk = fakeDesk([{ ok: true, job: null, missing: [] }]);
     const message = await tickStudio({ deskUrl: "https://desk.example", token: TOKEN, root, fetchImpl: desk.fetchImpl, spawnRender: () => 1, alive: () => false, profile: WHY_PROFILE });
-    expect(message).toContain("Everyday Why: started fresh; removed 1 old run(s)");
+    expect(message).toContain("Dunya Ki Sair: started fresh; removed 1 old run(s)");
     expect(existsSync(old)).toBe(false);
     expect(existsSync(kids)).toBe(true); // the kids studio is never touched
     expect(studioResetDone(root, WHY_PROFILE)).toBe(true);

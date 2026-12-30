@@ -1,4 +1,4 @@
-"""The cinematic finish of Everyday Why: depth, light and texture laid over the drawn diagrams.
+"""The cinematic finish of Dunya Ki Sair: depth, light and texture laid over the drawn diagrams.
 
 Everything here is made on the laptop with numpy and Pillow; nothing is downloaded. The slow parts
 (the backdrop, the vignette, the grain, shapes and shading) are built once and reused, so

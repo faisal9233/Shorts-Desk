@@ -44,7 +44,7 @@ function step(runId: string, agent: string) {
   return whyStepsOf(db, runId).find((item) => item.agent === agent);
 }
 
-describe("Everyday Why topics and scripts", () => {
+describe("Dunya Ki Sair topics and scripts", () => {
   it("has at least 3000 unique topics, numbered in order", () => {
     expect(WHY_TOPICS.length).toBeGreaterThanOrEqual(3000);
     expect(new Set(WHY_TOPICS.map((topic) => topic.title.toLowerCase())).size).toBe(WHY_TOPICS.length);
@@ -108,7 +108,7 @@ describe("Everyday Why topics and scripts", () => {
   });
 });
 
-describe("Everyday Why daily run", () => {
+describe("Dunya Ki Sair daily run", () => {
   it("makes one video a day from the next topic and hands the laptop the written script", () => {
     const started = startWhyToday(db, ENV, DAY1);
     expect(started.run?.topicNo).toBe(1);
@@ -198,8 +198,8 @@ describe("Everyday Why daily run", () => {
   });
 });
 
-describe("Everyday Why on the laptop", () => {
-  it("asks its own desk routes and starts the Everyday Why renderer", async () => {
+describe("Dunya Ki Sair on the laptop", () => {
+  it("asks its own desk routes and starts the Dunya Ki Sair renderer", async () => {
     const root = join(dir, "laptop");
     const calls: string[] = [];
     const fetchImpl = (async (url: string) => {

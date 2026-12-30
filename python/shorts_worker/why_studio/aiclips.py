@@ -1,4 +1,4 @@
-"""AI video clips for Everyday Why, made on the laptop's own CPU (no paid service, no account).
+"""AI video clips for Dunya Ki Sair, made on the laptop's own CPU (no paid service, no account).
 
 Every "cine" shot in the script carries a prompt instead of a picture:
     {"prompt": "...", "people": true, "prompt2": "... (optional second clip for a long line)", "label"?, "stamp"?, "at"?}

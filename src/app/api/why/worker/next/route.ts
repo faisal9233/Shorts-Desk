@@ -18,7 +18,7 @@ const LaptopRun = z.object({
 
 const Ask = z.object({ busy: z.boolean(), runs: z.array(LaptopRun).max(40), resetAck: z.string().max(80).optional() }).passthrough();
 
-/** Everyday Why: the laptop reports the runs it keeps (the desk takes back any it forgot) and, when free, gets today's job. */
+/** Dunya Ki Sair: the laptop reports the runs it keeps (the desk takes back any it forgot) and, when free, gets today's job. */
 export async function POST(request: Request) {
   if (!workerAuthorized(request.headers.get("authorization"), process.env.WORKER_TOKEN)) return deskJson({ ok: false, message: "The worker token was not accepted." }, 401);
   const parsed = Ask.safeParse(await request.json().catch(() => null));

@@ -1,4 +1,4 @@
-"""Makes one Everyday Why video on the laptop and reports each step to the desk.
+"""Makes one Dunya Ki Sair video on the laptop and reports each step to the desk.
 
     python -m shorts_worker.why_studio.run --job data/why-studio/<run>/job.json
 

@@ -1,4 +1,4 @@
-"""Builds the Everyday Why topic list (places of the world) and its episodes.
+"""Builds the Dunya Ki Sair topic list (places of the world) and its episodes.
 
   python scripts/build-why-places.py
 

@@ -128,9 +128,9 @@ export type MarketingInstruction =
       videoId: string;
       videoUrl: string;
       video: { title: string; description: string; tags: string[]; hashtags: string[]; categoryId: string; defaultLanguage?: string };
-      /** Whether the Short is declared Made for Kids (the kids channel) or not (Everyday Why). */
+      /** Whether the Short is declared Made for Kids (the kids channel) or not (Dunya Ki Sair). */
       madeForKids?: boolean;
-      /** The words around the links in the final description (Everyday Why writes them in Urdu). */
+      /** The words around the links in the final description (Dunya Ki Sair writes them in Urdu). */
       labels?: { shortLabel?: string; moreLabel?: string; chaptersLabel?: string };
       playlist: { title: string; description: string };
       short: { title: string; description: string; tags: string[] } | null;

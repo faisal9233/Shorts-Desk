@@ -1,4 +1,4 @@
-"""Everyday Why: one long video (8 to 12 minutes, 1920x1080) from a written Urdu script.
+"""Dunya Ki Sair: one long video (8 to 12 minutes, 1920x1080) from a written Urdu script.
 
 Steps: narrate every sentence with Kokoro (voice hf_alpha, reading Devanagari), lay out the timeline,
 mix the original background music under the voice, draw every frame, encode, then check the result.
@@ -315,7 +315,7 @@ class WhyEpisode:
         top = 560 - block_height(d, text, 116, 980, 3) / 2
         draw_block(d, text, 1840, top, 116, V.YELLOW, 980, 3, align="right", stroke=6, stroke_fill=V.NAVY)
         d.rounded_rectangle((60, 60, 520, 150), radius=30, outline=V.ACC, width=4)
-        d.text((290, 105), "EVERYDAY WHY", font=font(46, False, "black"), fill=V.ACC, anchor="mm")
+        d.text((290, 105), "DUNYA KI SAIR", font=font(46, False, "black"), fill=V.ACC, anchor="mm")
         img.resize((1280, 720), Image.LANCZOS).save(out_path, optimize=True)
         return out_path
 
@@ -424,7 +424,7 @@ def draw_banner(d, title):
     d.rectangle((W - 22, BANNER_TOP + 12, W - 16, H - 12), fill=BANNER_GOLD)
     size = 28
     draw_block(d, title, W - 44, BANNER_TOP + (BANNER_H - line_height(size, True)) / 2 - 4, size, (240, 232, 218), W - 520, 1, align="right")
-    d.text((44, BANNER_TOP + BANNER_H / 2 + 1), "EVERYDAY WHY", font=font(24, False, "black"), fill=BANNER_GOLD, anchor="lm")
+    d.text((44, BANNER_TOP + BANNER_H / 2 + 1), "DUNYA KI SAIR", font=font(24, False, "black"), fill=BANNER_GOLD, anchor="lm")
 
 
 def draw_caption(d, text, bottom=1020):

@@ -1,4 +1,4 @@
-"""Everyday Why renderer checks that need no voice model and no video encoding."""
+"""Dunya Ki Sair renderer checks that need no voice model and no video encoding."""
 import json, os, sys, unittest
 
 import numpy as np

@@ -17,8 +17,8 @@ import { publishStudioRun } from "./uploaders";
 export const STUDIO_RESET_ID = "2026-12-15-lessons";
 
 /**
- * Everyday Why's fresh start: the first test videos (Lahore, Karachi) were made with the old look, so the laptop deletes
- * every Everyday Why run it keeps, once, and every city is made new with the new cuts, title banner and warm grade.
+ * Dunya Ki Sair's fresh start: the first test videos (Lahore, Karachi) were made with the old look, so the laptop deletes
+ * every Dunya Ki Sair run it keeps, once, and every city is made new with the new cuts, title banner and warm grade.
  */
 export const WHY_RESET_ID = "2026-12-30-new-city-look";
 
@@ -92,7 +92,7 @@ export type StudioProfile = { name: string; folder: string; module: string; api:
 
 export const KIDS_PROFILE: StudioProfile = { name: "Studio", folder: "studio", module: "shorts_worker.kids_studio.run", api: "/api/studio/worker", reset: true };
 export const WHY_PROFILE: StudioProfile = {
-  name: "Everyday Why",
+  name: "Dunya Ki Sair",
   folder: "why-studio",
   module: "shorts_worker.why_studio.run",
   api: "/api/why/worker",
@@ -106,7 +106,7 @@ export function studioFolder(root: string, profile: StudioProfile = KIDS_PROFILE
 }
 
 /**
- * Stops this studio's running render so another studio can go first (the kids video never waits for Everyday Why).
+ * Stops this studio's running render so another studio can go first (the kids video never waits for Dunya Ki Sair).
  * The run is marked paused: it starts again later and resumes, and the pause does not count as a failed start.
  */
 export function pauseStudio(root: string, profile: StudioProfile, alive: (pid: number) => boolean = processAlive, stop: (pid: number) => void = stopRender) {

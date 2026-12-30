@@ -3,7 +3,7 @@ import type { VideoMeta } from "@/lib/studio/content";
 import type { WhyEpisode, WhyTopic } from "./catalog";
 import { WHY_CHANNEL_NAME } from "./channel";
 
-/** Title, description, tags and hashtags for an Everyday Why video. The words come from the written script. */
+/** Title, description, tags and hashtags for an Dunya Ki Sair video. The words come from the written script. */
 
 export const WHY_HASHTAGS = ["#EverydayWhy", "#UrduDocumentary", "#CityTour"];
 

@@ -1,4 +1,4 @@
-"""The pictures of Everyday Why, in a documentary style: thin glowing lines, outline symbols, labels with
+"""The pictures of Dunya Ki Sair, in a documentary style: thin glowing lines, outline symbols, labels with
 leader lines and real measurements on a dark, quiet background. No cartoon shapes.
 
 Every drawer is draw(img, d, args, t, dur, seed): it paints the area above the subtitles on a transparent
@@ -349,7 +349,7 @@ def draw_title(img, d, args, t, dur, seed, title=""):
     draw_block(d, title, cx, cy - h / 2 - 20, 84, mix(BG, TXT, appear(t, 0.6, 0.9)), 640, 3)
     a = appear(t, 1.2, 0.8)
     line(d, [(cx - 120 * a, cy + h / 2 + 20), (cx + 120 * a, cy + h / 2 + 20)], ACC, 2, a)
-    kicker(d, args[0] if args else "EVERYDAY WHY", cx, cy + h / 2 + 55, ACC, a, "mm")
+    kicker(d, args[0] if args else "DUNYA KI SAIR", cx, cy + h / 2 + 55, ACC, a, "mm")
 
 
 def draw_question(img, d, args, t, dur, seed):

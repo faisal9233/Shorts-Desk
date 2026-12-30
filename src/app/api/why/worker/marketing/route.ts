@@ -12,7 +12,7 @@ const Body = z.object({
   short: z.boolean().default(false),
 });
 
-/** After the YouTube upload the laptop asks what Everyday Why's Marketing Agent may do. */
+/** After the YouTube upload the laptop asks what Dunya Ki Sair's Marketing Agent may do. */
 export async function POST(request: Request) {
   if (!workerAuthorized(request.headers.get("authorization"), process.env.WORKER_TOKEN)) return deskJson({ marketing: false, message: "The worker token was not accepted." }, 401);
   const parsed = Body.safeParse(await request.json().catch(() => null));

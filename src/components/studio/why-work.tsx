@@ -6,7 +6,7 @@ import { deskFetch } from "@/lib/desk-fetch";
 import type { WhyTodayView } from "@/lib/why/engine";
 import { ProgressBar, StepBadge } from "./bits";
 
-/** Everyday Why's day on the Home page: progress, each agent's line, and the owner's OK before the upload. */
+/** Dunya Ki Sair's day on the Home page: progress, each agent's line, and the owner's OK before the upload. */
 export function WhyWork({ initial, kidsBusy }: { initial: WhyTodayView; kidsBusy: boolean }) {
   const [why, setWhy] = useState(initial);
   const [notice, setNotice] = useState("");
@@ -39,7 +39,7 @@ export function WhyWork({ initial, kidsBusy }: { initial: WhyTodayView; kidsBusy
     <section className="space-y-5 rounded-3xl border border-line bg-white p-6">
       <div className="flex flex-wrap items-start justify-between gap-4">
         <div>
-          <p className="text-xs uppercase tracking-[0.18em] text-muted">Everyday Why · {why.dayKey}</p>
+          <p className="text-xs uppercase tracking-[0.18em] text-muted">Dunya Ki Sair · {why.dayKey}</p>
           <h2 className="mt-1 text-2xl font-semibold tracking-tight">{why.topic ? `#${why.topic.no} ${why.topic.title}` : "All topics are finished"}</h2>
           {why.topic ? (
             <p className="mt-1 text-sm text-muted">
@@ -73,7 +73,7 @@ export function WhyWork({ initial, kidsBusy }: { initial: WhyTodayView; kidsBusy
         <div className="space-y-2 rounded-2xl border border-amber-300 bg-amber-50 p-4 text-sm">
           <p className="font-medium">The video is ready and waiting for your OK.</p>
           <p>
-            On the laptop, open <code>data\why-studio\{why.run!.id}\video.mp4</code> and watch it. If it is good, press Approve: it uploads to the Everyday Why channel and page within about 10 minutes.
+            On the laptop, open <code>data\why-studio\{why.run!.id}\video.mp4</code> and watch it. If it is good, press Approve: it uploads to the Dunya Ki Sair channel and page within about 10 minutes.
           </p>
           <Button onClick={() => post("/api/why/approve", { runId: why.run!.id })} disabled={pending}>
             Approve and publish

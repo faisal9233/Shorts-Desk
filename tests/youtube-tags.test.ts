@@ -21,7 +21,7 @@ describe("YouTube tags", () => {
     }
   });
 
-  it("keeps every written Everyday Why video under YouTube's limit", () => {
+  it("keeps every written Dunya Ki Sair video under YouTube's limit", () => {
     const episode = whyEpisodeFor(1)!;
     for (const topic of WHY_TOPICS) {
       const tags = whyMeta(topic, episode).tags;

@@ -14,13 +14,13 @@ import { youtubeTags } from "../studio/youtube-tags";
 
 type Keys = { clientId?: string; clientSecret?: string };
 
-/** Live facts for Everyday Why: its own YouTube channel record, its own Facebook page, and the shared laptop. */
+/** Live facts for Dunya Ki Sair: its own YouTube channel record, its own Facebook page, and the shared laptop. */
 export function whyEnv(store: ShortsStore, now = new Date()): WhyEnv {
   const worker = workerPresence(store.setting("worker_last_seen") || null, now.getTime());
   return { youtubeConnected: readWhySocial(store).ready, facebookConnected: Boolean(whyFacebookPage(store)), workerOnline: worker.label === "Running" };
 }
 
-/** Decides whether the laptop may upload a finished Everyday Why video, and hands it a short-lived token if so. */
+/** Decides whether the laptop may upload a finished Dunya Ki Sair video, and hands it a short-lived token if so. */
 export async function whyUploadInstruction(
   db: StudioDb,
   store: ShortsStore,
@@ -45,14 +45,14 @@ export async function whyUploadInstruction(
   if (input.platform === "youtube") {
     const social = readWhySocial(store);
     const channel = findWhyChannel(store);
-    if (!channel || !social.connected) return block("The Everyday Why channel is not connected. Connect it on the Social tab.");
+    if (!channel || !social.connected) return block("The Dunya Ki Sair channel is not connected. Connect it on the Social tab.");
     if (!social.ready) return block(social.detail);
     const day = sgtDayKey(now);
     if (store.quotaUsed(day) + UPLOAD_QUOTA_COST > DEFAULT_DAILY_QUOTA) return block("Today's YouTube upload quota is used up. It resets tomorrow.");
     const access = await youtubeAccess(store, keys, now, fetchImpl, channel.id);
     if (!access.ok) return block(access.message);
     store.addQuota(day, UPLOAD_QUOTA_COST);
-    markWhyStep(db, run.id, "youtube", "active", "Uploading to the Everyday Why channel.", now);
+    markWhyStep(db, run.id, "youtube", "active", "Uploading to the Dunya Ki Sair channel.", now);
     return {
       upload: true,
       platform: "youtube",
@@ -71,7 +71,7 @@ export async function whyUploadInstruction(
   }
 
   const page = whyFacebookPage(store);
-  if (!page) return block("The Everyday Why Facebook page is not connected. Reconnect Facebook on the Social tab and tick the Everyday Why page.");
+  if (!page) return block("The Dunya Ki Sair Facebook page is not connected. Reconnect Facebook on the Social tab and tick the Dunya Ki Sair page.");
   markWhyStep(db, run.id, "facebook", "active", `Posting to the Facebook page "${page.pageName}".`, now);
   return {
     upload: true,
@@ -84,7 +84,7 @@ export async function whyUploadInstruction(
   };
 }
 
-/** After the YouTube upload: the playlist, the Short and the real chapters, on the Everyday Why channel. */
+/** After the YouTube upload: the playlist, the Short and the real chapters, on the Dunya Ki Sair channel. */
 export async function whyMarketingInstruction(
   db: StudioDb,
   store: ShortsStore,
@@ -108,13 +108,13 @@ export async function whyMarketingInstruction(
   };
   if (!store.uploadArmed()) return block("Uploads are locked. Type ARM UPLOADS once on the Social tab.");
   const channel = findWhyChannel(store);
-  if (!channel) return block("The Everyday Why channel is not connected.");
+  if (!channel) return block("The Dunya Ki Sair channel is not connected.");
   const day = sgtDayKey(now);
   const cost = MARKETING_QUOTA.base + (input.short ? MARKETING_QUOTA.short : 0);
   if (store.quotaUsed(day) + cost > DEFAULT_DAILY_QUOTA) return block("Today's YouTube quota is used up. The Marketing Agent tries again tomorrow.");
   const access = await youtubeAccess(store, keys, now, fetchImpl, channel.id);
   if (!access.ok) return block(access.message);
-  if (!canManageYoutube(access.scope)) return block("Connect the Everyday Why channel again once and allow every box, so playlists, the Short and chapters can be added.");
+  if (!canManageYoutube(access.scope)) return block("Connect the Dunya Ki Sair channel again once and allow every box, so playlists, the Short and chapters can be added.");
   store.addQuota(day, cost);
   markWhyStep(db, run.id, "marketing", "active", "Adding the playlist, the Short and the chapters.", now);
   return {

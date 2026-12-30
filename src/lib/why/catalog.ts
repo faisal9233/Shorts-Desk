@@ -2,7 +2,7 @@ import episodesJson from "./episodes.json";
 import topicsJson from "./topics.json";
 
 /**
- * Everyday Why's topic list (places of the world, Lahore first) and its written scripts, both built by
+ * Dunya Ki Sair's topic list (places of the world, Lahore first) and its written scripts, both built by
  * scripts/build-why-places.py from Natural Earth and src/lib/why/places. A place gets a video only once
  * its script is written (with sources).
  */

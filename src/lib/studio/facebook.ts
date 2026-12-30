@@ -136,7 +136,7 @@ export function readFacebook(store: ShortsStore) {
   return parseFacebookRecord(store.setting(FACEBOOK_SETTING) || null);
 }
 
-/** The Everyday Why Page (written on Render) is never used for Faisal & Bunny videos. */
+/** The Dunya Ki Sair Page (written on Render) is never used for Faisal & Bunny videos. */
 const whyPageId = () => process.env.EVERYDAY_WHY_FACEBOOK_PAGE_ID?.trim() || null;
 
 function choosePage(pages: Array<{ id: string; name: string }>, preferred?: string | null) {
@@ -144,7 +144,7 @@ function choosePage(pages: Array<{ id: string; name: string }>, preferred?: stri
   return kids.find((page) => page.id === preferred) || kids.find((page) => /faisal/i.test(page.name) && /bunny/i.test(page.name)) || kids[0] || pages[0];
 }
 
-/** The Everyday Why Page and its token, if Facebook shared it. */
+/** The Dunya Ki Sair Page and its token, if Facebook shared it. */
 export function whyFacebookPage(store: ShortsStore) {
   const record = readFacebook(store);
   const id = whyPageId();

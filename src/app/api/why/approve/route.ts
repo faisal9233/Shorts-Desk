@@ -4,7 +4,7 @@ import { approveRun, whyTodayView, withWhy } from "@/lib/why/engine";
 
 const Body = z.object({ runId: z.string().min(1).max(80) });
 
-/** The owner watched the finished Everyday Why video and approves the upload. */
+/** The owner watched the finished Dunya Ki Sair video and approves the upload. */
 export async function POST(request: Request) {
   const access = await guardAction(request);
   if (access instanceof Response) return access;

@@ -31,7 +31,7 @@ afterEach(() => {
 
 const token = { accessToken: "A", refreshToken: "R", expiry: new Date(Date.now() + 3600e3).toISOString(), scope: "https://www.googleapis.com/auth/youtube" };
 
-describe("Everyday Why channel", () => {
+describe("Dunya Ki Sair channel", () => {
   it("has its own record and never becomes the kids channel", () => {
     const why = ensureWhyChannel(store);
     expect(why.name).toBe(WHY_CHANNEL_NAME);
@@ -63,7 +63,7 @@ describe("Everyday Why channel", () => {
     expect(store.hasToken(kids.id)).toBe(false);
   });
 
-  it("brings a saved Everyday Why connection back to its own record after Render restarts", () => {
+  it("brings a saved Dunya Ki Sair connection back to its own record after Render restarts", () => {
     const why = ensureWhyChannel(store);
     store.saveToken(why.id, token);
     store.setConnection(why.id, "connected", "UCwhy");
@@ -78,14 +78,14 @@ describe("Everyday Why channel", () => {
     expect(routeMirror(fresh, { ...mirror, youtubeChannelId: "UCkids" })).toBeNull();
   });
 
-  it("never posts Faisal & Bunny videos to the Everyday Why Page", () => {
+  it("never posts Faisal & Bunny videos to the Dunya Ki Sair Page", () => {
     saveFacebookPages(store, [
-      { id: "333", name: "Everyday Why", token: "WHY-TOKEN" },
+      { id: "333", name: "Dunya Ki Sair", token: "WHY-TOKEN" },
       { id: "222", name: "Faisal & Bunny", token: "FB-TOKEN" },
     ]);
     expect(facebookPageToken(store)?.pageId).toBe("222");
     expect(whyFacebookPage(store)?.token).toBe("WHY-TOKEN");
-    saveFacebookPages(store, [{ id: "333", name: "Everyday Why", token: "WHY-TOKEN" }]);
+    saveFacebookPages(store, [{ id: "333", name: "Dunya Ki Sair", token: "WHY-TOKEN" }]);
     expect(facebookPageToken(store)).toBeNull();
   });
 });
