@@ -1,0 +1,275 @@
+{
+ "title": "Kanganpur ki Sair: Ek Rani ka Jahez | کنگن پور کی سیر: ایک رانی کا جہیز",
+ "title_ur": "کنگن پور کی سیر: ایک رانی کا جہیز",
+ "thumb_ur": "کنگن پور",
+ "place": "Kanganpur, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Kanganpur (Rani Kangan legend; turmeric market)",
+   "url": "https://en.wikipedia.org/wiki/Kanganpur"
+  },
+  {
+   "name": "CityPopulation.de, Kanganpur (2017–2023)",
+   "url": "https://www.citypopulation.de/en/pakistan/punjab/kasur/7130207__kanganpur"
+  },
+  {
+   "name": "Pakgeography, Kanganpur Town (Rani Bagh)",
+   "url": "https://pakgeography.com/?p=6245"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "ایک رانی کا جہیز",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient royal procession across fields, painting style, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک پرانی کہانی۔ ایک راجہ اپنی بیٹی کو جہیز میں زمین کا ایک پورا علاقہ دیتا ہے۔",
+       "hi": "एक पुरानी कहानी। एक राजा अपनी बेटी को जहेज़ में ज़मीन का एक पूरा इलाक़ा देता है।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old mud fort walls among fields\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور وہ علاقہ اس کی بیٹی کے نام سے پہچانا جانے لگتا ہے۔",
+       "hi": "और वह इलाक़ा उसकी बेटी के नाम से पहचाना जाने लगता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a small town among green fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے کنگن پور کی سیر پر۔",
+       "hi": "आज हम चलेंगे कंगनपुर की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.77,74.12",
+       "کنگن پور",
+       "PAK",
+       "چونیاں@30.96,73.98",
+       "قصور@31.12,74.45",
+       "دیپالپور@30.67,73.65"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کنگن پور پنجاب کے ضلع قصور کی چونیاں تحصیل کا ایک قصبہ ہے۔",
+       "hi": "कंगनपुर पंजाब के ज़िले क़सूर की चूनियाँ तहसील का एक क़स्बा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small town bazaar, people seen from far\", \"people\": true, \"stamp\": \"38,568\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً ساڑھے اڑتیس ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन साढ़े अड़तीस हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.77,74.12",
+       "کنگن پور",
+       "PAK",
+       "چونیاں@30.96,73.98",
+       "قصور@31.12,74.45",
+       "دیپالپور@30.67,73.65"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سترہ میں یہ تقریباً اٹھائیس ہزار تھی۔",
+       "hi": "दो हज़ार सत्रह में यह तक़रीबन अट्ठाईस हज़ार थी।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "رانی کنگن",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"princess in a palanquin seen from behind, painting style\", \"people\": false, \"label\": \"رانی کنگن\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک روایت کے مطابق تقریباً تیرہ سو پچھتر سال پہلے، چونیاں کے راجہ کمبو نے یہ علاقہ اپنی بیٹی رانی کنگن کو جہیز میں دیا، اور اسی کے نام پر یہ کنگن پور کہلایا۔",
+       "hi": "एक रिवायत के मुताबिक़ तक़रीबन तेरह सौ पचहत्तर साल पहले, चूनियाँ के राजा कंबो ने यह इलाक़ा अपनी बेटी रानी कंगन को जहेज़ में दिया, और उसी के नाम पर यह कंगनपुर कहलाया।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"faded old manuscript, sepia\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ ایک لوک روایت ہے، اور اس کی تاریخ پکی نہیں۔",
+       "hi": "यह एक लोक रिवायत है, और इसकी तारीख़ पक्की नहीं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old brick fort-like walled garden\", \"people\": false, \"label\": \"Rani Bagh\", \"stamp\": \"~1650\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعہ یہاں رانی باغ کا بھی ذکر کرتا ہے، ایک قلعہ نما عمارت جو تقریباً سولہ سو پچاس میں بنی۔",
+       "hi": "एक ज़रिया यहाँ रानी बाग़ का भी ज़िक्र करता है, एक क़िला नुमा इमारत जो तक़रीबन सोलह सौ पचास में बनी।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ہلدی کی منڈی",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"heaps of bright yellow turmeric roots at a market\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج کنگن پور ہلدی کے لیے مشہور ہے۔ ایک ذریعے کے مطابق یہ پاکستان کی ہلدی کی سب سے بڑی منڈیوں میں سے ایک ہے۔",
+       "hi": "आज कंगनपुर हल्दी के लिए मशहूर है। एक ज़रिये के मुताबिक़ यह पाकिस्तान की हल्दी की सबसे बड़ी मंडियों में से एक है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.77,74.12",
+       "کنگن پور",
+       "PAK",
+       "چونیاں@30.96,73.98",
+       "قصور@31.12,74.45",
+       "دیپالپور@30.67,73.65"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، قصور اور چونیاں کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, क़सूर और चूनियाँ की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ کنگن پور",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"golden fields at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک رانی کے نام کا قصبہ، جو آج ہلدی کے رنگ میں رنگا ہے۔",
+       "hi": "एक रानी के नाम का क़स्बा, जो आज हल्दी के रंग में रंगा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا کنگن پور۔",
+       "hi": "यह था कंगनपुर।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
