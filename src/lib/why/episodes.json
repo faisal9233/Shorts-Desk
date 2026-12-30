@@ -16952,6 +16952,316 @@
   "words": 424,
   "minutes": 3.4
  },
+ "91": {
+  "title": "Harunabad ki Sair: Mandi ka Shehar | ہارون آباد کی سیر: منڈی کا شہر",
+  "title_ur": "ہارون آباد کی سیر: منڈی کا شہر",
+  "thumb_ur": "ہارون آباد",
+  "place": "Harunabad, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Harunabad town, Bahawalnagar (Sutlej Valley Project; 1927 railway; Toba Badru Wala)",
+    "url": "https://en.wikipedia.org/wiki/Haroonabad,_Bahawalnagar"
+   },
+   {
+    "name": "CityPopulation.de, Harunabad (1998–2023)",
+    "url": "https://citypopulation.de/en/pakistan/punjab/bahawalnagar/7020304__hārūnābād"
+   },
+   {
+    "name": "Wikipedia, Harunabad Tehsil",
+    "url": "https://en.wikipedia.org/wiki/Haroonabad_Tehsil"
+   },
+   {
+    "name": "Graana, A guide to Harunabad",
+    "url": "https://www.graana.com/blog/a-guide-to-haroonabad"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "ٹوبہ سے منڈی تک",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small village pond with mud houses and trees, painting style\", \"people\": false, \"label\": \"ٹوبہ بدرو والا\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کبھی یہاں ایک چھوٹا سا تالاب اور چند گھر تھے۔ لوگ اسے ٹوبہ بدرو والا کہتے تھے۔",
+        "hi": "कभी यहाँ एक छोटा सा तालाब और चंद घर थे। लोग इसे टोबा बदरू वाला कहते थे।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"canal, railway line and grain market, sepia photograph look\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ایک نہر آئی، پھر ریل، اور پھر ایک منڈی۔",
+        "hi": "फिर एक नहर आई, फिर रेल, और फिर एक मंडी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a market town among fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے ہارون آباد کی سیر پر۔",
+        "hi": "आज हम चलेंगे हारूनाबाद की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.61,73.14",
+        "ہارون آباد",
+        "PAK",
+        "بہاولنگر@29.99,73.25",
+        "فورٹ عباس@29.19,72.85",
+        "چشتیاں@29.80,72.86"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ہارون آباد جنوبی پنجاب کے ضلع بہاولنگر کی ایک تحصیل اور شہر ہے۔",
+        "hi": "हारूनाबाद दक्षिणी पंजाब के ज़िले बहावलनगर की एक तहसील और शहर है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"149,679\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ پچاس ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख पचास हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.61,73.14",
+        "ہارون آباد",
+        "PAK",
+        "بہاولنگر@29.99,73.25",
+        "فورٹ عباس@29.19,72.85",
+        "چشتیاں@29.80,72.86"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو اٹھانوے میں یہ تقریباً تریسٹھ ہزار تھی، اور دو ہزار سترہ میں ایک لاکھ آٹھ ہزار۔",
+        "hi": "उन्नीस सौ अट्ठानवे में यह तक़रीबन तिरसठ हज़ार थी, और दो हज़ार सत्रह में एक लाख आठ हज़ार।"
+       },
+       {
+        "ur": "یاد رہے، اسی ضلع کے بہاولنگر اور چشتیاں کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, इसी ज़िले के बहावलनगर और चिश्तियाँ की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ستلج ویلی پروجیکٹ",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"planned grain market with straight streets, sepia painting style\", \"people\": false, \"label\": \"Sutlej Valley Project\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو دس کی دہائی میں ستلج ویلی پروجیکٹ کے تحت یہاں ایک منڈی والا قصبہ بنایا گیا۔",
+        "hi": "उन्नीस सौ दस की दहाई में सतलज वैली प्रोजेक्ट के तहत यहाँ एक मंडी वाला क़स्बा बनाया गया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small steam train on a branch line, sepia\", \"people\": false, \"stamp\": \"1927\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو ستائیس میں فورٹ عباس اور بہاولنگر کو ملانے والی ریلوے لائن یہاں سے گزری۔",
+        "hi": "उन्नीस सौ सत्ताईस में फ़ोर्ट अब्बास और बहावलनगर को मिलाने वाली रेलवे लाइन यहाँ से गुज़री।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"royal portrait frame on a palace wall, painting style, no face detail\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بعد میں قصبے کا نام ریاست بہاولپور کے ایک شہزادے کے نام پر ہارون آباد رکھ دیا گیا۔",
+        "hi": "बाद में क़स्बे का नाम रियासत बहावलपुर के एक शहज़ादे के नाम पर हारूनाबाद रख दिया गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"refugees seen from far arriving by train, sepia\", \"people\": true, \"stamp\": \"1947\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو سینتالیس میں بھارت سے آنے والے مہاجرین یہاں آباد ہوئے، اور آبادی تیزی سے بڑھی۔",
+        "hi": "उन्नीस सौ सैंतालीस में भारत से आने वाले मुहाजिरीन यहाँ आबाद हुए, और आबादी तेज़ी से बढ़ी।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "منڈی کا شہر",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"grain market with sacks and traders seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہارون آباد اناج اور فصلوں کی ایک بڑی منڈی ہے۔",
+        "hi": "आज हारूनाबाद अनाज और फ़सलों की एक बड़ी मंडी है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"tractor trolley loaded with cotton entering a market\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آس پاس کے دیہات سے کسان یہاں گندم اور کپاس بیچنے آتے ہیں۔",
+        "hi": "आस पास के देहात से किसान यहाँ गेहूँ और कपास बेचने आते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"canal flowing through farmland near sand dunes\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ستلج کی نہروں نے اس علاقے کی ریتلی زمین کو کھیتوں میں بدل دیا۔",
+        "hi": "सतलज की नहरों ने इस इलाक़े की रेतीली ज़मीन को खेतों में बदल दिया।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ ہارون آباد",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"canal at sunset with fields\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک تالاب کے کنارے کا گاؤں، جو نہر اور ریل کے ساتھ ایک منڈی کا شہر بن گیا۔",
+        "hi": "एक तालाब के किनारे का गाँव, जो नहर और रेल के साथ एक मंडी का शहर बन गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا ہارون آباد۔",
+        "hi": "यह था हारूनाबाद।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"railway track at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 91,
+  "category": "Pakistan",
+  "words": 238,
+  "minutes": 1.9
+ },
  "81": {
   "title": "Hasilpur ki Sair: Satluj ka Shehar | حاصل پور کی سیر: ستلج کا شہر",
   "title_ur": "حاصل پور کی سیر: ستلج کا شہر",
@@ -20376,6 +20686,317 @@
   "category": "Pakistan",
   "words": 337,
   "minutes": 2.7
+ },
+ "92": {
+  "title": "Jalalpur Jattan ki Sair: Khaddiyan aur Khatai | جلالپور جٹاں کی سیر: کھڈیاں اور کھٹائی",
+  "title_ur": "جلالپور جٹاں کی سیر: کھڈیاں اور کھٹائی",
+  "thumb_ur": "جلالپور جٹاں",
+  "place": "Jalalpur Jattan, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Jalalpur Jattan (2023: 146,743; textile cottage industry; Khatai; 1908)",
+    "url": "https://en.wikipedia.org/wiki/Jalalpur_Jattan"
+   },
+   {
+    "name": "CityPopulation.de, Jalalpur Jattan (1951–2023)",
+    "url": "https://citypopulation.de/en/pakistan/punjab/gujrat/7090110__jalālpur_jattān/"
+   },
+   {
+    "name": "Wikipedia, Jalalpur Jattan Tehsil",
+    "url": "https://en.wikipedia.org/wiki/Jalalpur_Jattan_Tehsil"
+   },
+   {
+    "name": "GlobalSecurity, Jalal Pur Jattan cantonment",
+    "url": "https://www.globalsecurity.org/military/world/pakistan/cantt-jpj.htm"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "کھڈیاں اور کھٹائی",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"narrow lane with a loom workshop and a bakery, warm light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک گلی میں کھڈیوں کی آواز، اور دوسری گلی میں تازہ بسکٹوں کی خوشبو۔",
+        "hi": "एक गली में खड्डियों की आवाज़, और दूसरी गली में ताज़ा बिस्कुटों की ख़ुशबू।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"plate of round crumbly nankhatai biscuits, close up\", \"people\": false, \"label\": \"کھٹائی\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ قصبہ کپڑے اور کھٹائی، دونوں کے لیے مشہور ہے۔",
+        "hi": "यह क़स्बा कपड़े और खटाई, दोनों के लिए मशहूर है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a punjab town among green fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے جلالپور جٹاں کی سیر پر۔",
+        "hi": "आज हम चलेंगे जलालपुर जट्टाँ की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.64,74.21",
+        "جلالپور جٹاں",
+        "PAK",
+        "گجرات@32.57,74.08",
+        "سیالکوٹ@32.49,74.53",
+        "وزیرآباد@32.44,74.12"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جلالپور جٹاں پنجاب کے ضلع گجرات کا ایک شہر ہے۔",
+        "hi": "जलालपुर जट्टाँ पंजाब के ज़िले गुजरात का एक शहर है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar with shops, people seen from far\", \"people\": true, \"stamp\": \"146,743\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً ایک لاکھ سینتالیس ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन एक लाख सैंतालीस हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.64,74.21",
+        "جلالپور جٹاں",
+        "PAK",
+        "گجرات@32.57,74.08",
+        "سیالکوٹ@32.49,74.53",
+        "وزیرآباد@32.44,74.12"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو اکاون میں یہ صرف تقریباً اٹھارہ ہزار تھی، اور دو ہزار سترہ میں چھیانوے ہزار۔",
+        "hi": "उन्नीस सौ इक्यावन में यह सिर्फ़ तक़रीबन अठारह हज़ार थी, और दो हज़ार सत्रह में छियानवे हज़ार।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"new houses at the edge of a town, aerial\", \"people\": false, \"stamp\": \"+50,000\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یعنی صرف چھ سال میں پچاس ہزار کا اضافہ۔",
+        "hi": "यानी सिर्फ़ छह साल में पचास हज़ार का इज़ाफ़ा।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "پرانی میونسپلٹی",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old colonial municipal building with a clock, sepia\", \"people\": false, \"stamp\": \"1908\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جلالپور جٹاں انیس سو آٹھ میں میونسپلٹی بنا۔",
+        "hi": "जलालपुर जट्टाँ उन्नीस सौ आठ में म्युनिसिपैलिटी बना।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.64,74.21",
+        "جلالپور جٹاں",
+        "PAK",
+        "گجرات@32.57,74.08",
+        "سیالکوٹ@32.49,74.53",
+        "وزیرآباد@32.44,74.12"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق دو ہزار سولہ میں اسے تحصیل بنانے کا اعلان ہوا۔",
+        "hi": "एक ज़रिये के मुताबिक़ दो हज़ार सोलह में इसे तहसील बनाने का ऐलान हुआ।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"cantonment road with trees and neat buildings\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں ایک فوجی چھاؤنی بھی ہے۔",
+        "hi": "यहाँ एक फ़ौजी छावनी भी है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "کپڑا اور مٹھاس",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"cloth being woven on a power loom, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جلالپور جٹاں کپڑے کی گھریلو صنعت کے لیے مشہور ہے۔",
+        "hi": "जलालपुर जट्टाँ कपड़े की घरेलू सनअत के लिए मशहूर है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"folded wool and cotton fabric in a shop\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کے بنے ہوئے اونی اور سوتی کپڑے ملک کے دوسرے شہروں تک جاتے ہیں۔",
+        "hi": "यहाँ के बने हुए ऊनी और सूती कपड़े मुल्क के दूसरे शहरों तक जाते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"baker seen from behind taking biscuits out of an oven\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور یہاں کی کھٹائی، یعنی خستہ بسکٹ، بھی بہت مشہور ہے۔",
+        "hi": "और यहाँ की खटाई, यानी ख़स्ता बिस्कुट, भी बहुत मशहूर है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ جلالپور جٹاں",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town lane at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جہاں کھڈیوں کی آواز اور کھٹائی کی خوشبو ساتھ ساتھ چلتی ہیں۔",
+        "hi": "एक शहर जहाँ खड्डियों की आवाज़ और खटाई की ख़ुशबू साथ साथ चलती हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا جلالپور جٹاں۔",
+        "hi": "यह था जलालपुर जट्टाँ।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 92,
+  "category": "Pakistan",
+  "words": 178,
+  "minutes": 1.4
  },
  "48": {
   "title": "Jalalpur Pirwala ki Sair: Do Daryaon ke Beech | جلال پور پیر والا کی سیر: دو دریاؤں کے بیچ",

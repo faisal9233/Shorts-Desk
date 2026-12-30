@@ -1,0 +1,307 @@
+{
+ "title": "Jalalpur Jattan ki Sair: Khaddiyan aur Khatai | جلالپور جٹاں کی سیر: کھڈیاں اور کھٹائی",
+ "title_ur": "جلالپور جٹاں کی سیر: کھڈیاں اور کھٹائی",
+ "thumb_ur": "جلالپور جٹاں",
+ "place": "Jalalpur Jattan, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Jalalpur Jattan (2023: 146,743; textile cottage industry; Khatai; 1908)",
+   "url": "https://en.wikipedia.org/wiki/Jalalpur_Jattan"
+  },
+  {
+   "name": "CityPopulation.de, Jalalpur Jattan (1951–2023)",
+   "url": "https://citypopulation.de/en/pakistan/punjab/gujrat/7090110__jalālpur_jattān/"
+  },
+  {
+   "name": "Wikipedia, Jalalpur Jattan Tehsil",
+   "url": "https://en.wikipedia.org/wiki/Jalalpur_Jattan_Tehsil"
+  },
+  {
+   "name": "GlobalSecurity, Jalal Pur Jattan cantonment",
+   "url": "https://www.globalsecurity.org/military/world/pakistan/cantt-jpj.htm"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "کھڈیاں اور کھٹائی",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"narrow lane with a loom workshop and a bakery, warm light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک گلی میں کھڈیوں کی آواز، اور دوسری گلی میں تازہ بسکٹوں کی خوشبو۔",
+       "hi": "एक गली में खड्डियों की आवाज़, और दूसरी गली में ताज़ा बिस्कुटों की ख़ुशबू।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"plate of round crumbly nankhatai biscuits, close up\", \"people\": false, \"label\": \"کھٹائی\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ قصبہ کپڑے اور کھٹائی، دونوں کے لیے مشہور ہے۔",
+       "hi": "यह क़स्बा कपड़े और खटाई, दोनों के लिए मशहूर है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a punjab town among green fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے جلالپور جٹاں کی سیر پر۔",
+       "hi": "आज हम चलेंगे जलालपुर जट्टाँ की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.64,74.21",
+       "جلالپور جٹاں",
+       "PAK",
+       "گجرات@32.57,74.08",
+       "سیالکوٹ@32.49,74.53",
+       "وزیرآباد@32.44,74.12"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جلالپور جٹاں پنجاب کے ضلع گجرات کا ایک شہر ہے۔",
+       "hi": "जलालपुर जट्टाँ पंजाब के ज़िले गुजरात का एक शहर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar with shops, people seen from far\", \"people\": true, \"stamp\": \"146,743\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً ایک لاکھ سینتالیس ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन एक लाख सैंतालीस हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.64,74.21",
+       "جلالپور جٹاں",
+       "PAK",
+       "گجرات@32.57,74.08",
+       "سیالکوٹ@32.49,74.53",
+       "وزیرآباد@32.44,74.12"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو اکاون میں یہ صرف تقریباً اٹھارہ ہزار تھی، اور دو ہزار سترہ میں چھیانوے ہزار۔",
+       "hi": "उन्नीस सौ इक्यावन में यह सिर्फ़ तक़रीबन अठारह हज़ार थी, और दो हज़ार सत्रह में छियानवे हज़ार।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"new houses at the edge of a town, aerial\", \"people\": false, \"stamp\": \"+50,000\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یعنی صرف چھ سال میں پچاس ہزار کا اضافہ۔",
+       "hi": "यानी सिर्फ़ छह साल में पचास हज़ार का इज़ाफ़ा।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پرانی میونسپلٹی",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old colonial municipal building with a clock, sepia\", \"people\": false, \"stamp\": \"1908\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جلالپور جٹاں انیس سو آٹھ میں میونسپلٹی بنا۔",
+       "hi": "जलालपुर जट्टाँ उन्नीस सौ आठ में म्युनिसिपैलिटी बना।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.64,74.21",
+       "جلالپور جٹاں",
+       "PAK",
+       "گجرات@32.57,74.08",
+       "سیالکوٹ@32.49,74.53",
+       "وزیرآباد@32.44,74.12"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے کے مطابق دو ہزار سولہ میں اسے تحصیل بنانے کا اعلان ہوا۔",
+       "hi": "एक ज़रिये के मुताबिक़ दो हज़ार सोलह में इसे तहसील बनाने का ऐलान हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cantonment road with trees and neat buildings\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں ایک فوجی چھاؤنی بھی ہے۔",
+       "hi": "यहाँ एक फ़ौजी छावनी भी है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کپڑا اور مٹھاس",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cloth being woven on a power loom, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جلالپور جٹاں کپڑے کی گھریلو صنعت کے لیے مشہور ہے۔",
+       "hi": "जलालपुर जट्टाँ कपड़े की घरेलू सनअत के लिए मशहूर है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"folded wool and cotton fabric in a shop\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کے بنے ہوئے اونی اور سوتی کپڑے ملک کے دوسرے شہروں تک جاتے ہیں۔",
+       "hi": "यहाँ के बने हुए ऊनी और सूती कपड़े मुल्क के दूसरे शहरों तक जाते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"baker seen from behind taking biscuits out of an oven\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور یہاں کی کھٹائی، یعنی خستہ بسکٹ، بھی بہت مشہور ہے۔",
+       "hi": "और यहाँ की खटाई, यानी ख़स्ता बिस्कुट, भी बहुत मशहूर है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ جلالپور جٹاں",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town lane at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جہاں کھڈیوں کی آواز اور کھٹائی کی خوشبو ساتھ ساتھ چلتی ہیں۔",
+       "hi": "एक शहर जहाँ खड्डियों की आवाज़ और खटाई की ख़ुशबू साथ साथ चलती हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا جلالپور جٹاں۔",
+       "hi": "यह था जलालपुर जट्टाँ।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
