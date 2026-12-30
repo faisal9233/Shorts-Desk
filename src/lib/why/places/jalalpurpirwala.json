@@ -1,0 +1,465 @@
+{
+ "title": "Jalalpur Pirwala ki Sair: Do Daryaon ke Beech | جلال پور پیر والا کی سیر: دو دریاؤں کے بیچ",
+ "title_ur": "جلال پور پیر والا کی سیر: دو دریاؤں کے بیچ",
+ "thumb_ur": "جلال پور پیر والا",
+ "place": "Jalalpur Pirwala, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Jalalpur Pirwala (2023: 89,679; ~90 km from Multan)",
+   "url": "https://en.wikipedia.org/wiki/Jalalpur_Pirwala"
+  },
+  {
+   "name": "CityPopulation.de, Jalalpur Pirwala Tehsil (2023: 608,488)",
+   "url": "https://www.citypopulation.de/en/pakistan/punjab/admin/multan/72104__jalalpur_pirwala"
+  },
+  {
+   "name": "Graana, Jalalpur Pirwala: a historical city in Punjab",
+   "url": "https://graana.com/blog/jalalpur-pirwala-a-historical-city-in-punjab"
+  },
+  {
+   "name": "Dawn, Shrine in dilapidated condition (2013)",
+   "url": "https://www.dawn.com/news/666475"
+  },
+  {
+   "name": "Express Tribune, Town evacuated as south Punjab reels under floods (2025)",
+   "url": "https://tribune.com.pk/story/2565763/town-evacuated-as-south-punjab-reels-under-floods"
+  },
+  {
+   "name": "Dawn, Swollen rivers continue to threaten Multan",
+   "url": "https://www.dawn.com/news/1940648"
+  },
+  {
+   "name": "Dawn, Chenab floodwaters enter Jalalpur Pirwala",
+   "url": "https://www.dawn.com/news/1943383"
+  },
+  {
+   "name": "UrduPoint, Rescue operation as floodwaters surround Jalalpur Pirwala",
+   "url": "https://www.urdupoint.com/en/pakistan/rescue-operation-underway-as-floodwaters-surr-2042219.html"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "دو دریاؤں کے بیچ",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"families seen from far leaving a town with belongings on tractors, flood water nearby\", \"people\": true, \"stamp\": \"09.2025\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ستمبر دو ہزار پچیس۔ ایک پورا شہر خالی کرایا جا رہا ہے، کیونکہ دو دریا ایک ساتھ بپھرے ہوئے ہیں۔",
+       "hi": "सितंबर दो हज़ार पच्चीस। एक पूरा शहर ख़ाली कराया जा रहा है, क्योंकि दो दरिया एक साथ बिफरे हुए हैं।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "29.51,71.22",
+       "جلال پور پیر والا",
+       "PAK",
+       "ملتان@30.20,71.47",
+       "اوچ@29.24,71.05",
+       "لودھراں@29.53,71.63"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک طرف چناب ہے، اور دوسری طرف ستلج۔",
+       "hi": "एक तरफ़ चनाब है, और दूसरी तरफ़ सतलज।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old shrine dome with blue tiles at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ وہ شہر ہے جو ایک بزرگ کے نام پر بسا، اور جس کی پہچان اس کے مزار اور پرانا قلعہ ہیں۔",
+       "hi": "यह वह शहर है जो एक बुज़ुर्ग के नाम पर बसा, और जिसकी पहचान इसके मज़ार और पुराना क़िला हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a small town among fields and rivers, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے جلال پور پیر والا کی سیر پر۔",
+       "hi": "आज हम चलेंगे जलालपुर पीरवाला की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "29.51,71.22",
+       "جلال پور پیر والا",
+       "PAK",
+       "ملتان@30.20,71.47",
+       "اوچ@29.24,71.05",
+       "لودھراں@29.53,71.63"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جلال پور پیر والا پنجاب کے ضلع ملتان کی ایک تحصیل اور شہر ہے۔",
+       "hi": "जलालपुर पीरवाला पंजाब के ज़िले मुल्तान की एक तहसील और शहर है।"
+      },
+      {
+       "ur": "یہ ملتان شہر سے تقریباً نوے کلومیٹر جنوب میں ہے۔",
+       "hi": "यह मुल्तान शहर से तक़रीबन नब्बे किलोमीटर दक्षिण में है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town street with shops and rickshaws, people seen from far, morning\", \"people\": true, \"stamp\": \"89,679\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً نواسی ہزار سات سو تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन नवासी हज़ार सात सौ थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages and fields in a river plain, aerial\", \"people\": false, \"stamp\": \"608,488\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پوری تحصیل کی آبادی تقریباً چھ لاکھ آٹھ ہزار۔",
+       "hi": "और पूरी तहसील की आबादी तक़रीबन छह लाख आठ हज़ार।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"farmers seen from far in a cotton field, afternoon\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں سرائیکی زبان بولی جاتی ہے، اور زیادہ تر لوگ کھیتی باڑی سے جڑے ہیں۔",
+       "hi": "यहाँ सराइकी ज़बान बोली जाती है, और ज़्यादा तर लोग खेती बाड़ी से जुड़े हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "نام اور مزار",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"sufi shrine courtyard with pigeons and lamps, golden light\", \"people\": false, \"label\": \"جلال پور\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ شہر کا نام صوفی بزرگ جلال الدین سرخ پوش بخاری کے نام پر رکھا گیا۔",
+       "hi": "कहा जाता है कि शहर का नाम सूफ़ी बुज़ुर्ग जलालुद्दीन सुर्ख़ पोश बुख़ारी के नाम पर रखा गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town signboard at the entrance of a town, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پیر والا، یعنی پیر کا شہر، اسی نسبت سے نام کا حصہ بنا۔",
+       "hi": "और पीरवाला, यानी पीर का शहर, इसी निस्बत से नाम का हिस्सा बना।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"visitors seen from far at a shrine gate in the evening\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر میں ان کا مزار ایک اہم زیارت گاہ ہے، جہاں دور دور سے لوگ آتے ہیں۔",
+       "hi": "शहर में इनका मज़ार एक अहम ज़ियारत गाह है, जहाँ दूर दूर से लोग आते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old crumbling tomb with faded tiles, grey light\", \"people\": false, \"stamp\": \"2013\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں ایک اور قدیم مزار بھی ہے، مگر دو ہزار تیرہ کی ایک رپورٹ کے مطابق اس کی حالت خراب ہو رہی تھی۔",
+       "hi": "यहाँ एक और क़दीम मज़ार भी है, मगर दो हज़ार तेरह की एक रिपोर्ट के मुताबिक़ इसकी हालत ख़राब हो रही थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old brick fort walls with a bastion, afternoon\", \"people\": false, \"label\": \"قلعہ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے کے مطابق یہاں سترہویں صدی کا ایک قلعہ بھی ہے، جو مغل بادشاہ اورنگزیب کے دور سے جوڑا جاتا ہے۔",
+       "hi": "एक ज़रिये के मुताबिक़ यहाँ सत्रहवीं सदी का एक क़िला भी है, जो मुग़ल बादशाह औरंगज़ेब के दौर से जोड़ा जाता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پانی کا امتحان",
+   "mood": "sad",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "29.51,71.22",
+       "جلال پور پیر والا",
+       "PAK",
+       "ملتان@30.20,71.47",
+       "اوچ@29.24,71.05",
+       "لودھراں@29.53,71.63"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جلال پور پیر والا دو بڑے دریاؤں کے بیچ کی زمین پر ہے۔ یہی بات اسے زرخیز بھی بناتی ہے، اور خطرے میں بھی ڈالتی ہے۔",
+       "hi": "जलालपुर पीरवाला दो बड़े दरियाओं के बीच की ज़मीन पर है। यही बात इसे ज़रख़ेज़ भी बनाती है, और ख़तरे में भी डालती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"flooded villages with only rooftops visible, aerial, grey sky\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار پچیس کے سیلاب میں دریاؤں نے بند توڑ دیے، اور درجنوں گاؤں پانی میں ڈوب گئے۔",
+       "hi": "दो हज़ार पच्चीस के सैलाब में दरियाओं ने बंद तोड़ दिए, और दर्जनों गाँव पानी में डूब गए।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "29.51,71.22",
+       "جلال پور پیر والا",
+       "PAK",
+       "ملتان@30.20,71.47",
+       "اوچ@29.24,71.05",
+       "لودھراں@29.53,71.63"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک رپورٹ کے مطابق گیارہ ستمبر تک تحصیل کا تقریباً نوے فیصد دیہی علاقہ زیر آب تھا۔",
+       "hi": "एक रिपोर्ट के मुताबिक़ ग्यारह सितंबर तक तहसील का तक़रीबन नब्बे फ़ीसद देही इलाक़ा ज़ेर ए आब था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rescue boats carrying people through flood water\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر کو مکمل طور پر خالی کرایا گیا، اور لوگ کشتیوں اور ٹرالیوں پر سامان لے کر نکلے۔",
+       "hi": "शहर को मुकम्मल तौर पर ख़ाली कराया गया, और लोग कश्तियों और ट्रॉलियों पर सामान ले कर निकले।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"excavator cutting an earthen embankment beside a swollen river\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بڑے شہروں اور بیراجوں کو بچانے کے لیے کچھ جگہوں پر بند جان بوجھ کر بھی کاٹے گئے۔",
+       "hi": "बड़े शहरों और बैराजों को बचाने के लिए कुछ जगहों पर बंद जान बूझ कर भी काटे गए।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"families seen from far walking back to muddy villages, soft morning light\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کچھ ہفتوں بعد چناب کا پانی اترنے لگا، اور لوگ آہستہ آہستہ اپنے گاؤں واپس لوٹنے لگے۔",
+       "hi": "कुछ हफ़्तों बाद चनाब का पानी उतरने लगा, और लोग आहिस्ता आहिस्ता अपने गाँव वापस लौटने लगे।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کھیت اور کپاس",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rich dark soil being ploughed, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دریاؤں کی لائی ہوئی مٹی اس علاقے کو بہت زرخیز بناتی ہے۔",
+       "hi": "दरियाओं की लाई हुई मिट्टी इस इलाक़े को बहुत ज़रख़ेज़ बनाती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mango orchard with hanging fruit, golden light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کپاس، گندم، گنا اور آم کے باغ عام ہیں۔",
+       "hi": "यहाँ कपास, गेहूँ, गन्ना और आम के बाग़ आम हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"foggy winter morning over fields with a lone tree\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ملتان کی طرح یہاں کی گرمیاں بھی بہت سخت ہوتی ہیں، مگر سردیوں کی صبحیں دھند میں لپٹی رہتی ہیں۔",
+       "hi": "मुल्तान की तरह यहाँ की गर्मियाँ भी बहुत सख़्त होती हैं, मगर सर्दियों की सुबहें धुंध में लिपटी रहती हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ جلال پور پیر والا",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"shrine dome at sunset with fields around\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جو ایک صوفی کے نام سے پہچانا جاتا ہے، اور جو ہر بار دریاؤں کے امتحان کے بعد پھر سے کھڑا ہوتا ہے۔",
+       "hi": "एक शहर जो एक सूफ़ी के नाम से पहचाना जाता है, और जो हर बार दरियाओं के इम्तिहान के बाद फिर से खड़ा होता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا جلال پور پیر والا۔",
+       "hi": "यह था जलालपुर पीरवाला।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
