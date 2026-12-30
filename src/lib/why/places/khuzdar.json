@@ -1,0 +1,343 @@
+{
+ "title": "Khuzdar ki Sair: Turan ka Darul Hukumat | خضدار کی سیر: طوران کا دارالحکومت",
+ "title_ur": "خضدار کی سیر: طوران کا دارالحکومت",
+ "thumb_ur": "خضدار",
+ "place": "Khuzdar, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Khuzdar (1,237 m; 2023: 218,112; Turan; Jhalawan)",
+   "url": "https://en.wikipedia.org/wiki/Khuzdar"
+  },
+  {
+   "name": "Wikipedia, Khuzdar District (created 1974)",
+   "url": "https://en.wikipedia.org/wiki/Khuzdar_District"
+  },
+  {
+   "name": "Wikipedia, Khuzdar Tehsil (2023: 359,358)",
+   "url": "https://en.wikipedia.org/wiki/Khuzdar_Tehsil"
+  },
+  {
+   "name": "Wikipedia, Khuzdar Division (2023: 2,719,964)",
+   "url": "https://en.wikipedia.org/wiki/Khuzdar_Division"
+  },
+  {
+   "name": "Balochistan High Court, Khuzdar district history",
+   "url": "https://bhc.gov.pk/district-judiciary/khuzdar/introduction/history"
+  },
+  {
+   "name": "Wikipedia, Moola Chotok",
+   "url": "https://en.wikipedia.org/wiki/Moola_Chotok"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "وادی کا سرا",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"narrow valley between dry brown mountains with a town at its head\", \"people\": false, \"stamp\": \"1,237 m\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بلوچستان کے خشک پہاڑوں کے بیچ ایک تنگ وادی ہے۔ اس کے سرے پر، تقریباً بارہ سو میٹر کی بلندی پر، ایک پرانا شہر بسا ہے۔",
+       "hi": "बलूचिस्तान के ख़ुश्क पहाड़ों के बीच एक तंग वादी है। इसके सिरे पर, तक़रीबन बारह सौ मीटर की बुलंदी पर, एक पुराना शहर बसा है।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient mud city walls in a mountain valley, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تقریباً تیرہ سو سال پہلے یہ ایک پورے صوبے کا دارالحکومت تھا۔",
+       "hi": "तक़रीबन तेरह सौ साल पहले यह एक पूरे सूबे का दारुल हुकूमत था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town in a wide mountain valley, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے خضدار کی سیر پر۔",
+       "hi": "आज हम चलेंगे ख़ुज़दार की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "27.80,66.61",
+       "خضدار",
+       "PAK",
+       "قلات@29.03,66.59",
+       "کوئٹہ@30.18,67.00",
+       "کراچی@24.86,67.01"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "خضدار بلوچستان کا ایک بڑا شہر اور ضلع خضدار کا صدر مقام ہے۔",
+       "hi": "ख़ुज़दार बलूचिस्तान का एक बड़ा शहर और ज़िला ख़ुज़दार का सदर मक़ाम है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"highway winding through dry mountains with trucks\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ کوئٹہ اور کراچی کے بیچ بڑی شاہراہ پر ہے، اسی لیے یہ ایک اہم پڑاؤ ہے۔",
+       "hi": "यह क्वेटा और कराची के बीच बड़ी शाहराह पर है, इसी लिए यह एक अहम पड़ाव है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town bazaar with shops and pickup trucks, people seen from far\", \"people\": true, \"stamp\": \"218,112\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً دو لاکھ اٹھارہ ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन दो लाख अठारह हज़ार थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"scattered villages in a mountain valley, aerial\", \"people\": false, \"stamp\": \"359,358\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور خضدار تحصیل کی آبادی تقریباً تین لاکھ انسٹھ ہزار۔",
+       "hi": "और ख़ुज़दार तहसील की आबादी तक़रीबन तीन लाख उनसठ हज़ार।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "27.80,66.61",
+       "خضدار",
+       "PAK",
+       "قلات@29.03,66.59",
+       "کوئٹہ@30.18,67.00",
+       "کراچی@24.86,67.01"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ ایک ڈویژن کا مرکز بھی ہے، جس کی آبادی ستائیس لاکھ سے زیادہ ہے۔",
+       "hi": "यह एक डिवीज़न का मरकज़ भी है, जिसकी आबादी सत्ताईस लाख से ज़्यादा है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "طوران اور قصدار",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old arabic manuscript map with a city marked, close up\", \"people\": false, \"label\": \"قصدار\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پرانی کتابوں میں اس شہر کا نام قصدار لکھا ملتا ہے۔",
+       "hi": "पुरानी किताबों में इस शहर का नाम क़ुसदार लिखा मिलता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient caravan crossing mountains, painting style\", \"people\": false, \"label\": \"طوران\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اموی دور میں یہ طوران نام کے صوبے کا دارالحکومت تھا۔ یہ صوبہ اس سے بھی پہلے ساسانی سلطنت کا حصہ تھا۔",
+       "hi": "उमवी दौर में यह तूरान नाम के सूबे का दारुल हुकूमत था। यह सूबा इससे भी पहले सासानी सल्तनत का हिस्सा था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old stone fort in a dry mountain landscape\", \"people\": false, \"label\": \"جھالاوان\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بعد میں یہ خانیت قلات کے جھالاوان صوبے کا مرکزی شہر بنا۔",
+       "hi": "बाद में यह ख़ानियत क़लात के झालावान सूबे का मरकज़ी शहर बना।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "27.80,66.61",
+       "خضدار",
+       "PAK",
+       "قلات@29.03,66.59",
+       "کوئٹہ@30.18,67.00",
+       "کراچی@24.86,67.01"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پاکستان بننے کے بعد یہ قلات ضلع کا حصہ رہا، اور انیس سو چوہتر میں اسے الگ ضلع بنا دیا گیا۔",
+       "hi": "पाकिस्तान बनने के बाद यह क़लात ज़िले का हिस्सा रहा, और उन्नीस सौ चौहत्तर में इसे अलग ज़िला बना दिया गया।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پہاڑوں کا راز",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hidden canyon with turquoise water pools between rocks\", \"people\": false, \"label\": \"مولا چھٹوک\", \"stamp\": \"~105 km\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "خضدار ضلع میں پہاڑوں کے بیچ مولا چھٹوک نام کی ایک جگہ ہے، جو شہر سے تقریباً ایک سو پانچ کلومیٹر دور ہے۔",
+       "hi": "ख़ुज़दार ज़िले में पहाड़ों के बीच मूला छटोक नाम की एक जगह है, जो शहर से तक़रीबन एक सौ पाँच किलोमीटर दूर है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small waterfall falling into a green pool in a rocky gorge\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "خشک پہاڑوں کے بیچ پانی کی یہ جگہ سیاحوں کو حیران کر دیتی ہے۔",
+       "hi": "ख़ुश्क पहाड़ों के बीच पानी की यह जगह सय्याहों को हैरान कर देती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"herder seen from far with goats on a mountain slope\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آس پاس کے علاقے میں لوگ مویشی پالتے ہیں، اور جہاں پانی ہو وہاں کھیتی کرتے ہیں۔",
+       "hi": "आस पास के इलाक़े में लोग मवेशी पालते हैं, और जहाँ पानी हो वहाँ खेती करते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ خضدار",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountains at sunset over a valley\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جو کبھی طوران کا دارالحکومت تھا، اور آج بھی بلوچستان کے راستوں کا ایک بڑا پڑاؤ ہے۔",
+       "hi": "एक शहर जो कभी तूरान का दारुल हुकूमत था, और आज भी बलूचिस्तान के रास्तों का एक बड़ा पड़ाव है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"valley town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا خضدار۔",
+       "hi": "यह था ख़ुज़दार।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountain highway at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
