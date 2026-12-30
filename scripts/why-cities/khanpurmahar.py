@@ -3,7 +3,7 @@ from make import build
 S = {"speed": 0.88, "pause": 0.5}
 chapters = [
  ("شمالی سندھ کا قصبہ", "mystery", [
-  ("دریائے سندھ کے مشرقی کنارے کے پاس، کھیتوں کے بیچ ایک چھوٹا سا قصبہ۔", "दरियाए सिंध के मशरिक़ी किनारे के पास, खेतों के बीच एक छोटा सा क़स्बा।", "green fields near a wide river, morning mist", 0, S),
+  ("شمالی سندھ میں، ہرے کھیتوں کے بیچ ایک چھوٹا سا قصبہ۔", "शुमाली सिंध में, हरे खेतों के बीच एक छोटा सा क़स्बा।", "green fields near a wide river, morning mist", 0, S),
   ("اس کے نام میں ایک قبیلے کا نام بھی ہے، مہر۔", "इसके नाम में एक क़बीले का नाम भी है, महर।", "village lane with brick houses", 0, {"hit": True}),
   ("آج ہم چلیں گے خانپور مہر کی سیر پر۔", "आज हम चलेंगे ख़ानपुर महर की सैर पर।", "aerial view of a small town among fields, golden hour", 0, {"pause": 0.6}),
  ]),

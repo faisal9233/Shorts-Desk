@@ -1,0 +1,279 @@
+{
+ "title": "Naukot ki Sair: Thar ka Darwaza | نوکوٹ کی سیر: تھر کا دروازہ",
+ "title_ur": "نوکوٹ کی سیر: تھر کا دروازہ",
+ "thumb_ur": "نوکوٹ",
+ "place": "Naukot, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Naukot Fort (1814; 113×98 m; gateway to Thar)",
+   "url": "https://en.wikipedia.org/wiki/Naukot_Fort"
+  },
+  {
+   "name": "Sindh Antiquities Journal, Naukot Fort",
+   "url": "https://www.saj.sindhculture.gov.pk/images/SAJ/Vol6No12020/01_Naukot_fort_Mithi.pdf"
+  },
+  {
+   "name": "CityPopulation.de, Naukot (1998–2023)",
+   "url": "https://citypopulation.de/en/pakistan/sindh/mirpur_khas/8130305__naukot"
+  },
+  {
+   "name": "Pakistan Today, rains and apathy too much for 200-year-old Naukot Fort (2011)",
+   "url": "https://www.pakistantoday.com.pk/2011/09/12/rains-and-govt-apathy-prove-too-much-for-200-year-old-naukot-fort/"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "تھر کا دروازہ",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green fields meeting sand dunes, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سندھ کے ہرے کھیت جہاں ختم ہوتے ہیں، وہاں سے تھر کا ریگستان شروع ہوتا ہے۔",
+       "hi": "सिंध के हरे खेत जहाँ ख़त्म होते हैं, वहाँ से थर का रेगिस्तान शुरू होता है।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"brick fort walls with bastions in desert edge\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس سرحد پر اینٹوں کا ایک پرانا قلعہ کھڑا ہے، جسے تھر کا دروازہ کہا جاتا ہے۔",
+       "hi": "इस सरहद पर ईंटों का एक पुराना क़िला खड़ा है, जिसे थर का दरवाज़ा कहा जाता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a fort near a small town, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے نوکوٹ کی سیر پر۔",
+       "hi": "आज हम चलेंगे नौकोट की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "24.86,69.40",
+       "نوکوٹ",
+       "PAK",
+       "میرپورخاص@25.53,69.01",
+       "مٹھی@24.74,69.80",
+       "ڈگری@25.16,69.11"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "نوکوٹ سندھ کا ایک قصبہ ہے، میرپورخاص سے تقریباً تریسٹھ کلومیٹر جنوب میں۔",
+       "hi": "नौकोट सिंध का एक क़स्बा है, मीरपुरख़ास से तक़रीबन तिरसठ किलोमीटर जुनूब में।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small town bazaar, people seen from far\", \"people\": true, \"stamp\": \"30,296\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً تیس ہزار تین سو تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन तीस हज़ार तीन सौ थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "24.86,69.40",
+       "نوکوٹ",
+       "PAK",
+       "میرپورخاص@25.53,69.01",
+       "مٹھی@24.74,69.80",
+       "ڈگری@25.16,69.11"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو اٹھانوے میں یہ تقریباً ساڑھے اٹھارہ ہزار تھی، اور دو ہزار سترہ میں تقریباً ستائیس ہزار۔",
+       "hi": "उन्नीस सौ अट्ठानवे में यह तक़रीबन साढ़े अठारह हज़ार थी, और दो हज़ार सत्रह में तक़रीबन सत्ताईस हज़ार।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "تالپوروں کا قلعہ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fort gate with heavy wooden doors\", \"people\": false, \"stamp\": \"1814\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "نوکوٹ کا قلعہ اٹھارہ سو چودہ میں تالپور حکمرانوں نے بنوایا۔",
+       "hi": "नौकोट का क़िला अठारह सौ चौदह में तालपुर हुक्मरानों ने बनवाया।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"close up of old brick wall\", \"people\": false, \"stamp\": \"113 × 98 m\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ پکی اینٹوں اور مٹی کے گارے سے بنا ہے، اور تقریباً ایک سو تیرہ ضرب اٹھانوے میٹر کا ہے۔",
+       "hi": "यह पक्की ईंटों और मिट्टी के गारे से बना है, और तक़रीबन एक सौ तेरह ज़र्ब अट्ठानवे मीटर का है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"grain sacks in an old courtyard, painting style\", \"people\": false, \"stamp\": \"1843\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ تالپور اسے فصلوں کا ٹیکس جمع کرنے کے لیے بھی استعمال کرتے تھے۔ اٹھارہ سو تینتالیس کے بعد یہ انگریزوں کے پاس چلا گیا۔",
+       "hi": "कहा जाता है कि तालपुर इसे फ़सलों का टैक्स जमा करने के लिए भी इस्तेमाल करते थे। अठारह सौ तैंतालीस के बाद यह अंग्रेज़ों के पास चला गया।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "قلعے کی حالت",
+   "mood": "sad",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"collapsed section of a brick wall\", \"people\": false, \"stamp\": \"2011\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار گیارہ کی بارشوں میں قلعے کی ایک دیوار کا حصہ گر گیا۔ اب اس کی مرمت کا کام ہو رہا ہے۔",
+       "hi": "दो हज़ार ग्यारह की बारिशों में क़िले की एक दीवार का हिस्सा गिर गया। अब इसकी मरम्मत का काम हो रहा है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "24.86,69.40",
+       "نوکوٹ",
+       "PAK",
+       "میرپورخاص@25.53,69.01",
+       "مٹھی@24.74,69.80",
+       "ڈگری@25.16,69.11"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، میرپورخاص، ڈگری، کنری اور مٹھی کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, मीरपुरख़ास, डिगरी, कुनरी और मिट्ठी की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ نوکوٹ",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fort at sunset with dunes\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کھیتوں اور ریگستان کی سرحد پر، دو سو سال پرانا ایک قلعہ۔",
+       "hi": "खेतों और रेगिस्तान की सरहद पर, दो सौ साल पुराना एक क़िला।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا نوکوٹ۔",
+       "hi": "यह था नौकोट।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"desert road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
