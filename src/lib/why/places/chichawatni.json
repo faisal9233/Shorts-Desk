@@ -1,0 +1,326 @@
+{
+ "title": "Chichawatni ki Sair: Lagaya Hua Jungle | چیچہ وطنی کی سیر: لگایا ہوا جنگل",
+ "title_ur": "چیچہ وطنی کی سیر: لگایا ہوا جنگل",
+ "thumb_ur": "چیچہ وطنی",
+ "place": "Chichawatni, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Chichawatni (Reserved Forest; plantation 1923; 2023: 112,191)",
+   "url": "https://en.wikipedia.org/wiki/Chichawatni"
+  },
+  {
+   "name": "CityPopulation.de, Chichawatni (1972–2023)",
+   "url": "https://citypopulation.de/en/pakistan/punjab/sahiwal/7290201__chīchāwatni"
+  },
+  {
+   "name": "Wikipedia, Chichawatni Tehsil",
+   "url": "https://en.wikipedia.org/wiki/Chichawatni_Tehsil"
+  },
+  {
+   "name": "Wikipedia, Sahiwal District (2023: 2,881,811)",
+   "url": "https://en.wikipedia.org/wiki/Sahiwal_District"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "لگایا ہوا جنگل",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"planted forest with straight rows of tall trees and a canal, morning mist\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سیدھی قطاروں میں ہزاروں درخت، اور ان کے بیچ سے گزرتی ایک نہر۔",
+       "hi": "सीधी क़तारों में हज़ारों दरख़्त, और उनके बीच से गुज़रती एक नहर।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old forest road with tall trees, sepia look\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ جنگل خود نہیں اگا۔ اسے سو سال پہلے انسانوں نے لگایا تھا۔",
+       "hi": "यह जंगल ख़ुद नहीं उगा। इसे सौ साल पहले इंसानों ने लगाया था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town next to a large forest, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے چیچہ وطنی کی سیر پر۔",
+       "hi": "आज हम चलेंगे चीचा वतनी की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.53,72.69",
+       "چیچہ وطنی",
+       "PAK",
+       "ساہیوال@30.67,73.11",
+       "میاں چنوں@30.44,72.35",
+       "پاکپتن@30.34,73.39"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "چیچہ وطنی پنجاب کے ضلع ساہیوال کی ایک تحصیل اور شہر ہے۔",
+       "hi": "चीचा वतनी पंजाब के ज़िले साहीवाल की एक तहसील और शहर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"112,191\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ بارہ ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख बारह हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.53,72.69",
+       "چیچہ وطنی",
+       "PAK",
+       "ساہیوال@30.67,73.11",
+       "میاں چنوں@30.44,72.35",
+       "پاکپتن@30.34,73.39"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو بہتر میں یہ صرف تقریباً چونتیس ہزار تھی۔",
+       "hi": "उन्नीस सौ बहत्तर में यह सिर्फ़ तक़रीबन चौंतीस हज़ार थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among fields, aerial\", \"people\": false, \"stamp\": \"2,881,811\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پورے ساہیوال ضلع کی آبادی تقریباً اٹھائیس لاکھ بیاسی ہزار ہے۔",
+       "hi": "और पूरे साहीवाल ज़िले की आबादी तक़रीबन अट्ठाईस लाख बयासी हज़ार है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "چیچہ وطنی کا جنگل",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"forest department sign at the edge of a woodland\", \"people\": false, \"label\": \"Reserved Forest\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کا جنگل چیچہ وطنی ریزرو فاریسٹ کہلاتا ہے، اور شہر محکمہ جنگلات کی ایک ڈویژن کا صدر مقام ہے۔",
+       "hi": "यहाँ का जंगल चीचा वतनी रिज़र्व फ़ॉरेस्ट कहलाता है, और शहर महकमा ए जंगलात की एक डिवीज़न का सदर मक़ाम है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old photograph style of workers planting saplings in rows\", \"people\": true, \"stamp\": \"1923\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "چیچہ وطنی پلانٹیشن انیس سو تئیس سے ہے۔",
+       "hi": "चीचा वतनी प्लांटेशन उन्नीस सौ तेईस से है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.53,72.69",
+       "چیچہ وطنی",
+       "PAK",
+       "ساہیوال@30.67,73.11",
+       "میاں چنوں@30.44,72.35",
+       "پاکپتن@30.34,73.39"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے کے مطابق چھانگا مانگا کے بعد یہ پاکستان کا دوسرا سب سے بڑا لگایا ہوا جنگل ہے۔",
+       "hi": "एक ज़रिये के मुताबिक़ छांगा मांगा के बाद यह पाकिस्तान का दूसरा सबसे बड़ा लगाया हुआ जंगल है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"families seen from far walking on a shaded forest path\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گرمیوں میں یہ جنگل آس پاس کے لوگوں کے لیے سائے اور سیر کی جگہ ہے۔",
+       "hi": "गर्मियों में यह जंगल आस पास के लोगों के लिए साये और सैर की जगह है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کھیت اور سڑک",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"train passing through farmland near a forest\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "چیچہ وطنی لاہور ملتان سڑک اور ریلوے لائن پر ہے۔",
+       "hi": "चीचा वतनी लाहौर मुल्तान सड़क और रेलवे लाइन पर है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"farmers seen from far in a maize field\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آس پاس کے کھیتوں میں گندم، کپاس اور مکئی اگتی ہے۔",
+       "hi": "आस पास के खेतों में गेहूँ, कपास और मक्का उगती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.53,72.69",
+       "چیچہ وطنی",
+       "PAK",
+       "ساہیوال@30.67,73.11",
+       "میاں چنوں@30.44,72.35",
+       "پاکپتن@30.34,73.39"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، اسی علاقے کی طرف ہماری پہلی سیر پاکپتن کی تھی۔",
+       "hi": "याद रहे, इसी इलाक़े की तरफ़ हमारी पहली सैर पाकपत्तन की थी।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ چیچہ وطنی",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"forest at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جس کے پاس انسانوں کا لگایا ہوا ایک پورا جنگل ہے۔",
+       "hi": "एक शहर जिसके पास इंसानों का लगाया हुआ एक पूरा जंगल है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا چیچہ وطنی۔",
+       "hi": "यह था चीचा वतनी।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"forest road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -8004,6 +8004,336 @@
   "words": 255,
   "minutes": 2.0
  },
+ "125": {
+  "title": "Chichawatni ki Sair: Lagaya Hua Jungle | چیچہ وطنی کی سیر: لگایا ہوا جنگل",
+  "title_ur": "چیچہ وطنی کی سیر: لگایا ہوا جنگل",
+  "thumb_ur": "چیچہ وطنی",
+  "place": "Chichawatni, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Chichawatni (Reserved Forest; plantation 1923; 2023: 112,191)",
+    "url": "https://en.wikipedia.org/wiki/Chichawatni"
+   },
+   {
+    "name": "CityPopulation.de, Chichawatni (1972–2023)",
+    "url": "https://citypopulation.de/en/pakistan/punjab/sahiwal/7290201__chīchāwatni"
+   },
+   {
+    "name": "Wikipedia, Chichawatni Tehsil",
+    "url": "https://en.wikipedia.org/wiki/Chichawatni_Tehsil"
+   },
+   {
+    "name": "Wikipedia, Sahiwal District (2023: 2,881,811)",
+    "url": "https://en.wikipedia.org/wiki/Sahiwal_District"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "لگایا ہوا جنگل",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"planted forest with straight rows of tall trees and a canal, morning mist\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سیدھی قطاروں میں ہزاروں درخت، اور ان کے بیچ سے گزرتی ایک نہر۔",
+        "hi": "सीधी क़तारों में हज़ारों दरख़्त, और उनके बीच से गुज़रती एक नहर।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old forest road with tall trees, sepia look\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ جنگل خود نہیں اگا۔ اسے سو سال پہلے انسانوں نے لگایا تھا۔",
+        "hi": "यह जंगल ख़ुद नहीं उगा। इसे सौ साल पहले इंसानों ने लगाया था।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town next to a large forest, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے چیچہ وطنی کی سیر پر۔",
+        "hi": "आज हम चलेंगे चीचा वतनी की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.53,72.69",
+        "چیچہ وطنی",
+        "PAK",
+        "ساہیوال@30.67,73.11",
+        "میاں چنوں@30.44,72.35",
+        "پاکپتن@30.34,73.39"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "چیچہ وطنی پنجاب کے ضلع ساہیوال کی ایک تحصیل اور شہر ہے۔",
+        "hi": "चीचा वतनी पंजाब के ज़िले साहीवाल की एक तहसील और शहर है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"112,191\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ بارہ ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख बारह हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.53,72.69",
+        "چیچہ وطنی",
+        "PAK",
+        "ساہیوال@30.67,73.11",
+        "میاں چنوں@30.44,72.35",
+        "پاکپتن@30.34,73.39"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو بہتر میں یہ صرف تقریباً چونتیس ہزار تھی۔",
+        "hi": "उन्नीस सौ बहत्तर में यह सिर्फ़ तक़रीबन चौंतीस हज़ार थी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages among fields, aerial\", \"people\": false, \"stamp\": \"2,881,811\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پورے ساہیوال ضلع کی آبادی تقریباً اٹھائیس لاکھ بیاسی ہزار ہے۔",
+        "hi": "और पूरे साहीवाल ज़िले की आबादी तक़रीबन अट्ठाईस लाख बयासी हज़ार है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "چیچہ وطنی کا جنگل",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"forest department sign at the edge of a woodland\", \"people\": false, \"label\": \"Reserved Forest\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کا جنگل چیچہ وطنی ریزرو فاریسٹ کہلاتا ہے، اور شہر محکمہ جنگلات کی ایک ڈویژن کا صدر مقام ہے۔",
+        "hi": "यहाँ का जंगल चीचा वतनी रिज़र्व फ़ॉरेस्ट कहलाता है, और शहर महकमा ए जंगलात की एक डिवीज़न का सदर मक़ाम है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old photograph style of workers planting saplings in rows\", \"people\": true, \"stamp\": \"1923\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "چیچہ وطنی پلانٹیشن انیس سو تئیس سے ہے۔",
+        "hi": "चीचा वतनी प्लांटेशन उन्नीस सौ तेईस से है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.53,72.69",
+        "چیچہ وطنی",
+        "PAK",
+        "ساہیوال@30.67,73.11",
+        "میاں چنوں@30.44,72.35",
+        "پاکپتن@30.34,73.39"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق چھانگا مانگا کے بعد یہ پاکستان کا دوسرا سب سے بڑا لگایا ہوا جنگل ہے۔",
+        "hi": "एक ज़रिये के मुताबिक़ छांगा मांगा के बाद यह पाकिस्तान का दूसरा सबसे बड़ा लगाया हुआ जंगल है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"families seen from far walking on a shaded forest path\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گرمیوں میں یہ جنگل آس پاس کے لوگوں کے لیے سائے اور سیر کی جگہ ہے۔",
+        "hi": "गर्मियों में यह जंगल आस पास के लोगों के लिए साये और सैर की जगह है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "کھیت اور سڑک",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"train passing through farmland near a forest\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "چیچہ وطنی لاہور ملتان سڑک اور ریلوے لائن پر ہے۔",
+        "hi": "चीचा वतनी लाहौर मुल्तान सड़क और रेलवे लाइन पर है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"farmers seen from far in a maize field\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آس پاس کے کھیتوں میں گندم، کپاس اور مکئی اگتی ہے۔",
+        "hi": "आस पास के खेतों में गेहूँ, कपास और मक्का उगती है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.53,72.69",
+        "چیچہ وطنی",
+        "PAK",
+        "ساہیوال@30.67,73.11",
+        "میاں چنوں@30.44,72.35",
+        "پاکپتن@30.34,73.39"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، اسی علاقے کی طرف ہماری پہلی سیر پاکپتن کی تھی۔",
+        "hi": "याद रहे, इसी इलाक़े की तरफ़ हमारी पहली सैर पाकपत्तन की थी।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ چیچہ وطنی",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"forest at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جس کے پاس انسانوں کا لگایا ہوا ایک پورا جنگل ہے۔",
+        "hi": "एक शहर जिसके पास इंसानों का लगाया हुआ एक पूरा जंगल है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا چیچہ وطنی۔",
+        "hi": "यह था चीचा वतनी।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"forest road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 125,
+  "category": "Pakistan",
+  "words": 209,
+  "minutes": 1.7
+ },
  "33": {
   "title": "Chiniot ki Sair: Lakri ka Jadu | چنیوٹ کی سیر: لکڑی کا جادو",
   "title_ur": "چنیوٹ کی سیر: لکڑی کا جادو",
@@ -11006,6 +11336,310 @@
   "category": "Pakistan",
   "words": 214,
   "minutes": 1.7
+ },
+ "126": {
+  "title": "Dera Murad Jamali ki Sair: Temple Dera ki Kahani | ڈیرہ مراد جمالی کی سیر: ٹیمپل ڈیرہ کی کہانی",
+  "title_ur": "ڈیرہ مراد جمالی کی سیر: ٹیمپل ڈیرہ کی کہانی",
+  "thumb_ur": "ڈیرہ مراد جمالی",
+  "place": "Dera Murad Jamali, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Dera Murad Jamali (Temple Dera; Tipul; 2023: 106,952)",
+    "url": "https://en.wikipedia.org/wiki/Dera_Murad_Jamali"
+   },
+   {
+    "name": "Wikipedia, Nasirabad District (1974; Tamboo 1987–1990)",
+    "url": "https://en.wikipedia.org/wiki/Nasirabad_District"
+   },
+   {
+    "name": "Wikipedia, Nasirabad Division (irrigation and agricultural division)",
+    "url": "https://en.wikipedia.org/wiki/Nasirabad_Division"
+   },
+   {
+    "name": "Balochistan High Court, Dera Murad Jamali district history",
+    "url": "https://bhc.gov.pk/district-judiciary/dera-murad-jamali/introduction/history"
+   },
+   {
+    "name": "Wikipedia, Pat Feeder Canal",
+    "url": "https://en.wikipedia.org/wiki/Pat_Feeder_Canal"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "ٹیمپل ڈیرہ",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old man seen from behind on a charpoy in a dusty town street\", \"people\": true, \"label\": \"ٹِپُل\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کے پرانے لوگ آج بھی اس شہر کو ایک عجیب نام سے پکارتے ہیں: ٹِپُل۔",
+        "hi": "यहाँ के पुराने लोग आज भी इस शहर को एक अजीब नाम से पुकारते हैं: टिपुल।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"colonial era officer's tent in flat land, sepia\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ لفظ دراصل ایک انگریز افسر کے نام کی بگڑی ہوئی شکل ہے۔",
+        "hi": "यह लफ़्ज़ दरअसल एक अंग्रेज़ अफ़सर के नाम की बिगड़ी हुई शक्ल है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town among green rice fields in flat land, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے ڈیرہ مراد جمالی کی سیر پر، بلوچستان میں۔",
+        "hi": "आज हम चलेंगे डेरा मुराद जमाली की सैर पर, बलूचिस्तान में।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "28.55,68.22",
+        "ڈیرہ مراد جمالی",
+        "PAK",
+        "جیکب آباد@28.28,68.44",
+        "سبی@29.54,67.88",
+        "ڈیرہ اللہ یار@28.37,68.35"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ڈیرہ مراد جمالی بلوچستان کے ضلع نصیرآباد کا صدر مقام ہے۔",
+        "hi": "डेरा मुराद जमाली बलूचिस्तान के ज़िले नसीराबाद का सदर मक़ाम है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"106,952\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ سات ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख सात हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages among fields, aerial\", \"people\": false, \"stamp\": \"~565,000\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پورے نصیرآباد ضلع کی آبادی تقریباً ساڑھے پانچ لاکھ ہے۔",
+        "hi": "और पूरे नसीराबाद ज़िले की आबादी तक़रीबन साढ़े पाँच लाख है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"heat haze over a flat plain\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، سندھ کی سرحد کے پار جیکب آباد کی سیر ہم پہلے کر چکے ہیں۔ یہ دونوں شہر سخت گرمی کے لیے جانے جاتے ہیں۔",
+        "hi": "याद रहे, सिंध की सरहद के पार जैकबाबाद की सैर हम पहले कर चुके हैं। यह दोनों शहर सख़्त गर्मी के लिए जाने जाते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "نام کی کہانی",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old colonial map with town names, sepia\", \"people\": false, \"label\": \"Temple Dera\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس شہر کا پرانا نام ٹیمپل ڈیرہ تھا، کیپٹن ٹیمپل نام کے ایک انگریز افسر کے نام پر۔",
+        "hi": "इस शहर का पुराना नाम टेंपल डेरा था, कैप्टन टेंपल नाम के एक अंग्रेज़ अफ़सर के नाम पर।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "28.55,68.22",
+        "ڈیرہ مراد جمالی",
+        "PAK",
+        "جیکب آباد@28.28,68.44",
+        "سبی@29.54,67.88",
+        "ڈیرہ اللہ یار@28.37,68.35"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مقامی لوگوں کی زبان میں ٹیمپل بگڑ کر ٹِپُل بن گیا۔",
+        "hi": "मक़ामी लोगों की ज़बान में टेंपल बिगड़ कर टिपुल बन गया।"
+       },
+       {
+        "ur": "یہ علاقہ پہلے قلات ضلع کا حصہ تھا۔ انیس سو چوہتر میں نصیرآباد ضلع بنا۔",
+        "hi": "यह इलाक़ा पहले क़लात ज़िले का हिस्सा था। उन्नीस सौ चौहत्तर में नसीराबाद ज़िला बना।"
+       },
+       {
+        "ur": "انیس سو ستاسی سے انیس سو نوے تک اس ضلع کا نام تھوڑے عرصے کے لیے تمبو ضلع بھی رہا۔",
+        "hi": "उन्नीस सौ सत्तासी से उन्नीस सौ नब्बे तक इस ज़िले का नाम थोड़े अरसे के लिए तंबू ज़िला भी रहा।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "بلوچستان کا کھیت",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"green irrigated fields in an otherwise dry land, aerial\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "نصیرآباد ڈویژن کو بلوچستان کی واحد آبپاشی اور زرعی ڈویژن کہا جاتا ہے۔",
+        "hi": "नसीराबाद डिवीज़न को बलूचिस्तान की वाहिद आबपाशी और ज़रई डिवीज़न कहा जाता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"wide canal flowing through flat farmland\", \"people\": false, \"label\": \"پٹ فیڈر\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں پٹ فیڈر نہر سندھ کے گڈو بیراج سے پانی لاتی ہے۔",
+        "hi": "यहाँ पट फ़ीडर नहर सिंध के गुड्डू बैराज से पानी लाती है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"rice paddies with farmers seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی پانی سے یہاں چاول، گندم اور کپاس اگتی ہے۔",
+        "hi": "इसी पानी से यहाँ चावल, गेहूँ और कपास उगती है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ ڈیرہ مراد جمالی",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"rice fields at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جس کا ایک نام کاغذوں میں ہے، اور ایک لوگوں کی زبان پر۔",
+        "hi": "एक शहर जिसका एक नाम काग़ज़ों में है, और एक लोगों की ज़बान पर।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا ڈیرہ مراد جمالی۔",
+        "hi": "यह था डेरा मुराद जमाली।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"canal road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 126,
+  "category": "Pakistan",
+  "words": 235,
+  "minutes": 1.9
  },
  "28": {
   "title": "Dera Ghazi Khan ki Sair: Darya aur Pahar ke Beech | ڈیرہ غازی خان کی سیر: دریا اور پہاڑ کے بیچ",
@@ -66221,13 +66855,13 @@
       "visual": {
        "kind": "cine",
        "args": [
-        "[{\"prompt\": \"wheat field and mango trees\", \"people\": false}]"
+        "[{\"prompt\": \"green wheat field in winter\", \"people\": false}]"
        ]
       },
       "lines": [
        {
-        "ur": "گندم اور آم بھی یہاں کی فصلوں میں شامل ہیں۔",
-        "hi": "गेहूँ और आम भी यहाँ की फ़सलों में शामिल हैं।"
+        "ur": "کپاس کے بعد سردیوں میں یہی کھیت گندم سے ہرے ہو جاتے ہیں۔",
+        "hi": "कपास के बाद सर्दियों में यही खेत गेहूँ से हरे हो जाते हैं।"
        }
       ]
      }
@@ -66286,7 +66920,7 @@
   ],
   "no": 124,
   "category": "Pakistan",
-  "words": 239,
+  "words": 242,
   "minutes": 1.9
  },
  "52": {
