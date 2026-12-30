@@ -3051,6 +3051,303 @@
   "words": 241,
   "minutes": 1.9
  },
+ "241": {
+  "title": "Bagh ki Sair: Paharon ka Bagh | باغ کی سیر: پہاڑوں کا باغ",
+  "title_ur": "باغ کی سیر: پہاڑوں کا باغ",
+  "thumb_ur": "باغ",
+  "place": "Bagh, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Bagh District (1988; 2017: 371,919; 770 km²; Bagh Fort)",
+    "url": "https://en.wikipedia.org/wiki/Bagh_District"
+   },
+   {
+    "name": "Wikipedia, Bagh, Azad Kashmir (2017: 33,548)",
+    "url": "https://en.wikipedia.org/wiki/Bagh,_Azad_Kashmir"
+   },
+   {
+    "name": "P&D AJK, AJK at a Glance",
+    "url": "https://pndajk.gov.pk/uploadfiles/downloads/AJK at a Glance 2023.pdf"
+   },
+   {
+    "name": "Wikipedia, 2005 Kashmir earthquake",
+    "url": "https://en.wikipedia.org/wiki/2005_Kashmir_earthquake"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "پہاڑوں کا باغ",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"green forested mountains with scattered houses, morning mist\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ہرے بھرے پہاڑ، دیودار کے جنگل، اور ان کی ڈھلانوں پر بکھرے گھر۔",
+        "hi": "हरे भरे पहाड़, देवदार के जंगल, और उनकी ढलानों पर बिखरे घर।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"hill town in a green valley\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ان پہاڑوں کے بیچ ایک شہر ہے، جس کا نام ہی باغ ہے۔",
+        "hi": "इन पहाड़ों के बीच एक शहर है, जिसका नाम ही बाग़ है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a hill town among pine forests, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے باغ کی سیر پر۔",
+        "hi": "आज हम चलेंगे बाग़ की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "33.98,73.78",
+        "باغ",
+        "PAK",
+        "راولاکوٹ@33.86,73.76",
+        "مظفرآباد@34.37,73.47",
+        "مری@33.91,73.39"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "باغ آزاد کشمیر کا ایک شہر، اور ضلع باغ کا صدر مقام ہے، پونچھ ڈویژن میں۔",
+        "hi": "बाग़ आज़ाद कश्मीर का एक शहर, और ज़िला बाग़ का सदर मक़ाम है, पुंछ डिवीज़न में।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"hill town bazaar, people seen from far\", \"people\": true, \"stamp\": \"33,548 (2017)\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار سترہ کی مردم شماری میں شہر کی آبادی تقریباً ساڑھے تینتیس ہزار تھی۔",
+        "hi": "दो हज़ार सत्रह की मर्दुम शुमारी में शहर की आबादी तक़रीबन साढ़े तैंतीस हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages on mountain slopes, aerial\", \"people\": false, \"stamp\": \"371,919 · 770 km²\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پورے ضلع کی آبادی تقریباً تین لاکھ بہتر ہزار، جو تقریباً سات سو ستر مربع کلومیٹر پر پھیلا ہے۔",
+        "hi": "और पूरे ज़िले की आबादी तक़रीबन तीन लाख बहत्तर हज़ार, जो तक़रीबन सात सौ सत्तर मुरब्बा किलोमीटर पर फैला है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ضلع بننے تک",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old map of the hills, sepia\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو سینتالیس سے پہلے باغ پونچھ ضلع کی ایک تحصیل تھا۔",
+        "hi": "उन्नीस सौ सैंतालीस से पहले बाग़ पुंछ ज़िले की एक तहसील था।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "33.98,73.78",
+        "باغ",
+        "PAK",
+        "راولاکوٹ@33.86,73.76",
+        "مظفرآباد@34.37,73.47",
+        "مری@33.91,73.39"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو اٹھاسی میں اسے پونچھ سے الگ کر کے نیا ضلع بنایا گیا۔",
+        "hi": "उन्नीस सौ अट्ठासी में इसे पुंछ से अलग कर के नया ज़िला बनाया गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old stone fort ruins on a hill\", \"people\": false, \"label\": \"Bagh Fort\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ضلع میں باغ قلعہ نام کا ایک آثار قدیمہ کا مقام بھی ہے۔",
+        "hi": "ज़िले में बाग़ क़िला नाम का एक आसारे क़दीमा का मक़ाम भी है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "زلزلہ اور نئی تعمیر",
+    "mood": "sad",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"cracked mountain road, aftermath, no people\", \"people\": false, \"stamp\": \"2005\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار پانچ کے بڑے زلزلے نے اس علاقے کو بہت نقصان پہنچایا۔",
+        "hi": "दो हज़ार पाँच के बड़े ज़लज़ले ने इस इलाक़े को बहुत नुक़सान पहुँचाया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"rebuilt houses on a hillside\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس کے بعد شہر دوبارہ تعمیر ہوا، اور زندگی پھر سے چل پڑی۔",
+        "hi": "इसके बाद शहर दोबारा तामीर हुआ, और ज़िंदगी फिर से चल पड़ी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "33.98,73.78",
+        "باغ",
+        "PAK",
+        "راولاکوٹ@33.86,73.76",
+        "مظفرآباد@34.37,73.47",
+        "مری@33.91,73.39"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، راولاکوٹ، مظفرآباد اور کوٹلی کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, रावलाकोट, मुज़फ़्फ़राबाद और कोटली की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ باغ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountains at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دیودار کے جنگلوں کے بیچ، ایک شہر جس کا نام ہی باغ ہے۔",
+        "hi": "देवदार के जंगलों के बीच, एक शहर जिसका नाम ही बाग़ है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"hill town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا باغ۔",
+        "hi": "यह था बाग़।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountain road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 241,
+  "category": "Pakistan",
+  "words": 190,
+  "minutes": 1.5
+ },
  "62": {
   "title": "Bahawalnagar ki Sair: Nawab ka Shehar | بہاولنگر کی سیر: نواب کا شہر",
   "title_ur": "بہاولنگر کی سیر: نواب کا شہر",
@@ -64233,6 +64530,279 @@
   "category": "Pakistan",
   "words": 241,
   "minutes": 1.9
+ },
+ "242": {
+  "title": "Naudero ki Sair: Larkana ka Parosi | نوڈیرو کی سیر: لاڑکانہ کا پڑوسی",
+  "title_ur": "نوڈیرو کی سیر: لاڑکانہ کا پڑوسی",
+  "thumb_ur": "نوڈیرو",
+  "place": "Naudero, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "CityPopulation.de, Naudero (1981–2017)",
+    "url": "https://citypopulation.de/en/pakistan/sindh/larkana/8110402__naudero"
+   },
+   {
+    "name": "Wikipedia, Naudero (Ratodero Taluka)",
+    "url": "https://en.wikipedia.org/wiki/Naudero"
+   },
+   {
+    "name": "Wikipedia (fr), Naudero (2023: 52,846; third largest)",
+    "url": "https://wikwiand-revamp.pages.dev/fr/Naudero"
+   },
+   {
+    "name": "Wikipedia, History of Larkana (Abbasiya)",
+    "url": "https://en.wikipedia.org/wiki/History_of_Larkana"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "لاڑکانہ کا پڑوسی",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"green rice fields with a town, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "لاڑکانہ کے شمال میں دھان اور گندم کے کھیت، اور ان کے بیچ ایک تیزی سے بڑھتا قصبہ۔",
+        "hi": "लाड़काना के शुमाल में धान और गंदुम के खेत, और उनके बीच एक तेज़ी से बढ़ता क़स्बा।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town street\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "چالیس سال میں اس کی آبادی تین گنا سے زیادہ ہو گئی۔",
+        "hi": "चालीस साल में इसकी आबादी तीन गुना से ज़्यादा हो गई।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town among fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے نوڈیرو کی سیر پر۔",
+        "hi": "आज हम चलेंगे नौडेरो की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "27.67,68.36",
+        "نوڈیرو",
+        "PAK",
+        "لاڑکانہ@27.56,68.21",
+        "رتوڈیرو@27.80,68.29",
+        "شکارپور@27.96,68.64"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "نوڈیرو سندھ کے ضلع لاڑکانہ کے رتوڈیرو تعلقے کا ایک قصبہ اور یونین کونسل ہے۔",
+        "hi": "नौडेरो सिंध के ज़िले लाड़काना के रतोडेरो तअल्लुक़े का एक क़स्बा और यूनियन काउंसिल है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town bazaar, people seen from far\", \"people\": true, \"stamp\": \"48,983 (2017)\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار سترہ کی مردم شماری میں اس کی آبادی تقریباً انچاس ہزار تھی۔",
+        "hi": "दो हज़ार सत्रह की मर्दुम शुमारी में इसकी आबादी तक़रीबन उनचास हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "27.67,68.36",
+        "نوڈیرو",
+        "PAK",
+        "لاڑکانہ@27.56,68.21",
+        "رتوڈیرو@27.80,68.29",
+        "شکارپور@27.96,68.64"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو اکیاسی میں یہ تقریباً ساڑھے چودہ ہزار تھی، اور انیس سو اٹھانوے میں تقریباً اٹھائیس ہزار۔",
+        "hi": "उन्नीस सौ इक्यासी में यह तक़रीबन साढ़े चौदह हज़ार थी, और उन्नीस सौ अट्ठानवे में तक़रीबन अट्ठाईस हज़ार।"
+       },
+       {
+        "ur": "ایک ذریعے کے مطابق دو ہزار تئیس میں یہ تقریباً ترپن ہزار تھی، اور یہ ضلع کا تیسرا بڑا قصبہ ہے۔",
+        "hi": "एक ज़रिये के मुताबिक़ दो हज़ार तेईस में यह तक़रीबन तिरपन हज़ार थी, और यह ज़िले का तीसरा बड़ा क़स्बा है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "لاڑکانہ کا علاقہ",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old Larkana street, sepia\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "نوڈیرو لاڑکانہ شہر کے آس پاس کے اہم قصبوں میں گنا جاتا ہے۔ لاڑکانہ کا پرانا نام عباسیہ بتایا جاتا ہے۔",
+        "hi": "नौडेरो लाड़काना शहर के आस पास के अहम क़स्बों में गिना जाता है। लाड़काना का पुराना नाम अब्बासिया बताया जाता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "27.67,68.36",
+        "نوڈیرو",
+        "PAK",
+        "لاڑکانہ@27.56,68.21",
+        "رتوڈیرو@27.80,68.29",
+        "شکارپور@27.96,68.64"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، لاڑکانہ، رتوڈیرو اور نیو بڈاہ کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, लाड़काना, रतोडेरो और न्यू बडाह की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "کھیتوں کی زندگی",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"farmers seen from far in flooded paddy fields\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دریائے سندھ کے دائیں کنارے کا یہ علاقہ نہری پانی سے سیراب ہوتا ہے، اور یہاں دھان کے کھیت عام ہیں۔",
+        "hi": "दरियाए सिंध के दाएँ किनारे का यह इलाक़ा नहरी पानी से सैराब होता है, और यहाँ धान के खेत आम हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"quiet lane with brick houses\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سچ یہ ہے کہ نوڈیرو کی اپنی پرانی تاریخ کے بارے میں ہمیں کوئی پکا ذریعہ نہیں ملا۔",
+        "hi": "सच यह है कि नौडेरो की अपनी पुरानी तारीख़ के बारे में हमें कोई पक्का ज़रिया नहीं मिला।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ نوڈیرو",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"paddies at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دھان کے کھیتوں کے بیچ ایک بڑھتا قصبہ۔",
+        "hi": "धान के खेतों के बीच एक बढ़ता क़स्बा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا نوڈیرو۔",
+        "hi": "यह था नौडेरो।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"canal road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 242,
+  "category": "Pakistan",
+  "words": 202,
+  "minutes": 1.6
  },
  "220": {
   "title": "Naushahra Virkan ki Sair: Dhaan ke Gaon | نوشہرہ ورکاں کی سیر: دھان کے گاؤں",
