@@ -28541,6 +28541,317 @@
   "words": 352,
   "minutes": 2.8
  },
+ "145": {
+  "title": "Kabirwala ki Sair: Aath Sau Saal Purana Maqbara | کبیروالا کی سیر: آٹھ سو سال پرانا مقبرہ",
+  "title_ur": "کبیروالا کی سیر: آٹھ سو سال پرانا مقبرہ",
+  "thumb_ur": "کبیروالا",
+  "place": "Kabirwala, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Kabirwala (2023: 91,932; tehsil 1,119,229)",
+    "url": "https://en.wikipedia.org/wiki/Kabirwala"
+   },
+   {
+    "name": "Wikipedia, Shrine of Khalid Walid",
+    "url": "https://en.wikipedia.org/wiki/Shrine_of_Khalid_Walid"
+   },
+   {
+    "name": "Journal of Historical Studies (BZU), article on the tomb near Kabirwala",
+    "url": "https://jhs.bzu.edu.pk/upload/VOl II-19_11. Final article Khaliq Wali kabirwala by Basit.pdf_10.pdf"
+   },
+   {
+    "name": "Graana, A Tourist Guide To Kabirwala (name origin)",
+    "url": "https://www.graana.com/blog/a-tourist-guide-to-kabirwala"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "اینٹوں کا مقبرہ",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"medieval brick tomb with carved terracotta among fields, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کھیتوں کے بیچ پکی اینٹوں کا ایک مقبرہ، جس کی دیواروں پر نقش و نگار ہیں۔",
+        "hi": "खेतों के बीच पक्की ईंटों का एक मक़बरा, जिसकी दीवारों पर नक़्श ओ निगार हैं।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"carved brick patterns, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کہا جاتا ہے کہ یہ جنوبی ایشیا کے سب سے پرانے اسلامی مقبروں میں سے ایک ہو سکتا ہے۔",
+        "hi": "कहा जाता है कि यह दक्षिणी एशिया के सबसे पुराने इस्लामी मक़बरों में से एक हो सकता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town among cotton fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے کبیروالا کی سیر پر۔",
+        "hi": "आज हम चलेंगे कबीरवाला की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.40,71.87",
+        "کبیروالا",
+        "PAK",
+        "خانیوال@30.30,71.93",
+        "ملتان@30.20,71.47",
+        "میاں چنوں@30.44,72.35"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کبیروالا جنوبی پنجاب کے ضلع خانیوال کی ایک تحصیل اور شہر ہے۔",
+        "hi": "कबीरवाला दक्षिणी पंजाब के ज़िले ख़ानेवाल की एक तहसील और शहर है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"91,932\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً بانوے ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन बानवे हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages among fields, aerial\", \"people\": false, \"stamp\": \"1,119,229\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پوری تحصیل کی آبادی تقریباً گیارہ لاکھ انیس ہزار۔",
+        "hi": "और पूरी तहसील की आबादी तक़रीबन ग्यारह लाख उन्नीस हज़ार।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old shrine dome among trees\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کہا جاتا ہے کہ شہر کا نام بابا پیر کبیر نام کے ایک بزرگ سے آیا، جو اس علاقے میں رہتے تھے۔",
+        "hi": "कहा जाता है कि शहर का नाम बाबा पीर कबीर नाम के एक बुज़ुर्ग से आया, जो इस इलाक़े में रहते थे।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خالد ولید کا مزار",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"brick tomb with a fortress-like enclosure wall\", \"people\": false, \"label\": \"Shrine of Khalid Walid\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شہر سے کچھ کلومیٹر دور ایک صوفی مزار ہے، جو خالد ولید کا مزار کہلاتا ہے۔",
+        "hi": "शहर से कुछ किलोमीटर दूर एक सूफ़ी मज़ार है, जो ख़ालिद वलीद का मज़ार कहलाता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"medieval brick architecture, painting style\", \"people\": false, \"stamp\": \"~1200\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ بارہویں صدی کے آخر یا تیرہویں صدی کے شروع کا بتایا جاتا ہے، دہلی سلطنت کے دور کا۔",
+        "hi": "यह बारहवीं सदी के आख़िर या तेरहवीं सदी के शुरू का बताया जाता है, दिल्ली सल्तनत के दौर का।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"blank brick wall with light, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دلچسپ بات یہ ہے کہ یہاں دفن بزرگ کی زندگی کے بارے میں پکی معلومات نہیں ملتیں، اور مقبرے پر کوئی کتبہ بھی نہیں۔",
+        "hi": "दिलचस्प बात यह है कि यहाँ दफ़्न बुज़ुर्ग की ज़िंदगी के बारे में पक्की मालूमात नहीं मिलतीं, और मक़बरे पर कोई कतबा भी नहीं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.40,71.87",
+        "کبیروالا",
+        "PAK",
+        "خانیوال@30.30,71.93",
+        "ملتان@30.20,71.47",
+        "میاں چنوں@30.44,72.35"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ذرائع میں گاؤں کے نام پر بھی اختلاف ہے۔ کوئی نواں شہر کہتا ہے، کوئی کھتی چور۔",
+        "hi": "ज़रायअ में गाँव के नाम पर भी इख़्तिलाफ़ है। कोई नवाँ शहर कहता है, कोई खत्ती चोर।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "کپاس کا علاقہ",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"cotton field with pickers seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کبیروالا کے آس پاس کپاس اور گندم کی بڑی کاشت ہوتی ہے۔",
+        "hi": "कबीरवाला के आस पास कपास और गेहूँ की बड़ी काश्त होती है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.40,71.87",
+        "کبیروالا",
+        "PAK",
+        "خانیوال@30.30,71.93",
+        "ملتان@30.20,71.47",
+        "میاں چنوں@30.44,72.35"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، اسی علاقے کے میاں چنوں کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, इसी इलाक़े के मियाँ चन्नूँ की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ کبیروالا",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"tomb at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جس کے پاس آٹھ سو سال پرانا ایک راز ہے۔",
+        "hi": "एक शहर जिसके पास आठ सौ साल पुराना एक राज़ है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا کبیروالا۔",
+        "hi": "यह था कबीरवाला।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 145,
+  "category": "Pakistan",
+  "words": 229,
+  "minutes": 1.8
+ },
  "82": {
   "title": "Kamalia ki Sair: Khaddar ka Shehar | کمالیہ کی سیر: کھدر کا شہر",
   "title_ur": "کمالیہ کی سیر: کھدر کا شہر",
@@ -36016,6 +36327,318 @@
   "category": "Pakistan",
   "words": 580,
   "minutes": 4.6
+ },
+ "146": {
+  "title": "Kunjah ki Sair: Raja Kunjpal ka Qasba | کنجاہ کی سیر: راجہ کنج پال کا قصبہ",
+  "title_ur": "کنجاہ کی سیر: راجہ کنج پال کا قصبہ",
+  "thumb_ur": "کنجاہ",
+  "place": "Kunjah, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Kunjah (founding accounts; Kunjpal; Sikh era; census 1951–2023)",
+    "url": "https://en.wikipedia.org/wiki/Kunjah"
+   },
+   {
+    "name": "CityPopulation.de, Kunjah (2023: 90,905)",
+    "url": "https://www.citypopulation.de/en/pakistan/punjab/gujrat/7090113__kunj"
+   },
+   {
+    "name": "Wikipedia, Kunjah Tehsil",
+    "url": "https://en.wikipedia.org/wiki/Kunjah_Tehsil"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "راجہ کنج پال کا شہر",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old town on a slight mound among fields, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گجرات کے قریب ایک پرانا قصبہ، جس کا نام ایک راجہ سے جڑا ہے۔",
+        "hi": "गुजरात के क़रीब एक पुराना क़स्बा, जिसका नाम एक राजा से जुड़ा है।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old manuscript pages, sepia\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس کی بنیاد کب رکھی گئی، اس پر کوئی ایک رائے نہیں۔",
+        "hi": "इसकी बुनियाद कब रखी गई, इस पर कोई एक राय नहीं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a small punjab town, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے کنجاہ کی سیر پر۔",
+        "hi": "आज हम चलेंगे कुंजाह की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.53,73.97",
+        "کنجاہ",
+        "PAK",
+        "گجرات@32.57,74.08",
+        "منڈی بہاؤالدین@32.59,73.49",
+        "کھاریاں@32.81,73.86"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کنجاہ پنجاب کے ضلع گجرات کا ایک قصبہ ہے، اور اب ایک تحصیل بھی۔",
+        "hi": "कुंजाह पंजाब के ज़िले गुजरात का एक क़स्बा है, और अब एक तहसील भी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"90,905\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً اکانوے ہزار بتائی گئی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन इक्यानवे हज़ार बताई गई।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old small town street, sepia\", \"people\": false, \"stamp\": \"1951: 8,822\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو اکاون میں یہاں صرف تقریباً آٹھ ہزار آٹھ سو لوگ تھے۔",
+        "hi": "उन्नीस सौ इक्यावन में यहाँ सिर्फ़ तक़रीबन आठ हज़ार आठ सौ लोग थे।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.53,73.97",
+        "کنجاہ",
+        "PAK",
+        "گجرات@32.57,74.08",
+        "منڈی بہاؤالدین@32.59,73.49",
+        "کھاریاں@32.81,73.86"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار سترہ میں یہ تقریباً تینتیس ہزار تھی۔ اتنی بڑی چھلانگ کی وجہ ذرائع میں واضح نہیں۔",
+        "hi": "दो हज़ार सत्रह में यह तक़रीबन तैंतीस हज़ार थी। इतनी बड़ी छलाँग की वजह ज़रायअ में वाज़ेह नहीं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "تاریخ",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient village, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مختلف روایتیں اس کی بنیاد تقریباً تئیس سو سال پہلے سے لے کر آٹھویں صدی تک بتاتی ہیں۔",
+        "hi": "मुख़्तलिफ़ रिवायतें इसकी बुनियाद तक़रीबन तेईस सौ साल पहले से ले कर आठवीं सदी तक बताती हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.53,73.97",
+        "کنجاہ",
+        "PAK",
+        "گجرات@32.57,74.08",
+        "منڈی بہاؤالدین@32.59,73.49",
+        "کھاریاں@32.81,73.86"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "نام راجہ کنج پال سے آیا بتایا جاتا ہے، جنہیں اکثر اس کا بانی کہا جاتا ہے۔",
+        "hi": "नाम राजा कुंजपाल से आया बताया जाता है, जिन्हें अक्सर इसका बानी कहा जाता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old fortified gate, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مسلم دور سے کنجاہ کو ایک اہم دفاعی قصبہ سمجھا جاتا تھا۔",
+        "hi": "मुस्लिम दौर से कुंजाह को एक अहम दिफ़ाई क़स्बा समझा जाता था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old havelis with wooden balconies, sepia\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور سکھ دور میں یہ قصبہ خوب پھلا پھولا۔",
+        "hi": "और सिख दौर में यह क़स्बा ख़ूब फला फूला।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "آج کا کنجاہ",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"new houses and roads at the edge of a town\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج کنجاہ گجرات شہر کے قریب ہونے کی وجہ سے تیزی سے بڑھ رہا ہے۔",
+        "hi": "आज कुंजाह गुजरात शहर के क़रीब होने की वजह से तेज़ी से बढ़ रहा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.53,73.97",
+        "کنجاہ",
+        "PAK",
+        "گجرات@32.57,74.08",
+        "منڈی بہاؤالدین@32.59,73.49",
+        "کھاریاں@32.81,73.86"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، گجرات ضلع کے کھاریاں اور جلالپور جٹاں کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, गुजरात ज़िले के खारियाँ और जलालपुर जट्टाँ की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ کنجاہ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"fields at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک پرانا قصبہ، جو آج ایک نئے شہر میں بدل رہا ہے۔",
+        "hi": "एक पुराना क़स्बा, जो आज एक नए शहर में बदल रहा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا کنجاہ۔",
+        "hi": "यह था कुंजाह।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 146,
+  "category": "Pakistan",
+  "words": 207,
+  "minutes": 1.7
  },
  "63": {
   "title": "Kunri ki Sair: Laal Mirch ka Shehar | کنری کی سیر: لال مرچ کا شہر",
