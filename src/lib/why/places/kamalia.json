@@ -1,0 +1,344 @@
+{
+ "title": "Kamalia ki Sair: Khaddar ka Shehar | کمالیہ کی سیر: کھدر کا شہر",
+ "title_ur": "کمالیہ کی سیر: کھدر کا شہر",
+ "thumb_ur": "کمالیہ: کھدر",
+ "place": "Kamalia, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Kamalia (ancient; Cunningham and the Malli; Kamal Khan; Khaddar)",
+   "url": "https://en.wikipedia.org/wiki/Kamalia"
+  },
+  {
+   "name": "CityPopulation.de, Kamalia (2023: 166,617)",
+   "url": "https://citypopulation.de/en/pakistan/punjab/toba_tek_singh/7330303__kamālia"
+  },
+  {
+   "name": "Wikipedia, Kamalia Tehsil (2023: 422,477)",
+   "url": "https://en.wikipedia.org/wiki/Kamalia_Tehsil"
+  },
+  {
+   "name": "Wikipedia, Toba Tek Singh District",
+   "url": "https://en.wikipedia.org/wiki/Toba_Tek_Singh_District"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "کھدر کا شہر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"stack of thick hand woven khaddar cloth in earthy colors, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سردیوں میں جب کوئی موٹا، گرم کھدر کا سوٹ خریدتا ہے، تو اکثر ایک ہی شہر کا نام لیتا ہے۔",
+       "hi": "सर्दियों में जब कोई मोटा, गर्म खद्दर का सूट ख़रीदता है, तो अक्सर एक ही शहर का नाम लेता है।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hand loom weaving coarse cloth, close up, warm light\", \"people\": false, \"label\": \"City of Khaddar\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ شہر کھدر کا شہر کہلاتا ہے۔",
+       "hi": "यह शहर खद्दर का शहर कहलाता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient army marching across plains, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر اس کی کہانی کپڑے سے بہت پرانی ہے۔ کہا جاتا ہے کہ سکندر کی فوج بھی اس جگہ سے گزری تھی۔",
+       "hi": "मगर इसकी कहानी कपड़े से बहुत पुरानी है। कहा जाता है कि सिकंदर की फ़ौज भी इस जगह से गुज़री थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of an old town on a mound among fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے کمالیہ کی سیر پر۔",
+       "hi": "आज हम चलेंगे कमालिया की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.73,72.65",
+       "کمالیہ",
+       "PAK",
+       "ٹوبہ ٹیک سنگھ@30.97,72.48",
+       "چیچہ وطنی@30.53,72.69",
+       "گوجرہ@31.15,72.68"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کمالیہ پنجاب کے ضلع ٹوبہ ٹیک سنگھ کی ایک تحصیل اور شہر ہے۔",
+       "hi": "कमालिया पंजाब के ज़िले टोबा टेक सिंह की एक तहसील और शहर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar with cloth shops, people seen from far\", \"people\": true, \"stamp\": \"166,617\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ ساڑھے چھیاسٹھ ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख साढ़े छियासठ हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among fields, aerial\", \"people\": false, \"stamp\": \"422,477\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پوری تحصیل کی آبادی تقریباً چار لاکھ بائیس ہزار۔",
+       "hi": "और पूरी तहसील की आबादी तक़रीबन चार लाख बाईस हज़ार।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"kids seen from far playing field hockey at sunset\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، اسی ضلع کے گوجرہ کی سیر ہم پہلے کر چکے ہیں۔ ہاکی کی نرسری۔",
+       "hi": "याद रहे, इसी ज़िले के गोजरा की सैर हम पहले कर चुके हैं। हॉकी की नर्सरी।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "سکندر اور مالی",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient mound with old bricks, morning light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کمالیہ ایک بہت پرانا شہر ہے۔ کہا جاتا ہے کہ یہ تقریباً تئیس سو پچاس سال پہلے بھی آباد تھا۔",
+       "hi": "कमालिया एक बहुत पुराना शहर है। कहा जाता है कि यह तक़रीबन तेईस सौ पचास साल पहले भी आबाद था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old archaeologist's notebook with sketches, sepia close up\", \"people\": false, \"label\": \"Malli\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انگریز ماہر آثار قدیمہ الیگزینڈر کننگھم کا خیال تھا کہ یہ وہی بستی ہو سکتی ہے جس کا سامنا سکندر کی فوج کو مالی قبیلے کے خلاف مہم میں ہوا۔",
+       "hi": "अंग्रेज़ माहिरे आसारे क़दीमा अलेक्ज़ेंडर कनिंघम का ख़याल था कि यह वही बस्ती हो सकती है जिसका सामना सिकंदर की फ़ौज को माली क़बीले के ख़िलाफ़ मुहिम में हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.73,72.65",
+       "کمالیہ",
+       "PAK",
+       "ٹوبہ ٹیک سنگھ@30.97,72.48",
+       "چیچہ وطنی@30.53,72.69",
+       "گوجرہ@31.15,72.68"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مالی اس زمانے میں راوی اور چناب کے علاقے کا ایک طاقتور قبیلہ تھا۔",
+       "hi": "माली उस ज़माने में रावी और चनाब के इलाक़े का एक ताक़तवर क़बीला था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old town gate with a brick arch, painting style\", \"people\": false, \"label\": \"کمال خان\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بعد میں، ایک روایت کے مطابق چودھویں صدی میں، کمال خان نام کے ایک سردار نے موجودہ شہر بسایا، اور اسی کے نام پر یہ کمالیہ کہلایا۔",
+       "hi": "बाद में, एक रिवायत के मुताबिक़ चौदहवीं सदी में, कमाल ख़ान नाम के एक सरदार ने मौजूदा शहर बसाया, और उसी के नाम पर यह कमालिया कहलाया।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کمالیہ کھدر",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"weaver seen from behind working at a hand loom\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کمالیہ کھدر ہاتھ اور مشین، دونوں سے بُنا جاتا ہے۔",
+       "hi": "कमालिया खद्दर हाथ और मशीन, दोनों से बुना जाता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"folded khaddar shawls in a shop, warm light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ موٹا اور مضبوط کپڑا ہے، جو سردیوں میں گرم رکھتا ہے۔",
+       "hi": "यह मोटा और मज़बूत कपड़ा है, जो सर्दियों में गर्म रखता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cloth shop with customers seen from far, bazaar\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی کپڑے کی وجہ سے کمالیہ کو پورے پاکستان میں کھدر کا شہر کہا جاتا ہے۔",
+       "hi": "इसी कपड़े की वजह से कमालिया को पूरे पाकिस्तान में खद्दर का शहर कहा जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cotton bolls in a field, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آس پاس کے کھیتوں میں اگنے والی کپاس اس کپڑے کی بنیاد ہے۔",
+       "hi": "आस पास के खेतों में उगने वाली कपास इस कपड़े की बुनियाद है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ کمالیہ",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old mound at sunset with the town beyond\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جو سکندر کے زمانے سے آباد بتایا جاتا ہے، اور آج اپنے کھدر سے پہچانا جاتا ہے۔",
+       "hi": "एक शहर जो सिकंदर के ज़माने से आबाद बताया जाता है, और आज अपने खद्दर से पहचाना जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا کمالیہ۔",
+       "hi": "यह था कमालिया।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

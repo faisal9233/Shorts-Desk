@@ -1,0 +1,326 @@
+{
+ "title": "Hasilpur ki Sair: Satluj ka Shehar | حاصل پور کی سیر: ستلج کا شہر",
+ "title_ur": "حاصل پور کی سیر: ستلج کا شہر",
+ "thumb_ur": "حاصل پور",
+ "place": "Hasilpur, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Hasilpur (Hasil Khan Ghumrani; Mandi Hasilpur 1935)",
+   "url": "https://en.wikipedia.org/wiki/Hasilpur"
+  },
+  {
+   "name": "CityPopulation.de, Hasilpur (2017: 115,613; 2023: 168,146)",
+   "url": "https://citypopulation.de/en/pakistan/punjab/bahawalpur/7030103__hāsilpur"
+  },
+  {
+   "name": "Wikipedia, Hasilpur Tehsil (2023: 508,415)",
+   "url": "https://en.wikipedia.org/wiki/Hasilpur_Tehsil"
+  },
+  {
+   "name": "Wikipedia, Bahawalpur District (2023: 4,284,964)",
+   "url": "https://en.wikipedia.org/wiki/Bahawalpur_District"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "دو حصوں کا شہر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old town lanes next to a newer market area, aerial, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ شہر دو حصوں میں بٹا ہے۔ ایک پرانا حصہ، جو تقریباً تین سو سال پہلے بسا۔ اور ایک نیا حصہ، منڈی، جو انیس سو پینتیس میں بنی۔",
+       "hi": "यह शहर दो हिस्सों में बटा है। एक पुराना हिस्सा, जो तक़रीबन तीन सौ साल पहले बसा। और एक नया हिस्सा, मंडी, जो उन्नीस सौ पैंतीस में बनी।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "29.69,72.55",
+       "حاصل پور",
+       "PAK",
+       "بہاولپور@29.39,71.68",
+       "چشتیاں@29.80,72.86",
+       "لودھراں@29.54,71.63"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور یہ ستلج دریا اور بھارت کی سرحد کے بیچ بسا ہے۔",
+       "hi": "और यह सतलज दरिया और भारत की सरहद के बीच बसा है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town among green fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے حاصل پور کی سیر پر۔",
+       "hi": "आज हम चलेंगे हासिलपुर की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "29.69,72.55",
+       "حاصل پور",
+       "PAK",
+       "بہاولپور@29.39,71.68",
+       "چشتیاں@29.80,72.86",
+       "لودھراں@29.54,71.63"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "حاصل پور جنوبی پنجاب میں ضلع بہاولپور کی ایک تحصیل اور شہر ہے، بہاولپور کے مشرق میں۔",
+       "hi": "हासिलपुर दक्षिणी पंजाब में ज़िला बहावलपुर की एक तहसील और शहर है, बहावलपुर के पूरब में।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar with shops and rickshaws, people seen from far\", \"people\": true, \"stamp\": \"168,146\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ اڑسٹھ ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख अड़सठ हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"new houses being built at the edge of a town\", \"people\": false, \"stamp\": \"2017: 115,613\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سترہ میں یہ تقریباً ایک لاکھ سولہ ہزار تھی۔ یعنی چھ سال میں پچاس ہزار سے زیادہ کا اضافہ۔",
+       "hi": "दो हज़ार सत्रह में यह तक़रीबन एक लाख सोलह हज़ार थी। यानी छह साल में पचास हज़ार से ज़्यादा का इज़ाफ़ा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among cotton fields, aerial\", \"people\": false, \"stamp\": \"508,415\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پوری تحصیل کی آبادی تقریباً پانچ لاکھ آٹھ ہزار ہے۔",
+       "hi": "और पूरी तहसील की आबादी तक़रीबन पाँच लाख आठ हज़ार है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "حاصل خان کا شہر",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old mud brick houses and a small fort, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر کا پرانا حصہ اٹھارہویں صدی کے شروع میں حاصل خان گھمرانی نے بسایا۔",
+       "hi": "शहर का पुराना हिस्सा अठारहवीं सदी के शुरू में हासिल ख़ान घुमरानी ने बसाया।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old signboard with a town name, close up\", \"people\": false, \"label\": \"حاصل + پور\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی کے نام پر یہ حاصل پور کہلایا۔",
+       "hi": "उसी के नाम पर यह हासिलपुर कहलाया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "29.69,72.55",
+       "حاصل پور",
+       "PAK",
+       "بہاولپور@29.39,71.68",
+       "چشتیاں@29.80,72.86",
+       "لودھراں@29.54,71.63"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے میں اس کے بسنے کا سال سترہ سو باون لکھا ہے۔",
+       "hi": "एक ज़रिये में इसके बसने का साल सत्रह सौ बावन लिखा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"grain market with sacks and traders seen from far, sepia look\", \"people\": true, \"stamp\": \"1935\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر انیس سو پینتیس میں نیا حصہ، منڈی حاصل پور، بنایا گیا، جو آج شہر کا کاروباری مرکز ہے۔",
+       "hi": "फिर उन्नीस सौ पैंतीस में नया हिस्सा, मंडी हासिलपुर, बनाया गया, जो आज शहर का कारोबारी मरकज़ है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ستلج کی زمین",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"river with fertile green fields on its banks, aerial\", \"people\": false, \"label\": \"دریائے ستلج\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "حاصل پور دریائے ستلج کی وادی میں ہے۔ یہاں کی زمین دریا کی لائی ہوئی مٹی سے بنی ہے، اور بہت زرخیز ہے۔",
+       "hi": "हासिलपुर दरियाए सतलज की वादी में है। यहाँ की ज़मीन दरिया की लाई हुई मिट्टी से बनी है, और बहुत ज़रख़ेज़ है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"farmers seen from far harvesting wheat\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ریاست بہاولپور کے زمانے سے یہ علاقہ کھیتی باڑی کا مرکز رہا ہے۔",
+       "hi": "रियासत बहावलपुर के ज़माने से यह इलाक़ा खेती बाड़ी का मरकज़ रहा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "29.69,72.55",
+       "حاصل پور",
+       "PAK",
+       "بہاولپور@29.39,71.68",
+       "چشتیاں@29.80,72.86",
+       "لودھراں@29.54,71.63"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پورا ضلع بہاولپور آج تقریباً بیالیس لاکھ لوگوں کا گھر ہے۔",
+       "hi": "पूरा ज़िला बहावलपुर आज तक़रीबन बयालीस लाख लोगों का घर है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ حاصل پور",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fields at sunset near a river\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جو ایک سردار کے نام پر بسا، اور جو تیزی سے بڑھتا جا رہا ہے۔",
+       "hi": "एक शहर जो एक सरदार के नाम पर बसा, और जो तेज़ी से बढ़ता जा रहा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا حاصل پور۔",
+       "hi": "यह था हासिलपुर।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

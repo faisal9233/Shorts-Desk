@@ -16317,6 +16317,336 @@
   "words": 424,
   "minutes": 3.4
  },
+ "81": {
+  "title": "Hasilpur ki Sair: Satluj ka Shehar | حاصل پور کی سیر: ستلج کا شہر",
+  "title_ur": "حاصل پور کی سیر: ستلج کا شہر",
+  "thumb_ur": "حاصل پور",
+  "place": "Hasilpur, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Hasilpur (Hasil Khan Ghumrani; Mandi Hasilpur 1935)",
+    "url": "https://en.wikipedia.org/wiki/Hasilpur"
+   },
+   {
+    "name": "CityPopulation.de, Hasilpur (2017: 115,613; 2023: 168,146)",
+    "url": "https://citypopulation.de/en/pakistan/punjab/bahawalpur/7030103__hāsilpur"
+   },
+   {
+    "name": "Wikipedia, Hasilpur Tehsil (2023: 508,415)",
+    "url": "https://en.wikipedia.org/wiki/Hasilpur_Tehsil"
+   },
+   {
+    "name": "Wikipedia, Bahawalpur District (2023: 4,284,964)",
+    "url": "https://en.wikipedia.org/wiki/Bahawalpur_District"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "دو حصوں کا شہر",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old town lanes next to a newer market area, aerial, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ شہر دو حصوں میں بٹا ہے۔ ایک پرانا حصہ، جو تقریباً تین سو سال پہلے بسا۔ اور ایک نیا حصہ، منڈی، جو انیس سو پینتیس میں بنی۔",
+        "hi": "यह शहर दो हिस्सों में बटा है। एक पुराना हिस्सा, जो तक़रीबन तीन सौ साल पहले बसा। और एक नया हिस्सा, मंडी, जो उन्नीस सौ पैंतीस में बनी।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.69,72.55",
+        "حاصل پور",
+        "PAK",
+        "بہاولپور@29.39,71.68",
+        "چشتیاں@29.80,72.86",
+        "لودھراں@29.54,71.63"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور یہ ستلج دریا اور بھارت کی سرحد کے بیچ بسا ہے۔",
+        "hi": "और यह सतलज दरिया और भारत की सरहद के बीच बसा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town among green fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے حاصل پور کی سیر پر۔",
+        "hi": "आज हम चलेंगे हासिलपुर की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.69,72.55",
+        "حاصل پور",
+        "PAK",
+        "بہاولپور@29.39,71.68",
+        "چشتیاں@29.80,72.86",
+        "لودھراں@29.54,71.63"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "حاصل پور جنوبی پنجاب میں ضلع بہاولپور کی ایک تحصیل اور شہر ہے، بہاولپور کے مشرق میں۔",
+        "hi": "हासिलपुर दक्षिणी पंजाब में ज़िला बहावलपुर की एक तहसील और शहर है, बहावलपुर के पूरब में।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar with shops and rickshaws, people seen from far\", \"people\": true, \"stamp\": \"168,146\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ اڑسٹھ ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख अड़सठ हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"new houses being built at the edge of a town\", \"people\": false, \"stamp\": \"2017: 115,613\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار سترہ میں یہ تقریباً ایک لاکھ سولہ ہزار تھی۔ یعنی چھ سال میں پچاس ہزار سے زیادہ کا اضافہ۔",
+        "hi": "दो हज़ार सत्रह में यह तक़रीबन एक लाख सोलह हज़ार थी। यानी छह साल में पचास हज़ार से ज़्यादा का इज़ाफ़ा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages among cotton fields, aerial\", \"people\": false, \"stamp\": \"508,415\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پوری تحصیل کی آبادی تقریباً پانچ لاکھ آٹھ ہزار ہے۔",
+        "hi": "और पूरी तहसील की आबादी तक़रीबन पाँच लाख आठ हज़ार है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "حاصل خان کا شہر",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old mud brick houses and a small fort, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شہر کا پرانا حصہ اٹھارہویں صدی کے شروع میں حاصل خان گھمرانی نے بسایا۔",
+        "hi": "शहर का पुराना हिस्सा अठारहवीं सदी के शुरू में हासिल ख़ान घुमरानी ने बसाया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old signboard with a town name, close up\", \"people\": false, \"label\": \"حاصل + پور\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی کے نام پر یہ حاصل پور کہلایا۔",
+        "hi": "उसी के नाम पर यह हासिलपुर कहलाया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.69,72.55",
+        "حاصل پور",
+        "PAK",
+        "بہاولپور@29.39,71.68",
+        "چشتیاں@29.80,72.86",
+        "لودھراں@29.54,71.63"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے میں اس کے بسنے کا سال سترہ سو باون لکھا ہے۔",
+        "hi": "एक ज़रिये में इसके बसने का साल सत्रह सौ बावन लिखा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"grain market with sacks and traders seen from far, sepia look\", \"people\": true, \"stamp\": \"1935\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر انیس سو پینتیس میں نیا حصہ، منڈی حاصل پور، بنایا گیا، جو آج شہر کا کاروباری مرکز ہے۔",
+        "hi": "फिर उन्नीस सौ पैंतीस में नया हिस्सा, मंडी हासिलपुर, बनाया गया, जो आज शहर का कारोबारी मरकज़ है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ستلج کی زمین",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"river with fertile green fields on its banks, aerial\", \"people\": false, \"label\": \"دریائے ستلج\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "حاصل پور دریائے ستلج کی وادی میں ہے۔ یہاں کی زمین دریا کی لائی ہوئی مٹی سے بنی ہے، اور بہت زرخیز ہے۔",
+        "hi": "हासिलपुर दरियाए सतलज की वादी में है। यहाँ की ज़मीन दरिया की लाई हुई मिट्टी से बनी है, और बहुत ज़रख़ेज़ है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"farmers seen from far harvesting wheat\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ریاست بہاولپور کے زمانے سے یہ علاقہ کھیتی باڑی کا مرکز رہا ہے۔",
+        "hi": "रियासत बहावलपुर के ज़माने से यह इलाक़ा खेती बाड़ी का मरकज़ रहा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.69,72.55",
+        "حاصل پور",
+        "PAK",
+        "بہاولپور@29.39,71.68",
+        "چشتیاں@29.80,72.86",
+        "لودھراں@29.54,71.63"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پورا ضلع بہاولپور آج تقریباً بیالیس لاکھ لوگوں کا گھر ہے۔",
+        "hi": "पूरा ज़िला बहावलपुर आज तक़रीबन बयालीस लाख लोगों का घर है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ حاصل پور",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"fields at sunset near a river\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جو ایک سردار کے نام پر بسا، اور جو تیزی سے بڑھتا جا رہا ہے۔",
+        "hi": "एक शहर जो एक सरदार के नाम पर बसा, और जो तेज़ी से बढ़ता जा रहा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا حاصل پور۔",
+        "hi": "यह था हासिलपुर।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 81,
+  "category": "Pakistan",
+  "words": 247,
+  "minutes": 2.0
+ },
  "75": {
   "title": "Hub ki Sair: Chowki se Shehar | حب کی سیر: چوکی سے شہر",
   "title_ur": "حب کی سیر: چوکی سے شہر",
@@ -21101,6 +21431,354 @@
   "category": "Pakistan",
   "words": 352,
   "minutes": 2.8
+ },
+ "82": {
+  "title": "Kamalia ki Sair: Khaddar ka Shehar | کمالیہ کی سیر: کھدر کا شہر",
+  "title_ur": "کمالیہ کی سیر: کھدر کا شہر",
+  "thumb_ur": "کمالیہ: کھدر",
+  "place": "Kamalia, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Kamalia (ancient; Cunningham and the Malli; Kamal Khan; Khaddar)",
+    "url": "https://en.wikipedia.org/wiki/Kamalia"
+   },
+   {
+    "name": "CityPopulation.de, Kamalia (2023: 166,617)",
+    "url": "https://citypopulation.de/en/pakistan/punjab/toba_tek_singh/7330303__kamālia"
+   },
+   {
+    "name": "Wikipedia, Kamalia Tehsil (2023: 422,477)",
+    "url": "https://en.wikipedia.org/wiki/Kamalia_Tehsil"
+   },
+   {
+    "name": "Wikipedia, Toba Tek Singh District",
+    "url": "https://en.wikipedia.org/wiki/Toba_Tek_Singh_District"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "کھدر کا شہر",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"stack of thick hand woven khaddar cloth in earthy colors, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سردیوں میں جب کوئی موٹا، گرم کھدر کا سوٹ خریدتا ہے، تو اکثر ایک ہی شہر کا نام لیتا ہے۔",
+        "hi": "सर्दियों में जब कोई मोटा, गर्म खद्दर का सूट ख़रीदता है, तो अक्सर एक ही शहर का नाम लेता है।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"hand loom weaving coarse cloth, close up, warm light\", \"people\": false, \"label\": \"City of Khaddar\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ شہر کھدر کا شہر کہلاتا ہے۔",
+        "hi": "यह शहर खद्दर का शहर कहलाता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient army marching across plains, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مگر اس کی کہانی کپڑے سے بہت پرانی ہے۔ کہا جاتا ہے کہ سکندر کی فوج بھی اس جگہ سے گزری تھی۔",
+        "hi": "मगर इसकी कहानी कपड़े से बहुत पुरानी है। कहा जाता है कि सिकंदर की फ़ौज भी इस जगह से गुज़री थी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of an old town on a mound among fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے کمالیہ کی سیر پر۔",
+        "hi": "आज हम चलेंगे कमालिया की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.73,72.65",
+        "کمالیہ",
+        "PAK",
+        "ٹوبہ ٹیک سنگھ@30.97,72.48",
+        "چیچہ وطنی@30.53,72.69",
+        "گوجرہ@31.15,72.68"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کمالیہ پنجاب کے ضلع ٹوبہ ٹیک سنگھ کی ایک تحصیل اور شہر ہے۔",
+        "hi": "कमालिया पंजाब के ज़िले टोबा टेक सिंह की एक तहसील और शहर है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar with cloth shops, people seen from far\", \"people\": true, \"stamp\": \"166,617\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ ساڑھے چھیاسٹھ ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख साढ़े छियासठ हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages among fields, aerial\", \"people\": false, \"stamp\": \"422,477\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پوری تحصیل کی آبادی تقریباً چار لاکھ بائیس ہزار۔",
+        "hi": "और पूरी तहसील की आबादी तक़रीबन चार लाख बाईस हज़ार।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"kids seen from far playing field hockey at sunset\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، اسی ضلع کے گوجرہ کی سیر ہم پہلے کر چکے ہیں۔ ہاکی کی نرسری۔",
+        "hi": "याद रहे, इसी ज़िले के गोजरा की सैर हम पहले कर चुके हैं। हॉकी की नर्सरी।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "سکندر اور مالی",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient mound with old bricks, morning light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کمالیہ ایک بہت پرانا شہر ہے۔ کہا جاتا ہے کہ یہ تقریباً تئیس سو پچاس سال پہلے بھی آباد تھا۔",
+        "hi": "कमालिया एक बहुत पुराना शहर है। कहा जाता है कि यह तक़रीबन तेईस सौ पचास साल पहले भी आबाद था।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old archaeologist's notebook with sketches, sepia close up\", \"people\": false, \"label\": \"Malli\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انگریز ماہر آثار قدیمہ الیگزینڈر کننگھم کا خیال تھا کہ یہ وہی بستی ہو سکتی ہے جس کا سامنا سکندر کی فوج کو مالی قبیلے کے خلاف مہم میں ہوا۔",
+        "hi": "अंग्रेज़ माहिरे आसारे क़दीमा अलेक्ज़ेंडर कनिंघम का ख़याल था कि यह वही बस्ती हो सकती है जिसका सामना सिकंदर की फ़ौज को माली क़बीले के ख़िलाफ़ मुहिम में हुआ।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.73,72.65",
+        "کمالیہ",
+        "PAK",
+        "ٹوبہ ٹیک سنگھ@30.97,72.48",
+        "چیچہ وطنی@30.53,72.69",
+        "گوجرہ@31.15,72.68"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مالی اس زمانے میں راوی اور چناب کے علاقے کا ایک طاقتور قبیلہ تھا۔",
+        "hi": "माली उस ज़माने में रावी और चनाब के इलाक़े का एक ताक़तवर क़बीला था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old town gate with a brick arch, painting style\", \"people\": false, \"label\": \"کمال خان\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بعد میں، ایک روایت کے مطابق چودھویں صدی میں، کمال خان نام کے ایک سردار نے موجودہ شہر بسایا، اور اسی کے نام پر یہ کمالیہ کہلایا۔",
+        "hi": "बाद में, एक रिवायत के मुताबिक़ चौदहवीं सदी में, कमाल ख़ान नाम के एक सरदार ने मौजूदा शहर बसाया, और उसी के नाम पर यह कमालिया कहलाया।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "کمالیہ کھدر",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"weaver seen from behind working at a hand loom\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کمالیہ کھدر ہاتھ اور مشین، دونوں سے بُنا جاتا ہے۔",
+        "hi": "कमालिया खद्दर हाथ और मशीन, दोनों से बुना जाता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"folded khaddar shawls in a shop, warm light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ موٹا اور مضبوط کپڑا ہے، جو سردیوں میں گرم رکھتا ہے۔",
+        "hi": "यह मोटा और मज़बूत कपड़ा है, जो सर्दियों में गर्म रखता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"cloth shop with customers seen from far, bazaar\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی کپڑے کی وجہ سے کمالیہ کو پورے پاکستان میں کھدر کا شہر کہا جاتا ہے۔",
+        "hi": "इसी कपड़े की वजह से कमालिया को पूरे पाकिस्तान में खद्दर का शहर कहा जाता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"cotton bolls in a field, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آس پاس کے کھیتوں میں اگنے والی کپاس اس کپڑے کی بنیاد ہے۔",
+        "hi": "आस पास के खेतों में उगने वाली कपास इस कपड़े की बुनियाद है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ کمالیہ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old mound at sunset with the town beyond\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جو سکندر کے زمانے سے آباد بتایا جاتا ہے، اور آج اپنے کھدر سے پہچانا جاتا ہے۔",
+        "hi": "एक शहर जो सिकंदर के ज़माने से आबाद बताया जाता है, और आज अपने खद्दर से पहचाना जाता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا کمالیہ۔",
+        "hi": "यह था कमालिया।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 82,
+  "category": "Pakistan",
+  "words": 288,
+  "minutes": 2.3
  },
  "58": {
   "title": "Kamoke ki Sair: Chawalon ki Mandi | کاموکی کی سیر: چاولوں کی منڈی",
