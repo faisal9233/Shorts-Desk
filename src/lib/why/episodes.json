@@ -1487,6 +1487,293 @@
   "words": 190,
   "minutes": 1.5
  },
+ "240": {
+  "title": "Alipur ki Sair: Do Daryaon ke Beech | علی پور کی سیر: دو دریاؤں کے بیچ",
+  "title_ur": "علی پور کی سیر: دو دریاؤں کے بیچ",
+  "thumb_ur": "علی پور",
+  "place": "Alipur, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Alipur Tehsil (2023: 760,526; literacy; until 1701)",
+    "url": "https://en.wikipedia.org/wiki/Alipur_Tehsil"
+   },
+   {
+    "name": "CityPopulation.de, Alipur tehsil",
+    "url": "https://citypopulation.de/en/pakistan/punjab/admin/muzaffargarh/72202__alipur"
+   },
+   {
+    "name": "Muzaffargarh District, District History (1794)",
+    "url": "https://muzaffargarh.punjab.gov.pk/district_history"
+   },
+   {
+    "name": "Muzaffargarh Gazetteer (Panjnad on Chenab)",
+    "url": "https://elearn.gov.pk/onlinepdf/muzaffargarhgazatter/files/basic-html/page7.html"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "دو دریاؤں کے بیچ",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"two wide rivers on a flat plain, aerial, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک طرف دریائے سندھ، دوسری طرف پنجند، جہاں پنجاب کے پانچ دریاؤں کا پانی مل کر بہتا ہے۔",
+        "hi": "एक तरफ़ दरियाए सिंध, दूसरी तरफ़ पंजनद, जहाँ पंजाब के पाँच दरियाओं का पानी मिल कर बहता है।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town between rivers\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ان کے بیچ کی زمین پر ایک پرانا شہر ہے۔",
+        "hi": "इनके बीच की ज़मीन पर एक पुराना शहर है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town among fields and rivers, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے علی پور کی سیر پر۔",
+        "hi": "आज हम चलेंगे अलीपुर की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.38,70.91",
+        "علی پور",
+        "PAK",
+        "مظفرگڑھ@30.07,71.19",
+        "پنجند@29.35,71.02",
+        "جتوئی@29.52,70.85"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "علی پور پنجاب کے ضلع مظفرگڑھ کا ایک شہر، اور تحصیل کا صدر مقام ہے۔",
+        "hi": "अलीपुर पंजाब के ज़िले मुज़फ़्फ़रगढ़ का एक शहर, और तहसील का सदर मक़ाम है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages among fields, aerial\", \"people\": false, \"stamp\": \"760,526\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں تحصیل کی آبادی تقریباً سات لاکھ ساٹھ ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में तहसील की आबादी तक़रीबन सात लाख साठ हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"urban 177,893\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس میں سے تقریباً پونے دو لاکھ لوگ شہری علاقوں میں رہتے ہیں، اور ساڑھے پانچ لاکھ سے زیادہ گاؤں میں۔",
+        "hi": "इसमें से तक़रीबन पौने दो लाख लोग शहरी इलाक़ों में रहते हैं, और साढ़े पाँच लाख से ज़्यादा गाँव में।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.38,70.91",
+        "علی پور",
+        "PAK",
+        "مظفرگڑھ@30.07,71.19",
+        "پنجند@29.35,71.02",
+        "جتوئی@29.52,70.85"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "تحصیل میں خواندگی کی شرح تقریباً انتالیس فیصد ہے۔",
+        "hi": "तहसील में ख़्वांदगी की शरह तक़रीबन उनतालीस फ़ीसद है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "پرانی ریاست",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old fort walls, sepia\", \"people\": false, \"stamp\": \"1701\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سترہ سو ایک تک علی پور ایک مقامی راجپوت ریاست تھا۔",
+        "hi": "सत्रह सौ एक तक अलीपुर एक मक़ामी राजपूत रियासत था।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.38,70.91",
+        "علی پور",
+        "PAK",
+        "مظفرگڑھ@30.07,71.19",
+        "پنجند@29.35,71.02",
+        "جتوئی@29.52,70.85"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس کے بعد یہ علاقہ مظفرگڑھ کے نوابوں کے ماتحت آیا۔ مظفرگڑھ شہر سترہ سو چورانوے میں بسایا گیا۔",
+        "hi": "इसके बाद यह इलाक़ा मुज़फ़्फ़रगढ़ के नवाबों के मातहत आया। मुज़फ़्फ़रगढ़ शहर सत्रह सौ चौरानवे में बसाया गया।"
+       },
+       {
+        "ur": "یاد رہے، مظفرگڑھ، جتوئی اور کوٹ ادو کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, मुज़फ़्फ़रगढ़, जतोई और कोट अद्दू की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "پنجند کا پانی",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"barrage gates on a wide river\", \"people\": false, \"label\": \"Panjnad\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "علی پور کے پاس چناب پر پنجند بیراج ہے، جس کی نہریں دور تک کھیتوں کو پانی دیتی ہیں۔",
+        "hi": "अलीपुर के पास चनाब पर पंजनद बैराज है, जिसकी नहरें दूर तक खेतों को पानी देती हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"farmers seen from far in green fields near a river\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو دریاؤں کی یہ زمین زرخیز ہے، لیکن سیلاب کا خطرہ بھی رہتا ہے۔",
+        "hi": "दो दरियाओं की यह ज़मीन ज़रख़ेज़ है, लेकिन सैलाब का ख़तरा भी रहता है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ علی پور",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"river at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو دریاؤں کے بیچ ایک پرانی ریاست کا شہر۔",
+        "hi": "दो दरियाओं के बीच एक पुरानी रियासत का शहर।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا علی پور۔",
+        "hi": "यह था अलीपुर।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"riverside road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 240,
+  "category": "Pakistan",
+  "words": 199,
+  "minutes": 1.6
+ },
  "43": {
   "title": "Arifwala ki Sair: Nehar se Bana Shehar | عارف والا کی سیر: نہر سے بنا شہر",
   "title_ur": "عارف والا کی سیر: نہر سے بنا شہر",
@@ -41891,6 +42178,293 @@
   "category": "Pakistan",
   "words": 1125,
   "minutes": 9.0
+ },
+ "239": {
+  "title": "Kashmor ki Sair: Sindh ka Shumali Darwaza | کشمور کی سیر: سندھ کا شمالی دروازہ",
+  "title_ur": "کشمور کی سیر: سندھ کا شمالی دروازہ",
+  "thumb_ur": "کشمور",
+  "place": "Kashmor, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "CityPopulation.de, Kashmor town (1998–2023)",
+    "url": "https://citypopulation.de/en/pakistan/sindh/kashmore/8220206__kashmor"
+   },
+   {
+    "name": "CityPopulation.de, Kashmore tehsil (2023: 487,601)",
+    "url": "https://www.citypopulation.de/en/pakistan/sindh/admin/kashmore/82202__kashmore"
+   },
+   {
+    "name": "Sindh Irrigation Department, Guddu Barrage",
+    "url": "https://irrigation.sindh.gov.pk/public/guddubarrage"
+   },
+   {
+    "name": "Wikipedia, Guddu, Pakistan (1962; 10 miles NW)",
+    "url": "https://en.wikipedia.org/wiki/Guddu,_Pakistan"
+   },
+   {
+    "name": "Dawn, Guddu Barrage report",
+    "url": "https://www.dawn.com/news/1635837"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "سندھ کا شمالی دروازہ",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"large river barrage with many gates, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دریائے سندھ پنجاب سے نکل کر سندھ میں داخل ہوتا ہے۔ اور یہاں اس پر ایک بڑا بیراج کھڑا ہے۔",
+        "hi": "दरियाए सिंध पंजाब से निकल कर सिंध में दाख़िल होता है। और यहाँ उस पर एक बड़ा बैराज खड़ा है।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town on a river plain\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی بیراج کے پاس ایک شہر ہے، جو پچیس سال میں دوگنا ہو گیا۔",
+        "hi": "इसी बैराज के पास एक शहर है, जो पच्चीस साल में दोगुना हो गया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town near a wide river, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے کشمور کی سیر پر۔",
+        "hi": "आज हम चलेंगे कश्मोर की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "28.43,69.58",
+        "کشمور",
+        "PAK",
+        "گڈو@28.42,69.70",
+        "کندھکوٹ@28.24,69.18",
+        "جیکب آباد@28.28,68.44"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کشمور سندھ کے سب سے شمالی ضلعوں میں سے ایک، ضلع کشمور کا ایک شہر اور تحصیل کا صدر مقام ہے۔",
+        "hi": "कश्मोर सिंध के सबसे शुमाली ज़िलों में से एक, ज़िला कश्मोर का एक शहर और तहसील का सदर मक़ाम है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"63,984\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً چونسٹھ ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन चौंसठ हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages on a river plain, aerial\", \"people\": false, \"stamp\": \"1998: 28,548 · tehsil 487,601\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو اٹھانوے میں یہ تقریباً ساڑھے اٹھائیس ہزار تھی۔ اور پوری تحصیل کے تقریباً اسی فیصد لوگ گاؤں میں رہتے ہیں۔",
+        "hi": "उन्नीस सौ अट्ठानवे में यह तक़रीबन साढ़े अट्ठाईस हज़ार थी। और पूरी तहसील के तक़रीबन अस्सी फ़ीसद लोग गाँव में रहते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "گڈو بیراج",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "28.43,69.58",
+        "کشمور",
+        "PAK",
+        "گڈو@28.42,69.70",
+        "کندھکوٹ@28.24,69.18",
+        "جیکب آباد@28.28,68.44"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کشمور سے تقریباً دس میل شمال مغرب میں دریائے سندھ پر گڈو بیراج ہے۔",
+        "hi": "कश्मोर से तक़रीबन दस मील शुमाल मग़रिब में दरियाए सिंध पर गुड्डू बैराज है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"water rushing through barrage gates\", \"people\": false, \"stamp\": \"1962\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس بیراج نے انیس سو باسٹھ میں کام شروع کیا۔ ڈان کے مطابق یہ سندھ پر بڑے آبپاشی ڈھانچوں میں پہلا ہے۔",
+        "hi": "इस बैराज ने उन्नीस सौ बासठ में काम शुरू किया। डॉन के मुताबिक़ यह सिंध पर बड़े आबपाशी ढाँचों में पहला है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"engineers seen from far working on large gates\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بعد میں عالمی بینک کی مدد سے اس کے مرکزی دروازے بدلے گئے۔",
+        "hi": "बाद में आलमी बैंक की मदद से इसके मरकज़ी दरवाज़े बदले गए।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "نہروں کا پانی",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"canal flowing through green rice fields\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس بیراج سے نکلنے والی نہریں سندھ اور بلوچستان کے کھیتوں تک پانی لے جاتی ہیں۔",
+        "hi": "इस बैराज से निकलने वाली नहरें सिंध और बलूचिस्तान के खेतों तक पानी ले जाती हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "28.43,69.58",
+        "کشمور",
+        "PAK",
+        "گڈو@28.42,69.70",
+        "کندھکوٹ@28.24,69.18",
+        "جیکب آباد@28.28,68.44"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، کندھکوٹ اور جیکب آباد کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, कंधकोट और जैकबाबाद की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ کشمور",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"barrage at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سندھ کا شمالی دروازہ، اور دریا پر کھڑا ایک بیراج۔",
+        "hi": "सिंध का शुमाली दरवाज़ा, और दरिया पर खड़ा एक बैराज।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا کشمور۔",
+        "hi": "यह था कश्मोर।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"riverside road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 239,
+  "category": "Pakistan",
+  "words": 201,
+  "minutes": 1.6
  },
  "27": {
   "title": "Kasur ki Sair: Bulleh Shah ka Shehar | قصور کی سیر: بلھے شاہ کا شہر",
