@@ -26,18 +26,10 @@ FIRST = ["Pakpattan", "Lahore", "Karachi", "Islamabad", "Rawalpindi", "Peshawar"
 WPM = 125
 # Places Natural Earth does not list. Population: 2023 census, Pakistan Bureau of Statistics.
 # The name a topic is shown under (title, description, tags); its place in the order does not change.
-# House rule: no prophet's name in any video, title or tag, so D.I. Khan keeps its turn under the short name
-# that people there use too. The others fix Natural Earth's spelling.
-SHOWN = {("Dera Ismail Khan", "Pakistan"): "D.I. Khan", ("Sialkote", "Pakistan"): "Sialkot",
-         ("Sheikhu Pura", "Pakistan"): "Sheikhupura", ("Mirput Khas", "Pakistan"): "Mirpur Khas",
-         # Short names for now, until the owner says how these towns are to be called.
-         ("Tando Muhammad Khan", "Pakistan"): "T.M. Khan", ("Kot Ghulam Muhammad", "Pakistan"): "Kot G.M.",
-         ("Usta Muhammad", "Pakistan"): "Usta M.", ("Ahmadpur East", "Pakistan"): "A.P. East",
-         ("Ahmadpur Sial", "Pakistan"): "A.P. Sial", ("Tando Adam", "Pakistan"): "Tando A.",
-         ("Lala Musa", "Pakistan"): "Lala M.", ("Harunabad", "Pakistan"): "H. Abad", ("Mustafabad", "Pakistan"): "M. Abad",
-         ("Daud Khel", "Pakistan"): "D. Khel", ("Jacobabad", "Pakistan"): "J. Abad",
-         # Amdavad is the city's own everyday name; Ahilyanagar is the official name since October 2024.
-         ("Ahmedabad", "India"): "Amdavad", ("Ahmednagar", "India"): "Ahilyanagar", ("Al Ahmadi", "Kuwait"): "Al A."}
+# These fix Natural Earth's spelling. A town keeps its real name even when it is an Islamic name: the house rule
+# is only that no video speaks about a prophet. Ahilyanagar is Ahmednagar's official name since October 2024.
+SHOWN = {("Sialkote", "Pakistan"): "Sialkot", ("Sheikhu Pura", "Pakistan"): "Sheikhupura",
+         ("Mirput Khas", "Pakistan"): "Mirpur Khas", ("Ahmednagar", "India"): "Ahilyanagar"}
 MORE_PK = os.path.join(ROOT, "scripts", "why-pakistan-more.json")
 EXTRA = [{"name": "Pakpattan", "country": "Pakistan", "pop": 221280, "capital": False, "world": False, "lat": 30.344, "lon": 73.387}]
 
