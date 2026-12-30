@@ -1,0 +1,285 @@
+{
+ "title": "Dullewala ki Sair: Thal ka Qasba | دُلے والا کی سیر: تھل کا قصبہ",
+ "title_ur": "دُلے والا کی سیر: تھل کا قصبہ",
+ "thumb_ur": "دُلے والا",
+ "place": "Dullewala, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "CityPopulation.de, Dullewala (2017: 19,565; 2023: 25,276)",
+   "url": "https://citypopulation.de/en/pakistan/punjab/bhakkar/7040406__dullewāla/"
+  },
+  {
+   "name": "Wikipedia, Dullewala (fort; grain market; Saraiki)",
+   "url": "https://en.wikipedia.org/wiki/Dullewala"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "تھل کا قصبہ",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"sandy desert edge with chickpea fields, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تھل کی ریت، اور اس کے کنارے چنے کے کھیت۔",
+       "hi": "थल की रेत, और उसके किनारे चने के खेत।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ruins of an old mud fort\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں ایک قصبہ ہے، جس کی کہانی ایک پرانے قلعے سے شروع ہوتی ہے۔",
+       "hi": "यहाँ एक क़स्बा है, जिसकी कहानी एक पुराने क़िले से शुरू होती है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a small town at the edge of sand dunes, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے دُلے والا کی سیر پر۔",
+       "hi": "आज हम चलेंगे दुल्लेवाला की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.83,71.44",
+       "دُلے والا",
+       "PAK",
+       "بھکر@31.63,71.07",
+       "دریا خان@31.79,71.10",
+       "لیہ@30.96,70.94"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دُلے والا پنجاب کے ضلع بھکر کا ایک قصبہ ہے۔",
+       "hi": "दुल्लेवाला पंजाब के ज़िले भक्कर का एक क़स्बा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small town bazaar, people seen from far\", \"people\": true, \"stamp\": \"25,276\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً پچیس ہزار تین سو تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन पच्चीस हज़ार तीन सौ थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.83,71.44",
+       "دُلے والا",
+       "PAK",
+       "بھکر@31.63,71.07",
+       "دریا خان@31.79,71.10",
+       "لیہ@30.96,70.94"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سترہ میں یہ تقریباً ساڑھے انیس ہزار تھی۔",
+       "hi": "दो हज़ार सत्रह में यह तक़रीबन साढ़े उन्नीस हज़ार थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"elders seen from behind chatting under a tree\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کی زیادہ تر لوگ سرائیکی بولتے ہیں۔",
+       "hi": "यहाँ के ज़्यादातर लोग सराइकी बोलते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پرانا قلعہ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old fort on sand, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مقامی روایت کے مطابق اس جگہ کا تعلق بلوچ سردار میر چاکر رند کے ایک داماد سے ہے، جنہوں نے یہاں ایک قلعہ بنایا تھا۔",
+       "hi": "मक़ामी रिवायत के मुताबिक़ इस जगह का तअल्लुक़ बलोच सरदार मीर चाकर रिंद के एक दामाद से है, जिन्होंने यहाँ एक क़िला बनाया था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"faded old manuscript, sepia\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ کہانی صدیوں پرانی ہے، اور اس کی پوری تاریخ پکی نہیں۔",
+       "hi": "यह कहानी सदियों पुरानी है, और इसकी पूरी तारीख़ पक्की नहीं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.83,71.44",
+       "دُلے والا",
+       "PAK",
+       "بھکر@31.63,71.07",
+       "دریا خان@31.79,71.10",
+       "لیہ@30.96,70.94"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، بھکر، دریا خان اور لیہ کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, भक्कर, दरिया ख़ान और लैय्या की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "چنے کی منڈی",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"sacks of chickpeas at a grain market\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مقامی لوگوں کے مطابق یہاں غلے کی ایک بڑی منڈی ہے، اور چنے کا ایک مشہور کارخانہ بھی۔",
+       "hi": "मक़ामी लोगों के मुताबिक़ यहाँ ग़ल्ले की एक बड़ी मंडी है, और चने का एक मशहूर कारख़ाना भी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"chickpea plants in sandy soil, farmers seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تھل کی ریتلی زمین چنے کے لیے اچھی سمجھی جاتی ہے۔",
+       "hi": "थल की रेतीली ज़मीन चने के लिए अच्छी समझी जाती है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ دُلے والا",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dunes at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ریت کے کنارے ایک چھوٹا قصبہ، اپنی پرانی کہانی کے ساتھ۔",
+       "hi": "रेत के किनारे एक छोटा क़स्बा, अपनी पुरानी कहानी के साथ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا دُلے والا۔",
+       "hi": "यह था दुल्लेवाला।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"desert road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
