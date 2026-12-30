@@ -1,0 +1,246 @@
+{
+ "title": "Islamgarh ki Sair: Mangla ke Kinare | اسلام گڑھ کی سیر: منگلا کے کنارے",
+ "title_ur": "اسلام گڑھ کی سیر: منگلا کے کنارے",
+ "thumb_ur": "اسلام گڑھ",
+ "place": "Islamgarh, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Islamgarh (1979 town committee; 1998 municipal committee; UK emigration)",
+   "url": "https://en.wikipedia.org/wiki/Islamgarh"
+  },
+  {
+   "name": "Simple Wikipedia, Islamgarh (1998: 10,082)",
+   "url": "https://simple.wikipedia.org/wiki/Islamgarh"
+  },
+  {
+   "name": "Wikipedia, Mirpur District",
+   "url": "https://en.wikipedia.org/wiki/Mirpur_District"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "منگلا کے کنارے",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"large blue reservoir with green hills, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "نیلے پانی کی ایک بڑی جھیل، اس کے گرد ہری پہاڑیاں، اور ان کے بیچ ایک قصبہ۔",
+       "hi": "नीले पानी की एक बड़ी झील, उसके गिर्द हरी पहाड़ियाँ, और उनके बीच एक क़स्बा।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old suitcases on a railway platform, sepia\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کے بہت سے لوگ کئی دہائی پہلے برطانیہ جا کر بس گئے۔",
+       "hi": "यहाँ के बहुत से लोग कई दहाई पहले बर्तानिया जा कर बस गए।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a hill town near a lake, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے اسلام گڑھ کی سیر پر۔",
+       "hi": "आज हम चलेंगे इस्लामगढ़ की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "33.19,73.84",
+       "اسلام گڑھ",
+       "PAK",
+       "میرپور@33.15,73.75",
+       "ڈڈیال@33.35,73.67",
+       "چکسواری@33.23,73.82"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسلام گڑھ آزاد کشمیر کے ضلع میرپور کا ایک قصبہ، اور تحصیل کا صدر مقام ہے۔ یہ منگلا ڈیم کے قریب ہے۔",
+       "hi": "इस्लामगढ़ आज़ाद कश्मीर के ज़िले मीरपुर का एक क़स्बा, और तहसील का सदर मक़ाम है। यह मंगला डैम के क़रीब है।"
+      },
+      {
+       "ur": "انیس سو اناسی میں اسے ٹاؤن کمیٹی بنایا گیا۔ انیس سو اٹھانوے میں آس پاس کے کچھ علاقے ملا کر اسے میونسپل کمیٹی کا درجہ ملا۔",
+       "hi": "उन्नीस सौ उन्नासी में इसे टाउन कमेटी बनाया गया। उन्नीस सौ अट्ठानवे में आस पास के कुछ इलाक़े मिला कर इसे म्युनिसिपल कमेटी का दर्जा मिला।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town street, people seen from far\", \"people\": true, \"stamp\": \"1998: 10,082\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو اٹھانوے میں یہاں تقریباً دس ہزار لوگ تھے۔ نئی آبادی کے بارے میں ذرائع کے عدد آپس میں نہیں ملتے، اس لیے ہم کوئی پکا عدد نہیں بتا رہے۔",
+       "hi": "उन्नीस सौ अट्ठानवे में यहाँ तक़रीबन दस हज़ार लोग थे। नई आबादी के बारे में ज़राए के अदद आपस में नहीं मिलते, इसलिए हम कोई पक्का अदद नहीं बता रहे।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "سمندر پار کا رشتہ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old photo of a ship at a port, sepia\", \"people\": false, \"stamp\": \"1950s–60s\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ذرائع کے مطابق انیس سو پچاس اور ساٹھ کی دہائی میں اسلام گڑھ کے بہت سے لوگ برطانیہ چلے گئے۔",
+       "hi": "ज़राए के मुताबिक़ उन्नीस सौ पचास और साठ की दहाई में इस्लामगढ़ के बहुत से लोग बर्तानिया चले गए।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"large modern houses on a hillside\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج بھی یہاں کے بہت سے گھر سمندر پار رشتہ داروں سے جڑے ہیں۔",
+       "hi": "आज भी यहाँ के बहुत से घर समंदर पार रिश्तेदारों से जुड़े हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "33.19,73.84",
+       "اسلام گڑھ",
+       "PAK",
+       "میرپور@33.15,73.75",
+       "ڈڈیال@33.35,73.67",
+       "چکسواری@33.23,73.82"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، میرپور، ڈڈیال اور چکسواری کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, मीरपुर, डडियाल और चकस्वारी की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "جھیل کا منظر",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"boats on a calm lake with hills, seen from far\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "منگلا کی جھیل اس پورے علاقے کو ایک خوبصورت منظر دیتی ہے۔",
+       "hi": "मंगला की झील इस पूरे इलाक़े को एक ख़ूबसूरत मंज़र देती है।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ اسلام گڑھ",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"lake at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جھیل کے کنارے، سمندر پار رشتوں والا ایک قصبہ۔",
+       "hi": "झील के किनारे, समंदर पार रिश्तों वाला एक क़स्बा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا اسلام گڑھ۔",
+       "hi": "यह था इस्लामगढ़।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hill road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
