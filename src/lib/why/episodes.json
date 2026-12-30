@@ -7379,6 +7379,272 @@
   "words": 302,
   "minutes": 2.4
  },
+ "202": {
+  "title": "Buni ki Sair: Ek Naye Zile ka Markaz | بونی کی سیر: ایک نئے ضلع کا مرکز",
+  "title_ur": "بونی کی سیر: ایک نئے ضلع کا مرکز",
+  "thumb_ur": "بونی",
+  "place": "Buni, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Buni (Upper Chitral headquarters)",
+    "url": "https://en.wikipedia.org/wiki/Buni"
+   },
+   {
+    "name": "Wikipedia, Upper Chitral District (2018; 2017 and 2023 census)",
+    "url": "https://en.wikipedia.org/wiki/Upper_Chitral_District"
+   },
+   {
+    "name": "Dawn, Upper Chitral district notified with headquarters in Booni",
+    "url": "https://www.dawn.com/news/1446854"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "ایک نئے ضلع کا مرکز",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"high mountain valley with a river, morning\", \"people\": false, \"stamp\": \"20 Nov 2018\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بیس نومبر دو ہزار اٹھارہ۔ ملک کا ایک بڑا ضلع دو حصوں میں بٹتا ہے۔",
+        "hi": "बीस नवंबर दो हज़ार अठारह। मुल्क का एक बड़ा ज़िला दो हिस्सों में बंटता है।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"village with poplar trees on a green terrace above a river\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور ایک پہاڑی گاؤں نئے ضلع کا صدر مقام بن جاتا ہے۔",
+        "hi": "और एक पहाड़ी गाँव नए ज़िले का सदर मक़ाम बन जाता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a mountain village among snow peaks, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے بونی کی سیر پر۔",
+        "hi": "आज हम चलेंगे बूनी की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "36.27,72.25",
+        "بونی",
+        "PAK",
+        "چترال@35.85,71.79",
+        "مستوج@36.28,72.52"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بونی خیبر پختونخوا کا ایک قصبہ، اور اپر چترال ضلع کا صدر مقام ہے۔",
+        "hi": "बूनी ख़ैबर पख़्तूनख़्वा का एक क़स्बा, और अपर चित्राल ज़िले का सदर मक़ाम है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"scattered mountain villages, aerial\", \"people\": false, \"stamp\": \"195,528\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں اپر چترال کی آبادی تقریباً ایک لاکھ پچانوے ہزار تھی، اور سب کی سب دیہی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में अपर चित्राल की आबादी तक़रीबन एक लाख पचानवे हज़ार थी, और सब की सब देही।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "36.27,72.25",
+        "بونی",
+        "PAK",
+        "چترال@35.85,71.79",
+        "مستوج@36.28,72.52"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار سترہ میں یہ تقریباً ایک لاکھ انہتر ہزار تھی۔",
+        "hi": "दो हज़ार सत्रह में यह तक़रीबन एक लाख उनहत्तर हज़ार थी।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "چترال کی تقسیم",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"vast mountain ranges, aerial\", \"people\": false, \"stamp\": \"14,850 km²\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پہلے پورا چترال ایک ضلع تھا، اور صوبے کا سب سے بڑا ضلع، تقریباً چودہ ہزار آٹھ سو مربع کلومیٹر۔",
+        "hi": "पहले पूरा चित्राल एक ज़िला था, और सूबे का सबसे बड़ा ज़िला, तक़रीबन चौदह हज़ार आठ सौ मुरब्बा किलोमीटर।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "36.27,72.25",
+        "بونی",
+        "PAK",
+        "چترال@35.85,71.79",
+        "مستوج@36.28,72.52"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار اٹھارہ میں اسے اپر اور لوئر چترال میں بانٹ دیا گیا۔ اپر چترال میں مستوج اور تورکہو موڑکہو کے علاقے آئے۔",
+        "hi": "दो हज़ार अठारह में इसे अपर और लोअर चित्राल में बाँट दिया गया। अपर चित्राल में मस्तूज और तोरखो मोड़खो के इलाक़े आए।"
+       },
+       {
+        "ur": "یاد رہے، چترال شہر کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, चित्राल शहर की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "پہاڑوں کی زندگی",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"terraced fields with tall poplars, farmers seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پہاڑوں میں کھیتی آسان نہیں۔ یہاں کھیت پہاڑ کی ڈھلانوں پر چھوٹے چھوٹے ٹکڑوں میں ہیں۔",
+        "hi": "पहाड़ों में खेती आसान नहीं। यहाँ खेत पहाड़ की ढलानों पर छोटे छोटे टुकड़ों में हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"snow covered mountain village\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سردیوں میں یہ پورا علاقہ برف سے ڈھک جاتا ہے۔",
+        "hi": "सर्दियों में यह पूरा इलाक़ा बर्फ़ से ढक जाता है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ بونی",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"snow peaks at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک پہاڑی گاؤں، جو اب ایک پورے ضلع کا دل ہے۔",
+        "hi": "एक पहाड़ी गाँव, जो अब एक पूरे ज़िले का दिल है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountain village at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا بونی۔",
+        "hi": "यह था बूनी।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountain road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 202,
+  "category": "Pakistan",
+  "words": 187,
+  "minutes": 1.5
+ },
  "55": {
   "title": "Burewala ki Sair: Safed Sona | بورے والا کی سیر: سفید سونا",
   "title_ur": "بورے والا کی سیر: سفید سونا",
@@ -69133,6 +69399,284 @@
   "category": "Pakistan",
   "words": 194,
   "minutes": 1.6
+ },
+ "201": {
+  "title": "Rawalakot ki Sair: Deodar ke Beech Ek Jheel | راولا کوٹ کی سیر: دیودار کے بیچ ایک جھیل",
+  "title_ur": "راولا کوٹ کی سیر: دیودار کے بیچ ایک جھیل",
+  "thumb_ur": "راولا کوٹ",
+  "place": "Rawalakot, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Rawalakot (Poonch capital; Pir Panjal; 2017: 56,006)",
+    "url": "https://en.wikipedia.org/wiki/Rawalakot"
+   },
+   {
+    "name": "Wikipedia, Poonch District, Pakistan (2017: 500,571)",
+    "url": "https://en.wikipedia.org/wiki/Poonch_District,_Pakistan"
+   },
+   {
+    "name": "Wikipedia, Banjosa Lake (artificial; 1,981 m)",
+    "url": "https://en.wikipedia.org/wiki/Banjosa_Lake,_Rawalakot"
+   },
+   {
+    "name": "Wikipedia, Tolipir (elevation; views)",
+    "url": "https://en.wikipedia.org/wiki/Tolipir"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "دیودار کے بیچ ایک جھیل",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"calm lake surrounded by tall pine trees, morning mist\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دیودار کے اونچے درخت، ٹھنڈی ہوا، اور بیچ میں ایک خاموش جھیل جس میں پہاڑوں کا عکس۔",
+        "hi": "देवदार के ऊँचे दरख़्त, ठंडी हवा, और बीच में एक ख़ामोश झील जिसमें पहाड़ों का अक्स।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountain town on a green plateau\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ جھیل ایک پہاڑی شہر سے کچھ ہی دور ہے۔",
+        "hi": "यह झील एक पहाड़ी शहर से कुछ ही दूर है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town in a green mountain valley, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے راولا کوٹ کی سیر پر۔",
+        "hi": "आज हम चलेंगे रावलाकोट की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "33.86,73.76",
+        "راولا کوٹ",
+        "PAK",
+        "مظفرآباد@34.37,73.47",
+        "باغ@33.98,73.78",
+        "تولی پیر@33.90,73.90"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "راولا کوٹ آزاد کشمیر کے ضلع پونچھ کا صدر مقام ہے، پیر پنجال کے پہاڑی سلسلے میں۔",
+        "hi": "रावलाकोट आज़ाद कश्मीर के ज़िले पुंछ का सदर मक़ाम है, पीर पंजाल के पहाड़ी सिलसिले में।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy hill town bazaar, people seen from far\", \"people\": true, \"stamp\": \"2017: 56,006\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار سترہ کی مردم شماری میں شہر کی آبادی تقریباً چھپن ہزار تھی۔",
+        "hi": "दो हज़ार सत्रह की मर्दुम शुमारी में शहर की आबादी तक़रीबन छप्पन हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages on green hillsides, aerial\", \"people\": false, \"stamp\": \"500,571\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور اسی سال پورے ضلع پونچھ کی آبادی تقریباً پانچ لاکھ تھی۔",
+        "hi": "और उसी साल पूरे ज़िले पुंछ की आबादी तक़रीबन पाँच लाख थी।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "بنجوسہ جھیل",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"lake with small boats among pine forest\", \"people\": false, \"label\": \"Banjosa Lake\", \"stamp\": \"1,981 m\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شہر سے تقریباً اٹھارہ بیس کلومیٹر دور بنجوسہ جھیل ہے۔ یہ ایک مصنوعی جھیل ہے، تقریباً انیس سو اکیاسی میٹر کی بلندی پر۔",
+        "hi": "शहर से तक़रीबन अठारह बीस किलोमीटर दूर बंजोसा झील है। यह एक मसनूई झील है, तक़रीबन उन्नीस सौ इक्यासी मीटर की बुलंदी पर।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"tourists seen from far walking along a lakeside path\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گرمیوں میں یہاں سیاح کشتی چلانے اور ٹھنڈی ہوا کے لیے آتے ہیں۔",
+        "hi": "गर्मियों में यहाँ सय्याह कश्ती चलाने और ठंडी हवा के लिए आते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "تولی پیر",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"grassy mountain top above the clouds\", \"people\": false, \"label\": \"Toli Pir\", \"stamp\": \"~9,000 ft\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "راولا کوٹ سے کچھ اوپر تولی پیر کی چوٹی ہے، تقریباً نو ہزار فٹ اونچی۔",
+        "hi": "रावलाकोट से कुछ ऊपर तोली पीर की चोटी है, तक़रीबन नौ हज़ार फ़ुट ऊँची।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"view of valleys and a winding river from a high meadow\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں سے عباس پور، باغ اور دریائے پونچھ کا نظارہ ہوتا ہے۔",
+        "hi": "यहाँ से अब्बासपुर, बाग़ और दरियाए पुंछ का नज़ारा होता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "33.86,73.76",
+        "راولا کوٹ",
+        "PAK",
+        "مظفرآباد@34.37,73.47",
+        "باغ@33.98,73.78",
+        "تولی پیر@33.90,73.90"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، مظفرآباد کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, मुज़फ़्फ़राबाद की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ راولا کوٹ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountains at sunset over a valley\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک پہاڑی شہر، جو جھیلوں اور چوٹیوں سے گھرا ہے۔",
+        "hi": "एक पहाड़ी शहर, जो झीलों और चोटियों से घिरा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"hill town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا راولا کوٹ۔",
+        "hi": "यह था रावलाकोट।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountain road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 201,
+  "category": "Pakistan",
+  "words": 177,
+  "minutes": 1.4
  },
  "5": {
   "title": "Rawalpindi ki Sair: Purani Galiyan, Lambi Kahani | راولپنڈی کی سیر: پرانی گلیاں، لمبی کہانی",
