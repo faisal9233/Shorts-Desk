@@ -1,0 +1,289 @@
+{
+ "title": "Qubo Saeed Khan ki Sair: Pahaaron ke Paas | قبو سعید خان کی سیر: پہاڑوں کے پاس",
+ "title_ur": "قبو سعید خان کی سیر: پہاڑوں کے پاس",
+ "thumb_ur": "قبو سعید خان",
+ "place": "Qubo Saeed Khan, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Qubo Saeed Khan Tehsil (1998–2023)",
+   "url": "https://en.wikipedia.org/wiki/Qubo_Saeed_Khan_Tehsil"
+  },
+  {
+   "name": "CityPopulation.de, Qubo Saeed Khan",
+   "url": "https://citypopulation.de/en/pakistan/sindh/admin/qambar_shahdadkot/82404__qubo_saeed_khan"
+  },
+  {
+   "name": "Wikipedia, Qambar Shahdadkot District (13 Dec 2004)",
+   "url": "https://en.wikipedia.org/wiki/Qambar_Shahdadkot_District"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "سرحد کے پاس",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"flat plain with distant brown mountains, morning haze\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سندھ کے بالکل شمال مغرب میں، جہاں کیرتھر کے پہاڑ اور بلوچستان کی سرحد قریب آ جاتے ہیں، ایک چھوٹا سا قصبہ ہے۔",
+       "hi": "सिंध के बिल्कुल शुमाल मग़रिब में, जहाँ कीरथर के पहाड़ और बलूचिस्तान की सरहद क़रीब आ जाते हैं, एक छोटा सा क़स्बा है।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"long empty road through flat land\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں سے سرکاری کام کے لیے لوگوں کو لمبا سفر کرنا پڑتا ہے۔",
+       "hi": "यहाँ से सरकारी काम के लिए लोगों को लंबा सफ़र करना पड़ता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a small town among fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے قبو سعید خان کی سیر پر۔",
+       "hi": "आज हम चलेंगे क़ुबो सईद ख़ान की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "27.60,67.62",
+       "قبو سعید خان",
+       "PAK",
+       "شہدادکوٹ@27.85,67.91",
+       "قمبر@27.59,68.00",
+       "لاڑکانہ@27.56,68.21"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "قبو سعید خان سندھ کے ضلع قمبر شہدادکوٹ کی ایک تحصیل ہے۔",
+       "hi": "क़ुबो सईद ख़ान सिंध के ज़िले क़म्बर शहदादकोट की एक तहसील है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among rice fields, aerial\", \"people\": false, \"stamp\": \"99,308\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں پوری تحصیل کی آبادی تقریباً ننانوے ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में पूरी तहसील की आबादी तक़रीबन निन्यानवे हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "27.60,67.62",
+       "قبو سعید خان",
+       "PAK",
+       "شہدادکوٹ@27.85,67.91",
+       "قمبر@27.59,68.00",
+       "لاڑکانہ@27.56,68.21"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو اٹھانوے میں یہ تقریباً چونسٹھ ہزار تھی، اور دو ہزار سترہ میں تقریباً چھیاسی ہزار۔",
+       "hi": "उन्नीस सौ अट्ठानवे में यह तक़रीबन चौंसठ हज़ार थी, और दो हज़ार सत्रह में तक़रीबन छियासी हज़ार।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small town bazaar, people seen from far\", \"people\": true, \"stamp\": \"~30,000\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "خود قصبے کی آبادی تقریباً تیس ہزار کے قریب بتائی جاتی ہے۔",
+       "hi": "ख़ुद क़स्बे की आबादी तक़रीबन तीस हज़ार के क़रीब बताई जाती है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ضلع کی کہانی",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "27.60,67.62",
+       "قبو سعید خان",
+       "PAK",
+       "شہدادکوٹ@27.85,67.91",
+       "قمبر@27.59,68.00",
+       "لاڑکانہ@27.56,68.21"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "قمبر شہدادکوٹ ضلع تیرہ دسمبر دو ہزار چار کو بنا، اور اس کا صدر مقام قمبر ہے۔",
+       "hi": "क़म्बर शहदादकोट ज़िला तेरह दिसंबर दो हज़ार चार को बना, और इसका सदर मक़ाम क़म्बर है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town with rice mills\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، اسی ضلع کے شہدادکوٹ کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, इसी ज़िले के शहदादकोट की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"people seen from far waiting at a rural bus stop\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مقامی لوگ کافی عرصے سے ایک الگ ضلع کا مطالبہ کرتے ہیں، تاکہ سرکاری کاموں کے لیے لمبا سفر نہ کرنا پڑے۔",
+       "hi": "मक़ामी लोग काफ़ी अरसे से एक अलग ज़िले का मुतालबा करते हैं, ताकि सरकारी कामों के लिए लंबा सफ़र न करना पड़े।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "چاول کا علاقہ",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rice paddies with farmers seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس علاقے میں نہروں سے سیراب ہونے والی زمین پر زیادہ تر چاول اگایا جاتا ہے۔",
+       "hi": "इस इलाक़े में नहरों से सैराब होने वाली ज़मीन पर ज़्यादा तर चावल उगाया जाता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dry mountain range behind green fields\", \"people\": false, \"label\": \"کیرتھر\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پیچھے کیرتھر کے پہاڑ، جو سندھ اور بلوچستان کو الگ کرتے ہیں۔",
+       "hi": "और पीछे कीरथर के पहाड़, जो सिंध और बलूचिस्तान को अलग करते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ قبو سعید خان",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fields at sunset with mountains\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک چھوٹا سا قصبہ، جو پہاڑوں اور کھیتوں کے بیچ آہستہ آہستہ بڑھ رہا ہے۔",
+       "hi": "एक छोटा सा क़स्बा, जो पहाड़ों और खेतों के बीच आहिस्ता आहिस्ता बढ़ रहा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا قبو سعید خان۔",
+       "hi": "यह था क़ुबो सईद ख़ान।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
