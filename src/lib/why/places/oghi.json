@@ -1,0 +1,251 @@
+{
+ "title": "Oghi ki Sair: Agror Wadi | اوگی کی سیر: اگرور وادی",
+ "title_ur": "اوگی کی سیر: اگرور وادی",
+ "thumb_ur": "اوگی",
+ "place": "Oghi, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Oghi Tehsil (1986; Agror Valley; languages 2023)",
+   "url": "https://en.wikipedia.org/wiki/Oghi_Tehsil"
+  },
+  {
+   "name": "CityPopulation.de, Oghi tehsil (2023: 251,721)",
+   "url": "https://citypopulation.de/en/pakistan/khyberpakhtunkhwa/admin/mansehra/61602a__oghi"
+  },
+  {
+   "name": "Wikipedia, Oghi, Pakistan (Khan of Agror)",
+   "url": "https://en.wikipedia.org/wiki/Oghi,_Pakistan"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "اگرور وادی",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green mountain valley with terraced fields and forests, morning mist\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ہزارہ کے پہاڑوں میں ایک ہری بھری وادی، جہاں کھیت، جنگل اور مویشی ساتھ ساتھ ہیں۔",
+       "hi": "हज़ारा के पहाड़ों में एक हरी भरी वादी, जहाँ खेत, जंगल और मवेशी साथ साथ हैं।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small town in a valley\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس وادی کا نام اگرور ہے، اور اس کا مرکز ایک چھوٹا سا شہر۔",
+       "hi": "इस वादी का नाम अगरोर है, और इसका मरकज़ एक छोटा सा शहर।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a valley town, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے اوگی کی سیر پر۔",
+       "hi": "आज हम चलेंगे ओगी की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.50,73.01",
+       "اوگی",
+       "PAK",
+       "مانسہرہ@34.33,73.20",
+       "ایبٹ آباد@34.15,73.21",
+       "بٹگرام@34.68,73.02"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اوگی خیبر پختونخوا کے ضلع مانسہرہ کا ایک شہر، اور اوگی تحصیل کا صدر مقام ہے۔",
+       "hi": "ओगी ख़ैबर पख़्तूनख़्वा के ज़िले मानसेहरा का एक शहर, और ओगी तहसील का सदर मक़ाम है।"
+      },
+      {
+       "ur": "اوگی تحصیل انیس سو چھیاسی میں بنی۔ اس سے پہلے یہ مانسہرہ تحصیل کا حصہ تھی۔",
+       "hi": "ओगी तहसील उन्नीस सौ छियासी में बनी। इससे पहले यह मानसेहरा तहसील का हिस्सा थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages on hillsides, aerial\", \"people\": false, \"stamp\": \"tehsil 251,721\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس میں پوری تحصیل کی آبادی تقریباً ڈھائی لاکھ تھی۔ شہر کا الگ عدد ہمیں نہیں ملا۔",
+       "hi": "दो हज़ार तेईस में पूरी तहसील की आबादी तक़रीबन ढाई लाख थी। शहर का अलग अदद हमें नहीं मिला।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "اگرور کے خان",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old stone fort house on a hill, sepia\", \"people\": false, \"label\": \"Khan of Agror\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انگریز دور میں اوگی اگرور کے مقامی سردار، خانِ اگرور، کا مرکز تھا۔",
+       "hi": "अंग्रेज़ दौर में ओगी अगरोर के मक़ामी सरदार, ख़ाने अगरोर, का मरकज़ था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.50,73.01",
+       "اوگی",
+       "PAK",
+       "مانسہرہ@34.33,73.20",
+       "ایبٹ آباد@34.15,73.21",
+       "بٹگرام@34.68,73.02"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں ہندکو اور پشتو دونوں بولی جاتی ہیں۔ دو ہزار تئیس میں تقریباً چوالیس فیصد لوگ ہندکو، اور تقریباً بیالیس فیصد پشتو بولتے تھے۔",
+       "hi": "यहाँ हिंदको और पश्तो दोनों बोली जाती हैं। दो हज़ार तेईस में तक़रीबन चवालीस फ़ीसद लोग हिंदको, और तक़रीबन बयालीस फ़ीसद पश्तो बोलते थे।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "وادی کی زندگی",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"shepherd seen from far with goats on a hillside\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کی زندگی کھیتی باڑی، جنگلات اور مویشیوں پر چلتی ہے۔",
+       "hi": "यहाँ की ज़िंदगी खेती बाड़ी, जंगलात और मवेशियों पर चलती है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.50,73.01",
+       "اوگی",
+       "PAK",
+       "مانسہرہ@34.33,73.20",
+       "ایبٹ آباد@34.15,73.21",
+       "بٹگرام@34.68,73.02"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، مانسہرہ اور ایبٹ آباد کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, मानसेहरा और एबटाबाद की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ اوگی",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"valley at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ہزارہ کی ایک ہری وادی، اور اس کا چھوٹا سا مرکز۔",
+       "hi": "हज़ारा की एक हरी वादी, और उसका छोटा सा मरकज़।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"valley town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا اوگی۔",
+       "hi": "यह था ओगी।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountain road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
