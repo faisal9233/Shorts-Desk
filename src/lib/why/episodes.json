@@ -8006,6 +8006,280 @@
   "words": 316,
   "minutes": 2.5
  },
+ "227": {
+  "title": "Chak Azam Sahu ki Sair: Sahiwal ke Khet | چک اعظم ساہو کی سیر: ساہیوال کے کھیت",
+  "title_ur": "چک اعظم ساہو کی سیر: ساہیوال کے کھیت",
+  "thumb_ur": "چک اعظم ساہو",
+  "place": "Chak Azam Sahu, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "GeoNames, Chak Azam Sahu (30.75, 73.03)",
+    "url": "https://www.geonames.org/"
+   },
+   {
+    "name": "Wikipedia, Sahiwal (Montgomery; 1966)",
+    "url": "https://en.wikipedia.org/wiki/Sahiwal"
+   },
+   {
+    "name": "Wikipedia, Sahiwal cattle",
+    "url": "https://en.wikipedia.org/wiki/Sahiwal_cattle"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "ساہیوال کے کھیتوں میں",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"reddish brown cattle grazing in green fields, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ساہیوال کے ہرے کھیت، اور ان میں چرتی سرخی مائل گائیں۔",
+        "hi": "साहीवाल के हरे खेत, और उनमें चरती सुर्ख़ी माइल गायें।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old map with a pin among fields\", \"people\": false, \"label\": \"Chak Azam Sahu\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "نقشوں کی ایک بڑی فہرست میں یہاں ایک بستی کا نام لکھا ہے، چک اعظم ساہو۔",
+        "hi": "नक़्शों की एक बड़ी फ़ेहरिस्त में यहाँ एक बस्ती का नाम लिखा है, चक आज़म साहू।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a village among green fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے چک اعظم ساہو کی سیر پر۔",
+        "hi": "आज हम चलेंगे चक आज़म साहू की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.75,73.03",
+        "چک اعظم ساہو",
+        "PAK",
+        "ساہیوال@30.66,73.11",
+        "تاندلیانوالہ@31.03,73.13",
+        "چیچہ وطنی@30.53,72.69"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "نقشے پر یہ جگہ ساہیوال شہر کے شمال میں ہے، دریائے راوی کی طرف۔",
+        "hi": "नक़्शे पर यह जगह साहीवाल शहर के शुमाल में है, दरियाए रावी की तरफ़।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"quiet village lane\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سچ یہ ہے کہ اس نام کی بستی کے بارے میں ہمیں مردم شماری یا کسی اور جگہ سے پکی معلومات نہیں ملیں۔",
+        "hi": "सच यह है कि इस नाम की बस्ती के बारे में हमें मर्दुम शुमारी या किसी और जगह से पक्की मालूमात नहीं मिलीं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"fields with a canal, aerial\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس لیے آج ہم اس کے آس پاس کے علاقے کی بات کریں گے، اور کوئی کہانی نہیں گھڑیں گے۔",
+        "hi": "इसलिए आज हम इसके आस पास के इलाक़े की बात करेंगे, और कोई कहानी नहीं घड़ेंगे।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ساہیوال کا علاقہ",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old colonial town street, sepia\", \"people\": false, \"stamp\": \"1966\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ساہیوال شہر کا پرانا نام منٹگمری تھا، اور انیس سو چھیاسٹھ میں اس کا نام بدل کر ساہیوال رکھا گیا۔",
+        "hi": "साहीवाल शहर का पुराना नाम मॉन्टगोमरी था, और उन्नीस सौ छियासठ में इसका नाम बदल कर साहीवाल रखा गया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"Sahiwal breed cow with a calf\", \"people\": false, \"label\": \"Sahiwal cattle\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ علاقہ ساہیوال نسل کی گایوں کے لیے دنیا بھر میں جانا جاتا ہے، جو گرمی میں بھی اچھا دودھ دیتی ہیں۔",
+        "hi": "यह इलाक़ा साहीवाल नस्ल की गायों के लिए दुनिया भर में जाना जाता है, जो गर्मी में भी अच्छा दूध देती हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.75,73.03",
+        "چک اعظم ساہو",
+        "PAK",
+        "ساہیوال@30.66,73.11",
+        "تاندلیانوالہ@31.03,73.13",
+        "چیچہ وطنی@30.53,72.69"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، ساہیوال، چیچہ وطنی اور تاندلیانوالہ کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, साहीवाल, चीचा वतनी और तांदलियाँवाला की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "چکوں کی زندگی",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"village signboards on a canal road\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس علاقے میں بہت سے گاؤں کے نام چک سے شروع ہوتے ہیں۔ یہ نہری آبادکاری کے دور کے گاؤں ہیں۔",
+        "hi": "इस इलाक़े में बहुत से गाँव के नाम चक से शुरू होते हैं। यह नहरी आबादकारी के दौर के गाँव हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villagers seen from far walking to fields at dawn with milk cans\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "صبح سویرے یہاں دودھ کے برتن اور کھیتوں کی طرف جاتے لوگ نظر آتے ہیں۔",
+        "hi": "सुबह सवेरे यहाँ दूध के बर्तन और खेतों की तरफ़ जाते लोग नज़र आते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ چک اعظم ساہو",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"fields at sunset with cattle\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک نام، ہرے کھیت، اور دودھ دینے والی گائیں۔",
+        "hi": "एक नाम, हरे खेत, और दूध देने वाली गायें।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"village at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا چک اعظم ساہو۔",
+        "hi": "यह था चक आज़म साहू।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"canal road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 227,
+  "category": "Pakistan",
+  "words": 211,
+  "minutes": 1.7
+ },
  "53": {
   "title": "Chak Jhumra ki Sair: Patriyon ka Sangam | چک جھمرہ کی سیر: پٹریوں کا سنگم",
   "title_ur": "چک جھمرہ کی سیر: پٹریوں کا سنگم",
@@ -51534,6 +51808,293 @@
   "category": "Pakistan",
   "words": 244,
   "minutes": 2.0
+ },
+ "228": {
+  "title": "Loralai ki Sair: Bori ki Wadi | لورالائی کی سیر: بوری کی وادی",
+  "title_ur": "لورالائی کی سیر: بوری کی وادی",
+  "thumb_ur": "لورالائی",
+  "place": "Loralai, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Balochistan High Court, History of District Loralai (1883; 1886; 1894; 1903)",
+    "url": "https://bhc.gov.pk/district-judiciary/loralai/introduction/history"
+   },
+   {
+    "name": "Wikipedia, Loralai",
+    "url": "https://en.wikipedia.org/wiki/Loralai"
+   },
+   {
+    "name": "CityPopulation.de, Loralai (2017–2023)",
+    "url": "https://www.citypopulation.de/en/pakistan/balochistan/216__loralai"
+   },
+   {
+    "name": "Wikipedia, Loralai Division (2023: 1,152,400)",
+    "url": "https://en.wikipedia.org/wiki/Loralai_Division"
+   },
+   {
+    "name": "Jatland, Loralai (formerly Bori)",
+    "url": "https://www.jatland.com/home/Loralai"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "بوری کی وادی",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"wide mountain valley with orchards, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بلوچستان کے اونچے پہاڑوں کے بیچ ایک کھلی وادی۔",
+        "hi": "बलूचिस्तान के ऊँचे पहाड़ों के बीच एक खुली वादी।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town in a mountain valley\", \"people\": false, \"label\": \"Bori\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس وادی کا پرانا نام بوری تھا، اور یہاں ایک شہر بسا۔",
+        "hi": "इस वादी का पुराना नाम बोरी था, और यहाँ एक शहर बसा।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town in a mountain valley, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے لورالائی کی سیر پر۔",
+        "hi": "आज हम चलेंगे लोरालाई की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.37,68.60",
+        "لورالائی",
+        "PAK",
+        "کوئٹہ@30.18,67.00",
+        "دُکی@30.15,68.57",
+        "ژوب@31.34,69.45"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "لورالائی بلوچستان کا ایک شہر، ضلع لورالائی کا صدر مقام، اور لورالائی ڈویژن کا مرکز ہے۔",
+        "hi": "लोरालाई बलूचिस्तान का एक शहर, ज़िला लोरालाई का सदर मक़ाम, और लोरालाई डिवीज़न का मरकज़ है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"56,613\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ساڑھے چھپن ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन साढ़े छप्पन हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages in valleys, aerial\", \"people\": false, \"stamp\": \"47,098 · div. 1,152,400\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار سترہ میں یہ تقریباً سینتالیس ہزار تھی۔ اور پوری ڈویژن کی آبادی تقریباً ساڑھے گیارہ لاکھ ہے۔",
+        "hi": "दो हज़ार सत्रह में यह तक़रीबन सैंतालीस हज़ार थी। और पूरी डिवीज़न की आबादी तक़रीबन साढ़े ग्यारह लाख है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک چھاؤنی کی کہانی",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old colonial plan drawings, sepia\", \"people\": false, \"stamp\": \"1883\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اٹھارہ سو تراسی میں انگریزوں نے دُکی میں ایک چھاؤنی بنانے کا منصوبہ بنایا۔",
+        "hi": "अठारह सौ तिरासी में अंग्रेज़ों ने दुक्की में एक छावनी बनाने का मंसूबा बनाया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old stone colonial buildings, sepia\", \"people\": false, \"stamp\": \"1886\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اٹھارہ سو چھیاسی میں یہ چھاؤنی لورالائی منتقل ہوئی، اور شہر اسی کے گرد بڑھا۔",
+        "hi": "अठारह सौ छियासी में यह छावनी लोरालाई मुंतक़िल हुई, और शहर उसी के गिर्द बढ़ा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.37,68.60",
+        "لورالائی",
+        "PAK",
+        "کوئٹہ@30.18,67.00",
+        "دُکی@30.15,68.57",
+        "ژوب@31.34,69.45"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اٹھارہ سو چورانوے میں یہ ژوب ایجنسی کا حصہ بنا، اور انیس سو تین میں لورالائی ضلع بنایا گیا۔",
+        "hi": "अठारह सौ चौरानवे में यह झोब एजेंसी का हिस्सा बना, और उन्नीस सौ तीन में लोरालाई ज़िला बनाया गया।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "پہاڑوں کی زندگی",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"orchards in a mountain valley, farmers seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "لورالائی کے آس پاس پہاڑوں کے بیچ چھوٹی چھوٹی وادیاں ہیں، جہاں لوگ کھیتی کرتے ہیں۔",
+        "hi": "लोरालाई के आस पास पहाड़ों के बीच छोटी छोटी वादियाँ हैं, जहाँ लोग खेती करते हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.37,68.60",
+        "لورالائی",
+        "PAK",
+        "کوئٹہ@30.18,67.00",
+        "دُکی@30.15,68.57",
+        "ژوب@31.34,69.45"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، کوئٹہ اور سبی کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, क्वेटा और सिबी की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ لورالائی",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountains at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پہاڑوں کے بیچ ایک شہر، جو ایک چھاؤنی سے ڈویژن کا مرکز بن گیا۔",
+        "hi": "पहाड़ों के बीच एक शहर, जो एक छावनी से डिवीज़न का मरकज़ बन गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"valley town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا لورالائی۔",
+        "hi": "यह था लोरालाई।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountain road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 228,
+  "category": "Pakistan",
+  "words": 183,
+  "minutes": 1.5
  },
  "211": {
   "title": "Mach ki Sair: Paharon ke Beech Koyla | مچھ کی سیر: پہاڑوں کے بیچ کوئلہ",
