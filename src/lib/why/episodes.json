@@ -15668,6 +15668,393 @@
   "words": 424,
   "minutes": 3.4
  },
+ "75": {
+  "title": "Hub ki Sair: Chowki se Shehar | حب کی سیر: چوکی سے شہر",
+  "title_ur": "حب کی سیر: چوکی سے شہر",
+  "thumb_ur": "حب",
+  "place": "Hub, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Hub, Balochistan (Hub Chowki; 1979; LIEDA 1986; industries)",
+    "url": "https://en.wikipedia.org/wiki/Hub,_Balochistan"
+   },
+   {
+    "name": "Wikipedia, Hub Tehsil (2023: 233,443)",
+    "url": "https://en.wikipedia.org/wiki/Hub_Tehsil"
+   },
+   {
+    "name": "Wikipedia, Hub District (2022)",
+    "url": "https://en.wikipedia.org/wiki/Hub_District"
+   },
+   {
+    "name": "Wikipedia, Hub Dam (1963–1981; Karachi water)",
+    "url": "https://en.wikipedia.org/wiki/Hub_Dam"
+   },
+   {
+    "name": "WAPDA, Hub Dam",
+    "url": "https://wapda.gov.pk/?p=2489"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "سرحد کی چوکی",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"bridge over a dry wide riverbed with trucks crossing, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کراچی سے نکل کر حب ندی کا پل پار کریں، تو آپ سندھ سے بلوچستان میں داخل ہو جاتے ہیں۔",
+        "hi": "कराची से निकल कर हब नदी का पुल पार करें, तो आप सिंध से बलूचिस्तान में दाख़िल हो जाते हैं।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small checkpost hut beside a dusty road, sepia look\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کبھی صرف ایک پولیس اور کسٹم کی چوکی تھی۔",
+        "hi": "यहाँ कभी सिर्फ़ एक पुलिस और कस्टम की चौकी थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"industrial area with chimneys and storage tanks at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج یہاں کارخانوں کی چمنیاں، تیل کی ریفائنری اور ایک بڑا بجلی گھر ہے۔",
+        "hi": "आज यहाँ कारख़ानों की चिमनियाँ, तेल की रिफ़ाइनरी और एक बड़ा बिजली घर है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of an industrial town near the sea and hills, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے حب کی سیر پر۔",
+        "hi": "आज हम चलेंगे हब की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "25.05,66.89",
+        "حب",
+        "PAK",
+        "کراچی@24.86,67.01",
+        "حب ڈیم@25.25,67.12",
+        "اوتھل@25.81,66.62"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "حب بلوچستان کا ایک صنعتی شہر ہے، کراچی کی سرحد کے بالکل ساتھ۔",
+        "hi": "हब बलूचिस्तान का एक सनअती शहर है, कराची की सरहद के बिल्कुल साथ।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town street with trucks and shops, people seen from far\", \"people\": true, \"stamp\": \"195,661\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ چھیانوے ہزار تھی۔ یہ بلوچستان کا چوتھا بڑا شہر ہے۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख छियानवे हज़ार थी। यह बलूचिस्तान का चौथा बड़ा शहर है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "25.05,66.89",
+        "حب",
+        "PAK",
+        "کراچی@24.86,67.01",
+        "حب ڈیم@25.25,67.12",
+        "اوتھل@25.81,66.62"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پہلے یہ لسبیلہ ضلع کا حصہ تھا۔ دو ہزار بائیس میں حب کو الگ ضلع بنا دیا گیا۔",
+        "hi": "पहले यह लसबेला ज़िले का हिस्सा था। दो हज़ार बाईस में हब को अलग ज़िला बना दिया गया।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "چوکی سے شہر",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old road sign reading a town name, close up\", \"people\": false, \"label\": \"حب چوکی\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس شہر کا پرانا نام حب چوکی تھا، کیونکہ یہاں ایک چوکی تھی۔",
+        "hi": "इस शहर का पुराना नाम हब चौकी था, क्योंकि यहाँ एक चौकी थी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"empty land being marked for factories, sepia photograph look\", \"people\": false, \"stamp\": \"1979\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو اناسی میں یہاں صنعتی ترقی شروع ہوئی۔ تیرہ سو چھبیس ایکڑ زمین صنعت، تجارت اور رہائش کے لیے دی گئی۔",
+        "hi": "उन्नीस सौ उनासी में यहाँ सनअती तरक़्क़ी शुरू हुई। तेरह सौ छब्बीस एकड़ ज़मीन सनअत, तिजारत और रिहाइश के लिए दी गई।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"office building with a signboard, daylight\", \"people\": false, \"label\": \"LIEDA\", \"stamp\": \"1986\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو چھیاسی میں لسبیلہ انڈسٹریل اسٹیٹ ڈیولپمنٹ اتھارٹی بنائی گئی، جو ان کارخانوں کی نگرانی کرتی ہے۔",
+        "hi": "उन्नीस सौ छियासी में लसबेला इंडस्ट्रियल एस्टेट डेवलपमेंट अथॉरिटी बनाई गई, जो इन कारख़ानों की निगरानी करती है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"workers seen from far entering a factory gate\", \"people\": true, \"stamp\": \"200+\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج یہاں دو سو سے زیادہ صنعتی یونٹ کام کر رہے ہیں۔",
+        "hi": "आज यहाँ दो सौ से ज़्यादा सनअती यूनिट काम कर रहे हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "تیل، بجلی اور سیمنٹ",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"power plant with tall chimney beside the sea\", \"people\": false, \"label\": \"HUBCO\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "حب میں تیل صاف کرنے کی ریفائنری ہے، اور حب پاور کمپنی کا بڑا بجلی گھر بھی۔",
+        "hi": "हब में तेल साफ़ करने की रिफ़ाइनरी है, और हब पावर कंपनी का बड़ा बिजली घर भी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"coal power station with conveyor belts, aerial\", \"people\": false, \"stamp\": \"1,320 MW · 2019\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سی پیک کے تحت یہاں تیرہ سو بیس میگاواٹ کا ایک بجلی گھر دو ہزار انیس میں چالو ہوا۔",
+        "hi": "सी पैक के तहत यहाँ तेरह सौ बीस मेगावाट का एक बिजली घर दो हज़ार उन्नीस में चालू हुआ।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"cement plant with silos and dust, daylight\", \"people\": false, \"stamp\": \"9,000 t/day\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں ایک بڑا سیمنٹ پلانٹ بھی ہے، جو روزانہ تقریباً نو ہزار ٹن سیمنٹ بنا سکتا ہے۔",
+        "hi": "यहाँ एक बड़ा सीमेंट प्लांट भी है, जो रोज़ाना तक़रीबन नौ हज़ार टन सीमेंट बना सकता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"trucks on a highway toward a port city\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کراچی کے قریب ہونے کی وجہ سے یہاں کا مال آسانی سے بندرگاہ تک پہنچ جاتا ہے۔",
+        "hi": "कराची के क़रीब होने की वजह से यहाँ का माल आसानी से बंदरगाह तक पहुँच जाता है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "حب ڈیم",
+    "mood": "warm",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"dam reservoir among dry hills, calm water\", \"people\": false, \"label\": \"حب ڈیم\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شہر کے قریب حب ندی پر حب ڈیم ہے۔",
+        "hi": "शहर के क़रीब हब नदी पर हब डैम है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"dam wall with spillway, aerial\", \"people\": false, \"stamp\": \"1963–1981\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس کا کام انیس سو تریسٹھ میں شروع ہوا، اور یہ انیس سو اکاسی میں مکمل ہوا۔",
+        "hi": "इसका काम उन्नीस सौ तिरसठ में शुरू हुआ, और यह उन्नीस सौ इक्यासी में मुकम्मल हुआ।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"water flowing through a large canal toward a city\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ ڈیم کراچی کو پینے کا پانی دینے کا ایک اہم ذریعہ ہے۔",
+        "hi": "यह डैम कराची को पीने का पानी देने का एक अहम ज़रिया है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ حب",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"industrial skyline at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک چوکی جو کارخانوں کا شہر بن گئی، اور جو کراچی کو پانی اور ملک کو بجلی دیتی ہے۔",
+        "hi": "एक चौकी जो कारख़ानों का शहर बन गई, और जो कराची को पानी और मुल्क को बिजली देती है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town lights at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا حب۔",
+        "hi": "यह था हब।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"coastal highway at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 75,
+  "category": "Pakistan",
+  "words": 313,
+  "minutes": 2.5
+ },
  "10": {
   "title": "Hyderabad ki Sair: Hawaon aur Churiyon ka Shehar | حیدرآباد کی سیر: ہواؤں اور چوڑیوں کا شہر",
   "title_ur": "حیدرآباد کی سیر: ہواؤں اور چوڑیوں کا شہر",
