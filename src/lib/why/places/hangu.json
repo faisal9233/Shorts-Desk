@@ -1,0 +1,275 @@
+{
+ "title": "Hangu ki Sair: Paharon ki Wadi | ہنگو کی سیر: پہاڑوں کی وادی",
+ "title_ur": "ہنگو کی سیر: پہاڑوں کی وادی",
+ "thumb_ur": "ہنگو",
+ "place": "Hangu, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Hangu, Pakistan (2023: 43,642; 1540–1893)",
+   "url": "https://en.wikipedia.org/wiki/Hangu,_Pakistan"
+  },
+  {
+   "name": "CityPopulation.de, Hangu tehsil (2023: 280,883)",
+   "url": "https://www.citypopulation.de/en/pakistan/khyberpakhtunkhwa/admin/hangu/60801__hangu"
+  },
+  {
+   "name": "Wikipedia, Kohat (Bangash since late 15th century)",
+   "url": "https://en.wikipedia.org/wiki/Kohat"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "پہاڑوں کی وادی",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"road descending into a long valley between dry hills, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کوہاٹ سے مغرب کی طرف ایک سڑک پہاڑوں کے بیچ ایک لمبی وادی میں اترتی ہے۔",
+       "hi": "कोहाट से मग़रिब की तरफ़ एक सड़क पहाड़ों के बीच एक लंबी वादी में उतरती है।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town in a valley\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس وادی میں ایک شہر ہے، جس کا ذکر صدیوں پرانی کہانیوں میں ملتا ہے۔",
+       "hi": "इस वादी में एक शहर है, जिसका ज़िक्र सदियों पुरानी कहानियों में मिलता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town in a mountain valley, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے ہنگو کی سیر پر۔",
+       "hi": "आज हम चलेंगे हंगू की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "33.53,71.06",
+       "ہنگو",
+       "PAK",
+       "کوہاٹ@33.59,71.44",
+       "تَل@33.37,70.55",
+       "کرک@33.12,71.09"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ہنگو خیبر پختونخوا کا ایک شہر، اور ضلع ہنگو کا صدر مقام ہے، کوہاٹ ڈویژن میں۔",
+       "hi": "हंगू ख़ैबर पख़्तूनख़्वा का एक शहर, और ज़िला हंगू का सदर मक़ाम है, कोहाट डिवीज़न में।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"43,642\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری کے مطابق شہر کی آبادی تقریباً ساڑھے تینتالیس ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी के मुताबिक़ शहर की आबादी तक़रीबन साढ़े तैंतालीस हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages on hillsides, aerial\", \"people\": false, \"stamp\": \"tehsil 280,883\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پوری تحصیل کی آبادی تقریباً دو لاکھ اکاسی ہزار۔ کوہاٹ اور کرک کے بعد یہ ڈویژن کا تیسرا بڑا شہر ہے۔",
+       "hi": "और पूरी तहसील की आबादी तक़रीबन दो लाख इक्यासी हज़ार। कोहाट और करक के बाद यह डिवीज़न का तीसरा बड़ा शहर है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پرانی کہانی",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old stone fort ruins on a hill, sepia\", \"people\": false, \"stamp\": \"1540–1893\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے کے مطابق پندرہ سو چالیس سے اٹھارہ سو ترانوے تک اس علاقے پر مقامی خوانین کا راج رہا۔",
+       "hi": "एक ज़रिये के मुताबिक़ पंद्रह सौ चालीस से अठारह सौ तिरानवे तक इस इलाक़े पर मक़ामी ख़वानीन का राज रहा।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"elders seen from behind walking in a valley\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ علاقہ بنگش پشتونوں کا علاقہ کہلاتا ہے، جو کہا جاتا ہے پندرہویں صدی کے آخر سے یہاں آباد ہیں۔",
+       "hi": "यह इलाक़ा बंगश पश्तूनों का इलाक़ा कहलाता है, जो कहा जाता है पंद्रहवीं सदी के आख़िर से यहाँ आबाद हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "33.53,71.06",
+       "ہنگو",
+       "PAK",
+       "کوہاٹ@33.59,71.44",
+       "تَل@33.37,70.55",
+       "کرک@33.12,71.09"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، کوہاٹ کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, कोहाट की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "وادی کی زندگی",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"market stalls with dried fruit and spices\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ہنگو کا بازار آس پاس کے پہاڑی گاؤں کا مرکز ہے، جہاں لوگ سودا لینے آتے ہیں۔",
+       "hi": "हंगू का बाज़ार आस पास के पहाड़ी गाँव का मरकज़ है, जहाँ लोग सौदा लेने आते हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "33.53,71.06",
+       "ہنگو",
+       "PAK",
+       "کوہاٹ@33.59,71.44",
+       "تَل@33.37,70.55",
+       "کرک@33.12,71.09"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور اس کے آگے یہی سڑک تَل کی طرف جاتی ہے۔",
+       "hi": "और इसके आगे यही सड़क थल की तरफ़ जाती है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ ہنگو",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"valley at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پہاڑوں کے بیچ ایک پرانی وادی، اور اس کا شہر۔",
+       "hi": "पहाड़ों के बीच एक पुरानी वादी, और उसका शहर।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"valley town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا ہنگو۔",
+       "hi": "यह था हंगू।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"valley road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
