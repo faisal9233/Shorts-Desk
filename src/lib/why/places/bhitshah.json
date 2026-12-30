@@ -1,0 +1,275 @@
+{
+ "title": "Bhit Shah ki Sair: Shayar ka Shehar | بھٹ شاہ کی سیر: شاعر کا شہر",
+ "title_ur": "بھٹ شاہ کی سیر: شاعر کا شہر",
+ "thumb_ur": "بھٹ شاہ",
+ "place": "Bhit Shah, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Bhitshah (1998–2023)",
+   "url": "https://en.wikipedia.org/wiki/Bhitshah"
+  },
+  {
+   "name": "CityPopulation.de, Bhit Shah",
+   "url": "https://citypopulation.de/en/pakistan/sindh/matiari/8230101__bhit_shah"
+  },
+  {
+   "name": "Wikipedia, Shrine of Shah Abdul Latif Bhittai (urs up to 500,000)",
+   "url": "https://en.wikipedia.org/wiki/Shrine_of_Shah_Abdul_Latif_Bhittai"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "شاعر کا شہر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"white shrine with blue tiles on a mound at dusk, no people\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سندھ کا ایک ریتلا ٹیلا، اس پر نیلی ٹائلوں والا ایک سفید مزار، اور شام کو گونجتی ہوئی شاعری۔",
+       "hi": "सिंध का एक रेतीला टीला, उस पर नीली टाइलों वाला एक सफ़ेद मज़ार, और शाम को गूँजती हुई शायरी।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old manuscript of poetry, warm light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ سندھ کے سب سے بڑے شاعر کا شہر ہے۔",
+       "hi": "यह सिंध के सबसे बड़े शायर का शहर है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town around a shrine, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے بھٹ شاہ کی سیر پر۔",
+       "hi": "आज हम चलेंगे भिट शाह की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "25.81,68.49",
+       "بھٹ شاہ",
+       "PAK",
+       "ہالا@25.81,68.42",
+       "مٹیاری@25.60,68.45",
+       "حیدرآباد@25.40,68.37"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بھٹ شاہ سندھ کے ضلع مٹیاری کے ہالا تعلقے کا ایک شہر ہے۔",
+       "hi": "भिट शाह सिंध के ज़िले मटियारी के हाला तअल्लुक़े का एक शहर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town bazaar, people seen from far\", \"people\": true, \"stamp\": \"45,345\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً سوا پینتالیس ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन सवा पैंतालीस हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "25.81,68.49",
+       "بھٹ شاہ",
+       "PAK",
+       "ہالا@25.81,68.42",
+       "مٹیاری@25.60,68.45",
+       "حیدرآباد@25.40,68.37"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو اٹھانوے میں یہ صرف تقریباً پونے سترہ ہزار تھی، اور دو ہزار سترہ میں تقریباً چالیس ہزار۔",
+       "hi": "उन्नीस सौ अट्ठानवे में यह सिर्फ़ तक़रीबन पौने सत्रह हज़ार थी, और दो हज़ार सत्रह में तक़रीबन चालीस हज़ार।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "شاہ عبداللطیف بھٹائی",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"shrine dome with mirror work inside, no people\", \"people\": false, \"label\": \"Shah Abdul Latif Bhittai\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں سندھ کے عظیم صوفی شاعر شاہ عبداللطیف بھٹائی کا مزار ہے۔ شہر کا نام بھی انہی کے نام سے جڑا ہے۔",
+       "hi": "यहाँ सिंध के अज़ीम सूफ़ी शायर शाह अब्दुल लतीफ़ भिटाई का मज़ार है। शहर का नाम भी इन्हीं के नाम से जुड़ा है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"sand mound with old trees\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بھٹ کا مطلب ہے ریت کا ٹیلا۔ مزار ایک ایسے ہی ٹیلے پر ہے۔",
+       "hi": "भिट का मतलब है रेत का टीला। मज़ार एक ऐसे ही टीले पर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"huge crowd seen from far around a shrine at night\", \"people\": true, \"stamp\": \"up to 500,000\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ہر سال یہاں ان کا عرس ہوتا ہے۔ ایک ذریعے کے مطابق اس میں پانچ لاکھ تک لوگ آتے ہیں۔",
+       "hi": "हर साल यहाँ उनका उर्स होता है। एक ज़रिये के मुताबिक़ इसमें पाँच लाख तक लोग आते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "شاعری کی گونج",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"musicians seen from behind with string instruments in a courtyard\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں فقیر شام کو ان کی شاعری گاتے ہیں، اور یہ روایت آج بھی زندہ ہے۔",
+       "hi": "यहाँ फ़क़ीर शाम को उनकी शायरी गाते हैं, और यह रिवायत आज भी ज़िंदा है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "25.81,68.49",
+       "بھٹ شاہ",
+       "PAK",
+       "ہالا@25.81,68.42",
+       "مٹیاری@25.60,68.45",
+       "حیدرآباد@25.40,68.37"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، ہالا اور حیدرآباد کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, हाला और हैदराबाद की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ بھٹ شاہ",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"shrine at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ریت کے ٹیلے پر، ایک شاعر کی یاد میں بسا شہر۔",
+       "hi": "रेत के टीले पर, एक शायर की याद में बसा शहर।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا بھٹ شاہ۔",
+       "hi": "यह था भिट शाह।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
