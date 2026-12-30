@@ -18103,6 +18103,737 @@
   "words": 1030,
   "minutes": 8.2
  },
+ "30": {
+  "title": "Nawabshah ki Sair: Garmi ka Record | نوابشاہ کی سیر: گرمی کا ریکارڈ",
+  "title_ur": "نوابشاہ کی سیر: گرمی کا ریکارڈ",
+  "thumb_ur": "نوابشاہ: ۵۰ ڈگری",
+  "place": "Nawabshah, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Nawabshah Tehsil (1903; Nasrat Tehsil)",
+    "url": "https://en.wikipedia.org/wiki/Nawabshah_Tehsil"
+   },
+   {
+    "name": "Wikipedia, Nawabshah (2023: 363,138; old name Nasrat)",
+    "url": "https://en.wikipedia.org/wiki/Nawabshah"
+   },
+   {
+    "name": "Wikipedia, Shaheed Benazirabad District (est. 1 Nov 1912; 2023: 1,845,102)",
+    "url": "https://en.wikipedia.org/wiki/Shaheed_Benazirabad_District"
+   },
+   {
+    "name": "Wikipedia, Shaheed Benazirabad Division",
+    "url": "https://en.wikipedia.org/wiki/Shaheed_Benazirabad_Division"
+   },
+   {
+    "name": "Wikipedia, Sakrand Taluka (tehsil since 1858)",
+    "url": "https://en.wikipedia.org/wiki/Sakrand_Taluka"
+   },
+   {
+    "name": "CityPopulation.de, Shaheed Benazir Abad",
+    "url": "https://www.citypopulation.de/en/pakistan/sindh/admin/815__shaheed_benazir_abad"
+   },
+   {
+    "name": "WMO, An exceptionally hot April in eastern and central Pakistan (50.2 °C)",
+    "url": "https://wmo.int/node/10589"
+   },
+   {
+    "name": "Dawn, Pakistan becomes hottest place on earth in April",
+    "url": "https://www.dawn.com/news/1405269"
+   },
+   {
+    "name": "Al Jazeera, Pakistan sets April world temperature record",
+    "url": "https://www.aljazeera.com/news/2018/5/3/pakistan-sets-april-world-temperature-record"
+   },
+   {
+    "name": "The Weather Channel, Pakistan possible global record high for April",
+    "url": "https://weather.com/news/news/2018-05-02-pakistan-possible-global-record-high-april"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "دنیا کا سب سے گرم اپریل",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"empty city street under blazing sun with heat haze, shimmering air\", \"people\": false, \"stamp\": \"30.04.2018\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "تیس اپریل دو ہزار اٹھارہ۔ دوپہر کا وقت ہے، اور سڑکیں خالی ہیں۔",
+        "hi": "तीस अप्रैल दो हज़ार अट्ठारह। दोपहर का वक़्त है, और सड़कें ख़ाली हैं।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"thermometer showing extreme heat in bright sunlight, close up\", \"people\": false, \"stamp\": \"50.2°C\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "تھرمامیٹر پچاس اعشاریہ دو ڈگری سینٹی گریڈ دکھا رہا ہے۔",
+        "hi": "थर्मामीटर पचास दशमलव दो डिग्री सेंटीग्रेड दिखा रहा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"world map with a glowing red dot in south asia, dark background\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ماہرین کے مطابق یہ شاید زمین پر اپریل کے مہینے میں ریکارڈ ہونے والا سب سے زیادہ قابل بھروسہ درجہ حرارت تھا۔",
+        "hi": "माहिरीन के मुताबिक़ यह शायद ज़मीन पर अप्रैल के महीने में रिकॉर्ड होने वाला सबसे ज़्यादा क़ाबिल ए भरोसा दर्जा ए हरारत था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town in green sindh farmland, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے نوابشاہ کی سیر پر۔",
+        "hi": "आज हम चलेंगे नवाबशाह की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "26.24,68.41",
+        "نوابشاہ",
+        "PAK",
+        "حیدرآباد@25.39,68.37",
+        "سکھر@27.70,68.86",
+        "سکرنڈ@26.14,68.27"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "نوابشاہ سندھ کے بیچ میں ہے، حیدرآباد کے شمال میں۔",
+        "hi": "नवाबशाह सिंध के बीच में है, हैदराबाद के उत्तर में।"
+       },
+       {
+        "ur": "دریائے سندھ شہر کے مغرب میں کچھ فاصلے پر بہتا ہے۔",
+        "hi": "दरियाए सिंध शहर के मग़रिब में कुछ फ़ासले पर बहता है।"
+       },
+       {
+        "ur": "آج اس کا سرکاری نام شہید بینظیر آباد ہے، مگر زیادہ تر لوگ اسے اب بھی نوابشاہ ہی کہتے ہیں۔",
+        "hi": "आज इसका सरकारी नाम शहीद बेनज़ीराबाद है, मगर ज़्यादा तर लोग इसे अब भी नवाबशाह ही कहते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy market street with rickshaws and donkey carts, people seen from far\", \"people\": true, \"stamp\": \"363,138\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً تین لاکھ تریسٹھ ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन तीन लाख तिरसठ हज़ार थी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"village with mud houses among banana and sugarcane fields, morning\", \"people\": false, \"stamp\": \"1,845,102\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پورے ضلع میں تقریباً اٹھارہ لاکھ پینتالیس ہزار لوگ رہتے ہیں، جن میں سے تقریباً ایک تہائی شہروں میں رہتے ہیں۔",
+        "hi": "पूरे ज़िले में तक़रीबन अठारह लाख पैंतालीस हज़ार लोग रहते हैं, जिनमें से तक़रीबन एक तिहाई शहरों में रहते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "26.24,68.41",
+        "نوابشاہ",
+        "PAK",
+        "حیدرآباد@25.39,68.37",
+        "سکھر@27.70,68.86",
+        "سکرنڈ@26.14,68.27"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ضلع میں نوابشاہ کے علاوہ سکرنڈ، دوڑ اور قاضی احمد کی تحصیلیں بھی ہیں۔",
+        "hi": "ज़िले में नवाबशाह के अलावा सकरंड, दौड़ और क़ाज़ी अहमद की तहसीलें भी हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"train at a busy station platform in sindh, afternoon\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ شہید بینظیر آباد ڈویژن کا صدر مقام ہے، اور کراچی سے لاہور جانے والی ریلوے لائن پر ایک اہم جنکشن ہے۔",
+        "hi": "यह शहीद बेनज़ीराबाद डिवीज़न का सदर मक़ाम है, और कराची से लाहौर जाने वाली रेलवे लाइन पर एक अहम जंक्शन है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "نصرت سے نوابشاہ تک",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small old village with mud houses by a canal, painting style\", \"people\": false, \"label\": \"نصرت\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق اس جگہ کا پرانا نام نصرت تھا۔",
+        "hi": "एक ज़रिये के मुताबिक़ इस जगह का पुराना नाम नुसरत था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old colonial revenue office with clerks seen from far, sepia look\", \"people\": true, \"stamp\": \"1903\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انگریزوں نے انیس سو تین میں یہاں ایک تحصیل بنائی، جسے چند سال نصرت تحصیل کہا جاتا رہا۔",
+        "hi": "अंग्रेज़ों ने उन्नीस सौ तीन में यहाँ एक तहसील बनाई, जिसे चंद साल नुसरत तहसील कहा जाता रहा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old shrine with a small dome among trees, soft light\", \"people\": false, \"label\": \"نوابشاہ\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کہا جاتا ہے کہ بعد میں اس کا نام ایک مقامی بزرگ سید نواب شاہ کے نام پر نوابشاہ پڑا۔",
+        "hi": "कहा जाता है कि बाद में इसका नाम एक मक़ामी बुज़ुर्ग सय्यद नवाब शाह के नाम पर नवाबशाह पड़ा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"colonial officials seen from far at a new district office, sepia look\", \"people\": true, \"stamp\": \"1912\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یکم نومبر انیس سو بارہ کو انگریز حکومت نے یہاں ایک نیا ضلع بنایا۔",
+        "hi": "पहली नवंबर उन्नीस सौ बारह को अंग्रेज़ हुकूमत ने यहाँ एक नया ज़िला बनाया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "26.24,68.41",
+        "نوابشاہ",
+        "PAK",
+        "حیدرآباد@25.39,68.37",
+        "سکھر@27.70,68.86",
+        "سکرنڈ@26.14,68.27"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی وقت پاس کے قصبے سکرنڈ کو بھی اس نئے ضلع میں شامل کیا گیا، جو اٹھارہ سو اٹھاون سے تحصیل تھا۔",
+        "hi": "उसी वक़्त पास के क़स्बे सकरंड को भी इस नए ज़िले में शामिल किया गया, जो अठारह सौ अट्ठावन से तहसील था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"official name board of a district at sunset, close up\", \"people\": false, \"stamp\": \"2008\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار آٹھ میں سابق وزیر اعظم بینظیر بھٹو کی یاد میں ضلع کا نام شہید بینظیر آباد رکھ دیا گیا۔",
+        "hi": "दो हज़ार आठ में साबिक़ वज़ीर ए आज़म बेनज़ीर भुट्टो की याद में ज़िले का नाम शहीद बेनज़ीराबाद रख दिया गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"two road signs with different names on one pole, afternoon\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کچھ مقامی نمائندوں کا خیال تھا کہ پرانا نام تاریخی ہے اور اسے رہنا چاہیے۔ اسی لیے آج بھی دونوں نام ساتھ ساتھ چلتے ہیں۔",
+        "hi": "कुछ मक़ामी नुमाइंदों का ख़्याल था कि पुराना नाम तारीख़ी है और इसे रहना चाहिए। इसी लिए आज भी दोनों नाम साथ साथ चलते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "گرمی کا شہر",
+    "mood": "sad",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"sun blazing over dry fields with cracked earth, heat haze\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "نوابشاہ پاکستان کے سب سے گرم شہروں میں سے ایک ہے۔",
+        "hi": "नवाबशाह पाकिस्तान के सबसे गर्म शहरों में से एक है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "26.24,68.41",
+        "نوابشاہ",
+        "PAK",
+        "حیدرآباد@25.39,68.37",
+        "سکھر@27.70,68.86",
+        "سکرنڈ@26.14,68.27"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار اٹھارہ کے اپریل میں یہاں درجہ حرارت پچاس اعشاریہ دو تک پہنچا۔ عالمی موسمیاتی ادارے کے مطابق یہ پاکستان میں اپریل کا ریکارڈ تھا۔",
+        "hi": "दो हज़ार अट्ठारह के अप्रैल में यहाँ दर्जा ए हरारत पचास दशमलव दो तक पहुँचा। आलमी मौसमियाती इदारे के मुताबिक़ यह पाकिस्तान में अप्रैल का रिकॉर्ड था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"closed shops with shutters down on a hot afternoon, empty street\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس دن درجنوں لوگ گرمی سے بیمار ہوئے، اور شہر کا کاروبار رک گیا۔",
+        "hi": "उस दिन दर्जनों लोग गर्मी से बीमार हुए, और शहर का कारोबार रुक गया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"weather station instruments in a white box in a field, bright sun\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ماہر موسمیات نے کہا کہ میکسیکو کا ایک پرانا زیادہ درجہ حرارت قابل بھروسہ نہیں، اس لیے نوابشاہ کا ریکارڈ دنیا میں اپریل کا سب سے اونچا قابل بھروسہ درجہ حرارت ہو سکتا ہے۔",
+        "hi": "एक माहिर ए मौसमियात ने कहा कि मैक्सिको का एक पुराना ज़्यादा दर्जा ए हरारत क़ाबिल ए भरोसा नहीं, इसलिए नवाबशाह का रिकॉर्ड दुनिया में अप्रैल का सबसे ऊँचा क़ाबिल ए भरोसा दर्जा ए हरारत हो सकता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"people seen from far gathering at a street tea stall at dusk, warm light\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گرمیوں میں لوگ دوپہر کو گھروں میں رہتے ہیں، اور شام کو باہر نکلتے ہیں۔",
+        "hi": "गर्मियों में लोग दोपहर को घरों में रहते हैं, और शाम को बाहर निकलते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"people seen from far sitting in winter sun on charpais, soft light\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سردیوں میں یہاں کا موسم بہت خوشگوار ہو جاتا ہے، اور دن میں دھوپ اچھی لگتی ہے۔",
+        "hi": "सर्दियों में यहाँ का मौसम बहुत ख़ुशगवार हो जाता है, और दिन में धूप अच्छी लगती है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"clay water pots and glasses at a roadside stall, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سڑکوں پر ٹھنڈے پانی کی سبیلیں لگتی ہیں، اور لسی اور شربت کی دکانوں پر رش ہوتا ہے۔",
+        "hi": "सड़कों पर ठंडे पानी की सबीलें लगती हैं, और लस्सी और शरबत की दुकानों पर रश होता है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "دلیل ڈیرو کا قلعہ",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old mud brick fort walls in a flat landscape, golden hour\", \"people\": false, \"label\": \"دلیل ڈیرو\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سکرنڈ اور نوابشاہ کی سڑک کے پاس ایک پرانا قلعہ ہے، دلیل ڈیرو۔",
+        "hi": "सकरंड और नवाबशाह की सड़क के पास एक पुराना क़िला है, दलील डेरो।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"close up of a wall with mud bricks covered by fired bricks, side light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس کی دیواریں کچی اینٹوں اور گارے سے بنی ہیں، جن کے اوپر پکی اینٹیں لگائی گئی ہیں۔",
+        "hi": "इसकी दीवारें कच्ची ईंटों और गारे से बनी हैं, जिनके ऊपर पक्की ईंटें लगाई गई हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"crumbling fort gate with sand drifting in, mysterious mood\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ قلعہ کب اور کس نے بنایا، اس پر زیادہ تحقیق نہیں ہوئی، اور یہ آج بھی ایک چھپا ہوا راز ہے۔",
+        "hi": "यह क़िला कब और किसने बनाया, इस पर ज़्यादा तहक़ीक़ नहीं हुई, और यह आज भी एक छुपा हुआ राज़ है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "سبز زمین",
+    "mood": "warm",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"lush green fields with canals under a bright sky, aerial\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گرمی کے باوجود نوابشاہ کے اردگرد کی زمین بہت سرسبز ہے۔",
+        "hi": "गर्मी के बावजूद नवाबशाह के इर्द गिर्द की ज़मीन बहुत सरसब्ज़ है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"canal with a small bridge and buffaloes cooling in water, afternoon\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دریائے سندھ سے نکلنے والی نہروں کا پانی یہاں کے کھیتوں تک پہنچتا ہے۔",
+        "hi": "दरियाए सिंध से निकलने वाली नहरों का पानी यहाँ के खेतों तक पहुँचता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"close up of rich dark soil in a ploughed field, morning dew\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سندھ کے اس حصے کو دریا کی مٹی نے صدیوں میں بہت زرخیز بنا دیا ہے۔",
+        "hi": "सिंध के इस हिस्से को दरिया की मिट्टी ने सदियों में बहुत ज़रख़ेज़ बना दिया है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"banana plantation with large green leaves, soft morning light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں گنا، کپاس، گندم اور کیلے کی فصلیں اگتی ہیں۔",
+        "hi": "यहाँ गन्ना, कपास, गेहूँ और केले की फ़सलें उगती हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mango orchard with crates of ripe mangoes, warm summer light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کے آم بھی مشہور ہیں، اور گرمیوں میں باغوں سے آم کی پیٹیاں بھر کر شہروں کو جاتی ہیں۔",
+        "hi": "यहाँ के आम भी मशहूर हैं, और गर्मियों में बाग़ों से आम की पेटियाँ भर कर शहरों को जाती हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"tractor trolleys overloaded with sugarcane on a rural road, dust\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "علاقے میں کئی شوگر ملیں بھی ہیں، اور کٹائی کے موسم میں گنے سے لدے ٹریکٹر سڑکوں پر نظر آتے ہیں۔",
+        "hi": "इलाक़े में कई शुगर मिलें भी हैं, और कटाई के मौसम में गन्ने से लदे ट्रैक्टर सड़कों पर नज़र आते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"farmers seen from far walking to fields at sunrise with tools\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گاؤں میں صبح سویرے کسان کھیتوں کو نکلتے ہیں، تاکہ دوپہر کی سخت گرمی سے پہلے کام ختم ہو جائے۔",
+        "hi": "गाँव में सुबह सवेरे किसान खेतों को निकलते हैं, ताकि दोपहर की सख़्त गर्मी से पहले काम ख़त्म हो जाए।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "علم کا مرکز",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"students seen from behind walking into a university building, morning\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "نوابشاہ میں ایک بڑی انجینئرنگ یونیورسٹی ہے، جہاں سندھ بھر سے طلبہ پڑھنے آتے ہیں۔",
+        "hi": "नवाबशाह में एक बड़ी इंजीनियरिंग यूनिवर्सिटी है, जहाँ सिंध भर से तलबा पढ़ने आते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"hospital corridor with doctors seen from far, bright light\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں ایک میڈیکل یونیورسٹی بھی ہے، جو آس پاس کے دیہات کے لیے ڈاکٹر تیار کرتی ہے۔",
+        "hi": "यहाँ एक मेडिकल यूनिवर्सिटी भी है, जो आस पास के देहात के लिए डॉक्टर तैयार करती है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"school building with a flag and green lawn, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "لڑکیوں کے لیے یہاں ایک کیڈٹ کالج بھی ہے۔",
+        "hi": "लड़कियों के लिए यहाँ एक कैडेट कॉलेज भी है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"library shelves with books and a reading table, warm light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یوں یہ شہر صرف کھیتوں کا نہیں، تعلیم کا بھی مرکز بن گیا ہے۔",
+        "hi": "यूँ यह शहर सिर्फ़ खेतों का नहीं, तालीम का भी मरकज़ बन गया है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"colorful sindhi ajrak cloth and caps in a shop, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں سندھی سب سے زیادہ بولی جاتی ہے، مگر اردو اور دوسری زبانیں بولنے والے بھی رہتے ہیں۔",
+        "hi": "यहाँ सिंधी सबसे ज़्यादा बोली जाती है, मगर उर्दू और दूसरी ज़बानें बोलने वाले भी रहते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ نوابشاہ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"green field under a blazing sun with a lone tree\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جس نے دنیا کی سب سے سخت گرمی جھیلی، مگر جس کی زمین پھر بھی سبز ہے۔",
+        "hi": "एक शहर जिसने दुनिया की सबसे सख़्त गर्मी झेली, मगर जिसकी ज़मीन फिर भी सब्ज़ है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"banana leaves moving in evening breeze, warm light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جس کے دو نام ہیں، ایک پرانا قلعہ ہے، اور کھیتوں میں آم، کیلے اور گنا ہے۔",
+        "hi": "जिसके दो नाम हैं, एक पुराना क़िला है, और खेतों में आम, केले और गन्ना है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"city lights at dusk with a red sky, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا نوابشاہ۔",
+        "hi": "यह था नवाबशाह।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"road along a canal at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 30,
+  "category": "Pakistan",
+  "words": 722,
+  "minutes": 5.8
+ },
  "1": {
   "title": "Pakpattan ki Sair: Sufiyon ka Shehar | پاکپتن کی سیر: صوفیوں کا شہر",
   "title_ur": "پاکپتن کی سیر: صوفیوں کا شہر",
