@@ -1794,6 +1794,364 @@
   "words": 550,
   "minutes": 4.4
  },
+ "97": {
+  "title": "Attock ki Sair: Darya ka Darwaza | اٹک کی سیر: دریا کا دروازہ",
+  "title_ur": "اٹک کی سیر: دریا کا دروازہ",
+  "thumb_ur": "اٹک: 1581",
+  "place": "Attock, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Attock District Government, Our History (1581)",
+    "url": "https://attock.punjab.gov.pk/history"
+   },
+   {
+    "name": "Wikipedia, Attock (Atak-Banaras; Campbellpur; 1908; 1978; 2023: 176,544)",
+    "url": "https://en.wikipedia.org/wiki/Attock"
+   },
+   {
+    "name": "Wikipedia, Attock District (1904)",
+    "url": "https://en.wikipedia.org/wiki/Attock_District"
+   },
+   {
+    "name": "Punjab Police Attock, History",
+    "url": "https://dpoatk.punjabpolice.gov.pk/node/165"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "دریا کے کنارے قلعہ",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"massive stone fort walls on a hill above a wide river, morning mist\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دریائے سندھ کے کنارے ایک اونچی پہاڑی پر پتھر کی موٹی دیواریں کھڑی ہیں۔",
+        "hi": "दरियाए सिंध के किनारे एक ऊँची पहाड़ी पर पत्थर की मोटी दीवारें खड़ी हैं।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"army crossing a river by boats, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "صدیوں تک جو بھی فوج کابل سے ہندوستان آتی، اسے یہیں سے دریا پار کرنا پڑتا۔",
+        "hi": "सदियों तक जो भी फ़ौज काबुल से हिंदुस्तान आती, उसे यहीं से दरिया पार करना पड़ता।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"fort gate with mughal arches, golden light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور اسی لیے ایک مغل بادشاہ نے یہاں ایک قلعہ بنوایا۔",
+        "hi": "और इसी लिए एक मुग़ल बादशाह ने यहाँ एक क़िला बनवाया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a city near a river with hills, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے اٹک کی سیر پر۔",
+        "hi": "आज हम चलेंगे अटक की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "33.77,72.36",
+        "اٹک",
+        "PAK",
+        "اسلام آباد@33.68,73.05",
+        "نوشہرہ@34.02,71.98",
+        "واہ کینٹ@33.78,72.70"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اٹک پنجاب کے شمال مغرب میں، خیبر پختونخوا کی سرحد کے قریب، ضلع اٹک کا صدر مقام ہے۔",
+        "hi": "अटक पंजाब के शुमाल मग़रिब में, ख़ैबर पख़्तूनख़्वा की सरहद के क़रीब, ज़िला अटक का सदर मक़ाम है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy city bazaar, people seen from far\", \"people\": true, \"stamp\": \"176,544\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ ستتر ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख सतत्तर हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "33.77,72.36",
+        "اٹک",
+        "PAK",
+        "اسلام آباد@33.68,73.05",
+        "نوشہرہ@34.02,71.98",
+        "واہ کینٹ@33.78,72.70"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار سترہ میں یہ تقریباً ایک لاکھ چھیالیس ہزار تھی۔",
+        "hi": "दो हज़ार सत्रह में यह तक़रीबन एक लाख छियालीस हज़ार थी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"green garden town with old mughal garden\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، اسی علاقے کے واہ کینٹ کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, इसी इलाक़े के वाह कैंट की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "اکبر کا قلعہ",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mughal emperor's court seen from far, painting style\", \"people\": false, \"stamp\": \"1581\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سرکاری ریکارڈ کے مطابق پندرہ سو اکاسی میں مغل بادشاہ اکبر نے اس جگہ کی اہمیت دیکھی اور اٹک قلعہ بنوانا شروع کیا۔",
+        "hi": "सरकारी रिकॉर्ड के मुताबिक़ पंद्रह सौ इक्यासी में मुग़ल बादशाह अकबर ने इस जगह की अहमियत देखी और अटक क़िला बनवाना शुरू किया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"workers seen from far building high stone walls, painting style\", \"people\": true, \"stamp\": \"1583\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ قلعہ پندرہ سو تراسی میں مکمل ہوا۔",
+        "hi": "यह क़िला पंद्रह सौ तिरासी में मुकम्मल हुआ।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "33.77,72.36",
+        "اٹک",
+        "PAK",
+        "اسلام آباد@33.68,73.05",
+        "نوشہرہ@34.02,71.98",
+        "واہ کینٹ@33.78,72.70"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اکبر کی بسائی ہوئی پرانی بستی کا نام اٹک بنارس تھا۔",
+        "hi": "अकबर की बसाई हुई पुरानी बस्ती का नाम अटक बनारस था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"fort on river bank seen from a distance, afternoon\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج بھی یہ قلعہ دریا کے کنارے کھڑا ہے، اور ایک فوجی علاقہ ہے۔",
+        "hi": "आज भी यह क़िला दरिया के किनारे खड़ा है, और एक फ़ौजी इलाक़ा है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "کیمبل پور",
+    "mood": "warm",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"colonial era town with wide roads, sepia photograph look\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انگریزوں کے دور میں قلعے سے کچھ دور ایک نیا شہر بسایا گیا۔",
+        "hi": "अंग्रेज़ों के दौर में क़िले से कुछ दूर एक नया शहर बसाया गया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old colonial building with a clock, sepia\", \"people\": false, \"label\": \"کیمبل پور\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس کا نام ایک انگریز کمانڈر کولن کیمبل کے نام پر کیمبل پور رکھا گیا۔",
+        "hi": "इसका नाम एक अंग्रेज़ कमांडर कॉलिन कैंबल के नाम पर कैंबलपुर रखा गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "33.77,72.36",
+        "اٹک",
+        "PAK",
+        "اسلام آباد@33.68,73.05",
+        "نوشہرہ@34.02,71.98",
+        "واہ کینٹ@33.78,72.70"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو چار میں یہ ضلع بنا، اور نئے شہر کی بنیاد انیس سو آٹھ میں رکھی گئی۔",
+        "hi": "उन्नीस सौ चार में यह ज़िला बना, और नए शहर की बुनियाद उन्नीस सौ आठ में रखी गई।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"city signboard on a road, afternoon\", \"people\": false, \"label\": \"اٹک\", \"stamp\": \"1978\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر انیس سو اٹھہتر میں پرانا نام اٹک واپس رکھ دیا گیا۔",
+        "hi": "फिर उन्नीस सौ अठहत्तर में पुराना नाम अटक वापस रख दिया गया।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ اٹک",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"river and fort at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جو صدیوں سے دریائے سندھ کے کنارے ایک دروازے کی طرح کھڑا ہے۔",
+        "hi": "एक शहर जो सदियों से दरियाए सिंध के किनारे एक दरवाज़े की तरह खड़ा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"city at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا اٹک۔",
+        "hi": "यह था अटक।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"river road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 97,
+  "category": "Pakistan",
+  "words": 251,
+  "minutes": 2.0
+ },
  "62": {
   "title": "Bahawalnagar ki Sair: Nawab ka Shehar | بہاولنگر کی سیر: نواب کا شہر",
   "title_ur": "بہاولنگر کی سیر: نواب کا شہر",
@@ -32383,6 +32741,320 @@
   "category": "Pakistan",
   "words": 244,
   "minutes": 2.0
+ },
+ "98": {
+  "title": "Manjhand ki Sair: Darya ki Yaadein | مانجھند کی سیر: دریا کی یادیں",
+  "title_ur": "مانجھند کی سیر: دریا کی یادیں",
+  "thumb_ur": "مانجھند",
+  "place": "Manjhand, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Dawn, Memories of Manjhand",
+    "url": "https://www.dawn.com/news/1043022/memories-of-manjhand"
+   },
+   {
+    "name": "Wikipedia, Manjhand",
+    "url": "https://en.wikipedia.org/wiki/Manjhand"
+   },
+   {
+    "name": "CityPopulation.de, Manjhand taluka (1998–2023)",
+    "url": "https://www.citypopulation.de/en/pakistan/sindh/admin/jamshoro/82102__manjhand"
+   },
+   {
+    "name": "Wikipedia, Jamshoro District (2004)",
+    "url": "https://en.wikipedia.org/wiki/Jamshoro_District"
+   },
+   {
+    "name": "Wikipedia, Sann, Sindh (~30 km from Ranikot)",
+    "url": "https://en.wikipedia.org/wiki/Sann,_Sindh"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "دریا کی یادیں",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"wide river eroding a mud bank near a small town, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دریائے سندھ کے مغربی کنارے پر ایک پرانا قصبہ ہے، جس کا پرانا حصہ صدیوں میں دریا بہا لے گیا۔",
+        "hi": "दरियाए सिंध के मग़रिबी किनारे पर एक पुराना क़स्बा है, जिसका पुराना हिस्सा सदियों में दरिया बहा ले गया।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old faded photograph of tall old houses, sepia\", \"people\": false, \"label\": \"Memories of Manjhand\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ڈان اخبار نے اس کی کہانی کو یادوں کا نام دیا۔",
+        "hi": "डॉन अख़बार ने इसकी कहानी को यादों का नाम दिया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a small town by a river with brown hills, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے مانجھند کی سیر پر۔",
+        "hi": "आज हम चलेंगे मांझंद की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "25.92,68.23",
+        "مانجھند",
+        "PAK",
+        "جامشورو@25.43,68.28",
+        "حیدرآباد@25.39,68.37",
+        "رنی کوٹ@25.90,67.90"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مانجھند سندھ کے ضلع جامشورو کا ایک تعلقہ اور ٹاؤن کمیٹی ہے۔",
+        "hi": "मांझंद सिंध के ज़िले जामशोरो का एक तअल्लुक़ा और टाउन कमेटी है।"
+       },
+       {
+        "ur": "جامشورو ضلع چودہ دسمبر دو ہزار چار کو دادو سے الگ کر کے بنایا گیا۔",
+        "hi": "जामशोरो ज़िला चौदह दिसंबर दो हज़ार चार को दादू से अलग कर के बनाया गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages along a river with fields, aerial\", \"people\": false, \"stamp\": \"161,794\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں پورے مانجھند تعلقے کی آبادی تقریباً ایک لاکھ باسٹھ ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में पूरे मांझंद तअल्लुक़े की आबादी तक़रीबन एक लाख बासठ हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town street, people seen from far\", \"people\": true, \"stamp\": \"1998: 100,105\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو اٹھانوے میں یہ تقریباً ایک لاکھ تھی۔",
+        "hi": "उन्नीस सौ अट्ठानवे में यह तक़रीबन एक लाख थी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "25.92,68.23",
+        "مانجھند",
+        "PAK",
+        "جامشورو@25.43,68.28",
+        "حیدرآباد@25.39,68.37",
+        "رنی کوٹ@25.90,67.90"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، دادو کی سیر ہم پہلے کر چکے ہیں۔ یہ علاقہ کبھی اسی کا حصہ تھا۔",
+        "hi": "याद रहे, दादू की सैर हम पहले कर चुके हैं। यह इलाक़ा कभी उसी का हिस्सा था।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "پرانا مانجھند",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ruins of old buildings at a river edge\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ڈان کے مطابق مانجھند کی جڑیں بہت پرانی ہیں، لیکن پرانا قصبہ وقت کے ساتھ دریا میں بہہ گیا۔",
+        "hi": "डॉन के मुताबिक़ मांझंद की जड़ें बहुत पुरानी हैं, लेकिन पुराना क़स्बा वक़्त के साथ दरिया में बह गया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"tall old havelis with carved wooden balconies, afternoon light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک استاد کے حوالے سے ڈان لکھتا ہے کہ یہاں کی ہندو برادری نے شاندار اور اونچی عمارتیں بنوائی تھیں۔",
+        "hi": "एक उस्ताद के हवाले से डॉन लिखता है कि यहाँ की हिंदू बिरादरी ने शानदार और ऊँची इमारतें बनवाई थीं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small old temple building in a sindh town\", \"people\": false, \"label\": \"دربار مانجھند\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں ایک مندر، دربار مانجھند، بھی ہے۔",
+        "hi": "यहाँ एक मंदिर, दरबार मांझंद, भी है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "دریا اور پہاڑ",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"long ancient stone wall winding over brown hills\", \"people\": false, \"label\": \"رنی کوٹ\", \"stamp\": \"~30 km\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مانجھند تعلقے کا ایک اور قصبہ سن ہے، جو مشہور رنی کوٹ قلعے سے تقریباً تیس کلومیٹر دور ہے۔",
+        "hi": "मांझंद तअल्लुक़े का एक और क़स्बा सन है, जो मशहूर रन्नी कोट क़िले से तक़रीबन तीस किलोमीटर दूर है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"green fields by a river with brown hills behind, aerial\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک طرف دریا کے کنارے کھیت ہیں، اور دوسری طرف کیرتھر کی بھوری پہاڑیاں۔",
+        "hi": "एक तरफ़ दरिया के किनारे खेत हैं, और दूसरी तरफ़ कीरथर की भूरी पहाड़ियाँ।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"fisherman seen from far on a small boat on a river\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کے لوگ کھیتی باڑی اور مچھلی کے شکار سے روزی کماتے ہیں۔",
+        "hi": "यहाँ के लोग खेती बाड़ी और मछली के शिकार से रोज़ी कमाते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ مانجھند",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"river at sunset with hills\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک قصبہ جس کا پرانا حصہ دریا لے گیا، لیکن جس کی یادیں آج بھی زندہ ہیں۔",
+        "hi": "एक क़स्बा जिसका पुराना हिस्सा दरिया ले गया, लेकिन जिसकी यादें आज भी ज़िंदा हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا مانجھند۔",
+        "hi": "यह था मांझंद।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"river road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 98,
+  "category": "Pakistan",
+  "words": 233,
+  "minutes": 1.9
  },
  "39": {
   "title": "Mansehra ki Sair: Pattharon par Likhe Hukm | مانسہرہ کی سیر: پتھروں پر لکھے حکم",
