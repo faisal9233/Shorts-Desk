@@ -10937,6 +10937,262 @@
   "words": 319,
   "minutes": 2.6
  },
+ "297": {
+  "title": "Chaksawari ki Sair: Jheel ke Kinare | چکسواری کی سیر: جھیل کے کنارے",
+  "title_ur": "چکسواری کی سیر: جھیل کے کنارے",
+  "thumb_ur": "چکسواری",
+  "place": "Chaksawari, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Chakswari (2017: 21,123, AJK Statistical Year Book 2019; Mangla Dam; UK migration)",
+    "url": "https://en.wikipedia.org/wiki/Chakswari"
+   },
+   {
+    "name": "Wikipedia, Mirpur District",
+    "url": "https://en.wikipedia.org/wiki/Mirpur_District"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "جھیل کے کنارے کا قصبہ",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"blue reservoir with green hills and a town, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "منگلا جھیل کا نیلا پانی، اور اس کے کنارے ہری پہاڑیوں پر بسا ایک قصبہ۔",
+        "hi": "मंगला झील का नीला पानी, और उसके किनारे हरी पहाड़ियों पर बसा एक क़स्बा।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"large new houses on a hillside\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس قصبے کے بہت سے لوگ آج برطانیہ میں رہتے ہیں۔",
+        "hi": "इस क़स्बे के बहुत से लोग आज बर्तानिया में रहते हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town near a lake, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے چکسواری کی سیر پر۔",
+        "hi": "आज हम चलेंगे चकसवारी की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "33.26,73.79",
+        "چکسواری",
+        "PAK",
+        "میرپور@33.15,73.75",
+        "کوٹلی@33.52,73.90",
+        "اسلام گڑھ@33.19,73.84"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "چکسواری آزاد کشمیر کے ضلع میرپور کا ایک قصبہ، اور اپنی تحصیل کا مرکز ہے۔",
+        "hi": "चकसवारी आज़ाद कश्मीर के ज़िले मीरपुर का एक क़स्बा, और अपनी तहसील का मरकज़ है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town bazaar, people seen from far\", \"people\": true, \"stamp\": \"21,123 (2017)\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آزاد کشمیر کی شماریاتی کتاب کے مطابق دو ہزار سترہ میں اس کی آبادی تقریباً اکیس ہزار تھی۔",
+        "hi": "आज़ाद कश्मीर की शुमारियाती किताब के मुताबिक़ दो हज़ार सत्रह में इसकी आबादी तक़रीबन इक्कीस हज़ार थी।",
+        "hit": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "منگلا ڈیم",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"large dam wall with reservoir\", \"people\": false, \"label\": \"Mangla Dam\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "منگلا ڈیم بننے سے چکسواری اور قریب کے اسلام گڑھ کے بہت سے لوگ متاثر ہوئے۔",
+        "hi": "मंगला डैम बनने से चकसवारी और क़रीब के इस्लामगढ़ के बहुत से लोग मुतास्सिर हुए।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"airport departure board, no faces\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "میرپور کے علاقے کی طرح یہاں کے بھی بہت سے لوگ برطانیہ جا کر بسے۔",
+        "hi": "मीरपुर के इलाक़े की तरह यहाँ के भी बहुत से लोग बर्तानिया जा कर बसे।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old terraced fields, sepia\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پہلے یہاں کی زندگی کھیتی باڑی پر چلتی تھی۔",
+        "hi": "पहले यहाँ की ज़िंदगी खेती बाड़ी पर चलती थी।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "نیا بازار",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"new commercial street with shops, people seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پرانے قصبے میں تھوک کی زیادہ تر دکانیں ہیں، اور قصبہ باہر کی طرف ایک نئے تجارتی علاقے تک پھیل گیا ہے۔",
+        "hi": "पुराने क़स्बे में थोक की ज़्यादातर दुकानें हैं, और क़स्बा बाहर की तरफ़ एक नए तिजारती इलाक़े तक फैल गया है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "33.26,73.79",
+        "چکسواری",
+        "PAK",
+        "میرپور@33.15,73.75",
+        "کوٹلی@33.52,73.90",
+        "اسلام گڑھ@33.19,73.84"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، میرپور، بھمبر اور کوٹلی کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, मीरपुर, भिंबर और कोटली की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ چکسواری",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"lake at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جھیل کے کنارے، دور دیسوں سے جڑا ایک قصبہ۔",
+        "hi": "झील के किनारे, दूर देसों से जुड़ा एक क़स्बा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا چکسواری۔",
+        "hi": "यह था चकसवारी।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"lakeside road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 297,
+  "category": "Pakistan",
+  "words": 165,
+  "minutes": 1.3
+ },
  "135": {
   "title": "Chakwal ki Sair: Pothohar ka Shehar | چکوال کی سیر: پوٹھوہار کا شہر",
   "title_ur": "چکوال کی سیر: پوٹھوہار کا شہر",
@@ -99843,6 +100099,271 @@
   "category": "Pakistan",
   "words": 248,
   "minutes": 2.0
+ },
+ "298": {
+  "title": "Shahpur Chakar ki Sair: Baap aur Bete ke Shehar | شاہ پور چاکر کی سیر: باپ اور بیٹے کے شہر",
+  "title_ur": "شاہ پور چاکر کی سیر: باپ اور بیٹے کے شہر",
+  "thumb_ur": "شاہ پور چاکر",
+  "place": "Shahpur Chakar, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Shahpur Chakar (name; Mir Shahdad Jo Qubo; crops; 30 km)",
+    "url": "https://en.wikipedia.org/wiki/Shahpur_Chakar"
+   },
+   {
+    "name": "CityPopulation.de, Shahpur Chakar (1972–2017)",
+    "url": "https://citypopulation.de/en/pakistan/sindh/sanghar/8160406__shāhpur_chākar"
+   },
+   {
+    "name": "Wikipedia, List of towns in Sindh by population (2023: 42,365)",
+    "url": "https://en.wikipedia.org/wiki/List_of_towns_in_Sindh_by_population"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "باپ اور بیٹے کے شہر",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"two small towns among green fields, aerial, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سندھ میں دو قریب قریب کے شہر ہیں۔ ایک کا نام باپ کے نام پر ہے، دوسرے کا بیٹے کے نام پر۔",
+        "hi": "सिंध में दो क़रीब क़रीब के शहर हैं। एक का नाम बाप के नाम पर है, दूसरे का बेटे के नाम पर।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"banana and mango orchards\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بیٹے کے نام والا قصبہ کیلے اور آم کے باغوں میں گھرا ہے۔",
+        "hi": "बेटे के नाम वाला क़स्बा केले और आम के बाग़ों में घिरा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town among orchards, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے شاہ پور چاکر کی سیر پر۔",
+        "hi": "आज हम चलेंगे शाहपुर चाकर की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "26.15,68.65",
+        "شاہ پور چاکر",
+        "PAK",
+        "شہداد پور@25.93,68.62",
+        "نوابشاہ@26.25,68.41",
+        "سانگھڑ@26.05,68.95"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شاہ پور چاکر سندھ کے ضلع سانگھڑ کے شہداد پور تعلقے کا ایک قصبہ ہے، نوابشاہ اور سانگھڑ دونوں سے تقریباً تیس کلومیٹر دور۔",
+        "hi": "शाहपुर चाकर सिंध के ज़िले साँघड़ के शहदादपुर तअल्लुक़े का एक क़स्बा है, नवाबशाह और साँघड़ दोनों से तक़रीबन तीस किलोमीटर दूर।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town bazaar, people seen from far\", \"people\": true, \"stamp\": \"33,941 → 42,365\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق دو ہزار تئیس میں اس کی آبادی تقریباً بیالیس ہزار تھی۔ دو ہزار سترہ میں یہ تقریباً چونتیس ہزار تھی۔",
+        "hi": "एक ज़रिये के मुताबिक़ दो हज़ार तेईस में इसकी आबादी तक़रीबन बयालीस हज़ार थी। दो हज़ार सत्रह में यह तक़रीबन चौंतीस हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "26.15,68.65",
+        "شاہ پور چاکر",
+        "PAK",
+        "شہداد پور@25.93,68.62",
+        "نوابشاہ@26.25,68.41",
+        "سانگھڑ@26.05,68.95"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو بہتر میں یہاں صرف تقریباً چھ ہزار آٹھ سو لوگ تھے۔",
+        "hi": "उन्नीस सौ बहत्तर में यहाँ सिर्फ़ तक़रीबन छह हज़ार आठ सौ लोग थे।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "تالپوروں کی یادگار",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old Talpur era portrait style painting, no faces\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شہداد پور کا نام میر شہداد تالپور کے نام پر ہے، اور شاہ پور چاکر کا نام ان کے بیٹے میر چاکر تالپور کے نام پر۔",
+        "hi": "शहदादपुर का नाम मीर शहदाद तालपुर के नाम पर है, और शाहपुर चाकर का नाम उनके बेटे मीर चाकर तालपुर के नाम पर।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"domed tombs with carved stone, morning light\", \"people\": false, \"label\": \"Mir Shahdad Jo Qubo\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شہر کے شمال مغرب میں ایک تاریخی قبرستان ہے، میر شہداد جو قبو، جہاں ان دونوں اور ان کے خاندان کی قبریں ہیں۔",
+        "hi": "शहर के शुमाल मग़रिब में एक तारीख़ी क़ब्रिस्तान है, मीर शहदाद जो क़ुबो, जहाँ इन दोनों और इनके ख़ानदान की क़ब्रें हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "26.15,68.65",
+        "شاہ پور چاکر",
+        "PAK",
+        "شہداد پور@25.93,68.62",
+        "نوابشاہ@26.25,68.41",
+        "سانگھڑ@26.05,68.95"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، شہداد پور، سانگھڑ اور نوابشاہ کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, शहदादपुर, साँघड़ और नवाबशाह की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "کھیتوں کی دولت",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"farmers seen from far in cotton fields\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کی معیشت کھیتی باڑی پر چلتی ہے۔ کپاس، گندم، کیلا اور آم یہاں کی بڑی فصلیں ہیں۔",
+        "hi": "यहाँ की मईशत खेती बाड़ी पर चलती है। कपास, गंदुम, केला और आम यहाँ की बड़ी फ़सलें हैं।",
+        "hit": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ شاہ پور چاکر",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"orchards at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک بیٹے کے نام پر بسا، باغوں سے گھرا قصبہ۔",
+        "hi": "एक बेटे के नाम पर बसा, बाग़ों से घिरा क़स्बा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا شاہ پور چاکر۔",
+        "hi": "यह था शाहपुर चाकर।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"canal road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 298,
+  "category": "Pakistan",
+  "words": 213,
+  "minutes": 1.7
  },
  "107": {
   "title": "Shakargarh ki Sair: Chaar mein se Aik | شکرگڑھ کی سیر: چار میں سے ایک",
