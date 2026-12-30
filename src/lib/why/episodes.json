@@ -13691,6 +13691,843 @@
   "words": 884,
   "minutes": 7.1
  },
+ "26": {
+  "title": "Mardan ki Sair: Gandhara ka Khazana | مردان کی سیر: گندھارا کا خزانہ",
+  "title_ur": "مردان کی سیر: گندھارا کا خزانہ",
+  "thumb_ur": "مردان: پہاڑی پر خانقاہ",
+  "place": "Mardan, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Mardan Division (2023: 4,639,498)",
+    "url": "https://en.wikipedia.org/wiki/Mardan_Division"
+   },
+   {
+    "name": "Wikipedia, Mardan (2023: 368,302; name)",
+    "url": "https://en.wikipedia.org/wiki/Mardan"
+   },
+   {
+    "name": "Wikipedia, Mardan District (2023: 2,744,898)",
+    "url": "https://en.wikipedia.org/wiki/Mardan_District"
+   },
+   {
+    "name": "CityPopulation.de, Mardan",
+    "url": "https://www.citypopulation.de/en/pakistan/khyberpakhtunkhwa/admin/617__mardan"
+   },
+   {
+    "name": "Wikipedia, Takht-i-Bahi (1st–7th century; UNESCO 1980)",
+    "url": "https://en.wikipedia.org/wiki/Takht-i-Bahi"
+   },
+   {
+    "name": "UNESCO, Buddhist ruins of Takht-i-Bahi and neighbouring city remains at Sahr-i-Bahlol",
+    "url": "https://whc.unesco.org/en/list/140"
+   },
+   {
+    "name": "Classical Art Research Centre, Oxford, Takht-i-Bahi essay",
+    "url": "https://www.carc.ox.ac.uk/PublicFiles/media/Essay_Takht_i_Bahi.pdf"
+   },
+   {
+    "name": "Wikipedia, Shahbaz Garhi (Ashoka edicts; Kharosthi)",
+    "url": "https://en.wikipedia.org/wiki/Shahbaz_Garhi"
+   },
+   {
+    "name": "Wikipedia, Mardan Cantonment (Guides)",
+    "url": "https://en.wikipedia.org/wiki/Mardan_Cantonment"
+   },
+   {
+    "name": "Wikipedia, Corps of Guides (1846)",
+    "url": "https://en.wikipedia.org/wiki/Corps_of_Guides_(India)"
+   },
+   {
+    "name": "Pakistan & Gulf Economist, Mardan (Premier Sugar Mills)",
+    "url": "https://www.pakistangulfeconomist.com/?p=9669"
+   },
+   {
+    "name": "Dawn, Takht-i-Bahi",
+    "url": "https://www.dawn.com/news/1185519"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "پہاڑی پر خانقاہ",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient stone monastery ruins on a hilltop with small cells, aerial, morning light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک پہاڑی کی چوٹی پر پتھروں سے بنے چھوٹے چھوٹے کمرے ہیں، جیسے کوئی پرانا شہر۔",
+        "hi": "एक पहाड़ी की चोटी पर पत्थरों से बने छोटे छोटे कमरे हैं, जैसे कोई पुराना शहर।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"monks seen from far walking between stone buildings, painting style, warm light\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں تقریباً دو ہزار سال پہلے بدھ بھکشو رہتے، پڑھتے اور عبادت کرتے تھے۔",
+        "hi": "यहाँ तक़रीबन दो हज़ार साल पहले बुद्ध भिक्षु रहते, पढ़ते और इबादत करते थे।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"large boulder with ancient carved script under a protective shed, soft light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور کچھ ہی دور ایک بڑی چٹان پر ایک بادشاہ کے احکام کندہ ہیں، بائیس سو سال سے بھی زیادہ پرانے۔",
+        "hi": "और कुछ ही दूर एक बड़ी चट्टान पर एक बादशाह के अहकाम कुंदा हैं, बाईस सौ साल से भी ज़्यादा पुराने।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a green valley town with sugarcane fields and hills, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے مردان کی سیر پر۔",
+        "hi": "आज हम चलेंगे मरदान की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "34.20,72.04",
+        "مردان",
+        "PAK",
+        "پشاور@34.01,71.58",
+        "تخت بھائی@34.32,71.95",
+        "شہباز گڑھی@34.24,72.16"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مردان خیبر پختونخوا میں، پشاور کے شمال مشرق میں ہے۔",
+        "hi": "मरदान ख़ैबर पख़्तूनख़्वा में, पेशावर के उत्तर पूरब में है।"
+       },
+       {
+        "ur": "مردان ڈویژن میں مردان کے ساتھ صوابی کا ضلع بھی آتا ہے، اور دو ہزار تئیس میں پورے ڈویژن کی آبادی چھیالیس لاکھ سے زیادہ تھی۔",
+        "hi": "मरदान डिवीज़न में मरदान के साथ सवाबी का ज़िला भी आता है, और दो हज़ार तेईस में पूरे डिवीज़न की आबादी छियालीस लाख से ज़्यादा थी।"
+       },
+       {
+        "ur": "یہ پشاور کے بعد صوبے کے بڑے شہروں میں شمار ہوتا ہے، اور مردان ڈویژن کا صدر مقام ہے۔",
+        "hi": "यह पेशावर के बाद सूबे के बड़े शहरों में शुमार होता है, और मरदान डिवीज़न का सदर मक़ाम है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy bazaar street with shops and rickshaws, people seen from far, afternoon\", \"people\": true, \"stamp\": \"368,302\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً تین لاکھ اڑسٹھ ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन तीन लाख अड़सठ हज़ार थी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"green fields with villages and distant mountains, morning haze\", \"people\": false, \"stamp\": \"2,744,898\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پورے ضلع میں تقریباً ستائیس لاکھ پینتالیس ہزار لوگ رہتے ہیں۔",
+        "hi": "और पूरे ज़िले में तक़रीबन सत्ताईस लाख पैंतालीस हज़ार लोग रहते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small old shrine with a white dome among trees, soft light\", \"people\": false, \"label\": \"پیر مردان شاہ\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کہا جاتا ہے کہ شہر کا نام ایک صوفی بزرگ پیر مردان شاہ کے نام پر پڑا۔",
+        "hi": "कहा जाता है कि शहर का नाम एक सूफ़ी बुज़ुर्ग पीर मरदान शाह के नाम पर पड़ा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountains around a valley at sunset with a lone horseman seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کچھ لوگ کہتے ہیں کہ مردان کا مطلب ہے بہادر مردوں کی زمین۔",
+        "hi": "कुछ लोग कहते हैं कि मरदान का मतलब है बहादुर मर्दों की ज़मीन।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "گندھارا کی سرزمین",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "34.20,72.04",
+        "مردان",
+        "PAK",
+        "پشاور@34.01,71.58",
+        "تخت بھائی@34.32,71.95",
+        "شہباز گڑھی@34.24,72.16"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ پورا علاقہ کبھی گندھارا کی پرانی سلطنت کا حصہ تھا۔",
+        "hi": "यह पूरा इलाक़ा कभी गंधारा की पुरानी सल्तनत का हिस्सा था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"grey schist stone sculpture with greek style drapery in a museum, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گندھارا اپنے فن کے لیے مشہور تھا۔ پتھر کے ایسے مجسمے، جن میں یونانی اور مقامی انداز ایک ساتھ ملتے ہیں۔",
+        "hi": "गंधारा अपने फ़न के लिए मशहूर था। पत्थर के ऐसे मुजस्समे, जिनमें यूनानी और मक़ामी अंदाज़ एक साथ मिलते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"close up of carved stone drapery folds on an ancient sculpture, side light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ان مجسموں میں کپڑوں کی تہیں، بالوں کے گھنگھر اور چہروں کا سکون بہت باریکی سے بنایا گیا۔",
+        "hi": "इन मुजस्समों में कपड़ों की तहें, बालों के घुँघर और चेहरों का सुकून बहुत बारीकी से बनाया गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient stone walls in a field with sheep grazing, golden light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مردان کے ضلع میں جگہ جگہ اس دور کے کھنڈر بکھرے ہیں۔",
+        "hi": "मरदान के ज़िले में जगह जगह उस दौर के खंडर बिखरे हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"camel caravan seen from far on an ancient mountain road, painting style\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس دور میں یہاں سے تجارتی قافلے گزرتے تھے، جو وسطی ایشیا کو ہندوستان سے جوڑتے تھے۔",
+        "hi": "उस दौर में यहाँ से तिजारती क़ाफ़िले गुज़रते थे, जो वस्ती एशिया को हिंदुस्तान से जोड़ते थे।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"museum hall with ancient stone reliefs in glass cases, no people\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کئی مجسمے اور نقش آج پشاور اور دنیا کے دوسرے میوزیموں میں رکھے ہیں۔",
+        "hi": "कई मुजस्समे और नक़्श आज पेशावर और दुनिया के दूसरे म्यूज़ियमों में रखे हैं।",
+        "hit": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "تخت بھائی",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "34.20,72.04",
+        "مردان",
+        "PAK",
+        "پشاور@34.01,71.58",
+        "تخت بھائی@34.32,71.95",
+        "شہباز گڑھی@34.24,72.16"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مردان سے کچھ فاصلے پر تخت بھائی کی خانقاہ ہے۔",
+        "hi": "मरदान से कुछ फ़ासले पर तख़्त भाई की ख़ानक़ाह है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"stone courtyard surrounded by small monk cells, morning light\", \"people\": false, \"stamp\": \"1st–7th c.\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ پہلی صدی میں بنی، اور ساتویں صدی تک آباد رہی۔",
+        "hi": "यह पहली सदी में बनी, और सातवीं सदी तक आबाद रही।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"courtyard with many small stupa bases surrounded by stone niches, aerial\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس میں ایک بڑا صحن ہے جہاں چھوٹے چھوٹے سٹوپے تھے، اور اس کے گرد بھکشوؤں کے رہنے کے کمرے۔",
+        "hi": "इसमें एक बड़ा सहन है जहाँ छोटे छोटे स्तूपे थे, और इसके गिर्द भिक्षुओं के रहने के कमरे।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient stone water tank and meeting hall ruins, soft light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں ایک اسمبلی ہال، کھانے کا کمرہ اور پانی کے ٹینک بھی تھے۔",
+        "hi": "यहाँ एक असेंबली हॉल, खाने का कमरा और पानी के टैंक भी थे।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small natural spring flowing from rocks on a hillside, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "نام کا مطلب فارسی میں کچھ یوں بتایا جاتا ہے: تخت، اور پانی کا چشمہ۔",
+        "hi": "नाम का मतलब फ़ारसी में कुछ यूँ बताया जाता है: तख़्त, और पानी का चश्मा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"stone stairs leading up through ruins on a steep hill, wide shot\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پہاڑی پر ہونے کی وجہ سے یہ حملہ آوروں سے بچی رہی، اور آج بھی کافی اچھی حالت میں ہے۔",
+        "hi": "पहाड़ी पर होने की वजह से यह हमला आवरों से बची रही, और आज भी काफ़ी अच्छी हालत में है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"smoke over ancient ruins at dusk, painting style, dramatic\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بعض ذرائع کے مطابق یہ علاقہ ہنوں کے حملوں کے دور میں برباد ہوا، مگر اس پر مؤرخوں کی رائے ایک نہیں۔",
+        "hi": "बाज़ ज़राए के मुताबिक़ यह इलाक़ा हूणों के हमलों के दौर में बर्बाद हुआ, मगर इस पर मुअर्रिख़ों की राय एक नहीं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"early 1900s excavation with workers seen from far, sepia photograph look\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بیسویں صدی کے شروع میں یہاں کھدائی ہوئی، اور بہت سی چیزیں ملیں۔",
+        "hi": "बीसवीं सदी के शुरू में यहाँ खुदाई हुई, और बहुत सी चीज़ें मिलीं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"wide view of a hilltop monastery complex under a blue sky\", \"people\": false, \"stamp\": \"UNESCO 1980\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو اسی میں یونیسکو نے اسے عالمی ورثہ قرار دیا۔ اسے گندھارا کی سب سے بڑی بدھ باقیات میں گنا جاتا ہے۔",
+        "hi": "उन्नीस सौ अस्सी में यूनेस्को ने इसे आलमी विरसा क़रार दिया। इसे गंधारा की सबसे बड़ी बुद्ध बाक़ियात में गिना जाता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"remains of an ancient fortified mound town with walls, aerial\", \"people\": false, \"label\": \"سہری بہلول\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی فہرست میں قریب ہی ایک پرانے قلعہ بند شہر، سہری بہلول کے کھنڈر بھی شامل ہیں۔",
+        "hi": "इसी फ़ेहरिस्त में क़रीब ही एक पुराने क़िला बंद शहर, सहरी बहलोल के खंडर भी शामिल हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"tourists seen from far climbing stone steps to hilltop ruins, sunny\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج یہاں ملک اور باہر سے سیاح آتے ہیں، اور پہاڑی پر چڑھ کر وادی کا نظارہ کرتے ہیں۔",
+        "hi": "आज यहाँ मुल्क और बाहर से सय्याह आते हैं, और पहाड़ी पर चढ़ कर वादी का नज़ारा करते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "پتھر پر لکھے احکام",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "34.20,72.04",
+        "مردان",
+        "PAK",
+        "پشاور@34.01,71.58",
+        "تخت بھائی@34.32,71.95",
+        "شہباز گڑھی@34.24,72.16"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مردان کے پاس شہباز گڑھی کا گاؤں ہے، جو تین پرانے راستوں کے سنگم پر تھا۔",
+        "hi": "मरदान के पास शहबाज़ गढ़ी का गाँव है, जो तीन पुराने रास्तों के संगम पर था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"two large boulders with ancient carvings under shelters on a hillside\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں دو بڑی چٹانوں پر موریہ بادشاہ اشوک کے احکام کندہ ہیں۔",
+        "hi": "यहाँ दो बड़ी चट्टानों पर मौर्य बादशाह अशोक के अहकाम कुंदा हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"close up of ancient kharosthi script carved in rock, side light\", \"people\": false, \"label\": \"خروشٹی\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تقریباً بائیس سو سال پہلے لکھے گئے، ایک پرانے رسم الخط میں جسے خروشٹی کہتے ہیں۔",
+        "hi": "यह तक़रीबन बाईस सौ साल पहले लिखे गए, एक पुराने रस्मुल ख़त में जिसे ख़रोष्ठी कहते हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"finger pointing along an ancient script line right to left, close up\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "خروشٹی دائیں سے بائیں لکھی جاتی تھی، بالکل اردو کی طرح۔",
+        "hi": "ख़रोष्ठी दाएँ से बाएँ लिखी जाती थी, बिल्कुल उर्दू की तरह।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"gentle deer and birds in a peaceful forest clearing, soft light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ان میں رحم دلی، جانوروں پر مہربانی اور سب مذاہب کی عزت کی باتیں لکھی ہیں۔",
+        "hi": "इनमें रहम दिली, जानवरों पर मेहरबानी और सब मज़ाहिब की इज़्ज़त की बातें लिखी हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"slow pan across carved rock surface with sunlight, dramatic\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سوچیں، ایک بادشاہ نے اپنے پیغام پتھروں پر لکھوائے، اور وہ آج بھی ہمارے سامنے ہیں۔",
+        "hi": "सोचें, एक बादशाह ने अपने पैग़ाम पत्थरों पर लिखवाए, और वह आज भी हमारे सामने हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "گائیڈز کا شہر",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"painting style of cavalry soldiers in khaki uniforms on horses, seen from far\", \"people\": true, \"label\": \"Guides\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیسویں صدی میں انگریزوں نے ایک خاص فوجی دستہ بنایا، جسے گائیڈز کہتے تھے۔",
+        "hi": "उन्नीसवीं सदी में अंग्रेज़ों ने एक ख़ास फ़ौजी दस्ता बनाया, जिसे गाइड्स कहते थे।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old colonial cantonment with barracks and parade ground, sepia look\", \"people\": false, \"stamp\": \"1846\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ دستہ اٹھارہ سو چھیالیس میں بنا، اور کچھ سال بعد اس کا مستقل ٹھکانہ مردان بن گیا۔",
+        "hi": "यह दस्ता अठारह सौ छियालीस में बना, और कुछ साल बाद इसका मुस्तक़िल ठिकाना मरदान बन गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"local soldiers seen from far on horses in a mountain pass, painting style\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس میں زیادہ تر مقامی لوگ بھرتی ہوتے تھے، جو علاقے کے راستوں اور زبانوں سے واقف تھے۔",
+        "hi": "इसमें ज़्यादा तर मक़ामी लोग भर्ती होते थे, जो इलाक़े के रास्तों और ज़बानों से वाक़िफ़ थे।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old memorial arch with stone plaques in a quiet garden, afternoon\", \"people\": false, \"stamp\": \"1879\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مردان چھاؤنی میں گائیڈز کی ایک پرانی یادگار ہے، جو اٹھارہ سو اناسی میں کابل میں مارے گئے سپاہیوں کی یاد میں بنی۔",
+        "hi": "मरदान छावनी में गाइड्स की एक पुरानी यादगार है, जो अठारह सौ उनासी में काबुल में मारे गए सिपाहियों की याद में बनी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"tree lined cantonment road with old buildings, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج بھی مردان ایک اہم فوجی مرکز ہے۔",
+        "hi": "आज भी मरदान एक अहम फ़ौजी मरकज़ है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"students seen from behind walking on a university lawn, morning\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شہر میں آج کئی کالج اور ایک یونیورسٹی بھی ہے، جہاں آس پاس کے اضلاع سے طلبہ پڑھنے آتے ہیں۔",
+        "hi": "शहर में आज कई कॉलेज और एक यूनिवर्सिटी भी है, जहाँ आस पास के ज़िलों से तलबा पढ़ने आते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "گنے کی مٹھاس",
+    "mood": "warm",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"tall sugarcane fields with mountains behind, golden light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مردان کی زمین بہت زرخیز ہے، اور یہاں گنا، گندم اور تمباکو اگتا ہے۔",
+        "hi": "मरदान की ज़मीन बहुत ज़रख़ेज़ है, और यहाँ गन्ना, गेहूँ और तम्बाकू उगता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"canal flowing through green fields with mountains far away, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دریائے کابل اور سوات کی نہروں کا پانی ان کھیتوں تک پہنچتا ہے۔",
+        "hi": "दरियाए काबुल और स्वात की नहरों का पानी इन खेतों तक पहुँचता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old large sugar mill with chimneys and cane trucks, aerial\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں پریمیئر شوگر ملز بنی، جو اپنے وقت میں ایشیا کی سب سے بڑی شوگر مل کہی جاتی تھی۔",
+        "hi": "यहाँ प्रीमियर शुगर मिल्ज़ बनी, जो अपने वक़्त में एशिया की सबसे बड़ी शुगर मिल कही जाती थी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"workers seen from behind unloading sugarcane at a mill gate\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس مل نے مردان کو صوبے کے بڑے صنعتی مرکزوں میں شامل کر دیا۔",
+        "hi": "इस मिल ने मरदान को सूबे के बड़े सनअती मरकज़ों में शामिल कर दिया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"large iron pan boiling sugarcane juice over fire, steam, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سردیوں میں گاؤں میں گنے کے رس سے گڑ بنایا جاتا ہے، اور ہوا میں اس کی میٹھی خوشبو پھیل جاتی ہے۔",
+        "hi": "सर्दियों में गाँव में गन्ने के रस से गुड़ बनाया जाता है, और हवा में उसकी मीठी ख़ुशबू फैल जाती है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"green tea pouring into small cups on a wooden tray, close up, warm\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کے لوگ اپنی مہمان نوازی کے لیے مشہور ہیں، اور حجرے میں بیٹھ کر قہوہ پیتے ہیں۔",
+        "hi": "यहाँ के लोग अपनी मेहमान नवाज़ी के लिए मशहूर हैं, और हुजरे में बैठ कर क़हवा पीते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"men seen from far dancing in a circle with drums at an outdoor celebration, evening\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں پشتو زبان بولی جاتی ہے، اور شادیوں میں ڈھول اور اتنڑ کا رقص ہوتا ہے۔",
+        "hi": "यहाँ पश्तो ज़बान बोली जाती है, और शादियों में ढोल और अतन का रक़्स होता है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ مردان",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"hilltop ruins at sunset with fields below\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جہاں دو ہزار سال پرانی خانقاہ ہے، پتھروں پر لکھے پیغام ہیں، اور گنے کی مٹھاس ہے۔",
+        "hi": "एक शहर जहाँ दो हज़ार साल पुरानी ख़ानक़ाह है, पत्थरों पर लिखे पैग़ाम हैं, और गन्ने की मिठास है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old stone carving and a cup of green tea side by side, warm light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جہاں گندھارا کے پتھر، انگریز دور کی چھاؤنی اور پشتون مہمان نوازی ایک ساتھ ملتے ہیں۔",
+        "hi": "जहाँ गंधारा के पत्थर, अंग्रेज़ दौर की छावनी और पश्तून मेहमान नवाज़ी एक साथ मिलते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"stone monastery lit by last light of the day, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا مردان۔",
+        "hi": "यह था मरदान।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"road through sugarcane fields at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 26,
+  "category": "Pakistan",
+  "words": 802,
+  "minutes": 6.4
+ },
  "21": {
   "title": "Mirpur Khas ki Sair: Aamon ka Shehar | میرپور خاص کی سیر: آموں کا شہر",
   "title_ur": "میرپور خاص کی سیر: آموں کا شہر",
