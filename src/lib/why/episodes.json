@@ -59706,6 +59706,313 @@
   "words": 1048,
   "minutes": 8.4
  },
+ "179": {
+  "title": "Phalia ki Sair: Ek Ghore ka Naam | پھالیہ کی سیر: ایک گھوڑے کا نام",
+  "title_ur": "پھالیہ کی سیر: ایک گھوڑے کا نام",
+  "thumb_ur": "پھالیہ",
+  "place": "Phalia, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Phalia (Bucephalus legend; 2023)",
+    "url": "https://en.wikipedia.org/wiki/Phalia"
+   },
+   {
+    "name": "Wikipedia, Dilawar, Punjab (named after Bucephalus, probably)",
+    "url": "https://en.wikipedia.org/wiki/Dilawar,_Punjab"
+   },
+   {
+    "name": "Graana, Phalia: A Journey Through Enduring History",
+    "url": "https://graana.com/blog/phalia-a-journey-through-enduring-history"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "ایک گھوڑے کا نام",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient warhorse standing by a river at dawn, painting style\", \"people\": false, \"stamp\": \"~2,300 سال\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "تقریباً تئیس سو سال پہلے، جہلم کے کنارے ایک بڑی جنگ کے بعد، ایک مشہور گھوڑا مر گیا۔",
+        "hi": "तक़रीबन तेईस सौ साल पहले, जेहलम के किनारे एक बड़ी जंग के बाद, एक मशहूर घोड़ा मर गया।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient settlement among fields, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کہا جاتا ہے کہ اس گھوڑے کے نام پر ایک بستی بسائی گئی۔",
+        "hi": "कहा जाता है कि उस घोड़े के नाम पर एक बस्ती बसाई गई।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town among green fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے پھالیہ کی سیر پر۔",
+        "hi": "आज हम चलेंगे फालिया की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.43,73.58",
+        "پھالیہ",
+        "PAK",
+        "منڈی بہاؤالدین@32.59,73.49",
+        "گجرات@32.57,74.08",
+        "کنجاہ@32.53,73.97"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھالیہ پنجاب کے ضلع منڈی بہاؤالدین کا ایک قصبہ اور تحصیل کا صدر مقام ہے۔",
+        "hi": "फालिया पंजाब के ज़िले मंडी बहाउद्दीन का एक क़स्बा और तहसील का सदर मक़ाम है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"~62,453\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق دو ہزار تئیس میں قصبے کی آبادی تقریباً ساڑھے باسٹھ ہزار تھی۔",
+        "hi": "एक ज़रिये के मुताबिक़ दो हज़ार तेईस में क़स्बे की आबादी तक़रीबन साढ़े बासठ हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages among fields, aerial\", \"people\": false, \"stamp\": \"~635,651\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پوری تحصیل کی آبادی تقریباً چھ لاکھ چھتیس ہزار۔",
+        "hi": "और पूरी तहसील की आबादी तक़रीबन छह लाख छत्तीस हज़ार।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.43,73.58",
+        "پھالیہ",
+        "PAK",
+        "منڈی بہاؤالدین@32.59,73.49",
+        "گجرات@32.57,74.08",
+        "کنجاہ@32.53,73.97"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، منڈی بہاؤالدین کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, मंडी बहाउद्दीन की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "بیوسیفلس",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"black warhorse with a white mark on its forehead, painting style\", \"people\": false, \"label\": \"Bucephalus\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سکندر کے گھوڑے کا نام تھا بیوسیفلس۔",
+        "hi": "सिकंदर के घोड़े का नाम था ब्यूसेफ़ेलस।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.43,73.58",
+        "پھالیہ",
+        "PAK",
+        "منڈی بہاؤالدین@32.59,73.49",
+        "گجرات@32.57,74.08",
+        "کنجاہ@32.53,73.97"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک روایت کے مطابق پھالیہ کا نام اسی گھوڑے کے نام سے نکلا ہے۔",
+        "hi": "एक रिवायत के मुताबिक़ फालिया का नाम उसी घोड़े के नाम से निकला है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"elders seen from behind under a tree\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ بات پکی تاریخ نہیں، لیکن یہ کہانی صدیوں سے یہاں کے لوگوں میں چلی آ رہی ہے۔",
+        "hi": "यह बात पक्की तारीख़ नहीं, लेकिन यह कहानी सदियों से यहाँ के लोगों में चली आ रही है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old havelis, sepia\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بعد کے دور میں یہ علاقہ سکھ حکومت کے تحت بھی رہا۔",
+        "hi": "बाद के दौर में यह इलाक़ा सिख हुकूमत के तहत भी रहा।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "جہلم اور چناب کے بیچ",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"rice fields with farmers seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھالیہ جہلم اور چناب دریاؤں کے بیچ کے زرخیز علاقے میں ہے، جہاں گندم اور چاول اگتے ہیں۔",
+        "hi": "फालिया जेहलम और चनाब दरियाओं के बीच के ज़रख़ेज़ इलाक़े में है, जहाँ गेहूँ और चावल उगते हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"grain market with trolleys\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شہر آس پاس کے سینکڑوں گاؤں کا بازار اور مرکز ہے۔",
+        "hi": "शहर आस पास के सैंकड़ों गाँव का बाज़ार और मरकज़ है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ پھالیہ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"horse silhouette at sunset over fields\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک قصبہ جس کے نام میں ایک پرانے گھوڑے کی کہانی چھپی ہے۔",
+        "hi": "एक क़स्बा जिसके नाम में एक पुराने घोड़े की कहानी छुपी है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا پھالیہ۔",
+        "hi": "यह था फालिया।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 179,
+  "category": "Pakistan",
+  "words": 198,
+  "minutes": 1.6
+ },
  "119": {
   "title": "Phool Nagar ki Sair: Bhai Pheru se Phool Nagar | پھول نگر کی سیر: بھائی پھیرو سے پھول نگر",
   "title_ur": "پھول نگر کی سیر: بھائی پھیرو سے پھول نگر",
@@ -68900,6 +69207,303 @@
   "category": "Pakistan",
   "words": 245,
   "minutes": 2.0
+ },
+ "180": {
+  "title": "Sanghar ki Sair: Safaid Sehra, Safaid Kapas | سانگھڑ کی سیر: سفید صحرا، سفید کپاس",
+  "title_ur": "سانگھڑ کی سیر: سفید صحرا، سفید کپاس",
+  "thumb_ur": "سانگھڑ",
+  "place": "Sanghar, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Sanghar District (1954; Achro Thar; Chotiari; 2023: 2,308,465)",
+    "url": "https://en.wikipedia.org/wiki/Sanghar_District"
+   },
+   {
+    "name": "Dawn, Sanghar's white lint losing its stronghold (cotton bales)",
+    "url": "https://www.dawn.com/news/1616459"
+   },
+   {
+    "name": "Wikipedia, Sanghar (2023: 74,112)",
+    "url": "https://en.wikipedia.org/wiki/Sanghar"
+   },
+   {
+    "name": "CityPopulation.de, Sanghar",
+    "url": "https://www.citypopulation.de/en/pakistan/sindh/admin/sanghar/81603__sanghar"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "سفید صحرا",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"white sand dunes with blue lakes, aerial, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ریت کے ٹیلے جو دھوپ میں سفید چمکتے ہیں۔ ان کے بیچ نیلی جھیلیں۔",
+        "hi": "रेत के टीले जो धूप में सफ़ेद चमकते हैं। उनके बीच नीली झीलें।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"close up of pale white sand ripples\", \"people\": false, \"label\": \"اچھڑو تھر\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس علاقے کو اچھڑو تھر کہتے ہیں۔ یعنی سفید صحرا۔",
+        "hi": "इस इलाक़े को अछड़ो थर कहते हैं। यानी सफ़ेद सहरा।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town among cotton fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے سانگھڑ کی سیر پر۔",
+        "hi": "आज हम चलेंगे सांघड़ की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "26.05,68.95",
+        "سانگھڑ",
+        "PAK",
+        "شہدادپور@25.93,68.62",
+        "نواب شاہ@26.24,68.41",
+        "میرپور خاص@25.53,69.01"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سانگھڑ سندھ کا ایک شہر اور ضلع سانگھڑ کا صدر مقام ہے۔ انیس سو چون میں اسے ضلعی صدر مقام کا درجہ ملا۔",
+        "hi": "सांघड़ सिंध का एक शहर और ज़िला सांघड़ का सदर मक़ाम है। उन्नीस सौ चौवन में इसे ज़िलई सदर मक़ाम का दर्जा मिला।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"74,112\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس میں شہر کی آبادی تقریباً چوہتر ہزار تھی۔",
+        "hi": "दो हज़ार तेईस में शहर की आबादी तक़रीबन चौहत्तर हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages among cotton fields, aerial\", \"people\": false, \"stamp\": \"2,308,465\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پورے ضلع کی آبادی تقریباً تئیس لاکھ آٹھ ہزار، جس میں سے تقریباً تہتر فیصد دیہات میں رہتے ہیں۔",
+        "hi": "और पूरे ज़िले की आबादी तक़रीबन तेईस लाख आठ हज़ार, जिसमें से तक़रीबन तिहत्तर फ़ीसद देहात में रहते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "26.05,68.95",
+        "سانگھڑ",
+        "PAK",
+        "شہدادپور@25.93,68.62",
+        "نواب شاہ@26.24,68.41",
+        "میرپور خاص@25.53,69.01"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، اسی ضلع کے شہدادپور کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, इसी ज़िले के शहदादपुर की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "سفید کپاس",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"cotton field with white bolls, pickers seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سانگھڑ سندھ میں کپاس پیدا کرنے والا سب سے بڑا ضلع ہے، اور ملک کے اوپر کے ضلعوں میں گنا جاتا ہے۔",
+        "hi": "सांघड़ सिंध में कपास पैदा करने वाला सबसे बड़ा ज़िला है, और मुल्क के ऊपर के ज़िलों में गिना जाता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"cotton bales stacked in a yard\", \"people\": false, \"stamp\": \"1,052,455 → 526,886\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "لیکن پیداوار کم ہوئی ہے۔ دو ہزار نو دس میں یہاں تقریباً ساڑھے دس لاکھ گانٹھیں بنیں، اور دو ہزار اٹھارہ انیس میں تقریباً پانچ لاکھ ستائیس ہزار۔",
+        "hi": "लेकिन पैदावार कम हुई है। दो हज़ार नौ दस में यहाँ तक़रीबन साढ़े दस लाख गाँठें बनीं, और दो हज़ार अठारह उन्नीस में तक़रीबन पाँच लाख सत्ताईस हज़ार।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "صحرا اور جھیلیں",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "26.05,68.95",
+        "سانگھڑ",
+        "PAK",
+        "شہدادپور@25.93,68.62",
+        "نواب شاہ@26.24,68.41",
+        "میرپور خاص@25.53,69.01"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اچھڑو تھر سانگھڑ اور کھپرو تعلقوں میں تقریباً چار ہزار آٹھ سو مربع کلومیٹر پر پھیلا ہے۔",
+        "hi": "अछड़ो थर सांघड़ और खिपरो तअल्लुक़ों में तक़रीबन चार हज़ार आठ सौ मुरब्बा किलोमीटर पर फैला है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"pipeline crossing desert dunes\", \"people\": false, \"stamp\": \"2018\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں آبادی بہت کم ہے، تقریباً نو لوگ فی مربع کلومیٹر۔ دو ہزار اٹھارہ میں ایک پائپ لائن سے یہاں نارا نہر کا پانی پہنچایا گیا۔",
+        "hi": "यहाँ आबादी बहुत कम है, तक़रीबन नौ लोग फ़ी मुरब्बा किलोमीटर। दो हज़ार अठारह में एक पाइपलाइन से यहाँ नारा नहर का पानी पहुँचाया गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"large reservoir with reeds and birds\", \"people\": false, \"label\": \"Chotiari\", \"stamp\": \"2003\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سانگھڑ کے شمال مشرق میں چوٹیاری ذخیرہ ہے، جو دو ہزار تین میں مکمل ہوا۔ کبھی یہاں قدرتی جھیلوں کا ایک سلسلہ تھا۔",
+        "hi": "सांघड़ के शुमाल मशरिक़ में चोटियारी ज़ख़ीरा है, जो दो हज़ार तीन में मुकम्मल हुआ। कभी यहाँ क़ुदरती झीलों का एक सिलसिला था।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ سانگھڑ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"white dunes at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ضلع جس کے پاس سفید ریت بھی ہے اور سفید کپاس بھی۔",
+        "hi": "एक ज़िला जिसके पास सफ़ेद रेत भी है और सफ़ेद कपास भी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا سانگھڑ۔",
+        "hi": "यह था सांघड़।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"desert road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 180,
+  "category": "Pakistan",
+  "words": 242,
+  "minutes": 1.9
  },
  "128": {
   "title": "Sangla Hill ki Sair: Maidan mein Pahari | سانگلہ ہل کی سیر: میدان میں پہاڑی",
