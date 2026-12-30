@@ -24,9 +24,11 @@ ORDER = ["Asia", "Europe", "Africa", "North America", "South America", "Oceania"
 FIRST = ["Pakpattan", "Lahore", "Karachi", "Islamabad", "Rawalpindi", "Peshawar", "Multan", "Faisalabad", "Quetta", "Hyderabad", "Gujranwala", "Sialkot", "Bahawalpur"]
 WPM = 125
 # Places Natural Earth does not list. Population: 2023 census, Pakistan Bureau of Statistics.
-# House rule: no prophet's name in any video, title or tag. These places keep their turn under the short name
-# that people there use too.
-SHOWN = {("Dera Ismail Khan", "Pakistan"): "D.I. Khan"}
+# The name a topic is shown under (title, description, tags); its place in the order does not change.
+# House rule: no prophet's name in any video, title or tag, so D.I. Khan keeps its turn under the short name
+# that people there use too. The others fix Natural Earth's spelling.
+SHOWN = {("Dera Ismail Khan", "Pakistan"): "D.I. Khan", ("Sialkote", "Pakistan"): "Sialkot",
+         ("Sheikhu Pura", "Pakistan"): "Sheikhupura", ("Mirput Khas", "Pakistan"): "Mirpur Khas"}
 EXTRA = [{"name": "Pakpattan", "country": "Pakistan", "pop": 221280, "capital": False, "world": False, "lat": 30.344, "lon": 73.387}]
 
 
@@ -44,7 +46,6 @@ def topics():
         name, country = (p.get("nameascii") or p.get("name") or "").strip(), (p.get("adm0name") or "").strip()
         if not name or not country or (name, country) in seen: continue
         seen.add((name, country))
-        name = SHOWN.get((name, country), name)
         rows.append({"name": name, "country": country, "pop": p.get("pop_max") or 0,
                      "capital": bool(p.get("adm0cap")), "world": bool(p.get("worldcity") or p.get("megacity")),
                      "lat": round(p["latitude"], 3), "lon": round(p["longitude"], 3)})
@@ -58,7 +59,7 @@ def topics():
         part = [r for r in rows if r["country"] != "Pakistan" and continent.get(r["country"]) == name]
         ordered += sorted((r for r in part if r["capital"] or r["world"]), key=lambda r: -r["pop"])
         ordered += sorted((r for r in part if not (r["capital"] or r["world"])), key=lambda r: -r["pop"])
-    return [{"no": i + 1, "title": f"{r['name']}, {r['country']}", "category": r["country"], "lat": r["lat"], "lon": r["lon"]} for i, r in enumerate(ordered)]
+    return [{"no": i + 1, "title": f"{SHOWN.get((r['name'], r['country']), r['name'])}, {r['country']}", "category": r["country"], "lat": r["lat"], "lon": r["lon"]} for i, r in enumerate(ordered)]
 
 
 def main():
