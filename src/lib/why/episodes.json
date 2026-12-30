@@ -16425,6 +16425,316 @@
   "words": 1002,
   "minutes": 8.0
  },
+ "144": {
+  "title": "Gambat ki Sair: Chhota Qasba, Bara Hospital | گمبٹ کی سیر: چھوٹا قصبہ، بڑا ہسپتال",
+  "title_ur": "گمبٹ کی سیر: چھوٹا قصبہ، بڑا ہسپتال",
+  "thumb_ur": "گمبٹ",
+  "place": "Gambat, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Gambat Liver Transplant Center",
+    "url": "https://en.wikipedia.org/wiki/Gambat_Liver_Transplant_Center"
+   },
+   {
+    "name": "Dawn (2015), Gambat hospital offers free kidney, liver transplant facilities",
+    "url": "https://dawn.com/news/1194246/gambat-hospital-offers-free-kidney-liver-transplant-facilities"
+   },
+   {
+    "name": "The News, Gambat institute completes 1,000 successful liver transplants",
+    "url": "https://thenews.com.pk/print/1190672-gambat-institute-completes-1-000-successful-liver-transplants"
+   },
+   {
+    "name": "APP, GIMS ~1,100 liver and 200 bone marrow transplants",
+    "url": "https://www.app.com.pk/?p=1141962"
+   },
+   {
+    "name": "Government of Sindh, The Gambat Liver Transplant Center",
+    "url": "https://www.sindh.gov.pk/mega-project/the-gambat-liver-transplant-center"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "چھوٹا قصبہ، بڑا ہسپتال",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"modern hospital building in a small town, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سندھ کا ایک چھوٹا سا قصبہ۔ لیکن یہاں ملک بھر سے مریض آتے ہیں۔",
+        "hi": "सिंध का एक छोटा सा क़स्बा। लेकिन यहाँ मुल्क भर से मरीज़ आते हैं।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"hospital corridor, soft light, no faces\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کیونکہ یہاں جگر کی پیوند کاری مفت ہوتی ہے۔",
+        "hi": "क्योंकि यहाँ जिगर की पैवंदकारी मुफ़्त होती है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a small town among date palms, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے گمبٹ کی سیر پر۔",
+        "hi": "आज हम चलेंगे गम्बट की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "27.35,68.52",
+        "گمبٹ",
+        "PAK",
+        "خیرپور@27.53,68.76",
+        "رانی پور@27.29,68.51",
+        "سکھر@27.70,68.86"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گمبٹ سندھ کے ضلع خیرپور کا ایک قصبہ اور تعلقہ ہے۔",
+        "hi": "गम्बट सिंध के ज़िले ख़ैरपुर का एक क़स्बा और तअल्लुक़ा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town street, people seen from far\", \"people\": true, \"stamp\": \"~40,000 (2015)\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار پندرہ کی ایک رپورٹ میں اسے تقریباً چالیس ہزار آبادی کا قصبہ بتایا گیا۔",
+        "hi": "दो हज़ार पंद्रह की एक रिपोर्ट में इसे तक़रीबन चालीस हज़ार आबादी का क़स्बा बताया गया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "27.35,68.52",
+        "گمبٹ",
+        "PAK",
+        "خیرپور@27.53,68.76",
+        "رانی پور@27.29,68.51",
+        "سکھر@27.70,68.86"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، اسی علاقے کے پنوعاقل کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, इसी इलाक़े के पनो आक़िल की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "جگر کی پیوند کاری",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"hospital sign, modern building\", \"people\": false, \"label\": \"GIMS\", \"stamp\": \"Jan 2016\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گمبٹ انسٹیٹیوٹ آف میڈیکل سائنسز میں جنوری دو ہزار سولہ میں جگر کی پیوند کاری کا شعبہ بنا۔",
+        "hi": "गम्बट इंस्टीट्यूट ऑफ़ मेडिकल साइंसेज़ में जनवरी दो हज़ार सोलह में जिगर की पैवंदकारी का शोबा बना।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"operating theatre lights, no faces\", \"people\": false, \"stamp\": \"April 2016\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور اسی سال اپریل میں پہلا آپریشن ہوا۔",
+        "hi": "और उसी साल अप्रैल में पहला ऑपरेशन हुआ।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"surgeons seen from behind in a corridor\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شروع میں جرمنی اور دوسرے ملکوں کے سرجن آئے۔ پھر یہاں کی اپنی ٹیم تیار ہوئی۔",
+        "hi": "शुरू में जर्मनी और दूसरे मुल्कों के सर्जन आए। फिर यहाँ की अपनी टीम तैयार हुई।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"patients' families seen from far waiting in a hospital lawn\", \"people\": true, \"label\": \"مفت\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سندھ حکومت کے پیسے سے یہ علاج غریب مریضوں کے لیے مفت ہے۔",
+        "hi": "सिंध हुकूमत के पैसे से यह इलाज ग़रीब मरीज़ों के लिए मुफ़्त है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ہزار سے زیادہ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"counter numbers rising on a screen\", \"people\": false, \"stamp\": \"~1,100\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ہزار کامیاب جگر کی پیوند کاری کے بعد، ایک رپورٹ کے مطابق یہ تعداد تقریباً گیارہ سو تک پہنچ گئی۔",
+        "hi": "एक हज़ार कामयाब जिगर की पैवंदकारी के बाद, एक रिपोर्ट के मुताबिक़ यह तादाद तक़रीबन ग्यारह सौ तक पहुँच गई।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"medical team hands, close up, no faces\", \"people\": false, \"label\": \"First in Pakistan\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں پاکستان میں پہلی بار گردے اور زندہ ڈونر کے جگر کی ایک ساتھ پیوند کاری بھی ہوئی۔",
+        "hi": "यहाँ पाकिस्तान में पहली बार गुर्दे और ज़िंदा डोनर के जिगर की एक साथ पैवंदकारी भी हुई।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"hospital ward window with light\", \"people\": false, \"stamp\": \"200+\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور یہاں دو سو سے زیادہ بون میرو ٹرانسپلانٹ بھی ہو چکے ہیں۔",
+        "hi": "और यहाँ दो सौ से ज़्यादा बोन मैरो ट्रांसप्लांट भी हो चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ گمبٹ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at sunset with palms\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک چھوٹا قصبہ، جس نے ہزاروں خاندانوں کو امید دی۔",
+        "hi": "एक छोटा क़स्बा, जिसने हज़ारों ख़ानदानों को उम्मीद दी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا گمبٹ۔",
+        "hi": "यह था गम्बट।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"highway at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 144,
+  "category": "Pakistan",
+  "words": 202,
+  "minutes": 1.6
+ },
  "77": {
   "title": "Garhi Khairo ki Sair: Dehat ka Shehar | گڑھی خیرو کی سیر: دیہات کا شہر",
   "title_ur": "گڑھی خیرو کی سیر: دیہات کا شہر",
@@ -32582,6 +32892,317 @@
   "category": "Pakistan",
   "words": 247,
   "minutes": 2.0
+ },
+ "143": {
+  "title": "Khurrianwala ki Sair: Millon ka Qasba | کھڑیانوالہ کی سیر: ملوں کا قصبہ",
+  "title_ur": "کھڑیانوالہ کی سیر: ملوں کا قصبہ",
+  "thumb_ur": "کھڑیانوالہ",
+  "place": "Khurarianwala, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Khurrianwala (textile mills on Faisalabad-Lahore Road; 2023: 96,743)",
+    "url": "https://en.wikipedia.org/wiki/Khurrianwala"
+   },
+   {
+    "name": "CityPopulation.de, Khurianwala (2017–2023)",
+    "url": "https://www.citypopulation.de/en/pakistan/punjab/faisalabad/7070608__khuriānwāla/"
+   },
+   {
+    "name": "Wikivoyage, Khurrianwala",
+    "url": "https://en.wikivoyage.org/wiki/Khurrianwala"
+   },
+   {
+    "name": "Faisalabad District Government (looms and units)",
+    "url": "https://faisalabad.punjab.gov.pk/node/5"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "کارخانوں کی سڑک",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"highway lined with textile mill walls, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "فیصل آباد سے لاہور جاتی سڑک۔ دونوں طرف ملوں کی لمبی دیواریں، اور اندر سے آتی مشینوں کی آواز۔",
+        "hi": "फ़ैसलाबाद से लाहौर जाती सड़क। दोनों तरफ़ मिलों की लंबी दीवारें, और अंदर से आती मशीनों की आवाज़।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"workers seen from far entering a mill gate\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس سڑک پر ایک قصبہ ہے، جو انہی ملوں کے ساتھ بڑا ہوا۔",
+        "hi": "इस सड़क पर एक क़स्बा है, जो इन्हीं मिलों के साथ बड़ा हुआ।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of an industrial town among fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے کھڑیانوالہ کی سیر پر۔",
+        "hi": "आज हम चलेंगे खड़ियाँवाला की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "31.50,73.27",
+        "کھڑیانوالہ",
+        "PAK",
+        "فیصل آباد@31.42,73.08",
+        "جڑانوالہ@31.34,73.43",
+        "شیخوپورہ@31.71,73.98"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کھڑیانوالہ پنجاب کے ضلع فیصل آباد میں، فیصل آباد لاہور روڈ پر ہے۔",
+        "hi": "खड़ियाँवाला पंजाब के ज़िले फ़ैसलाबाद में, फ़ैसलाबाद लाहौर रोड पर है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"96,743\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً ستانوے ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन सत्तानवे हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "31.50,73.27",
+        "کھڑیانوالہ",
+        "PAK",
+        "فیصل آباد@31.42,73.08",
+        "جڑانوالہ@31.34,73.43",
+        "شیخوپورہ@31.71,73.98"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار سترہ میں یہ تقریباً چھہتر ہزار تھی۔",
+        "hi": "दो हज़ार सत्रह में यह तक़रीबन छिहत्तर हज़ार थी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"dense city aerial\", \"people\": false, \"stamp\": \"9,075,819\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پورے فیصل آباد ضلع کی آبادی تقریباً نوے لاکھ ہے۔",
+        "hi": "और पूरे फ़ैसलाबाद ज़िले की आबादी तक़रीबन नब्बे लाख है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "کپڑے کا کام",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"spinning machines in a textile mill\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "فیصل آباد لاہور روڈ کے ساتھ لگی ٹیکسٹائل ملیں یہاں روزگار کا بڑا ذریعہ ہیں۔",
+        "hi": "फ़ैसलाबाद लाहौर रोड के साथ लगी टेक्सटाइल मिलें यहाँ रोज़गार का बड़ा ज़रिया हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"industrial estate aerial\", \"people\": false, \"label\": \"#2\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق یہ فیصل آباد کے قریب دوسرا بڑا صنعتی قصبہ ہے۔",
+        "hi": "एक ज़रिये के मुताबिक़ यह फ़ैसलाबाद के क़रीब दूसरा बड़ा सनअती क़स्बा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"power looms weaving cloth, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "فیصل آباد ضلع میں ہزاروں پاور لوم، اور کتائی، رنگائی اور کڑھائی کے سینکڑوں یونٹ ہیں۔",
+        "hi": "फ़ैसलाबाद ज़िले में हज़ारों पावर लूम, और कताई, रंगाई और कढ़ाई के सैंकड़ों यूनिट हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "31.50,73.27",
+        "کھڑیانوالہ",
+        "PAK",
+        "فیصل آباد@31.42,73.08",
+        "جڑانوالہ@31.34,73.43",
+        "شیخوپورہ@31.71,73.98"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، فیصل آباد ضلع کے ڈجکوٹ اور جڑانوالہ کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, फ़ैसलाबाद ज़िले के डिजकोट और जड़ांवाला की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ملوں کے بیچ زندگی",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"workers on bicycles seen from far at dawn\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "صبح سویرے شفٹیں بدلتی ہیں، اور سڑکوں پر سائیکلوں اور موٹر سائیکلوں کی قطاریں لگ جاتی ہیں۔",
+        "hi": "सुबह सवेरे शिफ़्टें बदलती हैं, और सड़कों पर साइकिलों और मोटरसाइकिलों की क़तारें लग जाती हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"fields behind a factory\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور ملوں کے پیچھے آج بھی کھیت ہیں، جہاں گندم اور گنا اگتا ہے۔",
+        "hi": "और मिलों के पीछे आज भी खेत हैं, जहाँ गेहूँ और गन्ना उगता है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ کھڑیانوالہ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mill lights at dusk\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک قصبہ جو دن رات کپڑا بنتا ہے۔",
+        "hi": "एक क़स्बा जो दिन रात कपड़ा बुनता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا کھڑیانوالہ۔",
+        "hi": "यह था खड़ियाँवाला।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"highway at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 143,
+  "category": "Pakistan",
+  "words": 201,
+  "minutes": 1.6
  },
  "130": {
   "title": "Khushab ki Sair: Meetha Pani, Meetha Dhodha | خوشاب کی سیر: میٹھا پانی، میٹھا ڈھوڈا",
