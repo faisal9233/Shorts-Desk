@@ -4704,6 +4704,779 @@
   "words": 1002,
   "minutes": 8.0
  },
+ "32": {
+  "title": "Gilgit ki Sair: Paharon ka Darwaza | گلگت کی سیر: پہاڑوں کا دروازہ",
+  "title_ur": "گلگت کی سیر: پہاڑوں کا دروازہ",
+  "thumb_ur": "گلگت: پرانے مسودے",
+  "place": "Gilgit, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Gilgit",
+    "url": "https://en.wikipedia.org/wiki/Gilgit"
+   },
+   {
+    "name": "Wikipedia, History of Gilgit-Baltistan (Buddhist centre; 1 Nov 1947)",
+    "url": "https://en.wikipedia.org/wiki/History_of_Gilgit-Baltistan"
+   },
+   {
+    "name": "Wikipedia, Gilgit manuscripts (1931; UNESCO Memory of the World)",
+    "url": "https://en.wikipedia.org/wiki/Gilgit_manuscripts"
+   },
+   {
+    "name": "Daily Times, The mystery of Gilgit manuscripts",
+    "url": "https://dailytimes.com.pk/274472/the-mystery-of-gilgit-manuscripts/"
+   },
+   {
+    "name": "Wikipedia, Kargah Buddha (7th century)",
+    "url": "https://en.wikipedia.org/wiki/Kargah_Buddha"
+   },
+   {
+    "name": "Tricycle, Kargah Buddha, Pakistan",
+    "url": "https://tricycle.org/magazine/kargah-buddha-pakistan/"
+   },
+   {
+    "name": "Dawn, Buddhist treasure in Gilgit cries out for govt's attention",
+    "url": "https://www.dawn.com/news/1492753"
+   },
+   {
+    "name": "Wikipedia, Karakoram Highway (opened 1978)",
+    "url": "https://en.wikipedia.org/wiki/Karakoram_Highway"
+   },
+   {
+    "name": "Wikipedia, Tourism in Gilgit-Baltistan",
+    "url": "https://en.wikipedia.org/wiki/Tourism_in_Gilgit-Baltistan"
+   },
+   {
+    "name": "Wikipedia, Shandur Polo Festival",
+    "url": "https://en.wikipedia.org/wiki/Shandur_Polo_Festival"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "پہاڑوں کے بیچ",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"snow capped mountain peaks around a green valley, morning light, wide shot\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "چاروں طرف اونچے پہاڑ ہیں، جن کی چوٹیوں پر برف چمک رہی ہے۔",
+        "hi": "चारों तरफ़ ऊँचे पहाड़ हैं, जिनकी चोटियों पर बर्फ़ चमक रही है।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"fast turquoise river running through a mountain town, aerial\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "نیچے ایک تیز دریا بہتا ہے، اور اس کے کنارے ایک شہر آباد ہے۔",
+        "hi": "नीचे एक तेज़ दरिया बहता है, और उसके किनारे एक शहर आबाद है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient birch bark manuscript pages with faded script, close up, soft light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی شہر کے پاس دنیا کے سب سے پرانے ہاتھ سے لکھے بدھ مسودوں میں سے کچھ ملے تھے۔",
+        "hi": "इसी शहर के पास दुनिया के सबसे पुराने हाथ से लिखे बुद्ध मसव्वदों में से कुछ मिले थे।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a mountain town in a valley with poplar trees, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے گلگت کی سیر پر۔",
+        "hi": "आज हम चलेंगे गिलगित की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "35.92,74.31",
+        "گلگت",
+        "PAK",
+        "ہنزہ@36.32,74.65",
+        "سکردو@35.30,75.63",
+        "اسلام آباد@33.70,73.06"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گلگت، گلگت بلتستان کا دارالحکومت ہے، پاکستان کے بالکل شمال میں۔",
+        "hi": "गिलगित, गिलगित बल्तिस्तान का दारुल हुकूमत है, पाकिस्तान के बिल्कुल उत्तर में।"
+       },
+       {
+        "ur": "یہ دریائے گلگت کے کنارے ہے، اور اس کے پاس ہی ہنزہ کا دریا آ کر ملتا ہے۔",
+        "hi": "यह दरियाए गिलगित के किनारे है, और इसके पास ही हुंज़ा का दरिया आ कर मिलता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"viewpoint with a sign overlooking a river confluence and three mountain ranges\", \"people\": false, \"label\": \"3 پہاڑی سلسلے\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گلگت کے جنوب میں ایک ایسی جگہ ہے جہاں دنیا کے تین بڑے پہاڑی سلسلے ملتے ہیں۔ ہمالیہ، قراقرم اور ہندوکش۔",
+        "hi": "गिलगित के दक्षिण में एक ऐसी जगह है जहाँ दुनिया के तीन बड़े पहाड़ी सिलसिले मिलते हैं। हिमालया, क़राक़ुरम और हिंदूकुश।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"two rivers of different colors meeting in a rocky gorge, aerial\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "وہیں دریائے گلگت دریائے سندھ میں جا ملتا ہے۔",
+        "hi": "वहीं दरियाए गिलगित दरियाए सिंध में जा मिलता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountain village with stone houses and terraced fields, morning\", \"people\": false, \"stamp\": \"~1.49M\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار سترہ کی مردم شماری میں پورے گلگت بلتستان کی آبادی تقریباً چودہ لاکھ نوے ہزار تھی۔",
+        "hi": "दो हज़ार सत्रह की मर्दुम शुमारी में पूरे गिलगित बल्तिस्तान की आबादी तक़रीबन चौदह लाख नब्बे हज़ार थी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy mountain town bazaar with jeeps and shops, people seen from far\", \"people\": true, \"stamp\": \"~200,000\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک اندازے کے مطابق گلگت شہر میں تقریباً دو لاکھ لوگ رہتے ہیں۔",
+        "hi": "एक अंदाज़े के मुताबिक़ गिलगित शहर में तक़रीबन दो लाख लोग रहते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"men seen from far in woolen caps talking at a tea shop, mountains behind\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں شینا زبان سب سے زیادہ بولی جاتی ہے، اور اردو بھی سب سمجھتے ہیں۔",
+        "hi": "यहाँ शीना ज़बान सबसे ज़्यादा बोली जाती है, और उर्दू भी सब समझते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small passenger plane flying between snowy mountain peaks, clear sky\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسلام آباد سے یہاں جہاز بھی آتا ہے، مگر پہاڑوں کی وجہ سے پرواز صرف صاف موسم میں ہی ہو پاتی ہے۔",
+        "hi": "इस्लामाबाद से यहाँ जहाज़ भी आता है, मगर पहाड़ों की वजह से परवाज़ सिर्फ़ साफ़ मौसम में ही हो पाती है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "بدھ مت کا مرکز",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ruins of a small stupa on a mountain slope, soft morning light\", \"people\": false, \"stamp\": \"3rd–11th c.\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آثار بتاتے ہیں کہ تیسری سے گیارہویں صدی تک گلگت بدھ مت کا ایک بڑا مرکز تھا۔",
+        "hi": "आसार बताते हैं कि तीसरी से ग्यारहवीं सदी तक गिलगित बुद्ध मत का एक बड़ा मरकज़ था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villagers seen from far digging at an old mound in the mountains, sepia look\", \"people\": true, \"stamp\": \"1931\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو اکتیس میں نپور گاؤں کے پاس ایک پرانے سٹوپے سے مسودوں کا ایک ذخیرہ ملا۔",
+        "hi": "उन्नीस सौ इकत्तीस में नपूर गाँव के पास एक पुराने स्तूपे से मसव्वदों का एक ज़ख़ीरा मिला।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"birch tree bark peeling, close up, soft light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ مسودے برچ کے درخت کی چھال پر لکھے گئے تھے۔",
+        "hi": "यह मसव्वदे बर्च के दरख़्त की छाल पर लिखे गए थे।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"museum case with fragile ancient manuscript leaves, dim light\", \"people\": false, \"label\": \"Gilgit Manuscripts\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انہیں گلگت کے مسودے کہا جاتا ہے، اور یہ دنیا کے سب سے پرانے بدھ مسودوں میں شمار ہوتے ہیں۔",
+        "hi": "इन्हें गिलगित के मसव्वदे कहा जाता है, और यह दुनिया के सबसे पुराने बुद्ध मसव्वदों में शुमार होते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old library archive with manuscript boxes, warm light\", \"people\": false, \"label\": \"UNESCO Memory of the World\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یونیسکو نے انہیں دنیا کی یادداشت کے رجسٹر میں شامل کیا ہے۔",
+        "hi": "यूनेस्को ने इन्हें दुनिया की यादाश्त के रजिस्टर में शामिल किया है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"researcher's hands with gloves turning a fragile manuscript page\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ مسودے آج دنیا کے مختلف کتب خانوں اور میوزیموں میں محفوظ ہیں، اور محقق ان پر آج بھی کام کر رہے ہیں۔",
+        "hi": "यह मसव्वदे आज दुनिया के मुख़्तलिफ़ कुतुब ख़ानों और म्यूज़ियमों में महफ़ूज़ हैं, और मुहक़्क़िक़ इन पर आज भी काम कर रहे हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "کارگاہ کا بدھ",
+    "mood": "warm",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"large carved standing figure on a high cliff face above a stream, morning light\", \"people\": false, \"label\": \"کارگاہ بدھ\", \"stamp\": \"~10 km\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گلگت سے تقریباً دس کلومیٹر مغرب میں، کارگاہ نالے کے پاس ایک چٹان پر ایک بڑی شکل کندہ ہے۔",
+        "hi": "गिलगित से तक़रीबन दस किलोमीटर मग़रिब में, कारगाह नाले के पास एक चट्टान पर एक बड़ी शक्ल कुंदा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"close up of weathered rock carving with sunlight, side light\", \"people\": false, \"stamp\": \"7th c.\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مؤرخین اسے ساتویں صدی کا بتاتے ہیں۔",
+        "hi": "मुअर्रिख़ीन इसे सातवीं सदी का बताते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"cliff with carving above a rushing mountain stream, wide shot\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ چٹان کافی اونچی جگہ پر ہے، اس لیے صدیوں سے یہ شکل ہوا اور بارش کے باوجود کھڑی ہے۔",
+        "hi": "यह चट्टान काफ़ी ऊँची जगह पर है, इसलिए सदियों से यह शक्ल हवा और बारिश के बावजूद खड़ी है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old village elder seen from behind telling a story by a fire at night\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مقامی لوگ اسے یشنی کہتے تھے، اور اس کے بارے میں کئی لوک کہانیاں مشہور ہیں۔",
+        "hi": "मक़ामी लोग इसे यशनी कहते थे, और इसके बारे में कई लोक कहानियाँ मशहूर हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"rock carving with graffiti and erosion marks, close up, grey light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک رپورٹ کے مطابق اس جگہ کو حکومت کی زیادہ توجہ کی ضرورت ہے، تاکہ یہ خزانہ محفوظ رہے۔",
+        "hi": "एक रिपोर्ट के मुताबिक़ इस जगह को हुकूमत की ज़्यादा तवज्जो की ज़रूरत है, ताकि यह ख़ज़ाना महफ़ूज़ रहे।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "یکم نومبر",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "35.92,74.31",
+        "گلگت",
+        "PAK",
+        "ہنزہ@36.32,74.65",
+        "سکردو@35.30,75.63",
+        "اسلام آباد@33.70,73.06"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو سینتالیس میں جب برصغیر تقسیم ہوا، تو گلگت کشمیر کے مہاراجہ کے کنٹرول میں تھا۔",
+        "hi": "उन्नीस सौ सैंतालीस में जब बर्रे सग़ीर तक़सीम हुआ, तो गिलगित कश्मीर के महाराजा के कंट्रोल में था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"crowd seen from far gathering in a mountain town square, painting style\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گلگت کے لوگ مہاراجہ کے بھارت سے الحاق کے حق میں نہیں تھے۔",
+        "hi": "गिलगित के लोग महाराजा के भारत से इल्हाक़ के हक़ में नहीं थे।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"soldiers seen from far raising a flag on a hill above a valley, dramatic sky\", \"people\": true, \"stamp\": \"1 Nov 1947\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یکم نومبر انیس سو سینتالیس کو گلگت سکاؤٹس نے بغاوت کی، اور مہاراجہ کے گورنر کو ہٹا دیا۔",
+        "hi": "पहली नवंबर उन्नीस सौ सैंतालीस को गिलगित स्काउट्स ने बग़ावत की, और महाराजा के गवर्नर को हटा दिया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"green and white flag waving against snowy mountains\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس کے بعد یہ علاقہ پاکستان کا حصہ بن گیا۔",
+        "hi": "इसके बाद यह इलाक़ा पाकिस्तान का हिस्सा बन गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"parade with flags in a mountain town, people seen from far, sunny\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج بھی ہر سال یکم نومبر کو گلگت بلتستان میں یوم آزادی منایا جاتا ہے۔",
+        "hi": "आज भी हर साल पहली नवंबर को गिलगित बल्तिस्तान में यौम ए आज़ादी मनाया जाता है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "شاہراہ قراقرم",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"winding mountain highway along a river gorge, aerial, dramatic\", \"people\": false, \"label\": \"KKH\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گلگت سے ایک مشہور سڑک گزرتی ہے، شاہراہ قراقرم۔",
+        "hi": "गिलगित से एक मशहूर सड़क गुज़रती है, शाहराह ए क़राक़ुरम।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "35.92,74.31",
+        "گلگت",
+        "PAK",
+        "ہنزہ@36.32,74.65",
+        "سکردو@35.30,75.63",
+        "اسلام آباد@33.70,73.06"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسے پاکستان اور چین نے مل کر بنایا، اور یہ انیس سو اٹھہتر میں عام لوگوں کے لیے کھولی گئی۔",
+        "hi": "इसे पाकिस्तान और चीन ने मिल कर बनाया, और यह उन्नीस सौ अठहत्तर में आम लोगों के लिए खोली गई।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"trucks decorated with colorful art driving on a mountain road\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "چین میں اسے دوستی کی شاہراہ بھی کہا جاتا ہے۔",
+        "hi": "चीन में इसे दोस्ती की शाहराह भी कहा जाता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"road through a green valley with apricot trees and peaks, spring\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ سڑک گلگت سے ہنزہ اور نگر کی وادیوں سے ہوتی ہوئی چین کی سرحد تک جاتی ہے۔",
+        "hi": "यह सड़क गिलगित से हुंज़ा और नगर की वादियों से होती हुई चीन की सरहद तक जाती है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"massive snow covered peak rising above a valley road, morning light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "راستے میں نانگا پربت اور راکاپوشی جیسی اونچی چوٹیاں نظر آتی ہیں۔",
+        "hi": "रास्ते में नांगा पर्बत और राकापोशी जैसी ऊँची चोटियाँ नज़र आती हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"memorial stone by a mountain road with flowers, quiet\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسے دنیا کی سب سے اونچی پکی سڑکوں میں گنا جاتا ہے، اور اس کے بننے میں بہت سے مزدوروں نے جان دی۔",
+        "hi": "इसे दुनिया की सबसे ऊँची पक्की सड़कों में गिना जाता है, और इसके बनने में बहुत से मज़दूरों ने जान दी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"line of cargo trucks on a mountain highway, dust, afternoon\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج یہ سڑک چین پاکستان اقتصادی راہداری کا بھی حصہ ہے، اور اس پر ٹرکوں کی آمد و رفت بڑھ گئی ہے۔",
+        "hi": "आज यह सड़क चीन पाकिस्तान इक़्तिसादी राहदारी का भी हिस्सा है, और इस पर ट्रकों की आमद ओ रफ़्त बढ़ गई है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "پہاڑی ذائقے",
+    "mood": "warm",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"apricot trees full of orange fruit in a mountain orchard, summer\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گلگت اور آس پاس کی وادیوں میں خوبانی، چیری اور سیب کے باغ ہیں۔",
+        "hi": "गिलगित और आस पास की वादियों में ख़ूबानी, चेरी और सेब के बाग़ हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"apricots drying on a flat rooftop in the sun, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گرمیوں میں گھروں کی چھتوں پر خوبانیاں سوکھنے کے لیے رکھی جاتی ہیں، تاکہ سردیوں میں کھائی جا سکیں۔",
+        "hi": "गर्मियों में घरों की छतों पर ख़ूबानियाँ सूखने के लिए रखी जाती हैं, ताकि सर्दियों में खाई जा सकें।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"steaming cup of tea and flat bread on a wooden table, winter light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سردیوں میں یہاں سخت سردی ہوتی ہے، اور لوگ گرم چائے اور مقامی روٹیوں سے دن گزارتے ہیں۔",
+        "hi": "सर्दियों में यहाँ सख़्त सर्दी होती है, और लोग गर्म चाय और मक़ामी रोटियों से दिन गुज़ारते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "پولو کا شہر",
+    "mood": "festive",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"horses galloping on a dusty polo ground with mountains behind\", \"people\": false, \"label\": \"پولو\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گلگت کی ایک بڑی پہچان ہے، پولو۔",
+        "hi": "गिलगित की एक बड़ी पहचान है, पोलो।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"riders seen from far chasing a ball on horses, dust, action\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں پولو پرانے پہاڑی انداز میں کھیلا جاتا ہے، جس میں قاعدے کم اور جوش بہت زیادہ ہوتا ہے۔",
+        "hi": "यहाँ पोलो पुराने पहाड़ी अंदाज़ में खेला जाता है, जिसमें क़ायदे कम और जोश बहुत ज़्यादा होता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"drummers seen from far at the edge of a polo field, crowd in stands\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "میچ کے ساتھ ڈھول اور شہنائی بجتی ہے، اور پورا شہر دیکھنے آتا ہے۔",
+        "hi": "मैच के साथ ढोल और शहनाई बजती है, और पूरा शहर देखने आता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"high altitude polo ground by a lake surrounded by mountains, summer\", \"people\": false, \"label\": \"شندور\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ہر سال شندور کے میدان میں گلگت اور چترال کی ٹیموں کے بیچ مشہور مقابلہ ہوتا ہے۔",
+        "hi": "हर साल शंदूर के मैदान में गिलगित और चित्राल की टीमों के बीच मशहूर मुक़ाबला होता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"polo ground on a high plateau with clouds close above, wide shot\", \"people\": false, \"stamp\": \"~12,000 ft\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شندور کا میدان تقریباً بارہ ہزار فٹ کی اونچائی پر ہے، اور اسے دنیا کا سب سے اونچا پولو گراؤنڈ کہا جاتا ہے۔",
+        "hi": "शंदूर का मैदान तक़रीबन बारह हज़ार फ़ुट की ऊँचाई पर है, और इसे दुनिया का सबसे ऊँचा पोलो ग्राउंड कहा जाता है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ گلگت",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountain town at sunset with peaks glowing pink\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جہاں پرانے مسودے ملے، جہاں لوگوں نے اپنی آزادی خود لی، اور جہاں سے دنیا کی بلند سڑک گزرتی ہے۔",
+        "hi": "एक शहर जहाँ पुराने मसव्वदे मिले, जहाँ लोगों ने अपनी आज़ादी ख़ुद ली, और जहाँ से दुनिया की बुलंद सड़क गुज़रती है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"river and town lights at dusk under snowy peaks, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا گلگت۔",
+        "hi": "यह था गिलगित।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountain road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 32,
+  "category": "Pakistan",
+  "words": 716,
+  "minutes": 5.7
+ },
  "11": {
   "title": "Gujranwala ki Sair: Pehlwanon aur Khanon ka Shehar | گوجرانوالہ کی سیر: پہلوانوں اور کھانوں کا شہر",
   "title_ur": "گوجرانوالہ کی سیر: پہلوانوں اور کھانوں کا شہر",
