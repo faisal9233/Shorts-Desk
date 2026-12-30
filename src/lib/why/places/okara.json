@@ -1,0 +1,743 @@
+{
+ "title": "Okara ki Sair: Pehla Bijli Ghar aur Aalu ki Zameen | اوکاڑہ کی سیر: پہلا بجلی گھر اور آلو کی زمین",
+ "title_ur": "اوکاڑہ کی سیر: پہلا بجلی گھر اور آلو کی زمین",
+ "thumb_ur": "اوکاڑہ: ایک درخت کا نام",
+ "place": "Okara, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Ganga Ram",
+   "url": "https://en.wikipedia.org/wiki/Ganga_Ram"
+  },
+  {
+   "name": "Wikipedia, Okara, Pakistan (2017: 461,934; Okaan tree)",
+   "url": "https://en.wikipedia.org/wiki/Okara,_Pakistan"
+  },
+  {
+   "name": "Wikipedia, Okara District (2023: 3,515,490; tehsils)",
+   "url": "https://en.wikipedia.org/wiki/Okara_District"
+  },
+  {
+   "name": "Municipal Committee Okara, History (1918; 1982)",
+   "url": "https://mcokara.lgpunjab.org.pk/about-us/history/"
+  },
+  {
+   "name": "Wikipedia, Renala Khurd Hydropower Plant (1925; 1.1 MW)",
+   "url": "https://en.wikipedia.org/wiki/Renala_Khurd_Hydropower_Plant"
+  },
+  {
+   "name": "Wikipedia, Mitchell's (1933; 720 acres)",
+   "url": "https://en.wikipedia.org/wiki/Mitchell%27s"
+  },
+  {
+   "name": "GlobalSecurity, Okara Cantonment (military farms)",
+   "url": "https://www.globalsecurity.org/military/world/pakistan/cantt-okara.htm"
+  },
+  {
+   "name": "Dawn, The tuber territory of Okara",
+   "url": "https://www.dawn.com/news/1618941/the-tuber-territory-of-okara"
+  },
+  {
+   "name": "Wikipedia, Harappa",
+   "url": "https://en.wikipedia.org/wiki/Harappa"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "ایک درخت کا نام",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"lone large tree beside a small pond in a dry plain at sunset, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کبھی یہاں ایک تالاب کے کنارے ایک درخت کھڑا تھا، جس کے سائے میں مسافر آرام کرتے تھے۔",
+       "hi": "कभी यहाँ एक तालाब के किनारे एक दरख़्त खड़ा था, जिसके साए में मुसाफ़िर आराम करते थे।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"close up of tree leaves and bark with sunlight through branches\", \"people\": false, \"label\": \"اوکان\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس درخت کا نام تھا اوکان۔ اور کہا جاتا ہے کہ اسی درخت سے ایک شہر کا نام پڑا۔",
+       "hi": "उस दरख़्त का नाम था ओकान। और कहा जाता है कि इसी दरख़्त से एक शहर का नाम पड़ा।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"caravan of camels resting near a pond under a big tree, painting style\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک مقامی روایت کے مطابق یہ درخت ایک تالاب کے بند کے پاس تھا، اور قافلے یہاں رک کر پانی پیتے تھے۔",
+       "hi": "एक मक़ामी रिवायत के मुताबिक़ यह दरख़्त एक तालाब के बंद के पास था, और क़ाफ़िले यहाँ रुक कर पानी पीते थे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small old power house building beside a canal with water rushing, afternoon\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج اس شہر کے پاس برصغیر کا پہلا پن بجلی گھر ہے، اور ایک مشہور پھلوں کا فارم۔",
+       "hi": "आज इस शहर के पास बर्रे सग़ीर का पहला पन बिजली घर है, और एक मशहूर फलों का फ़ार्म।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a punjabi city with green fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے اوکاڑہ کی سیر پر۔",
+       "hi": "आज हम चलेंगे ओकाड़ा की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.81,73.45",
+       "اوکاڑہ",
+       "PAK",
+       "لاہور@31.55,74.34",
+       "ساہیوال@30.67,73.11",
+       "رینالہ خورد@30.88,73.60"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اوکاڑہ پنجاب میں، لاہور اور ساہیوال کے بیچ ہے۔",
+       "hi": "ओकाड़ा पंजाब में, लाहौर और साहीवाल के बीच है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"highway and railway running side by side through green fields, aerial\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لاہور سے کراچی جانے والی ریلوے لائن اور لاہور ملتان قومی شاہراہ، دونوں یہاں سے گزرتی ہیں۔",
+       "hi": "लाहौर से कराची जाने वाली रेलवे लाइन और लाहौर मुल्तान क़ौमी शाहराह, दोनों यहाँ से गुज़रती हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy city road with rickshaws and shops, people seen from far, afternoon\", \"people\": true, \"stamp\": \"461,934\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سترہ کی مردم شماری میں شہر کی آبادی تقریباً چار لاکھ باسٹھ ہزار تھی۔",
+       "hi": "दो हज़ार सत्रह की मर्दुम शुमारी में शहर की आबादी तक़रीबन चार लाख बासठ हज़ार थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green fields and villages with a canal, aerial, morning\", \"people\": false, \"stamp\": \"3,515,490\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور دو ہزار تئیس میں پورے ضلع کی آبادی تقریباً پینتیس لاکھ پندرہ ہزار گنی گئی۔",
+       "hi": "और दो हज़ार तेईस में पूरे ज़िले की आबादी तक़रीबन पैंतीस लाख पंद्रह हज़ार गिनी गई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.81,73.45",
+       "اوکاڑہ",
+       "PAK",
+       "لاہور@31.55,74.34",
+       "ساہیوال@30.67,73.11",
+       "رینالہ خورد@30.88,73.60"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ضلع کی تین تحصیلیں ہیں۔ اوکاڑہ، دیپالپور اور رینالہ خورد۔",
+       "hi": "ज़िले की तीन तहसीलें हैं। ओकाड़ा, दीपालपुर और रेनाला ख़ुर्द।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old district office building with trees, daylight\", \"people\": false, \"stamp\": \"1918 · 1982\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو اٹھارہ میں اوکاڑہ تحصیل کا صدر مقام بنا، اور انیس سو بیاسی میں الگ ضلع۔",
+       "hi": "उन्नीस सौ अट्ठारह में ओकाड़ा तहसील का सदर मक़ाम बना, और उन्नीस सौ बयासी में अलग ज़िला।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پرانی زمین",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient brick ruins in a field with a modern village far away, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ علاقہ ہزاروں سال پہلے سندھ کی وادی کی تہذیب کا حصہ تھا۔",
+       "hi": "यह इलाक़ा हज़ारों साल पहले सिंध की वादी की तहज़ीब का हिस्सा था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.81,73.45",
+       "اوکاڑہ",
+       "PAK",
+       "لاہور@31.55,74.34",
+       "ساہیوال@30.67,73.11",
+       "رینالہ خورد@30.88,73.60"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ہڑپہ، جس کی سیر ہم ساہیوال کی قسط میں کر چکے ہیں، یہاں سے زیادہ دور نہیں۔",
+       "hi": "हड़प्पा, जिसकी सैर हम साहीवाल की क़िस्त में कर चुके हैं, यहाँ से ज़्यादा दूर नहीं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old town gate with thick brick walls, afternoon light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ضلع کا قصبہ دیپالپور بہت پرانا ہے، اور اس کے گرد کبھی مضبوط فصیل ہوتی تھی۔",
+       "hi": "ज़िले का क़स्बा दीपालपुर बहुत पुराना है, और इसके गिर्द कभी मज़बूत फ़सील होती थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"canal cutting through dry land with green fields on one side, aerial\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انگریز دور میں یہاں نہریں بنیں، اور بنجر زمین سبز کھیتوں میں بدل گئی۔",
+       "hi": "अंग्रेज़ दौर में यहाँ नहरें बनीं, और बंजर ज़मीन सब्ज़ खेतों में बदल गई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old grain market with sacks and traders seen from far, sepia look\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی دور میں یہاں ریلوے لائن بھی آئی، اور اوکاڑہ ایک بڑی منڈی بن گیا۔",
+       "hi": "उसी दौर में यहाँ रेलवे लाइन भी आई, और ओकाड़ा एक बड़ी मंडी बन गया।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پہلا پن بجلی گھر",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small brick power house on a canal with water flowing through gates\", \"people\": false, \"label\": \"رینالہ خورد\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اوکاڑہ کے پاس رینالہ خورد میں ایک چھوٹا مگر تاریخی بجلی گھر ہے۔",
+       "hi": "ओकाड़ा के पास रेनाला ख़ुर्द में एक छोटा मगर तारीख़ी बिजली घर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old engineer's drawings and instruments on a wooden table, sepia\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسے سر گنگا رام نے بنوایا، جو لاہور کی کئی مشہور عمارتوں کے انجینئر تھے۔",
+       "hi": "इसे सर गंगा राम ने बनवाया, जो लाहौर की कई मशहूर इमारतों के इंजीनियर थे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"grand colonial red brick building with domes in lahore, afternoon\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سر گنگا رام نے لاہور میں جنرل پوسٹ آفس، لاہور میوزیم اور ایچی سن کالج جیسی عمارتوں پر کام کیا تھا۔",
+       "hi": "सर गंगा राम ने लाहौर में जनरल पोस्ट ऑफ़िस, लाहौर म्यूज़ियम और एचिसन कॉलेज जैसी इमारतों पर काम किया था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dry land being irrigated for the first time with water flowing in, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "وہ ایک بڑے زمیندار بھی تھے، اور انہوں نے بنجر زمینوں کو نہری پانی سے آباد کرنے کے تجربے کیے۔",
+       "hi": "वह एक बड़े ज़मींदार भी थे, और उन्होंने बंजर ज़मीनों को नहरी पानी से आबाद करने के तजुर्बे किए।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old turbine machinery inside a small power station, warm light\", \"people\": false, \"stamp\": \"1925\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بائیس مارچ انیس سو پچیس کو یہ چلنا شروع ہوا۔ اسے برصغیر کا پہلا پن بجلی گھر کہا جاتا ہے۔",
+       "hi": "बाईस मार्च उन्नीस सौ पच्चीस को यह चलना शुरू हुआ। इसे बर्रे सग़ीर का पहला पन बिजली घर कहा जाता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"canal water rushing through a sluice gate, close up\", \"people\": false, \"stamp\": \"1.1 MW\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ لوئر باری دوآب نہر کے بہتے پانی سے تقریباً ایک اعشاریہ ایک میگاواٹ بجلی بناتا ہے۔",
+       "hi": "यह लोअर बारी दोआब नहर के बहते पानी से तक़रीबन एक दशमलव एक मेगावाट बिजली बनाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old water pump lifting water into a field channel, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ بجلی آس پاس کی زمینوں میں پانی کے پمپ چلانے کے لیے استعمال ہوتی تھی، تاکہ اونچی زمینوں تک بھی پانی پہنچ سکے۔",
+       "hi": "यह बिजली आस पास की ज़मीनों में पानी के पंप चलाने के लिए इस्तेमाल होती थी, ताकि ऊँची ज़मीनों तक भी पानी पहुँच सके।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old power house exterior with a plaque, afternoon\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سو سال بعد بھی یہ بجلی گھر واپڈا کے پاس ہے، اور اسے گنگا رام پاور ہاؤس بھی کہتے ہیں۔",
+       "hi": "सौ साल बाद भी यह बिजली घर वापडा के पास है, और इसे गंगा राम पावर हाउस भी कहते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "مچلز کا فارم",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"large fruit orchard with rows of citrus trees, morning light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "رینالہ خورد کے پاس ہی ایک پھلوں کا فارم ہے، جو آج ایک مشہور کمپنی بن چکا ہے۔",
+       "hi": "रेनाला ख़ुर्द के पास ही एक फलों का फ़ार्म है, जो आज एक मशहूर कंपनी बन चुका है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.81,73.45",
+       "اوکاڑہ",
+       "PAK",
+       "لاہور@31.55,74.34",
+       "ساہیوال@30.67,73.11",
+       "رینالہ خورد@30.88,73.60"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو تینتیس میں ایک انگریز، فرانسس مچل، نے یہاں تقریباً سات سو بیس ایکڑ زمین پر پھلوں کا فارم شروع کیا۔",
+       "hi": "उन्नीस सौ तैंतीस में एक अंग्रेज़, फ़्रांसिस मिचल, ने यहाँ तक़रीबन सात सौ बीस एकड़ ज़मीन पर फलों का फ़ार्म शुरू किया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old company register book with handwritten entries, sepia close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شروع میں اس کمپنی کا نام انڈین مِلڈیورا فروٹ فارمز تھا، اور یہ لاہور میں رجسٹر ہوئی۔",
+       "hi": "शुरू में इस कंपनी का नाम इंडियन मिल्ड्यूरा फ़्रूट फ़ार्म्ज़ था, और यह लाहौर में रजिस्टर हुई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old lease document with stamps on a desk, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ زمین پنجاب حکومت سے پٹے پر لی گئی تھی۔",
+       "hi": "यह ज़मीन पंजाब हुकूमत से पट्टे पर ली गई थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"jars of jam and bottles of squash on a kitchen shelf, warm light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج یہاں جام، سکواش، اچار اور ساس بنتے ہیں، اور یہ پاکستان کے بہت سے گھروں میں پہنچتے ہیں۔",
+       "hi": "आज यहाँ जैम, स्क्वैश, अचार और सॉस बनते हैं, और यह पाकिस्तान के बहुत से घरों में पहुँचते हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"breakfast table with bread, butter and jam, morning sunlight\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یوں ایک چھوٹے سے قصبے کا نام ناشتے کی میز تک پہنچ گیا۔",
+       "hi": "यूँ एक छोटे से क़स्बे का नाम नाश्ते की मेज़ तक पहुँच गया।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "فوجی فارم",
+   "mood": "sad",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"large dairy farm with sheds and cattle, aerial, morning\", \"people\": false, \"stamp\": \"~1913\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اوکاڑہ میں فوجی فارم بھی ہیں، جو انیس سو تیرہ کے آس پاس بنے۔",
+       "hi": "ओकाड़ा में फ़ौजी फ़ार्म भी हैं, जो उन्नीस सौ तेरह के आस पास बने।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"blocks of cheese on a wooden board, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کی ڈیری اور پنیر مشہور رہے ہیں۔",
+       "hi": "यहाँ की डेयरी और पनीर मशहूर रहे हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tree lined cantonment road with neat buildings, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اوکاڑہ میں ایک بڑی فوجی چھاؤنی بھی ہے۔",
+       "hi": "ओकाड़ा में एक बड़ी फ़ौजी छावनी भी है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"farmers seen from far harvesting wheat by hand, golden light\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ان زمینوں پر کام کرنے والے کسان کئی نسلوں سے بٹائی پر کھیتی کرتے آئے ہیں، یعنی فصل کا ایک حصہ کرائے کے طور پر دیتے ہیں۔",
+       "hi": "इन ज़मीनों पर काम करने वाले किसान कई नस्लों से बटाई पर खेती करते आए हैं, यानी फ़सल का एक हिस्सा किराए के तौर पर देते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"empty field with a lone farmer's hut under cloudy sky\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار کی دہائی میں زمین کے انتظام پر کسانوں اور انتظامیہ کے بیچ تنازع ہوا، جس پر دنیا بھر میں رپورٹیں چھپیں۔",
+       "hi": "दो हज़ार की दहाई में ज़मीन के इंतिज़ाम पर किसानों और इंतिज़ामिया के बीच तनाज़ा हुआ, जिस पर दुनिया भर में रिपोर्टें छपीं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "آلو کی زمین",
+   "mood": "festive",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"freshly dug potatoes in a field with sacks, morning light\", \"people\": false, \"label\": \"آلو\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج اوکاڑہ کو آلو کی زمین بھی کہا جاتا ہے۔",
+       "hi": "आज ओकाड़ा को आलू की ज़मीन भी कहा जाता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"three crops side by side, potato plants, rice paddies and maize, aerial\", \"people\": false, \"stamp\": \"3 فصلیں\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کے کسان ایک سال میں تین فصلیں لیتے ہیں۔ آلو، چاول اور مکئی۔",
+       "hi": "यहाँ के किसान एक साल में तीन फ़सलें लेते हैं। आलू, चावल और मक्का।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"long ridged rows of soil in a potato field, winter morning fog\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آلو کی بوائی سردیوں میں ہوتی ہے، اور کھیتوں میں مٹی کی لمبی لمبی قطاریں بنائی جاتی ہیں۔",
+       "hi": "आलू की बुआई सर्दियों में होती है, और खेतों में मिट्टी की लंबी लंबी क़तारें बनाई जाती हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"large cold storage warehouse with stacked potato sacks\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کولڈ سٹوریج میں آلو مہینوں تک رکھے جاتے ہیں، تاکہ سال بھر بازار میں ملتے رہیں۔",
+       "hi": "कोल्ड स्टोरेज में आलू महीनों तक रखे जाते हैं, ताकि साल भर बाज़ार में मिलते रहें।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"trucks loaded with potato sacks leaving a farm, dust, afternoon\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کٹائی کے موسم میں ٹرک آلو کی بوریاں بھر کر ملک بھر کی منڈیوں میں لے جاتے ہیں۔",
+       "hi": "कटाई के मौसम में ट्रक आलू की बोरियाँ भर कर मुल्क भर की मंडियों में ले जाते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ اوکاڑہ",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tree silhouette at sunset by a canal\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جس کا نام ایک درخت سے پڑا، جہاں سو سال پرانا بجلی گھر آج بھی چل رہا ہے۔",
+       "hi": "एक शहर जिसका नाम एक दरख़्त से पड़ा, जहाँ सौ साल पुराना बिजली घर आज भी चल रहा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"jam jar and a potato sack side by side on a wooden table, warm light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جہاں سے جام کی بوتلیں اور آلو کی بوریاں ملک بھر میں جاتی ہیں۔",
+       "hi": "जहाँ से जैम की बोतलें और आलू की बोरियाँ मुल्क भर में जाती हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"canal water glowing at dusk with a small power house, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا اوکاڑہ۔",
+       "hi": "यह था ओकाड़ा।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"road through potato fields at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
