@@ -2,9 +2,9 @@ from make import build
 
 S = {"speed": 0.88, "pause": 0.5}
 chapters = [
- ("صحرا کے کنارے", "mystery", [
-  ("خیرپور کے کھجور کے باغ، اور ان کے مشرق میں ریت کے ٹیلے۔", "ख़ैरपुर के खजूर के बाग़, और उनके मशरिक़ में रेत के टीले।", "date palm orchards meeting sand dunes, morning", 0, S),
-  ("ان دونوں کے بیچ ایک چھوٹا سا قصبہ ہے۔", "इन दोनों के बीच एक छोटा सा क़स्बा है।", "small town among palms", 0, {"hit": True}),
+ ("کھجوروں کا قصبہ", "mystery", [
+  ("خیرپور کے کھجور کے باغ، اور نہروں کے کنارے ہرے کھیت۔", "ख़ैरपुर के खजूर के बाग़, और नहरों के किनारे हरे खेत।", "date palm orchards beside a canal, morning", 0, S),
+  ("ان کے بیچ ایک چھوٹا سا قصبہ ہے۔", "इनके बीच एक छोटा सा क़स्बा है।", "small town among palms", 0, {"hit": True}),
   ("آج ہم چلیں گے سیٹھارجا کی سیر پر۔", "आज हम चलेंगे सेठारजा की सैर पर।", "aerial view of a small town among palm groves, golden hour", 0, {"pause": 0.6}),
  ]),
  ("ایک نظر میں", "modern", [
@@ -21,7 +21,7 @@ chapters = [
   ("سچ یہ ہے کہ سیٹھارجا کی تاریخ کے بارے میں ہمیں کوئی پکا ذریعہ نہیں ملا۔ اس لیے ہم کوئی کہانی نہیں بنائیں گے۔", "सच यह है कि सेठारजा की तारीख़ के बारे में हमें कोई पक्का ज़रिया नहीं मिला। इसलिए हम कोई कहानी नहीं बनाएँगे।", "quiet lane with brick houses", 0, {}),
  ]),
  ("خدا حافظ سیٹھارجا", "emotional", [
-  ("کھجوروں اور ریت کے بیچ ایک چھوٹا قصبہ۔", "खजूरों और रेत के बीच एक छोटा क़स्बा।", "palms at sunset", 0, {}),
+  ("کھجوروں کے بیچ ایک چھوٹا قصبہ۔", "खजूरों के बीच एक छोटा क़स्बा।", "palms at sunset", 0, {}),
   ("یہ تھا سیٹھارجا۔", "यह था सेठारजा।", "town at dusk, slow push in", 0, {"pause": 0.6}),
   ("پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔", "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।", "road through palms at dawn, slow drone forward", 0, {"pause": 0.8}),
  ]),
@@ -33,7 +33,7 @@ sources = [
  ("Wikipedia, Khairpur District", "https://en.wikipedia.org/wiki/Khairpur_District"),
 ]
 
-build({"title": "Setharja ki Sair: Sehra ke Kinare | سیٹھارجا کی سیر: صحرا کے کنارے",
-       "title_ur": "سیٹھارجا کی سیر: صحرا کے کنارے", "thumb_ur": "سیٹھارجا", "place": "Setharja, Pakistan"},
+build({"title": "Setharja ki Sair: Khajooron ka Qasba | سیٹھارجا کی سیر: کھجوروں کا قصبہ",
+       "title_ur": "سیٹھارجا کی سیر: کھجوروں کا قصبہ", "thumb_ur": "سیٹھارجا", "place": "Setharja, Pakistan"},
       ['27.21,68.47', 'سیٹھارجا', 'PAK', 'خیرپور@27.53,68.76', 'رانی پور@27.29,68.51', 'گمبٹ@27.35,68.52'],
       chapters, sources, 'setharja.json')
