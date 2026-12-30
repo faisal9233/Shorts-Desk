@@ -10237,6 +10237,964 @@
   "words": 1243,
   "minutes": 9.9
  },
+ "19": {
+  "title": "Larkana ki Sair: Mohenjo-daro ka Padosi | لاڑکانہ کی سیر: موئن جو دڑو کا پڑوسی",
+  "title_ur": "لاڑکانہ کی سیر: موئن جو دڑو کا پڑوسی",
+  "thumb_ur": "لاڑکانہ: ساڑھے چار ہزار سال",
+  "place": "Larkana, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Dawn, History of 'Larkano' highlighted at conference",
+    "url": "https://www.dawn.com/news/1380181"
+   },
+   {
+    "name": "The Friday Times, The lost Bagi forest (Larak tribe)",
+    "url": "https://thefridaytimes.com/21-Dec-2025/lost-bagi-forest-green-shield-hid-ancient-civilization"
+   },
+   {
+    "name": "Sindh Courier, Larkana's Kalhora-era gardens",
+    "url": "https://sindhcourier.com/?p=11439"
+   },
+   {
+    "name": "Wikipedia, Larkana (Chandka; 2017: 490,508; 28 km to Mohenjo-daro)",
+    "url": "https://en.wikipedia.org/wiki/Larkana"
+   },
+   {
+    "name": "Wikipedia, Larkana District",
+    "url": "https://en.wikipedia.org/wiki/Larkana_District"
+   },
+   {
+    "name": "Wikipedia, History of Larkana (canals after the Sukkur Barrage; sugdasi rice)",
+    "url": "https://en.wikipedia.org/wiki/History_of_Larkana"
+   },
+   {
+    "name": "Wikipedia, Mohenjo-daro (about 4,500 years old; about 40,000; UNESCO 1980)",
+    "url": "https://en.wikipedia.org/wiki/Mohenjo-daro"
+   },
+   {
+    "name": "Wikipedia, Great Bath, Mohenjo-daro",
+    "url": "https://en.wikipedia.org/wiki/Great_Bath,_Mohenjo-daro"
+   },
+   {
+    "name": "National Geographic, Rediscovering the lost city of Mohenjo Daro",
+    "url": "https://www.nationalgeographic.com/history/article/mohenjo-daro"
+   },
+   {
+    "name": "Linda Hall Library, R. D. Banerji (1922)",
+    "url": "https://www.lindahall.org/about/news/scientist-of-the-day/r-d-banerji/"
+   },
+   {
+    "name": "Linda Hall Library, Ernest Mackay (1926–1931)",
+    "url": "https://www.lindahall.org/about/news/scientist-of-the-day/ernest-mackay"
+   },
+   {
+    "name": "Wikipedia, Dancing Girl (sculpture)",
+    "url": "https://en.wikipedia.org/wiki/Dancing_Girl_(sculpture)"
+   },
+   {
+    "name": "Harappa.com, Mohenjo-daro",
+    "url": "https://www.harappa.com/mohenjodaroessay.html"
+   },
+   {
+    "name": "Dawn, Rice Canal and Larkana's kharif rice",
+    "url": "https://www.dawn.com/news/1600791"
+   },
+   {
+    "name": "Daily Times, Sewage into Rice Canal posing health threats",
+    "url": "https://dailytimes.com.pk/323620/sewage-into-rice-canal-posing-health-threats/"
+   },
+   {
+    "name": "Dawn, Larkana's guava growers and fruit fly",
+    "url": "https://www.dawn.com/news/2038858"
+   },
+   {
+    "name": "Wikipedia, Chandka Medical College (20 April 1973; university 2008)",
+    "url": "https://en.wikipedia.org/wiki/Chandka_Medical_College"
+   },
+   {
+    "name": "Wikipedia, Moenjodaro Airport",
+    "url": "https://en.wikipedia.org/wiki/Moenjodaro_Airport"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "مٹی کے نیچے ایک شہر",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient brick ruins with straight streets in a flat plain, aerial, soft morning haze\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سندھ کے میدان میں، کھیتوں کے بیچ، اینٹوں کا ایک خاموش شہر کھڑا ہے۔",
+        "hi": "सिंध के मैदान में, खेतों के बीच, ईंटों का एक ख़ामोश शहर खड़ा है।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"empty narrow ancient brick lane with walls on both sides, quiet afternoon light\", \"people\": false, \"prompt2\": \"close up of very old weathered bricks with cracks\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس کی گلیوں میں نہ کوئی دکان کھلی ہے، نہ کوئی بچہ کھیلتا ہے۔",
+        "hi": "इसकी गलियों में न कोई दुकान खुली है, न कोई बच्चा खेलता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"reconstruction painting of a busy ancient brick city with people and carts, warm light\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مگر ساڑھے چار ہزار سال پہلے، یہاں دنیا کا ایک بڑا شہر بستا تھا۔",
+        "hi": "मगर साढ़े चार हज़ार साल पहले, यहाँ दुनिया का एक बड़ा शहर बसता था।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy modern town with green fields around, aerial, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور اس شہر سے صرف اٹھائیس کلومیٹر دور، آج ایک زندہ شہر ہے۔ لاڑکانہ۔",
+        "hi": "और इस शहर से सिर्फ़ अट्ठाईस किलोमीटर दूर, आज एक ज़िंदा शहर है। लाड़काना।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "27.56,68.21",
+        "لاڑکانہ",
+        "PAK",
+        "سکھر@27.70,68.86",
+        "کراچی@24.86,67.01",
+        "موئن جو دڑو@27.33,68.14"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "لاڑکانہ سندھ کے شمال مغرب میں، دریائے سندھ کے دائیں جانب ہے۔",
+        "hi": "लाड़काना सिंध के उत्तर पच्छिम में, दरियाए सिंध के दाएँ जानिब है।"
+       },
+       {
+        "ur": "یہ سکھر کے جنوب مغرب میں ہے، اور دونوں شہروں کے بیچ زرخیز کھیت ہیں۔",
+        "hi": "यह सक्खर के जुनूब पच्छिम में है, और दोनों शहरों के बीच ज़रख़ेज़ खेत हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar with rickshaws and fruit stalls, people seen from far, afternoon\", \"people\": true, \"stamp\": \"490,508\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار سترہ کی مردم شماری میں اس کی آبادی تقریباً چار لاکھ نوے ہزار تھی۔",
+        "hi": "दो हज़ार सत्रह की मर्दुम शुमारी में इसकी आबादी तक़रीबन चार लाख नब्बे हज़ार थी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old signboard with sindhi lettering on a brick building, close up\", \"people\": false, \"label\": \"چانڈکا\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس شہر کا پرانا نام چانڈکا تھا، اور آج بھی یہ نام کئی جگہوں پر ملتا ہے۔",
+        "hi": "इस शहर का पुराना नाम चांडका था, और आज भी यह नाम कई जगहों पर मिलता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"lush green rice fields with canals and palm trees, morning light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس کے سرسبز کھیتوں کی وجہ سے، اسے کبھی کبھی سندھ کا باغ بھی کہا جاتا ہے۔",
+        "hi": "इसके सरसब्ज़ खेतों की वजह से, इसे कभी कभी सिंध का बाग़ भी कहा जाता है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "نام کی کہانی",
+    "mood": "warm",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old hand drawn map of sindh with a river and small towns, parchment, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "لاڑکانہ نام کہاں سے آیا؟ اس پر کئی کہانیاں ہیں۔",
+        "hi": "लाड़काना नाम कहाँ से आया? इस पर कई कहानियाँ हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small mud brick village by a canal with fishermen's boats, painting style, morning\", \"people\": true, \"label\": \"لاڑک\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک روایت کے مطابق یہ شہر تقریباً تین سو سال پہلے لاڑک نام کے ایک قبیلے نے بسایا۔",
+        "hi": "एक रिवायत के मुताबिक़ यह शहर तक़रीबन तीन सौ साल पहले लाड़क नाम के एक क़बीले ने बसाया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"fishermen seen from far pulling nets from a river at dawn, painting style\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کچھ کہتے ہیں کہ یہ لاڑ کے علاقے سے آنے والے مچھیرے تھے، اور کچھ انہیں سمہ قبیلے کی ایک شاخ بتاتے ہیں۔",
+        "hi": "कुछ कहते हैं कि यह लाड़ के इलाक़े से आने वाले मछेरे थे, और कुछ इन्हें सम्मा क़बीले की एक शाख़ बताते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old narrow canal lined with trees and a small village beside it, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ بستی غاڑ واہ نام کی ایک نہر کے کنارے بسی، جو کلہوڑا حکمرانوں کے دور میں کھودی گئی تھی۔",
+        "hi": "यह बस्ती ग़ाड़ वाह नाम की एक नहर के किनारे बसी, जो कल्होड़ा हुक्मरानों के दौर में खोदी गई थी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old persian manuscript page with ornate border, candle light, close up\", \"people\": false, \"stamp\": \"1701–1783\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کلہوڑا خاندان نے اٹھارہویں صدی میں سندھ پر حکومت کی، اور اسی دور کی ایک کتاب میں لاڑکانہ کا پہلی بار ذکر ملتا ہے۔",
+        "hi": "कल्होड़ा ख़ानदान ने अठारहवीं सदी में सिंध पर हुकूमत की, और इसी दौर की एक किताब में लाड़काना का पहली बार ज़िक्र मिलता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old garden with tall trees and a brick path, dappled sunlight\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی دور میں یہاں کئی باغ بھی لگائے گئے، جن میں سے کچھ آج بھی باقی ہیں۔",
+        "hi": "इसी दौर में यहाँ कई बाग़ भी लगाए गए, जिनमें से कुछ आज भी बाक़ी हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "موئن جو دڑو",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"wide view of mohenjo daro style brick ruins with a stupa mound, blue sky\", \"people\": false, \"label\": \"موئن جو دڑو\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "لاڑکانہ کی سب سے بڑی پہچان ہے، موئن جو دڑو۔",
+        "hi": "लाड़काना की सबसे बड़ी पहचान है, मोहन जो दड़ो।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "27.56,68.21",
+        "لاڑکانہ",
+        "PAK",
+        "سکھر@27.70,68.86",
+        "کراچی@24.86,67.01",
+        "موئن جو دڑو@27.33,68.14"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ شہر تقریباً ساڑھے چار ہزار سال پہلے، وادیٔ سندھ کی تہذیب کے دور میں بسایا گیا۔",
+        "hi": "यह शहर तक़रीबन साढ़े चार हज़ार साल पहले, वादी ए सिंध की तहज़ीब के दौर में बसाया गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient city on a raised mound with a wide river plain around it, painting style, aerial\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ دریائے سندھ کے سیلابی میدان میں ایک اونچی قدرتی جگہ پر بنایا گیا تھا، تاکہ سیلاب سے بچا رہے۔",
+        "hi": "यह दरियाए सिंध के सैलाबी मैदान में एक ऊँची क़ुदरती जगह पर बनाया गया था, ताकि सैलाब से बचा रहे।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"painting of an ancient city street with houses, wells and people seen from far\", \"people\": true, \"stamp\": \"~40,000\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک اندازے کے مطابق، اپنے عروج پر یہاں تقریباً چالیس ہزار لوگ رہتے تھے۔",
+        "hi": "एक अंदाज़े के मुताबिक़, अपने उरूज पर यहाँ तक़रीबन चालीस हज़ार लोग रहते थे।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient brick drain running along a street with covered sections, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس کی گلیاں سیدھی تھیں، گھروں میں کنویں تھے، اور گندے پانی کے لیے نالیاں بنی تھیں۔",
+        "hi": "इसकी गलियाँ सीधी थीं, घरों में कुएँ थे, और गंदे पानी के लिए नालियाँ बनी थीं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"neat rows of ancient fired bricks in a wall, close up, side light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کے لوگ پکی اینٹیں استعمال کرتے تھے، اور تقریباً ہر اینٹ ایک ہی ناپ کی ہوتی تھی۔",
+        "hi": "यहाँ के लोग पक्की ईंटें इस्तेमाल करते थे, और तक़रीबन हर ईंट एक ही नाप की होती थी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient round brick well with worn edges, top down view, soft light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سوچیں، اس زمانے میں دنیا کے بہت سے حصوں میں ایسا انتظام کسی نے سوچا بھی نہیں تھا۔",
+        "hi": "सोचें, उस ज़माने में दुनिया के बहुत से हिस्सों में ऐसा इंतज़ाम किसी ने सोचा भी नहीं था।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "بڑا تالاب",
+    "mood": "warm",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"large rectangular ancient brick pool with steps going down, sunlight, no people\", \"people\": false, \"label\": \"گریٹ باتھ\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں ایک مشہور تالاب ہے، جسے گریٹ باتھ کہا جاتا ہے۔",
+        "hi": "यहाँ एक मशहूर तालाब है, जिसे ग्रेट बाथ कहा जाता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "27.56,68.21",
+        "لاڑکانہ",
+        "PAK",
+        "سکھر@27.70,68.86",
+        "کراچی@24.86,67.01",
+        "موئن جو دڑو@27.33,68.14"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تقریباً بارہ میٹر لمبا، سات میٹر چوڑا، اور ڈھائی میٹر گہرا ہے۔",
+        "hi": "यह तक़रीबन बारह मीटर लंबा, सात मीटर चौड़ा, और ढाई मीटर गहरा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"close up of tightly laid ancient bricks with dark sealing layer between them\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پانی نہ رسے، اس کے لیے اینٹوں کے نیچے تارکول کی تہہ لگائی گئی تھی۔",
+        "hi": "पानी न रिसे, इसके लिए ईंटों के नीचे तारकोल की तह लगाई गई थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient pool steps with long shadows at sunset, quiet mood\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ماہرین کا خیال ہے کہ یہ شاید رسمی غسل کے لیے استعمال ہوتا تھا، مگر یہ بات پکی نہیں۔",
+        "hi": "माहिरीन का ख़याल है कि यह शायद रस्मी ग़ुस्ल के लिए इस्तेमाल होता था, मगर यह बात पक्की नहीं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient brick steps leading down into an empty pool, low angle, warm light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس کے دونوں طرف اینٹوں کی سیڑھیاں نیچے پانی تک جاتی ہیں۔",
+        "hi": "इसके दोनों तरफ़ ईंटों की सीढ़ियाँ नीचे पानी तक जाती हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"maze of ancient brick room foundations seen from above, aerial\", \"people\": false, \"stamp\": \"78 rooms\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پاس ہی اٹھہتر کمروں کی ایک عمارت ہے، جسے کالج ہال کہا جاتا ہے۔",
+        "hi": "पास ही अठहत्तर कमरों की एक इमारत है, जिसे कॉलेज हॉल कहा जाता है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "دریافت کی کہانی",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"large earthen mound in a flat plain with a small ruin on top, morning haze\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ہزاروں سال تک یہ شہر مٹی کے نیچے دبا رہا۔",
+        "hi": "हज़ारों साल तक यह शहर मिट्टी के नीचे दबा रहा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"1920s archaeologist seen from behind with a hat looking at a mound, sepia photograph look\", \"people\": true, \"stamp\": \"1922\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر انیس سو بائیس میں ایک ماہر آثار آر ڈی بینرجی نے یہاں اس کے آثار پہچانے۔",
+        "hi": "फिर उन्नीस सौ बाईस में एक माहिर ए आसार आर डी बैनर्जी ने यहाँ इसके आसार पहचाने।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old office desk with maps, a typewriter and survey reports, sepia, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "وہ آرکیالوجیکل سروے آف انڈیا کے لیے کام کر رہے تھے، مگر جلد ہی ان کا تبادلہ ہو گیا، اور کام دوسروں کو سونپ دیا گیا۔",
+        "hi": "वह आर्कियोलॉजिकल सर्वे ऑफ़ इंडिया के लिए काम कर रहे थे, मगर जल्द ही उनका तबादला हो गया, और काम दूसरों को सौंप दिया गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old photograph look of workers seen from far digging long trenches at a ruin\", \"people\": true, \"stamp\": \"1926–1931\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بعد میں انیس سو چھبیس سے انیس سو اکتیس تک یہاں بڑی کھدائی ہوئی۔",
+        "hi": "बाद में उन्नीस सौ छब्बीस से उन्नीस सौ इकत्तीस तक यहाँ बड़ी खुदाई हुई।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"museum glass case with small ancient bronze and clay artifacts under soft spotlight\", \"people\": false, \"stamp\": \"10.5 cm\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو چھبیس میں یہاں سے کانسی کی ایک چھوٹی سی مورت ملی، جسے ڈانسنگ گرل کہا جاتا ہے۔ یہ صرف ساڑھے دس سینٹی میٹر اونچی ہے۔",
+        "hi": "उन्नीस सौ छब्बीस में यहाँ से काँसे की एक छोटी सी मूरत मिली, जिसे डांसिंग गर्ल कहा जाता है। यह सिर्फ़ साढ़े दस सेंटीमीटर ऊँची है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"grand museum hall with display cases and soft lighting, no people\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج یہ مورت سرحد پار دہلی کے نیشنل میوزیم میں رکھی ہے۔",
+        "hi": "आज यह मूरत सरहद पार दिल्ली के नेशनल म्यूज़ियम में रखी है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient ruins with a heritage plaque in the foreground, daylight\", \"people\": false, \"label\": \"UNESCO\", \"stamp\": \"1980\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو اسی میں یونیسکو نے موئن جو دڑو کو عالمی ورثہ قرار دیا۔",
+        "hi": "उन्नीस सौ अस्सी में यूनेस्को ने मोहन जो दड़ो को आलमी विरसा क़रार दिया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"white salt crust on old crumbling bricks, macro, side light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ان اینٹوں کو نمک، بارش اور وقت سے بچانا ایک بڑا چیلنج ہے۔",
+        "hi": "आज इन ईंटों को नमक, बारिश और वक़्त से बचाना एक बड़ा चैलेंज है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "نہریں اور چاول",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"canal water flowing between green rice paddies, aerial, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "لاڑکانہ کی زندگی پانی سے جڑی ہے۔",
+        "hi": "लाड़काना की ज़िंदगी पानी से जुड़ी है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "27.56,68.21",
+        "لاڑکانہ",
+        "PAK",
+        "سکھر@27.70,68.86",
+        "کراچی@24.86,67.01",
+        "موئن جو دڑو@27.33,68.14"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو اکتیس بتیس میں سکھر بیراج بننے کے بعد، شہر کے مغرب میں دادو کینال اور مشرق میں رائس کینال بہنے لگی۔",
+        "hi": "उन्नीस सौ इकत्तीस बत्तीस में सक्खर बैराज बनने के बाद, शहर के मग़रिब में दादू कैनाल और मशरिक़ में राइस कैनाल बहने लगी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"farmers seen from far planting rice seedlings in flooded fields, sunny\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "رائس کینال کا پانی گرمیوں میں چاول کے کھیتوں کو جاتا ہے۔",
+        "hi": "राइस कैनाल का पानी गर्मियों में चावल के खेतों को जाता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"close up of long rice grains pouring from hands into a basket\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ شہر اپنے چاول کے لیے مشہور رہا ہے۔ پرانی کتابوں میں یہاں کے سگداسی چاول کا ذکر ملتا ہے۔",
+        "hi": "यह शहर अपने चावल के लिए मशहूर रहा है। पुरानी किताबों में यहाँ के सुगदासी चावल का ज़िक्र मिलता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"polluted canal with foam and plastic near a town edge, grey light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مگر ایک رپورٹ کے مطابق آج شہر کا گندا پانی بھی اس نہر میں جا رہا ہے، جو صحت کے لیے خطرہ ہے۔",
+        "hi": "मगर एक रिपोर्ट के मुताबिक़ आज शहर का गंदा पानी भी इस नहर में जा रहा है, जो सेहत के लिए ख़तरा है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "امرود کا شہر",
+    "mood": "festive",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"pile of green and yellow guavas in a market basket, close up, warm light\", \"people\": false, \"label\": \"امرود\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور لاڑکانہ کی ایک اور میٹھی پہچان ہے، امرود۔",
+        "hi": "और लाड़काना की एक और मीठी पहचान है, अमरूद।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"guava orchard with fruit hanging on branches, morning sun\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کے امرود اور بیر ملک بھر میں مشہور ہیں، اور ضلع ہر سال ہزاروں ٹن پھل اگاتا ہے۔",
+        "hi": "यहाँ के अमरूद और बेर मुल्क भर में मशहूर हैं, और ज़िला हर साल हज़ारों टन फल उगाता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"roadside cart with sliced guavas sprinkled with red chili and salt, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سردیوں میں سڑک کنارے ٹھیلوں پر امرود نمک اور مرچ کے ساتھ بکتے ہیں۔",
+        "hi": "सर्दियों में सड़क किनारे ठेलों पर अमरूद नमक और मिर्च के साथ बिकते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"workers seen from behind carrying crates of guavas out of an orchard, morning\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بہت سے گھرانوں کا روزگار انہی باغوں سے جڑا ہے، توڑنے والوں سے لے کر منڈی تک۔",
+        "hi": "बहुत से घरानों का रोज़गार इन्हीं बाग़ों से जुड़ा है, तोड़ने वालों से ले कर मंडी तक।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"close up of a damaged guava with small holes on a branch\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مگر حالیہ برسوں میں پھل کی مکھی نے باغوں کو کافی نقصان پہنچایا ہے، اور کسان پریشان ہیں۔",
+        "hi": "मगर हालिया बरसों में फल की मक्खी ने बाग़ों को काफ़ी नुक़सान पहुँचाया है, और किसान परेशान हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "آج کا لاڑکانہ",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town square with flags on poles and buildings, afternoon, people seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بیسویں صدی میں لاڑکانہ ملکی سیاست کا ایک اہم مرکز بنا، کیونکہ کئی بڑے سیاسی رہنماؤں کا تعلق اسی ضلع سے رہا ہے۔",
+        "hi": "बीसवीं सदी में लाड़काना मुल्की सियासत का एक अहम मरकज़ बना, क्योंकि कई बड़े सियासी रहनुमाओं का तअल्लुक़ इसी ज़िले से रहा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old medical college building with arches and trees, morning\", \"people\": false, \"stamp\": \"1973\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بیس اپریل انیس سو تہتر کو یہاں چانڈکا میڈیکل کالج کھلا، جو سندھ کا چوتھا میڈیکل کالج تھا۔",
+        "hi": "बीस अप्रैल उन्नीस सौ तिहत्तर को यहाँ चांडका मेडिकल कॉलेज खुला, जो सिंध का चौथा मेडिकल कॉलेज था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"medical students seen from behind walking into a university building with white coats\", \"people\": true, \"stamp\": \"2008\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار آٹھ میں اسے میڈیکل یونیورسٹی کا درجہ مل گیا۔",
+        "hi": "दो हज़ार आठ में इसे मेडिकल यूनिवर्सिटी का दर्जा मिल गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "27.56,68.21",
+        "لاڑکانہ",
+        "PAK",
+        "سکھر@27.70,68.86",
+        "کراچی@24.86,67.01",
+        "موئن جو دڑو@27.33,68.14"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار پانچ میں ضلع لاڑکانہ کو تقسیم کر کے قمبر شہدادکوٹ کا نیا ضلع بنایا گیا۔",
+        "hi": "दो हज़ार पाँच में ज़िला लाड़काना को तक़सीम कर के क़म्बर शहदादकोट का नया ज़िला बनाया गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"stethoscope and textbooks on a desk by a window, soft light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج یہاں سندھ کے بہت سے علاقوں سے طالب علم ڈاکٹر بننے آتے ہیں۔",
+        "hi": "आज यहाँ सिंध के बहुत से इलाक़ों से तालिब इल्म डॉक्टर बनने आते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small airport runway in a flat green plain with a plane landing, sunny\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور شہر کے پاس ہی موئن جو دڑو کا ہوائی اڈہ ہے، جہاں سے سیاح اس پرانے شہر کو دیکھنے آتے ہیں۔",
+        "hi": "और शहर के पास ही मोहन जो दड़ो का हवाई अड्डा है, जहाँ से सय्याह इस पुराने शहर को देखने आते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ لاڑکانہ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient ruins at golden hour with long shadows and a modern town far behind\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جو دنیا کے سب سے پرانے شہروں میں سے ایک کا پڑوسی ہے۔",
+        "hi": "एक शहर जो दुनिया के सबसे पुराने शहरों में से एक का पड़ोसी है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"rice fields glowing at sunset with a canal reflecting the sky\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جہاں نہریں چاول اگاتی ہیں، اور باغوں میں امرود پکتے ہیں۔",
+        "hi": "जहाँ नहरें चावल उगाती हैं, और बाग़ों में अमरूद पकते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town lights at dusk with palm trees silhouetted, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا لاڑکانہ۔",
+        "hi": "यह था लाड़काना।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"road between rice fields at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 19,
+  "category": "Pakistan",
+  "words": 884,
+  "minutes": 7.1
+ },
  "7": {
   "title": "Multan ki Sair: Auliya, Aam aur Garmi | ملتان کی سیر: اولیاء، آم اور گرمی",
   "title_ur": "ملتان کی سیر: اولیاء، آم اور گرمی",
