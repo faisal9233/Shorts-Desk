@@ -10684,6 +10684,308 @@
   "words": 329,
   "minutes": 2.6
  },
+ "147": {
+  "title": "Daharki ki Sair: Khaad ka Shehar | ڈہرکی کی سیر: کھاد کا شہر",
+  "title_ur": "ڈہرکی کی سیر: کھاد کا شہر",
+  "thumb_ur": "ڈہرکی",
+  "place": "Daharki, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Daharki (2023: 90,177)",
+    "url": "https://en.wikipedia.org/wiki/Daharki"
+   },
+   {
+    "name": "Wikipedia, Engro Fertilizers (1957 gas; 1965 plant; EnVen 2007–2011)",
+    "url": "https://en.wikipedia.org/wiki/Engro_Fertilizers"
+   },
+   {
+    "name": "Global Energy Monitor, Engro Fertilisers Daharki Ammonia Plant",
+    "url": "https://www.gem.wiki/Engro_Fertilisers_Daharki_Ammonia_Plant"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "کھاد کا شہر",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"large fertilizer plant with towers among green fields, dusk lights\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سندھ کے کھیتوں کے بیچ اونچے ٹاور، پائپوں کا جال، اور رات کو روشنیوں کا ایک شہر۔",
+        "hi": "सिंध के खेतों के बीच ऊँचे टावर, पाइपों का जाल, और रात को रौशनियों का एक शहर।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"bags of urea fertilizer stacked in a warehouse\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں بننے والی کھاد ملک بھر کے کھیتوں میں جاتی ہے۔",
+        "hi": "यहाँ बनने वाली खाद मुल्क भर के खेतों में जाती है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town near an industrial plant, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے ڈہرکی کی سیر پر۔",
+        "hi": "आज हम चलेंगे डहरकी की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "28.05,69.70",
+        "ڈہرکی",
+        "PAK",
+        "گھوٹکی@28.01,69.32",
+        "رحیم یار خان@28.42,70.30",
+        "میرپور ماتھیلو@28.02,69.55"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ڈہرکی سندھ کے ضلع گھوٹکی کا ایک شہر اور تعلقہ ہے۔",
+        "hi": "डहरकी सिंध के ज़िले घोटकी का एक शहर और तअल्लुक़ा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"90,177\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً نوے ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन नब्बे हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "28.05,69.70",
+        "ڈہرکی",
+        "PAK",
+        "گھوٹکی@28.01,69.32",
+        "رحیم یار خان@28.42,70.30",
+        "میرپور ماتھیلو@28.02,69.55"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، گھوٹکی کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, घोटकी की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "گیس سے کھاد تک",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old drilling rig, sepia\", \"people\": false, \"stamp\": \"1957\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو ستاون میں ڈہرکی کے قریب اس علاقے کے سب سے بڑے گیس کے ذخیرے ملے۔",
+        "hi": "उन्नीस सौ सत्तावन में डहरकी के क़रीब इस इलाक़े के सबसे बड़े गैस के ज़ख़ीरे मिले।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"1960s industrial plant, sepia\", \"people\": false, \"stamp\": \"1965 · 173,000 t\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو پینسٹھ میں اسی گیس پر یہاں ایک یوریا کھاد کا کارخانہ لگا، جو سالانہ تقریباً ایک لاکھ تہتر ہزار ٹن بناتا تھا۔",
+        "hi": "उन्नीस सौ पैंसठ में इसी गैस पर यहाँ एक यूरिया खाद का कारख़ाना लगा, जो सालाना तक़रीबन एक लाख तिहत्तर हज़ार टन बनाता था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"fertilizer plant entrance\", \"people\": false, \"label\": \"Engro Fertilizers\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ کمپنی آج اینگرو فرٹیلائزرز کہلاتی ہے۔",
+        "hi": "यह कंपनी आज एंग्रो फ़र्टिलाइज़र्ज़ कहलाती है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"modern ammonia plant towers, aerial\", \"people\": false, \"stamp\": \"2011 · $1.1bn\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار سات میں یہاں ایک نیا بڑا پلانٹ بننا شروع ہوا، جو دو ہزار گیارہ میں تقریباً ایک ارب دس کروڑ ڈالر میں مکمل ہوا۔",
+        "hi": "दो हज़ार सात में यहाँ एक नया बड़ा प्लांट बनना शुरू हुआ, जो दो हज़ार ग्यारह में तक़रीबन एक अरब दस करोड़ डॉलर में मुकम्मल हुआ।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"conveyor belts carrying white granules\", \"people\": false, \"stamp\": \"1.3 million t\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس کی سالانہ گنجائش تقریباً تیرہ لاکھ ٹن یوریا ہے۔",
+        "hi": "इसकी सालाना गुंजाइश तक़रीबन तेरह लाख टन यूरिया है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "کھیت اور کارخانہ",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"fields with a factory in the distance, farmers seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کارخانوں کے ارد گرد آج بھی گندم، کپاس اور گنے کے کھیت ہیں۔",
+        "hi": "कारख़ानों के इर्द गिर्द आज भी गेहूँ, कपास और गन्ने के खेत हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"train passing near a highway\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور قومی شاہراہ اور ریلوے دونوں یہاں سے گزرتے ہیں۔",
+        "hi": "और क़ौमी शाहराह और रेलवे दोनों यहाँ से गुज़रते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ ڈہرکی",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"plant lights at night\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جو گیس کو کھاد میں، اور کھاد کو اناج میں بدلتا ہے۔",
+        "hi": "एक शहर जो गैस को खाद में, और खाद को अनाज में बदलता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا ڈہرکی۔",
+        "hi": "यह था डहरकी।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"highway at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 147,
+  "category": "Pakistan",
+  "words": 206,
+  "minutes": 1.6
+ },
  "73": {
   "title": "Dajal ki Sair: Paharon ka Daman | داجل کی سیر: پہاڑوں کا دامن",
   "title_ur": "داجل کی سیر: پہاڑوں کا دامن",
@@ -14396,6 +14698,303 @@
   "category": "Pakistan",
   "words": 704,
   "minutes": 5.6
+ },
+ "148": {
+  "title": "Dinga ki Sair: Deen Gah se Dinga Tak | ڈنگہ کی سیر: دین گاہ سے ڈنگہ تک",
+  "title_ur": "ڈنگہ کی سیر: دین گاہ سے ڈنگہ تک",
+  "thumb_ur": "ڈنگہ",
+  "place": "Dinga, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Dinga (16th century; Deen-gah; 1947; union councils)",
+    "url": "https://en.wikipedia.org/wiki/Dinga"
+   },
+   {
+    "name": "CityPopulation.de, Dinga (1998–2017)",
+    "url": "https://citypopulation.de/en/pakistan/punjab/gujrat/7090203__dinga/"
+   },
+   {
+    "name": "Wikivoyage, Dinga",
+    "url": "https://en.wikivoyage.org/wiki/Dinga"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "نام کی کہانی",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old signboard with faded letters, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کچھ شہروں کے نام وقت کے ساتھ بدل جاتے ہیں۔ ایک لفظ، جو بولتے بولتے کچھ اور بن جاتا ہے۔",
+        "hi": "कुछ शहरों के नाम वक़्त के साथ बदल जाते हैं। एक लफ़्ज़, जो बोलते बोलते कुछ और बन जाता है।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small punjab town street, people seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ بھی ایسا ہی ایک قصبہ ہے۔",
+        "hi": "यह भी ऐसा ही एक क़स्बा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town among green fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے ڈنگہ کی سیر پر۔",
+        "hi": "आज हम चलेंगे डिंगा की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.64,73.72",
+        "ڈنگہ",
+        "PAK",
+        "کھاریاں@32.81,73.86",
+        "گجرات@32.57,74.08",
+        "منڈی بہاؤالدین@32.59,73.49"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ڈنگہ پنجاب کے ضلع گجرات کی تحصیل کھاریاں کا ایک قصبہ ہے۔",
+        "hi": "डिंगा पंजाब के ज़िले गुजरात की तहसील खारियाँ का एक क़स्बा है।"
+       },
+       {
+        "ur": "انتظامی طور پر یہ دو یونین کونسلوں، ڈنگہ ایک اور ڈنگہ دو، میں بٹا ہے۔",
+        "hi": "इंतिज़ामी तौर पर यह दो यूनियन काउंसिलों, डिंगा एक और डिंगा दो, में बंटा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"2017: 50,793\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار سترہ کی مردم شماری میں اس کی آبادی تقریباً اکاون ہزار تھی۔",
+        "hi": "दो हज़ार सत्रह की मर्दुम शुमारी में इसकी आबादी तक़रीबन इक्यावन हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.64,73.72",
+        "ڈنگہ",
+        "PAK",
+        "کھاریاں@32.81,73.86",
+        "گجرات@32.57,74.08",
+        "منڈی بہاؤالدین@32.59,73.49"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو اٹھانوے میں یہ تقریباً چونتیس ہزار تھی۔",
+        "hi": "उन्नीस सौ अट्ठानवे में यह तक़रीबन चौंतीस हज़ार थी।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "تاریخ",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"village founding scene, painting style\", \"people\": false, \"stamp\": \"16th century\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کہا جاتا ہے کہ یہ قصبہ سولہویں صدی میں بسا۔",
+        "hi": "कहा जाता है कि यह क़स्बा सोलहवीं सदी में बसा।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old mosque minaret in a small town\", \"people\": false, \"label\": \"دین گاہ → ڈنگہ\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک روایت کے مطابق اس کا پرانا نام دین گاہ تھا، یعنی دین کی جگہ۔",
+        "hi": "एक रिवायत के मुताबिक़ इसका पुराना नाम दीन गाह था, यानी दीन की जगह।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old colonial map, sepia\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انگریزوں نے اسے جس طرح لکھا، وہی سرکاری نام بن گیا۔",
+        "hi": "अंग्रेज़ों ने इसे जिस तरह लिखा, वही सरकारी नाम बन गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"railway station with crowds seen from far, sepia\", \"people\": true, \"stamp\": \"1947\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "تقسیم سے پہلے یہ مختلف مذاہب کے لوگوں کا قصبہ تھا۔ انیس سو سینتالیس کے بعد یہاں کے ہندو اور سکھ چلے گئے، اور ہندوستان سے آنے والے مسلمان بسے۔",
+        "hi": "तक़सीम से पहले यह मुख़्तलिफ़ मज़ाहिब के लोगों का क़स्बा था। उन्नीस सौ सैंतालीस के बाद यहाँ के हिंदू और सिख चले गए, और हिंदुस्तान से आने वाले मुसलमान बसे।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "آج کا ڈنگہ",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"rice fields with farmers seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ڈنگہ آس پاس کے گاؤں کا بازار ہے، اور کھیتوں میں گندم اور چاول اگتے ہیں۔",
+        "hi": "आज डिंगा आस पास के गाँव का बाज़ार है, और खेतों में गेहूँ और चावल उगते हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.64,73.72",
+        "ڈنگہ",
+        "PAK",
+        "کھاریاں@32.81,73.86",
+        "گجرات@32.57,74.08",
+        "منڈی بہاؤالدین@32.59,73.49"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، اسی تحصیل کے شہر کھاریاں کی سیر ہم پہلے کر چکے ہیں۔ لٹل ناروے۔",
+        "hi": "याद रहे, इसी तहसील के शहर खारियाँ की सैर हम पहले कर चुके हैं। लिटिल नॉर्वे।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ ڈنگہ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"fields at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک قصبہ جس کا نام بدلا، لوگ بدلے، لیکن کھیت وہی رہے۔",
+        "hi": "एक क़स्बा जिसका नाम बदला, लोग बदले, लेकिन खेत वही रहे।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا ڈنگہ۔",
+        "hi": "यह था डिंगा।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 148,
+  "category": "Pakistan",
+  "words": 210,
+  "minutes": 1.7
  },
  "138": {
   "title": "Dipalpur ki Sair: Do Hazaar Saal ka Shehar | دیپالپور کی سیر: دو ہزار سال کا شہر",
