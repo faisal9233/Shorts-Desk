@@ -25705,6 +25705,285 @@
   "words": 590,
   "minutes": 4.7
  },
+ "203": {
+  "title": "Hadali ki Sair: Khushab ke Khet | ہڈالی کی سیر: خوشاب کے کھیت",
+  "title_ur": "ہڈالی کی سیر: خوشاب کے کھیت",
+  "thumb_ur": "ہڈالی",
+  "place": "Hadali, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, List of towns in Punjab, Pakistan by population (Hadali 2017/2023)",
+    "url": "https://en.wikipedia.org/wiki/List_of_towns_in_Punjab,_Pakistan_by_population"
+   },
+   {
+    "name": "Wikipedia, Hadali (union councils; British period)",
+    "url": "https://en.wikipedia.org/wiki/Hadali"
+   },
+   {
+    "name": "WordDisk, Hadali (Rajputs; crops)",
+    "url": "https://worddisk.com/wiki/Hadali"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "جہلم کے کنارے",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"flat farmland with distant low hills, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ضلع خوشاب کے میدان۔ ایک طرف دریائے جہلم، دوسری طرف دور نمک کے پہاڑ۔",
+        "hi": "ज़िला ख़ुशाब के मैदान। एक तरफ़ दरियाए जेहलम, दूसरी तरफ़ दूर नमक के पहाड़।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town among sugarcane fields\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ان کھیتوں کے بیچ ایک قصبہ ہے۔",
+        "hi": "इन खेतों के बीच एक क़स्बा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town among green fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے ہڈالی کی سیر پر۔",
+        "hi": "आज हम चलेंगे हडाली की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.30,72.19",
+        "ہڈالی",
+        "PAK",
+        "خوشاب@32.30,72.35",
+        "جوہرآباد@32.29,72.43",
+        "سرگودھا@32.08,72.67"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ہڈالی پنجاب کے ضلع خوشاب کا ایک قصبہ ہے، جو دو یونین کونسلوں میں بٹا ہے۔",
+        "hi": "हडाली पंजाब के ज़िले ख़ुशाब का एक क़स्बा है, जो दो यूनियन काउंसिलों में बंटा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy small bazaar, people seen from far\", \"people\": true, \"stamp\": \"45,302\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً پینتالیس ہزار تین سو تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन पैंतालीस हज़ार तीन सौ थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.30,72.19",
+        "ہڈالی",
+        "PAK",
+        "خوشاب@32.30,72.35",
+        "جوہرآباد@32.29,72.43",
+        "سرگودھا@32.08,72.67"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دلچسپ بات یہ ہے کہ دو ہزار سترہ میں یہ تقریباً ساڑھے تریپن ہزار گنی گئی تھی۔ یعنی گنتی میں کمی آئی۔",
+        "hi": "दिलचस्प बात यह है कि दो हज़ार सत्रह में यह तक़रीबन साढ़े तिरपन हज़ार गिनी गई थी। यानी गिनती में कमी आई।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خوشاب کا علاقہ",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old village houses with wooden doors\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق یہاں کے کچھ پرانے خاندان ہندوستان سے آ کر بسنے والے راجپوت ہیں۔",
+        "hi": "एक ज़रिये के मुताबिक़ यहाँ के कुछ पुराने ख़ानदान हिंदुस्तान से आ कर बसने वाले राजपूत हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old colonial road with a canal, sepia\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انگریز دور میں اس پورے علاقے کی آبادی اور اہمیت بڑھی۔",
+        "hi": "अंग्रेज़ दौर में इस पूरे इलाक़े की आबादी और अहमियत बढ़ी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.30,72.19",
+        "ہڈالی",
+        "PAK",
+        "خوشاب@32.30,72.35",
+        "جوہرآباد@32.29,72.43",
+        "سرگودھا@32.08,72.67"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، خوشاب اور جوہرآباد کی طرف کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, ख़ुशाब और जौहराबाद की तरफ़ की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "گنا، گندم اور چاول",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"sugarcane harvest, farmers seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ہڈالی کی زندگی کھیتی سے چلتی ہے۔ یہاں کی بڑی فصلیں گنا، گندم اور چاول ہیں۔",
+        "hi": "हडाली की ज़िंदगी खेती से चलती है। यहाँ की बड़ी फ़सलें गन्ना, गेहूँ और चावल हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"line of tractor trolleys loaded with sugarcane\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گنے کے موسم میں ٹرالیاں قطار میں ملوں کی طرف جاتی ہیں۔",
+        "hi": "गन्ने के मौसम में ट्रालियाँ क़तार में मिलों की तरफ़ जाती हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ ہڈالی",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"fields at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک قصبہ جو اپنے کھیتوں اور اپنے لوگوں سے پہچانا جاتا ہے۔",
+        "hi": "एक क़स्बा जो अपने खेतों और अपने लोगों से पहचाना जाता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا ہڈالی۔",
+        "hi": "यह था हडाली।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 203,
+  "category": "Pakistan",
+  "words": 179,
+  "minutes": 1.4
+ },
  "57": {
   "title": "Hafizabad ki Sair: Chawalon ka Shehar | حافظ آباد کی سیر: چاولوں کا شہر",
   "title_ur": "حافظ آباد کی سیر: چاولوں کا شہر",
@@ -80831,6 +81110,288 @@
   "category": "Pakistan",
   "words": 251,
   "minutes": 2.0
+ },
+ "204": {
+  "title": "Sillanwali ki Sair: Sunehre Haath | سلانوالی کی سیر: سنہرے ہاتھ",
+  "title_ur": "سلانوالی کی سیر: سنہرے ہاتھ",
+  "thumb_ur": "سلانوالی",
+  "place": "Sillanwali, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Express Tribune, The golden hands of Sillanwali (2020)",
+    "url": "https://tribune.com.pk/story/2184303/golden-hands-sillanwali"
+   },
+   {
+    "name": "Dawn, High-cost power takes its toll on handicraft business",
+    "url": "https://www.dawn.com/news/1494252/high-cost-power-takes-its-toll-on-handicraft-business"
+   },
+   {
+    "name": "Wikipedia, Sillanwali (2023: 49,311; 37 km)",
+    "url": "https://en.wikipedia.org/wiki/Sillanwali"
+   },
+   {
+    "name": "Wikipedia, Sillanwali Tehsil (16 union councils)",
+    "url": "https://en.wikipedia.org/wiki/Sillanwali_Tehsil"
+   },
+   {
+    "name": "CityPopulation.de, Sillanwali tehsil (2023: 385,887)",
+    "url": "https://www.citypopulation.de/en/pakistan/punjab/admin/sargodha/73002__sillanwali"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "سنہرے ہاتھ",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"wooden bowl turning on a lathe, hands only, close up, morning light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "لکڑی کا ایک ٹکڑا۔ خراد پر گھومتا ہے، اور ایک کاریگر کے ہاتھ اسے ایک خوبصورت پیالے میں بدل دیتے ہیں۔",
+        "hi": "लकड़ी का एक टुकड़ा। ख़राद पर घूमता है, और एक कारीगर के हाथ उसे एक ख़ूबसूरत प्याले में बदल देते हैं।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"carved wooden crafts packed in boxes\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ پیالہ پھر سمندر پار کسی دوسرے ملک کے گھر میں پہنچتا ہے۔",
+        "hi": "यह प्याला फिर समंदर पार किसी दूसरे मुल्क के घर में पहुँचता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town among fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے سلانوالی کی سیر پر۔",
+        "hi": "आज हम चलेंगे सिलानवाली की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "31.83,72.54",
+        "سلانوالی",
+        "PAK",
+        "سرگودھا@32.08,72.67",
+        "فاروکہ@31.89,72.41",
+        "جھنگ@31.27,72.32"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سلانوالی پنجاب کے ضلع سرگودھا کا ایک شہر اور تحصیل کا صدر مقام ہے، سرگودھا شہر سے تقریباً سینتیس کلومیٹر۔",
+        "hi": "सिलानवाली पंजाब के ज़िले सरगोधा का एक शहर और तहसील का सदर मक़ाम है, सरगोधा शहर से तक़रीबन सैंतीस किलोमीटर।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"49,311\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً انچاس ہزار تین سو تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन उनचास हज़ार तीन सौ थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages among fields, aerial\", \"people\": false, \"stamp\": \"385,887\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پوری تحصیل سولہ یونین کونسلوں میں بٹی ہے، اور اس کی آبادی تقریباً تین لاکھ چھیاسی ہزار ہے۔",
+        "hi": "पूरी तहसील सोलह यूनियन काउंसिलों में बंटी है, और इसकी आबादी तक़रीबन तीन लाख छियासी हज़ार है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "لکڑی کا کام",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"workshop with carved wooden items on shelves\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سلانوالی لکڑی کے دستکاری کے کام کے لیے مشہور ہے۔ ایک صنعت کار کے مطابق یہ کام پاکستان بننے کے وقت سے یہاں ہو رہا ہے۔",
+        "hi": "सिलानवाली लकड़ी के दस्तकारी के काम के लिए मशहूर है। एक सनअतकार के मुताबिक़ यह काम पाकिस्तान बनने के वक़्त से यहाँ हो रहा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"craftsmen seen from behind working in a wood workshop\", \"people\": true, \"stamp\": \"10,000+ · ~100\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایکسپریس ٹریبیون کے مطابق یہاں دس ہزار سے زیادہ لوگوں کا روزگار اسی کام سے جڑا ہے، اور تقریباً سو چھوٹے بڑے کارخانے ہیں۔",
+        "hi": "एक्सप्रेस ट्रिब्यून के मुताबिक़ यहाँ दस हज़ार से ज़्यादा लोगों का रोज़गार इसी काम से जुड़ा है, और तक़रीबन सौ छोटे बड़े कारख़ाने हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"world map with lines from a small town\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کی چیزیں ملائیشیا، چین، انڈونیشیا، امارات، یورپ اور امریکہ تک جاتی ہیں۔",
+        "hi": "यहाँ की चीज़ें मलेशिया, चीन, इंडोनेशिया, इमारात, यूरोप और अमरीका तक जाती हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "مشکلیں",
+    "mood": "sad",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"dim workshop with idle lathe\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "لیکن مہنگی بجلی اور کم مزدوری نے اس کام کو مشکل بنا دیا ہے۔",
+        "hi": "लेकिन महंगी बिजली और कम मज़दूरी ने इस काम को मुश्किल बना दिया है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "31.83,72.54",
+        "سلانوالی",
+        "PAK",
+        "سرگودھا@32.08,72.67",
+        "فاروکہ@31.89,72.41",
+        "جھنگ@31.27,72.32"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، سرگودھا، کوٹ مومن اور فاروکہ کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, सरगोधा, कोट मोमिन और फ़ारूका की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ سلانوالی",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"wooden crafts glowing in sunset light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جس کے کاریگروں کے ہاتھ دنیا بھر میں پہنچتے ہیں۔",
+        "hi": "एक शहर जिसके कारीगरों के हाथ दुनिया भर में पहुँचते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا سلانوالی۔",
+        "hi": "यह था सिलानवाली।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 204,
+  "category": "Pakistan",
+  "words": 213,
+  "minutes": 1.7
  },
  "56": {
   "title": "Sinjhoro ki Sair: Registan ke Kinare | سنجھورو کی سیر: ریگستان کے کنارے",
