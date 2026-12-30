@@ -13074,6 +13074,465 @@
   "words": 590,
   "minutes": 4.7
  },
+ "57": {
+  "title": "Hafizabad ki Sair: Chawalon ka Shehar | حافظ آباد کی سیر: چاولوں کا شہر",
+  "title_ur": "حافظ آباد کی سیر: چاولوں کا شہر",
+  "thumb_ur": "حافظ آباد: باسمتی",
+  "place": "Hafizabad, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Hafizabad (2023: 318,621; Akbar-era founder; Sandal Bar; Mehdiabad)",
+    "url": "https://en.wikipedia.org/wiki/Hafizabad"
+   },
+   {
+    "name": "Wikipedia, Hafizabad District (2023: 1,319,909; district 1991/1993)",
+    "url": "https://en.wikipedia.org/wiki/Hafizabad_District"
+   },
+   {
+    "name": "CityPopulation.de, Hafizabad (2017: 245,751)",
+    "url": "https://www.citypopulation.de/en/pakistan/punjab/hafizabad/7100102__hafizabad"
+   },
+   {
+    "name": "District Government Hafizabad, Our history",
+    "url": "https://hafizabad.punjab.gov.pk/node/70"
+   },
+   {
+    "name": "MC Hafizabad, History (Hafiz Meerak; Akbarabad)",
+    "url": "https://mchafizabad.lgpunjab.org.pk/about-us/history/"
+   },
+   {
+    "name": "Punjab Police, Hafizabad district history (dervish legend)",
+    "url": "https://Punjabpolice.Gov.Pk/system/files/Hafizabad%202023-24.pdf"
+   },
+   {
+    "name": "District Government Hafizabad, Natural resources (rice varieties)",
+    "url": "https://hafizabad.punjab.gov.pk/node/77"
+   },
+   {
+    "name": "Dawn, Hafizabad rice area",
+    "url": "https://dawn.com/news/1651371"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "چاولوں کا شہر",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"endless green paddy fields swaying in the wind, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گرمیوں کے آخر میں یہاں دور دور تک دھان کے کھیت لہلہاتے ہیں، اور ہوا میں باسمتی کی خوشبو ہوتی ہے۔",
+        "hi": "गर्मियों के आख़िर में यहाँ दूर दूर तक धान के खेत लहलहाते हैं, और हवा में बासमती की ख़ुशबू होती है।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"bowl of long grain basmati rice, close up, warm light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی لیے اس شہر کو چاولوں کا شہر کہا جاتا ہے۔",
+        "hi": "इसी लिए इस शहर को चावलों का शहर कहा जाता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old storyteller seen from behind with village listeners at dusk\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور اس کے نام کے پیچھے ایک نہیں، کئی کہانیاں ہیں۔",
+        "hi": "और इसके नाम के पीछे एक नहीं, कई कहानियाँ हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a city surrounded by rice fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے حافظ آباد کی سیر پر۔",
+        "hi": "आज हम चलेंगे हाफ़िज़ाबाद की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.07,73.69",
+        "حافظ آباد",
+        "PAK",
+        "گوجرانوالہ@32.16,74.19",
+        "پنڈی بھٹیاں@31.90,73.27",
+        "سرگودھا@32.08,72.67"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "حافظ آباد پنجاب کے ضلع حافظ آباد کا صدر مقام ہے، گوجرانوالہ کے مغرب میں۔",
+        "hi": "हाफ़िज़ाबाद पंजाब के ज़िले हाफ़िज़ाबाद का सदर मक़ाम है, गुजराँवाला के मग़रिब में।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy city bazaar with shops and traffic, people seen from far\", \"people\": true, \"stamp\": \"318,621\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً تین لاکھ انیس ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन तीन लाख उन्नीस हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"new housing at the edge of a city, daylight\", \"people\": false, \"stamp\": \"245,751\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار سترہ میں یہ تقریباً دو لاکھ چھیالیس ہزار تھی، یعنی چھ سال میں ستر ہزار سے زیادہ کا اضافہ۔",
+        "hi": "दो हज़ार सत्रह में यह तक़रीबन दो लाख छियालीस हज़ार थी, यानी छह साल में सत्तर हज़ार से ज़्यादा का इज़ाफ़ा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages among rice fields, aerial\", \"people\": false, \"stamp\": \"1,319,909\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پورے ضلع کی آبادی تقریباً تیرہ لاکھ بیس ہزار ہے۔",
+        "hi": "और पूरे ज़िले की आबादी तक़रीबन तेरह लाख बीस हज़ार है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.07,73.69",
+        "حافظ آباد",
+        "PAK",
+        "گوجرانوالہ@32.16,74.19",
+        "پنڈی بھٹیاں@31.90,73.27",
+        "سرگودھا@32.08,72.67"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پہلے یہ گوجرانوالہ ضلع کی ایک تحصیل تھا۔ نوے کی دہائی کے شروع میں اسے الگ ضلع بنایا گیا۔",
+        "hi": "पहले यह गुजराँवाला ज़िले की एक तहसील था। नब्बे की दहाई के शुरू में इसे अलग ज़िला बनाया गया।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "حافظ کون تھا؟",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old manuscript pages with different handwriting, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سب روایتیں اس بات پر متفق ہیں کہ شہر کا نام حافظ نام کے ایک شخص پر رکھا گیا۔ مگر وہ کون تھا، اس پر اختلاف ہے۔",
+        "hi": "सब रिवायतें इस बात पर मुत्तफ़िक़ हैं कि शहर का नाम हाफ़िज़ नाम के एक शख़्स पर रखा गया। मगर वह कौन था, इस पर इख़्तिलाफ़ है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mughal court scene painting, no face detail, rich colors\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک روایت کہتی ہے کہ وہ مغل بادشاہ اکبر کا ایک پسندیدہ درباری تھا۔",
+        "hi": "एक रिवायत कहती है कि वह मुग़ल बादशाह अकबर का एक पसंदीदा दरबारी था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"dervish seen from far offering water to travelers under a tree, painting style\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دوسری روایت ایک درویش کی ہے، جس کی مہمان نوازی سے خوش ہو کر شہر کا نام اس کے نام پر رکھا گیا۔",
+        "hi": "दूसरी रिवायत एक दरवेश की है, जिसकी मेहमान नवाज़ी से ख़ुश हो कर शहर का नाम उसके नाम पर रखा गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old herbal medicine jars on a wooden shelf, warm light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "تیسری روایت ایک حکیم حافظ میرک کی ہے، جس نے یہاں ایک بستی بسائی۔",
+        "hi": "तीसरी रिवायत एक हकीम हाफ़िज़ मीरक की है, जिसने यहाँ एक बस्ती बसाई।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town name carved on an old stone tablet, close up\", \"people\": false, \"label\": \"حافظ + آباد\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک کہانی یہ بھی ہے کہ اکبر اس قصبے کا نام اکبرآباد رکھنا چاہتا تھا، مگر حافظ آباد ہی چلا۔",
+        "hi": "एक कहानी यह भी है कि अकबर इस क़स्बे का नाम अकबराबाद रखना चाहता था, मगर हाफ़िज़ाबाद ही चला।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ساندل بار",
+    "mood": "warm",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"dry grassland with grazing cattle, painting style\", \"people\": false, \"label\": \"ساندل بار\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ علاقہ پرانے زمانے میں ساندل بار کا حصہ تھا۔",
+        "hi": "यह इलाक़ा पुराने ज़माने में सांदल बार का हिस्सा था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient army marching across plains, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کہا جاتا ہے کہ تقریباً تئیس سو سال پہلے، جب سکندر پنجاب آیا، تو یہ علاقہ خوب آباد تھا۔",
+        "hi": "कहा जाता है कि तक़रीबन तेईस सौ साल पहले, जब सिकंदर पंजाब आया, तो यह इलाक़ा ख़ूब आबाद था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ruined mound with broken bricks in a dry field\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج کے مہدی آباد کی جگہ کبھی ایک بڑا شہر تھا، جو پانی کی کمی اور حملوں کی وجہ سے ویران ہو گیا۔",
+        "hi": "आज के महदी आबाद की जगह कभी एक बड़ा शहर था, जो पानी की कमी और हमलों की वजह से वीरान हो गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"refugees seen from far arriving by train, sepia\", \"people\": true, \"stamp\": \"1947\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو سینتالیس کے بعد یہاں سے بہت سے ہندو اور سکھ بھارت چلے گئے، اور بھارت سے آنے والے مسلمان یہاں آباد ہوئے۔",
+        "hi": "उन्नीस सौ सैंतालीस के बाद यहाँ से बहुत से हिंदू और सिख भारत चले गए, और भारत से आने वाले मुसलमान यहाँ आबाद हुए।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "باسمتی",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"rice mill with sacks being loaded onto trucks\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "حافظ آباد کو چاولوں کا شہر کہا جاتا ہے، اور ایک ذریعے کے مطابق ملک کی چاول کی برآمدات کا بڑا حصہ یہیں سے جاتا ہے۔",
+        "hi": "हाफ़िज़ाबाद को चावलों का शहर कहा जाता है, और एक ज़रिये के मुताबिक़ मुल्क की चावल की बरआमदात का बड़ा हिस्सा यहीं से जाता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"different rice grains displayed in small bowls, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں باسمتی تین سو پچاسی، باسمتی تین سو چھیاسی اور سپر کرنال جیسی قسمیں اگائی جاتی ہیں۔",
+        "hi": "यहाँ बासमती तीन सौ पचासी, बासमती तीन सौ छियासी और सुपर करनाल जैसी क़िस्में उगाई जाती हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.07,73.69",
+        "حافظ آباد",
+        "PAK",
+        "گوجرانوالہ@32.16,74.19",
+        "پنڈی بھٹیاں@31.90,73.27",
+        "سرگودھا@32.08,72.67"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک رپورٹ کے مطابق ضلع میں چاول کا رقبہ دو ہزار بیس تک تین لاکھ چھیالیس ہزار ایکڑ ہو گیا تھا۔",
+        "hi": "एक रिपोर्ट के मुताबिक़ ज़िले में चावल का रक़बा दो हज़ार बीस तक तीन लाख छियालीस हज़ार एकड़ हो गया था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"farmer seen from behind looking at a damaged crop, cloudy\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مگر بیماریاں اور کم قیمتیں کبھی کبھی کسانوں کی محنت پر پانی پھیر دیتی ہیں۔",
+        "hi": "मगर बीमारियाँ और कम क़ीमतें कभी कभी किसानों की मेहनत पर पानी फेर देती हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ حافظ آباد",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"rice fields at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جس کے نام پر کئی کہانیاں ہیں، اور جس کی زمین سے دنیا بھر کی پلیٹوں تک چاول جاتا ہے۔",
+        "hi": "एक शहर जिसके नाम पर कई कहानियाँ हैं, और जिसकी ज़मीन से दुनिया भर की प्लेटों तक चावल जाता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"city at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا حافظ آباد۔",
+        "hi": "यह था हाफ़िज़ाबाद।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"road through rice fields at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 57,
+  "category": "Pakistan",
+  "words": 424,
+  "minutes": 3.4
+ },
  "10": {
   "title": "Hyderabad ki Sair: Hawaon aur Churiyon ka Shehar | حیدرآباد کی سیر: ہواؤں اور چوڑیوں کا شہر",
   "title_ur": "حیدرآباد کی سیر: ہواؤں اور چوڑیوں کا شہر",
