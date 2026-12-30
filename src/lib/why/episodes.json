@@ -13362,6 +13362,299 @@
   "words": 259,
   "minutes": 2.1
  },
+ "142": {
+  "title": "Dijkot ki Sair: Qile ke Andar Shehar | ڈجکوٹ کی سیر: قلعے کے اندر شہر",
+  "title_ur": "ڈجکوٹ کی سیر: قلعے کے اندر شہر",
+  "thumb_ur": "ڈجکوٹ",
+  "place": "Dijkot, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Dijkot (name; legends; 26 km from Faisalabad)",
+    "url": "https://en.wikipedia.org/wiki/Dijkot"
+   },
+   {
+    "name": "CityPopulation.de, Dijkot (1998–2023)",
+    "url": "https://www.citypopulation.de/en/pakistan/punjab/faisalabad/7070201__dijkot"
+   },
+   {
+    "name": "Graana, Dijkot: An Agriculture City of Punjab",
+    "url": "https://graana.com/blog/dijkot-an-agriculture-city-of-punjab"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "قلعے کے اندر شہر",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"road through flat green farmland with a small town ahead, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "فیصل آباد سے سمندری کی طرف جاتی سڑک پر ایک قصبہ ہے، جس کے نام کا مطلب ہی قلعہ بتایا جاتا ہے۔",
+        "hi": "फ़ैसलाबाद से समुंदरी की तरफ़ जाती सड़क पर एक क़स्बा है, जिसके नाम का मतलब ही क़िला बताया जाता है।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old mud fort walls, painting style\", \"people\": false, \"label\": \"کوٹ = قلعہ\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "قلعے کے اندر کا شہر۔",
+        "hi": "क़िले के अंदर का शहर।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a small town among fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے ڈجکوٹ کی سیر پر۔",
+        "hi": "आज हम चलेंगे डिजकोट की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "31.22,72.99",
+        "ڈجکوٹ",
+        "PAK",
+        "فیصل آباد@31.42,73.08",
+        "سمندری@31.06,72.95",
+        "جڑانوالہ@31.34,73.43"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ڈجکوٹ پنجاب کے ضلع فیصل آباد میں، فیصل آباد سے تقریباً چھبیس کلومیٹر دور ہے۔",
+        "hi": "डिजकोट पंजाब के ज़िले फ़ैसलाबाद में, फ़ैसलाबाद से तक़रीबन छब्बीस किलोमीटर दूर है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"96,934\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً ستانوے ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन सत्तानवे हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "31.22,72.99",
+        "ڈجکوٹ",
+        "PAK",
+        "فیصل آباد@31.42,73.08",
+        "سمندری@31.06,72.95",
+        "جڑانوالہ@31.34,73.43"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار سترہ میں یہ تقریباً چالیس ہزار تھی، اور انیس سو اٹھانوے میں تقریباً تئیس ہزار۔",
+        "hi": "दो हज़ार सत्रह में यह तक़रीबन चालीस हज़ार थी, और उन्नीस सौ अट्ठानवे में तक़रीबन तेईस हज़ार।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"new houses at the edge of a town\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یعنی پچیس سال میں چار گنا سے زیادہ۔",
+        "hi": "यानी पच्चीस साल में चार गुना से ज़्यादा।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "پرانی روایتیں",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient warriors seen from far, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کہا جاتا ہے کہ اس کا نام ایک جنگجو قبیلے سے آیا، اور یہ کبھی ریاست ڈجکوٹ کہلاتا تھا۔",
+        "hi": "कहा जाता है कि इसका नाम एक जंगजू क़बीले से आया, और यह कभी रियासत डिजकोट कहलाता था।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient army on plains, painting style\", \"people\": false, \"stamp\": \"~2,300 سال\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک روایت کے مطابق تقریباً تئیس سو سال پہلے سکندر کی فوج کے ایک سالار نے یہاں حملہ کیا تھا۔",
+        "hi": "एक रिवायत के मुताबिक़ तक़रीबन तेईस सौ साल पहले सिकंदर की फ़ौज के एक सालार ने यहाँ हमला किया था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"elders seen from behind talking under a tree\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ روایتیں پکی تاریخ نہیں، لیکن یہاں کے لوگ انہیں فخر سے سناتے ہیں۔",
+        "hi": "यह रिवायतें पक्की तारीख़ नहीं, लेकिन यहाँ के लोग इन्हें फ़ख़्र से सुनाते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "کھیتوں کا شہر",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"wheat and sugarcane fields, aerial\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ڈجکوٹ کا بڑا کام کھیتی باڑی ہے۔",
+        "hi": "आज डिजकोट का बड़ा काम खेती बाड़ी है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "31.22,72.99",
+        "ڈجکوٹ",
+        "PAK",
+        "فیصل آباد@31.42,73.08",
+        "سمندری@31.06,72.95",
+        "جڑانوالہ@31.34,73.43"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، فیصل آباد ضلع کے جڑانوالہ کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, फ़ैसलाबाद ज़िले के जड़ांवाला की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ ڈجکوٹ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"fields at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک قصبہ جس کے نام میں قلعہ ہے، اور جس کی آبادی تیزی سے بڑھ رہی ہے۔",
+        "hi": "एक क़स्बा जिसके नाम में क़िला है, और जिसकी आबादी तेज़ी से बढ़ रही है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا ڈجکوٹ۔",
+        "hi": "यह था डिजकोट।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 142,
+  "category": "Pakistan",
+  "words": 195,
+  "minutes": 1.6
+ },
  "36": {
   "title": "Dera Ismail Khan ki Sair: Darya ke Kinare | ڈیرہ اسماعیل خان کی سیر: دریا کے کنارے",
   "title_ur": "ڈیرہ اسماعیل خان کی سیر: دریا کے کنارے",
@@ -67095,6 +67388,321 @@
   "category": "Pakistan",
   "words": 892,
   "minutes": 7.1
+ },
+ "141": {
+  "title": "Swabi ki Sair: Hund ka Purana Darul Hukumat | صوابی کی سیر: ہنڈ کا پرانا دارالحکومت",
+  "title_ur": "صوابی کی سیر: ہنڈ کا پرانا دارالحکومت",
+  "thumb_ur": "صوابی",
+  "place": "Swabi, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Swabi (2017: 123,412; 2023)",
+    "url": "https://en.wikipedia.org/wiki/Swabi"
+   },
+   {
+    "name": "Wikipedia, Hund, Khyber Pakhtunkhwa (Udabhandapura; Hindu Shahi; Akbar)",
+    "url": "https://en.wikipedia.org/wiki/Hund,_Khyber_Pakhtunkhwa"
+   },
+   {
+    "name": "Women University Swabi, Swabi History Profile (district 1988)",
+    "url": "https://wus.edu.pk/about-history.aspx"
+   },
+   {
+    "name": "CityPopulation.de, Topi (2023: 74,867)",
+    "url": "https://www.citypopulation.de/en/pakistan/khyberpakhtunkhwa/swabi/6210202__topi"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "دریا کنارے کا پرانا دارالحکومت",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small village on the bank of a wide river with old stone walls, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دریائے سندھ کے کنارے ایک چھوٹا سا گاؤں۔ لیکن ہزار سال پہلے یہاں ایک سلطنت کا دارالحکومت تھا۔",
+        "hi": "दरियाए सिंध के किनारे एक छोटा सा गाँव। लेकिन हज़ार साल पहले यहाँ एक सल्तनत का दारुल हुकूमत था।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old stone fort walls by a river\", \"people\": false, \"label\": \"ہنڈ\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس کا نام تھا اُدبھانڈپور۔ آج یہ ہنڈ کہلاتا ہے۔",
+        "hi": "उसका नाम था उदभांडपुर। आज यह हुंड कहलाता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town among green fields with mountains behind, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے صوابی کی سیر پر۔",
+        "hi": "आज हम चलेंगे सवाबी की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "34.12,72.47",
+        "صوابی",
+        "PAK",
+        "مردان@34.20,72.04",
+        "ہنڈ@34.00,72.43",
+        "ٹوپی@34.07,72.62"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "صوابی خیبر پختونخوا میں، دریائے سندھ کے قریب، ضلع صوابی کا صدر مقام ہے۔",
+        "hi": "सवाबी ख़ैबर पख़्तूनख़्वा में, दरियाए सिंध के क़रीब, ज़िला सवाबी का सदर मक़ाम है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"~156,000\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق دو ہزار تئیس میں شہر کی آبادی تقریباً ایک لاکھ چھپن ہزار تھی۔",
+        "hi": "एक ज़रिये के मुताबिक़ दो हज़ार तेईस में शहर की आबादी तक़रीबन एक लाख छप्पन हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages among tobacco fields, aerial\", \"people\": false, \"stamp\": \"~1,894,600\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پورے ضلع کی آبادی تقریباً اٹھارہ لاکھ چورانوے ہزار۔",
+        "hi": "और पूरे ज़िले की आबादी तक़रीबन अठारह लाख चौरानवे हज़ार।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "34.12,72.47",
+        "صوابی",
+        "PAK",
+        "مردان@34.20,72.04",
+        "ہنڈ@34.00,72.43",
+        "ٹوپی@34.07,72.62"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جولائی انیس سو اٹھاسی میں صوابی کو ضلع بنایا گیا۔ اس سے پہلے یہ مردان کا ایک سب ڈویژن تھا۔",
+        "hi": "जुलाई उन्नीस सौ अठासी में सवाबी को ज़िला बनाया गया। इससे पहले यह मरदान का एक सब डिवीज़न था।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ہنڈ کی کہانی",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient city by a river, painting style\", \"people\": false, \"label\": \"Hindu Shahi\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ہنڈ، ہندو شاہی سلطنت کے دور میں ایک اہم شہر تھا۔",
+        "hi": "हुंड, हिंदू शाही सल्तनत के दौर में एक अहम शहर था।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"buddhist monks seen from far walking by a river, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کہا جاتا ہے کہ اس سے بھی بہت پہلے، شہنشاہ اشوک نے یہاں بدھ مت کے عالم بھیجے تھے۔",
+        "hi": "कहा जाता है कि इससे भी बहुत पहले, शहंशाह अशोक ने यहाँ बुद्ध मत के आलिम भेजे थे।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"medieval cavalry crossing a river, painting style\", \"people\": false, \"stamp\": \"~1001\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سن ایک ہزار ایک کے قریب محمود غزنوی کی فتح کے بعد اس کا دارالحکومت والا کردار ختم ہو گیا۔",
+        "hi": "सन एक हज़ार एक के क़रीब महमूद ग़ज़नवी की फ़तह के बाद इसका दारुल हुकूमत वाला किरदार ख़त्म हो गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small museum building by a river\", \"people\": false, \"label\": \"Hund Museum\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بعد میں مغل بادشاہ اکبر نے ہنڈ کو ایک فوجی چوکی کے طور پر استعمال کیا۔ آج یہاں ہنڈ میوزیم اس تاریخ کو سنبھالے ہوئے ہے۔",
+        "hi": "बाद में मुग़ल बादशाह अकबर ने हुंड को एक फ़ौजी चौकी के तौर पर इस्तेमाल किया। आज यहाँ हुंड म्यूज़ियम इस तारीख़ को संभाले हुए है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "آج کا صوابی",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"green tobacco fields, farmers seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "صوابی کی زمین زرخیز ہے، اور یہاں تمباکو، گنا اور گندم اگتی ہے۔",
+        "hi": "सवाबी की ज़मीन ज़रख़ेज़ है, और यहाँ तंबाकू, गन्ना और गेहूँ उगती है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "34.12,72.47",
+        "صوابی",
+        "PAK",
+        "مردان@34.20,72.04",
+        "ہنڈ@34.00,72.43",
+        "ٹوپی@34.07,72.62"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی ضلع میں ٹوپی کا شہر بھی ہے، جس کی آبادی تقریباً پچہتر ہزار ہے۔",
+        "hi": "इसी ज़िले में टोपी का शहर भी है, जिसकी आबादी तक़रीबन पचहत्तर हज़ार है।"
+       },
+       {
+        "ur": "یاد رہے، مردان کی سیر ہم پہلے کر چکے ہیں۔ صوابی کبھی اسی کا حصہ تھا۔",
+        "hi": "याद रहे, मरदान की सैर हम पहले कर चुके हैं। सवाबी कभी उसी का हिस्सा था।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ صوابی",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"river at sunset with old walls\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ضلع جس کے دریا کنارے ہزار سال پرانی تاریخ سوئی ہوئی ہے۔",
+        "hi": "एक ज़िला जिसके दरिया किनारे हज़ार साल पुरानी तारीख़ सोई हुई है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا صوابی۔",
+        "hi": "यह था सवाबी।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 141,
+  "category": "Pakistan",
+  "words": 244,
+  "minutes": 2.0
  },
  "71": {
   "title": "Talhar ki Sair: Shakar aur Jheelein | تلہار کی سیر: شکر اور جھیلیں",

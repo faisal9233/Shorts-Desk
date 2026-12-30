@@ -1,0 +1,289 @@
+{
+ "title": "Dijkot ki Sair: Qile ke Andar Shehar | ڈجکوٹ کی سیر: قلعے کے اندر شہر",
+ "title_ur": "ڈجکوٹ کی سیر: قلعے کے اندر شہر",
+ "thumb_ur": "ڈجکوٹ",
+ "place": "Dijkot, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Dijkot (name; legends; 26 km from Faisalabad)",
+   "url": "https://en.wikipedia.org/wiki/Dijkot"
+  },
+  {
+   "name": "CityPopulation.de, Dijkot (1998–2023)",
+   "url": "https://www.citypopulation.de/en/pakistan/punjab/faisalabad/7070201__dijkot"
+  },
+  {
+   "name": "Graana, Dijkot: An Agriculture City of Punjab",
+   "url": "https://graana.com/blog/dijkot-an-agriculture-city-of-punjab"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "قلعے کے اندر شہر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"road through flat green farmland with a small town ahead, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "فیصل آباد سے سمندری کی طرف جاتی سڑک پر ایک قصبہ ہے، جس کے نام کا مطلب ہی قلعہ بتایا جاتا ہے۔",
+       "hi": "फ़ैसलाबाद से समुंदरी की तरफ़ जाती सड़क पर एक क़स्बा है, जिसके नाम का मतलब ही क़िला बताया जाता है।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old mud fort walls, painting style\", \"people\": false, \"label\": \"کوٹ = قلعہ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "قلعے کے اندر کا شہر۔",
+       "hi": "क़िले के अंदर का शहर।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a small town among fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے ڈجکوٹ کی سیر پر۔",
+       "hi": "आज हम चलेंगे डिजकोट की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.22,72.99",
+       "ڈجکوٹ",
+       "PAK",
+       "فیصل آباد@31.42,73.08",
+       "سمندری@31.06,72.95",
+       "جڑانوالہ@31.34,73.43"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ڈجکوٹ پنجاب کے ضلع فیصل آباد میں، فیصل آباد سے تقریباً چھبیس کلومیٹر دور ہے۔",
+       "hi": "डिजकोट पंजाब के ज़िले फ़ैसलाबाद में, फ़ैसलाबाद से तक़रीबन छब्बीस किलोमीटर दूर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"96,934\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً ستانوے ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन सत्तानवे हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.22,72.99",
+       "ڈجکوٹ",
+       "PAK",
+       "فیصل آباد@31.42,73.08",
+       "سمندری@31.06,72.95",
+       "جڑانوالہ@31.34,73.43"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سترہ میں یہ تقریباً چالیس ہزار تھی، اور انیس سو اٹھانوے میں تقریباً تئیس ہزار۔",
+       "hi": "दो हज़ार सत्रह में यह तक़रीबन चालीस हज़ार थी, और उन्नीस सौ अट्ठानवे में तक़रीबन तेईस हज़ार।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"new houses at the edge of a town\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یعنی پچیس سال میں چار گنا سے زیادہ۔",
+       "hi": "यानी पच्चीस साल में चार गुना से ज़्यादा।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پرانی روایتیں",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient warriors seen from far, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ اس کا نام ایک جنگجو قبیلے سے آیا، اور یہ کبھی ریاست ڈجکوٹ کہلاتا تھا۔",
+       "hi": "कहा जाता है कि इसका नाम एक जंगजू क़बीले से आया, और यह कभी रियासत डिजकोट कहलाता था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient army on plains, painting style\", \"people\": false, \"stamp\": \"~2,300 سال\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک روایت کے مطابق تقریباً تئیس سو سال پہلے سکندر کی فوج کے ایک سالار نے یہاں حملہ کیا تھا۔",
+       "hi": "एक रिवायत के मुताबिक़ तक़रीबन तेईस सौ साल पहले सिकंदर की फ़ौज के एक सालार ने यहाँ हमला किया था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"elders seen from behind talking under a tree\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ روایتیں پکی تاریخ نہیں، لیکن یہاں کے لوگ انہیں فخر سے سناتے ہیں۔",
+       "hi": "यह रिवायतें पक्की तारीख़ नहीं, लेकिन यहाँ के लोग इन्हें फ़ख़्र से सुनाते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کھیتوں کا شہر",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"wheat and sugarcane fields, aerial\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ڈجکوٹ کا بڑا کام کھیتی باڑی ہے۔",
+       "hi": "आज डिजकोट का बड़ा काम खेती बाड़ी है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.22,72.99",
+       "ڈجکوٹ",
+       "PAK",
+       "فیصل آباد@31.42,73.08",
+       "سمندری@31.06,72.95",
+       "جڑانوالہ@31.34,73.43"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، فیصل آباد ضلع کے جڑانوالہ کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, फ़ैसलाबाद ज़िले के जड़ांवाला की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ ڈجکوٹ",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fields at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک قصبہ جس کے نام میں قلعہ ہے، اور جس کی آبادی تیزی سے بڑھ رہی ہے۔",
+       "hi": "एक क़स्बा जिसके नाम में क़िला है, और जिसकी आबादी तेज़ी से बढ़ रही है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا ڈجکوٹ۔",
+       "hi": "यह था डिजकोट।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
