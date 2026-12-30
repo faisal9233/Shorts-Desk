@@ -16932,5 +16932,949 @@
   "category": "Pakistan",
   "words": 865,
   "minutes": 6.9
+ },
+ "16": {
+  "title": "Sargodha ki Sair: Kinnow aur Shaheenon ka Shehar | سرگودھا کی سیر: کینو اور شاہینوں کا شہر",
+  "title_ur": "سرگودھا کی سیر: کینو اور شاہینوں کا شہر",
+  "thumb_ur": "سرگودھا: کینو کا دیس",
+  "place": "Sargodha, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "University of Sargodha, Our history (school 1916; college 1929; moved to Sargodha 1946)",
+    "url": "https://su.edu.pk/page/our_history"
+   },
+   {
+    "name": "Wikipedia, University of Sargodha (university status 2002)",
+    "url": "https://en.wikipedia.org/wiki/University_of_Sargodha"
+   },
+   {
+    "name": "Dawn, Canal colonisation in the Punjab",
+    "url": "https://www.dawn.com/news/621464/canal-colonisation-in-the-punjab"
+   },
+   {
+    "name": "Express Tribune, The new land in Punjab",
+    "url": "https://tribune.com.pk/story/411007/the-new-land-in-punjab"
+   },
+   {
+    "name": "Wikipedia, Sargodha (canal colony headquarters; 1903; name)",
+    "url": "https://en.wikipedia.org/wiki/Sargodha"
+   },
+   {
+    "name": "Wikipedia, Sargodha District (2023: 4,334,448)",
+    "url": "https://en.wikipedia.org/wiki/Sargodha_District"
+   },
+   {
+    "name": "CityPopulation.de, Sargodha (2023 census, PBS)",
+    "url": "https://www.citypopulation.de/en/pakistan/punjab/730__sargodha"
+   },
+   {
+    "name": "Wikipedia, Punjab Canal Colonies",
+    "url": "https://en.wikipedia.org/wiki/Punjab_Canal_Colonies"
+   },
+   {
+    "name": "Graana, A walk through Sargodha city",
+    "url": "https://graana.com/blog/a-walk-through-the-sargodha-city"
+   },
+   {
+    "name": "Wikipedia, Bhera",
+    "url": "https://en.wikipedia.org/wiki/Bhera"
+   },
+   {
+    "name": "Dawn, Bhera: town on the river (mosque 1541)",
+    "url": "https://www.dawn.com/news/1492841"
+   },
+   {
+    "name": "The Friday Times, Bhera of old",
+    "url": "https://www.thefridaytimes.com/2021/01/01/bhera-of-old/"
+   },
+   {
+    "name": "Express Tribune, Suri and Khilji mosques",
+    "url": "https://tribune.com.pk/story/1314249/entertainment"
+   },
+   {
+    "name": "Wikipedia, PAF Base Mushaf (1930s airstrip; 1959; renamed 2003; 1965)",
+    "url": "https://en.wikipedia.org/wiki/PAF_Base_Mushaf"
+   },
+   {
+    "name": "Wikipedia, Indo-Pakistani air war of 1965",
+    "url": "https://en.wikipedia.org/wiki/Indo-Pakistani_air_war_of_1965"
+   },
+   {
+    "name": "Dawn, Sargodha's citrus claim to fame",
+    "url": "https://www.dawn.com/news/1596833/sarghodas-citrus-claim-to-fame"
+   },
+   {
+    "name": "Express Tribune, Sargodha's kinnows dominate fruit exports",
+    "url": "https://tribune.com.pk/story/2368733/entertainment"
+   },
+   {
+    "name": "Dawn, Agriculture: running out of juice",
+    "url": "https://www.dawn.com/news/1670982"
+   },
+   {
+    "name": "Scilit, Petrography and age of the rocks of Bulland Hill, Kirana Hills (870±40 million years)",
+    "url": "https://scilit.com/publications/cefd24dd01a463fea473d69528ea43c5"
+   },
+   {
+    "name": "Wikipedia, Kirana Hills",
+    "url": "https://en.wikipedia.org/wiki/Kirana_Hills"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "کینو کی خوشبو",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"endless rows of citrus trees heavy with orange fruit in winter morning mist\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سردیوں کی صبح ہے، اور دور تک درختوں پر نارنجی رنگ کے پھل لٹک رہے ہیں۔",
+        "hi": "सर्दियों की सुबह है, और दूर तक दरख़्तों पर नारंजी रंग के फल लटक रहे हैं।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"tractor trolley piled with oranges on a village road, seen from behind, soft light\", \"people\": false, \"prompt2\": \"hands picking a ripe orange from a branch, close up\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ہوا میں کینو کی خوشبو ہے، اور ٹرالیاں پھلوں سے بھری ہوئی منڈی کی طرف جا رہی ہیں۔",
+        "hi": "हवा में कीनू की ख़ुशबू है, और ट्रॉलियाँ फलों से भरी हुई मंडी की तरफ़ जा रही हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"two fighter jets flying low over green fields, motion blur, blue sky\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور آسمان پر، کبھی کبھی لڑاکا طیاروں کی گرج سنائی دیتی ہے۔",
+        "hi": "और आसमान पर, कभी कभी लड़ाका तय्यारों की गरज सुनाई देती है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a flat green city with straight roads and orchards around, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے کینو اور شاہینوں کے شہر کی سیر پر۔ سرگودھا۔",
+        "hi": "आज हम चलेंगे कीनू और शाहीनों के शहर की सैर पर। सरगोधा।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.08,72.67",
+        "سرگودھا",
+        "PAK",
+        "لاہور@31.55,74.34",
+        "فیصل آباد@31.42,73.08",
+        "بھیرہ@32.48,72.91"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سرگودھا پنجاب کے بیچ میں، دریائے جہلم اور دریائے چناب کے درمیان ہے۔",
+        "hi": "सरगोधा पंजाब के बीच में, दरियाए जेहलम और दरियाए चनाब के दरमियान है।"
+       },
+       {
+        "ur": "اس علاقے کو چج دوآب کہتے ہیں، یعنی دو دریاؤں کے بیچ کی زمین۔",
+        "hi": "इस इलाक़े को चज दोआब कहते हैं, यानी दो दरियाओं के बीच की ज़मीन।"
+       },
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری کے مطابق شہر کی آبادی تقریباً آٹھ سے دس لاکھ کے بیچ ہے، حد بندی کے حساب سے۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी के मुताबिक़ शहर की आबादी तक़रीबन आठ से दस लाख के बीच है, हद बंदी के हिसाब से।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy city chowk with rickshaws and motorbikes, people seen from far, afternoon\", \"people\": true, \"stamp\": \"4,334,448\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پورے ضلع میں تقریباً تینتالیس لاکھ لوگ رہتے ہیں۔",
+        "hi": "और पूरे ज़िले में तक़रीबन तैंतालीस लाख लोग रहते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "نہر سے بنا شہر",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"dry flat scrubland with thorny bushes and a few camels far away, hot haze, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سو سال پہلے یہاں زیادہ تر خشک میدان تھا، جسے بار کہتے تھے۔",
+        "hi": "सौ साल पहले यहाँ ज़्यादा तर ख़ुश्क मैदान था, जिसे बार कहते थे।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"wide new canal cutting through dry land with workers seen from far, sepia painting\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر انگریزوں نے دریائے جہلم سے ایک بڑی نہر نکالی، اور اس خشک زمین تک پانی پہنچایا۔",
+        "hi": "फिर अंग्रेज़ों ने दरियाए जेहलम से एक बड़ी नहर निकाली, और इस ख़ुश्क ज़मीन तक पानी पहुँचाया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"neat rows of new mud brick villages beside a canal and young fields, aerial, painting style\", \"people\": false, \"label\": \"نہری کالونی\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسے نہری کالونی کہا گیا۔ لوگوں کو یہاں زمینیں دی گئیں، اور نئے گاؤں بسائے گئے۔",
+        "hi": "इसे नहरी कॉलोनी कहा गया। लोगों को यहाँ ज़मीनें दी गईं, और नए गाँव बसाए गए।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.08,72.67",
+        "سرگودھا",
+        "PAK",
+        "لاہور@31.55,74.34",
+        "فیصل آباد@31.42,73.08",
+        "بھیرہ@32.48,72.91"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ لوئر جہلم کالونی انیس سو دو سے انیس سو چھ کے بیچ بسائی گئی۔",
+        "hi": "यह लोअर जेहलम कॉलोनी उन्नीस सौ दो से उन्नीस सौ छह के बीच बसाई गई।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of perfectly square farm plots divided by straight canals and roads, morning\", \"people\": false, \"label\": \"چک\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "زمین کو سیدھی لکیروں میں ٹکڑوں میں بانٹا گیا، اور ہر گاؤں کو ایک نمبر ملا، جسے چک کہتے ہیں۔",
+        "hi": "ज़मीन को सीधी लकीरों में टुकड़ों में बाँटा गया, और हर गाँव को एक नंबर मिला, जिसे चक कहते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"village road sign with a number painted on a small concrete board, fields behind, daylight\", \"people\": false, \"stamp\": \"Chak 13\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی لیے آج بھی یہاں کے بہت سے گاؤں نام کے بجائے نمبر سے پہچانے جاتے ہیں، جیسے چک نمبر تیرہ۔",
+        "hi": "इसी लिए आज भी यहाँ के बहुत से गाँव नाम के बजाए नंबर से पहचाने जाते हैं, जैसे चक नंबर तेरह।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small new colonial town with straight roads and a few brick buildings, sepia photograph look\", \"people\": false, \"stamp\": \"1903\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور اس کالونی کے صدر مقام کے طور پر، انیس سو تین کے قریب ایک نیا شہر بسایا گیا۔ سرگودھا۔",
+        "hi": "और इस कॉलोनी के सदर मक़ाम के तौर पर, उन्नीस सौ तीन के क़रीब एक नया शहर बसाया गया। सरगोधा।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"empty dusty street of an old town at dusk, sad mood, no people\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی سال یہاں طاعون کی وبا بھی پھیلی، اور شروع کے دن بہت مشکل تھے۔",
+        "hi": "उसी साल यहाँ ताऊन की वबा भी फैली, और शुरू के दिन बहुत मुश्किल थे।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"straight wide tree lined road in a city, aerial, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی لیے سرگودھا کی سڑکیں سیدھی اور کھلی ہیں، کیونکہ یہ ایک منصوبے کے تحت بنا شہر ہے۔",
+        "hi": "इसी लिए सरगोधा की सड़कें सीधी और खुली हैं, क्योंकि यह एक मंसूबे के तहत बना शहर है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "نام کی کہانی",
+    "mood": "warm",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small pond with reeds and an old tree beside it, still water, morning light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سرگودھا کا نام کہاں سے آیا؟ اس کی سب سے مشہور کہانی یہ ہے۔",
+        "hi": "सरगोधा का नाम कहाँ से आया? इसकी सबसे मशहूर कहानी यह है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"simple hut beside a pond under a large tree in dry land, painting style, soft light\", \"people\": false, \"label\": \"سر + گودھا\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سر کا مطلب ہے تالاب، اور گودھا ایک سادھو کا نام بتایا جاتا ہے، جو یہاں ایک تالاب کے پاس رہتا تھا۔",
+        "hi": "सर का मतलब है तालाब, और गोधा एक साधू का नाम बताया जाता है, जो यहाँ एक तालाब के पास रहता था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"reflection of sky in a calm pond, ripples, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یعنی، گودھا کا تالاب۔",
+        "hi": "यानी, गोधा का तालाब।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old map of punjab with handwritten place names, close up, warm light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مگر کچھ لوگ کہتے ہیں کہ اس نام کی اصل جڑ ابھی پوری طرح واضح نہیں۔",
+        "hi": "मगर कुछ लोग कहते हैं कि इस नाम की असल जड़ अभी पूरी तरह वाज़ेह नहीं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "پرانا بھیرہ",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old walled town with narrow lanes and brick houses beside a river, aerial, golden light\", \"people\": false, \"label\": \"بھیرہ\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سرگودھا نیا شہر ہے، مگر اس کے ضلع میں ایک بہت پرانا شہر ہے۔ بھیرہ۔",
+        "hi": "सरगोधा नया शहर है, मगर इसके ज़िले में एक बहुत पुराना शहर है। भेरा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient army with horses crossing a river plain, painting style, dramatic sky\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کہا جاتا ہے کہ سکندر کے زمانے میں یہاں کے پاس ایک مقامی بادشاہ سوفائٹیز کی راجدھانی تھی۔",
+        "hi": "कहा जाता है कि सिकंदर के ज़माने में यहाँ के पास एक मक़ामी बादशाह सोफ़ाइटीज़ की राजधानी थी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old hand drawn archaeological survey map with notes in english, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک انگریز ماہر آثار کے مطابق پرانے زمانے میں اس جگہ کا نام جوب ناتھ نگر بھی تھا۔",
+        "hi": "एक अंग्रेज़ माहिर ए आसार के मुताबिक़ पुराने ज़माने में इस जगह का नाम जोब नाथ नगर भी था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ruined old town walls with smoke in the distance, painting style, sad mood\", \"people\": false, \"stamp\": \"1545\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پندرہ سو پینتالیس کے قریب پرانا بھیرہ لڑائیوں میں برباد ہو گیا۔",
+        "hi": "पंद्रह सौ पैंतालीस के क़रीब पुराना भेरा लड़ाइयों में बर्बाद हो गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old brick city gate with an arch and a narrow street behind, afternoon light\", \"people\": false, \"stamp\": \"8\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر شیر شاہ سوری کے دور میں دریائے جہلم کے کنارے نیا بھیرہ بسایا گیا، جس کے آٹھ دروازے تھے۔",
+        "hi": "फिर शेर शाह सूरी के दौर में दरियाए जेहलम के किनारे नया भेरा बसाया गया, जिसके आठ दरवाज़े थे।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old mosque with white domes and a courtyard in a historic town, morning, no people close\", \"people\": false, \"stamp\": \"1541\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پندرہ سو اکتالیس میں یہاں ایک جامع مسجد بنوائی گئی، جو آج بھی شیر شاہ سوری مسجد کہلاتی ہے۔",
+        "hi": "और पंद्रह सौ इकतालीस में यहाँ एक जामा मस्जिद बनवाई गई, जो आज भी शेर शाह सूरी मस्जिद कहलाती है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old wooden bookshelves with books in a quiet room with arched windows, soft light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس کی بنیاد اسی دور کی ہے، مگر اوپر کی عمارت بعد میں دوبارہ بنائی گئی۔ آج اس کے احاطے میں ایک لائبریری بھی ہے۔",
+        "hi": "इसकी बुनियाद उसी दौर की है, मगर ऊपर की इमारत बाद में दोबारा बनाई गई। आज इसके अहाते में एक लाइब्रेरी भी है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "شاہینوں کا گھر",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"military airbase runway with hangars at sunrise, wide shot, no faces\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سرگودھا کی دوسری بڑی پہچان ہے اس کا ہوائی اڈہ۔",
+        "hi": "सरगोधा की दूसरी बड़ी पहचान है इसका हवाई अड्डा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.08,72.67",
+        "سرگودھا",
+        "PAK",
+        "لاہور@31.55,74.34",
+        "فیصل آباد@31.42,73.08",
+        "بھیرہ@32.48,72.91"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ شہر کے بالکل پاس ہے، اور اس کے ساتھ آس پاس کچھ اور ہوائی پٹیاں بھی تھیں، جنہیں مل کر سرگودھا کمپلیکس کہا جاتا تھا۔",
+        "hi": "यह शहर के बिल्कुल पास है, और इसके साथ आस पास कुछ और हवाई पट्टियाँ भी थीं, जिन्हें मिल कर सरगोधा कॉम्प्लेक्स कहा जाता था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old propeller planes on a dusty airstrip, sepia photograph look\", \"people\": false, \"stamp\": \"1930s\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں انیس سو تیس کی دہائی میں انگریزوں کی رائل ایئر فورس نے ایک ہوائی پٹی بنائی تھی۔",
+        "hi": "यहाँ उन्नीस सौ तीस की दहाई में अंग्रेज़ों की रॉयल एयर फ़ोर्स ने एक हवाई पट्टी बनाई थी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"row of fighter jets parked on a tarmac, morning light, wide\", \"people\": false, \"stamp\": \"1959\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو انسٹھ میں یہ باقاعدہ پی اے ایف بیس سرگودھا بنا۔",
+        "hi": "उन्नीस सौ उनसठ में यह बाक़ायदा पी ए एफ़ बेस सरगोधा बना।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"vintage jets flying in formation over fields, black and white look\", \"people\": false, \"stamp\": \"7.9.1965\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو پینسٹھ کی جنگ میں یہ اڈہ پاک فضائیہ کا سب سے اہم اڈہ ثابت ہوا، اور سات ستمبر کی فضائی لڑائیاں آج بھی یاد کی جاتی ہیں۔",
+        "hi": "उन्नीस सौ पैंसठ की जंग में यह अड्डा पाक फ़िज़ाइया का सबसे अहम अड्डा साबित हुआ, और सात सितंबर की फ़िज़ाई लड़ाइयाँ आज भी याद की जाती हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"airbase gate with flags and a sign board, daylight, no faces\", \"people\": false, \"stamp\": \"2003\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تین میں اس کا نام بدل کر پی اے ایف بیس مصحف رکھ دیا گیا۔",
+        "hi": "दो हज़ार तीन में इसका नाम बदल कर पी ए एफ़ बेस मुसहफ़ रख दिया गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"falcon flying over green fields at sunset, slow motion\", \"people\": false, \"label\": \"شاہینوں کا شہر\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی لیے بہت سے لوگ سرگودھا کو شاہینوں کا شہر بھی کہتے ہیں۔",
+        "hi": "इसी लिए बहुत से लोग सरगोधा को शाहीनों का शहर भी कहते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "کینو کا دارالحکومت",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"pile of shiny bright kinnow oranges in a market crate, close up\", \"people\": false, \"label\": \"کینو\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور اب سرگودھا کی سب سے میٹھی پہچان۔ کینو۔",
+        "hi": "और अब सरगोधा की सबसे मीठी पहचान। कीनू।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of huge citrus orchards in neat rows, winter sun\", \"people\": false, \"stamp\": \"50%+\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پاکستان کے ترش پھلوں کا ایک بہت بڑا حصہ سرگودھا سے آتا ہے۔ اندازے الگ الگ ہیں، مگر کئی رپورٹوں کے مطابق آدھے سے زیادہ۔",
+        "hi": "पाकिस्तान के तुर्श फलों का एक बहुत बड़ा हिस्सा सरगोधा से आता है। अंदाज़े अलग अलग हैं, मगर कई रिपोर्टों के मुताबिक़ आधे से ज़्यादा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.08,72.67",
+        "سرگودھا",
+        "PAK",
+        "لاہور@31.55,74.34",
+        "فیصل آباد@31.42,73.08",
+        "بھیرہ@32.48,72.91"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پاکستان ہر سال بیس لاکھ ٹن سے زیادہ ترش پھل اگاتا ہے، اور اس کا نوے فیصد سے زیادہ صرف پنجاب میں ہوتا ہے۔",
+        "hi": "पाकिस्तान हर साल बीस लाख टन से ज़्यादा तुर्श फल उगाता है, और इसका नब्बे फ़ीसद से ज़्यादा सिर्फ़ पंजाब में होता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"oranges moving on a conveyor belt through washing and waxing machines, factory light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سردیوں میں یہاں کی فیکٹریوں میں کینو دھوئے جاتے ہیں، چمکائے جاتے ہیں، اور ڈبوں میں بند ہوتے ہیں۔",
+        "hi": "सर्दियों में यहाँ की फ़ैक्ट्रियों में कीनू धोए जाते हैं, चमकाए जाते हैं, और डिब्बों में बंद होते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"workers seen from behind sorting oranges by hand on a long table, warm factory light\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ان فیکٹریوں میں سردیوں کے موسم میں بہت سے مقامی لوگوں کو روزگار ملتا ہے۔",
+        "hi": "इन फ़ैक्ट्रियों में सर्दियों के मौसम में बहुत से मक़ामी लोगों को रोज़गार मिलता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"stacked cardboard boxes of oranges in a warehouse, workers seen from behind\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پاکستان کے ترش پھلوں کی برآمد کا بڑا حصہ کینو ہی ہے، جو دوسرے ملکوں تک جاتا ہے۔",
+        "hi": "और पाकिस्तान के तुर्श फलों की बरामद का बड़ा हिस्सा कीनू ही है, जो दूसरे मुल्कों तक जाता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"farmer seen from behind looking at a dry orchard with yellow leaves, evening\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مگر کسانوں کو پانی کی کمی، بیماریوں اور پرانے باغوں جیسے مسئلوں کا سامنا بھی ہے۔",
+        "hi": "मगर किसानों को पानी की कमी, बीमारियों और पुराने बाग़ों जैसे मसलों का सामना भी है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "پڑھائی کا شہر",
+    "mood": "warm",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"large university campus with brick buildings and green lawns, students seen from far, morning\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سرگودھا کی ایک اور پہچان اس کی یونیورسٹی ہے۔",
+        "hi": "सरगोधा की एक और पहचान इसकी यूनिवर्सिटी है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old colonial college building with arches and a clock, sepia photograph look\", \"people\": false, \"stamp\": \"1929\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس کی کہانی انیس سو سولہ کے ایک اسکول سے شروع ہوتی ہے، جو انیس سو انتیس میں ایک کالج بن گیا۔",
+        "hi": "इसकी कहानी उन्नीस सौ सोलह के एक स्कूल से शुरू होती है, जो उन्नीस सौ उनतीस में एक कॉलेज बन गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.08,72.67",
+        "سرگودھا",
+        "PAK",
+        "لاہور@31.55,74.34",
+        "فیصل آباد@31.42,73.08",
+        "بھیرہ@32.48,72.91"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ کالج پہلے شاہ پور میں تھا، اور انیس سو چھیالیس میں سرگودھا شہر منتقل ہوا۔",
+        "hi": "यह कॉलेज पहले शाहपुर में था, और उन्नीस सौ छियालीस में सरगोधा शहर मुंतक़िल हुआ।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"university main gate with a sign board and trees, students seen from behind walking in\", \"people\": true, \"stamp\": \"2002\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور نومبر دو ہزار دو میں اسے یونیورسٹی کا درجہ ملا، یونیورسٹی آف سرگودھا۔",
+        "hi": "और नवंबर दो हज़ार दो में इसे यूनिवर्सिटी का दर्जा मिला, यूनिवर्सिटी ऑफ़ सरगोधा।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"students seen from behind with books walking on a campus path under trees, afternoon\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج آس پاس کے چکوں سے ہزاروں نوجوان یہاں پڑھنے آتے ہیں۔",
+        "hi": "आज आस पास के चकों से हज़ारों नौजवान यहाँ पढ़ने आते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "کرانہ کی پہاڑیاں",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"low dark rocky hills rising suddenly from a flat green plain, aerial, morning haze\", \"people\": false, \"label\": \"کرانہ\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سرگودھا کے پاس میدان کے بیچ اچانک کچھ کالی بھوری پہاڑیاں اٹھتی ہیں۔ کرانہ کی پہاڑیاں۔",
+        "hi": "सरगोधा के पास मैदान के बीच अचानक कुछ काली भूरी पहाड़ियाँ उठती हैं। किराना की पहाड़ियाँ।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"close up of ancient dark layered rock with cracks and lichen, side light\", \"people\": false, \"stamp\": \"~870 million yrs\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ان کے پتھر بہت پرانے ہیں۔ ایک تحقیق کے مطابق تقریباً ستاسی کروڑ سال پرانے۔",
+        "hi": "इनके पत्थर बहुत पुराने हैं। एक तहक़ीक़ के मुताबिक़ तक़रीबन सत्तासी करोड़ साल पुराने।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"barren ancient landscape with rocks under a dramatic sky, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یعنی یہ پہاڑیاں ڈائنوسار سے بھی بہت پہلے کی ہیں۔",
+        "hi": "यानी यह पहाड़ियाँ डायनासोर से भी बहुत पहले की हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"stone crusher with piles of gravel at the foot of a rocky hill, dust, daylight\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ان پہاڑیوں سے نکلنے والی بجری پنجاب بھر میں سڑکیں اور عمارتیں بنانے میں کام آتی ہے۔",
+        "hi": "आज इन पहाड़ियों से निकलने वाली बजरी पंजाब भर में सड़कें और इमारतें बनाने में काम आती है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ سرگودھا",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"canal at sunset with orchards on both sides, golden reflections\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جو نہر کے پانی سے پیدا ہوا، اور آج پاکستان کو کینو اور شاہین دیتا ہے۔",
+        "hi": "एक शहर जो नहर के पानी से पैदा हुआ, और आज पाकिस्तान को कीनू और शाहीन देता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"jet contrail across an orange evening sky above orchards\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جہاں میٹھے پھلوں کے باغ ہیں، اور آسمان پر شاہین اڑتے ہیں۔",
+        "hi": "जहाँ मीठे फलों के बाग़ हैं, और आसमान पर शाहीन उड़ते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"city lights at dusk with straight roads glowing, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا سرگودھا۔",
+        "hi": "यह था सरगोधा।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"road between citrus orchards at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 16,
+  "category": "Pakistan",
+  "words": 887,
+  "minutes": 7.1
  }
 }
