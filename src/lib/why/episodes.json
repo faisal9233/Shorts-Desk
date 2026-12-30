@@ -60279,6 +60279,300 @@
   "words": 241,
   "minutes": 1.9
  },
+ "220": {
+  "title": "Naushahra Virkan ki Sair: Dhaan ke Gaon | نوشہرہ ورکاں کی سیر: دھان کے گاؤں",
+  "title_ur": "نوشہرہ ورکاں کی سیر: دھان کے گاؤں",
+  "thumb_ur": "نوشہرہ ورکاں",
+  "place": "Naushahra Virkan, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Nowshera Virkan Tehsil (1998–2023; 678 km²; rice villages)",
+    "url": "https://en.wikipedia.org/wiki/Nowshera_Virkan_Tehsil"
+   },
+   {
+    "name": "CityPopulation.de, Nowshera Virkan tehsil",
+    "url": "https://www.citypopulation.de/en/pakistan/punjab/admin/gujranwala/70804__nowshera_virkan"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "دھان کے گاؤں",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"rice paddies stretching to the horizon, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گوجرانوالہ کی فیکٹریوں سے کچھ ہی دور، شور ختم ہوتا ہے اور دھان کے کھیت شروع ہوتے ہیں۔",
+        "hi": "गुजरांवाला की फ़ैक्ट्रियों से कुछ ही दूर, शोर ख़त्म होता है और धान के खेत शुरू होते हैं।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town among rice fields\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں سینکڑوں گاؤں ہیں، اور ان کا مرکز ایک چھوٹا شہر۔",
+        "hi": "यहाँ सैंकड़ों गाँव हैं, और उनका मरकज़ एक छोटा शहर।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town among green paddies, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے نوشہرہ ورکاں کی سیر پر۔",
+        "hi": "आज हम चलेंगे नौशहरा विर्काँ की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "31.96,73.97",
+        "نوشہرہ ورکاں",
+        "PAK",
+        "گوجرانوالہ@32.16,74.19",
+        "حافظ آباد@32.07,73.69",
+        "کامونکی@31.98,74.22"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "نوشہرہ ورکاں پنجاب کے ضلع گوجرانوالہ کا ایک شہر، اور تحصیل کا صدر مقام ہے۔ یہ گوجرانوالہ شہر کے مغرب میں ہے۔",
+        "hi": "नौशहरा विर्काँ पंजाब के ज़िले गुजरांवाला का एक शहर, और तहसील का सदर मक़ाम है। यह गुजरांवाला शहर के मग़रिब में है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages among rice fields, aerial\", \"people\": false, \"stamp\": \"640,780\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں پوری تحصیل کی آبادی تقریباً چھ لاکھ اکتالیس ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में पूरी तहसील की आबादी तक़रीबन छह लाख इकतालीस हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy small town bazaar, people seen from far\", \"people\": true, \"stamp\": \"urban 59,639 · 9.3%\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ان میں سے صرف تقریباً ساٹھ ہزار لوگ شہر میں رہتے ہیں، باقی نوے فیصد سے زیادہ گاؤں میں۔",
+        "hi": "इनमें से सिर्फ़ तक़रीबन साठ हज़ार लोग शहर में रहते हैं, बाक़ी नब्बे फ़ीसद से ज़्यादा गाँव में।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "31.96,73.97",
+        "نوشہرہ ورکاں",
+        "PAK",
+        "گوجرانوالہ@32.16,74.19",
+        "حافظ آباد@32.07,73.69",
+        "کامونکی@31.98,74.22"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "تحصیل تقریباً چھ سو اٹھہتر مربع کلومیٹر پر پھیلی ہے۔",
+        "hi": "तहसील तक़रीबन छह सौ अठहत्तर मुरब्बा किलोमीटर पर फैली है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "بڑھتی آبادی",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "31.96,73.97",
+        "نوشہرہ ورکاں",
+        "PAK",
+        "گوجرانوالہ@32.16,74.19",
+        "حافظ آباد@32.07,73.69",
+        "کامونکی@31.98,74.22"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو اٹھانوے میں تحصیل کی آبادی تقریباً سوا چار لاکھ تھی، اور دو ہزار سترہ میں تقریباً سوا پانچ لاکھ۔",
+        "hi": "उन्नीस सौ अट्ठानवे में तहसील की आबादी तक़रीबन सवा चार लाख थी, और दो हज़ार सत्रह में तक़रीबन सवा पाँच लाख।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"new houses among fields\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یعنی چھ سال میں ایک لاکھ سے زیادہ نئے لوگ۔",
+        "hi": "यानी छह साल में एक लाख से ज़्यादा नए लोग।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "31.96,73.97",
+        "نوشہرہ ورکاں",
+        "PAK",
+        "گوجرانوالہ@32.16,74.19",
+        "حافظ آباد@32.07,73.69",
+        "کامونکی@31.98,74.22"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، گوجرانوالہ، کامونکی اور وزیرآباد کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, गुजरांवाला, कामोंकी और वज़ीराबाद की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "دھان کا مرکز",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"farmers seen from far transplanting rice in flooded fields\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تحصیل دھان اگانے والے گاؤں کا مرکز ہے۔ برسات کے بعد پورا علاقہ ہرا ہو جاتا ہے۔",
+        "hi": "यह तहसील धान उगाने वाले गाँव का मरकज़ है। बरसात के बाद पूरा इलाक़ा हरा हो जाता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"tractor trolleys loaded with rice sacks\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کٹائی کے موسم میں چاول کی بوریاں ٹرالیوں میں منڈی پہنچتی ہیں۔",
+        "hi": "कटाई के मौसम में चावल की बोरियाँ ट्रालियों में मंडी पहुँचती हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ نوشہرہ ورکاں",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"paddies at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک چھوٹا شہر، اور اس کے گرد چھ لاکھ لوگوں کے ہرے کھیت۔",
+        "hi": "एक छोटा शहर, और उसके गिर्द छह लाख लोगों के हरे खेत।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا نوشہرہ ورکاں۔",
+        "hi": "यह था नौशहरा विर्काँ।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 220,
+  "category": "Pakistan",
+  "words": 208,
+  "minutes": 1.7
+ },
  "30": {
   "title": "Nawabshah ki Sair: Garmi ka Record | نوابشاہ کی سیر: گرمی کا ریکارڈ",
   "title_ur": "نوابشاہ کی سیر: گرمی کا ریکارڈ",
@@ -93627,6 +93921,285 @@
   "category": "Pakistan",
   "words": 309,
   "minutes": 2.5
+ },
+ "219": {
+  "title": "Washuk ki Sair: Door Daraz ka Sehra | واشک کی سیر: دور دراز کا صحرا",
+  "title_ur": "واشک کی سیر: دور دراز کا صحرا",
+  "thumb_ur": "واشک",
+  "place": "Washuk, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Washuk District (from Kharan; 2023; languages; literacy)",
+    "url": "https://en.wikipedia.org/wiki/Washuk_District"
+   },
+   {
+    "name": "CityPopulation.de, Washuk (2023: 41,107)",
+    "url": "https://citypopulation.de/en/pakistan/balochistan/washuk/2310502__wāshuk/"
+   },
+   {
+    "name": "CityPopulation.de, Washuk district (1998–2023)",
+    "url": "https://www.citypopulation.de/en/pakistan/balochistan/admin/231__washuk"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "دور دراز کا صحرا",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"vast empty desert with rocky hills, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سنگلاخ پہاڑ، خشک وادیاں، اور میلوں تک کوئی آبادی نہیں۔",
+        "hi": "संगलाख़ पहाड़, ख़ुश्क वादियाँ, और मीलों तक कोई आबादी नहीं।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small mud brick town in a desert valley\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس بیابان میں ایک قصبہ، جو ایک پورے ضلع کا مرکز ہے۔",
+        "hi": "इस बयाबान में एक क़स्बा, जो एक पूरे ज़िले का मरकज़ है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a remote desert town, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے واشک کی سیر پر۔",
+        "hi": "आज हम चलेंगे वाशक की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "27.73,64.81",
+        "واشک",
+        "PAK",
+        "خاران@28.58,65.42",
+        "پنجگور@26.97,64.09",
+        "نوشکی@29.55,66.02"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "واشک بلوچستان کا ایک دیہی قصبہ، اور ضلع واشک کا صدر مقام ہے۔",
+        "hi": "वाशक बलूचिस्तान का एक देही क़स्बा, और ज़िला वाशक का सदर मक़ाम है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"desert town street, people seen from far\", \"people\": true, \"stamp\": \"41,107\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں قصبے کی آبادی تقریباً اکتالیس ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में क़स्बे की आबादी तक़रीबन इकतालीस हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"scattered villages in a desert, aerial\", \"people\": false, \"stamp\": \"110,009 → 302,623\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پورے ضلع کی تقریباً تین لاکھ۔ انیس سو اٹھانوے میں یہ تقریباً ایک لاکھ دس ہزار تھی۔",
+        "hi": "और पूरे ज़िले की तक़रीबन तीन लाख। उन्नीस सौ अट्ठानवे में यह तक़रीबन एक लाख दस हज़ार थी।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "نیا ضلع",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "27.73,64.81",
+        "واشک",
+        "PAK",
+        "خاران@28.58,65.42",
+        "پنجگور@26.97,64.09",
+        "نوشکی@29.55,66.02"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "واشک پہلے ضلع خاران کا حصہ تھا۔ ایک ذریعے کے مطابق اسے دو ہزار سات میں الگ ضلع بنایا گیا۔",
+        "hi": "वाशक पहले ज़िला ख़ारान का हिस्सा था। एक ज़रिये के मुताबिक़ इसे दो हज़ार सात में अलग ज़िला बनाया गया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"elders seen from behind talking near a mud house\", \"people\": true, \"stamp\": \"Balochi 68% · Brahui 31%\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کے تقریباً اڑسٹھ فیصد لوگ بلوچی بولتے ہیں، اور تقریباً اکتیس فیصد براہوی۔",
+        "hi": "यहाँ के तक़रीबन अड़सठ फ़ीसद लोग बलोची बोलते हैं, और तक़रीबन इकत्तीस फ़ीसद ब्राहवी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "27.73,64.81",
+        "واشک",
+        "PAK",
+        "خاران@28.58,65.42",
+        "پنجگور@26.97,64.09",
+        "نوشکی@29.55,66.02"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، نوشکی کی سیر ہم پہلے کر چکے ہیں۔ یہ بھی بلوچستان کا صحرائی علاقہ ہے۔",
+        "hi": "याद रहे, नोशकी की सैर हम पहले कर चुके हैं। यह भी बलूचिस्तान का सहराई इलाक़ा है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "مشکل زندگی",
+    "mood": "sad",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"children seen from behind walking to a small desert school\", \"people\": true, \"stamp\": \"21.58%\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں زندگی آسان نہیں۔ دو ہزار تئیس میں ضلع کی شرح خواندگی صرف تقریباً بائیس فیصد تھی۔",
+        "hi": "यहाँ ज़िंदगी आसान नहीं। दो हज़ार तेईस में ज़िले की शरह-ए-ख़्वांदगी सिर्फ़ तक़रीबन बाईस फ़ीसद थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"camels resting near a desert well\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "لیکن یہاں کے لوگ صدیوں سے اس سخت زمین پر جیتے آئے ہیں۔",
+        "hi": "लेकिन यहाँ के लोग सदियों से इस सख़्त ज़मीन पर जीते आए हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ واشک",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"desert at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بیابان کے بیچ ایک قصبہ، جو اپنے لوگوں کی ہمت سے آباد ہے۔",
+        "hi": "बयाबान के बीच एक क़स्बा, जो अपने लोगों की हिम्मत से आबाद है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"desert town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا واشک۔",
+        "hi": "यह था वाशक।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"desert road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 219,
+  "category": "Pakistan",
+  "words": 183,
+  "minutes": 1.5
  },
  "84": {
   "title": "Wazirabad ki Sair: Chhuriyon ka Shehar | وزیرآباد کی سیر: چھریوں کا شہر",
