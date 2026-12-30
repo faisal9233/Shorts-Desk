@@ -1,0 +1,712 @@
+{
+ "title": "Mansehra ki Sair: Pattharon par Likhe Hukm | مانسہرہ کی سیر: پتھروں پر لکھے حکم",
+ "title_ur": "مانسہرہ کی سیر: پتھروں پر لکھے حکم",
+ "thumb_ur": "مانسہرہ: اشوک کے کتبے",
+ "place": "Mansehra, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Kanshian (on the 2005 fault line)",
+   "url": "https://en.wikipedia.org/wiki/Kanshian"
+  },
+  {
+   "name": "Wikipedia, Mansehra (2023: 137,278)",
+   "url": "https://en.wikipedia.org/wiki/Mansehra"
+  },
+  {
+   "name": "Wikipedia, Mansehra District (2023: 1,797,177; 8.62% urban)",
+   "url": "https://en.wikipedia.org/wiki/Mansehra_District"
+  },
+  {
+   "name": "CityPopulation.de, Mansehra District",
+   "url": "https://www.citypopulation.de/en/pakistan/khyberpakhtunkhwa/admin/616__mansehra"
+  },
+  {
+   "name": "Wikipedia, Mansehra Rock Edicts (14 edicts; Bareri Hill)",
+   "url": "https://en.wikipedia.org/wiki/Mansehra_Rock_Edicts"
+  },
+  {
+   "name": "UNESCO Tentative List, Mansehra Rock Edicts",
+   "url": "https://whc.unesco.org/fr/listesindicatives/1881"
+  },
+  {
+   "name": "Dawn, Ashoka's edicts eroding",
+   "url": "https://www.dawn.com/news/972396"
+  },
+  {
+   "name": "Dawn, 2005 earthquake schools rebuilt (7,053 / 5,410)",
+   "url": "https://www.dawn.com/news/1742218"
+  },
+  {
+   "name": "APP, Balakot 21 years after the October 8 earthquake",
+   "url": "https://www.app.com.pk/?p=1288157"
+  },
+  {
+   "name": "Travel Culture, Mansehra",
+   "url": "https://www.travel-culture.com/pakistan/mansehra.shtml"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "پتھروں پر لکھے حکم",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"three large boulders with ancient inscriptions under a protective shed, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک پہاڑی کے دامن میں تین بڑے پتھر ہیں۔ ان پر ایک پرانی تحریر کھدی ہوئی ہے۔",
+       "hi": "एक पहाड़ी के दामन में तीन बड़े पत्थर हैं। इन पर एक पुरानी तहरीर खुदी हुई है।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"close up of eroded ancient script carved in rock, side light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تحریر بائیس سو سال سے بھی زیادہ پرانی ہے، اور ایک بادشاہ کے حکم بتاتی ہے۔",
+       "hi": "यह तहरीर बाईस सौ साल से भी ज़्यादा पुरानी है, और एक बादशाह के हुक्म बताती है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountain highway with cars heading toward green valleys, sunny\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور اسی شہر سے ہو کر لاکھوں سیاح ہر سال پہاڑوں، جھیلوں اور برف کی طرف جاتے ہیں۔",
+       "hi": "और इसी शहर से हो कर लाखों सय्याह हर साल पहाड़ों, झीलों और बर्फ़ की तरफ़ जाते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a hill town among green mountains, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے مانسہرہ کی سیر پر۔",
+       "hi": "आज हम चलेंगे मानसेहरा की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.33,73.20",
+       "مانسہرہ",
+       "PAK",
+       "ایبٹ آباد@34.15,73.21",
+       "بالاکوٹ@34.55,73.35",
+       "ناران@34.91,73.65"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مانسہرہ خیبر پختونخوا کے ہزارہ ڈویژن میں ہے، ایبٹ آباد کے شمال میں۔",
+       "hi": "मानसेहरा ख़ैबर पख़्तूनख़्वा के हज़ारा डिवीज़न में है, ऐबटाबाद के उत्तर में।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green valley with pine covered hills and a town, morning mist\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر سرسبز پہاڑیوں کے بیچ ایک کھلی وادی میں بسا ہے، اور یہاں کا موسم میدانوں سے کافی ٹھنڈا رہتا ہے۔",
+       "hi": "शहर सरसब्ज़ पहाड़ियों के बीच एक खुली वादी में बसा है, और यहाँ का मौसम मैदानों से काफ़ी ठंडा रहता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy hill town street with shops and vehicles, people seen from far\", \"people\": true, \"stamp\": \"137,278\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں مانسہرہ شہر کی آبادی تقریباً ایک لاکھ سینتیس ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में मानसेहरा शहर की आबादी तक़रीबन एक लाख सैंतीस हज़ार थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"terraced fields and villages on green hills, aerial\", \"people\": false, \"stamp\": \"1,797,177\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پورے ضلع کی آبادی تقریباً سترہ لاکھ ستانوے ہزار۔",
+       "hi": "और पूरे ज़िले की आबादी तक़रीबन सत्रह लाख सत्तानवे हज़ार।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small mountain village with stone houses and smoke from chimneys\", \"people\": false, \"stamp\": \"8.6%\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "حیرت کی بات یہ ہے کہ ضلع کے صرف تقریباً ساڑھے آٹھ فیصد لوگ شہروں میں رہتے ہیں۔ باقی سب دیہات میں۔",
+       "hi": "हैरत की बात यह है कि ज़िले के सिर्फ़ तक़रीबन साढ़े आठ फ़ीसद लोग शहरों में रहते हैं। बाक़ी सब देहात में।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"men seen from far talking outside a roadside hotel, mountains behind\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں ہندکو زبان سب سے زیادہ بولی جاتی ہے، اور پشتو بھی۔",
+       "hi": "यहाँ हिंदको ज़बान सबसे ज़्यादा बोली जाती है, और पश्तो भी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"terraced maize fields on a mountain slope, golden light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ضلع کا زیادہ تر حصہ پہاڑی ہے۔ یہاں کھیتی سیڑھی دار کھیتوں میں ہوتی ہے، اور مکئی اور گندم عام فصلیں ہیں۔",
+       "hi": "ज़िले का ज़्यादा तर हिस्सा पहाड़ी है। यहाँ खेती सीढ़ीदार खेतों में होती है, और मक्की और गेहूँ आम फ़सलें हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "اشوک کے کتبے",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rocky hillside with boulders near a town, wide shot\", \"people\": false, \"label\": \"بریری پہاڑی\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر کے پاس بریری پہاڑی کے دامن میں موریہ بادشاہ اشوک کے کتبے ہیں۔",
+       "hi": "शहर के पास बरेरी पहाड़ी के दामन में मौर्य बादशाह अशोक के कतबे हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"large boulder with rows of ancient carved letters, close up\", \"people\": false, \"stamp\": \"14 احکام\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ان تین بڑے پتھروں پر اشوک کے چودہ احکام لکھے ہیں۔",
+       "hi": "इन तीन बड़े पत्थरों पर अशोक के चौदह अहकाम लिखे हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.33,73.20",
+       "مانسہرہ",
+       "PAK",
+       "ایبٹ آباد@34.15,73.21",
+       "بالاکوٹ@34.55,73.35",
+       "ناران@34.91,73.65"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اشوک موریہ سلطنت کا ایک طاقتور بادشاہ تھا، جس کی حکومت برصغیر کے بڑے حصے پر پھیلی ہوئی تھی۔",
+       "hi": "अशोक मौर्य सल्तनत का एक ताक़तवर बादशाह था, जिसकी हुकूमत बर्रे सग़ीर के बड़े हिस्से पर फैली हुई थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient battlefield at dusk with smoke, painting style, sad\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ ایک خونی جنگ کے بعد اس نے تشدد چھوڑ کر امن کا راستہ اپنایا، اور اپنے احکام پتھروں پر لکھوائے۔",
+       "hi": "कहा जाता है कि एक ख़ूनी जंग के बाद उसने तशद्दुद छोड़ कर अमन का रास्ता अपनाया, और अपने अहकाम पत्थरों पर लिखवाए।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.33,73.20",
+       "مانسہرہ",
+       "PAK",
+       "ایبٹ آباد@34.15,73.21",
+       "بالاکوٹ@34.55,73.35",
+       "ناران@34.91,73.65"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ کتبے تقریباً بائیس سو پچاس سال پہلے لکھے گئے۔",
+       "hi": "यह कतबे तक़रीबन बाईस सौ पचास साल पहले लिखे गए।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"illustration of an ancient king's messenger reading to a crowd, painting style\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ان میں لوگوں کو رحم، سچائی، بڑوں کی عزت اور جانداروں سے نرمی کی تلقین کی گئی ہے۔",
+       "hi": "इनमें लोगों को रहम, सच्चाई, बड़ों की इज़्ज़त और जानदारों से नरमी की तलक़ीन की गई है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient kharosthi letters carved in stone, macro close up\", \"people\": false, \"label\": \"خروشتی\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تحریر خروشتی رسم الخط میں ہے، جو اس دور میں اس علاقے میں لکھی جاتی تھی۔",
+       "hi": "यह तहरीर ख़रोष्ठी रस्मुल ख़त में है, जो उस दौर में इस इलाक़े में लिखी जाती थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hand tracing ancient letters on a rock from right to left, close up\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ رسم الخط دائیں سے بائیں لکھا جاتا تھا، بالکل اردو کی طرح۔",
+       "hi": "यह रस्मुल ख़त दाएँ से बाएँ लिखा जाता था, बिल्कुल उर्दू की तरह।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"protective roof and railing around ancient boulders, afternoon\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ان پتھروں کو بچانے کے لیے ان پر چھت اور جنگلا لگایا گیا ہے۔",
+       "hi": "आज इन पत्थरों को बचाने के लिए इन पर छत और जंगला लगाया गया है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient caravan route through green mountains, painting style\", \"people\": false, \"label\": \"UNESCO\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ جگہ قدیم شاہراہ ریشم کے پرانے راستے پر ہے، اور یونیسکو کی عارضی فہرست میں بھی شامل ہے۔",
+       "hi": "यह जगह क़दीम शाहराह ए रेशम के पुराने रास्ते पर है, और यूनेस्को की आरज़ी फ़ेहरिस्त में भी शामिल है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"weathered rock surface with faded carvings, grey light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر ایک رپورٹ کے مطابق موسم اور شہر کے پھیلاؤ نے ان تحریروں کو کافی مٹا دیا ہے۔",
+       "hi": "मगर एक रिपोर्ट के मुताबिक़ मौसम और शहर के फैलाव ने इन तहरीरों को काफ़ी मिटा दिया है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "شمال کا دروازہ",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"winding mountain highway with trucks and cars, aerial\", \"people\": false, \"label\": \"شاہراہ قراقرم\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مانسہرہ شاہراہ قراقرم کے قریب ہے، اور شمالی علاقوں جانے والوں کا بڑا پڑاؤ ہے۔",
+       "hi": "मानसेहरा शाहराह ए क़राक़ुरम के क़रीब है, और शिमाली इलाक़ों जाने वालों का बड़ा पड़ाव है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.33,73.20",
+       "مانسہرہ",
+       "PAK",
+       "ایبٹ آباد@34.15,73.21",
+       "بالاکوٹ@34.55,73.35",
+       "ناران@34.91,73.65"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہیں سے راستہ وادی کاغان، ناران، شوگران اور بابوسر ٹاپ کی طرف جاتا ہے۔",
+       "hi": "यहीं से रास्ता वादी ए काग़ान, नारान, शोगरान और बाबूसर टॉप की तरफ़ जाता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"high mountain pass with snow walls on both sides of the road\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بابوسر ٹاپ سے آگے یہ راستہ گلگت بلتستان تک بھی جاتا ہے، مگر سردیوں میں برف کی وجہ سے یہ درہ بند رہتا ہے۔",
+       "hi": "बाबूसर टॉप से आगे यह रास्ता गिलगित बल्तिस्तान तक भी जाता है, मगर सर्दियों में बर्फ़ की वजह से यह दर्रा बंद रहता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"turquoise mountain lake surrounded by snowy peaks, morning\", \"people\": false, \"label\": \"سیف الملوک\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور ناران کے پاس مشہور جھیل سیف الملوک بھی ہے۔",
+       "hi": "और नारान के पास मशहूर झील सैफ़ुल मुलूक भी है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"clear blue river rushing over boulders in a green valley, sunny\", \"people\": false, \"label\": \"دریائے کنہار\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کاغان وادی میں دریائے کنہار بہتا ہے، جس کا ٹھنڈا نیلا پانی پتھروں سے ٹکراتا ہوا گزرتا ہے۔",
+       "hi": "काग़ान वादी में दरियाए कुन्हार बहता है, जिसका ठंडा नीला पानी पत्थरों से टकराता हुआ गुज़रता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"line of tourist cars on a mountain road beside a river, sunny\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گرمیوں میں یہاں کی سڑکیں سیاحوں کی گاڑیوں سے بھر جاتی ہیں۔",
+       "hi": "गर्मियों में यहाँ की सड़कें सय्याहों की गाड़ियों से भर जाती हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"roadside restaurant with tea and food, travelers seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سیاح یہاں رک کر کھانا کھاتے ہیں، چائے پیتے ہیں، اور پہاڑوں کے سفر کی تیاری کرتے ہیں۔",
+       "hi": "सय्याह यहाँ रुक कर खाना खाते हैं, चाय पीते हैं, और पहाड़ों के सफ़र की तैयारी करते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small hotel with balconies overlooking a river, evening lights\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سیاحت یہاں کے ہزاروں لوگوں کی روزی ہے۔ ہوٹل، ڈرائیور، دکاندار، سب اسی موسم کا انتظار کرتے ہیں۔",
+       "hi": "सियाहत यहाँ के हज़ारों लोगों की रोज़ी है। होटल, ड्राइवर, दुकानदार, सब इसी मौसम का इंतज़ार करते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "آٹھ اکتوبر",
+   "mood": "sad",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"collapsed buildings in a mountain town, dust in the air, sad\", \"people\": false, \"stamp\": \"08.10.2005\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آٹھ اکتوبر دو ہزار پانچ کی صبح، ایک بڑا زلزلہ آیا۔",
+       "hi": "आठ अक्तूबर दो हज़ार पाँच की सुबह, एक बड़ा ज़लज़ला आया।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.33,73.20",
+       "مانسہرہ",
+       "PAK",
+       "ایبٹ آباد@34.15,73.21",
+       "بالاکوٹ@34.55,73.35",
+       "ناران@34.91,73.65"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مانسہرہ ضلع، خاص طور پر بالاکوٹ تحصیل، بہت بری طرح متاثر ہوئی۔",
+       "hi": "मानसेहरा ज़िला, ख़ास तौर पर बालाकोट तहसील, बहुत बुरी तरह मुतास्सिर हुई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rubble of a mountain town beside a river, grey light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بالاکوٹ میں بازار، گھر اور سکول ملبے کا ڈھیر بن گئے۔",
+       "hi": "बालाकोट में बाज़ार, घर और स्कूल मलबे का ढेर बन गए।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cracked mountain slope with damaged village houses, aerial\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کانشیاں جیسے کئی گاؤں فالٹ لائن کے بالکل اوپر تھے، اور وہاں سب سے زیادہ نقصان ہوا۔",
+       "hi": "कांशियाँ जैसे कई गाँव फ़ॉल्ट लाइन के बिल्कुल ऊपर थे, और वहाँ सबसे ज़्यादा नुक़सान हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ruined school building with scattered books, grey light\", \"people\": false, \"stamp\": \"7,053\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک رپورٹ کے مطابق ضلع میں سات ہزار سے زیادہ سکول، ہسپتال اور دوسری عمارتیں تباہ ہوئیں۔",
+       "hi": "एक रिपोर्ट के मुताबिक़ ज़िले में सात हज़ार से ज़्यादा स्कूल, हस्पताल और दूसरी इमारतें तबाह हुईं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"empty tourist street with closed shops, cloudy\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "زلزلے نے بالاکوٹ کی سیاحت کو بھی تباہ کر دیا، جو یہاں کی روزی کا بڑا ذریعہ تھی۔",
+       "hi": "ज़लज़ले ने बालाकोट की सियाहत को भी तबाह कर दिया, जो यहाँ की रोज़ी का बड़ा ज़रिया थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"new school building with children seen from far in the yard, sunny\", \"people\": true, \"stamp\": \"5,410\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس تک ان میں سے تقریباً پانچ ہزار چار سو دوبارہ بن چکی تھیں۔",
+       "hi": "दो हज़ार तेईस तक इनमें से तक़रीबन पाँच हज़ार चार सौ दोबारा बन चुकी थीं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old man seen from behind looking at a valley at dusk, quiet\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر کئی کام آج بھی ادھورے ہیں، اور اس دن کی یادیں لوگوں کے دلوں میں تازہ ہیں۔",
+       "hi": "मगर कई काम आज भी अधूरे हैं, और उस दिन की यादें लोगों के दिलों में ताज़ा हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rebuilt mountain town bazaar with people seen from far, sunny\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر بھی لوگوں نے ہمت نہیں ہاری۔ آج بالاکوٹ کے بازار پھر سے آباد ہیں، اور سیاح پھر سے آنے لگے ہیں۔",
+       "hi": "फिर भी लोगों ने हिम्मत नहीं हारी। आज बालाकोट के बाज़ार फिर से आबाद हैं, और सय्याह फिर से आने लगे हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ مانسہرہ",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green hills at sunset with a town in the valley\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جہاں پتھروں پر بائیس صدیوں پرانے حکم لکھے ہیں، اور جو آج بھی پہاڑوں کا دروازہ ہے۔",
+       "hi": "एक शहर जहाँ पत्थरों पर बाईस सदियों पुराने हुक्म लिखे हैं, और जो आज भी पहाड़ों का दरवाज़ा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hill town lights at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا مانسہرہ۔",
+       "hi": "यह था मानसेहरा।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountain road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
