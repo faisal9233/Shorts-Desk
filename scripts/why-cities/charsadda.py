@@ -2,7 +2,7 @@ from make import build
 
 S = {"speed": 0.88, "pause": 0.5}
 chapters = [
- ("کمل کا شہر", "mystery", [
+ ("کنول کا شہر", "mystery", [
   ("کھیتوں کے بیچ مٹی کا ایک اونچا ٹیلا ہے۔ پہلی نظر میں عام سا۔", "खेतों के बीच मिट्टी का एक ऊँचा टीला है। पहली नज़र में आम सा।", "large earthen archaeological mound among green fields, morning mist", 0, S),
   ("لیکن اس کی تہوں میں تقریباً پچاس سے زیادہ ادوار کی بستیاں دبی ہیں۔", "लेकिन इसकी तहों में तक़रीबन पचास से ज़्यादा अदवार की बस्तियाँ दबी हैं।", "excavation trench showing many soil layers, close up", 0, {"stamp": "52 layers", "hit": True}),
   ("یہ کبھی گندھارا کا دارالحکومت تھا۔", "यह कभी गंधारा का दारुल हुकूमत था।", "ancient gandhara city reconstruction, painting style", 0, {}),
