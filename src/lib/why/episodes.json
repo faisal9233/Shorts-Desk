@@ -45714,6 +45714,303 @@
   "words": 228,
   "minutes": 1.8
  },
+ "249": {
+  "title": "Kharan ki Sair: Ret ke Beech ek Shehar | خاران کی سیر: ریت کے بیچ ایک شہر",
+  "title_ur": "خاران کی سیر: ریت کے بیچ ایک شہر",
+  "thumb_ur": "خاران",
+  "place": "Kharan, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Kharan, Pakistan (1951–2023; 674 CE mention)",
+    "url": "https://en.wikipedia.org/wiki/Kharan,_Pakistan"
+   },
+   {
+    "name": "CityPopulation.de, Kharan town",
+    "url": "https://citypopulation.de/en/pakistan/balochistan/kharan/2110101__khārān/"
+   },
+   {
+    "name": "Wikipedia, Kharan District (14,958 km²; 2023: 260,352)",
+    "url": "https://en.wikipedia.org/wiki/Kharan_District"
+   },
+   {
+    "name": "Wikipedia, Kharan (princely state) (March 1948)",
+    "url": "https://en.wikipedia.org/wiki/Kharan_(princely_state)"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "ریت کے بیچ ایک شہر",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"sand dunes and dry mountains under a wide sky, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بلوچستان کے وسط میں، ریت کے ٹیلوں اور خشک پہاڑوں کے بیچ ایک شہر۔",
+        "hi": "बलूचिस्तान के वस्त में, रेत के टीलों और ख़ुश्क पहाड़ों के बीच एक शहर।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"desert town growing\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو اکاون میں یہاں صرف ڈھائی ہزار لوگ رہتے تھے۔ آج اسی ہزار سے زیادہ۔",
+        "hi": "उन्नीस सौ इक्यावन में यहाँ सिर्फ़ ढाई हज़ार लोग रहते थे। आज अस्सी हज़ार से ज़्यादा।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a desert town, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے خاران کی سیر پر۔",
+        "hi": "आज हम चलेंगे ख़ारान की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "28.59,65.42",
+        "خاران",
+        "PAK",
+        "نوشکی@29.55,66.02",
+        "واشک@27.73,64.80",
+        "پنجگور@26.97,64.09"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "خاران بلوچستان کا ایک شہر، میونسپل کمیٹی، اور ضلع خاران کا صدر مقام ہے۔",
+        "hi": "ख़ारान बलूचिस्तान का एक शहर, म्युनिसिपल कमेटी, और ज़िला ख़ारान का सदर मक़ाम है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy desert town bazaar, people seen from far\", \"people\": true, \"stamp\": \"80,806\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً اسی ہزار آٹھ سو تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन अस्सी हज़ार आठ सौ थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "28.59,65.42",
+        "خاران",
+        "PAK",
+        "نوشکی@29.55,66.02",
+        "واشک@27.73,64.80",
+        "پنجگور@26.97,64.09"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو اکاون میں یہ تقریباً ڈھائی ہزار تھی، انیس سو اٹھانوے میں تقریباً اٹھائیس ہزار۔",
+        "hi": "उन्नीस सौ इक्यावन में यह तक़रीबन ढाई हज़ार थी, उन्नीस सौ अट्ठानवे में तक़रीबन अट्ठाईस हज़ार।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"vast desert landscape, aerial\", \"people\": false, \"stamp\": \"14,958 km² · 260,352\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پورا ضلع تقریباً پندرہ ہزار مربع کلومیٹر پر پھیلا ہے، اور اس کی آبادی تقریباً دو لاکھ ساٹھ ہزار ہے۔",
+        "hi": "पूरा ज़िला तक़रीबन पंद्रह हज़ार मुरब्बा किलोमीटर पर फैला है, और इसकी आबादी तक़रीबन दो लाख साठ हज़ार है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "پرانی تاریخ",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old manuscript pages, sepia\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق اس علاقے کا ذکر پرانی تاریخی کتابوں میں تقریباً تیرہ سو پچاس سال پہلے ملتا ہے۔",
+        "hi": "एक ज़रिये के मुताबिक़ इस इलाक़े का ज़िक्र पुरानी तारीख़ी किताबों में तक़रीबन तेरह सौ पचास साल पहले मिलता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old mud-brick fort, sepia\", \"people\": false, \"stamp\": \"March 1948\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "خاران پہلے ایک ریاست تھی، جو مارچ انیس سو اڑتالیس میں پاکستان میں شامل ہوئی، اور بعد میں بلوچستان صوبے کا حصہ بنی۔",
+        "hi": "ख़ारान पहले एक रियासत थी, जो मार्च उन्नीस सौ अड़तालीस में पाकिस्तान में शामिल हुई, और बाद में बलूचिस्तान सूबे का हिस्सा बनी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "28.59,65.42",
+        "خاران",
+        "PAK",
+        "نوشکی@29.55,66.02",
+        "واشک@27.73,64.80",
+        "پنجگور@26.97,64.09"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، واشک اور نوشکی کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, वाशुक और नौशकी की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "صحرا کی زندگی",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"camel caravan seen from far crossing dunes\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "خاران کے آس پاس بڑے ریگستان ہیں، جہاں پانی قیمتی ہے اور زندگی سادہ۔",
+        "hi": "ख़ारान के आस पास बड़े रेगिस्तान हैं, जहाँ पानी क़ीमती है और ज़िंदगी सादा।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"desert market, people seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور شہر کا بازار اس پورے علاقے کا مرکز ہے۔",
+        "hi": "और शहर का बाज़ार इस पूरे इलाक़े का मरकज़ है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ خاران",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"dunes at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ریت کے بیچ ایک پرانی ریاست کا شہر، جو تیزی سے بڑھ رہا ہے۔",
+        "hi": "रेत के बीच एक पुरानी रियासत का शहर, जो तेज़ी से बढ़ रहा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"desert town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا خاران۔",
+        "hi": "यह था ख़ारान।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"desert road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 249,
+  "category": "Pakistan",
+  "words": 211,
+  "minutes": 1.7
+ },
  "129": {
   "title": "Kharian ki Sair: Little Norway | کھاریاں کی سیر: لٹل ناروے",
   "title_ur": "کھاریاں کی سیر: لٹل ناروے",
@@ -67239,6 +67536,294 @@
   "category": "Pakistan",
   "words": 211,
   "minutes": 1.7
+ },
+ "250": {
+  "title": "Nok Kundi ki Sair: Ukhari hui Patri | نوکنڈی کی سیر: اکھاڑی ہوئی پٹری",
+  "title_ur": "نوکنڈی کی سیر: اکھاڑی ہوئی پٹری",
+  "thumb_ur": "نوکنڈی",
+  "place": "Nok Kundi, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "CityPopulation.de, Nokundi tehsil (1998–2023)",
+    "url": "https://citypopulation.de/en/pakistan/balochistan/admin/chagai/20403__nokundi"
+   },
+   {
+    "name": "FIBIS, Trans-Baluchistan Railway (1905; 1922; 1931; Taftan distance)",
+    "url": "https://wiki.fibis.org/w/Trans-Baluchistan_Railway"
+   },
+   {
+    "name": "Wikipedia, Nok Kundi (the blunt point)",
+    "url": "https://en.wikipedia.org/wiki/Nok_Kundi"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "پٹری جو اکھاڑ دی گئی",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"lonely railway line across a barren desert, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پاکستان کے مغربی کنارے کا ایک خشک، کھلا صحرا۔ دور سے گزرتی ایک ریل کی پٹری۔",
+        "hi": "पाकिस्तान के मग़रिबी किनारे का एक ख़ुश्क, खुला सहरा। दूर से गुज़रती एक रेल की पटरी।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old railway sleepers in sand\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کبھی یہ پٹری یہاں سے آگے ایران تک جاتی تھی۔ پھر ایک دن اسے اکھاڑ دیا گیا۔",
+        "hi": "कभी यह पटरी यहाँ से आगे ईरान तक जाती थी। फिर एक दिन उसे उखाड़ दिया गया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a small desert town by a railway, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے نوکنڈی کی سیر پر۔",
+        "hi": "आज हम चलेंगे नोकुंडी की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "28.83,62.75",
+        "نوکنڈی",
+        "PAK",
+        "تفتان@28.96,61.59",
+        "دالبندین@28.89,64.41",
+        "زاہدان@29.50,60.86"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "نوکنڈی بلوچستان کے ضلع چاغی کا ایک قصبہ اور تحصیل ہے، پاکستان کے مغربی کنارے پر۔",
+        "hi": "नोकुंडी बलूचिस्तान के ज़िले चाग़ी का एक क़स्बा और तहसील है, पाकिस्तान के मग़रिबी किनारे पर।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"blunt rocky hill in the desert\", \"people\": false, \"label\": \"the blunt point\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق نوکنڈی کا مطلب ہے کند نوک۔",
+        "hi": "एक ज़रिये के मुताबिक़ नोकुंडी का मतलब है कुंद नोक।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"desert town bazaar, people seen from far\", \"people\": true, \"stamp\": \"30,625\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں پوری نوکنڈی تحصیل کی آبادی تقریباً ساڑھے تیس ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में पूरी नोकुंडी तहसील की आबादी तक़रीबन साढ़े तीस हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "28.83,62.75",
+        "نوکنڈی",
+        "PAK",
+        "تفتان@28.96,61.59",
+        "دالبندین@28.89,64.41",
+        "زاہدان@29.50,60.86"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو اٹھانوے میں یہ تقریباً چودہ ہزار تھی۔",
+        "hi": "उन्नीस सौ अट्ठानवे में यह तक़रीबन चौदह हज़ार थी।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ریل کی کہانی",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"steam train in a desert, sepia\", \"people\": false, \"stamp\": \"1905\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کوئٹہ سے نوشکی تک ریل نومبر انیس سو پانچ میں کھلی۔",
+        "hi": "क्वेटा से नौशकी तक रेल नवंबर उन्नीस सौ पाँच में खुली।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "28.83,62.75",
+        "نوکنڈی",
+        "PAK",
+        "تفتان@28.96,61.59",
+        "دالبندین@28.89,64.41",
+        "زاہدان@29.50,60.86"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر یہ لائن آگے بڑھائی گئی، اور یکم اکتوبر انیس سو بائیس کو ایرانی شہر زاہدان تک پہنچ گئی۔",
+        "hi": "फिर यह लाइन आगे बढ़ाई गई, और यकुम अक्तूबर उन्नीस सौ बाईस को ईरानी शहर ज़ाहिदान तक पहुँच गई।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"workers seen from far removing rails, sepia\", \"people\": true, \"stamp\": \"1931 · 221 km\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "لیکن انیس سو اکتیس میں نوکنڈی اور زاہدان کے بیچ کا تقریباً دو سو اکیس کلومیٹر حصہ بند کر کے اس کی پٹری اکھاڑ لی گئی، تاکہ کہیں اور استعمال ہو۔",
+        "hi": "लेकिन उन्नीस सौ इकतीस में नोकुंडी और ज़ाहिदान के बीच का तक़रीबन दो सौ इक्कीस किलोमीटर हिस्सा बंद कर के उसकी पटरी उखाड़ ली गई, ताकि कहीं और इस्तेमाल हो।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "سرحد کی طرف",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "28.83,62.75",
+        "نوکنڈی",
+        "PAK",
+        "تفتان@28.96,61.59",
+        "دالبندین@28.89,64.41",
+        "زاہدان@29.50,60.86"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں سے تقریباً ایک سو بائیس کلومیٹر مغرب میں تفتان کی سرحدی چوکی ہے۔",
+        "hi": "यहाँ से तक़रीबन एक सौ बाईस किलोमीटर मग़रिब में तफ़्तान की सरहदी चौकी है।",
+        "hit": true
+       },
+       {
+        "ur": "یاد رہے، نوشکی کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, नौशकी की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ نوکنڈی",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"desert railway at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "صحرا کے بیچ ایک قصبہ، جس نے ایک پٹری کو آتے اور جاتے دیکھا۔",
+        "hi": "सहरा के बीच एक क़स्बा, जिसने एक पटरी को आते और जाते देखा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"desert town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا نوکنڈی۔",
+        "hi": "यह था नोकुंडी।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"desert road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 250,
+  "category": "Pakistan",
+  "words": 206,
+  "minutes": 1.6
  },
  "150": {
   "title": "Nowshera ki Sair: Darya-e-Kabul ka Kinara | نوشہرہ کی سیر: دریائے کابل کا کنارہ",
