@@ -10864,6 +10864,294 @@
   "words": 242,
   "minutes": 1.9
  },
+ "184": {
+  "title": "Chitral ki Sair: Hindukush ke Paon Mein | چترال کی سیر: ہندوکش کے پاؤں میں",
+  "title_ur": "چترال کی سیر: ہندوکش کے پاؤں میں",
+  "thumb_ur": "چترال",
+  "place": "Chitral, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Chitral (2023: 57,157; princely state capital; Shahi Qilla, Shahi Mosque)",
+    "url": "https://en.wikipedia.org/wiki/Chitral"
+   },
+   {
+    "name": "Wikipedia, Chitral District (Tirich Mir; Kalash valleys)",
+    "url": "https://wikiwand.com/en/articles/Chitral_district"
+   },
+   {
+    "name": "Encyclopaedia Iranica, Chitral i. Geography",
+    "url": "https://www.iranicaonline.org/articles/chitral-i-geography/"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "ہندوکش کے پاؤں میں",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"massive snow peak above a green valley, morning\", \"people\": false, \"stamp\": \"7,708 m\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک برفانی چوٹی، سات ہزار سات سو میٹر سے اونچی۔ ہندوکش کی سب سے اونچی چوٹی۔",
+        "hi": "एक बर्फ़ानी चोटी, सात हज़ार सात सौ मीटर से ऊँची। हिंदूकुश की सबसे ऊँची चोटी।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"river valley town under snow mountains\", \"people\": false, \"label\": \"Tirich Mir\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس کا نام ہے ترچ میر۔ اور اس کے پاؤں میں ایک دریا کے کنارے ایک شہر۔",
+        "hi": "इसका नाम है तिरिच मीर। और इसके पाँव में एक दरिया के किनारे एक शहर।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a mountain town by a river, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے چترال کی سیر پر۔",
+        "hi": "आज हम चलेंगे चित्राल की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "35.85,71.79",
+        "چترال",
+        "PAK",
+        "ترچ میر@36.26,71.84",
+        "دیر@35.21,71.88",
+        "بٹ خیلہ@34.62,71.97"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "چترال خیبر پختونخوا کے شمال میں، دریائے چترال کے کنارے ایک شہر ہے۔",
+        "hi": "चित्राल ख़ैबर पख़्तूनख़्वा के शुमाल में, दरियाए चित्राल के किनारे एक शहर है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountain town bazaar, people seen from far\", \"people\": true, \"stamp\": \"57,157\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ستاون ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन सत्तावन हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old princely state photograph, sepia\", \"people\": false, \"stamp\": \"1947\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو سینتالیس تک چترال ایک الگ ریاست کا دارالحکومت تھا۔",
+        "hi": "उन्नीस सौ सैंतालीस तक चित्राल एक अलग रियासत का दारुलहुकूमत था।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "قلعہ اور شاہی مسجد",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old mud and timber fort by a rushing river\", \"people\": false, \"label\": \"شاہی قلعہ\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دریا کے کنارے شاہی قلعہ ہے، جو ریاست کے حکمرانوں کا گھر تھا۔",
+        "hi": "दरिया के किनारे शाही क़िला है, जो रियासत के हुक्मरानों का घर था।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"white domed mosque with mountains behind\", \"people\": false, \"label\": \"شاہی مسجد\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور اس کے ساتھ ہی سفید گنبدوں والی شاہی مسجد۔",
+        "hi": "और उसके साथ ही सफ़ेद गुंबदों वाली शाही मस्जिद।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old colonial buildings in a mountain town\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق یہاں انگریزوں کے دور کا پرانا قلعہ اور چھاؤنی بھی اب تک موجود ہے۔",
+        "hi": "एक ज़रिये के मुताबिक़ यहाँ अंग्रेज़ों के दौर का पुराना क़िला और छावनी भी अब तक मौजूद है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "کیلاش کی وادیاں",
+    "mood": "festive",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"remote mountain valley with wooden houses on slopes\", \"people\": false, \"label\": \"Kalash\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "چترال شہر کے جنوب مغرب میں تین دور دراز وادیاں ہیں، جہاں کیلاش لوگ رہتے ہیں۔",
+        "hi": "चित्राल शहर के जुनूब मग़रिब में तीन दूर दराज़ वादियाँ हैं, जहाँ कैलाश लोग रहते हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"colorful embroidered dresses seen from behind at a festival\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ان کی اپنی زبان، اپنے رنگ برنگے لباس اور اپنے تہوار ہیں۔",
+        "hi": "उनकी अपनी ज़बान, अपने रंग बिरंगे लिबास और अपने त्योहार हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "35.85,71.79",
+        "چترال",
+        "PAK",
+        "ترچ میر@36.26,71.84",
+        "دیر@35.21,71.88",
+        "بٹ خیلہ@34.62,71.97"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، بٹ خیلہ اور مالاکنڈ کی طرف کی سیر ہم پہلے کر چکے ہیں۔ چترال کا راستہ وہیں سے، دیر اور لواری سے ہو کر آتا ہے۔",
+        "hi": "याद रहे, बट ख़ेला और मालाकंड की तरफ़ की सैर हम पहले कर चुके हैं। चित्राल का रास्ता वहीं से, दीर और लवारी से हो कर आता है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ چترال",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"snow peak glowing at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جو برف، دریا اور پرانی ریاست کی یادوں کے بیچ بسا ہے۔",
+        "hi": "एक शहर जो बर्फ़, दरिया और पुरानी रियासत की यादों के बीच बसा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountain town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا چترال۔",
+        "hi": "यह था चित्राल।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountain road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 184,
+  "category": "Pakistan",
+  "words": 204,
+  "minutes": 1.6
+ },
  "171": {
   "title": "Chuharkana ki Sair: Sacha Sauda | چوہڑکانہ کی سیر: سچا سودا",
   "title_ur": "چوہڑکانہ کی سیر: سچا سودا",
@@ -19084,6 +19372,241 @@
   "category": "Pakistan",
   "words": 192,
   "minutes": 1.5
+ },
+ "183": {
+  "title": "Faruka ki Sair: Sargodha ka Ek Qasba | فاروکہ کی سیر: سرگودھا کا ایک قصبہ",
+  "title_ur": "فاروکہ کی سیر: سرگودھا کا ایک قصبہ",
+  "thumb_ur": "فاروکہ",
+  "place": "Faruka, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "CityPopulation.de, Farooka (2023: 36,704)",
+    "url": "https://citypopulation.de/en/pakistan/punjab/sargodha/7300402__farooka"
+   },
+   {
+    "name": "Wikipedia, Sargodha District (colony town 1903; citrus)",
+    "url": "https://en.wikipedia.org/wiki/Sargodha_District"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "ایک چھوٹا قصبہ",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town among citrus orchards, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سرگودھا کے کھیتوں اور باغوں کے بیچ ایک چھوٹا قصبہ۔ نقشے پر ایک نقطہ، لیکن چھتیس ہزار لوگوں کا گھر۔",
+        "hi": "सरगोधा के खेतों और बाग़ों के बीच एक छोटा क़स्बा। नक़्शे पर एक नुक़्ता, लेकिन छत्तीस हज़ार लोगों का घर।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old signboard on a country road\", \"people\": false, \"label\": \"Faruka · Farooka · Farooqa\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس کا نام کئی طرح لکھا جاتا ہے۔ فاروکہ، فاروقہ۔",
+        "hi": "इसका नाम कई तरह लिखा जाता है। फ़ारूका, फ़ारूक़ा।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a small town among green fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے فاروکہ کی سیر پر۔",
+        "hi": "आज हम चलेंगे फ़ारूका की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "31.89,72.41",
+        "فاروکہ",
+        "PAK",
+        "سرگودھا@32.08,72.67",
+        "ساہیوال@31.97,72.33",
+        "جھنگ@31.27,72.32"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "فاروکہ پنجاب کے ضلع سرگودھا کا ایک قصبہ ہے، اور اس کی اپنی ٹاؤن کمیٹی ہے۔",
+        "hi": "फ़ारूका पंजाब के ज़िले सरगोधा का एक क़स्बा है, और इसकी अपनी टाउन कमेटी है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy small bazaar, people seen from far\", \"people\": true, \"stamp\": \"36,704\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً سینتیس ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन सैंतीस हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "31.89,72.41",
+        "فاروکہ",
+        "PAK",
+        "سرگودھا@32.08,72.67",
+        "ساہیوال@31.97,72.33",
+        "جھنگ@31.27,72.32"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، سرگودھا، بھلوال اور سرگودھا والے ساہیوال کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, सरगोधा, भलवाल और सरगोधा वाले साहीवाल की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "کینو کا ضلع",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"rows of citrus trees with orange fruit, farmers seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سرگودھا ضلع کینو کے باغوں کے لیے مشہور ہے، اور فاروکہ کے آس پاس بھی کھیت اور باغ ہیں۔",
+        "hi": "सरगोधा ज़िला किन्नू के बाग़ों के लिए मशहूर है, और फ़ारूका के आस पास भी खेत और बाग़ हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"canal through green farmland, aerial\", \"people\": false, \"stamp\": \"1903\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سرگودھا شہر انیس سو تین میں ایک نہری کالونی کے طور پر بسایا گیا تھا، اور اسی دور میں نہروں نے اس پورے علاقے کو بدل دیا۔",
+        "hi": "सरगोधा शहर उन्नीस सौ तीन में एक नहरी कॉलोनी के तौर पर बसाया गया था, और उसी दौर में नहरों ने इस पूरे इलाक़े को बदल दिया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"tractor trolleys at a grain market\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گندم اور کینو کے موسم میں یہاں کا بازار آس پاس کے گاؤں کے لوگوں سے بھر جاتا ہے۔",
+        "hi": "गेहूँ और किन्नू के मौसम में यहाँ का बाज़ार आस पास के गाँव के लोगों से भर जाता है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ فاروکہ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"orchards at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک چھوٹا قصبہ، جو اپنے کھیتوں اور باغوں کے ساتھ جیتا ہے۔",
+        "hi": "एक छोटा क़स्बा, जो अपने खेतों और बाग़ों के साथ जीता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا فاروکہ۔",
+        "hi": "यह था फ़ारूका।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 183,
+  "category": "Pakistan",
+  "words": 174,
+  "minutes": 1.4
  },
  "153": {
   "title": "Fateh Jang ki Sair: Pothohar ka Qasba | فتح جنگ کی سیر: پوٹھوہار کا قصبہ",
