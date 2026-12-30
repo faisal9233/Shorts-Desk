@@ -53,13 +53,13 @@
      "visual": {
       "kind": "cine",
       "args": [
-       "[{\"prompt\": \"motorway winding through hills, seen from far\", \"people\": false}]"
+       "[{\"prompt\": \"visitors seen from far on a lakeside path\", \"people\": false}]"
       ]
      },
      "lines": [
       {
-       "ur": "موٹروے سے گزرنے والے بہت سے لوگ یہاں رک کر دم لیتے ہیں۔",
-       "hi": "मोटरवे से गुज़रने वाले बहुत से लोग यहाँ रुक कर दम लेते हैं।",
+       "ur": "ہفتے کے آخر میں بہت سے لوگ یہاں سیر کے لیے آتے ہیں۔",
+       "hi": "हफ़्ते के आख़िर में बहुत से लोग यहाँ सैर के लिए आते हैं।",
        "hit": true
       }
      ]
