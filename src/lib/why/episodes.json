@@ -60551,6 +60551,317 @@
   "words": 460,
   "minutes": 3.7
  },
+ "178": {
+  "title": "Pindi Gheb ki Sair: Tel ki Zameen | پنڈی گھیب کی سیر: تیل کی زمین",
+  "title_ur": "پنڈی گھیب کی سیر: تیل کی زمین",
+  "thumb_ur": "پنڈی گھیب",
+  "place": "Pindi Gheb, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Pindigheb (2023)",
+    "url": "https://en.wikipedia.org/wiki/Pindigheb"
+   },
+   {
+    "name": "CityPopulation.de, Pindi Gheb tehsil (2023: 308,878)",
+    "url": "https://citypopulation.de/en/pakistan/punjab/admin/attock/70104__pindi_gheb"
+   },
+   {
+    "name": "Wikipedia, Khaur (oil 1915; 396 wells 1915–1954)",
+    "url": "https://en.wikipedia.org/wiki/Khaur"
+   },
+   {
+    "name": "Wikipedia, Attock District (1904; 1928 production)",
+    "url": "https://en.wikipedia.org/wiki/Attock_District"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "تیل کی زمین",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old oil derrick in dry hills, sepia\", \"people\": false, \"stamp\": \"1915\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو پندرہ۔ پوٹھوہار کی سوکھی پہاڑیوں میں زمین کھودی جاتی ہے، اور نیچے سے تیل نکلتا ہے۔",
+        "hi": "उन्नीस सौ पंद्रह। पोठोहार की सूखी पहाड़ियों में ज़मीन खोदी जाती है, और नीचे से तेल निकलता है।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"oil pump jack among dry hills\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تیل کا علاقہ اسی تحصیل کا حصہ ہے۔",
+        "hi": "यह तेल का इलाक़ा इसी तहसील का हिस्सा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town among ravines, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے پنڈی گھیب کی سیر پر۔",
+        "hi": "आज हम चलेंगे पिंडी घेब की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "33.24,72.26",
+        "پنڈی گھیب",
+        "PAK",
+        "اٹک@33.77,72.36",
+        "فتح جنگ@33.56,72.64",
+        "تلہ گنگ@32.93,72.42"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پنڈی گھیب پنجاب کے ضلع اٹک کا ایک قصبہ اور تحصیل کا صدر مقام ہے۔",
+        "hi": "पिंडी घेब पंजाब के ज़िले अटक का एक क़स्बा और तहसील का सदर मक़ाम है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"~63,810\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق دو ہزار تئیس میں قصبے کی آبادی تقریباً چونسٹھ ہزار تھی۔",
+        "hi": "एक ज़रिये के मुताबिक़ दो हज़ार तेईस में क़स्बे की आबादी तक़रीबन चौंसठ हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages among ravines, aerial\", \"people\": false, \"stamp\": \"308,878\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پوری تحصیل کی آبادی تقریباً تین لاکھ نو ہزار۔",
+        "hi": "और पूरी तहसील की आबादी तक़रीबन तीन लाख नौ हज़ार।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "33.24,72.26",
+        "پنڈی گھیب",
+        "PAK",
+        "اٹک@33.77,72.36",
+        "فتح جنگ@33.56,72.64",
+        "تلہ گنگ@32.93,72.42"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو چار میں جب اٹک ضلع بنا، تو اٹک، پنڈی گھیب اور فتح جنگ کی تحصیلیں راولپنڈی سے اس میں منتقل ہوئیں۔",
+        "hi": "उन्नीस सौ चार में जब अटक ज़िला बना, तो अटक, पिंडी घेब और फ़तह जंग की तहसीलें रावलपिंडी से इसमें मुंतक़िल हुईं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "کھوڑ کا تیل",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"historic oil well site, sepia\", \"people\": false, \"label\": \"Khaur\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اٹک کا پہلا تیل کا کنواں انیس سو پندرہ میں کھوڑ میں کھودا گیا، جو اسی علاقے میں ہے۔",
+        "hi": "अटक का पहला तेल का कुआँ उन्नीस सौ पंद्रह में खौड़ में खोदा गया, जो इसी इलाक़े में है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"rows of old wells in hills\", \"people\": false, \"stamp\": \"396 wells\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو پندرہ سے انیس سو چون تک یہاں تقریباً چار سو کم گہرے کنویں کھودے گئے۔",
+        "hi": "उन्नीस सौ पंद्रह से उन्नीस सौ चौवन तक यहाँ तक़रीबन चार सौ कम गहरे कुएँ खोदे गए।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"oil barrels stacked, sepia\", \"people\": false, \"stamp\": \"1928: 350,000 bbl\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو اٹھائیس میں اس علاقے نے تقریباً ساڑھے تین لاکھ بیرل تیل پیدا کیا۔",
+        "hi": "उन्नीस सौ अट्ठाईस में इस इलाक़े ने तक़रीबन साढ़े तीन लाख बैरल तेल पैदा किया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "33.24,72.26",
+        "پنڈی گھیب",
+        "PAK",
+        "اٹک@33.77,72.36",
+        "فتح جنگ@33.56,72.64",
+        "تلہ گنگ@32.93,72.42"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، اٹک اور فتح جنگ کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, अटक और फ़तह जंग की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "بارانی زمین",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"rain-fed wheat field with ravines, farmers seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "تیل کے علاوہ یہ کھائیوں اور بارانی کھیتوں کا علاقہ ہے، جہاں کھیتی بارش پر چلتی ہے۔",
+        "hi": "तेल के अलावा यह खाइयों और बारानी खेतों का इलाक़ा है, जहाँ खेती बारिश पर चलती है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"wide river through rocky hills\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دریائے سندھ بھی اس تحصیل کے قریب سے گزرتا ہے۔",
+        "hi": "दरियाए सिंध भी इस तहसील के क़रीब से गुज़रता है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ پنڈی گھیب",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ravines at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک قصبہ جس کی سوکھی مٹی کے نیچے تیل چھپا تھا۔",
+        "hi": "एक क़स्बा जिसकी सूखी मिट्टी के नीचे तेल छुपा था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا پنڈی گھیب۔",
+        "hi": "यह था पिंडी घेब।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"plateau road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 178,
+  "category": "Pakistan",
+  "words": 216,
+  "minutes": 1.7
+ },
  "72": {
   "title": "Qadirpur Ran ki Sair: Aam aur Kinnow | قادرپور راں کی سیر: آم اور کینو",
   "title_ur": "قادرپور راں کی سیر: آم اور کینو",
@@ -73942,6 +74253,312 @@
   "category": "Pakistan",
   "words": 839,
   "minutes": 6.7
+ },
+ "177": {
+  "title": "Sibi ki Sair: Garmi aur Mela | سبی کی سیر: گرمی اور میلہ",
+  "title_ur": "سبی کی سیر: گرمی اور میلہ",
+  "thumb_ur": "سبی",
+  "place": "Sibi, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Sibi (Sewa dynasty; Rani Sewi; Sibi Mela; 2023)",
+    "url": "https://en.wikipedia.org/wiki/Sibi"
+   },
+   {
+    "name": "Wikipedia, Sibi District (2023: 224,148; Mehrgarh)",
+    "url": "https://en.wikipedia.org/wiki/Sibi_District"
+   },
+   {
+    "name": "Balochistan High Court, History of District Sibi",
+    "url": "https://bhc.gov.pk/district-judiciary/sibi/introduction/history"
+   },
+   {
+    "name": "CityPopulation.de, Sibi",
+    "url": "https://www.citypopulation.de/en/pakistan/balochistan/admin/sibi/22201__sibi"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "تپتا ہوا میدان",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"extreme heat haze over a flat plain with distant mountains\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جون کی دوپہر۔ ہوا بھی جلتی ہوئی، اور زمین پر سراب کی لہریں۔",
+        "hi": "जून की दोपहर। हवा भी जलती हुई, और ज़मीन पर सराब की लहरें।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"thermometer-like sun over cracked earth\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ پاکستان کی سب سے گرم جگہوں میں سے ایک ہے۔",
+        "hi": "यह पाकिस्तान की सबसे गर्म जगहों में से एक है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town at the foot of brown mountains, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے سبی کی سیر پر۔",
+        "hi": "आज हम चलेंगे सिबी की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.54,67.88",
+        "سبی",
+        "PAK",
+        "کوئٹہ@30.18,67.00",
+        "ڈیرہ مراد جمالی@28.55,68.22",
+        "مہرگڑھ@29.39,67.61"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سبی بلوچستان کا ایک شہر اور ضلع سبی کا صدر مقام ہے، پہاڑوں اور میدان کے سنگم پر۔",
+        "hi": "सिबी बलूचिस्तान का एक शहर और ज़िला सिबी का सदर मक़ाम है, पहाड़ों और मैदान के संगम पर।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"69,300\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً انہتر ہزار تین سو تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन उनहत्तर हज़ार तीन सौ थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages in a dry plain, aerial\", \"people\": false, \"stamp\": \"224,148\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پورے ضلع کی آبادی تقریباً دو لاکھ چوبیس ہزار۔",
+        "hi": "और पूरे ज़िले की आबादी तक़रीबन दो लाख चौबीस हज़ार।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"railway winding through a rocky mountain pass\", \"people\": false, \"label\": \"Bolan Pass\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں سے کوئٹہ کا راستہ درہ بولان اور ہرنائی کے راستے درہ ناڑی سے جاتا ہے۔",
+        "hi": "यहाँ से क्वेटा का रास्ता दर्रा बोलान और हरनाई के रास्ते दर्रा नाड़ी से जाता है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "رانی سیوی",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient fort ruins in a dry landscape, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سبی کی لکھی ہوئی تاریخ سیوا خاندان سے شروع ہوتی ہے، جس کی حکومت ساتویں صدی تک بلوچستان کے بڑے حصے پر تھی۔",
+        "hi": "सिबी की लिखी हुई तारीख़ सेवा ख़ानदान से शुरू होती है, जिसकी हुकूमत सातवीं सदी तक बलूचिस्तान के बड़े हिस्से पर थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old fort walls at dusk\", \"people\": false, \"label\": \"رانی سیوی\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کہا جاتا ہے کہ شہر کا نام اسی خاندان کی ایک رانی، رانی سیوی، کے نام پر ہے۔",
+        "hi": "कहा जाता है कि शहर का नाम उसी ख़ानदान की एक रानी, रानी सेवी, के नाम पर है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient mud brick ruins on a plain\", \"people\": false, \"label\": \"Mehrgarh\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور قریب ہی، درہ بولان کے پاس، مہرگڑھ ہے، جسے جنوبی ایشیا میں کھیتی باڑی کا سب سے پرانا معلوم مقام کہا جاتا ہے۔",
+        "hi": "और क़रीब ही, दर्रा बोलान के पास, मेहरगढ़ है, जिसे दक्षिणी एशिया में खेती बाड़ी का सबसे पुराना मालूम मक़ाम कहा जाता है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "سبی میلہ",
+    "mood": "festive",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"decorated camels and cattle at a fair, people seen from far\", \"people\": true, \"label\": \"Sibi Mela\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سبی کا سب سے بڑا موقع ہے سبی میلہ۔ مویشی پالنے والے یہاں بکریاں، گائیں اور اونٹ لاتے ہیں، بیچتے ہیں، اور مقابلے کرتے ہیں۔",
+        "hi": "सिबी का सबसे बड़ा मौक़ा है सिबी मेला। मवेशी पालने वाले यहाँ बकरियाँ, गायें और ऊँट लाते हैं, बेचते हैं, और मुक़ाबले करते हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old fair photograph, sepia\", \"people\": false, \"stamp\": \"1885\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق یہ میلہ جنوری اٹھارہ سو پچاسی میں مویشیوں کی منڈی کے طور پر شروع ہوا۔ کچھ لوگ اسے اس سے بھی پرانا بتاتے ہیں۔",
+        "hi": "एक ज़रिये के मुताबिक़ यह मेला जनवरी अठारह सौ पचासी में मवेशियों की मंडी के तौर पर शुरू हुआ। कुछ लोग इसे इससे भी पुराना बताते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.54,67.88",
+        "سبی",
+        "PAK",
+        "کوئٹہ@30.18,67.00",
+        "ڈیرہ مراد جمالی@28.55,68.22",
+        "مہرگڑھ@29.39,67.61"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، اسی علاقے کے ڈیرہ مراد جمالی کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, इसी इलाक़े के डेरा मुराद जमाली की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ سبی",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountains at sunset over a hot plain\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جو گرمی میں جلتا ہے، اور میلے میں جاگتا ہے۔",
+        "hi": "एक शहर जो गर्मी में जलता है, और मेले में जागता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا سبی۔",
+        "hi": "यह था सिबी।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountain pass road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 177,
+  "category": "Pakistan",
+  "words": 251,
+  "minutes": 2.0
  },
  "56": {
   "title": "Sinjhoro ki Sair: Registan ke Kinare | سنجھورو کی سیر: ریگستان کے کنارے",
