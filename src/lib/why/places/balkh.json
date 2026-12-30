@@ -1,0 +1,271 @@
+{
+ "title": "Balkh ki Sair: Shehron ki Maa | بلخ کی سیر: شہروں کی ماں",
+ "title_ur": "بلخ کی سیر: شہروں کی ماں",
+ "thumb_ur": "بلخ",
+ "place": "Balkh, Afghanistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Balkh (Bactra; 'mother of cities'; history; Rumi)",
+   "url": "https://en.wikipedia.org/wiki/Balkh"
+  },
+  {
+   "name": "Wikipedia, Noh Gonbad Mosque (9th century)",
+   "url": "https://en.wikipedia.org/wiki/Noh_Gonbad_Mosque"
+  },
+  {
+   "name": "Wikipedia, Rumi (born in Balkh or Wakhsh)",
+   "url": "https://en.wikipedia.org/wiki/Rumi"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "شہروں کی ماں",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"huge eroded mud city walls under a pale sky\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مٹی کی اونچی دیواریں، جو اب ٹیلے بن چکی ہیں۔",
+       "hi": "मिट्टी की ऊँची दीवारें, जो अब टीले बन चुकी हैं।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient ruined gateway in mud walls, wide shot\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "عرب اس شہر کو ام البلاد کہتے تھے، یعنی شہروں کی ماں۔",
+       "hi": "अरब इस शहर को उम्मुल बिलाद कहते थे, यानी शहरों की माँ।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a small town beside vast ancient ruins, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے بلخ کی سیر پر۔",
+       "hi": "आज हम चलेंगे बल्ख़ की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "36.76,66.90",
+       "بلخ",
+       "AFG",
+       "مزار شریف@36.70,67.11",
+       "شبرغان@36.66,65.74",
+       "کابل@34.53,69.17"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بلخ افغانستان کے شمال میں، مزار شریف سے تھوڑا مغرب میں ہے۔",
+       "hi": "बल्ख़ अफ़ग़ानिस्तान के उत्तर में, मज़ार-ए-शरीफ़ से थोड़ा मग़रिब में है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"quiet town street with trees, people seen from behind\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج یہ ایک چھوٹا قصبہ ہے، مگر کبھی یہ دنیا کے بڑے شہروں میں تھا۔",
+       "hi": "आज यह एक छोटा क़स्बा है, मगर कभी यह दुनिया के बड़े शहरों में था।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "باختر",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient citadel ruins at dawn, mist\", \"people\": false, \"label\": \"Bactra\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "قدیم زمانے میں یہ باختر کہلاتا تھا، اور ایک بڑی سلطنت کا دارالحکومت تھا۔",
+       "hi": "क़दीम ज़माने में यह बाख़्तर कहलाता था, और एक बड़ी सल्तनत का दारुल हुकूमत था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"weathered greek style column base in ruins, close-up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یونانی بھی یہاں آئے، اور بدھ مت کی خانقاہیں بھی یہاں بنیں۔",
+       "hi": "यूनानी भी यहाँ आए, और बुद्ध मत की ख़ानक़ाहें भी यहाँ बनीं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "نو گنبد",
+   "mood": "suspense",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient brick columns with carved stucco decoration\", \"people\": false, \"label\": \"Noh Gonbad\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں نو گنبد مسجد ہے، جو افغانستان کی سب سے پرانی مسجدوں میں سے ایک مانی جاتی ہے۔",
+       "hi": "यहाँ नौ गुंबद मस्जिद है, जो अफ़ग़ानिस्तान की सबसे पुरानी मस्जिदों में से एक मानी जाती है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"carved floral stucco patterns, close-up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کی دیواروں پر بارہ سو سال پرانے نقش آج بھی نظر آتے ہیں۔",
+       "hi": "इसकी दीवारों पर बारह सौ साल पुराने नक़्श आज भी नज़र आते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fluted green tiled dome over an old building\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر کے بیچ میں ایک سبز گنبد والی پرانی عمارت بھی ہے۔",
+       "hi": "शहर के बीच में एक सब्ज़ गुंबद वाली पुरानी इमारत भी है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "شاعر کا شہر",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old persian poetry manuscript by candlelight\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "روایت کے مطابق مشہور شاعر مولانا رومی بلخ میں پیدا ہوئے۔",
+       "hi": "रिवायत के मुताबिक़ मशहूर शायर मौलाना रूमी बल्ख़ में पैदा हुए।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ink calligraphy on paper, close-up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی لیے انہیں کبھی کبھی بلخی بھی کہا جاتا ہے۔",
+       "hi": "इसी लिए उन्हें कभी कभी बल्ख़ी भी कहा जाता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ بلخ",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient walls at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مٹی کی دیواریں، اور ہزاروں سال کی کہانیاں۔",
+       "hi": "मिट्टी की दीवारें, और हज़ारों साल की कहानियाँ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ruins at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا بلخ۔",
+       "hi": "यह था बल्ख़।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

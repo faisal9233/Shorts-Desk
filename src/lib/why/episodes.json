@@ -2360,6 +2360,196 @@
   "words": 199,
   "minutes": 1.6
  },
+ "355": {
+  "title": "Andkhoy ki Sair: Qaleenon ka Qasba | اندخوئی کی سیر: قالینوں کا قصبہ",
+  "title_ur": "اندخوئی کی سیر: قالینوں کا قصبہ",
+  "thumb_ur": "اندخوئی",
+  "place": "Andkhvoy, Afghanistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Andkhoy (Faryab; near Turkmenistan; karakul and carpets)",
+    "url": "https://en.wikipedia.org/wiki/Andkhoy"
+   },
+   {
+    "name": "Wikipedia, Karakul hat (Jinnah cap)",
+    "url": "https://en.wikipedia.org/wiki/Karakul_hat"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "قالینوں کا قصبہ",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"red handmade carpets hanging in a market\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سرخ قالین، قراقلی ٹوپیاں، اور سرحد کے پاس ایک پرانا بازار۔",
+        "hi": "सुर्ख़ क़ालीन, क़राक़ुली टोपियाँ, और सरहद के पास एक पुराना बाज़ार।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a flat town on a plain, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے اندخوئی کی سیر پر۔",
+        "hi": "आज हम चलेंगे अंदख़ुई की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "36.93,65.10",
+        "اندخوئی",
+        "AFG",
+        "شبرغان@36.66,65.74",
+        "میمنہ@35.93,64.77",
+        "مزار شریف@36.70,67.11"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اندخوئی افغانستان کے شمال میں، صوبہ فاریاب میں، ترکمانستان کی سرحد کے قریب ہے۔",
+        "hi": "अंदख़ुई अफ़ग़ानिस्तान के उत्तर में, सूबा फ़ारयाब में, तुर्कमानिस्तान की सरहद के क़रीब है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small bazaar, people seen from behind\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آبادی کے پکے اعداد نہیں ملتے۔",
+        "hi": "आबादी के पक्के अदद नहीं मिलते।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "قراقلی",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"curly grey karakul fur, close-up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ قصبہ قراقلی کھال کی تجارت کے لیے مشہور رہا ہے۔",
+        "hi": "यह क़स्बा क़राक़ुली खाल की तिजारत के लिए मशहूर रहा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"grey karakul hat on a wooden stand\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی کھال سے وہ ٹوپی بنتی ہے جسے ہم جناح کیپ یا قراقلی ٹوپی کہتے ہیں۔",
+        "hi": "इसी खाल से वह टोपी बनती है जिसे हम जिन्ना कैप या क़राक़ुली टोपी कहते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"hands weaving a carpet on a loom, close-up\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور یہاں کے ترکمن قالین بھی دور دور تک جاتے ہیں۔",
+        "hi": "और यहाँ के तुर्कमन क़ालीन भी दूर दूर तक जाते हैं।",
+        "hit": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ اندخوئی",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"plain at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سرحد کے پاس، قالینوں اور کھالوں کا بازار۔",
+        "hi": "सरहद के पास, क़ालीनों और खालों का बाज़ार।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا اندخوئی۔",
+        "hi": "यह था अंदख़ुई।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 355,
+  "name": {
+   "ur": "اندخوئی",
+   "hi": "अंदख़ुई"
+  },
+  "category": "Afghanistan",
+  "words": 88,
+  "minutes": 0.7
+ },
  "43": {
   "title": "Arifwala ki Sair: Nehar se Bana Shehar | عارف والا کی سیر: نہر سے بنا شہر",
   "title_ur": "عارف والا کی سیر: نہر سے بنا شہر",
@@ -2954,6 +3144,191 @@
   "words": 550,
   "minutes": 4.4
  },
+ "362": {
+  "title": "Asadabad ki Sair: Do Darya, Ghane Jangal | اسد آباد کی سیر: دو دریا، گھنے جنگل",
+  "title_ur": "اسد آباد کی سیر: دو دریا، گھنے جنگل",
+  "thumb_ur": "اسد آباد",
+  "place": "Asadabad, Afghanistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Asadabad, Kunar (capital; Kunar and Pech confluence)",
+    "url": "https://en.wikipedia.org/wiki/Asadabad,_Kunar"
+   },
+   {
+    "name": "Wikipedia, Kunar Province (forests; border with Pakistan)",
+    "url": "https://en.wikipedia.org/wiki/Kunar_Province"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "دو دریا، گھنے جنگل",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"forested mountains with two rivers meeting in a valley, morning mist\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سبز پہاڑ، دیودار کے جنگل، اور دو دریا جو یہاں آ کر ملتے ہیں۔",
+        "hi": "सब्ज़ पहाड़, देवदार के जंगल, और दो दरिया जो यहाँ आ कर मिलते हैं।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town at a river junction in green mountains, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے اسد آباد کی سیر پر۔",
+        "hi": "आज हम चलेंगे असदाबाद की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "34.87,71.15",
+        "اسد آباد",
+        "AFG",
+        "جلال آباد@34.44,70.44",
+        "چترال@35.85,71.79",
+        "باجوڑ@34.78,71.52"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسد آباد افغانستان کے مشرق میں صوبہ کنڑ کا صدر مقام ہے۔",
+        "hi": "असदाबाद अफ़ग़ानिस्तान के मशरिक़ में सूबा कुनड़ का सदर मक़ाम है।"
+       },
+       {
+        "ur": "یہ دریائے کنڑ اور دریائے پیچ کے سنگم پر ہے۔",
+        "hi": "यह दरिया-ए-कुनड़ और दरिया-ए-पेच के संगम पर है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town street, people seen from behind\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آبادی کے پکے اعداد نہیں ملتے۔",
+        "hi": "आबादी के पक्के अदद नहीं मिलते।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "جنگلوں کا صوبہ",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"dense cedar forest on steep slopes\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کنڑ افغانستان کے ان چند علاقوں میں ہے جہاں گھنے جنگل ہیں۔",
+        "hi": "कुनड़ अफ़ग़ानिस्तान के उन चंद इलाक़ों में है जहाँ घने जंगल हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "34.87,71.15",
+        "اسد آباد",
+        "AFG",
+        "جلال آباد@34.44,70.44",
+        "چترال@35.85,71.79",
+        "باجوڑ@34.78,71.52"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مشرق میں پہاڑوں کے پار پاکستان ہے، اور دریائے کنڑ آگے جا کر جلال آباد کے پاس دریائے کابل سے ملتا ہے۔",
+        "hi": "मशरिक़ में पहाड़ों के पार पाकिस्तान है, और दरिया-ए-कुनड़ आगे जा कर जलालाबाद के पास दरिया-ए-काबुल से मिलता है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ اسد آباد",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"river valley at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو دریا، اور دیودار کے جنگل۔",
+        "hi": "दो दरिया, और देवदार के जंगल।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا اسد آباد۔",
+        "hi": "यह था असदाबाद।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 362,
+  "name": {
+   "ur": "اسد آباد",
+   "hi": "असदाबाद"
+  },
+  "category": "Afghanistan",
+  "words": 95,
+  "minutes": 0.8
+ },
  "97": {
   "title": "Attock ki Sair: Darya ka Darwaza | اٹک کی سیر: دریا کا دروازہ",
   "title_ur": "اٹک کی سیر: دریا کا دروازہ",
@@ -3315,6 +3690,200 @@
   "category": "Pakistan",
   "words": 251,
   "minutes": 2.0
+ },
+ "364": {
+  "title": "Aybak ki Sair: Chattan mein Khudi Khanqah | ایبک کی سیر: چٹان میں کھدی خانقاہ",
+  "title_ur": "ایبک کی سیر: چٹان میں کھدی خانقاہ",
+  "thumb_ur": "ایبک",
+  "place": "Aybak, Afghanistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Aybak (Samangan capital)",
+    "url": "https://en.wikipedia.org/wiki/Aybak"
+   },
+   {
+    "name": "Wikipedia, Takht-e Rostam (rock-cut stupa monastery, 4th–5th century)",
+    "url": "https://en.wikipedia.org/wiki/Takht-e_Rostam"
+   },
+   {
+    "name": "Wikipedia, Samangan Province (Shahnameh)",
+    "url": "https://en.wikipedia.org/wiki/Samangan_Province"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "چٹان میں کھدی خانقاہ",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"round stupa carved down into solid rock on a hilltop, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک پہاڑی کی چوٹی کاٹ کر بنایا گیا گول ستوپا، اور اس کے گرد غار۔",
+        "hi": "एक पहाड़ी की चोटी काट कर बनाया गया गोल स्तूप, और उसके गिर्द ग़ार।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a small town among dry hills, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے ایبک کی سیر پر۔",
+        "hi": "आज हम चलेंगे ऐबक की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "36.26,68.02",
+        "ایبک",
+        "AFG",
+        "مزار شریف@36.70,67.11",
+        "پل خمری@35.95,68.70",
+        "کابل@34.53,69.17"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایبک افغانستان کے شمال میں صوبہ سمنگان کا صدر مقام ہے، کابل اور مزار شریف کی سڑک پر۔",
+        "hi": "ऐबक अफ़ग़ानिस्तान के उत्तर में सूबा समनगान का सदर मक़ाम है, काबुल और मज़ार-ए-शरीफ़ की सड़क पर।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small bazaar, people seen from behind\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ ایک چھوٹا شہر ہے، اور اس کی آبادی کے پکے اعداد نہیں ملتے۔",
+        "hi": "यह एक छोटा शहर है, और इसकी आबादी के पक्के अदद नहीं मिलते।",
+        "hit": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "تختِ رستم",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"rock cut monastery caves with domed ceilings\", \"people\": false, \"label\": \"Takht-e Rostam\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شہر کے پاس تختِ رستم ہے، ایک بدھ خانقاہ جو پوری کی پوری چٹان کاٹ کر بنائی گئی۔",
+        "hi": "शहर के पास तख़्त-ए-रुस्तम है, एक बुद्ध ख़ानक़ाह जो पूरी की पूरी चट्टान काट कर बनाई गई।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"carved rock passage with light from above\", \"people\": false, \"stamp\": \"4th–5th century\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تقریباً چوتھی یا پانچویں صدی کی بتائی جاتی ہے۔",
+        "hi": "यह तक़रीबन चौथी या पाँचवीं सदी की बताई जाती है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old persian manuscript with a painted warrior, close-up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس کا نام شاہنامہ کے ہیرو رستم کے نام پر رکھا گیا، اور شاہنامہ میں سمنگان کا ذکر بھی آتا ہے۔",
+        "hi": "इसका नाम शाहनामा के हीरो रुस्तम के नाम पर रखा गया, और शाहनामा में समनगान का ज़िक्र भी आता है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ ایبک",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"hills at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "چٹان میں کھدا ستوپا، اور ایک پرانی کہانی۔",
+        "hi": "चट्टान में खुदा स्तूप, और एक पुरानी कहानी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا ایبک۔",
+        "hi": "यह था ऐबक।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 364,
+  "name": {
+   "ur": "ایبک",
+   "hi": "ऐबक"
+  },
+  "category": "Afghanistan",
+  "words": 115,
+  "minutes": 0.9
  },
  "310": {
   "title": "Baddomalhi ki Sair: Chaar Shehron ke Beech | بدوملہی کی سیر: چار شہروں کے بیچ",
@@ -4469,6 +5038,244 @@
   "category": "Pakistan",
   "words": 187,
   "minutes": 1.5
+ },
+ "347": {
+  "title": "Baghlan ki Sair: Cheeni aur Khandar | بغلان کی سیر: چینی اور کھنڈر",
+  "title_ur": "بغلان کی سیر: چینی اور کھنڈر",
+  "thumb_ur": "بغلان",
+  "place": "Baghlan, Afghanistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Baghlan (city; sugar factory; Kunduz River)",
+    "url": "https://en.wikipedia.org/wiki/Baghlan"
+   },
+   {
+    "name": "Wikipedia, Surkh Kotal (Kushan temple near Baghlan)",
+    "url": "https://en.wikipedia.org/wiki/Surkh_Kotal"
+   },
+   {
+    "name": "Wikipedia, Rabatak inscription (found 1993; Kanishka)",
+    "url": "https://en.wikipedia.org/wiki/Rabatak_inscription"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "چینی اور کھنڈر",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ruins of terraced stone steps on a dry hill, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک پرانی چینی مل، اور اس کے پاس پہاڑی پر دو ہزار سال پرانا مندر۔",
+        "hi": "एक पुरानी चीनी मिल, और उसके पास पहाड़ी पर दो हज़ार साल पुराना मंदिर।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town in a green river valley, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے بغلان کی سیر پر۔",
+        "hi": "आज हम चलेंगे बग़लान की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "36.14,68.70",
+        "بغلان",
+        "AFG",
+        "پل خمری@35.95,68.70",
+        "قندوز@36.73,68.87",
+        "سرخ کوتل@36.05,68.60"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بغلان افغانستان کے شمال میں صوبہ بغلان کا شہر ہے، دریائے قندوز کی وادی میں۔",
+        "hi": "बग़लान अफ़ग़ानिस्तान के उत्तर में सूबा बग़लान का शहर है, दरिया-ए-क़ुंदुज़ की वादी में।"
+       },
+       {
+        "ur": "صوبے کا صدر مقام یہ نہیں، بلکہ جنوب میں پل خمری ہے۔",
+        "hi": "सूबे का सदर मक़ाम यह नहीं, बल्कि दक्षिण में पुल-ए-ख़ुमरी है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small market, people seen from behind\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آبادی کے پکے اعداد نہیں ملتے۔",
+        "hi": "आबादी के पक्के अदद नहीं मिलते।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "چینی کا کارخانہ",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old sugar factory building with a tall chimney\", \"people\": false, \"stamp\": \"1940s\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو چالیس کی دہائی میں یہاں چقندر سے چینی بنانے کا کارخانہ لگا۔",
+        "hi": "उन्नीस सौ चालीस की दहाई में यहाँ चुक़ंदर से चीनी बनाने का कारख़ाना लगा।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"sugar beets piled in a field, close-up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ ملک کے پہلے بڑے کارخانوں میں سے ایک تھا۔",
+        "hi": "यह मुल्क के पहले बड़े कारख़ानों में से एक था।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "سرخ کوتل",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient terraced temple ruins on a red hill\", \"people\": false, \"label\": \"Surkh Kotal\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "قریب ہی سرخ کوتل ہے، جہاں کُشان بادشاہوں کا ایک بڑا مندر ملا۔",
+        "hi": "क़रीब ही सुर्ख़ कोतल है, जहाँ कुशान बादशाहों का एक बड़ा मंदिर मिला।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient stone tablet with carved script, close-up\", \"people\": false, \"label\": \"Rabatak inscription\", \"stamp\": \"1993\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو ترانوے میں یہاں ایک کتبہ ملا، جس میں کُشان بادشاہ کنشک کا ذکر ہے۔",
+        "hi": "उन्नीस सौ तिरानवे में यहाँ एक कतबा मिला, जिसमें कुशान बादशाह कनिष्क का ज़िक्र है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "36.14,68.70",
+        "بغلان",
+        "AFG",
+        "پل خمری@35.95,68.70",
+        "قندوز@36.73,68.87",
+        "سرخ کوتل@36.05,68.60"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، کنشک کا دور پشاور سے بھی جڑا ہے، جس کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, कनिष्क का दौर पेशावर से भी जुड़ा है, जिसकी सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ بغلان",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"valley at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "چینی کا کارخانہ، اور پہاڑی پر کُشانوں کی یاد۔",
+        "hi": "चीनी का कारख़ाना, और पहाड़ी पर कुशानों की याद।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا بغلان۔",
+        "hi": "यह था बग़लान।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 347,
+  "name": {
+   "ur": "بغلان",
+   "hi": "बग़लान"
+  },
+  "category": "Afghanistan",
+  "words": 139,
+  "minutes": 1.1
  },
  "62": {
   "title": "Bahawalnagar ki Sair: Nawab ka Shehar | بہاولنگر کی سیر: نواب کا شہر",
@@ -5880,6 +6687,568 @@
   "words": 893,
   "minutes": 7.1
  },
+ "350": {
+  "title": "Balkh ki Sair: Shehron ki Maa | بلخ کی سیر: شہروں کی ماں",
+  "title_ur": "بلخ کی سیر: شہروں کی ماں",
+  "thumb_ur": "بلخ",
+  "place": "Balkh, Afghanistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Balkh (Bactra; 'mother of cities'; history; Rumi)",
+    "url": "https://en.wikipedia.org/wiki/Balkh"
+   },
+   {
+    "name": "Wikipedia, Noh Gonbad Mosque (9th century)",
+    "url": "https://en.wikipedia.org/wiki/Noh_Gonbad_Mosque"
+   },
+   {
+    "name": "Wikipedia, Rumi (born in Balkh or Wakhsh)",
+    "url": "https://en.wikipedia.org/wiki/Rumi"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "شہروں کی ماں",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"huge eroded mud city walls under a pale sky\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مٹی کی اونچی دیواریں، جو اب ٹیلے بن چکی ہیں۔",
+        "hi": "मिट्टी की ऊँची दीवारें, जो अब टीले बन चुकी हैं।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient ruined gateway in mud walls, wide shot\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "عرب اس شہر کو ام البلاد کہتے تھے، یعنی شہروں کی ماں۔",
+        "hi": "अरब इस शहर को उम्मुल बिलाद कहते थे, यानी शहरों की माँ।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a small town beside vast ancient ruins, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے بلخ کی سیر پر۔",
+        "hi": "आज हम चलेंगे बल्ख़ की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "36.76,66.90",
+        "بلخ",
+        "AFG",
+        "مزار شریف@36.70,67.11",
+        "شبرغان@36.66,65.74",
+        "کابل@34.53,69.17"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بلخ افغانستان کے شمال میں، مزار شریف سے تھوڑا مغرب میں ہے۔",
+        "hi": "बल्ख़ अफ़ग़ानिस्तान के उत्तर में, मज़ार-ए-शरीफ़ से थोड़ा मग़रिब में है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"quiet town street with trees, people seen from behind\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج یہ ایک چھوٹا قصبہ ہے، مگر کبھی یہ دنیا کے بڑے شہروں میں تھا۔",
+        "hi": "आज यह एक छोटा क़स्बा है, मगर कभी यह दुनिया के बड़े शहरों में था।",
+        "hit": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "باختر",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient citadel ruins at dawn, mist\", \"people\": false, \"label\": \"Bactra\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "قدیم زمانے میں یہ باختر کہلاتا تھا، اور ایک بڑی سلطنت کا دارالحکومت تھا۔",
+        "hi": "क़दीम ज़माने में यह बाख़्तर कहलाता था, और एक बड़ी सल्तनत का दारुल हुकूमत था।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"weathered greek style column base in ruins, close-up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یونانی بھی یہاں آئے، اور بدھ مت کی خانقاہیں بھی یہاں بنیں۔",
+        "hi": "यूनानी भी यहाँ आए, और बुद्ध मत की ख़ानक़ाहें भी यहाँ बनीं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "نو گنبد",
+    "mood": "suspense",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient brick columns with carved stucco decoration\", \"people\": false, \"label\": \"Noh Gonbad\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں نو گنبد مسجد ہے، جو افغانستان کی سب سے پرانی مسجدوں میں سے ایک مانی جاتی ہے۔",
+        "hi": "यहाँ नौ गुंबद मस्जिद है, जो अफ़ग़ानिस्तान की सबसे पुरानी मस्जिदों में से एक मानी जाती है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"carved floral stucco patterns, close-up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس کی دیواروں پر بارہ سو سال پرانے نقش آج بھی نظر آتے ہیں۔",
+        "hi": "इसकी दीवारों पर बारह सौ साल पुराने नक़्श आज भी नज़र आते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"fluted green tiled dome over an old building\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شہر کے بیچ میں ایک سبز گنبد والی پرانی عمارت بھی ہے۔",
+        "hi": "शहर के बीच में एक सब्ज़ गुंबद वाली पुरानी इमारत भी है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "شاعر کا شہر",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old persian poetry manuscript by candlelight\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "روایت کے مطابق مشہور شاعر مولانا رومی بلخ میں پیدا ہوئے۔",
+        "hi": "रिवायत के मुताबिक़ मशहूर शायर मौलाना रूमी बल्ख़ में पैदा हुए।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ink calligraphy on paper, close-up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی لیے انہیں کبھی کبھی بلخی بھی کہا جاتا ہے۔",
+        "hi": "इसी लिए उन्हें कभी कभी बल्ख़ी भी कहा जाता है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ بلخ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient walls at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مٹی کی دیواریں، اور ہزاروں سال کی کہانیاں۔",
+        "hi": "मिट्टी की दीवारें, और हज़ारों साल की कहानियाँ।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ruins at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا بلخ۔",
+        "hi": "यह था बल्ख़।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 350,
+  "name": {
+   "ur": "بلخ",
+   "hi": "बल्ख़"
+  },
+  "category": "Afghanistan",
+  "words": 159,
+  "minutes": 1.3
+ },
+ "358": {
+  "title": "Bamyan ki Sair: Khaali Taaq | بامیان کی سیر: خالی طاق",
+  "title_ur": "بامیان کی سیر: خالی طاق",
+  "thumb_ur": "بامیان",
+  "place": "Bamian, Afghanistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Bamyan (province capital; elevation; Shahr-e Gholghola)",
+    "url": "https://en.wikipedia.org/wiki/Bamyan"
+   },
+   {
+    "name": "Wikipedia, Buddhas of Bamiyan (6th century; destroyed 2001)",
+    "url": "https://en.wikipedia.org/wiki/Buddhas_of_Bamiyan"
+   },
+   {
+    "name": "UNESCO, Cultural Landscape and Archaeological Remains of the Bamiyan Valley (2003)",
+    "url": "https://whc.unesco.org/en/list/208"
+   },
+   {
+    "name": "Wikipedia, Band-e Amir National Park (2009)",
+    "url": "https://en.wikipedia.org/wiki/Band-e_Amir_National_Park"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "خالی طاق",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"two enormous empty niches carved in a tall sandstone cliff\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سرخی مائل چٹان میں دو بہت بڑے خالی طاق۔",
+        "hi": "सुर्ख़ी माइल चट्टान में दो बहुत बड़े ख़ाली ताक़।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"cliff face with caves, morning light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کبھی ان میں دنیا کے سب سے بڑے کھڑے بدھ مجسمے تھے۔",
+        "hi": "कभी इनमें दुनिया के सबसे बड़े खड़े बुद्ध मुजस्समे थे।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a green valley below red cliffs and snowy peaks, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے بامیان کی سیر پر۔",
+        "hi": "आज हम चलेंगे बामियान की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "34.82,67.82",
+        "بامیان",
+        "AFG",
+        "کابل@34.53,69.17",
+        "بند امیر@34.84,67.23",
+        "چغچران@34.52,65.25"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بامیان افغانستان کے بیچ، ہندوکش کے پہاڑوں میں، صوبہ بامیان کا صدر مقام ہے۔",
+        "hi": "बामियान अफ़ग़ानिस्तान के बीच, हिंदूकुश के पहाड़ों में, सूबा बामियान का सदर मक़ाम है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"high valley with snow on distant peaks\", \"people\": false, \"stamp\": \"~2,500 m\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ سمندر سے تقریباً ڈھائی ہزار میٹر اونچا ہے۔",
+        "hi": "यह समंदर से तक़रीबन ढाई हज़ार मीटर ऊँचा है।",
+        "hit": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "بدھ کے مجسمے",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"carved cliff with surrounding monk caves\", \"people\": false, \"stamp\": \"6th century\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ مجسمے تقریباً چھٹی صدی میں چٹان کاٹ کر بنائے گئے تھے۔",
+        "hi": "यह मुजस्समे तक़रीबन छठी सदी में चट्टान काट कर बनाए गए थे।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"empty giant niche, dust in the air\", \"people\": false, \"stamp\": \"2001\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار ایک میں یہ مجسمے تباہ کر دیے گئے، اور آج صرف طاق باقی ہیں۔",
+        "hi": "दो हज़ार एक में यह मुजस्समे तबाह कर दिए गए, और आज सिर्फ़ ताक़ बाक़ी हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"valley with cliffs, wide shot\", \"people\": false, \"stamp\": \"UNESCO 2003\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تین میں بامیان کی وادی کو یونیسکو کا عالمی ورثہ قرار دیا گیا۔",
+        "hi": "दो हज़ार तीन में बामियान की वादी को यूनेस्को का आलमी विरसा क़रार दिया गया।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "بند امیر",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"chain of deep blue lakes separated by white natural dams\", \"people\": false, \"label\": \"Band-e Amir\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بامیان کے مغرب میں بند امیر کی گہری نیلی جھیلیں ہیں۔",
+        "hi": "बामियान के मग़रिब में बंद-ए-अमीर की गहरी नीली झीलें हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"turquoise lake under cliffs, visitors seen far behind\", \"people\": true, \"stamp\": \"2009\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار نو میں یہ افغانستان کا پہلا نیشنل پارک بنا۔",
+        "hi": "दो हज़ार नौ में यह अफ़ग़ानिस्तान का पहला नेशनल पार्क बना।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "شہرِ غلغلہ",
+    "mood": "suspense",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ruined mud brick city on a hilltop\", \"people\": false, \"label\": \"Shahr-e Gholghola\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "وادی میں ایک پہاڑی پر پرانے شہر غلغلہ کے کھنڈر ہیں۔",
+        "hi": "वादी में एक पहाड़ी पर पुराने शहर ग़ुलग़ुला के खंडहर हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ruins at dusk, wind and dust\", \"people\": false, \"stamp\": \"1221\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بارہ سو اکیس میں چنگیز خان کی فوج نے اسے تباہ کیا تھا۔",
+        "hi": "बारह सौ इक्कीस में चंगेज़ ख़ान की फ़ौज ने इसे तबाह किया था।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ بامیان",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"red cliffs at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "خالی طاق، نیلی جھیلیں، اور سرخ چٹانیں۔",
+        "hi": "ख़ाली ताक़, नीली झीलें, और सुर्ख़ चट्टानें।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"valley at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا بامیان۔",
+        "hi": "यह था बामियान।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 358,
+  "name": {
+   "ur": "بامیان",
+   "hi": "बामियान"
+  },
+  "category": "Afghanistan",
+  "words": 151,
+  "minutes": 1.2
+ },
  "15": {
   "title": "Bannu ki Sair: Sau Gayon ka Des | بنوں کی سیر: سو گایوں کا دیس",
   "title_ur": "بنوں کی سیر: سو گایوں کا دیس",
@@ -6877,6 +8246,186 @@
   "category": "Pakistan",
   "words": 858,
   "minutes": 6.9
+ },
+ "365": {
+  "title": "Baraki Barak ki Sair: Logar ki Wadi | برکی برک کی سیر: لوگر کی وادی",
+  "title_ur": "برکی برک کی سیر: لوگر کی وادی",
+  "thumb_ur": "برکی برک",
+  "place": "Baraki Barak, Afghanistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Baraki Barak District (Logar)",
+    "url": "https://en.wikipedia.org/wiki/Baraki_Barak_District"
+   },
+   {
+    "name": "Wikipedia, Logar Province (Logar River)",
+    "url": "https://en.wikipedia.org/wiki/Logar_Province"
+   },
+   {
+    "name": "Wikipedia, Mes Aynak (copper deposit; Buddhist city)",
+    "url": "https://en.wikipedia.org/wiki/Mes_Aynak"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "لوگر کی وادی",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"green farming valley with a river and poplar trees, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کابل کے جنوب میں ایک سبز وادی، اور اس کے بیچ دریائے لوگر۔",
+        "hi": "काबुल के दक्षिण में एक सब्ज़ वादी, और उसके बीच दरिया-ए-लोगर।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of villages in a green valley, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے برکی برک کی سیر پر۔",
+        "hi": "आज हम चलेंगे बरकी बरक की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "33.97,68.97",
+        "برکی برک",
+        "AFG",
+        "کابل@34.53,69.17",
+        "پل علم@33.98,69.03",
+        "میس عینک@34.26,69.31"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "برکی برک صوبہ لوگر کا ایک ضلع اور قصبہ ہے، کابل سے جنوب میں۔",
+        "hi": "बरकी बरक सूबा लोगर का एक ज़िला और क़स्बा है, काबुल से दक्षिण में।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"village lane with mud walls, people seen from behind\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ ایک چھوٹا قصبہ ہے، اور اس کے بارے میں بہت زیادہ معلومات نہیں ملتیں۔",
+        "hi": "यह एक छोटा क़स्बा है, और इसके बारे में बहुत ज़्यादा मालूमात नहीं मिलतीं।",
+        "hit": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "تانبے کا پہاڑ",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"copper colored rocky hills\", \"people\": false, \"label\": \"Mes Aynak\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی صوبے میں میس عینک ہے، جہاں تانبے کا بہت بڑا ذخیرہ ہے۔",
+        "hi": "इसी सूबे में मेस ऐनक है, जहाँ ताँबे का बहुत बड़ा ज़ख़ीरा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"excavated ancient monastery walls and stupas\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور وہیں ایک قدیم بدھ شہر کے کھنڈر بھی ملے، جو تقریباً دو ہزار سال پرانے ہیں۔",
+        "hi": "और वहीं एक क़दीम बुद्ध शहर के खंडहर भी मिले, जो तक़रीबन दो हज़ार साल पुराने हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ برکی برک",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"valley at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سبز وادی، اور پہاڑوں میں چھپا تانبا۔",
+        "hi": "सब्ज़ वादी, और पहाड़ों में छुपा ताँबा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا برکی برک۔",
+        "hi": "यह था बरकी बरक।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 365,
+  "name": {
+   "ur": "برکی برک",
+   "hi": "बरकी बरक"
+  },
+  "category": "Afghanistan",
+  "words": 92,
+  "minutes": 0.7
  },
  "174": {
   "title": "Basirpur ki Sair: Apni Raftar se | بصیرپور کی سیر: اپنی رفتار سے",
@@ -11712,6 +13261,205 @@
   "words": 316,
   "minutes": 2.5
  },
+ "368": {
+  "title": "Chaghcharan ki Sair: Jam ka Meenar | چغچران کی سیر: جام کا مینار",
+  "title_ur": "چغچران کی سیر: جام کا مینار",
+  "thumb_ur": "چغچران",
+  "place": "Chaghcharan, Afghanistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Chaghcharan (Ghor capital; Hari River)",
+    "url": "https://en.wikipedia.org/wiki/Chaghcharan"
+   },
+   {
+    "name": "UNESCO, Minaret and Archaeological Remains of Jam (2002)",
+    "url": "https://whc.unesco.org/en/list/211"
+   },
+   {
+    "name": "Wikipedia, Minaret of Jam (12th century; about 65 m)",
+    "url": "https://en.wikipedia.org/wiki/Minaret_of_Jam"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "جام کا مینار",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"tall lonely brick minaret in a narrow river gorge, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک تنگ گھاٹی، دریا کا شور، اور اس کے بیچ اینٹوں کا ایک تنہا اونچا مینار۔",
+        "hi": "एक तंग घाटी, दरिया का शोर, और उसके बीच ईंटों का एक तन्हा ऊँचा मीनार।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a highland town on a river, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے چغچران کی سیر پر۔",
+        "hi": "आज हम चलेंगे चग़चरान की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "34.52,65.25",
+        "چغچران",
+        "AFG",
+        "جام@34.40,64.52",
+        "ہرات@34.35,62.20",
+        "بامیان@34.82,67.82"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "چغچران افغانستان کے بیچ میں صوبہ غور کا صدر مقام ہے، دریائے ہری رود کے کنارے۔",
+        "hi": "चग़चरान अफ़ग़ानिस्तान के बीच में सूबा ग़ोर का सदर मक़ाम है, दरिया-ए-हरी रूद के किनारे।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"snowy highland valley with a frozen river\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ اونچے پہاڑوں میں ہے، اور سردیوں میں یہاں بہت برف پڑتی ہے۔",
+        "hi": "यह ऊँचे पहाड़ों में है, और सर्दियों में यहाँ बहुत बर्फ़ पड़ती है।",
+        "hit": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "غوری مینار",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"intricate brick patterns on a minaret, close-up\", \"people\": false, \"label\": \"Minaret of Jam\", \"stamp\": \"12th century\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی صوبے میں جام کا مینار ہے، جو بارہویں صدی میں غوری سلطانوں نے بنوایا۔",
+        "hi": "इसी सूबे में जाम का मीनार है, जो बारहवीं सदी में ग़ोरी सुल्तानों ने बनवाया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"minaret rising above a river gorge, wide shot\", \"people\": false, \"stamp\": \"UNESCO 2002\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تقریباً پینسٹھ میٹر اونچا ہے، اور دو ہزار دو میں یونیسکو کا عالمی ورثہ بنا۔",
+        "hi": "यह तक़रीबन पैंसठ मीटर ऊँचा है, और दो हज़ार दो में यूनेस्को का आलमी विरसा बना।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "34.52,65.25",
+        "چغچران",
+        "AFG",
+        "جام@34.40,64.52",
+        "ہرات@34.35,62.20",
+        "بامیان@34.82,67.82"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہی دریائے ہری رود آگے بہہ کر ہرات کی وادی کو سیراب کرتا ہے۔",
+        "hi": "यही दरिया-ए-हरी रूद आगे बह कर हेरात की वादी को सैराब करता है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ چغچران",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountains at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اونچے پہاڑ، اور گھاٹی میں تنہا مینار۔",
+        "hi": "ऊँचे पहाड़, और घाटी में तन्हा मीनार।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"highland town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا چغچران۔",
+        "hi": "यह था चग़चरान।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 368,
+  "name": {
+   "ur": "چغچران",
+   "hi": "चग़चरान"
+  },
+  "category": "Afghanistan",
+  "words": 108,
+  "minutes": 0.9
+ },
  "227": {
   "title": "Chak Azam Sahu ki Sair: Sahiwal ke Khet | چک اعظم ساہو کی سیر: ساہیوال کے کھیت",
   "title_ur": "چک اعظم ساہو کی سیر: ساہیوال کے کھیت",
@@ -13667,6 +15415,226 @@
   "category": "Pakistan",
   "words": 660,
   "minutes": 5.3
+ },
+ "360": {
+  "title": "Charikar ki Sair: Angooron ka Maidan | چاریکار کی سیر: انگوروں کا میدان",
+  "title_ur": "چاریکار کی سیر: انگوروں کا میدان",
+  "thumb_ur": "چاریکار",
+  "place": "Charikar, Afghanistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Charikar (Parwan capital; Shomali Plain)",
+    "url": "https://en.wikipedia.org/wiki/Charikar"
+   },
+   {
+    "name": "Wikipedia, Shomali Plain (grapes)",
+    "url": "https://en.wikipedia.org/wiki/Shomali_Plain"
+   },
+   {
+    "name": "Wikipedia, Begram (Kapisa; treasure found 1937)",
+    "url": "https://en.wikipedia.org/wiki/Begram"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "انگوروں کا میدان",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"vineyards on a wide plain with snowy mountains behind, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انگوروں کی بیلیں، ایک کھلا میدان، اور پیچھے برفیلے پہاڑ۔",
+        "hi": "अंगूरों की बेलें, एक खुला मैदान, और पीछे बर्फ़ीले पहाड़।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town at the foot of mountains, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے چاریکار کی سیر پر۔",
+        "hi": "आज हम चलेंगे चारीकार की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "35.02,69.17",
+        "چاریکار",
+        "AFG",
+        "کابل@34.53,69.17",
+        "بگرام@34.95,69.26",
+        "سالنگ@35.32,69.03"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "چاریکار کابل کے شمال میں صوبہ پروان کا صدر مقام ہے۔",
+        "hi": "चारीकार काबुल के उत्तर में सूबा परवान का सदर मक़ाम है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"bunches of green grapes on the vine, close-up\", \"people\": false, \"label\": \"Shomali Plain\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ شمالی میدان کے کنارے پر ہے، جو اپنے انگوروں کے لیے مشہور ہے۔",
+        "hi": "यह शमाली मैदान के किनारे पर है, जो अपने अंगूरों के लिए मशहूर है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town street, people seen from behind\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آبادی کے پکے اعداد نہیں ملتے۔",
+        "hi": "आबादी के पक्के अदद नहीं मिलते।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "بگرام کا خزانہ",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "35.02,69.17",
+        "چاریکار",
+        "AFG",
+        "کابل@34.53,69.17",
+        "بگرام@34.95,69.26",
+        "سالنگ@35.32,69.03"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "قریب ہی بگرام ہے، جو کُشان دور میں کاپیسا نام کا بڑا شہر تھا۔",
+        "hi": "क़रीब ही बगराम है, जो कुशान दौर में कापिसा नाम का बड़ा शहर था।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient carved ivory panels and roman glass, museum close-up\", \"people\": false, \"label\": \"Begram treasure\", \"stamp\": \"1937\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو سینتیس میں یہاں سے ہاتھی دانت کے نقش، شیشے کے برتن اور کانسی کی چیزیں ملیں، جو کئی ملکوں سے آئی تھیں۔",
+        "hi": "उन्नीस सौ सैंतीस में यहाँ से हाथी दाँत के नक़्श, शीशे के बर्तन और काँसे की चीज़ें मिलीं, जो कई मुल्कों से आई थीं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "پہاڑوں کا دروازہ",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountain road climbing toward snowy peaks\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "چاریکار سے آگے سڑک سالنگ کی طرف چڑھتی ہے، اور ہندوکش پار کر کے شمال کو جاتی ہے۔",
+        "hi": "चारीकार से आगे सड़क सालंग की तरफ़ चढ़ती है, और हिंदूकुश पार कर के उत्तर को जाती है।",
+        "hit": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ چاریکار",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"vineyards at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انگوروں کے باغ، اور پہاڑوں کا دروازہ۔",
+        "hi": "अंगूरों के बाग़, और पहाड़ों का दरवाज़ा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا چاریکار۔",
+        "hi": "यह था चारीकार।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 360,
+  "name": {
+   "ur": "چاریکار",
+   "hi": "चारीकार"
+  },
+  "category": "Afghanistan",
+  "words": 115,
+  "minutes": 0.9
  },
  "114": {
   "title": "Charsadda ki Sair: Gandhara ka Darul Hukumat | چارسدہ کی سیر: گندھارا کا دارالحکومت",
@@ -28205,6 +30173,222 @@
   "words": 192,
   "minutes": 1.5
  },
+ "354": {
+  "title": "Farah ki Sair: Sehra ka Darya | فراہ کی سیر: صحرا کا دریا",
+  "title_ur": "فراہ کی سیر: صحرا کا دریا",
+  "thumb_ur": "فراہ",
+  "place": "Farah, Afghanistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Farah, Afghanistan (province capital; Farah River; old citadel; climate)",
+    "url": "https://en.wikipedia.org/wiki/Farah,_Afghanistan"
+   },
+   {
+    "name": "Wikipedia, Farah Province (near Iran; agriculture)",
+    "url": "https://en.wikipedia.org/wiki/Farah_Province"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "صحرا کا دریا",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"green strip along a river through a dry desert, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک خشک صحرا، اور اس کے بیچ ایک دریا کے کنارے سبز پٹی۔",
+        "hi": "एक ख़ुश्क सहरा, और उसके बीच एक दरिया के किनारे सब्ज़ पट्टी।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a desert town by a river, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے فراہ کی سیر پر۔",
+        "hi": "आज हम चलेंगे फ़राह की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.37,62.11",
+        "فراہ",
+        "AFG",
+        "ہرات@34.35,62.20",
+        "قندھار@31.61,65.70",
+        "زرنج@30.96,61.86"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "فراہ افغانستان کے مغرب میں صوبہ فراہ کا صدر مقام ہے، ایران کی سرحد کے قریب۔",
+        "hi": "फ़राह अफ़ग़ानिस्तान के मग़रिब में सूबा फ़राह का सदर मक़ाम है, ईरान की सरहद के क़रीब।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"river with reeds and mud houses on the bank\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شہر دریائے فراہ کے کنارے بسا ہے۔",
+        "hi": "शहर दरिया-ए-फ़राह के किनारे बसा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"dusty street, people seen from behind\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آبادی کے پکے اعداد نہیں ملتے۔",
+        "hi": "आबादी के पक्के अदद नहीं मिलते।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "پرانا قلعہ",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"huge ruined mud brick fortress walls in a desert\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شہر کے پاس مٹی کے ایک بہت بڑے پرانے قلعے کے کھنڈر ہیں۔",
+        "hi": "शहर के पास मिट्टी के एक बहुत बड़े पुराने क़िले के खंडहर हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.37,62.11",
+        "فراہ",
+        "AFG",
+        "ہرات@34.35,62.20",
+        "قندھار@31.61,65.70",
+        "زرنج@30.96,61.86"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ علاقہ صدیوں سے ہرات اور قندھار کے بیچ کے راستے پر رہا ہے۔",
+        "hi": "यह इलाक़ा सदियों से हेरात और कंधार के बीच के रास्ते पर रहा है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "گرم موسم",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"irrigated wheat fields next to desert, farmers seen from a distance\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں گرمیاں بہت گرم اور خشک ہوتی ہیں، اور کھیتی دریا کے پانی پر چلتی ہے۔",
+        "hi": "यहाँ गर्मियाँ बहुत गर्म और ख़ुश्क होती हैं, और खेती दरिया के पानी पर चलती है।",
+        "hit": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ فراہ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"desert at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "صحرا، دریا، اور مٹی کا پرانا قلعہ۔",
+        "hi": "सहरा, दरिया, और मिट्टी का पुराना क़िला।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"desert town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا فراہ۔",
+        "hi": "यह था फ़राह।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 354,
+  "name": {
+   "ur": "فراہ",
+   "hi": "फ़राह"
+  },
+  "category": "Afghanistan",
+  "words": 103,
+  "minutes": 0.8
+ },
  "183": {
   "title": "Faruka ki Sair: Sargodha ka Ek Qasba | فاروکہ کی سیر: سرگودھا کا ایک قصبہ",
   "title_ur": "فاروکہ کی سیر: سرگودھا کا ایک قصبہ",
@@ -29339,6 +31523,255 @@
   "words": 195,
   "minutes": 1.6
  },
+ "356": {
+  "title": "Faizabad ki Sair: Neele Pathar ki Wadi | فیض آباد کی سیر: نیلے پتھر کی وادی",
+  "title_ur": "فیض آباد کی سیر: نیلے پتھر کی وادی",
+  "thumb_ur": "فیض آباد",
+  "place": "Feyzabad, Afghanistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Fayzabad, Badakhshan (province capital; Kokcha River)",
+    "url": "https://en.wikipedia.org/wiki/Fayzabad,_Badakhshan"
+   },
+   {
+    "name": "Wikipedia, Sar-i Sang (lapis lazuli mines; trade to Egypt)",
+    "url": "https://en.wikipedia.org/wiki/Sar-i_Sang"
+   },
+   {
+    "name": "Wikipedia, Wakhan Corridor",
+    "url": "https://en.wikipedia.org/wiki/Wakhan_Corridor"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "نیلے پتھر کی وادی",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"deep blue lapis lazuli stone with gold flecks, close-up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گہرا نیلا پتھر، جس پر سونے جیسے ذرے چمکتے ہیں۔",
+        "hi": "गहरा नीला पत्थर, जिस पर सोने जैसे ज़र्रे चमकते हैं।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"steep rocky mountains above a river, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ہزاروں سال سے یہ پتھر اسی علاقے کے پہاڑوں سے نکل رہا ہے۔",
+        "hi": "हज़ारों साल से यह पत्थर इसी इलाक़े के पहाड़ों से निकल रहा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town in a narrow mountain valley, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے فیض آباد کی سیر پر۔",
+        "hi": "आज हम चलेंगे फ़ैज़ाबाद की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "37.12,70.58",
+        "فیض آباد",
+        "AFG",
+        "تالقان@36.73,69.54",
+        "سرِ سنگ@36.21,70.79",
+        "اشکاشم@36.71,71.57"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "فیض آباد افغانستان کے شمال مشرق میں صوبہ بدخشاں کا صدر مقام ہے۔",
+        "hi": "फ़ैज़ाबाद अफ़ग़ानिस्तान के उत्तर पूर्व में सूबा बदख़्शाँ का सदर मक़ाम है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"turquoise river through a rocky gorge\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شہر دریائے کوکچہ کے کنارے بسا ہے۔",
+        "hi": "शहर दरिया-ए-कोकचा के किनारे बसा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountain town street, people seen from behind\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آبادی کے پکے اعداد نہیں ملتے۔",
+        "hi": "आबादी के पक्के अदद नहीं मिलते।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "لاجورد",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mine entrance in a mountainside\", \"people\": false, \"label\": \"Sar-e Sang\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کوکچہ کی وادی میں سرِ سنگ کی کانیں ہیں، جہاں سے لاجورد نکلتا ہے۔",
+        "hi": "कोकचा की वादी में सर-ए-संग की कानें हैं, जहाँ से लाजवर्द निकलता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient egyptian jewelry with blue stones, close-up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہی نیلا پتھر قدیم مصر تک پہنچا تھا۔",
+        "hi": "यही नीला पत्थर क़दीम मिस्र तक पहुँचा था।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "واخان کا راستہ",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "37.12,70.58",
+        "فیض آباد",
+        "AFG",
+        "تالقان@36.73,69.54",
+        "سرِ سنگ@36.21,70.79",
+        "اشکاشم@36.71,71.57"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی صوبے سے واخان کی تنگ پٹی مشرق میں چین کی سرحد تک جاتی ہے۔",
+        "hi": "इसी सूबे से वाख़ान की तंग पट्टी मशरिक़ में चीन की सरहद तक जाती है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"high snowy valley with a river, wide shot\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس کے ایک طرف تاجکستان، اور دوسری طرف پاکستان کا گلگت بلتستان ہے۔",
+        "hi": "इसके एक तरफ़ ताजिकिस्तान, और दूसरी तरफ़ पाकिस्तान का गिलगित बल्तिस्तान है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ فیض آباد",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountain river at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "نیلا دریا، نیلا پتھر، اور اونچے پہاڑ۔",
+        "hi": "नीला दरिया, नीला पत्थर, और ऊँचे पहाड़।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountain town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا فیض آباد۔",
+        "hi": "यह था फ़ैज़ाबाद।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 356,
+  "name": {
+   "ur": "فیض آباد",
+   "hi": "फ़ैज़ाबाद"
+  },
+  "category": "Afghanistan",
+  "words": 119,
+  "minutes": 1.0
+ },
  "151": {
   "title": "Fort Abbas ki Sair: Sehra ka Kinara | فورٹ عباس کی سیر: صحرا کا کنارہ",
   "title_ur": "فورٹ عباس کی سیر: صحرا کا کنارہ",
@@ -30221,6 +32654,222 @@
   "category": "Pakistan",
   "words": 202,
   "minutes": 1.6
+ },
+ "352": {
+  "title": "Gardez ki Sair: Oonchi Wadi | گردیز کی سیر: اونچی وادی",
+  "title_ur": "گردیز کی سیر: اونچی وادی",
+  "thumb_ur": "گردیز",
+  "place": "Gardiz, Afghanistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Gardez (Paktia capital; elevation; fortress)",
+    "url": "https://en.wikipedia.org/wiki/Gardez"
+   },
+   {
+    "name": "Wikipedia, Paktia Province (agriculture)",
+    "url": "https://en.wikipedia.org/wiki/Paktia_Province"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "اونچی وادی",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old mud fort on a mound in a high mountain valley, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سرد ہوا، اونچے پہاڑ، اور ایک ٹیلے پر مٹی کا پرانا قلعہ۔",
+        "hi": "सर्द हवा, ऊँचे पहाड़, और एक टीले पर मिट्टी का पुराना क़िला।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a highland town, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے گردیز کی سیر پر۔",
+        "hi": "आज हम चलेंगे गर्देज़ की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "33.60,69.22",
+        "گردیز",
+        "AFG",
+        "کابل@34.53,69.17",
+        "غزنی@33.55,68.42",
+        "خوست@33.34,69.92"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گردیز افغانستان کے مشرق میں صوبہ پکتیا کا صدر مقام ہے۔",
+        "hi": "गर्देज़ अफ़ग़ानिस्तान के मशरिक़ में सूबा पकतिया का सदर मक़ाम है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"snow covered fields and mud houses\", \"people\": false, \"stamp\": \"~2,300 m\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ سمندر سے تقریباً دو ہزار تین سو میٹر کی اونچائی پر ہے، اس لیے سردیاں بہت سخت ہوتی ہیں۔",
+        "hi": "यह समंदर से तक़रीबन दो हज़ार तीन सौ मीटर की ऊँचाई पर है, इसलिए सर्दियाँ बहुत सख़्त होती हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town street, people seen from behind\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آبادی کے پکے اعداد نہیں ملتے۔",
+        "hi": "आबादी के पक्के अदद नहीं मिलते।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "بالا حصار",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"large mud brick fortress with towers\", \"people\": false, \"label\": \"Bala Hissar\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شہر کے بیچ میں ایک پرانا قلعہ ہے، جسے یہاں بھی بالا حصار کہتے ہیں۔",
+        "hi": "शहर के बीच में एक पुराना क़िला है, जिसे यहाँ भी बाला हिसार कहते हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "33.60,69.22",
+        "گردیز",
+        "AFG",
+        "کابل@34.53,69.17",
+        "غزنی@33.55,68.42",
+        "خوست@33.34,69.92"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گردیز صدیوں سے کابل اور جنوب کے علاقوں کے بیچ راستے پر رہا ہے۔",
+        "hi": "गर्देज़ सदियों से काबुल और दक्षिण के इलाक़ों के बीच रास्ते पर रहा है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "پہاڑی زندگی",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"terraced fields below mountains, farmers seen from a distance\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آس پاس کے دیہات میں گندم، آلو اور پھل اگائے جاتے ہیں۔",
+        "hi": "आस पास के देहात में गेहूँ, आलू और फल उगाए जाते हैं।",
+        "hit": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ گردیز",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountains at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سرد ہوا، اونچے پہاڑ، اور پرانا قلعہ۔",
+        "hi": "सर्द हवा, ऊँचे पहाड़, और पुराना क़िला।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"highland town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا گردیز۔",
+        "hi": "यह था गर्देज़।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 352,
+  "name": {
+   "ur": "گردیز",
+   "hi": "गर्देज़"
+  },
+  "category": "Afghanistan",
+  "words": 108,
+  "minutes": 0.9
  },
  "77": {
   "title": "Garhi Khairo ki Sair: Dehat ka Shehar | گڑھی خیرو کی سیر: دیہات کا شہر",
@@ -31402,6 +34051,250 @@
   "category": "Pakistan",
   "words": 199,
   "minutes": 1.6
+ },
+ "351": {
+  "title": "Ghazni ki Sair: Do Meenar | غزنی کی سیر: دو مینار",
+  "title_ur": "غزنی کی سیر: دو مینار",
+  "thumb_ur": "غزنی",
+  "place": "Ghazni, Afghanistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Ghazni (Ghaznavid capital; elevation; 2013 capital of Islamic culture; Sanai)",
+    "url": "https://en.wikipedia.org/wiki/Ghazni"
+   },
+   {
+    "name": "Wikipedia, Minarets of Ghazni",
+    "url": "https://en.wikipedia.org/wiki/Minarets_of_Ghazni"
+   },
+   {
+    "name": "Wikipedia, Sanai (buried in Ghazni)",
+    "url": "https://en.wikipedia.org/wiki/Sanai"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "دو مینار",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"two ancient star shaped brick minarets in an open plain\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک کھلے میدان میں اینٹوں کے دو پرانے مینار، جن پر باریک نقش بنے ہیں۔",
+        "hi": "एक खुले मैदान में ईंटों के दो पुराने मीनार, जिन पर बारीक नक़्श बने हैं।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old citadel walls on a hill, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ شہر کبھی ایک بڑی سلطنت کا دارالحکومت تھا۔",
+        "hi": "यह शहर कभी एक बड़ी सल्तनत का दारुल हुकूमत था।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a highland town with an old citadel, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے غزنی کی سیر پر۔",
+        "hi": "आज हम चलेंगे ग़ज़नी की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "33.55,68.42",
+        "غزنی",
+        "AFG",
+        "کابل@34.53,69.17",
+        "قندھار@31.61,65.70",
+        "گردیز@33.60,69.22"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "غزنی کابل اور قندھار کے بیچ، اونچے میدان پر، صوبہ غزنی کا صدر مقام ہے۔",
+        "hi": "ग़ज़नी काबुल और कंधार के बीच, ऊँचे मैदान पर, सूबा ग़ज़नी का सदर मक़ाम है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"high plateau with snowy mountains in the distance\", \"people\": false, \"stamp\": \"2,000+ m\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ سمندر سے دو ہزار میٹر سے زیادہ اونچا ہے۔",
+        "hi": "यह समंदर से दो हज़ार मीटर से ज़्यादा ऊँचा है।",
+        "hit": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "غزنوی دور",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"grand old fortress walls in golden light\", \"people\": false, \"stamp\": \"10th–11th century\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دسویں اور گیارہویں صدی میں یہ غزنوی سلطنت کا دارالحکومت تھا۔",
+        "hi": "दसवीं और ग्यारहवीं सदी में यह ग़ज़नवी सल्तनत का दारुल हुकूमत था।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old manuscripts and astronomical instruments on a table\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس زمانے میں یہاں عالم، شاعر اور معمار جمع تھے۔",
+        "hi": "उस ज़माने में यहाँ आलिम, शायर और मेमार जमा थे।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ornate brick minaret, close-up of patterns\", \"people\": false, \"label\": \"Minarets of Ghazni\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج اس دور کی سب سے بڑی نشانی یہ دو مینار ہیں۔",
+        "hi": "आज उस दौर की सबसे बड़ी निशानी यह दो मीनार हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "شاعر سنائی",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small tomb with a turquoise dome in a garden\", \"people\": false, \"label\": \"Sanai\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "فارسی کے مشہور صوفی شاعر حکیم سنائی کا مقبرہ غزنی میں ہے۔",
+        "hi": "फ़ारसी के मशहूर सूफ़ी शायर हकीम सनाई का मक़बरा ग़ज़नी में है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old town rooftops with domes\", \"people\": false, \"stamp\": \"2013\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تیرہ میں غزنی کو اسلامی ثقافت کا دارالحکومت چنا گیا۔",
+        "hi": "दो हज़ार तेरह में ग़ज़नी को इस्लामी सक़ाफ़त का दारुल हुकूमत चुना गया।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ غزنی",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"minarets at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اونچا میدان، دو پرانے مینار، اور ایک سلطنت کی یاد۔",
+        "hi": "ऊँचा मैदान, दो पुराने मीनार, और एक सल्तनत की याद।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"highland town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا غزنی۔",
+        "hi": "यह था ग़ज़नी।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 351,
+  "name": {
+   "ur": "غزنی",
+   "hi": "ग़ज़नी"
+  },
+  "category": "Afghanistan",
+  "words": 127,
+  "minutes": 1.0
  },
  "115": {
   "title": "Ghotki ki Sair: Zameen ke Neeche Khazana | گھوٹکی کی سیر: زمین کے نیچے خزانہ",
@@ -39914,6 +42807,294 @@
   "words": 210,
   "minutes": 1.7
  },
+ "344": {
+  "title": "Herat ki Sair: Meenaron ka Shehar | ہرات کی سیر: میناروں کا شہر",
+  "title_ur": "ہرات کی سیر: میناروں کا شہر",
+  "thumb_ur": "ہرات",
+  "place": "Herat, Afghanistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Herat (Hari River; Timurid capital; Jami and Behzad; glass and carpets)",
+    "url": "https://en.wikipedia.org/wiki/Herat"
+   },
+   {
+    "name": "Wikipedia, Musalla Complex (Gawhar Shad; surviving minarets)",
+    "url": "https://en.wikipedia.org/wiki/Musalla_Complex"
+   },
+   {
+    "name": "Wikipedia, Citadel of Herat",
+    "url": "https://en.wikipedia.org/wiki/Citadel_of_Herat"
+   },
+   {
+    "name": "Wikipedia, Great Mosque of Herat",
+    "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Herat"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "میناروں کا شہر",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"tall old minarets with blue tiles against a pale sky\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "نیلی ٹائلوں والے مینار، جو صدیوں سے ہوا میں جھکے کھڑے ہیں۔",
+        "hi": "नीली टाइलों वाले मीनार, जो सदियों से हवा में झुके खड़े हैं।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"persian miniature painting style courtyard, soft light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کبھی بادشاہ، شاعر اور مصور ایک ہی دربار میں بیٹھتے تھے۔",
+        "hi": "यहाँ कभी बादशाह, शायर और मुसव्विर एक ही दरबार में बैठते थे।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of an old city with a citadel, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے ہرات کی سیر پر۔",
+        "hi": "आज हम चलेंगे हेरात की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "34.35,62.20",
+        "ہرات",
+        "AFG",
+        "کابل@34.53,69.17",
+        "اسلام قلعہ@34.66,61.07",
+        "قندھار@31.61,65.70"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ہرات افغانستان کے مغرب میں، دریائے ہری رود کی وادی میں ہے۔",
+        "hi": "हेरात अफ़ग़ानिस्तान के मग़रिब में, दरिया-ए-हरी रूद की वादी में है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy old street, people seen from behind\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ ملک کے بڑے شہروں میں سے ایک ہے۔ آبادی کے پکے اعداد نہیں ملتے۔",
+        "hi": "यह मुल्क के बड़े शहरों में से एक है। आबादी के पक्के अदद नहीं मिलते।",
+        "hit": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "تیموری دور",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"grand timurid architecture with turquoise domes\", \"people\": false, \"stamp\": \"15th century\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پندرہویں صدی میں ہرات تیموری سلطنت کا دارالحکومت بنا۔",
+        "hi": "पंद्रहवीं सदी में हेरात तैमूरी सल्तनत का दारुल हुकूमत बना।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"lonely tilted minarets in an open field\", \"people\": false, \"label\": \"Musalla Complex\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ملکہ گوہر شاد نے یہاں ایک بڑا مدرسہ اور مسجد بنوائی۔ آج اس کے چند مینار ہی باقی ہیں۔",
+        "hi": "मलिका गौहर शाद ने यहाँ एक बड़ा मदरसा और मस्जिद बनवाई। आज इसके चंद मीनार ही बाक़ी हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old manuscript pages with miniature paintings, close-up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شاعر جامی اور مصور بہزاد، دونوں اسی دور میں ہرات میں رہے۔",
+        "hi": "शायर जामी और मुसव्विर बहज़ाद, दोनों इसी दौर में हेरात में रहे।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "قلعہ اور مسجد",
+    "mood": "suspense",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"massive mud brick citadel with round towers\", \"people\": false, \"label\": \"Herat Citadel\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شہر کے بیچ میں ایک بڑا قلعہ ہے، جس کی کئی بار مرمت ہوئی۔",
+        "hi": "शहर के बीच में एक बड़ा क़िला है, जिसकी कई बार मरम्मत हुई।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"courtyard with intricate blue and white tile work\", \"people\": false, \"label\": \"Friday Mosque of Herat\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور ہرات کی جامع مسجد اپنی رنگین ٹائلوں کے لیے مشہور ہے۔",
+        "hi": "और हेरात की जामा मस्जिद अपनी रंगीन टाइलों के लिए मशहूर है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ہنر کا شہر",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"hand blown blue glass on a shelf, close-up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ہرات اپنے نیلے شیشے اور قالینوں کے لیے بھی جانا جاتا ہے۔",
+        "hi": "हेरात अपने नीले शीशे और क़ालीनों के लिए भी जाना जाता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "34.35,62.20",
+        "ہرات",
+        "AFG",
+        "کابل@34.53,69.17",
+        "اسلام قلعہ@34.66,61.07",
+        "قندھار@31.61,65.70"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ ایران کی سرحد کے قریب ہے، اور صدیوں سے تجارتی راستوں پر رہا ہے۔",
+        "hi": "यह ईरान की सरहद के क़रीब है, और सदियों से तिजारती रास्तों पर रहा है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ ہرات",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"minarets at dusk\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جھکے ہوئے مینار، پرانا قلعہ، اور شاعروں کی یادیں۔",
+        "hi": "झुके हुए मीनार, पुराना क़िला, और शायरों की यादें।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old city at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا ہرات۔",
+        "hi": "यह था हेरात।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 344,
+  "name": {
+   "ur": "ہرات",
+   "hi": "हेरात"
+  },
+  "category": "Afghanistan",
+  "words": 164,
+  "minutes": 1.3
+ },
  "293": {
   "title": "Hingorja ki Sair: Khairpur ka Qasba | ہنگورجا کی سیر: خیرپور کا قصبہ",
   "title_ur": "ہنگورجا کی سیر: خیرپور کا قصبہ",
@@ -44980,6 +48161,294 @@
   "category": "Pakistan",
   "words": 196,
   "minutes": 1.6
+ },
+ "343": {
+  "title": "Jalalabad ki Sair: Sardiyon ka Garm Shehar | جلال آباد کی سیر: سردیوں کا گرم شہر",
+  "title_ur": "جلال آباد کی سیر: سردیوں کا گرم شہر",
+  "thumb_ur": "جلال آباد",
+  "place": "Jalalabad, Afghanistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Jalalabad (Nangarhar capital; Mughal founding; named after Akbar; winter capital; crops)",
+    "url": "https://en.wikipedia.org/wiki/Jalalabad"
+   },
+   {
+    "name": "Wikipedia, Hadda (Greco-Buddhist site south of Jalalabad)",
+    "url": "https://en.wikipedia.org/wiki/Hadda,_Afghanistan"
+   },
+   {
+    "name": "Wikipedia, Kunar River (joins the Kabul River near Jalalabad)",
+    "url": "https://en.wikipedia.org/wiki/Kunar_River"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "سردیوں کا گرم شہر",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"orange trees with ripe fruit in winter sunshine\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کابل میں برف پڑ رہی ہوتی ہے، اور یہاں مالٹے پک رہے ہوتے ہیں۔",
+        "hi": "काबुल में बर्फ़ पड़ रही होती है, और यहाँ माल्टे पक रहे होते हैं।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"two rivers meeting in a green valley\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو دریاؤں کے پاس بسا یہ شہر ایک مغل بادشاہ کے نام پر ہے۔",
+        "hi": "दो दरियाओं के पास बसा यह शहर एक मुग़ल बादशाह के नाम पर है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a green valley city, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے جلال آباد کی سیر پر۔",
+        "hi": "आज हम चलेंगे जलालाबाद की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "34.44,70.44",
+        "جلال آباد",
+        "AFG",
+        "کابل@34.53,69.17",
+        "طورخم@34.10,71.09",
+        "پشاور@34.01,71.58"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جلال آباد افغانستان کے مشرق میں صوبہ ننگرہار کا صدر مقام ہے۔",
+        "hi": "जलालाबाद अफ़ग़ानिस्तान के मशरिक़ में सूबा नंगरहार का सदर मक़ाम है।"
+       },
+       {
+        "ur": "یہ دریائے کابل اور دریائے کنڑ کے ملنے کی جگہ کے قریب ہے۔",
+        "hi": "यह दरिया-ए-काबुल और दरिया-ए-कुनड़ के मिलने की जगह के क़रीब है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"market street, people seen from behind\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آبادی کے پکے اعداد نہیں ملتے، اس لیے ہم کوئی عدد نہیں بتا رہے۔",
+        "hi": "आबादी के पक्के अदद नहीं मिलते, इसलिए हम कोई अदद नहीं बता रहे।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "اکبر کا شہر",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old mughal style garden walls, morning\", \"people\": false, \"stamp\": \"16th century\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ شہر سولہویں صدی میں مغل دور میں بسایا گیا۔",
+        "hi": "यह शहर सोलहवीं सदी में मुग़ल दौर में बसाया गया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ornate mughal arch, close-up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس کا نام بادشاہ اکبر کے نام، جلال الدین، سے لیا گیا ہے۔",
+        "hi": "इसका नाम बादशाह अकबर के नाम, जलालुद्दीन, से लिया गया है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"palm trees and gardens in soft winter light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گرم سردیوں کی وجہ سے افغان بادشاہ سردیاں یہاں گزارا کرتے تھے۔",
+        "hi": "गर्म सर्दियों की वजह से अफ़ग़ान बादशाह सर्दियाँ यहाँ गुज़ारा करते थे।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ہڈہ",
+    "mood": "suspense",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient stupa ruins on a dry hillside\", \"people\": false, \"label\": \"Hadda\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شہر کے جنوب میں ہڈہ ہے، جہاں قدیم بدھ خانقاہوں کے کھنڈر ملے۔",
+        "hi": "शहर के दक्षिण में हड्डा है, जहाँ क़दीम बुद्ध ख़ानक़ाहों के खंडहर मिले।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"weathered stone sculpture heads in a museum, close-up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں سے ملنے والے مجسموں میں یونانی اور ہندوستانی فن ایک ساتھ نظر آتا ہے، بالکل ٹیکسلا کی طرح۔",
+        "hi": "यहाँ से मिलने वाले मुजस्समों में यूनानी और हिंदुस्तानी फ़न एक साथ नज़र आता है, बिल्कुल टैक्सिला की तरह।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "طورخم کا راستہ",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "34.44,70.44",
+        "جلال آباد",
+        "AFG",
+        "کابل@34.53,69.17",
+        "طورخم@34.10,71.09",
+        "پشاور@34.01,71.58"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جلال آباد سے طورخم اور پھر درہ خیبر کے راستے پشاور، یہ صدیوں پرانا راستہ ہے۔",
+        "hi": "जलालाबाद से तोरख़म और फिर दर्रा-ए-ख़ैबर के रास्ते पेशावर, यह सदियों पुराना रास्ता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"sugarcane fields beside a river, farmers seen from a distance\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس کے کھیتوں میں گنا، مالٹے اور چاول اگائے جاتے ہیں۔",
+        "hi": "इसके खेतों में गन्ना, माल्टे और चावल उगाए जाते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ جلال آباد",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"river valley at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو دریا، مالٹوں کے باغ، اور سردیوں کی دھوپ۔",
+        "hi": "दो दरिया, माल्टों के बाग़, और सर्दियों की धूप।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"valley city at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا جلال آباد۔",
+        "hi": "यह था जलालाबाद।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 343,
+  "name": {
+   "ur": "جلال آباد",
+   "hi": "जलालाबाद"
+  },
+  "category": "Afghanistan",
+  "words": 183,
+  "minutes": 1.5
  },
  "92": {
   "title": "Jalalpur Jattan ki Sair: Khaddiyan aur Khatai | جلالپور جٹاں کی سیر: کھڈیاں اور کھٹائی",
@@ -54298,6 +57767,308 @@
   "words": 173,
   "minutes": 1.4
  },
+ "342": {
+  "title": "Kandahar ki Sair: Anaar ka Shehar | قندھار کی سیر: انار کا شہر",
+  "title_ur": "قندھار کی سیر: انار کا شہر",
+  "thumb_ur": "قندھار",
+  "place": "Kandahar, Afghanistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Kandahar (second-largest city; founding; Durrani capital 1747; pomegranates)",
+    "url": "https://en.wikipedia.org/wiki/Kandahar"
+   },
+   {
+    "name": "Wikipedia, Chilzina (forty steps; Babur's inscription)",
+    "url": "https://en.wikipedia.org/wiki/Chilzina"
+   },
+   {
+    "name": "Wikipedia, Durrani Empire (founded 1747; Kandahar its first capital; founder's mausoleum)",
+    "url": "https://en.wikipedia.org/wiki/Durrani_Empire"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "انار کا شہر",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"red pomegranates split open on a wooden table, warm light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سرخ انار، پرانی چٹانوں میں کھدی سیڑھیاں، اور ایک بادشاہ کا نیلا گنبد۔",
+        "hi": "सुर्ख़ अनार, पुरानी चट्टानों में खुदी सीढ़ियाँ, और एक बादशाह का नीला गुंबद।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old desert city at sunrise, dusty haze\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ شہر کبھی ایک بڑی سلطنت کا دارالحکومت تھا۔",
+        "hi": "यह शहर कभी एक बड़ी सल्तनत का दारुल हुकूमत था।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a desert city with mountains behind, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے قندھار کی سیر پر۔",
+        "hi": "आज हम चलेंगे कंधार की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "31.61,65.70",
+        "قندھار",
+        "AFG",
+        "کابل@34.53,69.17",
+        "چمن@30.92,66.45",
+        "کوئٹہ@30.18,67.00"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "قندھار افغانستان کے جنوب میں ہے، اور ملک کا دوسرا سب سے بڑا شہر ہے۔",
+        "hi": "कंधार अफ़ग़ानिस्तान के दक्षिण में है, और मुल्क का दूसरा सबसे बड़ा शहर है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy bazaar street, people seen from behind\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آبادی کے پکے اعداد نہیں ملتے، اس لیے ہم کوئی عدد نہیں بتا رہے۔",
+        "hi": "आबादी के पक्के अदद नहीं मिलते, इसलिए हम कोई अदद नहीं बता रहे।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "بہت پرانا شہر",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient mud brick ruins on a hill, dusk\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کئی مورخین کے مطابق سکندرِ اعظم کے زمانے میں یہاں ایک شہر بسایا گیا تھا۔",
+        "hi": "कई मुवर्रिख़ीन के मुताबिक़ सिकंदर-ए-आज़म के ज़माने में यहाँ एक शहर बसाया गया था।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"steep steps carved into a rocky cliff\", \"people\": false, \"label\": \"Chilzina\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پرانے شہر کے پاس ایک چٹان میں چالیس سیڑھیاں کھدی ہیں، جنہیں چہل زینہ کہتے ہیں۔",
+        "hi": "पुराने शहर के पास एक चट्टान में चालीस सीढ़ियाँ खुदी हैं, जिन्हें चहल ज़ीना कहते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"persian inscription carved in rock, close-up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سب سے اوپر بادشاہ بابر کی کھدوائی ہوئی ایک تحریر ہے۔",
+        "hi": "सबसे ऊपर बादशाह बाबर की खुदवाई हुई एक तहरीर है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "درانی سلطنت",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old city walls with a gate, golden hour\", \"people\": false, \"stamp\": \"1747\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سترہ سو سینتالیس میں درانی سلطنت کے بانی نے قندھار کو اپنی سلطنت کا دارالحکومت بنایا۔",
+        "hi": "सत्रह सौ सैंतालीस में दुर्रानी सल्तनत के बानी ने कंधार को अपनी सल्तनत का दारुल हुकूमत बनाया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"octagonal mausoleum with a blue tiled dome\", \"people\": false, \"label\": \"Durrani mausoleum\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ان کا مقبرہ آج بھی شہر کے بیچ میں ہے، نیلے گنبد کے ساتھ۔",
+        "hi": "उनका मक़बरा आज भी शहर के बीच में है, नीले गुंबद के साथ।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "31.61,65.70",
+        "قندھار",
+        "AFG",
+        "کابل@34.53,69.17",
+        "چمن@30.92,66.45",
+        "کوئٹہ@30.18,67.00"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بعد میں دارالحکومت کابل منتقل ہو گیا۔",
+        "hi": "बाद में दारुल हुकूमत काबुल मुंतक़िल हो गया।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "باغ اور راستے",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"pomegranate orchard, ripe fruit on branches\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "قندھار کے انار دور دور تک مشہور ہیں۔",
+        "hi": "कंधार के अनार दूर दूर तक मशहूर हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "31.61,65.70",
+        "قندھار",
+        "AFG",
+        "کابل@34.53,69.17",
+        "چمن@30.92,66.45",
+        "کوئٹہ@30.18,67.00"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں سے سڑک سپین بولدک اور چمن کے راستے کوئٹہ تک جاتی ہے، جن کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "यहाँ से सड़क स्पिन बोल्दक और चमन के रास्ते क्वेटा तक जाती है, जिनकी सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ قندھار",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"desert city at dusk\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اناروں کے باغ، پرانی سیڑھیاں، اور ایک سلطنت کی یادیں۔",
+        "hi": "अनारों के बाग़, पुरानी सीढ़ियाँ, और एक सल्तनत की यादें।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"city skyline at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا قندھار۔",
+        "hi": "यह था कंधार।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 342,
+  "name": {
+   "ur": "قندھار",
+   "hi": "कंधार"
+  },
+  "category": "Afghanistan",
+  "words": 180,
+  "minutes": 1.4
+ },
  "140": {
   "title": "Kandhkot ki Sair: Zameen ke Neeche Gas | کندھکوٹ کی سیر: زمین کے نیچے گیس",
   "title_ur": "کندھکوٹ کی سیر: زمین کے نیچے گیس",
@@ -56944,6 +60715,187 @@
   "category": "Pakistan",
   "words": 202,
   "minutes": 1.6
+ },
+ "366": {
+  "title": "Karokh ki Sair: Herat ke Pahaar | کرخ کی سیر: ہرات کے پہاڑ",
+  "title_ur": "کرخ کی سیر: ہرات کے پہاڑ",
+  "thumb_ur": "کرخ",
+  "place": "Karokh, Afghanistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Karukh District (Herat Province)",
+    "url": "https://en.wikipedia.org/wiki/Karukh_District"
+   },
+   {
+    "name": "Wikipedia, Herat Province (agriculture and livestock)",
+    "url": "https://en.wikipedia.org/wiki/Herat_Province"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "ہرات کے پہاڑ",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mud brick villages at the foot of dry mountains, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ہرات کی وادی سے شمال کی طرف، پہاڑوں کے دامن میں چھوٹے دیہات۔",
+        "hi": "हेरात की वादी से उत्तर की तरफ़, पहाड़ों के दामन में छोटे देहात।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a small town among hills, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے کرخ کی سیر پر۔",
+        "hi": "आज हम चलेंगे करुख़ की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "34.49,62.59",
+        "کرخ",
+        "AFG",
+        "ہرات@34.35,62.20",
+        "قلعہ نو@34.98,63.13",
+        "چغچران@34.52,65.25"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کرخ صوبہ ہرات کا ایک ضلع اور قصبہ ہے، ہرات شہر کے شمال مشرق میں۔",
+        "hi": "करुख़ सूबा हेरात का एक ज़िला और क़स्बा है, हेरात शहर के उत्तर पूर्व में।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"village lane, people seen from behind\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ ایک چھوٹا قصبہ ہے، اور اس کے بارے میں ذرائع میں بہت کم معلومات ہیں۔",
+        "hi": "यह एक छोटा क़स्बा है, और इसके बारे में ज़राए में बहुत कम मालूमात हैं।",
+        "hit": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "دیہاتی زندگی",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"sheep grazing on a hillside, shepherd seen from far behind\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کے لوگ زیادہ تر کھیتی باڑی اور مویشی پالنے سے روزی کماتے ہیں۔",
+        "hi": "यहाँ के लोग ज़्यादातर खेती बाड़ी और मवेशी पालने से रोज़ी कमाते हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "34.49,62.59",
+        "کرخ",
+        "AFG",
+        "ہرات@34.35,62.20",
+        "قلعہ نو@34.98,63.13",
+        "چغچران@34.52,65.25"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ہرات کی سیر ہم پہلے کر چکے ہیں، جو یہاں سے زیادہ دور نہیں۔",
+        "hi": "हेरात की सैर हम पहले कर चुके हैं, जो यहाँ से ज़्यादा दूर नहीं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ کرخ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"hills at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پہاڑ، دیہات، اور ہرات کی ہوا۔",
+        "hi": "पहाड़, देहात, और हेरात की हवा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"village at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا کرخ۔",
+        "hi": "यह था करुख़।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 366,
+  "name": {
+   "ur": "کرخ",
+   "hi": "करुख़"
+  },
+  "category": "Afghanistan",
+  "words": 89,
+  "minutes": 0.7
  },
  "279": {
   "title": "Karor ki Sair: Mele ka Shehar | کروڑ کی سیر: میلے کا شہر",
@@ -63808,6 +67760,254 @@
   "category": "Pakistan",
   "words": 783,
   "minutes": 6.3
+ },
+ "346": {
+  "title": "Kunduz ki Sair: Kapaas aur Darya | قندوز کی سیر: کپاس اور دریا",
+  "title_ur": "قندوز کی سیر: کپاس اور دریا",
+  "thumb_ur": "قندوز",
+  "place": "Kondoz, Afghanistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Kunduz (province capital; Kunduz River; Spinzar; agriculture)",
+    "url": "https://en.wikipedia.org/wiki/Kunduz"
+   },
+   {
+    "name": "Wikipedia, Spinzar Cotton Company (founded in the 1930s in Kunduz)",
+    "url": "https://en.wikipedia.org/wiki/Spinzar_Cotton_Company"
+   },
+   {
+    "name": "Wikipedia, Tajik–Afghan Friendship Bridge (Sher Khan Bandar, opened 2007)",
+    "url": "https://en.wikipedia.org/wiki/Tajik%E2%80%93Afghan_Friendship_Bridge"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "کپاس اور دریا",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"cotton fields in a green valley, morning light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سفید کپاس کے کھیت، ایک سبز وادی، اور شمال میں ایک بڑا دریا۔",
+        "hi": "सफ़ेद कपास के खेत, एक सब्ज़ वादी, और उत्तर में एक बड़ा दरिया।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old factory buildings with chimneys, dusty light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کبھی افغانستان کی ایک بڑی کپاس کمپنی بنی تھی۔",
+        "hi": "यहाँ कभी अफ़ग़ानिस्तान की एक बड़ी कपास कंपनी बनी थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a farming city by a river, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے قندوز کی سیر پر۔",
+        "hi": "आज हम चलेंगे क़ुंदुज़ की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "36.73,68.87",
+        "قندوز",
+        "AFG",
+        "شیر خان بندر@37.18,68.62",
+        "کابل@34.53,69.17",
+        "مزار شریف@36.70,67.11"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "قندوز افغانستان کے شمال میں، صوبہ قندوز کا صدر مقام ہے، اور دریائے قندوز اس کے پاس سے گزرتا ہے۔",
+        "hi": "क़ुंदुज़ अफ़ग़ानिस्तान के उत्तर में, सूबा क़ुंदुज़ का सदर मक़ाम है, और दरिया-ए-क़ुंदुज़ इसके पास से गुज़रता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"market street, people seen from behind\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آبادی کے پکے اعداد نہیں ملتے، اس لیے ہم کوئی عدد نہیں بتا رہے۔",
+        "hi": "आबादी के पक्के अदद नहीं मिलते, इसलिए हम कोई अदद नहीं बता रहे।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "سپین زر",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"vintage cotton gin machinery, close-up\", \"people\": false, \"label\": \"Spinzar\", \"stamp\": \"1930s\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو تیس کی دہائی میں یہاں سپین زر نام کی کپاس کمپنی بنی۔",
+        "hi": "उन्नीस सौ तीस की दहाई में यहाँ स्पिन ज़र नाम की कपास कंपनी बनी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old town streets with trees, wide shot\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی کمپنی کے ساتھ قندوز ایک چھوٹے قصبے سے بڑا شہر بنتا گیا۔",
+        "hi": "इसी कंपनी के साथ क़ुंदुज़ एक छोटे क़स्बे से बड़ा शहर बनता गया।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "آمو کا پل",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"long modern bridge over a wide river, wide shot\", \"people\": false, \"label\": \"Shir Khan Bandar\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شمال میں شیر خان بندر پر دریائے آمو کے اوپر ایک پل ہے، جو تاجکستان سے ملاتا ہے۔",
+        "hi": "उत्तर में शेर ख़ान बंदर पर दरिया-ए-आमू के ऊपर एक पुल है, जो ताजिकिस्तान से मिलाता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "36.73,68.87",
+        "قندوز",
+        "AFG",
+        "شیر خان بندر@37.18,68.62",
+        "کابل@34.53,69.17",
+        "مزار شریف@36.70,67.11"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ پل دو ہزار سات میں کھلا۔",
+        "hi": "यह पुल दो हज़ार सात में खुला।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"farmers in rice fields seen from a distance\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "وادی کے کھیتوں میں گندم، چاول اور کپاس اگتی ہے۔",
+        "hi": "वादी के खेतों में गेहूँ, चावल और कपास उगती है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ قندوز",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"river valley at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کپاس کے کھیت، اور دریا کی طرف جاتی سڑک۔",
+        "hi": "कपास के खेत, और दरिया की तरफ़ जाती सड़क।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"farming town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا قندوز۔",
+        "hi": "यह था क़ुंदुज़।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 346,
+  "name": {
+   "ur": "قندوز",
+   "hi": "क़ुंदुज़"
+  },
+  "category": "Afghanistan",
+  "words": 139,
+  "minutes": 1.1
  },
  "127": {
   "title": "Kot Addu ki Sair: Bijli ka Shehar | کوٹ ادو کی سیر: بجلی کا شہر",
@@ -71326,6 +75526,244 @@
   "words": 884,
   "minutes": 7.1
  },
+ "348": {
+  "title": "Lashkar Gah ki Sair: Fauj ka Padao | لشکر گاہ کی سیر: فوج کا پڑاؤ",
+  "title_ur": "لشکر گاہ کی سیر: فوج کا پڑاؤ",
+  "thumb_ur": "لشکر گاہ",
+  "place": "Lashkar Gah, Afghanistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Lashkar Gah (Helmand capital; meaning; rivers; 1950s town)",
+    "url": "https://en.wikipedia.org/wiki/Lashkar_Gah"
+   },
+   {
+    "name": "Wikipedia, Lashkari Bazar (Ghaznavid palaces)",
+    "url": "https://en.wikipedia.org/wiki/Lashkari_Bazar"
+   },
+   {
+    "name": "Wikipedia, Qala-e Bost (the arch)",
+    "url": "https://en.wikipedia.org/wiki/Qala-e_Bost"
+   },
+   {
+    "name": "Wikipedia, Helmand and Arghandab Valley Authority",
+    "url": "https://en.wikipedia.org/wiki/Helmand_and_Arghandab_Valley_Authority"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "فوج کا پڑاؤ",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"two rivers meeting in a desert, green banks\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "صحرا کے بیچ دو دریا ملتے ہیں، اور ان کے کنارے ایک ہزار سال پرانے محل کے کھنڈر ہیں۔",
+        "hi": "सहरा के बीच दो दरिया मिलते हैं, और उनके किनारे एक हज़ार साल पुराने महल के खंडहर हैं।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient mud brick palace ruins along a river\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس شہر کے نام کا مطلب ہے: فوج کا پڑاؤ۔",
+        "hi": "इस शहर के नाम का मतलब है: फ़ौज का पड़ाव।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a desert city by a river, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے لشکر گاہ کی سیر پر۔",
+        "hi": "आज हम चलेंगे लश्कर गाह की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "31.58,64.36",
+        "لشکر گاہ",
+        "AFG",
+        "قندھار@31.61,65.70",
+        "بُست@31.50,64.36",
+        "زرنج@30.96,61.86"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "لشکر گاہ افغانستان کے جنوب میں صوبہ ہلمند کا صدر مقام ہے۔",
+        "hi": "लश्कर गाह अफ़ग़ानिस्तान के दक्षिण में सूबा हेलमंद का सदर मक़ाम है।"
+       },
+       {
+        "ur": "یہ دریائے ہلمند اور دریائے ارغنداب کے ملنے کی جگہ پر ہے۔",
+        "hi": "यह दरिया-ए-हेलमंद और दरिया-ए-अरग़ंदाब के मिलने की जगह पर है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"wide street, people seen from behind\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آبادی کے پکے اعداد نہیں ملتے۔",
+        "hi": "आबादी के पक्के अदद नहीं मिलते।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "غزنوی محل",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"long ruined palace walls along a riverbank\", \"people\": false, \"label\": \"Lashkari Bazar\", \"stamp\": \"11th century\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گیارہویں صدی میں غزنوی بادشاہوں نے دریا کے کنارے یہاں محل بنوائے۔",
+        "hi": "ग्यारहवीं सदी में ग़ज़नवी बादशाहों ने दरिया के किनारे यहाँ महल बनवाए।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"tall ancient brick arch standing alone in a desert\", \"people\": false, \"label\": \"Qala-e Bost\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پاس ہی قدیم شہر بُست ہے، جس کی ایک بڑی محراب آج بھی کھڑی ہے۔",
+        "hi": "पास ही क़दीम शहर बुस्त है, जिसकी एक बड़ी मेहराब आज भी खड़ी है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "نیا شہر",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"irrigation canal through green fields in a desert\", \"people\": false, \"stamp\": \"1950s\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج کا شہر انیس سو پچاس کی دہائی میں ہلمند کی نہروں کے ایک بڑے منصوبے کے ساتھ بنا۔",
+        "hi": "आज का शहर उन्नीस सौ पचास की दहाई में हेलमंद की नहरों के एक बड़े मंसूबे के साथ बना।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"straight wide street lined with trees\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی لیے اس کی سڑکیں سیدھی اور کھلی ہیں۔",
+        "hi": "इसी लिए इसकी सड़कें सीधी और खुली हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ لشکر گاہ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"desert river at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "صحرا، دو دریا، اور ایک ہزار سال پرانی محراب۔",
+        "hi": "सहरा, दो दरिया, और एक हज़ार साल पुरानी मेहराब।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"desert town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا لشکر گاہ۔",
+        "hi": "यह था लश्कर गाह।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 348,
+  "name": {
+   "ur": "لشکر گاہ",
+   "hi": "लश्कर गाह"
+  },
+  "category": "Afghanistan",
+  "words": 136,
+  "minutes": 1.1
+ },
  "303": {
   "title": "Lawa ki Sair: Naye Zile ki Tehsil | لاوہ کی سیر: نئے ضلع کی تحصیل",
   "title_ur": "لاوہ کی سیر: نئے ضلع کی تحصیل",
@@ -72857,6 +77295,182 @@
   "category": "Pakistan",
   "words": 215,
   "minutes": 1.7
+ },
+ "372": {
+  "title": "Mahmud Raqi ki Sair: Kapisa ka Markaz | محمود راقی کی سیر: کاپیسا کا مرکز",
+  "title_ur": "محمود راقی کی سیر: کاپیسا کا مرکز",
+  "thumb_ur": "محمود راقی",
+  "place": "Mahmud-E Eraqi, Afghanistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Mahmud-i-Raqi (Kapisa capital)",
+    "url": "https://en.wikipedia.org/wiki/Mahmud-i-Raqi"
+   },
+   {
+    "name": "Wikipedia, Kapisa Province (smallest province; name; orchards)",
+    "url": "https://en.wikipedia.org/wiki/Kapisa_Province"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "کاپیسا کا مرکز",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"orchards at the foot of mountains, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کابل کے شمال مشرق میں، پہاڑوں کے دامن میں ہرے بھرے باغ۔",
+        "hi": "काबुल के उत्तर पूर्व में, पहाड़ों के दामन में हरे भरे बाग़।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a small town among hills, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے محمود راقی کی سیر پر۔",
+        "hi": "आज हम चलेंगे महमूद राक़ी की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "35.02,69.33",
+        "محمود راقی",
+        "AFG",
+        "چاریکار@35.02,69.17",
+        "کابل@34.53,69.17",
+        "بگرام@34.95,69.26"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "محمود راقی صوبہ کاپیسا کا صدر مقام ہے، جو افغانستان کا رقبے میں سب سے چھوٹا صوبہ ہے۔",
+        "hi": "महमूद राक़ी सूबा कापिसा का सदर मक़ाम है, जो अफ़ग़ानिस्तान का रक़बे में सबसे छोटा सूबा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small bazaar, people seen from behind\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ ایک چھوٹا شہر ہے، اور اس کی آبادی کے پکے اعداد نہیں ملتے۔",
+        "hi": "यह एक छोटा शहर है, और इसकी आबादी के पक्के अदद नहीं मिलते।",
+        "hit": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "پرانا نام",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient ruins on a plain under mountains\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کاپیسا بہت پرانا نام ہے۔ کُشان دور میں یہ ایک بڑے شہر کا نام تھا، جس کا ذکر ہم چاریکار میں کر چکے ہیں۔",
+        "hi": "कापिसा बहुत पुराना नाम है। कुशान दौर में यह एक बड़े शहर का नाम था, जिसका ज़िक्र हम चारीकार में कर चुके हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"grape vines on mud walls, close-up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج اس علاقے کے باغوں میں انگور اور دوسرے پھل اگتے ہیں۔",
+        "hi": "आज इस इलाक़े के बाग़ों में अंगूर और दूसरे फल उगते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ محمود راقی",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"hills at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پہاڑ، باغ، اور ایک پرانا نام۔",
+        "hi": "पहाड़, बाग़, और एक पुराना नाम।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا محمود راقی۔",
+        "hi": "यह था महमूद राक़ी।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 372,
+  "name": {
+   "ur": "محمود راقی",
+   "hi": "महमूद राक़ी"
+  },
+  "category": "Afghanistan",
+  "words": 99,
+  "minutes": 0.8
  },
  "108": {
   "title": "Mailsi ki Sair: Darya ke Neeche Nehar | میلسی کی سیر: دریا کے نیچے نہر",
@@ -77359,6 +81973,446 @@
   "words": 185,
   "minutes": 1.5
  },
+ "363": {
+  "title": "Maidan Shehar ki Sair: Kabul ke Paas | میدان شہر کی سیر: کابل کے پاس",
+  "title_ur": "میدان شہر کی سیر: کابل کے پاس",
+  "thumb_ur": "میدان شہر",
+  "place": "Mayda Shahr, Afghanistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Maidan Shar (Wardak capital; near Kabul; highway)",
+    "url": "https://en.wikipedia.org/wiki/Maidan_Shar"
+   },
+   {
+    "name": "Wikipedia, Maidan Wardak Province (agriculture)",
+    "url": "https://en.wikipedia.org/wiki/Maidan_Wardak_Province"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "کابل کے پاس",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"highway through an open mountain valley, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کابل سے نکلتے ہی ایک کھلی وادی، اور جنوب کی طرف جاتی بڑی سڑک۔",
+        "hi": "काबुल से निकलते ही एक खुली वादी, और दक्षिण की तरफ़ जाती बड़ी सड़क।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a small town in a wide valley, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے میدان شہر کی سیر پر۔",
+        "hi": "आज हम चलेंगे मैदान शहर की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "34.40,68.87",
+        "میدان شہر",
+        "AFG",
+        "کابل@34.53,69.17",
+        "غزنی@33.55,68.42",
+        "بامیان@34.82,67.82"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "میدان شہر صوبہ میدان وردک کا صدر مقام ہے، کابل سے کچھ ہی دور مغرب میں۔",
+        "hi": "मैदान शहर सूबा मैदान वरदक का सदर मक़ाम है, काबुल से कुछ ही दूर मग़रिब में।"
+       },
+       {
+        "ur": "یہ کابل اور قندھار کو ملانے والی شاہراہ کے پاس ہے۔",
+        "hi": "यह काबुल और कंधार को मिलाने वाली शाहराह के पास है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small market, people seen from behind\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ ایک چھوٹا شہر ہے، اور اس کی آبادی کے پکے اعداد نہیں ملتے۔",
+        "hi": "यह एक छोटा शहर है, और इसकी आबादी के पक्के अदद नहीं मिलते।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "پہاڑی کھیت",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"apple orchard below bare mountains, farmers seen from a distance\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "وردک کے پہاڑی دیہات میں سیب، خوبانی اور گندم اگائی جاتی ہے۔",
+        "hi": "वरदक के पहाड़ी देहात में सेब, ख़ूबानी और गेहूँ उगाई जाती है।",
+        "hit": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ میدان شہر",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"valley at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کھلی وادی، اور جنوب کو جاتی سڑک۔",
+        "hi": "खुली वादी, और दक्षिण को जाती सड़क।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا میدان شہر۔",
+        "hi": "यह था मैदान शहर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 363,
+  "name": {
+   "ur": "میدان شہر",
+   "hi": "मैदान शहर"
+  },
+  "category": "Afghanistan",
+  "words": 87,
+  "minutes": 0.7
+ },
+ "345": {
+  "title": "Mazar-e-Sharif ki Sair: Neeli Masjid ka Shehar | مزار شریف کی سیر: نیلی مسجد کا شہر",
+  "title_ur": "مزار شریف کی سیر: نیلی مسجد کا شہر",
+  "thumb_ur": "مزار شریف",
+  "place": "Mazar-e Sharif, Afghanistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Mazar-i-Sharif (Balkh capital; name; Nowruz; Hairatan bridge)",
+    "url": "https://en.wikipedia.org/wiki/Mazar-i-Sharif"
+   },
+   {
+    "name": "Wikipedia, Blue Mosque, Mazar-i-Sharif (15th century; white pigeons)",
+    "url": "https://en.wikipedia.org/wiki/Blue_Mosque,_Mazar-i-Sharif"
+   },
+   {
+    "name": "Wikipedia, Afghanistan–Uzbekistan Friendship Bridge (Hairatan)",
+    "url": "https://en.wikipedia.org/wiki/Afghanistan%E2%80%93Uzbekistan_Friendship_Bridge"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "نیلی مسجد کا شہر",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"white pigeons flying over a courtyard of a blue tiled mosque\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "نیلی ٹائلوں کی ایک عمارت، اور اس کے صحن میں سینکڑوں سفید کبوتر۔",
+        "hi": "नीली टाइलों की एक इमारत, और उसके सहन में सैकड़ों सफ़ेद कबूतर।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"blue domes above city rooftops, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ شہر اسی عمارت کے گرد بسا ہے۔",
+        "hi": "यह शहर इसी इमारत के गिर्द बसा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a flat city with a blue mosque in the center, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے مزار شریف کی سیر پر۔",
+        "hi": "आज हम चलेंगे मज़ार-ए-शरीफ़ की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "36.70,67.11",
+        "مزار شریف",
+        "AFG",
+        "بلخ@36.76,66.90",
+        "حیرتان@37.22,67.42",
+        "کابل@34.53,69.17"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مزار شریف افغانستان کے شمال میں صوبہ بلخ کا صدر مقام ہے۔",
+        "hi": "मज़ार-ए-शरीफ़ अफ़ग़ानिस्तान के उत्तर में सूबा बल्ख़ का सदर मक़ाम है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"wide street with traffic, people seen from behind\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ ملک کے بڑے شہروں میں سے ایک ہے۔ آبادی کے پکے اعداد نہیں ملتے۔",
+        "hi": "यह मुल्क के बड़े शहरों में से एक है। आबादी के पक्के अदद नहीं मिलते।",
+        "hit": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "روضہ",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"blue tiled shrine entrance, close-up of tile patterns\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شہر کا نام ہی اس کی پہچان ہے: مزار شریف، یعنی ایک مقدس مزار۔",
+        "hi": "शहर का नाम ही उसकी पहचान है: मज़ार-ए-शरीफ़, यानी एक मुक़द्दस मज़ार।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"blue mosque at golden hour, wide shot\", \"people\": false, \"label\": \"Blue Mosque\", \"stamp\": \"15th century\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ نیلی مسجد پندرہویں صدی میں بنی، اور بعد میں کئی بار سنواری گئی۔",
+        "hi": "यह नीली मस्जिद पंद्रहवीं सदी में बनी, और बाद में कई बार सँवारी गई।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"flock of white pigeons on marble paving\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس کے صحن کے سفید کبوتر بہت مشہور ہیں۔",
+        "hi": "इसके सहन के सफ़ेद कबूतर बहुत मशहूर हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "نوروز",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"crowd at a spring festival seen from far behind, flags\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں نوروز، یعنی بہار کا نیا سال، بڑے میلے کے ساتھ منایا جاتا ہے۔",
+        "hi": "यहाँ नौरोज़, यानी बहार का नया साल, बड़े मेले के साथ मनाया जाता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"field of wild red tulips on green hills\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آس پاس کے میدانوں میں بہار میں سرخ گل لالہ کھلتے ہیں۔",
+        "hi": "आस पास के मैदानों में बहार में सुर्ख़ गुल-ए-लाला खिलते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "دریا کی سرحد",
+    "mood": "suspense",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "36.70,67.11",
+        "مزار شریف",
+        "AFG",
+        "بلخ@36.76,66.90",
+        "حیرتان@37.22,67.42",
+        "کابل@34.53,69.17"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شمال میں دریائے آمو کے پار ازبکستان ہے، اور حیرتان میں دونوں کو ایک پل ملاتا ہے۔",
+        "hi": "उत्तर में दरिया-ए-आमू के पार उज़्बेकिस्तान है, और हैरतान में दोनों को एक पुल मिलाता है।",
+        "hit": true
+       },
+       {
+        "ur": "اور مغرب میں قدیم شہر بلخ ہے، جس کی سیر ہم جلد کریں گے۔",
+        "hi": "और मग़रिब में क़दीम शहर बल्ख़ है, जिसकी सैर हम जल्द करेंगे।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ مزار شریف",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"blue mosque at dusk with pigeons\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "نیلی ٹائلیں، سفید کبوتر، اور سرخ گل لالہ۔",
+        "hi": "नीली टाइलें, सफ़ेद कबूतर, और सुर्ख़ गुल-ए-लाला।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"city at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا مزار شریف۔",
+        "hi": "यह था मज़ार-ए-शरीफ़।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 345,
+  "name": {
+   "ur": "مزار شریف",
+   "hi": "मज़ार-ए-शरीफ़"
+  },
+  "category": "Afghanistan",
+  "words": 163,
+  "minutes": 1.3
+ },
  "251": {
   "title": "Mehar ki Sair: Mehndi ka Shehar | میہڑ کی سیر: مہندی کا شہر",
   "title_ur": "میہڑ کی سیر: مہندی کا شہر",
@@ -77909,6 +82963,424 @@
   "category": "Pakistan",
   "words": 176,
   "minutes": 1.4
+ },
+ "367": {
+  "title": "Mehtarlam ki Sair: Ashok ke Katbe | مہترلام کی سیر: اشوک کے کتبے",
+  "title_ur": "مہترلام کی سیر: اشوک کے کتبے",
+  "thumb_ur": "مہترلام",
+  "place": "Mehtar Lam, Afghanistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Mehtar Lam (Laghman capital; rivers)",
+    "url": "https://en.wikipedia.org/wiki/Mehtar_Lam"
+   },
+   {
+    "name": "Wikipedia, Laghman inscriptions (Ashoka, Aramaic)",
+    "url": "https://en.wikipedia.org/wiki/Laghman_inscriptions"
+   },
+   {
+    "name": "Wikipedia, Laghman Province (crops)",
+    "url": "https://en.wikipedia.org/wiki/Laghman_Province"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "اشوک کے کتبے",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"green river valley between rocky mountains, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دریاؤں سے بھری سبز وادی، اور ایک چٹان پر بہت پرانی تحریر۔",
+        "hi": "दरियाओं से भरी सब्ज़ वादी, और एक चट्टान पर बहुत पुरानी तहरीर।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town in a green valley, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے مہترلام کی سیر پر۔",
+        "hi": "आज हम चलेंगे मेहतरलाम की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "34.65,70.21",
+        "مہترلام",
+        "AFG",
+        "جلال آباد@34.44,70.44",
+        "کابل@34.53,69.17",
+        "مانسہرہ@34.33,73.20"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مہترلام افغانستان کے مشرق میں صوبہ لغمان کا صدر مقام ہے۔",
+        "hi": "मेहतरलाम अफ़ग़ानिस्तान के मशरिक़ में सूबा लग़मान का सदर मक़ाम है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"two mountain rivers joining, wide shot\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں علینگار اور علیشنگ کے دریا ملتے ہیں۔ آبادی کے پکے اعداد نہیں ملتے۔",
+        "hi": "यहाँ अलीनगार और अलीशंग के दरिया मिलते हैं। आबादी के पक्के अदद नहीं मिलते।",
+        "hit": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "پرانی تحریر",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient inscription carved on a boulder, close-up\", \"people\": false, \"label\": \"Laghman inscriptions\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "لغمان میں چٹانوں پر شہنشاہ اشوک کے زمانے کے کتبے ملے، آرامی زبان میں۔",
+        "hi": "लग़मान में चट्टानों पर शहंशाह अशोक के ज़माने के कतबे मिले, आरामी ज़बान में।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "34.65,70.21",
+        "مہترلام",
+        "AFG",
+        "جلال آباد@34.44,70.44",
+        "کابل@34.53,69.17",
+        "مانسہرہ@34.33,73.20"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اشوک کے کتبے ہم مانسہرہ میں بھی دیکھ چکے ہیں۔",
+        "hi": "अशोक के कतबे हम मानसेहरा में भी देख चुके हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"rice terraces by a river, farmers seen from a distance\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "لغمان کی وادیوں میں چاول، گنا اور مالٹے اگتے ہیں۔",
+        "hi": "लग़मान की वादियों में चावल, गन्ना और माल्टे उगते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ مہترلام",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"river valley at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سبز وادی، دو دریا، اور پتھر پر لکھی تاریخ۔",
+        "hi": "सब्ज़ वादी, दो दरिया, और पत्थर पर लिखी तारीख़।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا مہترلام۔",
+        "hi": "यह था मेहतरलाम।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 367,
+  "name": {
+   "ur": "مہترلام",
+   "hi": "मेहतरलाम"
+  },
+  "category": "Afghanistan",
+  "words": 91,
+  "minutes": 0.7
+ },
+ "349": {
+  "title": "Maimana ki Sair: Pahaarun ke Daaman mein | میمنہ کی سیر: پہاڑوں کے دامن میں",
+  "title_ur": "میمنہ کی سیر: پہاڑوں کے دامن میں",
+  "thumb_ur": "میمنہ",
+  "place": "Meymaneh, Afghanistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Maymana (Faryab capital; near Turkmenistan; people)",
+    "url": "https://en.wikipedia.org/wiki/Maymana"
+   },
+   {
+    "name": "Wikipedia, Maimana Khanate (18th-19th century; joined Afghanistan)",
+    "url": "https://en.wikipedia.org/wiki/Maimana_Khanate"
+   },
+   {
+    "name": "Wikipedia, Faryab Province (carpet weaving)",
+    "url": "https://en.wikipedia.org/wiki/Faryab_Province"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "پہاڑوں کے دامن میں",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"rolling green hills with wheat fields, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سبز پہاڑیاں، گندم کے کھیت، اور ایک پرانی ریاست کی یاد۔",
+        "hi": "सब्ज़ पहाड़ियाँ, गेहूँ के खेत, और एक पुरानी रियासत की याद।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a small town among hills, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے میمنہ کی سیر پر۔",
+        "hi": "आज हम चलेंगे मैमना की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "35.93,64.77",
+        "میمنہ",
+        "AFG",
+        "شبرغان@36.66,65.74",
+        "اندخوئی@36.93,65.10",
+        "مزار شریف@36.70,67.11"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "میمنہ افغانستان کے شمال مغرب میں صوبہ فاریاب کا صدر مقام ہے۔",
+        "hi": "मैमना अफ़ग़ानिस्तान के उत्तर पश्चिम में सूबा फ़ारयाब का सदर मक़ाम है।"
+       },
+       {
+        "ur": "یہ ترکمانستان کی سرحد سے زیادہ دور نہیں۔",
+        "hi": "यह तुर्कमानिस्तान की सरहद से ज़्यादा दूर नहीं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small bazaar, people seen from behind\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آبادی کے پکے اعداد نہیں ملتے۔",
+        "hi": "आबादी के पक्के अदद नहीं मिलते।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "پرانی ریاست",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old mud brick fort walls on a low hill\", \"people\": false, \"label\": \"Maimana Khanate\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اٹھارویں اور انیسویں صدی میں میمنہ ایک چھوٹی خود مختار ریاست کا مرکز تھا۔",
+        "hi": "अठारहवीं और उन्नीसवीं सदी में मैमना एक छोटी ख़ुद मुख़्तार रियासत का मरकज़ था।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old map on parchment, close-up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیسویں صدی کے آخر میں یہ افغانستان کا حصہ بن گیا۔",
+        "hi": "उन्नीसवीं सदी के आख़िर में यह अफ़ग़ानिस्तान का हिस्सा बन गया।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "لوگ اور ہنر",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"people at a market seen from behind, colourful scarves\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں ازبک، ترکمن اور دوسری قومیں مل کر رہتی ہیں۔",
+        "hi": "यहाँ उज़्बक, तुर्कमन और दूसरी क़ौमें मिल कर रहती हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"hands weaving a red carpet on a loom, close-up\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آس پاس کے دیہات میں قالین بُنے جاتے ہیں۔",
+        "hi": "आस पास के देहात में क़ालीन बुने जाते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ میمنہ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"hills at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سبز پہاڑیاں، اور ایک پرانی ریاست کا شہر۔",
+        "hi": "सब्ज़ पहाड़ियाँ, और एक पुरानी रियासत का शहर।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا میمنہ۔",
+        "hi": "यह था मैमना।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 349,
+  "name": {
+   "ur": "میمنہ",
+   "hi": "मैमना"
+  },
+  "category": "Afghanistan",
+  "words": 100,
+  "minutes": 0.8
  },
  "99": {
   "title": "Mian Channun ki Sair: Buzurg ka Shehar | میاں چنوں کی سیر: بزرگ کا شہر",
@@ -97736,6 +103208,226 @@
   "words": 194,
   "minutes": 1.6
  },
+ "359": {
+  "title": "Pul-e-Khumri ki Sair: Pul ka Shehar | پل خمری کی سیر: پل کا شہر",
+  "title_ur": "پل خمری کی سیر: پل کا شہر",
+  "thumb_ur": "پل خمری",
+  "place": "Pol-e Khomri, Afghanistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Pul-e Khumri (Baghlan capital; river; highway; cement; hydropower)",
+    "url": "https://en.wikipedia.org/wiki/Pul-e_Khumri"
+   },
+   {
+    "name": "Wikipedia, Surkh Kotal",
+    "url": "https://en.wikipedia.org/wiki/Surkh_Kotal"
+   },
+   {
+    "name": "Wikipedia, Salang Tunnel (Kabul to the north)",
+    "url": "https://en.wikipedia.org/wiki/Salang_Tunnel"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "پل کا شہر",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"bridge over a river in a valley with a highway, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک دریا، اس پر ایک پل، اور شمال جنوب کو ملاتی بڑی سڑک۔",
+        "hi": "एक दरिया, उस पर एक पुल, और उत्तर दक्षिण को मिलाती बड़ी सड़क।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old stone bridge over a fast river\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس شہر کا نام ہی ایک پل کے نام پر ہے۔",
+        "hi": "इस शहर का नाम ही एक पुल के नाम पर है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a valley town along a river, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے پل خمری کی سیر پر۔",
+        "hi": "आज हम चलेंगे पुल-ए-ख़ुमरी की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "35.95,68.70",
+        "پل خمری",
+        "AFG",
+        "بغلان@36.14,68.70",
+        "سالنگ@35.32,69.03",
+        "کابل@34.53,69.17"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پل خمری افغانستان کے شمال میں صوبہ بغلان کا صدر مقام ہے، دریائے قندوز کے کنارے۔",
+        "hi": "पुल-ए-ख़ुमरी अफ़ग़ानिस्तान के उत्तर में सूबा बग़लान का सदर मक़ाम है, दरिया-ए-क़ुंदुज़ के किनारे।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town street, people seen from behind\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آبادی کے پکے اعداد نہیں ملتے۔",
+        "hi": "आबादी के पक्के अदद नहीं मिलते।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "بڑی سڑک",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "35.95,68.70",
+        "پل خمری",
+        "AFG",
+        "بغلان@36.14,68.70",
+        "سالنگ@35.32,69.03",
+        "کابل@34.53,69.17"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کابل سے مزار شریف جانے والی سڑک سالنگ سے گزر کر یہیں سے ہو کر جاتی ہے۔",
+        "hi": "काबुल से मज़ार-ए-शरीफ़ जाने वाली सड़क सालंग से गुज़र कर यहीं से हो कर जाती है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"cement factory with silos beside a river\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں سیمنٹ کا ایک بڑا کارخانہ اور دریا پر بجلی گھر بھی ہے۔",
+        "hi": "यहाँ सीमेंट का एक बड़ा कारख़ाना और दरिया पर बिजली घर भी है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "کُشانوں کی یاد",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"terraced ancient temple ruins on a hill\", \"people\": false, \"label\": \"Surkh Kotal\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شہر کے شمال میں سرخ کوتل کے کُشان مندر کے کھنڈر ہیں، جن کا ذکر ہم بغلان میں کر چکے ہیں۔",
+        "hi": "शहर के उत्तर में सुर्ख़ कोतल के कुशान मंदिर के खंडहर हैं, जिनका ज़िक्र हम बग़लान में कर चुके हैं।",
+        "hit": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ پل خمری",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"river valley at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دریا، پل، اور شمال کی طرف جاتی سڑک۔",
+        "hi": "दरिया, पुल, और उत्तर की तरफ़ जाती सड़क।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا پل خمری۔",
+        "hi": "यह था पुल-ए-ख़ुमरी।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 359,
+  "name": {
+   "ur": "پل خمری",
+   "hi": "पुल-ए-ख़ुमरी"
+  },
+  "category": "Afghanistan",
+  "words": 118,
+  "minutes": 0.9
+ },
  "193": {
   "title": "Qabula ki Sair: Lok Kahaniyon ki Sarzameen | قبولہ کی سیر: لوک کہانیوں کی سرزمین",
   "title_ur": "قبولہ کی سیر: لوک کہانیوں کی سرزمین",
@@ -98328,6 +104020,363 @@
   "category": "Pakistan",
   "words": 269,
   "minutes": 2.2
+ },
+ "373": {
+  "title": "Qala-e-Naw ki Sair: Piste ke Jangal | قلعہ نو کی سیر: پستے کے جنگل",
+  "title_ur": "قلعہ نو کی سیر: پستے کے جنگل",
+  "thumb_ur": "قلعہ نو",
+  "place": "Qala i Naw, Afghanistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Qala i Naw (Badghis capital)",
+    "url": "https://en.wikipedia.org/wiki/Qala_i_Naw"
+   },
+   {
+    "name": "Wikipedia, Badghis Province (pistachio woodlands)",
+    "url": "https://en.wikipedia.org/wiki/Badghis_Province"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "پستے کے جنگل",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"wild pistachio trees scattered on rolling green hills, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سبز پہاڑیاں، اور ان پر دور دور تک پھیلے جنگلی پستے کے درخت۔",
+        "hi": "सब्ज़ पहाड़ियाँ, और उन पर दूर दूर तक फैले जंगली पिस्ते के दरख़्त।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a small town among hills, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے قلعہ نو کی سیر پر۔",
+        "hi": "आज हम चलेंगे क़िला-ए-नौ की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "34.98,63.13",
+        "قلعہ نو",
+        "AFG",
+        "ہرات@34.35,62.20",
+        "میمنہ@35.93,64.77",
+        "چغچران@34.52,65.25"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "قلعہ نو افغانستان کے شمال مغرب میں صوبہ بادغیس کا صدر مقام ہے، ترکمانستان کی طرف۔",
+        "hi": "क़िला-ए-नौ अफ़ग़ानिस्तान के उत्तर पश्चिम में सूबा बादग़ीस का सदर मक़ाम है, तुर्कमानिस्तान की तरफ़।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small bazaar, people seen from behind\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ ایک چھوٹا شہر ہے، اور اس کی آبادی کے پکے اعداد نہیں ملتے۔",
+        "hi": "यह एक छोटा शहर है, और इसकी आबादी के पक्के अदद नहीं मिलते।",
+        "hit": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "پستے",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ripe pistachio clusters on a branch, close-up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بادغیس اپنے جنگلی پستے کے درختوں کے لیے مشہور ہے۔",
+        "hi": "बादग़ीस अपने जंगली पिस्ते के दरख़्तों के लिए मशहूर है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"people picking nuts from trees seen from far behind\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پستے کے موسم میں دیہات کے لوگ جنگلوں سے پستہ چن کر لاتے ہیں۔",
+        "hi": "पिस्ते के मौसम में देहात के लोग जंगलों से पिस्ता चुन कर लाते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ قلعہ نو",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"hills at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سبز پہاڑیاں، اور پستے کے جنگل۔",
+        "hi": "सब्ज़ पहाड़ियाँ, और पिस्ते के जंगल।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا قلعہ نو۔",
+        "hi": "यह था क़िला-ए-नौ।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 373,
+  "name": {
+   "ur": "قلعہ نو",
+   "hi": "क़िला-ए-नौ"
+  },
+  "category": "Afghanistan",
+  "words": 86,
+  "minutes": 0.7
+ },
+ "370": {
+  "title": "Qalat ki Sair: Pahaari par Qila | قلات کی سیر: پہاڑی پر قلعہ",
+  "title_ur": "قلات کی سیر: پہاڑی پر قلعہ",
+  "thumb_ur": "قلات",
+  "place": "Qalat, Afghanistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Qalat, Zabul (Zabul capital; fortress; highway)",
+    "url": "https://en.wikipedia.org/wiki/Qalat,_Zabul"
+   },
+   {
+    "name": "Wikipedia, Zabul Province",
+    "url": "https://en.wikipedia.org/wiki/Zabul_Province"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "پہاڑی پر قلعہ",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old mud fortress on a high mound above a highway, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک اونچے ٹیلے پر مٹی کا پرانا قلعہ، اور نیچے کابل قندھار شاہراہ۔",
+        "hi": "एक ऊँचे टीले पर मिट्टी का पुराना क़िला, और नीचे काबुल कंधार शाहराह।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a small town among hills, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے قلات کی سیر پر۔",
+        "hi": "आज हम चलेंगे क़लात की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.11,66.90",
+        "قلات",
+        "AFG",
+        "قندھار@31.61,65.70",
+        "غزنی@33.55,68.42",
+        "کابل@34.53,69.17"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "قلات افغانستان کے جنوب میں صوبہ زابل کا صدر مقام ہے، قندھار اور غزنی کے بیچ۔",
+        "hi": "क़लात अफ़ग़ानिस्तान के दक्षिण में सूबा ज़ाबुल का सदर मक़ाम है, कंधार और ग़ज़नी के बीच।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small bazaar, people seen from behind\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ ایک چھوٹا شہر ہے، اور اس کی آبادی کے پکے اعداد نہیں ملتے۔",
+        "hi": "यह एक छोटा शहर है, और इसकी आबादी के पक्के अदद नहीं मिलते।",
+        "hit": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "قلعے کا شہر",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"massive mud brick fort walls, wide shot\", \"people\": false, \"label\": \"Qalat fortress\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "قلات کا مطلب ہی قلعہ ہے، اور شہر کے اوپر ایک پرانا قلعہ کھڑا ہے۔",
+        "hi": "क़लात का मतलब ही क़िला है, और शहर के ऊपर एक पुराना क़िला खड़ा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.11,66.90",
+        "قلات",
+        "AFG",
+        "قندھار@31.61,65.70",
+        "غزنی@33.55,68.42",
+        "کابل@34.53,69.17"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ صدیوں سے کابل اور قندھار کے بیچ راستے کی نگرانی کرتا رہا ہے۔",
+        "hi": "यह सदियों से काबुल और कंधार के बीच रास्ते की निगरानी करता रहा है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ قلات",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"hills at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ٹیلے پر قلعہ، اور نیچے جاتی سڑک۔",
+        "hi": "टीले पर क़िला, और नीचे जाती सड़क।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا قلات۔",
+        "hi": "यह था क़लात।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 370,
+  "name": {
+   "ur": "قلات",
+   "hi": "क़लात"
+  },
+  "category": "Afghanistan",
+  "words": 90,
+  "minutes": 0.7
  },
  "139": {
   "title": "Qubo Saeed Khan ki Sair: Pahaaron ke Paas | قبو سعید خان کی سیر: پہاڑوں کے پاس",
@@ -112063,6 +118112,231 @@
   "words": 212,
   "minutes": 1.7
  },
+ "353": {
+  "title": "Sheberghan ki Sair: Sone ka Teela | شبرغان کی سیر: سونے کا ٹیلا",
+  "title_ur": "شبرغان کی سیر: سونے کا ٹیلا",
+  "thumb_ur": "شبرغان",
+  "place": "Sheberghan, Afghanistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Sheberghan (Jowzjan capital; gas fields)",
+    "url": "https://en.wikipedia.org/wiki/Sheberghan"
+   },
+   {
+    "name": "Wikipedia, Tillya Tepe (1978 excavation; about 20,000 gold objects; recovered 2003)",
+    "url": "https://en.wikipedia.org/wiki/Tillya_Tepe"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "سونے کا ٹیلا",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient gold jewelry with turquoise on dark cloth, close-up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو اٹھہتر میں ایک ٹیلے کے نیچے سے سونے کے ہزاروں زیور نکلے۔",
+        "hi": "उन्नीस सौ अठहत्तर में एक टीले के नीचे से सोने के हज़ारों ज़ेवर निकले।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"low dusty mound in a flat plain, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ خزانہ اس شہر کے قریب ملا۔",
+        "hi": "यह ख़ज़ाना इस शहर के क़रीब मिला।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a flat town on a plain, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے شبرغان کی سیر پر۔",
+        "hi": "आज हम चलेंगे शबरग़ान की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "36.66,65.74",
+        "شبرغان",
+        "AFG",
+        "مزار شریف@36.70,67.11",
+        "میمنہ@35.93,64.77",
+        "اندخوئی@36.93,65.10"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شبرغان افغانستان کے شمال میں صوبہ جوزجان کا صدر مقام ہے۔",
+        "hi": "शबरग़ान अफ़ग़ानिस्तान के उत्तर में सूबा जौज़जान का सदर मक़ाम है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town street, people seen from behind\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آبادی کے پکے اعداد نہیں ملتے۔",
+        "hi": "आबादी के पक्के अदद नहीं मिलते।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "طلا تپہ",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"archaeological dig on a mound, tools and brushes\", \"people\": false, \"label\": \"Tillya Tepe\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس جگہ کا نام طلا تپہ ہے، یعنی سونے کا ٹیلا۔",
+        "hi": "इस जगह का नाम तिल्ला तपा है, यानी सोने का टीला।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"golden crown made of thin gold leaves, close-up\", \"people\": false, \"stamp\": \"~20,000\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "قبروں سے بیس ہزار کے قریب سونے کی چیزیں ملیں، جو تقریباً دو ہزار سال پرانی ہیں۔",
+        "hi": "क़ब्रों से बीस हज़ार के क़रीब सोने की चीज़ें मिलीं, जो तक़रीबन दो हज़ार साल पुरानी हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old bank vault door opening, dim light\", \"people\": false, \"stamp\": \"2003\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جنگ کے سالوں میں یہ خزانہ چھپا دیا گیا، اور دو ہزار تین میں دوبارہ سامنے آیا۔",
+        "hi": "जंग के सालों में यह ख़ज़ाना छुपा दिया गया, और दो हज़ार तीन में दोबारा सामने आया।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "گیس کا شہر",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"gas pipelines across a flat plain\", \"people\": false, \"stamp\": \"1960s\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شبرغان کے آس پاس قدرتی گیس کے ذخیرے ہیں، جن پر انیس سو ساٹھ کی دہائی میں کام شروع ہوا۔",
+        "hi": "शबरग़ान के आस पास क़ुदरती गैस के ज़ख़ीरे हैं, जिन पर उन्नीस सौ साठ की दहाई में काम शुरू हुआ।",
+        "hit": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ شبرغان",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"plain at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ٹیلا، اور اس کے نیچے چھپا سونا۔",
+        "hi": "एक टीला, और उसके नीचे छुपा सोना।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا شبرغان۔",
+        "hi": "यह था शबरग़ान।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 353,
+  "name": {
+   "ur": "شبرغان",
+   "hi": "शबरग़ान"
+  },
+  "category": "Afghanistan",
+  "words": 122,
+  "minutes": 1.0
+ },
  "333": {
   "title": "Shehr Sultan ki Sair: Do Daryaon ke Beech | شہر سلطان کی سیر: دو دریاؤں کے بیچ",
   "title_ur": "شہر سلطان کی سیر: دو دریاؤں کے بیچ",
@@ -119865,6 +126139,226 @@
   "words": 309,
   "minutes": 2.5
  },
+ "357": {
+  "title": "Taloqan ki Sair: Yunani Shehar ka Padosi | تالقان کی سیر: یونانی شہر کا پڑوسی",
+  "title_ur": "تالقان کی سیر: یونانی شہر کا پڑوسی",
+  "thumb_ur": "تالقان",
+  "place": "Taloqan, Afghanistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Taloqan (Takhar capital)",
+    "url": "https://en.wikipedia.org/wiki/Taloqan"
+   },
+   {
+    "name": "Wikipedia, Ai-Khanoum (Greek city in Takhar; theatre and gymnasium)",
+    "url": "https://en.wikipedia.org/wiki/Ai-Khanoum"
+   },
+   {
+    "name": "Wikipedia, Takhar Province (agriculture; salt mines)",
+    "url": "https://en.wikipedia.org/wiki/Takhar_Province"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "یونانی شہر کا پڑوسی",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient greek column capitals lying in grass by a river\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دریا کے کنارے پتھر کے ستون، یونانی تھیٹر کی سیڑھیاں، اور ایک بھولا ہوا شہر۔",
+        "hi": "दरिया के किनारे पत्थर के सुतून, यूनानी थिएटर की सीढ़ियाँ, और एक भूला हुआ शहर।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"river plain with low hills, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ کھنڈر اسی صوبے میں ملے۔",
+        "hi": "यह खंडहर इसी सूबे में मिले।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town in a green valley, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے تالقان کی سیر پر۔",
+        "hi": "आज हम चलेंगे तालक़ान की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "36.73,69.54",
+        "تالقان",
+        "AFG",
+        "آئی خانم@37.17,69.41",
+        "قندوز@36.73,68.87",
+        "فیض آباد@37.12,70.58"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "تالقان افغانستان کے شمال مشرق میں صوبہ تخار کا صدر مقام ہے۔",
+        "hi": "तालक़ान अफ़ग़ानिस्तान के उत्तर पूर्व में सूबा तख़ार का सदर मक़ाम है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town market, people seen from behind\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آبادی کے پکے اعداد نہیں ملتے۔",
+        "hi": "आबादी के पक्के अदद नहीं मिलते।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "آئی خانم",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "36.73,69.54",
+        "تالقان",
+        "AFG",
+        "آئی خانم@37.17,69.41",
+        "قندوز@36.73,68.87",
+        "فیض آباد@37.12,70.58"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "تخار میں، دریائے آمو اور کوکچہ کے سنگم پر، آئی خانم کا قدیم یونانی شہر ملا۔",
+        "hi": "तख़ार में, दरिया-ए-आमू और कोकचा के संगम पर, आई ख़ानम का क़दीम यूनानी शहर मिला।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ruins of a stone amphitheater on a hillside\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ سکندر کے بعد کے یونانی حکمرانوں کا شہر تھا، جس میں تھیٹر اور ورزش گاہ بھی تھی۔",
+        "hi": "यह सिकंदर के बाद के यूनानी हुक्मरानों का शहर था, जिसमें थिएटर और वरज़िश गाह भी थी।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "کھیت اور نمک",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"green fields with poplar trees, farmers seen from a distance\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "تالقان کے آس پاس کھیتی ہوتی ہے، اور صوبے کے پہاڑوں میں نمک کی کانیں ہیں۔",
+        "hi": "तालक़ान के आस पास खेती होती है, और सूबे के पहाड़ों में नमक की कानें हैं।",
+        "hit": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ تالقان",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"valley at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سبز وادی، اور پاس ہی ایک بھولا ہوا یونانی شہر۔",
+        "hi": "सब्ज़ वादी, और पास ही एक भूला हुआ यूनानी शहर।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا تالقان۔",
+        "hi": "यह था तालक़ान।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 357,
+  "name": {
+   "ur": "تالقان",
+   "hi": "तालक़ान"
+  },
+  "category": "Afghanistan",
+  "words": 110,
+  "minutes": 0.9
+ },
  "226": {
   "title": "Tandlianwala ki Sair: Mandi se Tehsil tak | تاندلیانوالہ کی سیر: منڈی سے تحصیل تک",
   "title_ur": "تاندلیانوالہ کی سیر: منڈی سے تحصیل تک",
@@ -122476,6 +128970,187 @@
   "category": "Pakistan",
   "words": 197,
   "minutes": 1.6
+ },
+ "371": {
+  "title": "Tarin Kot ki Sair: Uruzgan ki Wadi | ترین کوٹ کی سیر: ارزگان کی وادی",
+  "title_ur": "ترین کوٹ کی سیر: ارزگان کی وادی",
+  "thumb_ur": "ترین کوٹ",
+  "place": "Tarin Kowt, Afghanistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Tarinkot (Uruzgan capital)",
+    "url": "https://en.wikipedia.org/wiki/Tarinkot"
+   },
+   {
+    "name": "Wikipedia, Uruzgan Province (mountains; farming)",
+    "url": "https://en.wikipedia.org/wiki/Uruzgan_Province"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "ارزگان کی وادی",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town in a green valley between high mountains, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اونچے پہاڑوں کے بیچ ایک سبز وادی، اور اس میں ایک چھوٹا شہر۔",
+        "hi": "ऊँचे पहाड़ों के बीच एक सब्ज़ वादी, और उसमें एक छोटा शहर।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a small town among hills, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے ترین کوٹ کی سیر پر۔",
+        "hi": "आज हम चलेंगे तरीन कोट की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.63,65.87",
+        "ترین کوٹ",
+        "AFG",
+        "قندھار@31.61,65.70",
+        "قلات@32.11,66.90",
+        "لشکر گاہ@31.58,64.36"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ترین کوٹ افغانستان کے بیچ جنوب میں صوبہ ارزگان کا صدر مقام ہے۔",
+        "hi": "तरीन कोट अफ़ग़ानिस्तान के बीच दक्षिण में सूबा उरुज़गान का सदर मक़ाम है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small bazaar, people seen from behind\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ ایک چھوٹا شہر ہے، اور اس کی آبادی کے پکے اعداد نہیں ملتے۔",
+        "hi": "यह एक छोटा शहर है, और इसकी आबादी के पक्के अदद नहीं मिलते।",
+        "hit": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "پہاڑی زندگی",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"fields along a river in a mountain valley, farmers seen from a distance\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ارزگان پہاڑی صوبہ ہے، اور اس کی وادیوں میں دریاؤں کے کنارے کھیتی ہوتی ہے۔",
+        "hi": "उरुज़गान पहाड़ी सूबा है, और इसकी वादियों में दरियाओं के किनारे खेती होती है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.63,65.87",
+        "ترین کوٹ",
+        "AFG",
+        "قندھار@31.61,65.70",
+        "قلات@32.11,66.90",
+        "لشکر گاہ@31.58,64.36"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ قندھار کے شمال میں ہے، جس کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "यह कंधार के उत्तर में है, जिसकी सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ ترین کوٹ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"hills at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پہاڑ، وادی، اور دریا کے کنارے کھیت۔",
+        "hi": "पहाड़, वादी, और दरिया के किनारे खेत।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا ترین کوٹ۔",
+        "hi": "यह था तरीन कोट।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 371,
+  "name": {
+   "ur": "ترین کوٹ",
+   "hi": "तरीन कोट"
+  },
+  "category": "Afghanistan",
+  "words": 89,
+  "minutes": 0.7
  },
  "118": {
   "title": "Taunsa Sharif ki Sair: Mazar aur Barrage | تونسہ شریف کی سیر: مزار اور بیراج",
@@ -129516,6 +136191,406 @@
   "category": "Pakistan",
   "words": 177,
   "minutes": 1.4
+ },
+ "361": {
+  "title": "Zaranj ki Sair: Seestan ka Shehar | زرنج کی سیر: سیستان کا شہر",
+  "title_ur": "زرنج کی سیر: سیستان کا شہر",
+  "thumb_ur": "زرنج",
+  "place": "Zaranj, Afghanistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Zaranj (Nimruz capital; history; border with Iran)",
+    "url": "https://en.wikipedia.org/wiki/Zaranj"
+   },
+   {
+    "name": "Wikipedia, Zaranj–Delaram Highway (2009)",
+    "url": "https://en.wikipedia.org/wiki/Zaranj%E2%80%93Delaram_Highway"
+   },
+   {
+    "name": "Wikipedia, Hamun Lake (Helmand ends here)",
+    "url": "https://en.wikipedia.org/wiki/Hamun_Lake"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "سیستان کا شہر",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"dust storm over a flat desert town, hazy sun\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ریت کے طوفان، ایک بہت پرانی سرزمین، اور سرحد کے اس پار ایران۔",
+        "hi": "रेत के तूफ़ान, एक बहुत पुरानी सरज़मीन, और सरहद के उस पार ईरान।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a desert border town, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے زرنج کی سیر پر۔",
+        "hi": "आज हम चलेंगे ज़रंज की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.96,61.86",
+        "زرنج",
+        "AFG",
+        "دلارام@32.16,63.42",
+        "لشکر گاہ@31.58,64.36",
+        "فراہ@32.37,62.11"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "زرنج افغانستان کے جنوب مغرب میں صوبہ نیمروز کا صدر مقام ہے، بالکل ایران کی سرحد پر۔",
+        "hi": "ज़रंज अफ़ग़ानिस्तान के दक्षिण पश्चिम में सूबा नीमरोज़ का सदर मक़ाम है, बिल्कुल ईरान की सरहद पर।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"dusty market, people seen from behind\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آبادی کے پکے اعداد نہیں ملتے۔",
+        "hi": "आबादी के पक्के अदद नहीं मिलते।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "پرانا نام",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient ruined mud cities in a desert\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "زرنج بہت پرانا نام ہے۔ صدیوں پہلے یہ سیستان کے علاقے کا مرکزی شہر تھا۔",
+        "hi": "ज़रंज बहुत पुराना नाम है। सदियों पहले यह सीस्तान के इलाक़े का मरकज़ी शहर था।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"shallow lake with reeds in a desert\", \"people\": false, \"label\": \"Hamun lakes\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دریائے ہلمند کا پانی اسی علاقے میں ہامون جھیلوں میں جا کر ختم ہوتا ہے۔",
+        "hi": "दरिया-ए-हेलमंद का पानी इसी इलाक़े में हामून झीलों में जा कर ख़त्म होता है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "نئی سڑک",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.96,61.86",
+        "زرنج",
+        "AFG",
+        "دلارام@32.16,63.42",
+        "لشکر گاہ@31.58,64.36",
+        "فراہ@32.37,62.11"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار نو میں زرنج سے دلارام تک ایک نئی سڑک بنی، جو اسے ملک کی بڑی شاہراہ سے ملاتی ہے۔",
+        "hi": "दो हज़ार नौ में ज़रंज से दिलाराम तक एक नई सड़क बनी, जो इसे मुल्क की बड़ी शाहराह से मिलाती है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"trucks on a desert highway\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی لیے یہ سرحدی تجارت کا ایک اہم شہر ہے۔",
+        "hi": "इसी लिए यह सरहदी तिजारत का एक अहम शहर है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ زرنج",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"desert at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "صحرا، جھیلیں، اور سرحد کا شہر۔",
+        "hi": "सहरा, झीलें, और सरहद का शहर।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"border town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا زرنج۔",
+        "hi": "यह था ज़रंज।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 361,
+  "name": {
+   "ur": "زرنج",
+   "hi": "ज़रंज"
+  },
+  "category": "Afghanistan",
+  "words": 114,
+  "minutes": 0.9
+ },
+ "369": {
+  "title": "Sharana ki Sair: Paktika ka Markaz | شرنہ کی سیر: پکتیکا کا مرکز",
+  "title_ur": "شرنہ کی سیر: پکتیکا کا مرکز",
+  "thumb_ur": "شرنہ",
+  "place": "Zareh Sharan, Afghanistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Sharana (Paktika capital)",
+    "url": "https://en.wikipedia.org/wiki/Sharana"
+   },
+   {
+    "name": "Wikipedia, Paktika Province (border with Pakistan; livelihoods)",
+    "url": "https://en.wikipedia.org/wiki/Paktika_Province"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "پکتیکا کا مرکز",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"dry hills around an open plain with a small town, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "خشک پہاڑیوں کے بیچ ایک کھلا میدان، اور اس پر ایک چھوٹا شہر۔",
+        "hi": "ख़ुश्क पहाड़ियों के बीच एक खुला मैदान, और उस पर एक छोटा शहर।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a small town among hills, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے شرنہ کی سیر پر۔",
+        "hi": "आज हम चलेंगे शरना की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "33.14,68.79",
+        "شرنہ",
+        "AFG",
+        "غزنی@33.55,68.42",
+        "گردیز@33.60,69.22",
+        "وانا@32.30,69.57"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شرنہ، جسے زڑہ شرن بھی کہتے ہیں، افغانستان کے جنوب مشرق میں صوبہ پکتیکا کا صدر مقام ہے۔",
+        "hi": "शरना, जिसे ज़ड़ा शरन भी कहते हैं, अफ़ग़ानिस्तान के दक्षिण पूर्व में सूबा पकतीका का सदर मक़ाम है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small bazaar, people seen from behind\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ ایک چھوٹا شہر ہے، اور اس کی آبادی کے پکے اعداد نہیں ملتے۔",
+        "hi": "यह एक छोटा शहर है, और इसकी आबादी के पक्के अदद नहीं मिलते।",
+        "hit": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "پہاڑی صوبہ",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "33.14,68.79",
+        "شرنہ",
+        "AFG",
+        "غزنی@33.55,68.42",
+        "گردیز@33.60,69.22",
+        "وانا@32.30,69.57"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پکتیکا کی مشرقی سرحد پاکستان سے ملتی ہے، اور اس کا بڑا حصہ پہاڑی اور خشک ہے۔",
+        "hi": "पकतीका की मशरिक़ी सरहद पाकिस्तान से मिलती है, और इसका बड़ा हिस्सा पहाड़ी और ख़ुश्क है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"goats on a dry hillside, herder seen from far behind\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کے لوگ زیادہ تر کھیتی اور مویشی پال کر گزارا کرتے ہیں۔",
+        "hi": "यहाँ के लोग ज़्यादातर खेती और मवेशी पाल कर गुज़ारा करते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ شرنہ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"hills at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "خشک پہاڑیاں، اور ایک کھلا میدان۔",
+        "hi": "ख़ुश्क पहाड़ियाँ, और एक खुला मैदान।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا شرنہ۔",
+        "hi": "यह था शरना।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 369,
+  "name": {
+   "ur": "شرنہ",
+   "hi": "शरना"
+  },
+  "category": "Afghanistan",
+  "words": 92,
+  "minutes": 0.7
  },
  "38": {
   "title": "Zhob ki Sair: Chilghoze ke Jangal | ژوب کی سیر: چلغوزے کے جنگل",

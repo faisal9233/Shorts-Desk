@@ -1,0 +1,191 @@
+{
+ "title": "Mehtarlam ki Sair: Ashok ke Katbe | مہترلام کی سیر: اشوک کے کتبے",
+ "title_ur": "مہترلام کی سیر: اشوک کے کتبے",
+ "thumb_ur": "مہترلام",
+ "place": "Mehtar Lam, Afghanistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Mehtar Lam (Laghman capital; rivers)",
+   "url": "https://en.wikipedia.org/wiki/Mehtar_Lam"
+  },
+  {
+   "name": "Wikipedia, Laghman inscriptions (Ashoka, Aramaic)",
+   "url": "https://en.wikipedia.org/wiki/Laghman_inscriptions"
+  },
+  {
+   "name": "Wikipedia, Laghman Province (crops)",
+   "url": "https://en.wikipedia.org/wiki/Laghman_Province"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "اشوک کے کتبے",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green river valley between rocky mountains, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دریاؤں سے بھری سبز وادی، اور ایک چٹان پر بہت پرانی تحریر۔",
+       "hi": "दरियाओं से भरी सब्ज़ वादी, और एक चट्टान पर बहुत पुरानी तहरीर।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town in a green valley, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے مہترلام کی سیر پر۔",
+       "hi": "आज हम चलेंगे मेहतरलाम की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.65,70.21",
+       "مہترلام",
+       "AFG",
+       "جلال آباد@34.44,70.44",
+       "کابل@34.53,69.17",
+       "مانسہرہ@34.33,73.20"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مہترلام افغانستان کے مشرق میں صوبہ لغمان کا صدر مقام ہے۔",
+       "hi": "मेहतरलाम अफ़ग़ानिस्तान के मशरिक़ में सूबा लग़मान का सदर मक़ाम है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"two mountain rivers joining, wide shot\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں علینگار اور علیشنگ کے دریا ملتے ہیں۔ آبادی کے پکے اعداد نہیں ملتے۔",
+       "hi": "यहाँ अलीनगार और अलीशंग के दरिया मिलते हैं। आबादी के पक्के अदद नहीं मिलते।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پرانی تحریر",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient inscription carved on a boulder, close-up\", \"people\": false, \"label\": \"Laghman inscriptions\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لغمان میں چٹانوں پر شہنشاہ اشوک کے زمانے کے کتبے ملے، آرامی زبان میں۔",
+       "hi": "लग़मान में चट्टानों पर शहंशाह अशोक के ज़माने के कतबे मिले, आरामी ज़बान में।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.65,70.21",
+       "مہترلام",
+       "AFG",
+       "جلال آباد@34.44,70.44",
+       "کابل@34.53,69.17",
+       "مانسہرہ@34.33,73.20"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اشوک کے کتبے ہم مانسہرہ میں بھی دیکھ چکے ہیں۔",
+       "hi": "अशोक के कतबे हम मानसेहरा में भी देख चुके हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rice terraces by a river, farmers seen from a distance\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لغمان کی وادیوں میں چاول، گنا اور مالٹے اگتے ہیں۔",
+       "hi": "लग़मान की वादियों में चावल, गन्ना और माल्टे उगते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ مہترلام",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"river valley at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سبز وادی، دو دریا، اور پتھر پر لکھی تاریخ۔",
+       "hi": "सब्ज़ वादी, दो दरिया, और पत्थर पर लिखी तारीख़।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا مہترلام۔",
+       "hi": "यह था मेहतरलाम।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

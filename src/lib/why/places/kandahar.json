@@ -1,0 +1,294 @@
+{
+ "title": "Kandahar ki Sair: Anaar ka Shehar | قندھار کی سیر: انار کا شہر",
+ "title_ur": "قندھار کی سیر: انار کا شہر",
+ "thumb_ur": "قندھار",
+ "place": "Kandahar, Afghanistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Kandahar (second-largest city; founding; Durrani capital 1747; pomegranates)",
+   "url": "https://en.wikipedia.org/wiki/Kandahar"
+  },
+  {
+   "name": "Wikipedia, Chilzina (forty steps; Babur's inscription)",
+   "url": "https://en.wikipedia.org/wiki/Chilzina"
+  },
+  {
+   "name": "Wikipedia, Durrani Empire (founded 1747; Kandahar its first capital; founder's mausoleum)",
+   "url": "https://en.wikipedia.org/wiki/Durrani_Empire"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "انار کا شہر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"red pomegranates split open on a wooden table, warm light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سرخ انار، پرانی چٹانوں میں کھدی سیڑھیاں، اور ایک بادشاہ کا نیلا گنبد۔",
+       "hi": "सुर्ख़ अनार, पुरानी चट्टानों में खुदी सीढ़ियाँ, और एक बादशाह का नीला गुंबद।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old desert city at sunrise, dusty haze\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ شہر کبھی ایک بڑی سلطنت کا دارالحکومت تھا۔",
+       "hi": "यह शहर कभी एक बड़ी सल्तनत का दारुल हुकूमत था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a desert city with mountains behind, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے قندھار کی سیر پر۔",
+       "hi": "आज हम चलेंगे कंधार की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.61,65.70",
+       "قندھار",
+       "AFG",
+       "کابل@34.53,69.17",
+       "چمن@30.92,66.45",
+       "کوئٹہ@30.18,67.00"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "قندھار افغانستان کے جنوب میں ہے، اور ملک کا دوسرا سب سے بڑا شہر ہے۔",
+       "hi": "कंधार अफ़ग़ानिस्तान के दक्षिण में है, और मुल्क का दूसरा सबसे बड़ा शहर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy bazaar street, people seen from behind\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آبادی کے پکے اعداد نہیں ملتے، اس لیے ہم کوئی عدد نہیں بتا رہے۔",
+       "hi": "आबादी के पक्के अदद नहीं मिलते, इसलिए हम कोई अदद नहीं बता रहे।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "بہت پرانا شہر",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient mud brick ruins on a hill, dusk\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کئی مورخین کے مطابق سکندرِ اعظم کے زمانے میں یہاں ایک شہر بسایا گیا تھا۔",
+       "hi": "कई मुवर्रिख़ीन के मुताबिक़ सिकंदर-ए-आज़म के ज़माने में यहाँ एक शहर बसाया गया था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"steep steps carved into a rocky cliff\", \"people\": false, \"label\": \"Chilzina\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پرانے شہر کے پاس ایک چٹان میں چالیس سیڑھیاں کھدی ہیں، جنہیں چہل زینہ کہتے ہیں۔",
+       "hi": "पुराने शहर के पास एक चट्टान में चालीस सीढ़ियाँ खुदी हैं, जिन्हें चहल ज़ीना कहते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"persian inscription carved in rock, close-up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سب سے اوپر بادشاہ بابر کی کھدوائی ہوئی ایک تحریر ہے۔",
+       "hi": "सबसे ऊपर बादशाह बाबर की खुदवाई हुई एक तहरीर है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "درانی سلطنت",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old city walls with a gate, golden hour\", \"people\": false, \"stamp\": \"1747\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سترہ سو سینتالیس میں درانی سلطنت کے بانی نے قندھار کو اپنی سلطنت کا دارالحکومت بنایا۔",
+       "hi": "सत्रह सौ सैंतालीस में दुर्रानी सल्तनत के बानी ने कंधार को अपनी सल्तनत का दारुल हुकूमत बनाया।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"octagonal mausoleum with a blue tiled dome\", \"people\": false, \"label\": \"Durrani mausoleum\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ان کا مقبرہ آج بھی شہر کے بیچ میں ہے، نیلے گنبد کے ساتھ۔",
+       "hi": "उनका मक़बरा आज भी शहर के बीच में है, नीले गुंबद के साथ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.61,65.70",
+       "قندھار",
+       "AFG",
+       "کابل@34.53,69.17",
+       "چمن@30.92,66.45",
+       "کوئٹہ@30.18,67.00"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بعد میں دارالحکومت کابل منتقل ہو گیا۔",
+       "hi": "बाद में दारुल हुकूमत काबुल मुंतक़िल हो गया।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "باغ اور راستے",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"pomegranate orchard, ripe fruit on branches\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "قندھار کے انار دور دور تک مشہور ہیں۔",
+       "hi": "कंधार के अनार दूर दूर तक मशहूर हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.61,65.70",
+       "قندھار",
+       "AFG",
+       "کابل@34.53,69.17",
+       "چمن@30.92,66.45",
+       "کوئٹہ@30.18,67.00"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں سے سڑک سپین بولدک اور چمن کے راستے کوئٹہ تک جاتی ہے، جن کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "यहाँ से सड़क स्पिन बोल्दक और चमन के रास्ते क्वेटा तक जाती है, जिनकी सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ قندھار",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"desert city at dusk\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اناروں کے باغ، پرانی سیڑھیاں، اور ایک سلطنت کی یادیں۔",
+       "hi": "अनारों के बाग़, पुरानी सीढ़ियाँ, और एक सल्तनत की यादें।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"city skyline at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا قندھار۔",
+       "hi": "यह था कंधार।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

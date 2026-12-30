@@ -1,0 +1,168 @@
+{
+ "title": "Qala-e-Naw ki Sair: Piste ke Jangal | قلعہ نو کی سیر: پستے کے جنگل",
+ "title_ur": "قلعہ نو کی سیر: پستے کے جنگل",
+ "thumb_ur": "قلعہ نو",
+ "place": "Qala i Naw, Afghanistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Qala i Naw (Badghis capital)",
+   "url": "https://en.wikipedia.org/wiki/Qala_i_Naw"
+  },
+  {
+   "name": "Wikipedia, Badghis Province (pistachio woodlands)",
+   "url": "https://en.wikipedia.org/wiki/Badghis_Province"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "پستے کے جنگل",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"wild pistachio trees scattered on rolling green hills, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سبز پہاڑیاں، اور ان پر دور دور تک پھیلے جنگلی پستے کے درخت۔",
+       "hi": "सब्ज़ पहाड़ियाँ, और उन पर दूर दूर तक फैले जंगली पिस्ते के दरख़्त।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a small town among hills, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے قلعہ نو کی سیر پر۔",
+       "hi": "आज हम चलेंगे क़िला-ए-नौ की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.98,63.13",
+       "قلعہ نو",
+       "AFG",
+       "ہرات@34.35,62.20",
+       "میمنہ@35.93,64.77",
+       "چغچران@34.52,65.25"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "قلعہ نو افغانستان کے شمال مغرب میں صوبہ بادغیس کا صدر مقام ہے، ترکمانستان کی طرف۔",
+       "hi": "क़िला-ए-नौ अफ़ग़ानिस्तान के उत्तर पश्चिम में सूबा बादग़ीस का सदर मक़ाम है, तुर्कमानिस्तान की तरफ़।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small bazaar, people seen from behind\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ ایک چھوٹا شہر ہے، اور اس کی آبادی کے پکے اعداد نہیں ملتے۔",
+       "hi": "यह एक छोटा शहर है, और इसकी आबादी के पक्के अदद नहीं मिलते।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پستے",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ripe pistachio clusters on a branch, close-up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بادغیس اپنے جنگلی پستے کے درختوں کے لیے مشہور ہے۔",
+       "hi": "बादग़ीस अपने जंगली पिस्ते के दरख़्तों के लिए मशहूर है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"people picking nuts from trees seen from far behind\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پستے کے موسم میں دیہات کے لوگ جنگلوں سے پستہ چن کر لاتے ہیں۔",
+       "hi": "पिस्ते के मौसम में देहात के लोग जंगलों से पिस्ता चुन कर लाते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ قلعہ نو",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hills at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سبز پہاڑیاں، اور پستے کے جنگل۔",
+       "hi": "सब्ज़ पहाड़ियाँ, और पिस्ते के जंगल।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا قلعہ نو۔",
+       "hi": "यह था क़िला-ए-नौ।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

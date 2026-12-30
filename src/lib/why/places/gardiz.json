@@ -1,0 +1,208 @@
+{
+ "title": "Gardez ki Sair: Oonchi Wadi | گردیز کی سیر: اونچی وادی",
+ "title_ur": "گردیز کی سیر: اونچی وادی",
+ "thumb_ur": "گردیز",
+ "place": "Gardiz, Afghanistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Gardez (Paktia capital; elevation; fortress)",
+   "url": "https://en.wikipedia.org/wiki/Gardez"
+  },
+  {
+   "name": "Wikipedia, Paktia Province (agriculture)",
+   "url": "https://en.wikipedia.org/wiki/Paktia_Province"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "اونچی وادی",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old mud fort on a mound in a high mountain valley, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سرد ہوا، اونچے پہاڑ، اور ایک ٹیلے پر مٹی کا پرانا قلعہ۔",
+       "hi": "सर्द हवा, ऊँचे पहाड़, और एक टीले पर मिट्टी का पुराना क़िला।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a highland town, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے گردیز کی سیر پر۔",
+       "hi": "आज हम चलेंगे गर्देज़ की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "33.60,69.22",
+       "گردیز",
+       "AFG",
+       "کابل@34.53,69.17",
+       "غزنی@33.55,68.42",
+       "خوست@33.34,69.92"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گردیز افغانستان کے مشرق میں صوبہ پکتیا کا صدر مقام ہے۔",
+       "hi": "गर्देज़ अफ़ग़ानिस्तान के मशरिक़ में सूबा पकतिया का सदर मक़ाम है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"snow covered fields and mud houses\", \"people\": false, \"stamp\": \"~2,300 m\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ سمندر سے تقریباً دو ہزار تین سو میٹر کی اونچائی پر ہے، اس لیے سردیاں بہت سخت ہوتی ہیں۔",
+       "hi": "यह समंदर से तक़रीबन दो हज़ार तीन सौ मीटर की ऊँचाई पर है, इसलिए सर्दियाँ बहुत सख़्त होती हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town street, people seen from behind\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آبادی کے پکے اعداد نہیں ملتے۔",
+       "hi": "आबादी के पक्के अदद नहीं मिलते।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "بالا حصار",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"large mud brick fortress with towers\", \"people\": false, \"label\": \"Bala Hissar\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر کے بیچ میں ایک پرانا قلعہ ہے، جسے یہاں بھی بالا حصار کہتے ہیں۔",
+       "hi": "शहर के बीच में एक पुराना क़िला है, जिसे यहाँ भी बाला हिसार कहते हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "33.60,69.22",
+       "گردیز",
+       "AFG",
+       "کابل@34.53,69.17",
+       "غزنی@33.55,68.42",
+       "خوست@33.34,69.92"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گردیز صدیوں سے کابل اور جنوب کے علاقوں کے بیچ راستے پر رہا ہے۔",
+       "hi": "गर्देज़ सदियों से काबुल और दक्षिण के इलाक़ों के बीच रास्ते पर रहा है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پہاڑی زندگی",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"terraced fields below mountains, farmers seen from a distance\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آس پاس کے دیہات میں گندم، آلو اور پھل اگائے جاتے ہیں۔",
+       "hi": "आस पास के देहात में गेहूँ, आलू और फल उगाए जाते हैं।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ گردیز",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountains at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سرد ہوا، اونچے پہاڑ، اور پرانا قلعہ۔",
+       "hi": "सर्द हवा, ऊँचे पहाड़, और पुराना क़िला।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"highland town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا گردیز۔",
+       "hi": "यह था गर्देज़।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

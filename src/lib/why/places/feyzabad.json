@@ -1,0 +1,241 @@
+{
+ "title": "Faizabad ki Sair: Neele Pathar ki Wadi | فیض آباد کی سیر: نیلے پتھر کی وادی",
+ "title_ur": "فیض آباد کی سیر: نیلے پتھر کی وادی",
+ "thumb_ur": "فیض آباد",
+ "place": "Feyzabad, Afghanistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Fayzabad, Badakhshan (province capital; Kokcha River)",
+   "url": "https://en.wikipedia.org/wiki/Fayzabad,_Badakhshan"
+  },
+  {
+   "name": "Wikipedia, Sar-i Sang (lapis lazuli mines; trade to Egypt)",
+   "url": "https://en.wikipedia.org/wiki/Sar-i_Sang"
+  },
+  {
+   "name": "Wikipedia, Wakhan Corridor",
+   "url": "https://en.wikipedia.org/wiki/Wakhan_Corridor"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "نیلے پتھر کی وادی",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"deep blue lapis lazuli stone with gold flecks, close-up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گہرا نیلا پتھر، جس پر سونے جیسے ذرے چمکتے ہیں۔",
+       "hi": "गहरा नीला पत्थर, जिस पर सोने जैसे ज़र्रे चमकते हैं।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"steep rocky mountains above a river, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ہزاروں سال سے یہ پتھر اسی علاقے کے پہاڑوں سے نکل رہا ہے۔",
+       "hi": "हज़ारों साल से यह पत्थर इसी इलाक़े के पहाड़ों से निकल रहा है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town in a narrow mountain valley, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے فیض آباد کی سیر پر۔",
+       "hi": "आज हम चलेंगे फ़ैज़ाबाद की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "37.12,70.58",
+       "فیض آباد",
+       "AFG",
+       "تالقان@36.73,69.54",
+       "سرِ سنگ@36.21,70.79",
+       "اشکاشم@36.71,71.57"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "فیض آباد افغانستان کے شمال مشرق میں صوبہ بدخشاں کا صدر مقام ہے۔",
+       "hi": "फ़ैज़ाबाद अफ़ग़ानिस्तान के उत्तर पूर्व में सूबा बदख़्शाँ का सदर मक़ाम है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"turquoise river through a rocky gorge\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر دریائے کوکچہ کے کنارے بسا ہے۔",
+       "hi": "शहर दरिया-ए-कोकचा के किनारे बसा है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountain town street, people seen from behind\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آبادی کے پکے اعداد نہیں ملتے۔",
+       "hi": "आबादी के पक्के अदद नहीं मिलते।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "لاجورد",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mine entrance in a mountainside\", \"people\": false, \"label\": \"Sar-e Sang\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کوکچہ کی وادی میں سرِ سنگ کی کانیں ہیں، جہاں سے لاجورد نکلتا ہے۔",
+       "hi": "कोकचा की वादी में सर-ए-संग की कानें हैं, जहाँ से लाजवर्द निकलता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient egyptian jewelry with blue stones, close-up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہی نیلا پتھر قدیم مصر تک پہنچا تھا۔",
+       "hi": "यही नीला पत्थर क़दीम मिस्र तक पहुँचा था।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "واخان کا راستہ",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "37.12,70.58",
+       "فیض آباد",
+       "AFG",
+       "تالقان@36.73,69.54",
+       "سرِ سنگ@36.21,70.79",
+       "اشکاشم@36.71,71.57"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی صوبے سے واخان کی تنگ پٹی مشرق میں چین کی سرحد تک جاتی ہے۔",
+       "hi": "इसी सूबे से वाख़ान की तंग पट्टी मशरिक़ में चीन की सरहद तक जाती है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"high snowy valley with a river, wide shot\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کے ایک طرف تاجکستان، اور دوسری طرف پاکستان کا گلگت بلتستان ہے۔",
+       "hi": "इसके एक तरफ़ ताजिकिस्तान, और दूसरी तरफ़ पाकिस्तान का गिलगित बल्तिस्तान है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ فیض آباد",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountain river at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "نیلا دریا، نیلا پتھر، اور اونچے پہاڑ۔",
+       "hi": "नीला दरिया, नीला पत्थर, और ऊँचे पहाड़।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountain town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا فیض آباد۔",
+       "hi": "यह था फ़ैज़ाबाद।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

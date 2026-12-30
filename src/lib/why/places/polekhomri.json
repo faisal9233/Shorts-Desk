@@ -1,0 +1,212 @@
+{
+ "title": "Pul-e-Khumri ki Sair: Pul ka Shehar | پل خمری کی سیر: پل کا شہر",
+ "title_ur": "پل خمری کی سیر: پل کا شہر",
+ "thumb_ur": "پل خمری",
+ "place": "Pol-e Khomri, Afghanistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Pul-e Khumri (Baghlan capital; river; highway; cement; hydropower)",
+   "url": "https://en.wikipedia.org/wiki/Pul-e_Khumri"
+  },
+  {
+   "name": "Wikipedia, Surkh Kotal",
+   "url": "https://en.wikipedia.org/wiki/Surkh_Kotal"
+  },
+  {
+   "name": "Wikipedia, Salang Tunnel (Kabul to the north)",
+   "url": "https://en.wikipedia.org/wiki/Salang_Tunnel"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "پل کا شہر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"bridge over a river in a valley with a highway, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک دریا، اس پر ایک پل، اور شمال جنوب کو ملاتی بڑی سڑک۔",
+       "hi": "एक दरिया, उस पर एक पुल, और उत्तर दक्षिण को मिलाती बड़ी सड़क।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old stone bridge over a fast river\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس شہر کا نام ہی ایک پل کے نام پر ہے۔",
+       "hi": "इस शहर का नाम ही एक पुल के नाम पर है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a valley town along a river, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے پل خمری کی سیر پر۔",
+       "hi": "आज हम चलेंगे पुल-ए-ख़ुमरी की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "35.95,68.70",
+       "پل خمری",
+       "AFG",
+       "بغلان@36.14,68.70",
+       "سالنگ@35.32,69.03",
+       "کابل@34.53,69.17"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پل خمری افغانستان کے شمال میں صوبہ بغلان کا صدر مقام ہے، دریائے قندوز کے کنارے۔",
+       "hi": "पुल-ए-ख़ुमरी अफ़ग़ानिस्तान के उत्तर में सूबा बग़लान का सदर मक़ाम है, दरिया-ए-क़ुंदुज़ के किनारे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town street, people seen from behind\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آبادی کے پکے اعداد نہیں ملتے۔",
+       "hi": "आबादी के पक्के अदद नहीं मिलते।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "بڑی سڑک",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "35.95,68.70",
+       "پل خمری",
+       "AFG",
+       "بغلان@36.14,68.70",
+       "سالنگ@35.32,69.03",
+       "کابل@34.53,69.17"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کابل سے مزار شریف جانے والی سڑک سالنگ سے گزر کر یہیں سے ہو کر جاتی ہے۔",
+       "hi": "काबुल से मज़ार-ए-शरीफ़ जाने वाली सड़क सालंग से गुज़र कर यहीं से हो कर जाती है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cement factory with silos beside a river\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں سیمنٹ کا ایک بڑا کارخانہ اور دریا پر بجلی گھر بھی ہے۔",
+       "hi": "यहाँ सीमेंट का एक बड़ा कारख़ाना और दरिया पर बिजली घर भी है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کُشانوں کی یاد",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"terraced ancient temple ruins on a hill\", \"people\": false, \"label\": \"Surkh Kotal\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر کے شمال میں سرخ کوتل کے کُشان مندر کے کھنڈر ہیں، جن کا ذکر ہم بغلان میں کر چکے ہیں۔",
+       "hi": "शहर के उत्तर में सुर्ख़ कोतल के कुशान मंदिर के खंडहर हैं, जिनका ज़िक्र हम बग़लान में कर चुके हैं।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ پل خمری",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"river valley at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دریا، پل، اور شمال کی طرف جاتی سڑک۔",
+       "hi": "दरिया, पुल, और उत्तर की तरफ़ जाती सड़क।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا پل خمری۔",
+       "hi": "यह था पुल-ए-ख़ुमरी।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

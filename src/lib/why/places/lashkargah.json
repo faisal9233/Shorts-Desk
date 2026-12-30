@@ -1,0 +1,230 @@
+{
+ "title": "Lashkar Gah ki Sair: Fauj ka Padao | لشکر گاہ کی سیر: فوج کا پڑاؤ",
+ "title_ur": "لشکر گاہ کی سیر: فوج کا پڑاؤ",
+ "thumb_ur": "لشکر گاہ",
+ "place": "Lashkar Gah, Afghanistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Lashkar Gah (Helmand capital; meaning; rivers; 1950s town)",
+   "url": "https://en.wikipedia.org/wiki/Lashkar_Gah"
+  },
+  {
+   "name": "Wikipedia, Lashkari Bazar (Ghaznavid palaces)",
+   "url": "https://en.wikipedia.org/wiki/Lashkari_Bazar"
+  },
+  {
+   "name": "Wikipedia, Qala-e Bost (the arch)",
+   "url": "https://en.wikipedia.org/wiki/Qala-e_Bost"
+  },
+  {
+   "name": "Wikipedia, Helmand and Arghandab Valley Authority",
+   "url": "https://en.wikipedia.org/wiki/Helmand_and_Arghandab_Valley_Authority"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "فوج کا پڑاؤ",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"two rivers meeting in a desert, green banks\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "صحرا کے بیچ دو دریا ملتے ہیں، اور ان کے کنارے ایک ہزار سال پرانے محل کے کھنڈر ہیں۔",
+       "hi": "सहरा के बीच दो दरिया मिलते हैं, और उनके किनारे एक हज़ार साल पुराने महल के खंडहर हैं।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient mud brick palace ruins along a river\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس شہر کے نام کا مطلب ہے: فوج کا پڑاؤ۔",
+       "hi": "इस शहर के नाम का मतलब है: फ़ौज का पड़ाव।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a desert city by a river, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے لشکر گاہ کی سیر پر۔",
+       "hi": "आज हम चलेंगे लश्कर गाह की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.58,64.36",
+       "لشکر گاہ",
+       "AFG",
+       "قندھار@31.61,65.70",
+       "بُست@31.50,64.36",
+       "زرنج@30.96,61.86"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لشکر گاہ افغانستان کے جنوب میں صوبہ ہلمند کا صدر مقام ہے۔",
+       "hi": "लश्कर गाह अफ़ग़ानिस्तान के दक्षिण में सूबा हेलमंद का सदर मक़ाम है।"
+      },
+      {
+       "ur": "یہ دریائے ہلمند اور دریائے ارغنداب کے ملنے کی جگہ پر ہے۔",
+       "hi": "यह दरिया-ए-हेलमंद और दरिया-ए-अरग़ंदाब के मिलने की जगह पर है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"wide street, people seen from behind\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آبادی کے پکے اعداد نہیں ملتے۔",
+       "hi": "आबादी के पक्के अदद नहीं मिलते।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "غزنوی محل",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"long ruined palace walls along a riverbank\", \"people\": false, \"label\": \"Lashkari Bazar\", \"stamp\": \"11th century\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گیارہویں صدی میں غزنوی بادشاہوں نے دریا کے کنارے یہاں محل بنوائے۔",
+       "hi": "ग्यारहवीं सदी में ग़ज़नवी बादशाहों ने दरिया के किनारे यहाँ महल बनवाए।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tall ancient brick arch standing alone in a desert\", \"people\": false, \"label\": \"Qala-e Bost\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پاس ہی قدیم شہر بُست ہے، جس کی ایک بڑی محراب آج بھی کھڑی ہے۔",
+       "hi": "पास ही क़दीम शहर बुस्त है, जिसकी एक बड़ी मेहराब आज भी खड़ी है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "نیا شہر",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"irrigation canal through green fields in a desert\", \"people\": false, \"stamp\": \"1950s\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج کا شہر انیس سو پچاس کی دہائی میں ہلمند کی نہروں کے ایک بڑے منصوبے کے ساتھ بنا۔",
+       "hi": "आज का शहर उन्नीस सौ पचास की दहाई में हेलमंद की नहरों के एक बड़े मंसूबे के साथ बना।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"straight wide street lined with trees\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی لیے اس کی سڑکیں سیدھی اور کھلی ہیں۔",
+       "hi": "इसी लिए इसकी सड़कें सीधी और खुली हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ لشکر گاہ",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"desert river at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "صحرا، دو دریا، اور ایک ہزار سال پرانی محراب۔",
+       "hi": "सहरा, दो दरिया, और एक हज़ार साल पुरानी मेहराब।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"desert town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا لشکر گاہ۔",
+       "hi": "यह था लश्कर गाह।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
