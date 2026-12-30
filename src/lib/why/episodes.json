@@ -19234,6 +19234,317 @@
   "words": 247,
   "minutes": 2.0
  },
+ "112": {
+  "title": "Haveli Lakha ki Sair: Musafiron ki Haveli | حویلی لکھا کی سیر: مسافروں کی حویلی",
+  "title_ur": "حویلی لکھا کی سیر: مسافروں کی حویلی",
+  "thumb_ur": "حویلی لکھا",
+  "place": "Haveli Lakha, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Haveli Lakha (name tradition; ~18 km from Sutlej headworks; 2023: 122,389)",
+    "url": "https://en.wikipedia.org/wiki/Haveli_Lakha"
+   },
+   {
+    "name": "CityPopulation.de, Haveli Lakha (1951–2023)",
+    "url": "https://citypopulation.de/en/pakistan/punjab/okara/7240308__haveli_lakha"
+   },
+   {
+    "name": "Wikipedia, Okara District",
+    "url": "https://en.wikipedia.org/wiki/Okara_District"
+   },
+   {
+    "name": "Graana, Haveli Lakha: a small town in Punjab",
+    "url": "https://www.graana.com/blog/haveli-lakha-a-small-town-in-punjab/amp"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "لاکھا کی حویلی",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old haveli with arched gate on a dusty road at dusk, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دہلی سے ملتان جانے والے پرانے راستے پر ایک حویلی تھی، جہاں مسافر رات گزارتے۔",
+        "hi": "दिल्ली से मुल्तान जाने वाले पुराने रास्ते पर एक हवेली थी, जहाँ मुसाफ़िर रात गुज़ारते।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"village growing around an old mansion, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "وقت گزرا، حویلی کے گرد بستی بنی، اور حویلی کا نام بستی کا نام بن گیا۔",
+        "hi": "वक़्त गुज़रा, हवेली के गिर्द बस्ती बनी, और हवेली का नाम बस्ती का नाम बन गया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a punjab town among green fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے حویلی لکھا کی سیر پر۔",
+        "hi": "आज हम चलेंगे हवेली लखा की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.45,73.70",
+        "حویلی لکھا",
+        "PAK",
+        "اوکاڑہ@30.81,73.45",
+        "پاکپتن@30.34,73.39",
+        "دیپالپور@30.67,73.65"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "حویلی لکھا پنجاب کے ضلع اوکاڑہ کا ایک شہر اور میونسپل کمیٹی ہے۔",
+        "hi": "हवेली लखा पंजाब के ज़िले ओकाड़ा का एक शहर और म्युनिसिपल कमेटी है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"122,389\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً ایک لاکھ بائیس ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन एक लाख बाईस हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small old village street, sepia\", \"people\": false, \"stamp\": \"1951: 8,480\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو اکاون میں یہاں صرف تقریباً ساڑھے آٹھ ہزار لوگ تھے۔",
+        "hi": "उन्नीस सौ इक्यावन में यहाँ सिर्फ़ तक़रीबन साढ़े आठ हज़ार लोग थे।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"new houses at the edge of a town, aerial\", \"people\": false, \"stamp\": \"×14\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یعنی ستر سال میں چودہ گنا سے زیادہ۔",
+        "hi": "यानी सत्तर साल में चौदह गुना से ज़्यादा।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "نام کی روایت",
+    "mood": "warm",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mansion courtyard with travellers' horses, painting style\", \"people\": false, \"label\": \"حویلی + لاکھا\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک مقامی روایت کے مطابق یہ قصبہ لاکھا نام کے ایک شخص نے بسایا، جس کی حویلی دہلی ملتان سڑک کے قریب تھی۔",
+        "hi": "एक मक़ामी रिवायत के मुताबिक़ यह क़स्बा लाखा नाम के एक शख़्स ने बसाया, जिसकी हवेली दिल्ली मुल्तान सड़क के क़रीब थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old wooden door of a haveli, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تاریخ سے زیادہ ایک روایت ہے، لیکن نام آج بھی اسی کہانی کو یاد دلاتا ہے۔",
+        "hi": "यह तारीख़ से ज़्यादा एक रिवायत है, लेकिन नाम आज भी उसी कहानी को याद दिलाता है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "سرحد کے قریب",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.45,73.70",
+        "حویلی لکھا",
+        "PAK",
+        "اوکاڑہ@30.81,73.45",
+        "پاکپتن@30.34,73.39",
+        "دیپالپور@30.67,73.65"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "حویلی لکھا ستلج کے ایک بڑے ہیڈورکس سے تقریباً اٹھارہ کلومیٹر دور ہے، اور سرحد کی طرف سے یہ پہلا بڑا قصبہ ہے۔",
+        "hi": "हवेली लखा सतलज के एक बड़े हेडवर्क्स से तक़रीबन अठारह किलोमीटर दूर है, और सरहद की तरफ़ से यह पहला बड़ा क़स्बा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"river headworks with gates and canal, aerial\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی ہیڈورکس سے پاکپتن نہر نکلتی ہے، جو اس پورے علاقے کو سیراب کرتی ہے۔",
+        "hi": "इसी हेडवर्क्स से पाकपत्तन नहर निकलती है, जो इस पूरे इलाक़े को सैराब करती है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"potato harvest with workers seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آس پاس کے کھیتوں میں گندم، مکئی اور آلو اگتے ہیں، اور شہر ان کی منڈی ہے۔",
+        "hi": "आस पास के खेतों में गेहूँ, मक्का और आलू उगते हैं, और शहर इनकी मंडी है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.45,73.70",
+        "حویلی لکھا",
+        "PAK",
+        "اوکاڑہ@30.81,73.45",
+        "پاکپتن@30.34,73.39",
+        "دیپالپور@30.67,73.65"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، ہماری پہلی سیر پاکپتن کی تھی، جو یہاں سے زیادہ دور نہیں۔",
+        "hi": "याद रहे, हमारी पहली सैर पाकपत्तन की थी, जो यहाँ से ज़्यादा दूर नहीं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ حویلی لکھا",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town and fields at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک حویلی جو مسافروں کا ٹھکانا تھی، اور آج ایک لاکھ سے زیادہ لوگوں کا گھر ہے۔",
+        "hi": "एक हवेली जो मुसाफ़िरों का ठिकाना थी, और आज एक लाख से ज़्यादा लोगों का घर है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا حویلی لکھا۔",
+        "hi": "यह था हवेली लखा।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 112,
+  "category": "Pakistan",
+  "words": 230,
+  "minutes": 1.8
+ },
  "75": {
   "title": "Hub ki Sair: Chowki se Shehar | حب کی سیر: چوکی سے شہر",
   "title_ur": "حب کی سیر: چوکی سے شہر",
@@ -60416,6 +60727,349 @@
   "category": "Pakistan",
   "words": 390,
   "minutes": 3.1
+ },
+ "111": {
+  "title": "Toba Tek Singh ki Sair: Talaab aur Kahani | ٹوبہ ٹیک سنگھ کی سیر: تالاب اور کہانی",
+  "title_ur": "ٹوبہ ٹیک سنگھ کی سیر: تالاب اور کہانی",
+  "thumb_ur": "ٹوبہ ٹیک سنگھ",
+  "place": "Toba Tek Singh, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Toba Tek Singh District Government, Our History (Tek Singh; pond)",
+    "url": "https://tobateksingh.punjab.gov.pk/node/65"
+   },
+   {
+    "name": "Wikipedia, Toba Tek Singh (2023: 123,102)",
+    "url": "https://en.wikipedia.org/wiki/Toba_Tek_Singh"
+   },
+   {
+    "name": "Wikipedia, Toba Tek Singh District",
+    "url": "https://en.wikipedia.org/wiki/Toba_Tek_Singh_District"
+   },
+   {
+    "name": "LiveHistoryIndia, Stepping into Manto's Toba Tek Singh",
+    "url": "https://livehistoryindia.com/story/living-culture/toba-tek-singh"
+   },
+   {
+    "name": "The News (TNS), The man and the city",
+    "url": "https://www.thenews.com.pk/tns/detail/1287761-the-man-and-the-city"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "ایک تالاب، ایک مہمان نواز",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small village pond under a big tree on a dusty road, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بہت پہلے، ایک ویران راستے پر ایک چھوٹا سا تالاب تھا۔",
+        "hi": "बहुत पहले, एक वीरान रास्ते पर एक छोटा सा तालाब था।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"travellers seen from far resting under a tree beside a pond, painting style\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "وہاں ایک شخص تھکے ہارے پیاسے مسافروں کو پانی پلاتا، اور انہیں سایہ دیتا۔",
+        "hi": "वहाँ एक शख़्स थके हारे प्यासे मुसाफ़िरों को पानी पिलाता, और उन्हें साया देता।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"clay water pots beside a pond, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آہستہ آہستہ لوگ اس تالاب کو اسی کے نام سے پکارنے لگے۔",
+        "hi": "आहिस्ता आहिस्ता लोग इस तालाब को उसी के नाम से पुकारने लगे।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a punjab town among green fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے ٹوبہ ٹیک سنگھ کی سیر پر۔",
+        "hi": "आज हम चलेंगे टोबा टेक सिंह की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.97,72.48",
+        "ٹوبہ ٹیک سنگھ",
+        "PAK",
+        "گوجرہ@31.15,72.68",
+        "کمالیہ@30.73,72.65",
+        "فیصل آباد@31.42,73.08"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ٹوبہ ٹیک سنگھ پنجاب کے ضلع ٹوبہ ٹیک سنگھ کا صدر مقام ہے۔",
+        "hi": "टोबा टेक सिंह पंजाब के ज़िले टोबा टेक सिंह का सदर मक़ाम है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"123,102\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ تئیس ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख तेईस हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages among green fields, aerial\", \"people\": false, \"stamp\": \"~2.5M\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پورے ضلع کی آبادی تقریباً پچیس لاکھ۔",
+        "hi": "और पूरे ज़िले की आबादी तक़रीबन पच्चीस लाख।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.97,72.48",
+        "ٹوبہ ٹیک سنگھ",
+        "PAK",
+        "گوجرہ@31.15,72.68",
+        "کمالیہ@30.73,72.65",
+        "فیصل آباد@31.42,73.08"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، اسی ضلع کے گوجرہ اور کمالیہ کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, इसी ज़िले के गोजरा और कमालिया की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ٹیک سنگھ کا ٹوبہ",
+    "mood": "warm",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"pond with reflections of trees\", \"people\": false, \"label\": \"ٹوبہ = تالاب\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پنجابی میں تالاب کو ٹوبہ کہتے ہیں۔",
+        "hi": "पंजाबी में तालाब को टोबा कहते हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"simple roadside rest place with charpoys under a tree, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ضلع کی سرکاری ویب سائٹ کے مطابق ٹیک سنگھ نام کا ایک سکھ یہاں مسافروں کو پانی اور آرام کی جگہ دیتا تھا۔",
+        "hi": "ज़िले की सरकारी वेबसाइट के मुताबिक़ टेक सिंह नाम का एक सिख यहाँ मुसाफ़िरों को पानी और आराम की जगह देता था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.97,72.48",
+        "ٹوبہ ٹیک سنگھ",
+        "PAK",
+        "گوجرہ@31.15,72.68",
+        "کمالیہ@30.73,72.65",
+        "فیصل آباد@31.42,73.08"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی لیے یہ جگہ ٹوبہ ٹیک سنگھ، یعنی ٹیک سنگھ کا تالاب، کہلائی۔",
+        "hi": "इसी लिए यह जगह टोबा टेक सिंह, यानी टेक सिंह का तालाब, कहलाई।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"canal with new farmland, sepia\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق قصبہ نہری کالونیوں کے شروع کے دور میں آباد ہوا، اور اس کی ابتدائی تاریخ کے بارے میں زیادہ معلوم نہیں۔",
+        "hi": "एक ज़रिये के मुताबिक़ क़स्बा नहरी कॉलोनियों के शुरू के दौर में आबाद हुआ, और इसकी इब्तिदाई तारीख़ के बारे में ज़्यादा मालूम नहीं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "منٹو کی کہانی",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old typewriter with urdu pages, warm lamp light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس شہر کا نام اردو ادب کی ایک مشہور کہانی کی وجہ سے بھی دنیا بھر میں جانا جاتا ہے۔",
+        "hi": "इस शहर का नाम उर्दू अदब की एक मशहूर कहानी की वजह से भी दुनिया भर में जाना जाता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old book cover on a wooden table, close up\", \"people\": false, \"label\": \"منٹو\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سعادت حسن منٹو نے ٹوبہ ٹیک سنگھ کے نام سے ایک افسانہ لکھا، جو تقسیم کے دکھ کی کہانی ہے۔",
+        "hi": "सआदत हसन मंटो ने टोबा टेक सिंह के नाम से एक अफ़साना लिखा, जो तक़सीम के दुख की कहानी है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"lone figure seen from behind standing between two fences, dusk\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس کہانی کا مرکزی کردار ایک ایسا شخص ہے، جو بار بار یہی پوچھتا ہے کہ اس کا ٹوبہ ٹیک سنگھ کہاں ہے۔",
+        "hi": "इस कहानी का मरकज़ी किरदार एक ऐसा शख़्स है, जो बार बार यही पूछता है कि उसका टोबा टेक सिंह कहाँ है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ ٹوبہ ٹیک سنگھ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"pond at sunset with a big tree\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جس کا نام ایک مہمان نواز کے تالاب سے آیا، اور ایک کہانی نے امر کر دیا۔",
+        "hi": "एक शहर जिसका नाम एक मेहमान नवाज़ के तालाब से आया, और एक कहानी ने अमर कर दिया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا ٹوبہ ٹیک سنگھ۔",
+        "hi": "यह था टोबा टेक सिंह।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 111,
+  "category": "Pakistan",
+  "words": 265,
+  "minutes": 2.1
  },
  "89": {
   "title": "Tordher ki Sair: Swabi ka Bazaar | تور ڈھیر کی سیر: صوابی کا بازار",
