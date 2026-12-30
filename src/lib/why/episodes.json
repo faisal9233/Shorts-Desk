@@ -18788,6 +18788,303 @@
   "words": 1002,
   "minutes": 8.0
  },
+ "181": {
+  "title": "Faqirwali ki Sair: Chhe Guna | فقیر والی کی سیر: چھ گنا",
+  "title_ur": "فقیر والی کی سیر: چھ گنا",
+  "thumb_ur": "فقیر والی",
+  "place": "Faqirwali, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Faqirwali (2023: 61,586)",
+    "url": "https://en.wikipedia.org/wiki/Faqirwali"
+   },
+   {
+    "name": "CityPopulation.de, Faqirwali (1981–2023)",
+    "url": "https://citypopulation.de/en/pakistan/punjab/bahawalnagar/7020303__faqīrwāli/"
+   },
+   {
+    "name": "Bahawalnagar District Government, Our History",
+    "url": "https://bahawalnagar.punjab.gov.pk/node/68"
+   },
+   {
+    "name": "Graana, Faqirwali: A Small Town in Bahawalnagar District",
+    "url": "https://www.graana.com/blog/faqirwali-a-small-town-in-bahawalnagar-district"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "چھ گنا",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small dusty town street, sepia, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو اکیاسی میں یہ ایک چھوٹا سا قصبہ تھا، جہاں تقریباً دس ہزار لوگ رہتے تھے۔",
+        "hi": "उन्नीस सौ इक्यासी में यह एक छोटा सा क़स्बा था, जहाँ तक़रीबन दस हज़ार लोग रहते थे।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy modern market street\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج یہ چھ گنا ہو چکا ہے۔",
+        "hi": "आज यह छह गुना हो चुका है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town among green fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے فقیر والی کی سیر پر۔",
+        "hi": "आज हम चलेंगे फ़क़ीरवाली की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.47,73.03",
+        "فقیر والی",
+        "PAK",
+        "فورٹ عباس@29.19,72.85",
+        "ہارون آباد@29.61,73.14",
+        "بہاولنگر@29.99,73.25"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "فقیر والی پنجاب کے ضلع بہاولنگر کا ایک قصبہ ہے۔",
+        "hi": "फ़क़ीरवाली पंजाब के ज़िले बहावलनगर का एक क़स्बा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"61,586\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً ساڑھے اکسٹھ ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन साढ़े इकसठ हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.47,73.03",
+        "فقیر والی",
+        "PAK",
+        "فورٹ عباس@29.19,72.85",
+        "ہارون آباد@29.61,73.14",
+        "بہاولنگر@29.99,73.25"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو اٹھانوے میں یہ تقریباً ساڑھے اکیس ہزار تھی، اور دو ہزار سترہ میں تقریباً پینتیس ہزار۔",
+        "hi": "उन्नीस सौ अट्ठानवे में यह तक़रीबन साढ़े इक्कीस हज़ार थी, और दो हज़ार सत्रह में तक़रीबन पैंतीस हज़ार।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"new houses at the edge of a town\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یعنی صرف چھ سال میں تقریباً ستائیس ہزار نئے لوگ۔",
+        "hi": "यानी सिर्फ़ छह साल में तक़रीबन सत्ताईस हज़ार नए लोग।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ریاست کا حصہ",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"princely state palace, sepia\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق تقسیم سے پہلے یہ قصبہ ریاست بہاولپور کا حصہ تھا۔",
+        "hi": "एक ज़रिये के मुताबिक़ तक़सीम से पहले यह क़स्बा रियासत बहावलपुर का हिस्सा था।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old village among dunes, painting style\", \"people\": false, \"label\": \"روجھاں والی بستی\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بہاولنگر ضلع کی سرکاری ویب سائٹ کے مطابق اس پورے علاقے کا پرانا نام روجھاں والی بستی تھا۔",
+        "hi": "बहावलनगर ज़िले की सरकारी वेबसाइट के मुताबिक़ इस पूरे इलाक़े का पुराना नाम रोझाँ वाली बस्ती था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.47,73.03",
+        "فقیر والی",
+        "PAK",
+        "فورٹ عباس@29.19,72.85",
+        "ہارون آباد@29.61,73.14",
+        "بہاولنگر@29.99,73.25"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، اسی ضلع کے منچن آباد، فورٹ عباس اور ہارون آباد کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, इसी ज़िले के मिंचिनाबाद, फ़ोर्ट अब्बास और हारूनाबाद की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "کھیت اور نہریں",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"canal through cotton fields, farmers seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "نہروں کی وجہ سے اس علاقے میں کپاس، گندم اور گنا اگتا ہے۔",
+        "hi": "नहरों की वजह से इस इलाक़े में कपास, गेहूँ और गन्ना उगता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"market crowd seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور قصبے کا بازار آس پاس کے گاؤں کے لوگوں سے بھرا رہتا ہے۔",
+        "hi": "और क़स्बे का बाज़ार आस पास के गाँव के लोगों से भरा रहता है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ فقیر والی",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"fields at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک قصبہ جو چھوٹا تھا، اور اب تیزی سے بڑا ہو رہا ہے۔",
+        "hi": "एक क़स्बा जो छोटा था, और अब तेज़ी से बड़ा हो रहा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا فقیر والی۔",
+        "hi": "यह था फ़क़ीरवाली।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 181,
+  "category": "Pakistan",
+  "words": 192,
+  "minutes": 1.5
+ },
  "153": {
   "title": "Fateh Jang ki Sair: Pothohar ka Qasba | فتح جنگ کی سیر: پوٹھوہار کا قصبہ",
   "title_ur": "فتح جنگ کی سیر: پوٹھوہار کا قصبہ",
@@ -83528,6 +83825,281 @@
   "category": "Pakistan",
   "words": 282,
   "minutes": 2.3
+ },
+ "182": {
+  "title": "Yazman ki Sair: Sehra ka Darwaza | یزمان کی سیر: صحرا کا دروازہ",
+  "title_ur": "یزمان کی سیر: صحرا کا دروازہ",
+  "thumb_ur": "یزمان",
+  "place": "Yazman, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Yazman (2023: 60,738; gateway to Cholistan)",
+    "url": "https://en.wikipedia.org/wiki/Yazman"
+   },
+   {
+    "name": "Wikipedia, Bahawalpur District (Yazman tehsil)",
+    "url": "https://en.wikipedia.org/wiki/Bahawalpur_District"
+   },
+   {
+    "name": "Wikipedia, Derawar Fort",
+    "url": "https://en.wikipedia.org/wiki/Derawar_Fort"
+   },
+   {
+    "name": "Dawn, Derawar Fort: a 9th century human marvel on the verge of collapse",
+    "url": "https://www.dawn.com/news/1311657"
+   },
+   {
+    "name": "Pakgeography, Yazman Tehsil and City",
+    "url": "https://pakgeography.com/?p=8053"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "صحرا کا دروازہ",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"edge of green fields meeting desert dunes, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کھیت ختم ہوتے ہیں، اور ریت شروع ہوتی ہے۔ دور تک چولستان کا صحرا۔",
+        "hi": "यहाँ खेत ख़त्म होते हैं, और रेत शुरू होती है। दूर तक चोलिस्तान का सहरा।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"massive desert fort with tall bastions\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور اس صحرا میں ایک ہزار سال سے زیادہ پرانا ایک قلعہ۔",
+        "hi": "और इस सहरा में एक हज़ार साल से ज़्यादा पुराना एक क़िला।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town at the edge of a desert, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے یزمان کی سیر پر۔",
+        "hi": "आज हम चलेंगे यज़मान की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.12,71.74",
+        "یزمان",
+        "PAK",
+        "بہاولپور@29.40,71.68",
+        "دراوڑ@28.77,71.33",
+        "لودھراں@29.54,71.63"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یزمان پنجاب کے ضلع بہاولپور کی سب سے بڑی تحصیل کا صدر مقام ہے، اور چولستان کا دروازہ کہلاتا ہے۔",
+        "hi": "यज़मान पंजाब के ज़िले बहावलपुर की सबसे बड़ी तहसील का सदर मक़ाम है, और चोलिस्तान का दरवाज़ा कहलाता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"60,738\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ساڑھے ساٹھ ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन साढ़े साठ हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages at the edge of a desert, aerial\", \"people\": false, \"stamp\": \"687,237\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پوری تحصیل کی آبادی تقریباً چھ لاکھ ستاسی ہزار، جس میں سے تقریباً اکانوے فیصد دیہات میں رہتے ہیں۔",
+        "hi": "और पूरी तहसील की आबादी तक़रीबन छह लाख सत्तासी हज़ार, जिसमें से तक़रीबन इक्यानवे फ़ीसद देहात में रहते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"nomad camp with camels in the desert, people seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق یہ جگہ پہلے چولستان کا خشک حصہ تھی، جہاں خانہ بدوش قبیلے رہتے تھے۔",
+        "hi": "एक ज़रिये के मुताबिक़ यह जगह पहले चोलिस्तान का ख़ुश्क हिस्सा थी, जहाँ ख़ानाबदोश क़बीले रहते थे।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "دراوڑ کا قلعہ",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"huge desert fort with many round bastions, aerial\", \"people\": false, \"label\": \"Derawar Fort\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "چولستان میں دراوڑ کا مشہور قلعہ ہے، جس کے اونچے برج دور سے نظر آتے ہیں۔",
+        "hi": "चोलिस्तान में दरावड़ का मशहूर क़िला है, जिसके ऊँचे बुर्ज दूर से नज़र आते हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient fort walls, painting style\", \"people\": false, \"stamp\": \"~9th century\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق اس کی بنیاد نویں صدی میں رکھی گئی، اور عام روایت ہے کہ اس کا نام اس کے بانی دیو راول کے نام پر پڑا۔",
+        "hi": "एक ज़रिये के मुताबिक़ इसकी बुनियाद नौवीं सदी में रखी गई, और आम रिवायत है कि इसका नाम इसके बानी देव रावल के नाम पर पड़ा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"crumbling fort wall, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج اس کی دیواریں ٹوٹ رہی ہیں، اور اسے بچانے کی کوششیں جاری ہیں۔",
+        "hi": "आज इसकी दीवारें टूट रही हैं, और इसे बचाने की कोशिशें जारी हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.12,71.74",
+        "یزمان",
+        "PAK",
+        "بہاولپور@29.40,71.68",
+        "دراوڑ@28.77,71.33",
+        "لودھراں@29.54,71.63"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، اسی علاقے کے فورٹ عباس کی سیر ہم پہلے کر چکے ہیں۔ چولستان کا ایک اور کنارہ۔",
+        "hi": "याद रहे, इसी इलाक़े के फ़ोर्ट अब्बास की सैर हम पहले कर चुके हैं। चोलिस्तान का एक और किनारा।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ یزمان",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"desert at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جو کھیتوں کی آخری حد پر، صحرا کی طرف دیکھتا ہے۔",
+        "hi": "एक शहर जो खेतों की आख़िरी हद पर, सहरा की तरफ़ देखता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا یزمان۔",
+        "hi": "यह था यज़मान।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"desert road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 182,
+  "category": "Pakistan",
+  "words": 213,
+  "minutes": 1.7
  },
  "159": {
   "title": "Zahir Pir ki Sair: Shahrah ka Qasba | ظاہر پیر کی سیر: شاہراہ کا قصبہ",
