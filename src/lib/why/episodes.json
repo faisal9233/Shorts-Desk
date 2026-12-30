@@ -30995,6 +30995,655 @@
   "words": 228,
   "minutes": 1.8
  },
+ "129": {
+  "title": "Kharian ki Sair: Little Norway | کھاریاں کی سیر: لٹل ناروے",
+  "title_ur": "کھاریاں کی سیر: لٹل ناروے",
+  "thumb_ur": "کھاریاں: لٹل ناروے",
+  "place": "Kharian, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Kharian (Little Norway; 2023: 103,036)",
+    "url": "https://en.wikipedia.org/wiki/Kharian"
+   },
+   {
+    "name": "Wikipedia, Kharian Cantonment (1956; ~130 km from Lahore)",
+    "url": "https://en.wikipedia.org/wiki/Kharian_Cantonment"
+   },
+   {
+    "name": "Wikipedia, Kharian Tehsil",
+    "url": "https://en.wikipedia.org/wiki/Kharian_Tehsil"
+   },
+   {
+    "name": "Dawn, Oslo Chowk in Kharian",
+    "url": "https://dawn.com/news/amp/1893986"
+   },
+   {
+    "name": "Express Tribune, Kharian and Norway",
+    "url": "https://tribune.com.pk/story/345222/entertainment"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "لٹل ناروے",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town roundabout with a signboard, afternoon, no people close\", \"people\": false, \"label\": \"Oslo Chowk\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پاکستان کے ایک چھوٹے سے شہر کے ایک چوک کا نام ہے: اوسلو چوک۔",
+        "hi": "पाकिस्तान के एक छोटे से शहर के एक चौक का नाम है: ओस्लो चौक।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"scandinavian city harbour with snow, aerial\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اوسلو، یعنی ناروے کا دارالحکومت۔ ہزاروں کلومیٹر دور۔",
+        "hi": "ओस्लो, यानी नॉर्वे का दारुल हुकूमत। हज़ारों किलोमीटर दूर।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town at the foot of low hills, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس شہر کو لوگ لٹل ناروے بھی کہتے ہیں۔ آج ہم چلیں گے کھاریاں کی سیر پر۔",
+        "hi": "इस शहर को लोग लिटिल नॉर्वे भी कहते हैं। आज हम चलेंगे खारियाँ की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.81,73.86",
+        "کھاریاں",
+        "PAK",
+        "گجرات@32.57,74.08",
+        "جہلم@32.94,73.73",
+        "منڈی بہاؤالدین@32.59,73.49"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کھاریاں پنجاب کے ضلع گجرات میں، ہمالیہ کے دامن کی پہاڑیوں کے قریب ہے۔",
+        "hi": "खारियाँ पंजाब के ज़िले गुजरात में, हिमालया के दामन की पहाड़ियों के क़रीब है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"103,036\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ تین ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख तीन हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages among fields, aerial\", \"people\": false, \"stamp\": \"1,174,935\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پوری کھاریاں تحصیل کی آبادی تقریباً گیارہ لاکھ پچہتر ہزار۔",
+        "hi": "और पूरी खारियाँ तहसील की आबादी तक़रीबन ग्यारह लाख पचहत्तर हज़ार।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.81,73.86",
+        "کھاریاں",
+        "PAK",
+        "گجرات@32.57,74.08",
+        "جہلم@32.94,73.73",
+        "منڈی بہاؤالدین@32.59,73.49"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، گجرات ضلع کے جلالپور جٹاں کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, गुजरात ज़िले के जलालपुर जट्टाँ की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "کھاریاں چھاؤنی",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"neat cantonment roads with trees, aerial\", \"people\": false, \"label\": \"Kharian Cantt\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کھاریاں چھاؤنی کو پاکستان کی بڑی فوجی چھاؤنیوں میں سے ایک کہا جاتا ہے۔",
+        "hi": "खारियाँ छावनी को पाकिस्तान की बड़ी फ़ौजी छावनियों में से एक कहा जाता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"construction of barracks, sepia\", \"people\": false, \"stamp\": \"1956\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس کی تعمیر انیس سو چھپن کے آخر میں شروع ہوئی۔",
+        "hi": "इसकी तामीर उन्नीस सौ छप्पन के आख़िर में शुरू हुई।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.81,73.86",
+        "کھاریاں",
+        "PAK",
+        "گجرات@32.57,74.08",
+        "جہلم@32.94,73.73",
+        "منڈی بہاؤالدین@32.59,73.49"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ لاہور سے تقریباً ایک سو تیس کلومیٹر شمال مغرب میں ہے۔",
+        "hi": "यह लाहौर से तक़रीबन एक सौ तीस किलोमीटर शुमाल मग़रिब में है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ناروے کا رشتہ",
+    "mood": "warm",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"airport in the 1970s, sepia\", \"people\": false, \"stamp\": \"1970s\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو ستر کی دہائی میں پاکستانی ناروے جانے والے پہلے غیر مغربی تارکین وطن میں سے تھے۔",
+        "hi": "उन्नीस सौ सत्तर की दहाई में पाकिस्तानी नॉर्वे जाने वाले पहले ग़ैर मग़रिबी तारिकीन ए वतन में से थे।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.81,73.86",
+        "کھاریاں",
+        "PAK",
+        "گجرات@32.57,74.08",
+        "جہلم@32.94,73.73",
+        "منڈی بہاؤالدین@32.59,73.49"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور ان میں سے بہت بڑی تعداد کھاریاں اور اس کے آس پاس کے علاقے سے گئی۔",
+        "hi": "और उनमें से बहुत बड़ी तादाद खारियाँ और इसके आस पास के इलाक़े से गई।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"large new houses in a punjab town\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج بھی یہاں سے بہت سے لوگ یورپ اور خلیجی ملکوں میں کام کرتے ہیں، اور ان کا بھیجا ہوا پیسہ یہاں کی معیشت کا بڑا حصہ ہے۔",
+        "hi": "आज भी यहाँ से बहुत से लोग यूरोप और ख़लीजी मुल्कों में काम करते हैं, और उनका भेजा हुआ पैसा यहाँ की मईशत का बड़ा हिस्सा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"roundabout with flowers, afternoon\", \"people\": false, \"stamp\": \"2025\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار پچیس میں اسی رشتے کے پچپن سال پورے ہونے پر یہاں ایک چوک کا نام اوسلو چوک رکھا گیا۔",
+        "hi": "दो हज़ार पच्चीस में इसी रिश्ते के पचपन साल पूरे होने पर यहाँ एक चौक का नाम ओस्लो चौक रखा गया।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ کھاریاں",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"hills at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جو پنجاب کی پہاڑیوں کے دامن میں ہے، لیکن جس کا دل ناروے تک دھڑکتا ہے۔",
+        "hi": "एक शहर जो पंजाब की पहाड़ियों के दामन में है, लेकिन जिसका दिल नॉर्वे तक धड़कता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا کھاریاں۔",
+        "hi": "यह था खारियाँ।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"GT road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 129,
+  "category": "Pakistan",
+  "words": 247,
+  "minutes": 2.0
+ },
+ "130": {
+  "title": "Khushab ki Sair: Meetha Pani, Meetha Dhodha | خوشاب کی سیر: میٹھا پانی، میٹھا ڈھوڈا",
+  "title_ur": "خوشاب کی سیر: میٹھا پانی، میٹھا ڈھوڈا",
+  "thumb_ur": "خوشاب: ڈھوڈا",
+  "place": "Khushab, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Khushab (name; Babur; 1865/1867; 1901; 2023: 139,905)",
+    "url": "https://en.wikipedia.org/wiki/Khushab"
+   },
+   {
+    "name": "Wikipedia, Khushab District",
+    "url": "https://en.wikipedia.org/wiki/Khushab_District"
+   },
+   {
+    "name": "Express Tribune, The tale of Khushabi Dhodha",
+    "url": "https://tribune.com.pk/story/2234164/tale-khushabi-dhodha"
+   },
+   {
+    "name": "Khushab District Government, Our History",
+    "url": "https://khushab.punjab.gov.pk/node/66"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "میٹھا پانی",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"clear river water flowing over stones, close up, morning\", \"people\": false, \"label\": \"خوش + آب\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو فارسی لفظ: خوش، یعنی میٹھا۔ اور آب، یعنی پانی۔",
+        "hi": "दो फ़ारसी लफ़्ज़: ख़ुश, यानी मीठा। और आब, यानी पानी।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"wide river jhelum with green banks, aerial\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ نام دریائے جہلم کے پانی کی تعریف میں رکھا گیا۔",
+        "hi": "यह नाम दरियाए जेहलम के पानी की तारीफ़ में रखा गया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of an old town on a river bank, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے خوشاب کی سیر پر۔",
+        "hi": "आज हम चलेंगे ख़ुशाब की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.30,72.35",
+        "خوشاب",
+        "PAK",
+        "جوہرآباد@32.29,72.28",
+        "سرگودھا@32.08,72.67",
+        "میانوالی@32.58,71.54"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "خوشاب پنجاب میں دریائے جہلم کے دائیں کنارے پر، ضلع خوشاب کا ایک شہر ہے۔",
+        "hi": "ख़ुशाब पंजाब में दरियाए जेहलम के दाएँ किनारे पर, ज़िला ख़ुशाब का एक शहर है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"139,905\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً ایک لاکھ چالیس ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन एक लाख चालीस हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old town street, sepia\", \"people\": false, \"stamp\": \"1901: 11,403\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو ایک میں یہاں تقریباً ساڑھے گیارہ ہزار لوگ تھے۔",
+        "hi": "उन्नीस सौ एक में यहाँ तक़रीबन साढ़े ग्यारह हज़ार लोग थे।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"planned town with wide roads\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، اسی ضلع کے جوہرآباد کی سیر ہم پہلے کر چکے ہیں۔ آج ضلع کے دفاتر وہیں ہیں۔",
+        "hi": "याद रहे, इसी ज़िले के जौहराबाद की सैर हम पहले कर चुके हैं। आज ज़िले के दफ़्तर वहीं हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "پرانا شہر",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old persian manuscript with miniature painting\", \"people\": false, \"label\": \"بابر نامہ\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سولہویں صدی کے شروع تک خوشاب ایک جانا پہچانا شہر تھا، اور مغل بادشاہ بابر نے بھی اس کا ذکر کیا۔",
+        "hi": "सोलहवीं सदी के शुरू तक ख़ुशाब एक जाना पहचाना शहर था, और मुग़ल बादशाह बाबर ने भी इसका ज़िक्र किया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"medieval horsemen seen from far by a river, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مقامی محققین کا دعویٰ ہے کہ اس کا نام سلطان محمود غزنوی نے رکھا، لیکن یہ ایک مقامی روایت ہے۔",
+        "hi": "मक़ामी मुहक़्क़िक़ीन का दावा है कि इसका नाम सुल्तान महमूद ग़ज़नवी ने रखा, लेकिन यह एक मक़ामी रिवायत है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"colonial era town with straight streets, sepia\", \"people\": false, \"stamp\": \"1865 · 1867\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "تقریباً اٹھارہ سو پینسٹھ میں انگریزوں نے یہاں ایک نیا قصبہ بنایا، اور اٹھارہ سو سڑسٹھ میں یہ میونسپلٹی بنا۔",
+        "hi": "तक़रीबन अठारह सौ पैंसठ में अंग्रेज़ों ने यहाँ एक नया क़स्बा बनाया, और अठारह सौ सड़सठ में यह म्युनिसिपैलिटी बना।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خوشابی ڈھوڈا",
+    "mood": "festive",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"brown square pieces of dhodha sweet on a tray, close up\", \"people\": false, \"label\": \"ڈھوڈا\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج خوشاب کی سب سے میٹھی پہچان ہے: ڈھوڈا۔",
+        "hi": "आज ख़ुशाब की सबसे मीठी पहचान है: ढोढा।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"sweet maker seen from behind stirring a large pan\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ گندم، دودھ، گھی اور خشک میوے سے بنی ایک مٹھائی ہے۔",
+        "hi": "यह गेहूँ, दूध, घी और ख़ुश्क मेवे से बनी एक मिठाई है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old sweet shop with glass jars, sepia\", \"people\": false, \"stamp\": \"1912\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایکسپریس ٹریبیون کی ایک کہانی کے مطابق مقامی لوگ کہتے ہیں کہ یہ ایک پہلوان کے لیے طاقت والی غذا کے طور پر بنائی گئی، اور انیس سو بارہ میں اس کی پہلی دکان کھلی۔",
+        "hi": "एक्सप्रेस ट्रिब्यून की एक कहानी के मुताबिक़ मक़ामी लोग कहते हैं कि यह एक पहलवान के लिए ताक़त वाली ग़िज़ा के तौर पर बनाई गई, और उन्नीस सौ बारह में इसकी पहली दुकान खुली।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"boxes of sweets wrapped as gifts\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ ایک زبانی روایت ہے، لیکن ڈھوڈا آج ملک بھر میں تحفے کے طور پر جاتا ہے۔",
+        "hi": "यह एक ज़बानी रिवायत है, लेकिन ढोढा आज मुल्क भर में तोहफ़े के तौर पर जाता है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ خوشاب",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"river at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جس کا نام میٹھے پانی سے آیا، اور جس کی مٹھائی بھی اتنی ہی میٹھی ہے۔",
+        "hi": "एक शहर जिसका नाम मीठे पानी से आया, और जिसकी मिठाई भी उतनी ही मीठी है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا خوشاب۔",
+        "hi": "यह था ख़ुशाब।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"river road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 130,
+  "category": "Pakistan",
+  "words": 256,
+  "minutes": 2.0
+ },
  "67": {
   "title": "Khuzdar ki Sair: Turan ka Darul Hukumat | خضدار کی سیر: طوران کا دارالحکومت",
   "title_ur": "خضدار کی سیر: طوران کا دارالحکومت",
