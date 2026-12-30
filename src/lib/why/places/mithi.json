@@ -1,0 +1,288 @@
+{
+ "title": "Mithi ki Sair: Thar ka Dil | مٹھی کی سیر: تھر کا دل",
+ "title_ur": "مٹھی کی سیر: تھر کا دل",
+ "thumb_ur": "مٹھی",
+ "place": "Mithi, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Arab News (AFP), Pakistan's Mithi, an oasis of Muslim-Hindu tolerance (~60,000)",
+   "url": "https://www.arabnews.pk/node/1384881/pakistan"
+  },
+  {
+   "name": "The News, The harmony of Mithi (2017 district census)",
+   "url": "https://thenews.com.pk/tns/detail/566464-harmony-mithi"
+  },
+  {
+   "name": "Dawn, Ramazan brings Hindus and Muslims closer in Thar (two shrines)",
+   "url": "https://www.dawn.com/news/1980716"
+  },
+  {
+   "name": "Wikipedia, Mithi (Gaddi Bhit)",
+   "url": "https://en.wikipedia.org/wiki/Mithi"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "تھر کا دل",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"peacock on a sand dune in a desert, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ریت کے ٹیلے، مور، اور دور تک پھیلا تھر کا صحرا۔",
+       "hi": "रेत के टीले, मोर, और दूर तक फैला थर का सहरा।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small desert town with colorful houses\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور اس صحرا کے بیچ ایک شہر، جو اپنے میل جول کے لیے مشہور ہے۔",
+       "hi": "और इस सहरा के बीच एक शहर, जो अपने मेल जोल के लिए मशहूर है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town among sand dunes, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے مٹھی کی سیر پر۔",
+       "hi": "आज हम चलेंगे मिट्ठी की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "24.74,69.80",
+       "مٹھی",
+       "PAK",
+       "عمرکوٹ@25.36,69.74",
+       "میرپور خاص@25.53,69.01",
+       "اسلام کوٹ@24.70,70.18"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مٹھی سندھ کے ضلع تھرپارکر کا صدر مقام ہے۔",
+       "hi": "मिट्ठी सिंध के ज़िले थरपारकर का सदर मक़ाम है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy desert town bazaar, people seen from far\", \"people\": true, \"stamp\": \"~60,000\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک خبر رساں ادارے کے مطابق یہاں تقریباً ساٹھ ہزار لوگ رہتے ہیں۔",
+       "hi": "एक ख़बर रसाँ इदारे के मुताबिक़ यहाँ तक़रीबन साठ हज़ार लोग रहते हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"scattered desert villages, aerial\", \"people\": false, \"stamp\": \"2017: 1.647 million\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سترہ کی مردم شماری میں پورے ضلع تھرپارکر کی آبادی تقریباً ساڑھے سولہ لاکھ تھی۔",
+       "hi": "दो हज़ार सत्रह की मर्दुम शुमारी में पूरे ज़िले थरपारकर की आबादी तक़रीबन साढ़े सोलह लाख थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "24.74,69.80",
+       "مٹھی",
+       "PAK",
+       "عمرکوٹ@25.36,69.74",
+       "میرپور خاص@25.53,69.01",
+       "اسلام کوٹ@24.70,70.18"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، عمرکوٹ اور میرپور خاص کی سیر ہم پہلے کر چکے ہیں۔ تھر کا دروازہ وہی علاقہ ہے۔",
+       "hi": "याद रहे, उमरकोट और मीरपुर ख़ास की सैर हम पहले कर चुके हैं। थर का दरवाज़ा वही इलाक़ा है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "میل جول کا شہر",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"street with a temple and a mosque side by side\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مٹھی میں ہندو اور مسلمان صدیوں سے ساتھ رہتے آئے ہیں۔",
+       "hi": "मिट्ठी में हिंदू और मुसलमान सदियों से साथ रहते आए हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"people seen from far sharing food on mats at dusk\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اخباروں کی رپورٹوں کے مطابق رمضان میں یہاں کے ہندو گھرانے روزہ داروں کے لیے افطار کا کھانا بناتے ہیں۔",
+       "hi": "अख़बारों की रिपोर्टों के मुताबिक़ रमज़ान में यहाँ के हिंदू घराने रोज़ादारों के लिए इफ़्तार का खाना बनाते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"big cooking pots at a shrine courtyard\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور شہر کے بیچ دو صوفی درگاہوں پر سب مل کر لنگر کا انتظام کرتے ہیں۔",
+       "hi": "और शहर के बीच दो सूफ़ी दरगाहों पर सब मिल कर लंगर का इंतज़ाम करते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "گڈی بھٹ",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"view from a high dune over a desert town at sunset\", \"people\": false, \"label\": \"Gaddi Bhit\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر کے پاس ایک اونچا ریتلا ٹیلہ ہے، گڈی بھٹ۔ یہاں سے پورا مٹھی نظر آتا ہے۔",
+       "hi": "शहर के पास एक ऊँचा रेतीला टीला है, गड्डी भट। यहाँ से पूरा मिट्ठी नज़र आता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"people seen from far sitting on a dune at dusk\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شام کو لوگ یہاں سیر اور ٹھنڈی ہوا کے لیے آتے ہیں۔",
+       "hi": "शाम को लोग यहाँ सैर और ठंडी हवा के लिए आते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ مٹھی",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"desert at sunset with lights in a town\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "صحرا کے بیچ ایک شہر، جہاں ساتھ رہنا ہی سب سے بڑی دولت ہے۔",
+       "hi": "सहरा के बीच एक शहर, जहाँ साथ रहना ही सबसे बड़ी दौलत है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا مٹھی۔",
+       "hi": "यह था मिट्ठी।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"desert road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

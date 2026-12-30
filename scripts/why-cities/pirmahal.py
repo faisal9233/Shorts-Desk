@@ -2,7 +2,7 @@ from make import build
 
 S = {"speed": 0.88, "pause": 0.5}
 chapters = [
- ("سب سے نئی تحصیل", "mystery", [
+ ("ایک نئی تحصیل", "mystery", [
   ("فروری دو ہزار تیرہ۔ ایک ذیلی تحصیل کو پوری تحصیل کا درجہ ملتا ہے۔", "फ़रवरी दो हज़ार तेरह। एक ज़ैली तहसील को पूरी तहसील का दर्जा मिलता है।", "government building with flags, morning", 0, {**S, "stamp": "1 Feb 2013"}),
   ("اور ایک چھوٹا شہر اپنے علاقے کا مرکز بن جاتا ہے۔", "और एक छोटा शहर अपने इलाक़े का मरकज़ बन जाता है।", "busy town street", 0, {"hit": True}),
   ("آج ہم چلیں گے پیر محل کی سیر پر۔", "आज हम चलेंगे पीर महल की सैर पर।", "aerial view of a town among green fields, golden hour", 0, {"pause": 0.6}),
@@ -36,7 +36,7 @@ sources = [
  ("Wikipedia, Toba Tek Singh District (1900; 2023)", "https://en.wikipedia.org/wiki/Toba_Tek_Singh_District"),
 ]
 
-build({"title": "Pir Mahal ki Sair: Sab se Nai Tehsil | پیر محل کی سیر: سب سے نئی تحصیل",
-       "title_ur": "پیر محل کی سیر: سب سے نئی تحصیل", "thumb_ur": "پیر محل", "place": "Pir Mahal, Pakistan"},
+build({"title": "Pir Mahal ki Sair: Ek Nai Tehsil | پیر محل کی سیر: ایک نئی تحصیل",
+       "title_ur": "پیر محل کی سیر: ایک نئی تحصیل", "thumb_ur": "پیر محل", "place": "Pir Mahal, Pakistan"},
       ['30.77,72.44', 'پیر محل', 'PAK', 'کمالیہ@30.73,72.65', 'ٹوبہ ٹیک سنگھ@30.97,72.48', 'گوجرہ@31.15,72.68'],
       chapters, sources, 'pirmahal.json')
