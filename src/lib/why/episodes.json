@@ -20211,6 +20211,339 @@
   "words": 419,
   "minutes": 3.4
  },
+ "83": {
+  "title": "Jampur ki Sair: Lakri ke Karigar | جام پور کی سیر: لکڑی کے کاریگر",
+  "title_ur": "جام پور کی سیر: لکڑی کے کاریگر",
+  "thumb_ur": "جام پور",
+  "place": "Jampur, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Jampur",
+    "url": "https://en.wikipedia.org/wiki/Jampur"
+   },
+   {
+    "name": "CityPopulation.de, Jampur (2023: 155,243)",
+    "url": "https://citypopulation.de/en/pakistan/punjab/rajanpur/7270305__jāmpur"
+   },
+   {
+    "name": "Wikipedia, Jampur Tehsil (2023: 1,012,039)",
+    "url": "https://en.wikipedia.org/wiki/Jampur_Tehsil"
+   },
+   {
+    "name": "Wikipedia, Rajanpur District (2023: 2,381,049; 1947)",
+    "url": "https://en.wikipedia.org/wiki/Rajanpur_District"
+   },
+   {
+    "name": "Graana, Jampur: a city's journey through time (woodwork)",
+    "url": "https://graana.com/blog/jampur-a-citys-journey-through-time"
+   },
+   {
+    "name": "MC Jampur",
+    "url": "https://mcjampur.lgpunjab.org.pk/"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "لکڑی کے کاریگر",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"craftsman seen from behind carving wood in a small workshop, warm light\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک چھوٹی سی دکان میں ایک کاریگر لکڑی کے ٹکڑے کو آہستہ آہستہ تراش رہا ہے۔",
+        "hi": "एक छोटी सी दुकान में एक कारीगर लकड़ी के टुकड़े को आहिस्ता आहिस्ता तराश रहा है।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"carved wooden objects on a shelf, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ ہنر یہاں نسل در نسل چلا آ رہا ہے۔",
+        "hi": "यह हुनर यहाँ नस्ल दर नस्ल चला आ रहा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town in flat land with mountains far away, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے جام پور کی سیر پر۔",
+        "hi": "आज हम चलेंगे जामपुर की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.64,70.60",
+        "جام پور",
+        "PAK",
+        "راجن پور@29.10,70.33",
+        "ڈیرہ غازی خان@30.05,70.63",
+        "داجل@29.56,70.38"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جام پور جنوبی پنجاب میں ضلع راجن پور کی ایک تحصیل اور شہر ہے۔",
+        "hi": "जामपुर दक्षिणी पंजाब में ज़िला राजनपुर की एक तहसील और शहर है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar with shops, people seen from far\", \"people\": true, \"stamp\": \"155,243\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ پچپن ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख पचपन हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages among fields, aerial\", \"people\": false, \"stamp\": \"1,012,039\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پوری تحصیل کی آبادی دس لاکھ سے زیادہ ہے، جن میں سے تقریباً ستر فیصد دیہات میں رہتے ہیں۔",
+        "hi": "और पूरी तहसील की आबादी दस लाख से ज़्यादा है, जिनमें से तक़रीबन सत्तर फ़ीसद देहात में रहते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.64,70.60",
+        "جام پور",
+        "PAK",
+        "راجن پور@29.10,70.33",
+        "ڈیرہ غازی خان@30.05,70.63",
+        "داجل@29.56,70.38"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پورے راجن پور ضلع کی آبادی تقریباً تئیس لاکھ اکیاسی ہزار ہے۔",
+        "hi": "पूरे राजनपुर ज़िले की आबादी तक़रीबन तेईस लाख इक्यासी हज़ार है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town at the foot of mountains\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، اسی ضلع کے داجل کی سیر ہم پہلے کر چکے ہیں۔ پہاڑوں کے دامن والا قصبہ۔",
+        "hi": "याद रहे, इसी ज़िले के दाजल की सैर हम पहले कर चुके हैं। पहाड़ों के दामन वाला क़स्बा।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "پرانی کہانی",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.64,70.60",
+        "جام پور",
+        "PAK",
+        "راجن پور@29.10,70.33",
+        "ڈیرہ غازی خان@30.05,70.63",
+        "داجل@29.56,70.38"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جام پور دریائے سندھ اور مغربی پہاڑوں کے بیچ کے میدان میں ہے۔",
+        "hi": "जामपुर दरियाए सिंध और मग़रिबी पहाड़ों के बीच के मैदान में है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"refugees seen from far arriving at a small station, sepia\", \"people\": true, \"stamp\": \"1947\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو سینتالیس کے بعد اس علاقے سے ہندو اور سکھ بھارت چلے گئے، اور بھارت سے آنے والے مسلمان یہاں آباد ہوئے۔",
+        "hi": "उन्नीस सौ सैंतालीस के बाद इस इलाक़े से हिंदू और सिख भारत चले गए, और भारत से आने वाले मुसलमान यहाँ आबाद हुए।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"market day with carts and villagers seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج یہ شہر آس پاس کے سینکڑوں گاؤں کا بازار اور مرکز ہے۔",
+        "hi": "आज यह शहर आस पास के सैंकड़ों गाँव का बाज़ार और मरकज़ है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ہنر اور کھیت",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"colorful carved wooden items in a market stall\", \"people\": false, \"label\": \"لکڑی کا کام\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جام پور اپنے لکڑی کے کام کے لیے مشہور ہے۔ یہاں کے کاریگر لکڑی کی خوبصورت چیزیں بناتے ہیں۔",
+        "hi": "जामपुर अपने लकड़ी के काम के लिए मशहूर है। यहाँ के कारीगर लकड़ी की ख़ूबसूरत चीज़ें बनाते हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"carved wooden pens lying on a table, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق یہاں لکڑی کے نقش دار قلم بھی بنائے جاتے ہیں۔",
+        "hi": "एक ज़रिये के मुताबिक़ यहाँ लकड़ी के नक़्शदार क़लम भी बनाए जाते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"farmers seen from far working in a wheat field\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شہر کے آس پاس کی زرخیز زمین پر کھیتی باڑی ہوتی ہے، جو یہاں کے لوگوں کی روزی کا بڑا ذریعہ ہے۔",
+        "hi": "शहर के आस पास की ज़रख़ेज़ ज़मीन पर खेती बाड़ी होती है, जो यहाँ के लोगों की रोज़ी का बड़ा ज़रिया है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ جام پور",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"carved wooden object glowing in sunset light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جہاں کاریگروں کے ہاتھ لکڑی میں جان ڈال دیتے ہیں۔",
+        "hi": "एक शहर जहाँ कारीगरों के हाथ लकड़ी में जान डाल देते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا جام پور۔",
+        "hi": "यह था जामपुर।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 83,
+  "category": "Pakistan",
+  "words": 246,
+  "minutes": 2.0
+ },
  "24": {
   "title": "Jhang ki Sair: Heer Ranjha ka Shehar | جھنگ کی سیر: ہیر رانجھا کا شہر",
   "title_ur": "جھنگ کی سیر: ہیر رانجھا کا شہر",
@@ -53511,6 +53844,340 @@
   "category": "Pakistan",
   "words": 309,
   "minutes": 2.5
+ },
+ "84": {
+  "title": "Wazirabad ki Sair: Chhuriyon ka Shehar | وزیرآباد کی سیر: چھریوں کا شہر",
+  "title_ur": "وزیرآباد کی سیر: چھریوں کا شہر",
+  "thumb_ur": "وزیرآباد: سٹی آف کٹلری",
+  "place": "Wazirabad, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Wazirabad (Wazir Khan; cutlery; Nizamabad; Alexandra bridge 1876; 2023: 152,624)",
+    "url": "https://en.wikipedia.org/wiki/Wazirabad"
+   },
+   {
+    "name": "Wikipedia, Wazirabad District (2023: 830,396)",
+    "url": "https://en.wikipedia.org/wiki/Wazirabad_District"
+   },
+   {
+    "name": "Wikipedia, Wazirabad Tehsil",
+    "url": "https://en.wikipedia.org/wiki/Wazirabad_Tehsil"
+   },
+   {
+    "name": "Graana, A journey to explore Wazirabad",
+    "url": "https://www.graana.com/blog/a-journey-to-explore-wazirabad"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "چھریوں کا شہر",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"blacksmith forge with sparks flying, dark workshop, warm light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بھٹی کی آگ، ہتھوڑے کی آواز، اور چمکتا ہوا فولاد۔",
+        "hi": "भट्टी की आग, हथौड़े की आवाज़, और चमकता हुआ फ़ौलाद।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"shiny knives and cutlery laid out on a cloth, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس شہر کے لوہار صدیوں سے چھریاں اور ہتھیار بنانے کے لیے مشہور ہیں۔",
+        "hi": "इस शहर के लोहार सदियों से छुरियाँ और हथियार बनाने के लिए मशहूर हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"wide river with an old bridge at sunrise\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور یہ شہر ایک مغل گورنر نے دریائے چناب کے کنارے بسایا تھا۔",
+        "hi": "और यह शहर एक मुग़ल गवर्नर ने दरियाए चनाब के किनारे बसाया था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a city beside a wide river, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے وزیرآباد کی سیر پر۔",
+        "hi": "आज हम चलेंगे वज़ीराबाद की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.44,74.12",
+        "وزیرآباد",
+        "PAK",
+        "گوجرانوالہ@32.16,74.19",
+        "گجرات@32.57,74.08",
+        "سیالکوٹ@32.49,74.53"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "وزیرآباد پنجاب میں دریائے چناب کے کنارے، جی ٹی روڈ پر، لاہور سے تقریباً سو کلومیٹر شمال میں ہے۔",
+        "hi": "वज़ीराबाद पंजाब में दरियाए चनाब के किनारे, जी टी रोड पर, लाहौर से तक़रीबन सौ किलोमीटर उत्तर में है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy city bazaar with shops, people seen from far\", \"people\": true, \"stamp\": \"152,624\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ ترپن ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख तिरपन हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages and fields near a river, aerial\", \"people\": false, \"stamp\": \"830,396\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پرانی وزیرآباد تحصیل، جو اب الگ ضلع ہے، کی آبادی تقریباً آٹھ لاکھ تیس ہزار ہے۔",
+        "hi": "पुरानी वज़ीराबाद तहसील, जो अब अलग ज़िला है, की आबादी तक़रीबन आठ लाख तीस हज़ार है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "وزیر خان کا شہر",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mughal governor seen from far in a garden pavilion, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ شہر مغل بادشاہ شاہ جہاں کے دور میں پنجاب کے گورنر وزیر خان سے جڑا ہے۔",
+        "hi": "यह शहर मुग़ल बादशाह शाह जहाँ के दौर में पंजाब के गवर्नर वज़ीर ख़ान से जुड़ा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.44,74.12",
+        "وزیرآباد",
+        "PAK",
+        "گوجرانوالہ@32.16,74.19",
+        "گجرات@32.57,74.08",
+        "سیالکوٹ@32.49,74.53"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی کے نام پر یہ وزیرآباد کہلایا۔ بسنے کے سال پر ذرائع میں فرق ہے، کچھ سولہ سو چھتیس اور کچھ سولہ سو پینتالیس بتاتے ہیں۔",
+        "hi": "उसी के नाम पर यह वज़ीराबाद कहलाया। बसने के साल पर ज़राए में फ़र्क़ है, कुछ सोलह सौ छत्तीस और कुछ सोलह सौ पैंतालीस बताते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"colorful tile work on an old mosque facade in lahore\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، لاہور کی مشہور مسجد وزیر خان بھی اسی گورنر نے بنوائی تھی۔",
+        "hi": "याद रहे, लाहौर की मशहूर मस्जिद वज़ीर ख़ान भी इसी गवर्नर ने बनवाई थी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"sikh era fort walls, painting style\", \"people\": false, \"stamp\": \"~1760\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سترہ سو ساٹھ کے آس پاس یہ شہر سکھ سرداروں کے قبضے میں چلا گیا، اور بعد میں رنجیت سنگھ کی سلطنت کا حصہ بنا۔",
+        "hi": "सत्रह सौ साठ के आस पास यह शहर सिख सरदारों के क़ब्ज़े में चला गया, और बाद में रंजीत सिंह की सल्तनत का हिस्सा बना।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "فولاد اور پل",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"rows of knives being polished in a workshop\", \"people\": false, \"label\": \"City of Cutlery\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "وزیرآباد کو چھریوں کا شہر، یعنی سٹی آف کٹلری، کہا جاتا ہے۔",
+        "hi": "वज़ीराबाद को छुरियों का शहर, यानी सिटी ऑफ़ कटलरी, कहा जाता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"craftsman seen from behind sharpening a blade on a grinding wheel\", \"people\": true, \"label\": \"نظام آباد\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کے لوہار چھوٹی چھوٹی چھریاں اور اوزار بنانے میں ماہر تھے، اور قریبی بستی نظام آباد ہتھیاروں کے لیے مشہور تھی۔",
+        "hi": "यहाँ के लोहार छोटी छोटी छुरियाँ और औज़ार बनाने में माहिर थे, और क़रीबी बस्ती निज़ामाबाद हथियारों के लिए मशहूर थी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"long old iron railway bridge over a wide river\", \"people\": false, \"label\": \"Alexandra Bridge\", \"stamp\": \"1876\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اٹھارہ سو چھہتر میں چناب پر الیگزینڈرا ریلوے پل کھلا، جسے برطانوی ہندوستان کے بہترین انجینئرنگ کاموں میں گنا جاتا تھا۔",
+        "hi": "अठारह सौ छिहत्तर में चनाब पर अलेक्ज़ेंड्रा रेलवे पुल खुला, जिसे बरतानवी हिंदुस्तान के बेहतरीन इंजीनियरिंग कामों में गिना जाता था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"train crossing a bridge with a highway nearby\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ریل اور جی ٹی روڈ نے وزیرآباد کو تجارت کا ایک اہم مرکز بنا دیا۔",
+        "hi": "रेल और जी टी रोड ने वज़ीराबाद को तिजारत का एक अहम मरकज़ बना दिया।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ وزیرآباد",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"river and bridge at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جو ایک مغل گورنر کے نام پر بسا، اور جس کے لوہاروں کا فولاد آج بھی چمکتا ہے۔",
+        "hi": "एक शहर जो एक मुग़ल गवर्नर के नाम पर बसा, और जिसके लोहारों का फ़ौलाद आज भी चमकता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"city at dusk on the river, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا وزیرآباد۔",
+        "hi": "यह था वज़ीराबाद।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"highway at dawn near a river, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 84,
+  "category": "Pakistan",
+  "words": 282,
+  "minutes": 2.3
  },
  "38": {
   "title": "Zhob ki Sair: Chilghoze ke Jangal | ژوب کی سیر: چلغوزے کے جنگل",
