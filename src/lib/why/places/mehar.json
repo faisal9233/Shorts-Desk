@@ -1,0 +1,260 @@
+{
+ "title": "Mehar ki Sair: Mehndi ka Shehar | میہڑ کی سیر: مہندی کا شہر",
+ "title_ur": "میہڑ کی سیر: مہندی کا شہر",
+ "thumb_ur": "میہڑ",
+ "place": "Mehar, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Mehar Tehsil (1848; Bombay Presidency; 1931; henna; Kirthar)",
+   "url": "https://en.wikipedia.org/wiki/Mehar_Tehsil"
+  },
+  {
+   "name": "CityPopulation.de, Mehar town (2017–2023)",
+   "url": "https://citypopulation.de/en/pakistan/sindh/dadu/8020403__mehar"
+  },
+  {
+   "name": "CityPopulation.de, Mehar tehsil (2023: 520,559)",
+   "url": "https://citypopulation.de/en/pakistan/sindh/admin/dadu/80204__mehar"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "مہندی کا شہر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"henna leaves drying in the sun on mats, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ہرے پتے، جو دھوپ میں سوکھ کر پسیں، تو ہاتھوں پر رنگ بن جاتے ہیں۔",
+       "hi": "हरे पत्ते, जो धूप में सूख कर पिसें, तो हाथों पर रंग बन जाते हैं।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"henna powder in sacks at a market\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سندھ کا ایک شہر اسی مہندی کے لیے جانا جاتا ہے۔",
+       "hi": "सिंध का एक शहर इसी मेहंदी के लिए जाना जाता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town near distant mountains, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے میہڑ کی سیر پر۔",
+       "hi": "आज हम चलेंगे मेहड़ की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "27.18,67.82",
+       "میہڑ",
+       "PAK",
+       "دادو@26.73,67.78",
+       "لاڑکانہ@27.56,68.21",
+       "خیرپور ناتھن شاہ@27.09,67.73"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "میہڑ سندھ کے ضلع دادو کا ایک شہر، اور تحصیل کا صدر مقام ہے، کھیرتھر کے پہاڑوں کے دامن کے قریب۔",
+       "hi": "मेहड़ सिंध के ज़िले दादू का एक शहर, और तहसील का सदर मक़ाम है, खीरथर के पहाड़ों के दामन के क़रीब।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"56,200 → 67,082\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً سڑسٹھ ہزار تھی۔ دو ہزار سترہ میں یہ تقریباً چھپن ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन सड़सठ हज़ार थी। दो हज़ार सत्रह में यह तक़रीबन छप्पन हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among fields, aerial\", \"people\": false, \"stamp\": \"tehsil 520,559\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پوری تحصیل کی آبادی تقریباً پانچ لاکھ بیس ہزار ہے۔",
+       "hi": "और पूरी तहसील की आबादी तक़रीबन पाँच लाख बीस हज़ार है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "انگریز دور",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old colonial office building, sepia\", \"people\": false, \"stamp\": \"1848\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ میہڑ کا تعلقہ اٹھارہ سو اڑتالیس میں انگریز دور میں بنا، اور میہڑ شہر اس کا صدر مقام تھا۔",
+       "hi": "कहा जाता है कि मेहड़ का तअल्लुक़ा अठारह सौ अड़तालीस में अंग्रेज़ दौर में बना, और मेहड़ शहर उसका सदर मक़ाम था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "27.18,67.82",
+       "میہڑ",
+       "PAK",
+       "دادو@26.73,67.78",
+       "لاڑکانہ@27.56,68.21",
+       "خیرپور ناتھن شاہ@27.09,67.73"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس وقت یہ بمبئی پریزیڈنسی کا حصہ تھا، اور انیس سو اکتیس میں دادو الگ ضلع بننے تک لاڑکانہ سے چلایا جاتا تھا۔",
+       "hi": "उस वक़्त यह बंबई प्रेज़िडेंसी का हिस्सा था, और उन्नीस सौ इकतीस में दादू अलग ज़िला बनने तक लाड़काना से चलाया जाता था।"
+      },
+      {
+       "ur": "یاد رہے، دادو، سیہون اور لاڑکانہ کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, दादू, सेहवन और लाड़काना की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "مہندی کی خوشبو",
+   "mood": "festive",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hands decorated with henna patterns, close up, no faces\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "میہڑ مہندی کی پیداوار کے لیے جانا جاتا ہے۔ یہی مہندی شادیوں اور عیدوں پر ہاتھوں کو سجاتی ہے۔",
+       "hi": "मेहड़ मेहंदी की पैदावार के लिए जाना जाता है। यही मेहंदी शादियों और ईदों पर हाथों को सजाती है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rugged brown mountains behind green fields\", \"people\": false, \"label\": \"Kirthar\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر کے مغرب میں کھیرتھر کے پہاڑ ہیں، جو اس علاقے کو ایک الگ رنگ دیتے ہیں۔",
+       "hi": "शहर के मग़रिब में खीरथर के पहाड़ हैं, जो इस इलाक़े को एक अलग रंग देते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ میہڑ",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountains at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پہاڑوں کے دامن میں، مہندی کی خوشبو والا ایک شہر۔",
+       "hi": "पहाड़ों के दामन में, मेहंदी की ख़ुशबू वाला एक शहर।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا میہڑ۔",
+       "hi": "यह था मेहड़।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
