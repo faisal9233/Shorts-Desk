@@ -33080,6 +33080,340 @@
   "words": 244,
   "minutes": 2.0
  },
+ "103": {
+  "title": "Mandi Bahauddin ki Sair: Mandi aur Buzurg | منڈی بہاؤالدین کی سیر: منڈی اور بزرگ",
+  "title_ur": "منڈی بہاؤالدین کی سیر: منڈی اور بزرگ",
+  "thumb_ur": "منڈی بہاؤالدین",
+  "place": "Mandi Bahauddin, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Mandi Bahauddin (name; 1924 station rename; 2023: 232,361)",
+    "url": "https://en.wikipedia.org/wiki/Mandi_Bahauddin"
+   },
+   {
+    "name": "Wikipedia, Mandi Bahauddin District (2023: 1,829,486)",
+    "url": "https://en.wikipedia.org/wiki/Mandi_Bahauddin_District"
+   },
+   {
+    "name": "Pakistan Bureau of Statistics, District at a glance: Mandi Bahauddin",
+    "url": "https://www.pbs.gov.pk/sites/default/files/tables/district_at_glance/Mandi_Bahauddin.pdf"
+   },
+   {
+    "name": "Wikipedia, Mandi Bahauddin Tehsil",
+    "url": "https://en.wikipedia.org/wiki/Mandi_Bahauddin_Tehsil"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "منڈی اور بزرگ",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old railway station signboard being changed, sepia photograph look\", \"people\": false, \"stamp\": \"1924\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ریلوے اسٹیشن کا بورڈ بدلا جاتا ہے۔ پرانا نام اترتا ہے، اور نیا نام لگتا ہے۔",
+        "hi": "एक रेलवे स्टेशन का बोर्ड बदला जाता है। पुराना नाम उतरता है, और नया नाम लगता है।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"grain market with sacks of wheat, sepia\", \"people\": false, \"label\": \"منڈی + بہاؤالدین\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس نام کا ایک حصہ اناج کی منڈی سے آیا، اور دوسرا ایک صوفی بزرگ سے۔",
+        "hi": "इस नाम का एक हिस्सा अनाज की मंडी से आया, और दूसरा एक सूफ़ी बुज़ुर्ग से।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a punjab town between two rivers, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے منڈی بہاؤالدین کی سیر پر۔",
+        "hi": "आज हम चलेंगे मंडी बहाउद्दीन की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.59,73.49",
+        "منڈی بہاؤالدین",
+        "PAK",
+        "جہلم@32.94,73.73",
+        "گجرات@32.57,74.08",
+        "سرگودھا@32.08,72.67"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "منڈی بہاؤالدین پنجاب میں دریائے جہلم اور دریائے چناب کے بیچ، ضلع منڈی بہاؤالدین کا صدر مقام ہے۔",
+        "hi": "मंडी बहाउद्दीन पंजाब में दरियाए जेहलम और दरियाए चनाब के बीच, ज़िला मंडी बहाउद्दीन का सदर मक़ाम है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"232,361\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً دو لاکھ بتیس ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन दो लाख बत्तीस हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.59,73.49",
+        "منڈی بہاؤالدین",
+        "PAK",
+        "جہلم@32.94,73.73",
+        "گجرات@32.57,74.08",
+        "سرگودھا@32.08,72.67"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار سترہ میں یہ تقریباً ایک لاکھ ننانوے ہزار تھی۔",
+        "hi": "दो हज़ार सत्रह में यह तक़रीबन एक लाख निन्यानवे हज़ार थी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages among wheat fields, aerial\", \"people\": false, \"stamp\": \"1,829,486\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پورے ضلع کی آبادی تقریباً اٹھارہ لاکھ انتیس ہزار۔",
+        "hi": "और पूरे ज़िले की आबादी तक़रीबन अठारह लाख उनतीस हज़ार।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "نام کی کہانی",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"farmers seen from far unloading grain sacks at a market\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "نام کا پہلا حصہ منڈی ہے، کیونکہ یہ اناج کی منڈی تھی۔",
+        "hi": "नाम का पहला हिस्सा मंडी है, क्योंकि यह अनाज की मंडी थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small shrine with a green dome under a tree\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور بہاؤالدین ایک صوفی بزرگ تھے۔",
+        "hi": "और बहाउद्दीन एक सूफ़ी बुज़ुर्ग थे।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old railway station building with a steam train, sepia\", \"people\": false, \"label\": \"پنڈی → منڈی\", \"stamp\": \"1924\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو چوبیس میں پنڈی بہاؤالدین ریلوے اسٹیشن کا نام بدل کر منڈی بہاؤالدین ریلوے اسٹیشن رکھ دیا گیا۔",
+        "hi": "उन्नीस सौ चौबीस में पिंडी बहाउद्दीन रेलवे स्टेशन का नाम बदल कर मंडी बहाउद्दीन रेलवे स्टेशन रख दिया गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient greek army seen from far near a river, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کہا جاتا ہے کہ اس علاقے کی لکھی ہوئی تاریخ سکندر اعظم کے زمانے تک جاتی ہے۔",
+        "hi": "कहा जाता है कि इस इलाक़े की लिखी हुई तारीख़ सिकंदर ए आज़म के ज़माने तक जाती है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"river jhelum with a bridge at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، دریا کے پار جہلم کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, दरिया के पार जेहलम की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "دو دریاؤں کی زمین",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"lush green wheat and rice fields, aerial\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو دریاؤں کے بیچ ہونے کی وجہ سے یہاں کی زمین بہت زرخیز ہے۔",
+        "hi": "दो दरियाओं के बीच होने की वजह से यहाँ की ज़मीन बहुत ज़रख़ेज़ है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"grain market with tractor trolleys\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گندم، چاول اور گنا یہاں کی بڑی فصلیں ہیں، اور شہر آج بھی ان کی منڈی ہے۔",
+        "hi": "गेहूँ, चावल और गन्ना यहाँ की बड़ी फ़सलें हैं, और शहर आज भी इनकी मंडी है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"airport departure hall seen from far\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس ضلع کے بہت سے لوگ بیرون ملک کام کرتے ہیں۔",
+        "hi": "इस ज़िले के बहुत से लोग बैरून ए मुल्क काम करते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ منڈی بہاؤالدین",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"fields at sunset between rivers\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جس کا نام ایک منڈی اور ایک بزرگ نے مل کر رکھا۔",
+        "hi": "एक शहर जिसका नाम एक मंडी और एक बुज़ुर्ग ने मिल कर रखा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا منڈی بہاؤالدین۔",
+        "hi": "यह था मंडी बहाउद्दीन।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 103,
+  "category": "Pakistan",
+  "words": 235,
+  "minutes": 1.9
+ },
  "98": {
   "title": "Manjhand ki Sair: Darya ki Yaadein | مانجھند کی سیر: دریا کی یادیں",
   "title_ur": "مانجھند کی سیر: دریا کی یادیں",
@@ -35267,6 +35601,335 @@
   "category": "Pakistan",
   "words": 248,
   "minutes": 2.0
+ },
+ "104": {
+  "title": "Mianwali ki Sair: Do Barrage | میانوالی کی سیر: دو بیراج",
+  "title_ur": "میانوالی کی سیر: دو بیراج",
+  "thumb_ur": "میانوالی",
+  "place": "Mianwali, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Mianwali (founding; 1901, 1961; 2023: 129,500)",
+    "url": "https://en.wikipedia.org/wiki/Mianwali"
+   },
+   {
+    "name": "Wikipedia, Mianwali District (two barrages; Miana family)",
+    "url": "https://en.wikipedia.org/wiki/Mianwali_District"
+   },
+   {
+    "name": "Wikipedia, Jinnah Barrage (1939; 96 MW)",
+    "url": "https://en.wikipedia.org/wiki/Jinnah_Barrage"
+   },
+   {
+    "name": "Wikipedia, Kalabagh (Qila Nawab Sahib)",
+    "url": "https://en.wikipedia.org/wiki/Kalabagh"
+   },
+   {
+    "name": "Mianwali District Government, Important places",
+    "url": "https://mianwali.punjab.gov.pk/node/68"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "دو بیراج",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"wide river flowing through a barrage with gates, hills behind, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دریائے سندھ پہاڑوں سے نکل کر میدان میں آتا ہے، اور ایک بیراج پر رک کر نہروں میں بٹ جاتا ہے۔",
+        "hi": "दरियाए सिंध पहाड़ों से निकल कर मैदान में आता है, और एक बैराज पर रुक कर नहरों में बट जाता है।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a long barrage across a river\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کچھ آگے ایک اور بیراج۔ ایک ہی ضلع میں دو۔",
+        "hi": "कुछ आगे एक और बैराज। एक ही ज़िले में दो।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town near a river with brown hills, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے میانوالی کی سیر پر۔",
+        "hi": "आज हम चलेंगे मियाँवाली की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.58,71.54",
+        "میانوالی",
+        "PAK",
+        "کالا باغ@32.96,71.55",
+        "کندیاں@32.46,71.48",
+        "بھکر@31.63,71.06"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "میانوالی پنجاب کے شمال مغرب میں دریائے سندھ کے کنارے کے قریب، ضلع میانوالی کا صدر مقام ہے۔",
+        "hi": "मियाँवाली पंजाब के शुमाल मग़रिब में दरियाए सिंध के किनारे के क़रीब, ज़िला मियाँवाली का सदर मक़ाम है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"129,500\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ تیس ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख तीस हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small old village with mud houses, sepia\", \"people\": false, \"stamp\": \"1901: 3,591\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو ایک کی مردم شماری میں یہاں صرف تقریباً تین ہزار چھ سو لوگ تھے۔",
+        "hi": "उन्नीस सौ एक की मर्दुम शुमारी में यहाँ सिर्फ़ तक़रीबन तीन हज़ार छह सौ लोग थे।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.58,71.54",
+        "میانوالی",
+        "PAK",
+        "کالا باغ@32.96,71.55",
+        "کندیاں@32.46,71.48",
+        "بھکر@31.63,71.06"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور انیس سو اکسٹھ تک یہ تقریباً اکتیس ہزار ہو گئے۔",
+        "hi": "और उन्नीस सौ इकसठ तक यह तक़रीबन इकतीस हज़ार हो गए।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "میاں علی کا گاؤں",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small village by a river, painting style\", \"people\": false, \"label\": \"میاں + والی\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک روایت کے مطابق یہ شہر سولہویں صدی میں شیخ میاں علی نے ایک چھوٹے سے گاؤں کے طور پر بسایا۔",
+        "hi": "एक रिवायत के मुताबिक़ यह शहर सोलहवीं सदी में शेख़ मियाँ अली ने एक छोटे से गाँव के तौर पर बसाया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old family courtyard, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ضلع کی تاریخ میانہ خاندان سے جڑی بتائی جاتی ہے۔",
+        "hi": "ज़िले की तारीख़ मियाना ख़ानदान से जुड़ी बताई जाती है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"railway junction with tracks crossing\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، اسی ضلع کے کندیاں کی سیر ہم پہلے کر چکے ہیں۔ ریلوے جنکشن والا قصبہ۔",
+        "hi": "याद रहे, इसी ज़िले के कुंदियाँ की सैर हम पहले कर चुके हैं। रेलवे जंक्शन वाला क़स्बा।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "جناح اور چشمہ",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.58,71.54",
+        "میانوالی",
+        "PAK",
+        "کالا باغ@32.96,71.55",
+        "کندیاں@32.46,71.48",
+        "بھکر@31.63,71.06"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "میانوالی پاکستان کا واحد ضلع ہے جس میں دو بیراج ہیں: جناح بیراج اور چشمہ بیراج۔",
+        "hi": "मियाँवाली पाकिस्तान का वाहिद ज़िला है जिसमें दो बैराज हैं: जिन्नाह बैराज और चश्मा बैराज।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"barrage gates with water rushing through\", \"people\": false, \"stamp\": \"1939\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جناح بیراج کالا باغ کے قریب ہے۔ اس کی تعمیر انیس سو انتالیس میں شروع ہوئی۔",
+        "hi": "जिन्नाह बैराज काला बाग़ के क़रीब है। इसकी तामीर उन्नीस सौ उनतालीस में शुरू हुई।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small hydropower station beside a barrage\", \"people\": false, \"stamp\": \"96 MW\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج اس پر چھیانوے میگاواٹ بجلی بنانے کا پلانٹ بھی ہے۔",
+        "hi": "आज इस पर छियानवे मेगावाट बिजली बनाने का प्लांट भी है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old fort on a hillside above a river town\", \"people\": false, \"label\": \"کالا باغ\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کالا باغ میں ایک پرانا قلعہ بھی ہے، جسے مقامی لوگ قلعہ نواب صاحب کہتے ہیں۔",
+        "hi": "काला बाग़ में एक पुराना क़िला भी है, जिसे मक़ामी लोग क़िला नवाब साहिब कहते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ میانوالی",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"river and hills at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جہاں دریائے سندھ پہاڑوں کو چھوڑ کر میدانوں میں داخل ہوتا ہے۔",
+        "hi": "एक शहर जहाँ दरियाए सिंध पहाड़ों को छोड़ कर मैदानों में दाख़िल होता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا میانوالی۔",
+        "hi": "यह था मियाँवाली।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"river road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 104,
+  "category": "Pakistan",
+  "words": 235,
+  "minutes": 1.9
  },
  "21": {
   "title": "Mirpur Khas ki Sair: Aamon ka Shehar | میرپور خاص کی سیر: آموں کا شہر",
@@ -39502,25 +40165,6 @@
         "hi": "अंग्रेज़ों ने मशरिक़ी और मग़रिबी पंजाब को जोड़ने के लिए यहाँ से रेल गुज़ारी, और क़स्बा बढ़ने लगा।"
        }
       ]
-     },
-     {
-      "visual": {
-       "kind": "map",
-       "args": [
-        "32.10,74.87",
-        "نارووال",
-        "PAK",
-        "سیالکوٹ@32.49,74.53",
-        "شکرگڑھ@32.26,75.16",
-        "کرتارپور@32.09,75.02"
-       ]
-      },
-      "lines": [
-       {
-        "ur": "یاد رہے، سیالکوٹ کے قریب کے شہروں میں سے ایمن آباد کی سیر ہم پہلے کر چکے ہیں۔",
-        "hi": "याद रहे, सियालकोट के क़रीब के शहरों में से ऐमनाबाद की सैर हम पहले कर चुके हैं।"
-       }
-      ]
      }
     ]
    },
@@ -39645,8 +40289,8 @@
   ],
   "no": 101,
   "category": "Pakistan",
-  "words": 259,
-  "minutes": 2.1
+  "words": 241,
+  "minutes": 1.9
  },
  "30": {
   "title": "Nawabshah ki Sair: Garmi ka Record | نوابشاہ کی سیر: گرمی کا ریکارڈ",
