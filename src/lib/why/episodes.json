@@ -21608,6 +21608,363 @@
   "words": 580,
   "minutes": 4.6
  },
+ "63": {
+  "title": "Kunri ki Sair: Laal Mirch ka Shehar | کنری کی سیر: لال مرچ کا شہر",
+  "title_ur": "کنری کی سیر: لال مرچ کا شہر",
+  "thumb_ur": "کنری: مرچوں کی منڈی",
+  "place": "Kunri, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Kunri Tehsil (2023: 237,063; chilli capital claim)",
+    "url": "https://en.wikipedia.org/wiki/Kunri_Tehsil"
+   },
+   {
+    "name": "Google Arts & Culture, A virtual tour of Asia's largest chili market: Kunri",
+    "url": "https://artsandculture.google.com/story/aQVxikIP3LMmLw"
+   },
+   {
+    "name": "The Star, Red alert in chilli capital (200+ t/day; 85%+; ~25,000)",
+    "url": "https://www.thestar.com.my/news/focus/2026/08/26/red-alert-in-chilli-capital"
+   },
+   {
+    "name": "Dawn, Painful pinch of pepper prices",
+    "url": "https://dawn.com/news/1792636"
+   },
+   {
+    "name": "Wikipedia, Umerkot District (2023: 1,159,831)",
+    "url": "https://en.wikipedia.org/wiki/Umerkot_District"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "لال میدان",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"huge field covered with drying red chillies, aerial, bright sun\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دور سے دیکھیں تو لگتا ہے زمین پر لال قالین بچھا ہے۔",
+        "hi": "दूर से देखें तो लगता है ज़मीन पर लाल क़ालीन बिछा है।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"close up of piles of dried red chillies\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "قریب جائیں تو پتا چلتا ہے، یہ لاکھوں سرخ مرچیں ہیں جو دھوپ میں سوکھ رہی ہیں۔",
+        "hi": "क़रीब जाएँ तो पता चलता है, यह लाखों सुर्ख़ मिर्चें हैं जो धूप में सूख रही हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"chilli market yard with sacks and traders seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس چھوٹے سے شہر کو ایشیا کا سرخ مرچ کا دارالحکومت کہا جاتا ہے۔",
+        "hi": "इस छोटे से शहर को एशिया का सुर्ख़ मिर्च का दारुल हुकूमत कहा जाता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a small sindhi town among red and green fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے کنری کی سیر پر۔",
+        "hi": "आज हम चलेंगे कुनरी की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "25.18,69.57",
+        "کنری",
+        "PAK",
+        "عمرکوٹ@25.36,69.74",
+        "میرپور خاص@25.53,69.01",
+        "مٹھی@24.74,69.80"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کنری سندھ کے ضلع عمرکوٹ کا ایک قصبہ اور تعلقہ ہے، صحرائے تھر کے کنارے۔",
+        "hi": "कुनरी सिंध के ज़िले उमरकोट का एक क़स्बा और तअल्लुक़ा है, सहराए थर के किनारे।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages among fields at the edge of a desert, aerial\", \"people\": false, \"stamp\": \"237,063\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں تعلقے کی آبادی تقریباً دو لاکھ سینتیس ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में तअल्लुक़े की आबादी तक़रीबन दो लाख सैंतीस हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"quiet small town street with low houses, afternoon\", \"people\": false, \"stamp\": \"~25,000\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "خود قصبہ چھوٹا ہے۔ ایک رپورٹ اس کی آبادی تقریباً پچیس ہزار بتاتی ہے۔",
+        "hi": "ख़ुद क़स्बा छोटा है। एक रिपोर्ट इसकी आबादी तक़रीबन पच्चीस हज़ार बताती है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "25.18,69.57",
+        "کنری",
+        "PAK",
+        "عمرکوٹ@25.36,69.74",
+        "میرپور خاص@25.53,69.01",
+        "مٹھی@24.74,69.80"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پورے عمرکوٹ ضلع کی آبادی تقریباً ساڑھے گیارہ لاکھ ہے۔",
+        "hi": "पूरे उमरकोट ज़िले की आबादी तक़रीबन साढ़े ग्यारह लाख है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "مرچ کی منڈی",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy chilli market with mountains of red chillies\", \"people\": false, \"label\": \"Chilli Capital\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کنری کی منڈی کو ایشیا کی سب سے بڑی مرچ منڈی کہا جاتا ہے۔ یہ لقب سرکاری نہیں، مگر عام طور پر یہی کہا جاتا ہے۔",
+        "hi": "कुनरी की मंडी को एशिया की सबसे बड़ी मिर्च मंडी कहा जाता है। यह लक़ब सरकारी नहीं, मगर आम तौर पर यही कहा जाता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"trucks being loaded with sacks of chillies\", \"people\": false, \"stamp\": \"200+ ton/day\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک رپورٹ کے مطابق فصل کے موسم میں یہاں روزانہ دو سو میٹرک ٹن سے زیادہ مرچ بکتی ہے۔",
+        "hi": "एक रिपोर्ट के मुताबिक़ फ़सल के मौसम में यहाँ रोज़ाना दो सौ मीट्रिक टन से ज़्यादा मिर्च बिकती है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "25.18,69.57",
+        "کنری",
+        "PAK",
+        "عمرکوٹ@25.36,69.74",
+        "میرپور خاص@25.53,69.01",
+        "مٹھی@24.74,69.80"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور یہ علاقہ پاکستان کی پچاسی فیصد سے زیادہ سرخ مرچ پیدا کرتا ہے۔",
+        "hi": "और यह इलाक़ा पाकिस्तान की पचासी फ़ीसद से ज़्यादा सुर्ख़ मिर्च पैदा करता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"red chilli powder being added to a pot of curry, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یعنی پاکستان میں جو لال مرچ کھانے میں ڈالی جاتی ہے، اس کا بڑا حصہ یہیں سے آتا ہے۔",
+        "hi": "यानी पाकिस्तान में जो लाल मिर्च खाने में डाली जाती है, उसका बड़ा हिस्सा यहीं से आता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"women in colorful clothes seen from far picking chillies in a field\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کھیتوں میں مرچ چننے کا کام زیادہ تر عورتیں کرتی ہیں، جو رنگین کپڑوں میں دور سے پھولوں کی طرح لگتی ہیں۔",
+        "hi": "खेतों में मिर्च चुनने का काम ज़्यादा तर औरतें करती हैं, जो रंगीन कपड़ों में दूर से फूलों की तरह लगती हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "مشکلیں",
+    "mood": "sad",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"dark rain clouds over a chilli drying field\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مگر مرچ کی فصل نازک ہے۔ بے وقت بارش، بیماریاں اور قیمتوں کا اتار چڑھاؤ کسانوں کے لیے بڑا مسئلہ ہیں۔",
+        "hi": "मगर मिर्च की फ़सल नाज़ुक है। बेवक़्त बारिश, बीमारियाँ और क़ीमतों का उतार चढ़ाव किसानों के लिए बड़ा मसला हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"wet chillies on muddy ground after rain, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کبھی کبھی بارش میں سوکھتی مرچیں خراب ہو جاتی ہیں، اور پورے سال کی محنت ضائع ہو جاتی ہے۔",
+        "hi": "कभी कभी बारिश में सूखती मिर्चें ख़राब हो जाती हैं, और पूरे साल की मेहनत ज़ाया हो जाती है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"covered warehouse storing sacks of chillies\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی لیے یہاں کے لوگ بہتر گوداموں اور سکھانے کے نئے طریقوں کی ضرورت کی بات کرتے ہیں۔",
+        "hi": "इसी लिए यहाँ के लोग बेहतर गोदामों और सुखाने के नए तरीक़ों की ज़रूरत की बात करते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ کنری",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"red chilli field at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک چھوٹا سا قصبہ، جو پورے ملک کے کھانوں کو ذائقہ اور رنگ دیتا ہے۔",
+        "hi": "एक छोटा सा क़स्बा, जो पूरे मुल्क के खानों को ज़ायक़ा और रंग देता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا کنری۔",
+        "hi": "यह था कुनरी।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"desert edge road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 63,
+  "category": "Pakistan",
+  "words": 293,
+  "minutes": 2.3
+ },
  "2": {
   "title": "Lahore ki Sair: Ek Shehar, Hazaar Rang | لاہور کی سیر: ایک شہر، ہزار رنگ",
   "title_ur": "لاہور کی سیر: ایک شہر، ہزار رنگ",
