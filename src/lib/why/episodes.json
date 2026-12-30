@@ -23642,6 +23642,267 @@
   "words": 424,
   "minutes": 3.4
  },
+ "168": {
+  "title": "Hala ki Sair: Neeli Kashi, Laal Ajrak | ہالا کی سیر: نیلی کاشی، لال اجرک",
+  "title_ur": "ہالا کی سیر: نیلی کاشی، لال اجرک",
+  "thumb_ur": "ہالا",
+  "place": "Hala, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, The Crafts of Sindh (Hala kashi; colours; exports)",
+    "url": "https://en.wikipedia.org/wiki/The_Crafts_of_Sindh"
+   },
+   {
+    "name": "Dawn, The ancient art of Kashigars",
+    "url": "https://www.dawn.com/news/1168007"
+   },
+   {
+    "name": "Wikipedia, Ajrak (made in Matiari, Hala)",
+    "url": "https://en.wikipedia.org/wiki/Ajrak"
+   },
+   {
+    "name": "Wikipedia, Matiari District (talukas; 2005)",
+    "url": "https://en.wikipedia.org/wiki/Matiari_District"
+   },
+   {
+    "name": "Wikipedia, Hala, Sindh",
+    "url": "https://en.wikipedia.org/wiki/Hala,_Sindh"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "نیلی ٹائلیں",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"hands painting blue patterns on a clay tile, close up, no face\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک کمہار مٹی کی ٹائل پر نیلا رنگ پھیرتا ہے۔ ہر ٹائل الگ، ہر نقش ہاتھ سے بنا۔",
+        "hi": "एक कुम्हार मिट्टी की टाइल पर नीला रंग फेरता है। हर टाइल अलग, हर नक़्श हाथ से बना।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"blue and white glazed tiles on a wall\", \"people\": false, \"label\": \"کاشی\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ کاشی کا کام ہے، سندھ کی سب سے پرانی دستکاریوں میں سے ایک۔",
+        "hi": "यह काशी का काम है, सिंध की सबसे पुरानी दस्तकारियों में से एक।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a small town among fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے ہالا کی سیر پر۔",
+        "hi": "आज हम चलेंगे हाला की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "25.81,68.42",
+        "ہالا",
+        "PAK",
+        "مٹیاری@25.60,68.45",
+        "حیدرآباد@25.40,68.37",
+        "بھٹ شاہ@25.80,68.49"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ہالا سندھ کے ضلع مٹیاری کا ایک شہر اور تعلقہ ہے۔",
+        "hi": "हाला सिंध के ज़िले मटियारी का एक शहर और तअल्लुक़ा है।"
+       },
+       {
+        "ur": "مٹیاری ضلع کے تین تعلقے ہیں: مٹیاری، ہالا اور سعید آباد۔",
+        "hi": "मटियारी ज़िले के तीन तअल्लुक़े हैं: मटियारी, हाला और सईदाबाद।",
+        "hit": true
+       },
+       {
+        "ur": "دو ہزار پانچ میں ہالا نئے بننے والے مٹیاری ضلع کا حصہ بنا۔",
+        "hi": "दो हज़ार पाँच में हाला नए बनने वाले मटियारी ज़िले का हिस्सा बना।"
+       },
+       {
+        "ur": "یاد رہے، اسی علاقے کے ٹنڈو جام کی سیر ہم پہلے کر چکے ہیں۔ زرعی یونیورسٹی والا قصبہ۔",
+        "hi": "याद रहे, इसी इलाक़े के टंडो जाम की सैर हम पहले कर चुके हैं। ज़रई यूनिवर्सिटी वाला क़स्बा।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ہالا کی کاشی",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"pottery workshop with kilns and stacked tiles\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ہالا اور نصرپور کاشی کی ٹائلوں کے لیے مشہور ہیں۔",
+        "hi": "हाला और नसरपुर काशी की टाइलों के लिए मशहूर हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"colourful glazed pots lined up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کی کاشی زیادہ تر کوبالٹ نیلے، فیروزی، سرسوں جیسے پیلے، جامنی، بھورے اور سفید رنگوں میں بنتی ہے۔",
+        "hi": "यहाँ की काशी ज़्यादा तर कोबाल्ट नीले, फ़ीरोज़ी, सरसों जैसे पीले, जामुनी, भूरे और सफ़ेद रंगों में बनती है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"boxes of pottery being packed\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ہر ٹائل الگ الگ ہاتھ سے رنگی جاتی ہے، اور ہالا کی ٹائلیں اور برتن مشرق وسطیٰ اور یورپ تک جاتے ہیں۔",
+        "hi": "हर टाइल अलग अलग हाथ से रंगी जाती है, और हाला की टाइलें और बर्तन मशरिक़ ए वुस्ता और यूरोप तक जाते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "اجرک",
+    "mood": "festive",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ajrak cloth with crimson and indigo block print, close up\", \"people\": false, \"label\": \"اجرک\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ہالا اجرک کے لیے بھی جانا جاتا ہے۔ گہرے سرخ اور نیلے رنگ پر ٹھپے سے چھاپا گیا کپڑا۔",
+        "hi": "हाला अजरक के लिए भी जाना जाता है। गहरे सुर्ख़ और नीले रंग पर ठप्पे से छापा गया कपड़ा।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"artisan hands pressing a wooden block on cloth\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اجرک سندھ کی پہچان ہے، اور ہالا کے کاریگر اسے نسلوں سے بناتے آ رہے ہیں۔",
+        "hi": "अजरक सिंध की पहचान है, और हाला के कारीगर इसे नस्लों से बनाते आ रहे हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ ہالا",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"blue tiles glowing at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جو مٹی کو نیلا، اور کپڑے کو سرخ کر دیتا ہے۔",
+        "hi": "एक शहर जो मिट्टी को नीला, और कपड़े को सुर्ख़ कर देता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا ہالا۔",
+        "hi": "यह था हाला।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"highway at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 168,
+  "category": "Pakistan",
+  "words": 206,
+  "minutes": 1.6
+ },
  "91": {
   "title": "Harunabad ki Sair: Mandi ka Shehar | ہارون آباد کی سیر: منڈی کا شہر",
   "title_ur": "ہارون آباد کی سیر: منڈی کا شہر",
@@ -75564,6 +75825,288 @@
   "category": "Pakistan",
   "words": 390,
   "minutes": 3.1
+ },
+ "167": {
+  "title": "Tando Jam ki Sair: Kisanon ki University | ٹنڈو جام کی سیر: کسانوں کی یونیورسٹی",
+  "title_ur": "ٹنڈو جام کی سیر: کسانوں کی یونیورسٹی",
+  "thumb_ur": "ٹنڈو جام",
+  "place": "Tando Jam, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Tando Jam (1981–2023)",
+    "url": "https://en.wikipedia.org/wiki/Tando_Jam"
+   },
+   {
+    "name": "Wikipedia, Sindh Agriculture University (1955; 1 March 1977)",
+    "url": "https://en.wikipedia.org/wiki/Sindh_Agriculture_University"
+   },
+   {
+    "name": "Sindh Agriculture University, About",
+    "url": "https://sau.edu.pk/about-university.php"
+   },
+   {
+    "name": "Sindh Agriculture University, Sustainability Report (1939–40)",
+    "url": "https://sau.edu.pk/Sustainability_Report.php"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "کسانوں کی یونیورسٹی",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"university campus surrounded by experimental fields, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کلاس روم کے باہر کھیت۔ لیبارٹری کے باہر باغ۔ اور طالب علم جو مٹی، بیج اور پانی پڑھتے ہیں۔",
+        "hi": "क्लासरूम के बाहर खेत। लेबोरेटरी के बाहर बाग़। और तालिब ए इल्म जो मिट्टी, बीज और पानी पढ़ते हैं।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"students seen from far walking among crop plots\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ سندھ کی سب سے پرانی زرعی یونیورسٹی کا قصبہ ہے۔",
+        "hi": "यह सिंध की सबसे पुरानी ज़रई यूनिवर्सिटी का क़स्बा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town with a green campus, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے ٹنڈو جام کی سیر پر۔",
+        "hi": "आज हम चलेंगे टंडो जाम की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "25.43,68.53",
+        "ٹنڈو جام",
+        "PAK",
+        "حیدرآباد@25.40,68.37",
+        "ٹنڈو محمد خان@25.12,68.54",
+        "میرپور خاص@25.53,69.01"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ٹنڈو جام سندھ کے ضلع حیدرآباد کا ایک قصبہ ہے۔",
+        "hi": "टंडो जाम सिंध के ज़िले हैदराबाद का एक क़स्बा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"74,303\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً چوہتر ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन चौहत्तर हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "25.43,68.53",
+        "ٹنڈو جام",
+        "PAK",
+        "حیدرآباد@25.40,68.37",
+        "ٹنڈو محمد خان@25.12,68.54",
+        "میرپور خاص@25.53,69.01"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو اکیاسی میں یہاں تقریباً سترہ ہزار لوگ تھے، اور انیس سو اٹھانوے میں تقریباً ساڑھے چھبیس ہزار۔",
+        "hi": "उन्नीस सौ इक्यासी में यहाँ तक़रीबन सत्रह हज़ार लोग थे, और उन्नीस सौ अट्ठानवे में तक़रीबन साढ़े छब्बीस हज़ार।"
+       },
+       {
+        "ur": "یاد رہے، اسی علاقے کے ٹنڈو محمد خان کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, इसी इलाक़े के टंडो मुहम्मद ख़ान की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "سندھ زرعی یونیورسٹی",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old college building, sepia\", \"people\": false, \"stamp\": \"1939–40\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس ادارے کی جڑیں انیس سو انتالیس چالیس تک جاتی ہیں، جب یہ ایک زرعی کالج تھا۔",
+        "hi": "इस इदारे की जड़ें उन्नीस सौ उनतालीस चालीस तक जाती हैं, जब यह एक ज़रई कॉलेज था।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"new campus construction, sepia\", \"people\": false, \"stamp\": \"1955\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو پچپن میں سندھ حکومت نے کالج کو ٹنڈو جام منتقل کیا، اور اسے مزید زمین اور عمارتیں دیں۔",
+        "hi": "उन्नीस सौ पचपन में सिंध हुकूमत ने कॉलेज को टंडो जाम मुंतक़िल किया, और इसे मज़ीद ज़मीन और इमारतें दीं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"university main gate\", \"people\": false, \"label\": \"Sindh Agriculture University\", \"stamp\": \"1 March 1977\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور یکم مارچ انیس سو ستتر کو یہ کالج ایک مکمل یونیورسٹی بن گیا: سندھ ایگریکلچر یونیورسٹی ٹنڈو جام۔",
+        "hi": "और यकुम मार्च उन्नीस सौ सतत्तर को यह कॉलेज एक मुकम्मल यूनिवर्सिटी बन गया: सिंध एग्रीकल्चर यूनिवर्सिटी टंडो जाम।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "کھیت ہی کلاس روم",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"experimental crop plots with labels\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یونیورسٹی کے تجرباتی کھیتوں میں فصلوں کی نئی قسموں پر کام ہوتا ہے۔",
+        "hi": "यूनिवर्सिटी के तजरबाती खेतों में फ़सलों की नई क़िस्मों पर काम होता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"agriculture expert seen from behind talking to farmers in a field\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور یہاں سے پڑھ کر نکلنے والے لوگ پورے سندھ کے کسانوں تک یہ علم لے جاتے ہیں۔",
+        "hi": "और यहाँ से पढ़ कर निकलने वाले लोग पूरे सिंध के किसानों तक यह इल्म ले जाते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ ٹنڈو جام",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"campus fields at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک قصبہ جو کھیتوں کو پڑھاتا ہے۔",
+        "hi": "एक क़स्बा जो खेतों को पढ़ाता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا ٹنڈو جام۔",
+        "hi": "यह था टंडो जाम।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 167,
+  "category": "Pakistan",
+  "words": 206,
+  "minutes": 1.6
  },
  "120": {
   "title": "Tando Muhammad Khan ki Sair: Meeron ka Tando | ٹنڈو محمد خان کی سیر: میروں کا ٹنڈو",
