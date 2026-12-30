@@ -8334,6 +8334,344 @@
   "words": 757,
   "minutes": 6.1
  },
+ "65": {
+  "title": "Digri ki Sair: Ganne ka Shehar | ڈگری کی سیر: گنے کا شہر",
+  "title_ur": "ڈگری کی سیر: گنے کا شہر",
+  "thumb_ur": "ڈگری",
+  "place": "Digri, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Digri Tehsil (second largest town; Digri Sugar Mills)",
+    "url": "https://en.wikipedia.org/wiki/Digri_Tehsil"
+   },
+   {
+    "name": "CityPopulation.de, Digri town (2017: 36,745; latest 41,774)",
+    "url": "https://citypopulation.de/en/pakistan/sindh/mirpur_khas/8130102__digri"
+   },
+   {
+    "name": "CityPopulation.de, Digri Taluka (2023: 234,578)",
+    "url": "https://citypopulation.de/en/pakistan/sindh/admin/mirpur_khas/81301__digri"
+   },
+   {
+    "name": "Wikipedia, Mirpur Khas (1806; mango festival since 1955)",
+    "url": "https://en.wikipedia.org/wiki/Mirpur_Khas"
+   },
+   {
+    "name": "Wikipedia, Sindhri Tehsil",
+    "url": "https://en.wikipedia.org/wiki/Sindhri_Tehsil"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "میٹھا دھواں",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old sugar mill chimney with smoke at dawn, fields around\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سردیوں میں جب گنے کی کٹائی ہوتی ہے، تو اس قصبے کی ایک پرانی مل کی چمنی سے دھواں اٹھنے لگتا ہے۔",
+        "hi": "सर्दियों में जब गन्ने की कटाई होती है, तो इस क़स्बे की एक पुरानी मिल की चिमनी से धुआँ उठने लगता है।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"tractor trolleys loaded with sugarcane waiting at a mill gate\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ سندھ کی سب سے پرانی شوگر ملوں میں سے ایک ہے۔",
+        "hi": "यह सिंध की सबसे पुरानी शुगर मिलों में से एक है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a small sindhi town among sugarcane fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے ڈگری کی سیر پر۔",
+        "hi": "आज हम चलेंगे डिगरी की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "25.16,69.11",
+        "ڈگری",
+        "PAK",
+        "میرپور خاص@25.53,69.01",
+        "ٹنڈو باگو@24.79,68.97",
+        "حیدرآباد@25.40,68.37"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ڈگری سندھ کے ضلع میرپور خاص کا ایک قصبہ اور تعلقہ ہے۔",
+        "hi": "डिगरी सिंध के ज़िले मीरपुर ख़ास का एक क़स्बा और तअल्लुक़ा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town main road with shops, people seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ میرپور خاص ضلع کا دوسرا بڑا قصبہ ہے۔",
+        "hi": "यह मीरपुर ख़ास ज़िले का दूसरा बड़ा क़स्बा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "25.16,69.11",
+        "ڈگری",
+        "PAK",
+        "میرپور خاص@25.53,69.01",
+        "ٹنڈو باگو@24.79,68.97",
+        "حیدرآباد@25.40,68.37"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار سترہ کی مردم شماری میں قصبے کی آبادی تقریباً چھتیس ہزار سات سو تھی، اور تازہ اعداد کے مطابق تقریباً بیالیس ہزار۔",
+        "hi": "दो हज़ार सत्रह की मर्दुम शुमारी में क़स्बे की आबादी तक़रीबन छत्तीस हज़ार सात सौ थी, और ताज़ा आदाद के मुताबिक़ तक़रीबन बयालीस हज़ार।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages among green fields and canals, aerial\", \"people\": false, \"stamp\": \"234,578\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس میں پورے تعلقے کی آبادی تقریباً دو لاکھ پینتیس ہزار تھی۔",
+        "hi": "दो हज़ार तेईस में पूरे तअल्लुक़े की आबादी तक़रीबन दो लाख पैंतीस हज़ार थी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"men seen from far in sindhi caps and ajrak at a tea stall\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں سندھی سب سے زیادہ بولی جاتی ہے۔",
+        "hi": "यहाँ सिंधी सबसे ज़्यादा बोली जाती है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "میرپور خاص کا علاقہ",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old talpur era building with domes, painting style\", \"people\": false, \"stamp\": \"1806\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ڈگری جس ضلع میں ہے، اس کا نام میرپور خاص شہر سے ہے، جسے تالپور حکمرانوں نے اٹھارہ سو چھ میں بسایا۔",
+        "hi": "डिगरी जिस ज़िले में है, उसका नाम मीरपुर ख़ास शहर से है, जिसे तालपुर हुक्मरानों ने अठारह सौ छह में बसाया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mango festival stall with many mango varieties displayed\", \"people\": false, \"stamp\": \"1955\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "میرپور خاص آموں کے لیے مشہور ہے، اور وہاں انیس سو پچپن سے ہر سال آموں کا میلہ لگتا ہے۔",
+        "hi": "मीरपुर ख़ास आमों के लिए मशहूर है, और वहाँ उन्नीस सौ पचपन से हर साल आमों का मेला लगता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"large sindhri mango cut open, close up\", \"people\": false, \"label\": \"سندھڑی\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور مشہور سندھڑی آم کا نام بھی اسی ضلع کے ایک تعلقے، سندھڑی، سے جڑا ہے۔",
+        "hi": "और मशहूर सिंधड़ी आम का नाम भी इसी ज़िले के एक तअल्लुक़े, सिंधड़ी, से जुड़ा है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "گنا اور شکر",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"sugar mill machinery crushing sugarcane, close up\", \"people\": false, \"label\": \"Digri Sugar Mills\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ڈگری کی سب سے مشہور جگہ ڈگری شوگر ملز ہے۔",
+        "hi": "डिगरी की सबसे मशहूर जगह डिगरी शुगर मिल्स है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old industrial building with brick walls, sepia look\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ سندھ کی سب سے پرانی شوگر ملوں میں سے ایک مانی جاتی ہے۔",
+        "hi": "यह सिंध की सबसे पुरानी शुगर मिलों में से एक मानी जाती है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"farmers seen from far loading sugarcane onto a trolley\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کٹائی کے موسم میں آس پاس کے گاؤں سے کسان اپنا گنا ٹرالیوں میں بھر کر یہاں لاتے ہیں۔",
+        "hi": "कटाई के मौसम में आस पास के गाँव से किसान अपना गन्ना ट्रॉलियों में भर कर यहाँ लाते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"canal flowing beside tall sugarcane fields\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کھیتوں کو پانی نہروں سے ملتا ہے، اور زمین پر گنے کے ساتھ دوسری فصلیں بھی اگتی ہیں۔",
+        "hi": "खेतों को पानी नहरों से मिलता है, और ज़मीन पर गन्ने के साथ दूसरी फ़सलें भी उगती हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ ڈگری",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"sugarcane fields at sunset with a mill chimney\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک چھوٹا سا قصبہ، جس کی پہچان ایک پرانی شوگر مل اور گنے کے ہرے کھیت ہیں۔",
+        "hi": "एक छोटा सा क़स्बा, जिसकी पहचान एक पुरानी शुगर मिल और गन्ने के हरे खेत हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا ڈگری۔",
+        "hi": "यह था डिगरी।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"canal road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 65,
+  "category": "Pakistan",
+  "words": 259,
+  "minutes": 2.1
+ },
  "36": {
   "title": "Dera Ismail Khan ki Sair: Darya ke Kinare | ڈیرہ اسماعیل خان کی سیر: دریا کے کنارے",
   "title_ur": "ڈیرہ اسماعیل خان کی سیر: دریا کے کنارے",
