@@ -1,0 +1,441 @@
+{
+ "title": "Tando Bago ki Sair: Mir ka Tando | ٹنڈو باگو کی سیر: میر کا ٹنڈو",
+ "title_ur": "ٹنڈو باگو کی سیر: میر کا ٹنڈو",
+ "thumb_ur": "ٹنڈو باگو",
+ "place": "Tando Bago, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Tando Bago (founded ~1734 by Mir Bago Talpur; 2017: 17,546)",
+   "url": "https://en.wikipedia.org/wiki/Tando_Bago"
+  },
+  {
+   "name": "Wikipedia, Tando Bago Tehsil",
+   "url": "https://en.wikipedia.org/wiki/Tando_Bago_Tehsil"
+  },
+  {
+   "name": "CityPopulation.de, Tando Bago Taluka (1998: 243,147; 2023: 426,535)",
+   "url": "https://www.citypopulation.de/en/pakistan/sindh/admin/badin/80105__tando_bago"
+  },
+  {
+   "name": "Wikipedia, Badin District ('Sugar State')",
+   "url": "https://en.wikipedia.org/wiki/Badin_District"
+  },
+  {
+   "name": "Wikipedia, Talpur dynasty",
+   "url": "https://en.wikipedia.org/wiki/Talpur_dynasty"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "میر کا ٹنڈو",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"row of sindhi town road signs on a highway, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سندھ میں بہت سے شہروں کے نام ٹنڈو سے شروع ہوتے ہیں۔ ٹنڈو آدم، ٹنڈو الہ یار، ٹنڈو جام۔",
+       "hi": "सिंध में बहुत से शहरों के नाम टंडो से शुरू होते हैं। टंडो आदम, टंडो अल्लाह यार, टंडो जाम।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old sindhi village with a haveli and palm trees, painting style\", \"people\": false, \"label\": \"ٹنڈو\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ ٹنڈو کا مطلب ہے کسی سردار کی بسائی ہوئی بستی یا ٹھکانہ۔",
+       "hi": "कहा जाता है कि टंडो का मतलब है किसी सरदार की बसाई हुई बस्ती या ठिकाना।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old haveli with carved wooden doors in a sindhi town, warm light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج کی کہانی ایسی ہی ایک بستی کی ہے، جسے تقریباً تین سو سال پہلے ایک تالپور میر نے بسایا۔",
+       "hi": "आज की कहानी ऐसी ही एक बस्ती की है, जिसे तक़रीबन तीन सौ साल पहले एक तालपुर मीर ने बसाया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a small town among green fields and canals, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے ٹنڈو باگو کی سیر پر۔",
+       "hi": "आज हम चलेंगे टंडो बागो की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "24.79,68.97",
+       "ٹنڈو باگو",
+       "PAK",
+       "بدین@24.66,68.84",
+       "حیدرآباد@25.40,68.37",
+       "میرپور خاص@25.53,69.01"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ٹنڈو باگو سندھ کے ضلع بدین کا ایک قصبہ اور تحصیل ہے۔",
+       "hi": "टंडो बागो सिंध के ज़िले बदीन का एक क़स्बा और तहसील है।"
+      },
+      {
+       "ur": "یہ بدین شہر کے شمال مشرق میں ہے، اور حیدرآباد سے جنوب میں۔",
+       "hi": "यह बदीन शहर के उत्तर पूरब में है, और हैदराबाद से दक्षिण में।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"flat wetland landscape with water channels and birds, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ علاقہ دریائے سندھ کے ڈیلٹا کے قریب ہے۔ زمین ہموار ہے، اور جگہ جگہ نہریں اور جھیلیں ہیں۔",
+       "hi": "यह इलाक़ा दरियाए सिंध के डेल्टा के क़रीब है। ज़मीन हमवार है, और जगह जगह नहरें और झीलें हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small town street with shops and donkey carts, people seen from far\", \"people\": true, \"stamp\": \"17,546\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سترہ میں قصبے کی آبادی تقریباً ساڑھے سترہ ہزار تھی۔",
+       "hi": "दो हज़ार सत्रह में क़स्बे की आबादी तक़रीबन साढ़े सत्रह हज़ार थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among green fields and canals, aerial\", \"people\": false, \"stamp\": \"426,535\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور دو ہزار تئیس میں پوری تحصیل کی آبادی تقریباً چار لاکھ چھبیس ہزار تھی۔",
+       "hi": "और दो हज़ार तेईस में पूरी तहसील की आबादी तक़रीबन चार लाख छब्बीस हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "24.79,68.97",
+       "ٹنڈو باگو",
+       "PAK",
+       "بدین@24.66,68.84",
+       "حیدرآباد@25.40,68.37",
+       "میرپور خاص@25.53,69.01"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو اٹھانوے میں یہ صرف تقریباً دو لاکھ تینتالیس ہزار تھی، یعنی پچیس سال میں آبادی تقریباً دوگنی ہو گئی۔",
+       "hi": "उन्नीस सौ अट्ठानवे में यह सिर्फ़ तक़रीबन दो लाख तैंतालीस हज़ार थी, यानी पच्चीस साल में आबादी तक़रीबन दोगुनी हो गई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"farmers seen from far in sindhi caps working in a field\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں سندھی زبان بولی جاتی ہے، اور زیادہ تر لوگ دیہات میں کھیتی باڑی کرتے ہیں۔",
+       "hi": "यहाँ सिंधी ज़बान बोली जाती है, और ज़्यादा तर लोग देहात में खेती बाड़ी करते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "تالپوروں کی بستی",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"sindhi chieftain seen from far on horseback near a canal, painting style\", \"people\": true, \"stamp\": \"~1734\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ قصبہ تقریباً سترہ سو چونتیس میں میر باگو تالپور نے بسایا۔",
+       "hi": "यह क़स्बा तक़रीबन सत्रह सौ चौंतीस में मीर बागो तालपुर ने बसाया।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town name written on an old arch gate, close up\", \"people\": false, \"label\": \"ٹنڈو + باگو\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انہی کے نام پر اسے ٹنڈو باگو کہا گیا۔ یعنی باگو کا ٹنڈو۔",
+       "hi": "इन्हीं के नाम पर इसे टंडो बागो कहा गया। यानी बागो का टंडो।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old sindhi court scene with nobles, painting style, no face detail\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تالپور ایک بلوچ قبیلہ تھا، جس نے بعد میں سندھ پر حکومت کی۔",
+       "hi": "तालपुर एक बलूच क़बीला था, जिसने बाद में सिंध पर हुकूमत की।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "24.79,68.97",
+       "ٹنڈو باگو",
+       "PAK",
+       "بدین@24.66,68.84",
+       "حیدرآباد@25.40,68.37",
+       "میرپور خاص@25.53,69.01"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سترہ سو تراسی سے اٹھارہ سو تینتالیس تک تالپور میر سندھ کے حکمران رہے۔",
+       "hi": "सत्रह सौ तिरासी से अठारह सौ तैंतालीस तक तालपुर मीर सिंध के हुक्मरान रहे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"battle scene with cavalry and smoke, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر اٹھارہ سو تینتالیس میں میانی کی لڑائی کے بعد انگریزوں نے سندھ پر قبضہ کر لیا۔",
+       "hi": "फिर अठारह सौ तैंतालीस में मियानी की लड़ाई के बाद अंग्रेज़ों ने सिंध पर क़ब्ज़ा कर लिया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old family haveli courtyard with arches, afternoon light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "میر باگو کی اولاد، جسے باگانی شاخ کہا جاتا ہے، صدیوں تک اس قصبے کی نمایاں رہائشی رہی۔",
+       "hi": "मीर बागो की औलाद, जिसे बागानी शाख़ कहा जाता है, सदियों तक इस क़स्बे की नुमायाँ रिहाइशी रही।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old census ledger page, sepia close up\", \"people\": false, \"stamp\": \"1874: 1,033\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اٹھارہ سو چوہتر کے آس پاس یہ ایک تعلقے کا صدر مقام تھا، اور اس وقت اس کی آبادی صرف تقریباً ایک ہزار تینتیس تھی۔",
+       "hi": "अठारह सौ चौहत्तर के आस पास यह एक तअल्लुक़े का सदर मक़ाम था, और उस वक़्त इसकी आबादी सिर्फ़ तक़रीबन एक हज़ार तैंतीस थी।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "شوگر سٹیٹ",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tall sugarcane fields with a sugar mill chimney far away\", \"people\": false, \"label\": \"Sugar State\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بدین ضلع کو سندھ کی شوگر سٹیٹ بھی کہا جاتا ہے، کیونکہ یہاں گنا اور چینی بہت پیدا ہوتی ہے۔",
+       "hi": "बदीन ज़िले को सिंध की शुगर स्टेट भी कहा जाता है, क्योंकि यहाँ गन्ना और चीनी बहुत पैदा होती है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"line of tractor trolleys loaded with sugarcane on a road, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سردیوں میں گنے سے لدی ٹرالیاں شوگر ملوں کی طرف قطاروں میں جاتی ہیں۔",
+       "hi": "सर्दियों में गन्ने से लदी ट्रॉलियाँ शुगर मिलों की तरफ़ क़तारों में जाती हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"canal with water buffaloes bathing, warm light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کی زمین کو دریائے سندھ کی نہروں سے پانی ملتا ہے۔",
+       "hi": "यहाँ की ज़मीन को दरियाए सिंध की नहरों से पानी मिलता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rice paddy and cotton fields side by side, golden light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گنے کے علاوہ یہاں چاول، گندم اور کپاس بھی اگتی ہے۔",
+       "hi": "गन्ने के अलावा यहाँ चावल, गेहूँ और कपास भी उगती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dry cracked canal bed with a farmer seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر کبھی کبھی پانی کی کمی کسانوں کے لیے بڑا مسئلہ بن جاتی ہے۔",
+       "hi": "मगर कभी कभी पानी की कमी किसानों के लिए बड़ा मसला बन जाती है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ ٹنڈو باگو",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"sugarcane fields at sunset with palm trees\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک قصبہ جو تین سو سال پہلے ایک میر کا ٹھکانہ بنا، اور آج گنے کے کھیتوں میں گھرا ہے۔",
+       "hi": "एक क़स्बा जो तीन सौ साल पहले एक मीर का ठिकाना बना, और आज गन्ने के खेतों में घिरा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا ٹنڈو باگو۔",
+       "hi": "यह था टंडो बागो।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"canal road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
