@@ -8432,6 +8432,289 @@
   "words": 215,
   "minutes": 1.7
  },
+ "296": {
+  "title": "Bhaun ki Sair: Chakwal ka Purana Qasba | بھون کی سیر: چکوال کا پرانا قصبہ",
+  "title_ur": "بھون کی سیر: چکوال کا پرانا قصبہ",
+  "thumb_ur": "بھون",
+  "place": "Bhaun, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "CityPopulation.de, Bhaun (2017–2023)",
+    "url": "https://citypopulation.de/en/pakistan/punjab/chakwal/7050502__bhaun/"
+   },
+   {
+    "name": "Dawn, Chakwal's oldest village losing its historic sites (2015)",
+    "url": "https://www.dawn.com/news/1200706"
+   },
+   {
+    "name": "Wikipedia, Bhaun (12 km; railway; 1901)",
+    "url": "https://en.wikipedia.org/wiki/Bhaun"
+   },
+   {
+    "name": "Punjab University, archaeological survey (Bhaun temples)",
+    "url": "https://pu.edu.pk/images/journal/archaeological/PDF/2_V5_17.pdf"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "چکوال کا پرانا قصبہ",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old town with brick havelis, sepia morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو ایک میں ایک قصبہ قریب کے ضلعی شہر جتنا ہی بڑا تھا۔",
+        "hi": "उन्नीस सौ एक में एक क़स्बा क़रीब के ज़िलई शहर जितना ही बड़ा था।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old small railway station, sepia\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس کا اپنا ریلوے اسٹیشن تھا، اور یہ تجارت کا مرکز تھا۔",
+        "hi": "इसका अपना रेलवे स्टेशन था, और यह तिजारत का मरकज़ था।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town on a plateau, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے بھون کی سیر پر۔",
+        "hi": "आज हम चलेंगे भौन की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.86,72.76",
+        "بھون",
+        "PAK",
+        "چکوال@32.93,72.86",
+        "چوآ سیدن شاہ@32.72,72.98",
+        "کلر کہار@32.78,72.70"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بھون پنجاب کے ضلع چکوال کا ایک قصبہ ہے، چکوال شہر سے تقریباً بارہ کلومیٹر دور۔",
+        "hi": "भौन पंजाब के ज़िले चकवाल का एक क़स्बा है, चकवाल शहर से तक़रीबन बारह किलोमीटर दूर।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town bazaar, people seen from far\", \"people\": true, \"stamp\": \"18,859 → 21,711\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً ساڑھے اکیس ہزار تھی۔ دو ہزار سترہ میں یہ تقریباً انیس ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन साढ़े इक्कीस हज़ार थी। दो हज़ार सत्रह में यह तक़रीबन उन्नीस हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.86,72.76",
+        "بھون",
+        "PAK",
+        "چکوال@32.93,72.86",
+        "چوآ سیدن شاہ@32.72,72.98",
+        "کلر کہار@32.78,72.70"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو ایک میں بھون میں تقریباً پانچ ہزار تین سو لوگ تھے، اور چکوال شہر میں تقریباً ساڑھے چھ ہزار۔",
+        "hi": "उन्नीस सौ एक में भौन में तक़रीबन पाँच हज़ार तीन सौ लोग थे, और चकवाल शहर में तक़रीबन साढ़े छह हज़ार।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "پرانی عمارتیں",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old stone buildings in narrow lanes\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک مقامی مؤرخ کے مطابق بھون تقریباً سات سو سال پرانا ہے۔ یہ بات مقامی روایت پر مبنی ہے۔",
+        "hi": "एक मक़ामी मुअर्रिख़ के मुताबिक़ भौन तक़रीबन सात सौ साल पुराना है। यह बात मक़ामी रिवायत पर मबनी है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ruined old temple spire among houses\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں پرانے مندروں کے کھنڈر، ایک سمادھی، اور تقسیم سے پہلے کا ایک پرانا بازار ہے۔",
+        "hi": "यहाँ पुराने मंदिरों के खंडर, एक समाधि, और तक़सीम से पहले का एक पुराना बाज़ार है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"crumbling carved wooden balcony\", \"people\": false, \"stamp\": \"Dawn\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار پندرہ کی ایک ڈان رپورٹ کے مطابق یہ تاریخی عمارتیں توجہ نہ ملنے کی وجہ سے ختم ہو رہی ہیں۔",
+        "hi": "दो हज़ार पंद्रह की एक डॉन रिपोर्ट के मुताबिक़ यह तारीख़ी इमारतें तवज्जोह न मिलने की वजह से ख़त्म हो रही हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "آج کا بھون",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"quiet town street, people seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج بھون ایک میونسپل کمیٹی ہے، اور چکوال کے قریب ایک پرسکون قصبہ۔",
+        "hi": "आज भौन एक म्युनिसिपल कमेटी है, और चकवाल के क़रीब एक पुरसुकून क़स्बा।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.86,72.76",
+        "بھون",
+        "PAK",
+        "چکوال@32.93,72.86",
+        "چوآ سیدن شاہ@32.72,72.98",
+        "کلر کہار@32.78,72.70"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، چکوال، چوآ سیدن شاہ اور تلہ گنگ کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, चकवाल, चोआ सैदन शाह और तलागंग की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ بھون",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old buildings at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پرانی عمارتوں اور پرانی یادوں والا ایک قصبہ۔",
+        "hi": "पुरानी इमारतों और पुरानी यादों वाला एक क़स्बा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا بھون۔",
+        "hi": "यह था भौन।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 296,
+  "category": "Pakistan",
+  "words": 203,
+  "minutes": 1.6
+ },
  "54": {
   "title": "Bhawana ki Sair: Chenab ka Kinara | بھوانہ کی سیر: چناب کا کنارہ",
   "title_ur": "بھوانہ کی سیر: چناب کا کنارہ",
@@ -58639,6 +58922,262 @@
   "words": 287,
   "minutes": 2.3
  },
+ "295": {
+  "title": "Kuri Dulal ki Sair: Pothohar ka Qasba | کوری دولال کی سیر: پوٹھوہار کا قصبہ",
+  "title_ur": "کوری دولال کی سیر: پوٹھوہار کا قصبہ",
+  "thumb_ur": "کوری دولال",
+  "place": "Kuri Dulal, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Kuri Dolal (Gujar Khan Tehsil; union council; ~22,000)",
+    "url": "https://en.wikipedia.org/wiki/Kuri_Dolal"
+   },
+   {
+    "name": "Wikipedia, Gujar Khan Tehsil",
+    "url": "https://en.wikipedia.org/wiki/Gujar_Khan_Tehsil"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "پوٹھوہار کا قصبہ",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"rolling ravine land with terraced fields, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پوٹھوہار کی اونچی نیچی زمین، کٹے پھٹے نالے، اور بارش پر چلنے والے کھیت۔",
+        "hi": "पोठोहार की ऊँची नीची ज़मीन, कटे फटे नाले, और बारिश पर चलने वाले खेत।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town among fields\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس زمین میں ایک قصبہ ہے، جو اپنی یونین کونسل کا مرکز ہے۔",
+        "hi": "इस ज़मीन में एक क़स्बा है, जो अपनी यूनियन कौंसल का मरकज़ है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a small town on a plateau, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے کوری دولال کی سیر پر۔",
+        "hi": "आज हम चलेंगे कूरी दोलाल की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "33.38,73.26",
+        "کوری دولال",
+        "PAK",
+        "گوجر خان@33.25,73.30",
+        "کہوٹہ@33.59,73.39",
+        "راولپنڈی@33.60,73.04"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کوری دولال پنجاب کے ضلع راولپنڈی کی تحصیل گوجر خان کا ایک قصبہ ہے۔",
+        "hi": "कूरी दोलाल पंजाब के ज़िले रावलपिंडी की तहसील गूजर ख़ान का एक क़स्बा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"village houses on a ridge\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ یونین کونسل کوری دولال کا صدر مقام ہے، اور آس پاس کے کئی گاؤں اس یونین کونسل میں آتے ہیں۔",
+        "hi": "यह यूनियन कौंसल कूरी दोलाल का सदर मक़ाम है, और आस पास के कई गाँव इस यूनियन कौंसल में आते हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"village street, people seen from far\", \"people\": true, \"stamp\": \"~22,000\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق اس کی آبادی تقریباً بائیس ہزار ہے۔ مردم شماری کا الگ عدد ہمیں نہیں ملا۔",
+        "hi": "एक ज़रिये के मुताबिक़ इसकी आबादी तक़रीबन बाईस हज़ार है। मर्दुम शुमारी का अलग अदद हमें नहीं मिला।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "پوٹھوہار کی زندگی",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"farmer seen from behind plowing a field\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پوٹھوہار کے اس علاقے میں کھیت زیادہ تر بارش کے پانی پر چلتے ہیں۔",
+        "hi": "पोठोहार के इस इलाक़े में खेत ज़्यादातर बारिश के पानी पर चलते हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old village well\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سچ یہ ہے کہ اس قصبے کی تاریخ کے بارے میں ہمیں کوئی پکا ذریعہ نہیں ملا۔",
+        "hi": "सच यह है कि इस क़स्बे की तारीख़ के बारे में हमें कोई पक्का ज़रिया नहीं मिला।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "33.38,73.26",
+        "کوری دولال",
+        "PAK",
+        "گوجر خان@33.25,73.30",
+        "کہوٹہ@33.59,73.39",
+        "راولپنڈی@33.60,73.04"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، گوجر خان، کہوٹہ اور راولپنڈی کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, गूजर ख़ान, कहूटा और रावलपिंडी की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "گاؤں کی رونق",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small shops in a village bazaar, seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کا چھوٹا سا بازار آس پاس کے گاؤں کی ضرورتیں پوری کرتا ہے۔",
+        "hi": "यहाँ का छोटा सा बाज़ार आस पास के गाँव की ज़रूरतें पूरी करता है।",
+        "hit": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ کوری دولال",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ravines at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پوٹھوہار کی اونچی نیچی زمین پر ایک چھوٹا سا قصبہ۔",
+        "hi": "पोठोहार की ऊँची नीची ज़मीन पर एक छोटा सा क़स्बा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"village at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا کوری دولال۔",
+        "hi": "यह था कूरी दोलाल।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 295,
+  "category": "Pakistan",
+  "words": 174,
+  "minutes": 1.4
+ },
  "2": {
   "title": "Lahore ki Sair: Ek Shehar, Hazaar Rang | لاہور کی سیر: ایک شہر، ہزار رنگ",
   "title_ur": "لاہور کی سیر: ایک شہر، ہزار رنگ",
@@ -76092,8 +76631,8 @@
       },
       "lines": [
        {
-        "ur": "نوکوٹ سندھ کا ایک قصبہ ہے، میرپورخاص سے تقریباً تریسٹھ کلومیٹر جنوب میں۔",
-        "hi": "नौकोट सिंध का एक क़स्बा है, मीरपुरख़ास से तक़रीबन तिरसठ किलोमीटर जुनूब में।"
+        "ur": "نوکوٹ سندھ کا ایک قصبہ ہے، میرپورخاص کے جنوب میں، تھر کے کنارے پر۔",
+        "hi": "नौकोट सिंध का एक क़स्बा है, मीरपुरख़ास के जुनूब में, थर के किनारे पर।"
        }
       ]
      },
@@ -76275,7 +76814,7 @@
   ],
   "no": 294,
   "category": "Pakistan",
-  "words": 210,
+  "words": 211,
   "minutes": 1.7
  },
  "220": {
