@@ -11418,6 +11418,289 @@
   "words": 204,
   "minutes": 1.6
  },
+ "221": {
+  "title": "Choa Saidan Shah ki Sair: Namak ke Paharon mein Mandir | چوآ سیدن شاہ کی سیر: نمک کے پہاڑوں میں مندر",
+  "title_ur": "چوآ سیدن شاہ کی سیر: نمک کے پہاڑوں میں مندر",
+  "thumb_ur": "چوآ سیدن شاہ",
+  "place": "Choa Saidan Shah, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Choa Saidan Shah Tehsil (1993; 2023: 167,537)",
+    "url": "https://en.wikipedia.org/wiki/Choa_Saidan_Shah_Tehsil"
+   },
+   {
+    "name": "CityPopulation.de, Choa Saidan Shah",
+    "url": "https://www.citypopulation.de/en/pakistan/punjab/admin/chakwal/70502__choa_saidan_shah"
+   },
+   {
+    "name": "Wikipedia, Katas Raj Temples (M-2 Kallar Kahar; 7th–10th c.)",
+    "url": "https://en.wikipedia.org/wiki/Katas_Raj_Temples"
+   },
+   {
+    "name": "World History Encyclopedia, Katas Raj",
+    "url": "https://www.worldhistory.org/Katas_Raj/"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "نمک کے پہاڑوں میں مندر",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient stone temples around a green pond in rocky hills, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "نمک کے پہاڑوں کی چٹانیں، ایک سبز تالاب، اور اس کے گرد صدیوں پرانے پتھر کے مندر۔",
+        "hi": "नमक के पहाड़ों की चट्टानें, एक सब्ज़ तालाब, और उसके गिर्द सदियों पुराने पत्थर के मंदिर।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"temple towers against hills\", \"people\": false, \"label\": \"Katas Raj\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ کٹاس راج ہے۔ اور اس کے پاس ایک قصبہ۔",
+        "hi": "यह कटास राज है। और उसके पास एक क़स्बा।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town in green hills, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے چوآ سیدن شاہ کی سیر پر۔",
+        "hi": "आज हम चलेंगे चोआ सैदन शाह की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.72,72.99",
+        "چوآ سیدن شاہ",
+        "PAK",
+        "کٹاس راج@32.72,72.95",
+        "چکوال@32.93,72.86",
+        "کھیوڑہ@32.65,73.01"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "چوآ سیدن شاہ پنجاب کے ضلع چکوال کا ایک قصبہ اور تحصیل کا صدر مقام ہے۔ انیس سو ترانوے میں اسے سب ڈویژن کا درجہ ملا۔",
+        "hi": "चोआ सैदन शाह पंजाब के ज़िले चकवाल का एक क़स्बा और तहसील का सदर मक़ाम है। उन्नीस सौ तिरानवे में इसे सब डिवीज़न का दर्जा मिला।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small hill town bazaar, people seen from far\", \"people\": true, \"stamp\": \"167,537 · urban 41,074\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں تحصیل کی آبادی تقریباً ایک لاکھ ساڑھے سڑسٹھ ہزار تھی۔ اس میں سے تقریباً اکتالیس ہزار شہری ہیں۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में तहसील की आबादी तक़रीबन एक लाख साढ़े सड़सठ हज़ार थी। इसमें से तक़रीबन इकतालीस हज़ार शहरी हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.72,72.99",
+        "چوآ سیدن شاہ",
+        "PAK",
+        "کٹاس راج@32.72,72.95",
+        "چکوال@32.93,72.86",
+        "کھیوڑہ@32.65,73.01"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، چکوال، کھیوڑہ اور تلہ گنگ کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, चकवाल, खेवड़ा और तला गंग की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "کٹاس راج",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.72,72.99",
+        "چوآ سیدن شاہ",
+        "PAK",
+        "کٹاس راج@32.72,72.95",
+        "چکوال@32.93,72.86",
+        "کھیوڑہ@32.65,73.01"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کٹاس راج کے مندر ایم ٹو موٹروے کے کلر کہار انٹرچینج کے پاس ہیں۔",
+        "hi": "कटास राज के मंदिर एम टू मोटरवे के कलर कहार इंटरचेंज के पास हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"carved stone temple wall close up\", \"people\": false, \"stamp\": \"7th–10th century\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق یہاں کے مندر ساتویں سے دسویں صدی کے بیچ شاہی خاندانوں نے بنوائے۔",
+        "hi": "एक ज़रिये के मुताबिक़ यहाँ के मंदिर सातवीं से दसवीं सदी के बीच शाही ख़ानदानों ने बनवाए।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"pilgrims seen from behind near a temple pond\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ ہندو عقیدے کا ایک اہم مقام ہے، اور آج بھی یہاں زائرین آتے ہیں۔",
+        "hi": "यह हिंदू अक़ीदे का एक अहम मक़ाम है, और आज भी यहाँ ज़ाइरीन आते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "پوٹھوہار کی پہاڑیاں",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"green hills with terraced fields\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "چوآ سیدن شاہ نمک کے پہاڑوں کی ہری بھری پہاڑیوں میں ہے۔ یہاں کا موسم میدانوں سے ٹھنڈا ہے۔",
+        "hi": "चोआ सैदन शाह नमक के पहाड़ों की हरी भरी पहाड़ियों में है। यहाँ का मौसम मैदानों से ठंडा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"village houses on a hillside\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پوری تحصیل کے پچھتر فیصد سے زیادہ لوگ گاؤں میں رہتے ہیں۔",
+        "hi": "और पूरी तहसील के पचहत्तर फ़ीसद से ज़्यादा लोग गाँव में रहते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ چوآ سیدن شاہ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"temples silhouetted at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک قصبہ، جس کے پڑوس میں صدیوں پرانی عبادت گاہیں ہیں۔",
+        "hi": "एक क़स्बा, जिसके पड़ोस में सदियों पुरानी इबादतगाहें हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"hill town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا چوآ سیدن شاہ۔",
+        "hi": "यह था चोआ सैदन शाह।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"hill road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 221,
+  "category": "Pakistan",
+  "words": 207,
+  "minutes": 1.7
+ },
  "171": {
   "title": "Chuharkana ki Sair: Sacha Sauda | چوہڑکانہ کی سیر: سچا سودا",
   "title_ur": "چوہڑکانہ کی سیر: سچا سودا",
@@ -41724,6 +42007,284 @@
   "category": "Pakistan",
   "words": 332,
   "minutes": 2.7
+ },
+ "222": {
+  "title": "Khalabat ki Sair: Dooba Hua Gaon | کھلابٹ کی سیر: ڈوبا ہوا گاؤں",
+  "title_ur": "کھلابٹ کی سیر: ڈوبا ہوا گاؤں",
+  "thumb_ur": "کھلابٹ",
+  "place": "Khalabat, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Khalabat Township (1974; 2023: 55,850)",
+    "url": "https://en.wikipedia.org/wiki/Khalabat_Township"
+   },
+   {
+    "name": "Dawn, Tarbela displaced (120 villages; ~92,000)",
+    "url": "https://www.dawn.com/news/405602/day-of-action-against-dams-observed"
+   },
+   {
+    "name": "Express Tribune, Tarbela relocations: Damned by a dam",
+    "url": "https://tribune.com.pk/story/88665/tarbela-relocations-damned-by-a-dam"
+   },
+   {
+    "name": "Khalabat blog, History of Khalabat Residential (name; citrus)",
+    "url": "https://khalabat.blogspot.com/2011/11/history-of-khalabat-residential.html"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "ڈوبا ہوا گاؤں",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"vast reservoir with calm water, morning mist\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک بڑی جھیل۔ اس کے نیچے، پانی کی گہرائی میں، کبھی سو سے زیادہ گاؤں تھے۔",
+        "hi": "एक बड़ी झील। इसके नीचे, पानी की गहराई में, कभी सौ से ज़्यादा गाँव थे।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"planned township with rows of houses\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ان میں سے ایک گاؤں کا نام تھا کھلابٹ۔ اور اسی نام پر ایک نیا شہر بسایا گیا۔",
+        "hi": "इनमें से एक गाँव का नाम था खलाबट। और उसी नाम पर एक नया शहर बसाया गया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a planned town near a large lake, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے کھلابٹ ٹاؤن شپ کی سیر پر۔",
+        "hi": "आज हम चलेंगे खलाबट टाउनशिप की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "34.06,72.89",
+        "کھلابٹ",
+        "PAK",
+        "ہری پور@33.99,72.93",
+        "تربیلا@34.09,72.70",
+        "ایبٹ آباد@34.15,73.21"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کھلابٹ ٹاؤن شپ خیبر پختونخوا کے ضلع ہری پور میں ہے، تربیلا ڈیم کے قریب۔",
+        "hi": "खलाबट टाउनशिप ख़ैबर पख़्तूनख़्वा के ज़िले हरीपुर में है, तरबेला डैम के क़रीब।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town street, people seen from far\", \"people\": true, \"stamp\": \"55,850\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً ساڑھے پچپن ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन साढ़े पचपन हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "34.06,72.89",
+        "کھلابٹ",
+        "PAK",
+        "ہری پور@33.99,72.93",
+        "تربیلا@34.09,72.70",
+        "ایبٹ آباد@34.15,73.21"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، ہری پور کی سیر ہم پہلے کر چکے ہیں، جہاں ہم نے تربیلا ڈیم کی بات کی تھی۔",
+        "hi": "याद रहे, हरीपुर की सैर हम पहले कर चुके हैं, जहाँ हमने तरबेला डैम की बात की थी।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ڈیم کے لیے گھر چھوڑنا",
+    "mood": "sad",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old village houses with water rising, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جب تربیلا ڈیم بنا، تو دریائے سندھ کے کنارے کے بہت سے گاؤں پانی میں ڈوب گئے۔",
+        "hi": "जब तरबेला डैम बना, तो दरियाए सिंध के किनारे के बहुत से गाँव पानी में डूब गए।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"families seen from far carrying belongings on a road, sepia\", \"people\": true, \"stamp\": \"120+ villages · ~92,000\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اندازے مختلف ہیں، لیکن ڈان کے مطابق ایک سو بیس سے زیادہ گاؤں کے تقریباً بانوے ہزار لوگوں کو اپنا گھر چھوڑنا پڑا۔",
+        "hi": "अंदाज़े मुख़्तलिफ़ हैं, लेकिन डॉन के मुताबिक़ एक सौ बीस से ज़्यादा गाँव के तक़रीबन बानवे हज़ार लोगों को अपना घर छोड़ना पड़ा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"construction of new houses, sepia\", \"people\": false, \"stamp\": \"1974\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ان کے لیے انیس سو چوہتر میں کھلابٹ میں نئے گھروں کی تعمیر شروع ہوئی۔",
+        "hi": "उनके लिए उन्नीस सौ चौहत्तर में खलाबट में नए घरों की तामीर शुरू हुई।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "نئی زندگی",
+    "mood": "warm",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"citrus orchard in green hills\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک مقامی ذریعے کے مطابق ڈوبنے والے کھلابٹ گاؤں کے لوگ اپنے مالٹوں کے باغوں کے لیے جانے جاتے تھے۔",
+        "hi": "एक मक़ामी ज़रिये के मुताबिक़ डूबने वाले खलाबट गाँव के लोग अपने माल्टों के बाग़ों के लिए जाने जाते थे।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"children seen from behind playing in a township street\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ان کی اگلی نسلیں اسی نئے شہر میں بڑی ہو رہی ہیں، لیکن بہت سے لوگ آج بھی روزگار اور پوری بحالی کے مسائل کی بات کرتے ہیں۔",
+        "hi": "आज उनकी अगली नस्लें इसी नए शहर में बड़ी हो रही हैं, लेकिन बहुत से लोग आज भी रोज़गार और पूरी बहाली के मसाइल की बात करते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ کھلابٹ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"lake at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جو ایک ڈوبے ہوئے گاؤں کی یاد میں بسا۔",
+        "hi": "एक शहर जो एक डूबे हुए गाँव की याद में बसा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"township at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا کھلابٹ۔",
+        "hi": "यह था खलाबट।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"lakeside road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 222,
+  "category": "Pakistan",
+  "words": 223,
+  "minutes": 1.8
  },
  "96": {
   "title": "Khanpur ki Sair: Katoron ka Shehar | خان پور کی سیر: کٹوروں کا شہر",
