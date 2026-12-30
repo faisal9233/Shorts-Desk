@@ -1,0 +1,261 @@
+{
+ "title": "Setharja ki Sair: Sehra ke Kinare | سیٹھارجا کی سیر: صحرا کے کنارے",
+ "title_ur": "سیٹھارجا کی سیر: صحرا کے کنارے",
+ "thumb_ur": "سیٹھارجا",
+ "place": "Setharja, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "CityPopulation.de, Setharja (1981–2023)",
+   "url": "https://citypopulation.de/en/pakistan/sindh/khairpur/8100603__sethārja"
+  },
+  {
+   "name": "Wikipedia, Setharja (Thari Mirwah Tehsil)",
+   "url": "https://en.wikipedia.org/wiki/Setharja"
+  },
+  {
+   "name": "Wikipedia, Khairpur District",
+   "url": "https://en.wikipedia.org/wiki/Khairpur_District"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "صحرا کے کنارے",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"date palm orchards meeting sand dunes, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "خیرپور کے کھجور کے باغ، اور ان کے مشرق میں ریت کے ٹیلے۔",
+       "hi": "ख़ैरपुर के खजूर के बाग़, और उनके मशरिक़ में रेत के टीले।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small town among palms\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ان دونوں کے بیچ ایک چھوٹا سا قصبہ ہے۔",
+       "hi": "इन दोनों के बीच एक छोटा सा क़स्बा है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a small town among palm groves, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے سیٹھارجا کی سیر پر۔",
+       "hi": "आज हम चलेंगे सेठारजा की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "27.21,68.47",
+       "سیٹھارجا",
+       "PAK",
+       "خیرپور@27.53,68.76",
+       "رانی پور@27.29,68.51",
+       "گمبٹ@27.35,68.52"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سیٹھارجا سندھ کے ضلع خیرپور کی تحصیل ٹھری میرواہ کا ایک قصبہ ہے۔",
+       "hi": "सेठारजा सिंध के ज़िले ख़ैरपुर की तहसील ठरी मीरवाह का एक क़स्बा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small town bazaar, people seen from far\", \"people\": true, \"stamp\": \"32,741\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً پونے تینتیس ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन पौने तैंतीस हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "27.21,68.47",
+       "سیٹھارجا",
+       "PAK",
+       "خیرپور@27.53,68.76",
+       "رانی پور@27.29,68.51",
+       "گمبٹ@27.35,68.52"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو اکیاسی میں یہ تقریباً سوا اٹھارہ ہزار تھی، انیس سو اٹھانوے میں تقریباً سوا ستائیس ہزار، اور دو ہزار سترہ میں تقریباً تیس ہزار۔",
+       "hi": "उन्नीस सौ इक्यासी में यह तक़रीबन सवा अठारह हज़ार थी, उन्नीस सौ अट्ठानवे में तक़रीबन सवा सत्ताईस हज़ार, और दो हज़ार सत्रह में तक़रीबन तीस हज़ार।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خیرپور کا علاقہ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dates drying in the sun on mats\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ضلع خیرپور اپنی کھجوروں کے لیے مشہور ہے، اور اس کا مشرقی حصہ تھر کے صحرا سے ملتا ہے۔",
+       "hi": "ज़िला ख़ैरपुर अपनी खजूरों के लिए मशहूर है, और उसका मशरिक़ी हिस्सा थर के सहरा से मिलता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "27.21,68.47",
+       "سیٹھارجا",
+       "PAK",
+       "خیرپور@27.53,68.76",
+       "رانی پور@27.29,68.51",
+       "گمبٹ@27.35,68.52"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، خیرپور، رانی پور اور گمبٹ کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, ख़ैरपुर, रानीपुर और गंबट की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک چھوٹے قصبے کی زندگی",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"market stalls with vegetables, people seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کا بازار آس پاس کے گاؤں کے لوگوں کی ضرورتیں پوری کرتا ہے۔",
+       "hi": "यहाँ का बाज़ार आस पास के गाँव के लोगों की ज़रूरतें पूरी करता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"quiet lane with brick houses\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سچ یہ ہے کہ سیٹھارجا کی تاریخ کے بارے میں ہمیں کوئی پکا ذریعہ نہیں ملا۔ اس لیے ہم کوئی کہانی نہیں بنائیں گے۔",
+       "hi": "सच यह है कि सेठारजा की तारीख़ के बारे में हमें कोई पक्का ज़रिया नहीं मिला। इसलिए हम कोई कहानी नहीं बनाएँगे।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ سیٹھارجا",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"palms at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کھجوروں اور ریت کے بیچ ایک چھوٹا قصبہ۔",
+       "hi": "खजूरों और रेत के बीच एक छोटा क़स्बा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا سیٹھارجا۔",
+       "hi": "यह था सेठारजा।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"road through palms at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
