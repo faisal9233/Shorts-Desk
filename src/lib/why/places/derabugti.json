@@ -1,0 +1,265 @@
+{
+ "title": "Dera Bugti ki Sair: Gas ka Zila | ڈیرہ بگٹی کی سیر: گیس کا ضلع",
+ "title_ur": "ڈیرہ بگٹی کی سیر: گیس کا ضلع",
+ "thumb_ur": "ڈیرہ بگٹی",
+ "place": "Dera Bugti, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Sui gas field (1952; 1955; largest)",
+   "url": "https://en.wikipedia.org/wiki/Sui_gas_field"
+  },
+  {
+   "name": "CityPopulation.de, Dera Bugti district (2023: 355,274)",
+   "url": "https://www.citypopulation.de/en/pakistan/balochistan/205__dera_bugti"
+  },
+  {
+   "name": "Dawn, A contradiction (gas deprivation)",
+   "url": "https://www.dawn.com/news/1908970"
+  },
+  {
+   "name": "The Friday Times, Fueling a nation, failing its people (2025)",
+   "url": "https://www.thefridaytimes.com/11-Oct-2025/fueling-nation-failing-people-dera-bugti-resources"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "گیس کا ضلع",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dry mountains with a gas plant flare in the distance, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بلوچستان کے خشک پہاڑوں کے بیچ ایک ضلع، جس کی زمین کے نیچے سے نکلنے والی گیس نے پورے ملک کے چولہے جلائے۔",
+       "hi": "बलूचिस्तान के ख़ुश्क पहाड़ों के बीच एक ज़िला, जिसकी ज़मीन के नीचे से निकलने वाली गैस ने पूरे मुल्क के चूल्हे जलाए।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small town in a dry valley\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس ضلع کا صدر مقام ایک چھوٹا سا شہر ہے۔",
+       "hi": "इस ज़िले का सदर मक़ाम एक छोटा सा शहर है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town among dry hills, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے ڈیرہ بگٹی کی سیر پر۔",
+       "hi": "आज हम चलेंगे डेरा बुगटी की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "29.04,69.16",
+       "ڈیرہ بگٹی",
+       "PAK",
+       "سوئی@28.64,69.18",
+       "کشمور@28.43,69.58",
+       "کوہلو@29.90,69.25"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ڈیرہ بگٹی بلوچستان کا ایک شہر، اور ضلع ڈیرہ بگٹی کا صدر مقام ہے۔",
+       "hi": "डेरा बुगटी बलूचिस्तान का एक शहर, और ज़िला डेरा बुगटी का सदर मक़ाम है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages in a dry valley, aerial\", \"people\": false, \"stamp\": \"district 355,274\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں پورے ضلع کی آبادی تقریباً تین لاکھ پچپن ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में पूरे ज़िले की आबादी तक़रीबन तीन लाख पचपन हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "29.04,69.16",
+       "ڈیرہ بگٹی",
+       "PAK",
+       "سوئی@28.64,69.18",
+       "کشمور@28.43,69.58",
+       "کوہلو@29.90,69.25"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سچ یہ ہے کہ ڈیرہ بگٹی شہر کی الگ آبادی کا پکا عدد ہمیں نہیں ملا۔",
+       "hi": "सच यह है कि डेरा बुगटी शहर की अलग आबादी का पक्का अदद हमें नहीं मिला।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "سوئی کی گیس",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"gas field pipes and plant in a desert, seen from far\", \"people\": false, \"stamp\": \"1952 · 1955\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی ضلع میں سوئی کا گیس فیلڈ ہے۔ یہاں گیس انیس سو باون میں ملی، اور انیس سو پچپن میں پیداوار شروع ہوئی۔",
+       "hi": "इसी ज़िले में सुई का गैस फ़ील्ड है। यहाँ गैस उन्नीस सौ बावन में मिली, और उन्नीस सौ पचपन में पैदावार शुरू हुई।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"blue gas flame on a stove, close up\", \"people\": false, \"label\": \"Sui gas field\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ پاکستان کا سب سے بڑا قدرتی گیس فیلڈ بتایا جاتا ہے۔ اسی لیے پاکستان میں قدرتی گیس کو آج بھی اکثر سوئی گیس کہا جاتا ہے۔",
+       "hi": "यह पाकिस्तान का सबसे बड़ा क़ुदरती गैस फ़ील्ड बताया जाता है। इसी लिए पाकिस्तान में क़ुदरती गैस को आज भी अक्सर सुई गैस कहा जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "29.04,69.16",
+       "ڈیرہ بگٹی",
+       "PAK",
+       "سوئی@28.64,69.18",
+       "کشمور@28.43,69.58",
+       "کوہلو@29.90,69.25"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، کشمور، کندھ کوٹ اور سبی کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, कश्मोर, कंधकोट और सिब्बी की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک سوال",
+   "mood": "sad",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"firewood stacked beside a mud house\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ڈان اور دوسرے اخباروں کے مطابق اتنی گیس کے باوجود ضلع کے زیادہ تر لوگوں کے گھروں تک گیس نہیں پہنچی، اور بہت سے لوگ آج بھی لکڑی جلاتے ہیں۔",
+       "hi": "डॉन और दूसरे अख़बारों के मुताबिक़ इतनी गैस के बावजूद ज़िले के ज़्यादातर लोगों के घरों तक गैस नहीं पहुँची, और बहुत से लोग आज भी लकड़ी जलाते हैं।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ ڈیرہ بگٹی",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountains at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ضلع جس کی گیس نے ملک کو روشن کیا۔",
+       "hi": "एक ज़िला जिसकी गैस ने मुल्क को रोशन किया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا ڈیرہ بگٹی۔",
+       "hi": "यह था डेरा बुगटी।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"desert road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
