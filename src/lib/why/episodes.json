@@ -7212,6 +7212,289 @@
   "words": 586,
   "minutes": 4.7
  },
+ "258": {
+  "title": "Bela ki Sair: Maidan aur Jungle | بیلہ کی سیر: میدان اور جنگل",
+  "title_ur": "بیلہ کی سیر: میدان اور جنگل",
+  "thumb_ur": "بیلہ",
+  "place": "Bela, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Bela, Balochistan",
+    "url": "https://en.wikipedia.org/wiki/Bela,_Balochistan"
+   },
+   {
+    "name": "CityPopulation.de, Bela (1998–2023)",
+    "url": "https://www.citypopulation.de/en/pakistan/balochistan/lasbela/2150102__bela"
+   },
+   {
+    "name": "Wikipedia, Bela Tehsil (2023: 129,264; 2022 floods)",
+    "url": "https://en.wikipedia.org/wiki/Bela_Tehsil"
+   },
+   {
+    "name": "Wikipedia, Lasbela District (Alexander; 711 CE; name; Gondrani)",
+    "url": "https://en.wikipedia.org/wiki/Lasbela_District"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "میدان اور جنگل",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"flat plain surrounded by rugged hills, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بلوچستان کے جنوب میں، پہاڑوں سے گھرا ایک ہموار میدان۔ اس کے نام کا مطلب ہی میدان اور جنگل ہے۔",
+        "hi": "बलूचिस्तान के जुनूब में, पहाड़ों से घिरा एक हमवार मैदान। इसके नाम का मतलब ही मैदान और जंगल है।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town on a plain\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس میدان کا ایک پرانا شہر ہے۔",
+        "hi": "इस मैदान का एक पुराना शहर है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town on a plain with hills, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے بیلہ کی سیر پر۔",
+        "hi": "आज हम चलेंगे बेला की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "26.23,66.31",
+        "بیلہ",
+        "PAK",
+        "اوتھل@25.81,66.62",
+        "خضدار@27.81,66.61",
+        "حب@25.05,66.89"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بیلہ بلوچستان کے ضلع لسبیلہ کا ایک قصبہ، اور بیلہ تحصیل کا صدر مقام ہے۔ ضلع کا صدر مقام اوتھل ہے۔",
+        "hi": "बेला बलूचिस्तान के ज़िले लसबेला का एक क़स्बा, और बेला तहसील का सदर मक़ाम है। ज़िले का सदर मक़ाम ओथल है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town bazaar, people seen from far\", \"people\": true, \"stamp\": \"29,380\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں قصبے کی آبادی تقریباً انتیس ہزار چار سو تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में क़स्बे की आबादी तक़रीबन उनतीस हज़ार चार सौ थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages on a plain, aerial\", \"people\": false, \"stamp\": \"1998: 16,705 · tehsil 129,264\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو اٹھانوے میں یہ تقریباً پونے سترہ ہزار تھی۔ اور پوری تحصیل کی آبادی تقریباً ایک لاکھ انتیس ہزار ہے۔",
+        "hi": "उन्नीस सौ अट्ठानवे में यह तक़रीबन पौने सत्रह हज़ार थी। और पूरी तहसील की आबादी तक़रीबन एक लाख उनतीस हज़ार है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "قدیم راستہ",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient army marching across a plain, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کہا جاتا ہے کہ سکندر ہندوستان سے واپسی پر لسبیلہ کے اسی علاقے سے گزرا تھا، تقریباً تئیس سو سال پہلے۔",
+        "hi": "कहा जाता है कि सिकंदर हिंदुस्तान से वापसी पर लसबेला के इसी इलाक़े से गुज़रा था, तक़रीबन तेईस सौ साल पहले।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "26.23,66.31",
+        "بیلہ",
+        "PAK",
+        "اوتھل@25.81,66.62",
+        "خضدار@27.81,66.61",
+        "حب@25.05,66.89"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور تقریباً تیرہ سو سال پہلے ایک عرب لشکر بھی اسی راستے سے سندھ کی طرف گیا۔",
+        "hi": "और तक़रीबन तेरह सौ साल पहले एक अरब लश्कर भी इसी रास्ते से सिंध की तरफ़ गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient caves carved into a rocky hillside\", \"people\": false, \"label\": \"Gondrani caves\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بیلہ کے علاقے میں گوندرانی کے پرانے غار بھی ہیں، جو پہاڑ کی چٹانوں میں کھودے گئے ہیں۔",
+        "hi": "बेला के इलाक़े में गोंदरानी के पुराने ग़ार भी हैं, जो पहाड़ की चट्टानों में खोदे गए हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "سیلاب کے بعد",
+    "mood": "sad",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"flood-damaged road and houses, no people\", \"people\": false, \"stamp\": \"2022\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار بائیس کے سیلاب نے بیلہ تحصیل کو شدید نقصان پہنچایا، اور ایک ذریعے کے مطابق تقریباً دو تہائی گھر، دکانیں اور سڑکیں تباہ ہوئیں۔",
+        "hi": "दो हज़ार बाईस के सैलाब ने बेला तहसील को शदीद नुक़सान पहुँचाया, और एक ज़रिये के मुताबिक़ तक़रीबन दो तिहाई घर, दुकानें और सड़कें तबाह हुईं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "26.23,66.31",
+        "بیلہ",
+        "PAK",
+        "اوتھل@25.81,66.62",
+        "خضدار@27.81,66.61",
+        "حب@25.05,66.89"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، حب اور خضدار کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, हब और ख़ुज़दार की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ بیلہ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"hills at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پہاڑوں کے بیچ ایک میدان، اور اس میں ایک پرانا قصبہ۔",
+        "hi": "पहाड़ों के बीच एक मैदान, और उसमें एक पुराना क़स्बा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا بیلہ۔",
+        "hi": "यह था बेला।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"highway across a plain at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 258,
+  "category": "Pakistan",
+  "words": 212,
+  "minutes": 1.7
+ },
  "100": {
   "title": "Bhakkar ki Sair: Thal ke Chane | بھکر کی سیر: تھل کے چنے",
   "title_ur": "بھکر کی سیر: تھل کے چنے",
@@ -24305,8 +24588,8 @@
       },
       "lines": [
        {
-        "ur": "سندھ کے شمالی کنارے پر، دھان کے کھیتوں اور نہروں کے بیچ ایک قصبہ۔",
-        "hi": "सिंध के शुमाली किनारे पर, धान के खेतों और नहरों के बीच एक क़स्बा।",
+        "ur": "سندھ کے شمالی کنارے پر، ہرے کھیتوں اور نہروں کے بیچ ایک قصبہ۔",
+        "hi": "सिंध के शुमाली किनारे पर, हरे खेतों और नहरों के बीच एक क़स्बा।",
         "speed": 0.88,
         "pause": 0.5
        }
@@ -24475,8 +24758,8 @@
       },
       "lines": [
        {
-        "ur": "گڈو بیراج کی نہریں اس علاقے کے کھیتوں کو پانی دیتی ہیں، اور قصبے کا بازار گاؤں کا مرکز ہے۔",
-        "hi": "गुड्डू बैराज की नहरें इस इलाक़े के खेतों को पानी देती हैं, और क़स्बे का बाज़ार गाँव का मरकज़ है।",
+        "ur": "اس علاقے میں نہروں کا پانی کھیتوں کو سیراب کرتا ہے، اور قصبے کا بازار گاؤں کا مرکز ہے۔",
+        "hi": "इस इलाक़े में नहरों का पानी खेतों को सैराब करता है, और क़स्बे का बाज़ार गाँव का मरकज़ है।",
         "hit": true
        }
       ]
@@ -24550,7 +24833,7 @@
   ],
   "no": 255,
   "category": "Pakistan",
-  "words": 201,
+  "words": 199,
   "minutes": 1.6
  },
  "115": {
@@ -40000,6 +40283,280 @@
   "no": 169,
   "category": "Pakistan",
   "words": 192,
+  "minutes": 1.5
+ },
+ "257": {
+  "title": "Kallur Kot ki Sair: Thal aur Sindh ke Beech | کلورکوٹ کی سیر: تھل اور سندھ کے بیچ",
+  "title_ur": "کلورکوٹ کی سیر: تھل اور سندھ کے بیچ",
+  "thumb_ur": "کلورکوٹ",
+  "place": "Kallur Kot, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Kalurkot (tehsil HQ; North-Western Railway)",
+    "url": "https://en.wikipedia.org/wiki/Kalurkot"
+   },
+   {
+    "name": "CityPopulation.de, Kalur Kot town (2017)",
+    "url": "https://citypopulation.de/en/pakistan/punjab/bhakkar/7040206__kalūr_kot/"
+   },
+   {
+    "name": "CityPopulation.de, Kalur Kot tehsil (2023: 415,708)",
+    "url": "https://www.citypopulation.de/en/pakistan/punjab/admin/bhakkar/70402__kalur_kot"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "تھل اور سندھ کے بیچ",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"sandy plain meeting a green river belt, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک طرف تھل کی ریت، دوسری طرف دریائے سندھ کا کچا۔ اور ان کے بیچ ایک پرانا ریلوے قصبہ۔",
+        "hi": "एक तरफ़ थल की रेत, दूसरी तरफ़ दरियाए सिंध का कच्चा। और इनके बीच एक पुराना रेलवे क़स्बा।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town with a railway station\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ قصبہ ایک بڑی تحصیل کا مرکز ہے۔",
+        "hi": "यह क़स्बा एक बड़ी तहसील का मरकज़ है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town between sand and river fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے کلورکوٹ کی سیر پر۔",
+        "hi": "आज हम चलेंगे कलूरकोट की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.16,71.27",
+        "کلورکوٹ",
+        "PAK",
+        "بھکر@31.63,71.07",
+        "دریا خان@31.79,71.10",
+        "میانوالی@32.58,71.54"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کلورکوٹ پنجاب کے ضلع بھکر کا ایک قصبہ، اور تحصیل کلورکوٹ کا صدر مقام ہے۔",
+        "hi": "कलूरकोट पंजाब के ज़िले भक्कर का एक क़स्बा, और तहसील कलूरकोट का सदर मक़ाम है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town bazaar, people seen from far\", \"people\": true, \"stamp\": \"29,368 (2017)\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار سترہ کی مردم شماری میں قصبے کی آبادی تقریباً انتیس ہزار چار سو تھی۔",
+        "hi": "दो हज़ार सत्रह की मर्दुम शुमारी में क़स्बे की आबादी तक़रीबन उनतीस हज़ार चार सौ थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages among fields, aerial\", \"people\": false, \"stamp\": \"tehsil 415,708\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پوری تحصیل کی آبادی دو ہزار تئیس میں تقریباً چار لاکھ پندرہ ہزار تھی، جس میں سے تقریباً چھیاسی فیصد گاؤں میں رہتے ہیں۔",
+        "hi": "और पूरी तहसील की आबादी दो हज़ार तेईस में तक़रीबन चार लाख पंद्रह हज़ार थी, जिसमें से तक़रीबन छियासी फ़ीसद गाँव में रहते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ریل کا قصبہ",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old railway station, sepia\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انگریز دور میں نارتھ ویسٹرن ریلوے کی لائن پر یہاں ایک اسٹیشن بنایا گیا۔",
+        "hi": "अंग्रेज़ दौर में नॉर्थ वेस्टर्न रेलवे की लाइन पर यहाँ एक स्टेशन बनाया गया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"train crossing a sandy plain\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی ریلوے نے اس قصبے کو آس پاس کے علاقے سے جوڑا۔",
+        "hi": "इसी रेलवे ने इस क़स्बे को आस पास के इलाक़े से जोड़ा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.16,71.27",
+        "کلورکوٹ",
+        "PAK",
+        "بھکر@31.63,71.07",
+        "دریا خان@31.79,71.10",
+        "میانوالی@32.58,71.54"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، بھکر، دریا خان اور کمر مشانی کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, भक्कर, दरिया ख़ान और कमर मुशानी की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "تھل کی زندگی",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"green field next to sand dunes, farmer seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "تھل کی ریتلی زمین پر بھی آج نہروں اور ٹیوب ویلوں کی مدد سے کھیت ہرے ہوتے ہیں۔",
+        "hi": "थल की रेतीली ज़मीन पर भी आज नहरों और ट्यूबवेलों की मदद से खेत हरे होते हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"quiet lane\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سچ یہ ہے کہ کلورکوٹ کی پرانی تاریخ کے بارے میں ہمیں کوئی پکا ذریعہ نہیں ملا۔",
+        "hi": "सच यह है कि कलूरकोट की पुरानी तारीख़ के बारे में हमें कोई पक्का ज़रिया नहीं मिला।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ کلورکوٹ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"sand dunes at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ریت اور دریا کے بیچ ایک ریلوے قصبہ۔",
+        "hi": "रेत और दरिया के बीच एक रेलवे क़स्बा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا کلورکوٹ۔",
+        "hi": "यह था कलूरकोट।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"desert road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 257,
+  "category": "Pakistan",
+  "words": 189,
   "minutes": 1.5
  },
  "82": {
