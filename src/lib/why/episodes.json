@@ -6945,6 +6945,336 @@
   "words": 319,
   "minutes": 2.6
  },
+ "135": {
+  "title": "Chakwal ki Sair: Pothohar ka Shehar | چکوال کی سیر: پوٹھوہار کا شہر",
+  "title_ur": "چکوال کی سیر: پوٹھوہار کا شہر",
+  "thumb_ur": "چکوال",
+  "place": "Chakwal, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Chakwal District Government, History (1525; 1881; Dhan Chaurasi)",
+    "url": "https://chakwal.punjab.gov.pk/history"
+   },
+   {
+    "name": "Wikipedia, Chakwal (2023: 218,356)",
+    "url": "https://en.wikipedia.org/wiki/Chakwal"
+   },
+   {
+    "name": "Wikipedia, Chakwal District (1985; 2023: 1,132,608)",
+    "url": "https://en.wikipedia.org/wiki/Chakwal_District"
+   },
+   {
+    "name": "CityPopulation.de, Chakwal District",
+    "url": "https://www.citypopulation.de/en/pakistan/punjab/705__chakwal"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "دھنی کا شہر",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"rolling plateau with rain-fed fields and ravines, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پوٹھوہار کی اونچی نیچی زمین، بارانی کھیت، اور بیچ میں ایک پرانا شہر۔",
+        "hi": "पोठोहार की ऊँची नीची ज़मीन, बारानी खेत, और बीच में एक पुराना शहर।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old town gate, sepia\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسے تقریباً پانچ سو سال پہلے ایک چوہدری نے بسایا تھا۔",
+        "hi": "इसे तक़रीबन पाँच सौ साल पहले एक चौधरी ने बसाया था।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town on a plateau, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے چکوال کی سیر پر۔",
+        "hi": "आज हम चलेंगे चकवाल की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.93,72.86",
+        "چکوال",
+        "PAK",
+        "جہلم@32.94,73.73",
+        "تلہ گنگ@32.93,72.42",
+        "راولپنڈی@33.60,73.04"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "چکوال پنجاب کے شمال میں، پوٹھوہار کے علاقے میں، ضلع چکوال کا صدر مقام ہے۔",
+        "hi": "चकवाल पंजाब के शुमाल में, पोठोहार के इलाक़े में, ज़िला चकवाल का सदर मक़ाम है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"218,356\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق دو ہزار تئیس میں شہر کی آبادی تقریباً دو لاکھ اٹھارہ ہزار تھی۔",
+        "hi": "एक ज़रिये के मुताबिक़ दो हज़ार तेईस में शहर की आबादी तक़रीबन दो लाख अठारह हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages on a plateau, aerial\", \"people\": false, \"stamp\": \"1,132,608\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پورے ضلع کی آبادی تقریباً گیارہ لاکھ تینتیس ہزار۔",
+        "hi": "और पूरे ज़िले की आबादी तक़रीबन ग्यारह लाख तैंतीस हज़ार।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "تاریخ",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old gazetteer book pages, sepia\", \"people\": false, \"stamp\": \"1525\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جہلم کے انیس سو چار کے گزیٹیئر کے مطابق یہ شہر پندرہ سو پچیس میں چوہدری چاکو خان نے بسایا، جو جموں سے آئے تھے۔",
+        "hi": "जेहलम के उन्नीस सौ चार के गज़ेटियर के मुताबिक़ यह शहर पंद्रह सौ पच्चीस में चौधरी चाकू ख़ान ने बसाया, जो जम्मू से आए थे।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.93,72.86",
+        "چکوال",
+        "PAK",
+        "جہلم@32.94,73.73",
+        "تلہ گنگ@32.93,72.42",
+        "راولپنڈی@33.60,73.04"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی کے نام پر یہ چکوال کہلایا۔",
+        "hi": "उन्हीं के नाम पर यह चकवाल कहलाया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small market town among fields, painting style\", \"people\": false, \"label\": \"دھن چوراسی\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "صدیوں تک یہ دھن چوراسی نام کے علاقے کا ایک چھوٹا سا مرکزی قصبہ رہا۔",
+        "hi": "सदियों तक यह धन चौरासी नाम के इलाक़े का एक छोटा सा मरकज़ी क़स्बा रहा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"colonial tehsil building, sepia\", \"people\": false, \"stamp\": \"1881\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اٹھارہ سو اکیاسی میں انگریزوں نے اسے تحصیل کا صدر مقام بنایا۔",
+        "hi": "अठारह सौ इक्यासी में अंग्रेज़ों ने इसे तहसील का सदर मक़ाम बनाया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.93,72.86",
+        "چکوال",
+        "PAK",
+        "جہلم@32.94,73.73",
+        "تلہ گنگ@32.93,72.42",
+        "راولپنڈی@33.60,73.04"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور یکم جولائی انیس سو پچاسی کو جہلم اور اٹک کے کچھ حصے ملا کر چکوال ضلع بنا۔",
+        "hi": "और यकुम जुलाई उन्नीस सौ पचासी को जेहलम और अटक के कुछ हिस्से मिला कर चकवाल ज़िला बना।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "بارانی زمین",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"groundnut field on a plateau, farmers seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کی زیادہ تر کھیتی بارش پر چلتی ہے، اور مونگ پھلی اور گندم یہاں کی بڑی فصلیں ہیں۔",
+        "hi": "यहाँ की ज़्यादा तर खेती बारिश पर चलती है, और मूंगफली और गेहूँ यहाँ की बड़ी फ़सलें हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"salt range hills with old stone temple ruins\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی ضلع میں نمک کے پہاڑوں کا ایک حصہ بھی ہے، جہاں پرانے مندروں کے کھنڈر ملتے ہیں۔",
+        "hi": "इसी ज़िले में नमक के पहाड़ों का एक हिस्सा भी है, जहाँ पुराने मंदिरों के खंडर मिलते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.93,72.86",
+        "چکوال",
+        "PAK",
+        "جہلم@32.94,73.73",
+        "تلہ گنگ@32.93,72.42",
+        "راولپنڈی@33.60,73.04"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، اٹک کی سیر ہم پہلے کر چکے ہیں۔ چکوال کا کچھ حصہ پہلے اسی ضلع میں تھا۔",
+        "hi": "याद रहे, अटक की सैर हम पहले कर चुके हैं। चकवाल का कुछ हिस्सा पहले उसी ज़िले में था।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ چکوال",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"plateau at sunset with rain clouds\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پانچ سو سال پرانا ایک شہر، جو پوٹھوہار کی بارش کے ساتھ جیتا ہے۔",
+        "hi": "पाँच सौ साल पुराना एक शहर, जो पोठोहार की बारिश के साथ जीता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا چکوال۔",
+        "hi": "यह था चकवाल।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"plateau road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 135,
+  "category": "Pakistan",
+  "words": 235,
+  "minutes": 1.9
+ },
  "37": {
   "title": "Chaman ki Sair: Pahar ke Andar se Rail | چمن کی سیر: پہاڑ کے اندر سے ریل",
   "title_ur": "چمن کی سیر: پہاڑ کے اندر سے ریل",
@@ -55018,6 +55348,312 @@
   "category": "Pakistan",
   "words": 1075,
   "minutes": 8.6
+ },
+ "136": {
+  "title": "Renala Khurd ki Sair: Pakistan ka Pehla Pan Bijli Ghar | رینالہ خورد کی سیر: پہلا پن بجلی گھر",
+  "title_ur": "رینالہ خورد کی سیر: پہلا پن بجلی گھر",
+  "thumb_ur": "رینالہ خورد",
+  "place": "Renala Khurd, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Renala Khurd Hydropower Plant (1925; Sir Ganga Ram; WAPDA)",
+    "url": "https://en.wikipedia.org/wiki/Renala_Khurd_Hydropower_Plant"
+   },
+   {
+    "name": "Wikipedia, Renala Khurd (orchards between LBDC and Multan Road)",
+    "url": "https://en.wikipedia.org/wiki/Renala_Khurd"
+   },
+   {
+    "name": "CityPopulation.de, Renala Khurd (2023: 100,054)",
+    "url": "https://www.citypopulation.de/en/pakistan/punjab/okara/7240205__renala_khurd"
+   },
+   {
+    "name": "Wikipedia, Renala Khurd Tehsil",
+    "url": "https://en.wikipedia.org/wiki/Renala_Khurd_Tehsil"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "پہلا پن بجلی گھر",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old brick powerhouse on a canal, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک نہر، ایک پرانی عمارت، اور اندر سو سال سے گھومتی مشینیں۔",
+        "hi": "एक नहर, एक पुरानी इमारत, और अंदर सौ साल से घूमती मशीनें।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old turbines inside a powerhouse\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ پاکستان کا پہلا پن بجلی گھر کہا جاتا ہے۔",
+        "hi": "यह पाकिस्तान का पहला पन बिजली घर कहा जाता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town among orchards, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے رینالہ خورد کی سیر پر۔",
+        "hi": "आज हम चलेंगे रेनाला ख़ुर्द की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.88,73.60",
+        "رینالہ خورد",
+        "PAK",
+        "اوکاڑہ@30.81,73.45",
+        "پتوکی@31.02,73.85",
+        "حویلی لکھا@30.45,73.70"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "رینالہ خورد پنجاب کے ضلع اوکاڑہ کی ایک تحصیل اور شہر ہے۔",
+        "hi": "रेनाला ख़ुर्द पंजाब के ज़िले ओकाड़ा की एक तहसील और शहर है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"100,054\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.88,73.60",
+        "رینالہ خورد",
+        "PAK",
+        "اوکاڑہ@30.81,73.45",
+        "پتوکی@31.02,73.85",
+        "حویلی لکھا@30.45,73.70"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، اسی علاقے کے حویلی لکھا کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, इसी इलाक़े के हवेली लखा की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "سر گنگا رام کا بجلی گھر",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"early 20th century engineers seen from far at a canal, sepia\", \"people\": false, \"label\": \"Sir Ganga Ram\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ بجلی گھر انجینئر سر گنگا رام نے بنوایا۔",
+        "hi": "यह बिजली घर इंजीनियर सर गंगा राम ने बनवाया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old ribbon cutting at a powerhouse, sepia\", \"people\": false, \"stamp\": \"22 March 1925\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کام انیس سو بائیس میں شروع ہوا، اور بائیس مارچ انیس سو پچیس کو یہ چل پڑا۔",
+        "hi": "काम उन्नीस सौ बाईस में शुरू हुआ, और बाईस मार्च उन्नीस सौ पच्चीस को यह चल पड़ा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"water rushing through canal gates\", \"people\": false, \"stamp\": \"~1.1 MW\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ نہر کے بہتے پانی سے چلتا ہے، اس میں پانچ یونٹ ہیں، اور اس کی کل صلاحیت تقریباً ایک اعشاریہ ایک میگاواٹ ہے۔",
+        "hi": "यह नहर के बहते पानी से चलता है, इसमें पाँच यूनिट हैं, और इसकी कुल सलाहियत तक़रीबन एक दशमलव एक मेगावाट है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"powerhouse exterior with trees\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج یہ واپڈا کے پاس ہے۔",
+        "hi": "आज यह वापडा के पास है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "باغوں کا شہر",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"citrus orchard rows, aerial\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ بجلی گھر اصل میں یہاں کے پھلوں کے بڑے باغات اور ان کے کارخانے کو بجلی دینے کے لیے بنا تھا۔",
+        "hi": "यह बिजली घर असल में यहाँ के फलों के बड़े बाग़ात और उनके कारख़ाने को बिजली देने के लिए बना था।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"guava and kinnow orchard with fruit, close up\", \"people\": false, \"label\": \"امرود · کینو\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج بھی لوئر باری دوآب نہر اور ملتان روڈ کے بیچ امرود اور کینو کے باغ پھیلے ہیں۔",
+        "hi": "आज भी लोअर बारी दोआब नहर और मुल्तान रोड के बीच अमरूद और किन्नू के बाग़ फैले हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"jars of fruit jam on a shelf\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور یہاں کا جام اور مربہ ملک بھر میں جاتا ہے۔",
+        "hi": "और यहाँ का जैम और मुरब्बा मुल्क भर में जाता है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ رینالہ خورد",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"orchard at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جہاں سو سال پہلے نہر کے پانی سے بجلی بنی، اور آج بھی باغ مہکتے ہیں۔",
+        "hi": "एक शहर जहाँ सौ साल पहले नहर के पानी से बिजली बनी, और आज भी बाग़ महकते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا رینالہ خورد۔",
+        "hi": "यह था रेनाला ख़ुर्द।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"canal road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 136,
+  "category": "Pakistan",
+  "words": 211,
+  "minutes": 1.7
  },
  "34": {
   "title": "Sadiqabad ki Sair: Do Soobon ka Sangam | صادق آباد کی سیر: دو صوبوں کا سنگم",

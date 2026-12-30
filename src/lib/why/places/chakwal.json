@@ -1,0 +1,326 @@
+{
+ "title": "Chakwal ki Sair: Pothohar ka Shehar | چکوال کی سیر: پوٹھوہار کا شہر",
+ "title_ur": "چکوال کی سیر: پوٹھوہار کا شہر",
+ "thumb_ur": "چکوال",
+ "place": "Chakwal, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Chakwal District Government, History (1525; 1881; Dhan Chaurasi)",
+   "url": "https://chakwal.punjab.gov.pk/history"
+  },
+  {
+   "name": "Wikipedia, Chakwal (2023: 218,356)",
+   "url": "https://en.wikipedia.org/wiki/Chakwal"
+  },
+  {
+   "name": "Wikipedia, Chakwal District (1985; 2023: 1,132,608)",
+   "url": "https://en.wikipedia.org/wiki/Chakwal_District"
+  },
+  {
+   "name": "CityPopulation.de, Chakwal District",
+   "url": "https://www.citypopulation.de/en/pakistan/punjab/705__chakwal"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "دھنی کا شہر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rolling plateau with rain-fed fields and ravines, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پوٹھوہار کی اونچی نیچی زمین، بارانی کھیت، اور بیچ میں ایک پرانا شہر۔",
+       "hi": "पोठोहार की ऊँची नीची ज़मीन, बारानी खेत, और बीच में एक पुराना शहर।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old town gate, sepia\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسے تقریباً پانچ سو سال پہلے ایک چوہدری نے بسایا تھا۔",
+       "hi": "इसे तक़रीबन पाँच सौ साल पहले एक चौधरी ने बसाया था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town on a plateau, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے چکوال کی سیر پر۔",
+       "hi": "आज हम चलेंगे चकवाल की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.93,72.86",
+       "چکوال",
+       "PAK",
+       "جہلم@32.94,73.73",
+       "تلہ گنگ@32.93,72.42",
+       "راولپنڈی@33.60,73.04"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "چکوال پنجاب کے شمال میں، پوٹھوہار کے علاقے میں، ضلع چکوال کا صدر مقام ہے۔",
+       "hi": "चकवाल पंजाब के शुमाल में, पोठोहार के इलाक़े में, ज़िला चकवाल का सदर मक़ाम है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"218,356\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے کے مطابق دو ہزار تئیس میں شہر کی آبادی تقریباً دو لاکھ اٹھارہ ہزار تھی۔",
+       "hi": "एक ज़रिये के मुताबिक़ दो हज़ार तेईस में शहर की आबादी तक़रीबन दो लाख अठारह हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages on a plateau, aerial\", \"people\": false, \"stamp\": \"1,132,608\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پورے ضلع کی آبادی تقریباً گیارہ لاکھ تینتیس ہزار۔",
+       "hi": "और पूरे ज़िले की आबादी तक़रीबन ग्यारह लाख तैंतीस हज़ार।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "تاریخ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old gazetteer book pages, sepia\", \"people\": false, \"stamp\": \"1525\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جہلم کے انیس سو چار کے گزیٹیئر کے مطابق یہ شہر پندرہ سو پچیس میں چوہدری چاکو خان نے بسایا، جو جموں سے آئے تھے۔",
+       "hi": "जेहलम के उन्नीस सौ चार के गज़ेटियर के मुताबिक़ यह शहर पंद्रह सौ पच्चीस में चौधरी चाकू ख़ान ने बसाया, जो जम्मू से आए थे।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.93,72.86",
+       "چکوال",
+       "PAK",
+       "جہلم@32.94,73.73",
+       "تلہ گنگ@32.93,72.42",
+       "راولپنڈی@33.60,73.04"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی کے نام پر یہ چکوال کہلایا۔",
+       "hi": "उन्हीं के नाम पर यह चकवाल कहलाया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small market town among fields, painting style\", \"people\": false, \"label\": \"دھن چوراسی\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "صدیوں تک یہ دھن چوراسی نام کے علاقے کا ایک چھوٹا سا مرکزی قصبہ رہا۔",
+       "hi": "सदियों तक यह धन चौरासी नाम के इलाक़े का एक छोटा सा मरकज़ी क़स्बा रहा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"colonial tehsil building, sepia\", \"people\": false, \"stamp\": \"1881\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اٹھارہ سو اکیاسی میں انگریزوں نے اسے تحصیل کا صدر مقام بنایا۔",
+       "hi": "अठारह सौ इक्यासी में अंग्रेज़ों ने इसे तहसील का सदर मक़ाम बनाया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.93,72.86",
+       "چکوال",
+       "PAK",
+       "جہلم@32.94,73.73",
+       "تلہ گنگ@32.93,72.42",
+       "راولپنڈی@33.60,73.04"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور یکم جولائی انیس سو پچاسی کو جہلم اور اٹک کے کچھ حصے ملا کر چکوال ضلع بنا۔",
+       "hi": "और यकुम जुलाई उन्नीस सौ पचासी को जेहलम और अटक के कुछ हिस्से मिला कर चकवाल ज़िला बना।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "بارانی زمین",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"groundnut field on a plateau, farmers seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کی زیادہ تر کھیتی بارش پر چلتی ہے، اور مونگ پھلی اور گندم یہاں کی بڑی فصلیں ہیں۔",
+       "hi": "यहाँ की ज़्यादा तर खेती बारिश पर चलती है, और मूंगफली और गेहूँ यहाँ की बड़ी फ़सलें हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"salt range hills with old stone temple ruins\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی ضلع میں نمک کے پہاڑوں کا ایک حصہ بھی ہے، جہاں پرانے مندروں کے کھنڈر ملتے ہیں۔",
+       "hi": "इसी ज़िले में नमक के पहाड़ों का एक हिस्सा भी है, जहाँ पुराने मंदिरों के खंडर मिलते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.93,72.86",
+       "چکوال",
+       "PAK",
+       "جہلم@32.94,73.73",
+       "تلہ گنگ@32.93,72.42",
+       "راولپنڈی@33.60,73.04"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، اٹک کی سیر ہم پہلے کر چکے ہیں۔ چکوال کا کچھ حصہ پہلے اسی ضلع میں تھا۔",
+       "hi": "याद रहे, अटक की सैर हम पहले कर चुके हैं। चकवाल का कुछ हिस्सा पहले उसी ज़िले में था।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ چکوال",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"plateau at sunset with rain clouds\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پانچ سو سال پرانا ایک شہر، جو پوٹھوہار کی بارش کے ساتھ جیتا ہے۔",
+       "hi": "पाँच सौ साल पुराना एक शहर, जो पोठोहार की बारिश के साथ जीता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا چکوال۔",
+       "hi": "यह था चकवाल।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"plateau road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
