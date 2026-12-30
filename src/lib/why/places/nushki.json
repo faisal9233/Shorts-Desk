@@ -1,0 +1,297 @@
+{
+ "title": "Nushki ki Sair: Sunehre Sehra ka Shehar | نوشکی کی سیر: سنہرے صحرا کا شہر",
+ "title_ur": "نوشکی کی سیر: سنہرے صحرا کا شہر",
+ "thumb_ur": "نوشکی",
+ "place": "Nushki, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Nushki (2023: 48,572; British exploration; golden deserts)",
+   "url": "https://en.wikipedia.org/wiki/Nushki"
+  },
+  {
+   "name": "Wikipedia, Nushki District (2023: 207,834)",
+   "url": "https://en.wikipedia.org/wiki/Nushki_District"
+  },
+  {
+   "name": "FIBIS, Trans-Baluchistan Railway (Quetta–Nushki opened 15 Nov 1905)",
+   "url": "https://wiki.fibis.org/w/Quetta-Zahidan_Railway"
+  },
+  {
+   "name": "IRFCA, As lonely a line can be: Nushki Extension Railway",
+   "url": "https://irfca.org/articles/lonely-line.html"
+  },
+  {
+   "name": "Wikipedia, Taftan, Pakistan (line to Zahedan since 1940)",
+   "url": "https://en.wikipedia.org/wiki/Taftan,_Pakistan"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "سنہرے صحرا کا شہر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"golden sand dunes at the edge of a town, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سنہری ریت کے ٹیلے، دور تک پھیلے ہوئے۔ اور ان کے کنارے ایک شہر۔",
+       "hi": "सुनहरी रेत के टीले, दूर तक फैले हुए। और उनके किनारे एक शहर।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"wind ripples on golden sand\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسے سنہرے صحراؤں کا شہر بھی کہا جاتا ہے۔",
+       "hi": "इसे सुनहरे सहराओं का शहर भी कहा जाता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a desert town with mountains behind, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے نوشکی کی سیر پر۔",
+       "hi": "आज हम चलेंगे नोशकी की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "29.55,66.02",
+       "نوشکی",
+       "PAK",
+       "کوئٹہ@30.18,67.00",
+       "دالبندین@28.89,64.41",
+       "تفتان@28.96,61.60"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "نوشکی بلوچستان کا ایک شہر، اور ضلع نوشکی کا صدر مقام ہے، کوئٹہ کے مغرب میں۔",
+       "hi": "नोशकी बलूचिस्तान का एक शहर, और ज़िला नोशकी का सदर मक़ाम है, क्वेटा के मग़रिब में।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"desert town bazaar, people seen from far\", \"people\": true, \"stamp\": \"48,572\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ساڑھے اڑتالیس ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन साढ़े अड़तालीस हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"scattered villages in a desert, aerial\", \"people\": false, \"stamp\": \"207,834\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پورے ضلع کی آبادی تقریباً دو لاکھ آٹھ ہزار۔",
+       "hi": "और पूरे ज़िले की आबादी तक़रीबन दो लाख आठ हज़ार।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "29.55,66.02",
+       "نوشکی",
+       "PAK",
+       "کوئٹہ@30.18,67.00",
+       "دالبندین@28.89,64.41",
+       "تفتان@28.96,61.60"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، کوئٹہ کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, क्वेटा की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک تنہا ریل",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old steam train crossing a desert, sepia\", \"people\": false, \"stamp\": \"15 Nov 1905\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پندرہ نومبر انیس سو پانچ کو کوئٹہ سے نوشکی تک ریلوے لائن کھلی۔",
+       "hi": "पंद्रह नवंबर उन्नीस सौ पाँच को क्वेटा से नोशकी तक रेलवे लाइन खुली।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "29.55,66.02",
+       "نوشکی",
+       "PAK",
+       "کوئٹہ@30.18,67.00",
+       "دالبندین@28.89,64.41",
+       "تفتان@28.96,61.60"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بعد میں یہ لائن آگے تفتان، اور انیس سو چالیس سے ایران کے شہر زاہدان تک جانے لگی۔",
+       "hi": "बाद में यह लाइन आगे तफ़्तान, और उन्नीस सौ चालीस से ईरान के शहर ज़ाहिदान तक जाने लगी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"railway track through black stony desert\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ریل کے ایک پرانے بیان کے مطابق یہ راستہ لمبے صحراؤں سے گزرتا ہے، جہاں تیز کالے پتھر اور ریت ہی ریت ہے۔",
+       "hi": "रेल के एक पुराने बयान के मुताबिक़ यह रास्ता लंबे सहराओं से गुज़रता है, जहाँ तेज़ काले पत्थर और रेत ही रेत है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "وسطی ایشیا کا دروازہ",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old explorers' camel caravan in a desert, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انگریز دور میں نوشکی وسطی ایشیا کی طرف جانے والی مہموں کا ایک نقطہ آغاز تھا۔",
+       "hi": "अंग्रेज़ दौर में नोशकी वस्ती एशिया की तरफ़ जाने वाली मुहिमों का एक नुक़्ता-ए-आग़ाज़ था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"long desert highway with trucks\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج بھی یہاں سے ایران کی طرف جانے والا راستہ گزرتا ہے۔",
+       "hi": "आज भी यहाँ से ईरान की तरफ़ जाने वाला रास्ता गुज़रता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ نوشکی",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"golden dunes at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سنہری ریت کے کنارے ایک شہر، جہاں سے صحرا کا لمبا سفر شروع ہوتا ہے۔",
+       "hi": "सुनहरी रेत के किनारे एक शहर, जहाँ से सहरा का लंबा सफ़र शुरू होता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"desert town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا نوشکی۔",
+       "hi": "यह था नोशकी।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"desert road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

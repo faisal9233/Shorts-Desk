@@ -33652,6 +33652,270 @@
   "words": 245,
   "minutes": 2.0
  },
+ "206": {
+  "title": "Jatoi ki Sair: Unees Guna | جتوئی کی سیر: انیس گنا",
+  "title_ur": "جتوئی کی سیر: انیس گنا",
+  "thumb_ur": "جتوئی",
+  "place": "Jatoi, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "CityPopulation.de, Jatoi (1972–2023)",
+    "url": "https://citypopulation.de/en/pakistan/punjab/muzaffargarh/7220303__jatoi"
+   },
+   {
+    "name": "Wikipedia, Jatoi Tehsil (2023: 862,046)",
+    "url": "https://en.wikipedia.org/wiki/Jatoi_Tehsil"
+   },
+   {
+    "name": "Wikipedia, Muzaffargarh (fort; 1848)",
+    "url": "https://en.wikipedia.org/wiki/Muzaffargarh"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "انیس گنا",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small dusty town, sepia, morning\", \"people\": false, \"stamp\": \"1972: 8,068\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو بہتر میں یہاں تقریباً آٹھ ہزار لوگ رہتے تھے۔",
+        "hi": "उन्नीस सौ बहत्तर में यहाँ तक़रीबन आठ हज़ार लोग रहते थे।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy modern town street\", \"people\": false, \"stamp\": \"2023: 155,196\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج یہاں ڈیڑھ لاکھ سے زیادہ لوگ ہیں۔ پچاس سال میں تقریباً انیس گنا۔",
+        "hi": "आज यहाँ डेढ़ लाख से ज़्यादा लोग हैं। पचास साल में तक़रीबन उन्नीस गुना।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town among green fields near a river, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے جتوئی کی سیر پر۔",
+        "hi": "आज हम चलेंगे जतोई की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.52,70.84",
+        "جتوئی",
+        "PAK",
+        "مظفرگڑھ@30.07,71.19",
+        "علی پور@29.38,70.91",
+        "کوٹ ادو@30.47,70.97"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جتوئی پنجاب کے ضلع مظفرگڑھ کا ایک شہر، اور جتوئی تحصیل کا صدر مقام ہے۔",
+        "hi": "जतोई पंजाब के ज़िले मुज़फ़्फ़रगढ़ का एक शहर, और जतोई तहसील का सदर मक़ाम है।"
+       },
+       {
+        "ur": "انیس سو اکیاسی میں یہاں تقریباً اکیس ہزار لوگ تھے، انیس سو اٹھانوے میں تقریباً انتالیس ہزار، اور دو ہزار سترہ میں تقریباً ایک لاکھ دس ہزار۔",
+        "hi": "उन्नीस सौ इक्यासी में यहाँ तक़रीबन इक्कीस हज़ार लोग थे, उन्नीस सौ अट्ठानवे में तक़रीबन उनतालीस हज़ार, और दो हज़ार सत्रह में तक़रीबन एक लाख दस हज़ार।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages among fields, aerial\", \"people\": false, \"stamp\": \"862,046\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پوری تحصیل کی آبادی تقریباً آٹھ لاکھ باسٹھ ہزار ہے، جس میں سے تقریباً پچیس فیصد شہروں میں رہتے ہیں۔",
+        "hi": "पूरी तहसील की आबादी तक़रीबन आठ लाख बासठ हज़ार है, जिसमें से तक़रीबन पच्चीस फ़ीसद शहरों में रहते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "مظفرگڑھ کا علاقہ",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old fort walls, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مظفرگڑھ ضلع کا نام ملتان کے نواب مظفر خان کے بنائے قلعے پر ہے۔",
+        "hi": "मुज़फ़्फ़रगढ़ ज़िले का नाम मुल्तान के नवाब मुज़फ़्फ़र ख़ान के बनाए क़िले पर है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old colonial map, sepia\", \"people\": false, \"stamp\": \"1848\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اٹھارہ سو اڑتالیس میں یہ علاقہ انگریزوں کے پاس آیا۔",
+        "hi": "अठारह सौ अड़तालीस में यह इलाक़ा अंग्रेज़ों के पास आया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.52,70.84",
+        "جتوئی",
+        "PAK",
+        "مظفرگڑھ@30.07,71.19",
+        "علی پور@29.38,70.91",
+        "کوٹ ادو@30.47,70.97"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، مظفرگڑھ اور کوٹ ادو کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, मुज़फ़्फ़रगढ़ और कोट अद्दू की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "دو دریاؤں کی زمین",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"river banks with green fields, aerial\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مظفرگڑھ کا یہ علاقہ سندھ اور چناب دریاؤں کے بیچ ہے۔",
+        "hi": "मुज़फ़्फ़रगढ़ का यह इलाक़ा सिंध और चनाब दरियाओं के बीच है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"farmers seen from far in a wheat field\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جتوئی کے آس پاس کے دیہات میں زیادہ تر لوگ کھیتی سے جڑے ہیں۔",
+        "hi": "जतोई के आस पास के देहात में ज़्यादातर लोग खेती से जुड़े हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ جتوئی",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"fields at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک قصبہ جو پچاس سال میں ایک بڑا شہر بن گیا۔",
+        "hi": "एक क़स्बा जो पचास साल में एक बड़ा शहर बन गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا جتوئی۔",
+        "hi": "यह था जतोई।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 206,
+  "category": "Pakistan",
+  "words": 182,
+  "minutes": 1.5
+ },
  "123": {
   "title": "Jauharabad ki Sair: Naqshay par Bana Shehar | جوہرآباد کی سیر: نقشے پر بنا شہر",
   "title_ur": "جوہرآباد کی سیر: نقشے پر بنا شہر",
@@ -58807,6 +59071,307 @@
   "category": "Pakistan",
   "words": 215,
   "minutes": 1.7
+ },
+ "205": {
+  "title": "Nushki ki Sair: Sunehre Sehra ka Shehar | نوشکی کی سیر: سنہرے صحرا کا شہر",
+  "title_ur": "نوشکی کی سیر: سنہرے صحرا کا شہر",
+  "thumb_ur": "نوشکی",
+  "place": "Nushki, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Nushki (2023: 48,572; British exploration; golden deserts)",
+    "url": "https://en.wikipedia.org/wiki/Nushki"
+   },
+   {
+    "name": "Wikipedia, Nushki District (2023: 207,834)",
+    "url": "https://en.wikipedia.org/wiki/Nushki_District"
+   },
+   {
+    "name": "FIBIS, Trans-Baluchistan Railway (Quetta–Nushki opened 15 Nov 1905)",
+    "url": "https://wiki.fibis.org/w/Quetta-Zahidan_Railway"
+   },
+   {
+    "name": "IRFCA, As lonely a line can be: Nushki Extension Railway",
+    "url": "https://irfca.org/articles/lonely-line.html"
+   },
+   {
+    "name": "Wikipedia, Taftan, Pakistan (line to Zahedan since 1940)",
+    "url": "https://en.wikipedia.org/wiki/Taftan,_Pakistan"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "سنہرے صحرا کا شہر",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"golden sand dunes at the edge of a town, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سنہری ریت کے ٹیلے، دور تک پھیلے ہوئے۔ اور ان کے کنارے ایک شہر۔",
+        "hi": "सुनहरी रेत के टीले, दूर तक फैले हुए। और उनके किनारे एक शहर।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"wind ripples on golden sand\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسے سنہرے صحراؤں کا شہر بھی کہا جاتا ہے۔",
+        "hi": "इसे सुनहरे सहराओं का शहर भी कहा जाता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a desert town with mountains behind, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے نوشکی کی سیر پر۔",
+        "hi": "आज हम चलेंगे नोशकी की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.55,66.02",
+        "نوشکی",
+        "PAK",
+        "کوئٹہ@30.18,67.00",
+        "دالبندین@28.89,64.41",
+        "تفتان@28.96,61.60"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "نوشکی بلوچستان کا ایک شہر، اور ضلع نوشکی کا صدر مقام ہے، کوئٹہ کے مغرب میں۔",
+        "hi": "नोशकी बलूचिस्तान का एक शहर, और ज़िला नोशकी का सदर मक़ाम है, क्वेटा के मग़रिब में।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"desert town bazaar, people seen from far\", \"people\": true, \"stamp\": \"48,572\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ساڑھے اڑتالیس ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन साढ़े अड़तालीस हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"scattered villages in a desert, aerial\", \"people\": false, \"stamp\": \"207,834\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پورے ضلع کی آبادی تقریباً دو لاکھ آٹھ ہزار۔",
+        "hi": "और पूरे ज़िले की आबादी तक़रीबन दो लाख आठ हज़ार।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.55,66.02",
+        "نوشکی",
+        "PAK",
+        "کوئٹہ@30.18,67.00",
+        "دالبندین@28.89,64.41",
+        "تفتان@28.96,61.60"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، کوئٹہ کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, क्वेटा की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک تنہا ریل",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old steam train crossing a desert, sepia\", \"people\": false, \"stamp\": \"15 Nov 1905\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پندرہ نومبر انیس سو پانچ کو کوئٹہ سے نوشکی تک ریلوے لائن کھلی۔",
+        "hi": "पंद्रह नवंबर उन्नीस सौ पाँच को क्वेटा से नोशकी तक रेलवे लाइन खुली।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.55,66.02",
+        "نوشکی",
+        "PAK",
+        "کوئٹہ@30.18,67.00",
+        "دالبندین@28.89,64.41",
+        "تفتان@28.96,61.60"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بعد میں یہ لائن آگے تفتان، اور انیس سو چالیس سے ایران کے شہر زاہدان تک جانے لگی۔",
+        "hi": "बाद में यह लाइन आगे तफ़्तान, और उन्नीस सौ चालीस से ईरान के शहर ज़ाहिदान तक जाने लगी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"railway track through black stony desert\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ریل کے ایک پرانے بیان کے مطابق یہ راستہ لمبے صحراؤں سے گزرتا ہے، جہاں تیز کالے پتھر اور ریت ہی ریت ہے۔",
+        "hi": "रेल के एक पुराने बयान के मुताबिक़ यह रास्ता लंबे सहराओं से गुज़रता है, जहाँ तेज़ काले पत्थर और रेत ही रेत है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "وسطی ایشیا کا دروازہ",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old explorers' camel caravan in a desert, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انگریز دور میں نوشکی وسطی ایشیا کی طرف جانے والی مہموں کا ایک نقطہ آغاز تھا۔",
+        "hi": "अंग्रेज़ दौर में नोशकी वस्ती एशिया की तरफ़ जाने वाली मुहिमों का एक नुक़्ता-ए-आग़ाज़ था।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"long desert highway with trucks\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج بھی یہاں سے ایران کی طرف جانے والا راستہ گزرتا ہے۔",
+        "hi": "आज भी यहाँ से ईरान की तरफ़ जाने वाला रास्ता गुज़रता है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ نوشکی",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"golden dunes at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سنہری ریت کے کنارے ایک شہر، جہاں سے صحرا کا لمبا سفر شروع ہوتا ہے۔",
+        "hi": "सुनहरी रेत के किनारे एक शहर, जहाँ से सहरा का लंबा सफ़र शुरू होता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"desert town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا نوشکی۔",
+        "hi": "यह था नोशकी।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"desert road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 205,
+  "category": "Pakistan",
+  "words": 193,
+  "minutes": 1.5
  },
  "31": {
   "title": "Okara ki Sair: Pehla Bijli Ghar aur Aalu ki Zameen | اوکاڑہ کی سیر: پہلا بجلی گھر اور آلو کی زمین",
