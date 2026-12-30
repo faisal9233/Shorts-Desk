@@ -39,12 +39,10 @@ chapters = [
 sources = [
  ("Wikipedia, Skardu (Maqpon; Indus; Balti)", "https://en.wikipedia.org/wiki/Skardu"),
  ("Wikipedia, Skardu Fort (Kharpocho; Ali Sher Khan Anchan; 1839)", "https://en.wikipedia.org/wiki/Skardu_Fort"),
- ("Department of Archaeology and Museums, Kharpocho Fort", "https://doam.gov.pk/public/sites/8178"),
  ("Wikivoyage, Skardu (Satpara 8 km; Kachura; trout)", "https://en.wikivoyage.org/wiki/Skardu"),
  ("Wikivoyage, K2 base camp trek (from Skardu)", "https://en.wikivoyage.org/wiki/K2_base_camp_trek"),
  ("Wikipedia, Baltoro Glacier", "https://en.wikipedia.org/wiki/Baltoro_Glacier"),
  ("Pakistan Tourism, Guide Map (Katpana cold desert)", "https://tourism.gov.pk/publications/Guide Map.pdf"),
- ("Gilgit-Baltistan Tourism Department", "https://tourismdept.gbit.gov.pk/tour/id/7"),
 ]
 
 build({"title": "Skardu ki Sair: Paharon ka Darwaza | اسکردو کی سیر: پہاڑوں کا دروازہ",
