@@ -1,0 +1,738 @@
+{
+ "title": "Dera Ismail Khan ki Sair: Darya ke Kinare | ڈیرہ اسماعیل خان کی سیر: دریا کے کنارے",
+ "title_ur": "ڈیرہ اسماعیل خان کی سیر: دریا کے کنارے",
+ "thumb_ur": "ڈیرہ اسماعیل خان: کافر کوٹ",
+ "place": "Dera Ismail Khan, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Dawn, World-famous Dhakki date harvest begins in Dera",
+   "url": "https://www.dawn.com/news/1936917"
+  },
+  {
+   "name": "RFE/RL Gandhara, The dried dates of Dhaki",
+   "url": "https://gandhara.rferl.org/a/pakistan-the-dried-dates-of-dhaki/27220444.html"
+  },
+  {
+   "name": "UrduPoint, ARI trials umbrella covers for Dhakki dates",
+   "url": "https://www.urdupoint.com/en/pakistan/agriculture-research-institute-trials-umbrell-2020822.html"
+  },
+  {
+   "name": "Wikipedia, Dera Ismail Khan (founded ~1469; nine generations)",
+   "url": "https://en.wikipedia.org/wiki/Dera_Ismail_Khan"
+  },
+  {
+   "name": "Wikipedia, Dera Ismail Khan District",
+   "url": "https://en.wikipedia.org/wiki/Dera_Ismail_Khan_District"
+  },
+  {
+   "name": "Wikipedia, Dera Ismail Khan Division (2023 tehsil: 767,979)",
+   "url": "https://en.wikipedia.org/wiki/Dera_Ismail_Khan_Division"
+  },
+  {
+   "name": "Encyclopedia.com, Dera Ismail Khan (old town washed away; new town 1823; Gomal Univ. 1974)",
+   "url": "https://encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/dera-ismail-khan"
+  },
+  {
+   "name": "Muzaffargarh Gazetteer, p. 24 (874 Hijri / 1469)",
+   "url": "https://elearn.gov.pk/onlinepdf/muzaffargarhgazatter/files/basic-html/page24.html"
+  },
+  {
+   "name": "Wikipedia, Kafir Kot (five temples and a fort)",
+   "url": "https://en.wikipedia.org/wiki/Kafir_Kot"
+  },
+  {
+   "name": "Express Tribune, Magnificent ancient Kafir Kot",
+   "url": "https://tribune.com.pk/story/2158189/magnificent-ancient-kafir-kot"
+  },
+  {
+   "name": "KP Archaeology, Kafir Kot",
+   "url": "https://kparchaeology.gkp.pk/kafir_kot.php"
+  },
+  {
+   "name": "PakHeritage, Kafir Kot (7th–10th century)",
+   "url": "https://pakheritage.org/kafir-kot/"
+  },
+  {
+   "name": "University of Pennsylvania, Temples along the Indus",
+   "url": "https://www.sas.upenn.edu/~mmeister/meister/expedtxt.htm"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "دریا کا دوسرا وار",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old riverside town with mud houses and boats on a wide river, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دریائے سندھ کا مغربی کنارہ۔ ایک پرانا شہر، جسے ایک بلوچ سردار نے بسایا تھا۔",
+       "hi": "दरियाए सिंध का मग़रिबी किनारा। एक पुराना शहर, जिसे एक बलूच सरदार ने बसाया था।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"flood waters washing over a riverside town, dramatic, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر دریا نے یہ شہر بہا دیا، اور لوگوں کو اسے نئی جگہ پر دوبارہ بسانا پڑا۔",
+       "hi": "मगर दरिया ने यह शहर बहा दिया, और लोगों को इसे नई जगह पर दोबारा बसाना पड़ा।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient stone temple ruins on a ridge above a river, golden light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور اسی دریا کے کنارے ایک پہاڑی پر ہزار سال پرانے مندروں کے کھنڈر آج بھی کھڑے ہیں۔",
+       "hi": "और इसी दरिया के किनारे एक पहाड़ी पर हज़ार साल पुराने मंदिरों के खंडर आज भी खड़े हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a city on a river plain with date palms, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے ڈیرہ اسماعیل خان کی سیر پر۔",
+       "hi": "आज हम चलेंगे डेरा इस्माइल ख़ान की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.83,70.90",
+       "ڈیرہ اسماعیل خان",
+       "PAK",
+       "ڈیرہ غازی خان@30.05,70.63",
+       "بنوں@32.99,70.60",
+       "کافر کوٹ@32.50,71.33"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ڈیرہ اسماعیل خان خیبر پختونخوا کے جنوب میں، دریائے سندھ کے مغربی کنارے پر ہے۔",
+       "hi": "डेरा इस्माइल ख़ान ख़ैबर पख़्तूनख़्वा के जुनूब में, दरियाए सिंध के मग़रिबी किनारे पर है।"
+      },
+      {
+       "ur": "یہ خیبر پختونخوا کے جنوبی کونے میں ہے، اور پنجاب کی سرحد اس کے بالکل پاس ہے۔",
+       "hi": "यह ख़ैबर पख़्तूनख़्वा के जुनूबी कोने में है, और पंजाब की सरहद इसके बिल्कुल पास है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"city signboard with abbreviated name on a highway, afternoon\", \"people\": false, \"label\": \"D.I. Khan\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لوگ اسے مختصر طور پر ڈی آئی خان یا صرف ڈیرہ کہتے ہیں۔",
+       "hi": "लोग इसे मुख़्तसर तौर पर डी आई ख़ान या सिर्फ़ डेरा कहते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"wholesale grain market with sacks and traders seen from far, morning\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ اپنے ڈویژن کا صدر مقام بھی ہے، اور آس پاس کے دیہات کے لیے بڑی منڈی۔",
+       "hi": "यह अपने डिवीज़न का सदर मक़ाम भी है, और आस पास के देहात के लिए बड़ी मंडी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy bazaar street with shops and rickshaws, people seen from far, afternoon\", \"people\": true, \"stamp\": \"767,979\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں ڈیرہ اسماعیل خان تحصیل کی آبادی تقریباً سات لاکھ اڑسٹھ ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में डेरा इस्माइल ख़ान तहसील की आबादी तक़रीबन सात लाख अड़सठ हज़ार थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"men seen from far talking at a tea stall with charpais, evening\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں سرائیکی، پشتو اور اردو تینوں زبانیں عام بولی جاتی ہیں۔",
+       "hi": "यहाँ सराइकी, पश्तो और उर्दू तीनों ज़बानें आम बोली जाती हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"road leading from plains toward distant mountains, morning haze\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر میں ایک فوجی چھاؤنی بھی ہے، اور یہ جنوبی وزیرستان جانے والے راستوں کا دروازہ سمجھا جاتا ہے۔",
+       "hi": "शहर में एक फ़ौजी छावनी भी है, और यह जुनूबी वज़ीरिस्तान जाने वाले रास्तों का दरवाज़ा समझा जाता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "بلوچ سردار کا ڈیرہ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"baloch chieftain seen from far on horseback with followers by a river, painting style\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پندرہویں صدی میں ملک سہراب دودائی نام کا ایک بلوچ سردار اس علاقے میں آیا۔",
+       "hi": "पंद्रहवीं सदी में मलिक सोहराब दोदाई नाम का एक बलूच सरदार इस इलाक़े में आया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"camp of tents and mud houses on a river bank, painting style\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کے بیٹے نے دریا کے کنارے ایک بستی بسائی، اور یہ بستی اسی بیٹے کے نام پر مشہور ہوئی۔",
+       "hi": "उसके बेटे ने दरिया के किनारे एक बस्ती बसाई, और यह बस्ती उसी बेटे के नाम पर मशहूर हुई।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old printed gazetteer book open on a table, sepia close up\", \"people\": false, \"stamp\": \"~1469\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مظفر گڑھ کے گزیٹیئر کے مطابق یہ چودہ سو انہتر کے قریب ہوا۔",
+       "hi": "मुज़फ़्फ़रगढ़ के गज़ेटियर के मुताबिक़ यह चौदह सौ उनहत्तर के क़रीब हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old mud fort with a watch tower at sunset, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کی نسل کے نو سردار یہاں حکمران رہے۔",
+       "hi": "इसकी नस्ल के नौ सरदार यहाँ हुक्मरान रहे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"nomad camp with tents and cattle at dusk, painting style\", \"people\": false, \"label\": \"ڈیرہ = پڑاؤ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ڈیرہ کا مطلب ہے پڑاؤ یا ٹھکانہ۔ یعنی یہ نام اسی بلوچ سردار کے بیٹے کا ٹھکانہ بتاتا ہے۔",
+       "hi": "डेरा का मतलब है पड़ाव या ठिकाना। यानी यह नाम उसी बलूच सरदार के बेटे का ठिकाना बताता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.83,70.90",
+       "ڈیرہ اسماعیل خان",
+       "PAK",
+       "ڈیرہ غازی خان@30.05,70.63",
+       "بنوں@32.99,70.60",
+       "کافر کوٹ@32.50,71.33"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، اسی دور میں دریا کے دوسری طرف ڈیرہ غازی خان بھی بسا، جس کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, इसी दौर में दरिया के दूसरी तरफ़ डेरा ग़ाज़ी ख़ान भी बसा, जिसकी सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "بہا ہوا شہر",
+   "mood": "sad",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"wide braided river with shifting sand bars, aerial, grey sky\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر دریائے سندھ کا مزاج بدلتا رہتا تھا۔",
+       "hi": "मगर दरियाए सिंध का मिज़ाज बदलता रहता था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"river bank eroding with soil falling into water, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ہر سال برسات اور پہاڑوں کی برف پگھلنے سے دریا پھیلتا، اور کنارے کی زمین کاٹ لیتا۔",
+       "hi": "हर साल बरसात और पहाड़ों की बर्फ़ पिघलने से दरिया फैलता, और किनारे की ज़मीन काट लेता।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ruined houses half in water after a flood, sad mood\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیسویں صدی کے شروع میں دریا نے پرانا ڈیرہ اسماعیل خان بہا دیا۔",
+       "hi": "उन्नीसवीं सदी के शुरू में दरिया ने पुराना डेरा इस्माइल ख़ान बहा दिया।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"planned old town with straight streets and gates, sepia painting style\", \"people\": true, \"stamp\": \"1823\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اٹھارہ سو تئیس میں نیا شہر نئی جگہ پر بسایا گیا۔",
+       "hi": "अठारह सौ तेईस में नया शहर नई जगह पर बसाया गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"embankment along a river with a town behind it, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "نئے شہر کو دریا سے کچھ ہٹ کر بسایا گیا، تاکہ اگلا سیلاب اسے نہ بہا سکے۔",
+       "hi": "नए शहर को दरिया से कुछ हट कर बसाया गया, ताकि अगला सैलाब इसे न बहा सके।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"sunrise over a river with a town on the bank, hopeful mood\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یوں ڈیرہ غازی خان کی طرح، ڈیرہ اسماعیل خان بھی دریا سے ہار کر دوبارہ کھڑا ہوا۔",
+       "hi": "यूँ डेरा ग़ाज़ी ख़ान की तरह, डेरा इस्माइल ख़ान भी दरिया से हार कर दोबारा खड़ा हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"wooden boats on a wide river at sunset, people seen from far on the bank\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج بھی دریا کے کنارے کشتیاں چلتی ہیں، اور شام کو لوگ پانی کے پاس ہوا کھانے آتے ہیں۔",
+       "hi": "आज भी दरिया के किनारे कश्तियाँ चलती हैं, और शाम को लोग पानी के पास हवा खाने आते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کافر کوٹ کے مندر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"stone fort walls and temple towers on a ridge above the indus, aerial\", \"people\": false, \"label\": \"کافر کوٹ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ڈیرہ اسماعیل خان ضلع میں، چشمہ بیراج کے قریب، ایک پہاڑی پر پتھر کا ایک پرانا قلعہ اور مندر ہیں۔ کافر کوٹ۔",
+       "hi": "डेरा इस्माइल ख़ान ज़िले में, चश्मा बैराज के क़रीब, एक पहाड़ी पर पत्थर का एक पुराना क़िला और मंदिर हैं। काफ़िर कोट।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ruined stone temple with a curved tower, close up, side light\", \"people\": false, \"stamp\": \"5 مندر\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں پانچ مندروں کے کھنڈر اور ایک بڑا قلعہ ہے۔",
+       "hi": "यहाँ पाँच मंदिरों के खंडर और एक बड़ा क़िला है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tall curved stone temple spire with carved niches, golden light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مندروں کی دیواروں پر پتھر کی باریک نقاشی ہے، اور ان کی اونچی چوٹیاں دور سے نظر آتی ہیں۔",
+       "hi": "मंदिरों की दीवारों पर पत्थर की बारीक नक़्क़ाशी है, और इनकी ऊँची चोटियाँ दूर से नज़र आती हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"archaeologist seen from behind examining carved stones with notes\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کچھ لوگ اسے بدھ مت کی جگہ سمجھتے تھے، مگر محکمہ آثار قدیمہ کی تحقیق کے مطابق یہ ہندو دور کے مندر ہیں۔",
+       "hi": "कुछ लोग इसे बुद्ध मत की जगह समझते थे, मगर महकमा ए आसार ए क़दीमा की तहक़ीक़ के मुताबिक़ यह हिंदू दौर के मंदिर हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.83,70.90",
+       "ڈیرہ اسماعیل خان",
+       "PAK",
+       "ڈیرہ غازی خان@30.05,70.63",
+       "بنوں@32.99,70.60",
+       "کافر کوٹ@32.50,71.33"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے کے مطابق یہ ساتویں سے دسویں صدی کے بیچ آباد رہے۔",
+       "hi": "एक ज़रिये के मुताबिक़ यह सातवीं से दसवीं सदी के बीच आबाद रहे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rocky path climbing to hilltop ruins, visitors seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں تک پہنچنے کے لیے پتھریلی پہاڑی پر چڑھنا پڑتا ہے، اور اوپر سے پورا علاقہ نظر آتا ہے۔",
+       "hi": "यहाँ तक पहुँचने के लिए पथरीली पहाड़ी पर चढ़ना पड़ता है, और ऊपर से पूरा इलाक़ा नज़र आता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient carved stone blocks with floral motifs, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ اس دور میں یہاں ہندو شاہی حکمرانوں کا اثر تھا۔",
+       "hi": "कहा जाता है कि उस दौर में यहाँ हिंदू शाही हुक्मरानों का असर था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"workers seen from far restoring old stone walls, sunny\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "صدیوں تک یہ کھنڈر ویران رہے، مگر اب صوبائی حکومت انہیں بچانے کی کوشش کر رہی ہے۔",
+       "hi": "सदियों तक यह खंडर वीरान रहे, मगर अब सूबाई हुकूमत इन्हें बचाने की कोशिश कर रही है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"view from a hilltop ruin over a wide river at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں سے دریائے سندھ کا منظر بہت خوبصورت نظر آتا ہے۔",
+       "hi": "यहाँ से दरियाए सिंध का मंज़र बहुत ख़ूबसूरत नज़र आता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کھجور اور علم",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"large plump dates on a plate, close up, warm light\", \"people\": false, \"label\": \"ڈھکی\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ڈیرہ اسماعیل خان کی کھجوریں مشہور ہیں، خاص طور پر ڈھکی کی کھجور۔",
+       "hi": "डेरा इस्माइल ख़ान की खजूरें मशहूर हैं, ख़ास तौर पर ढक्की की खजूर।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"village among date palms with mud houses, aerial, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ کھجور پہاڑپور تحصیل کے گاؤں ڈھکی سے آتی ہے، اور اپنے بڑے سائز اور مٹھاس کے لیے جانی جاتی ہے۔",
+       "hi": "यह खजूर पहाड़पुर तहसील के गाँव ढक्की से आती है, और अपने बड़े साइज़ और मिठास के लिए जानी जाती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"box of premium dates with a quality label, close up\", \"people\": false, \"stamp\": \"GI\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ یہ پاکستان کا پہلا پھل ہے جسے جغرافیائی شناخت، یعنی جی آئی کا درجہ ملا۔",
+       "hi": "कहा जाता है कि यह पाकिस्तान का पहला फल है जिसे जुग़राफ़ियाई शनाख़्त, यानी जी आई का दर्जा मिला।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"date palm orchard with hanging clusters, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گرمیوں کے آخر میں باغوں میں کھجوریں پکتی ہیں، اور ان کی خوشبو بازاروں تک پہنچتی ہے۔",
+       "hi": "गर्मियों के आख़िर में बाग़ों में खजूरें पकती हैं, और उनकी ख़ुशबू बाज़ारों तक पहुँचती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dates boiling in a large wok then spread on mats in the sun\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کچھ کھجوروں کو بڑی کڑاہیوں میں پکا کر دھوپ میں سکھایا جاتا ہے، اور یوں چھوہارے بنتے ہیں۔",
+       "hi": "कुछ खजूरों को बड़ी कड़ाहियों में पका कर धूप में सुखाया जाता है, और यूँ छुहारे बनते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"date clusters covered with protective umbrella covers on a palm, rain clouds\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر برسات کسانوں کے لیے خطرہ ہے۔ بارش پکی کھجوروں کو خراب کر دیتی ہے، اس لیے اب ان پر چھتریاں لگانے کا تجربہ بھی ہوا ہے۔",
+       "hi": "मगर बरसात किसानों के लिए ख़तरा है। बारिश पकी खजूरों को ख़राब कर देती है, इस लिए अब इन पर छतरियाँ लगाने का तजुर्बा भी हुआ है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"university campus with students seen from far, morning\", \"people\": true, \"stamp\": \"1974\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں گومل یونیورسٹی بھی ہے، جو انیس سو چوہتر میں قائم ہوئی۔",
+       "hi": "यहाँ गोमल यूनिवर्सिटी भी है, जो उन्नीस सौ चौहत्तर में क़ायम हुई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"students seen from far walking on a campus path under trees\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ جنوبی خیبر پختونخوا میں اعلیٰ تعلیم کا ایک بڑا مرکز ہے، جہاں دور دراز علاقوں سے طلبہ پڑھنے آتے ہیں۔",
+       "hi": "यह जुनूबी ख़ैबर पख़्तूनख़्वा में आला तालीम का एक बड़ा मरकज़ है, जहाँ दूर दराज़ इलाक़ों से तलबा पढ़ने आते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ ڈیرہ اسماعیل خان",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"indus river at sunset with date palms on the bank\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جسے دریا نے بہا دیا، مگر جو پھر بس گیا۔ جہاں ہزار سال پرانے مندر ہیں، اور میٹھی کھجوریں۔",
+       "hi": "एक शहर जिसे दरिया ने बहा दिया, मगर जो फिर बस गया। जहाँ हज़ार साल पुराने मंदिर हैं, और मीठी खजूरें।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town lights reflecting on the river at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا ڈیرہ اسماعیل خان۔",
+       "hi": "यह था डेरा इस्माइल ख़ान।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"road along the river at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
