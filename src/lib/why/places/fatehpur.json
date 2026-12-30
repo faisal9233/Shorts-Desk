@@ -1,0 +1,293 @@
+{
+ "title": "Fatehpur ki Sair: Thal ka Teesra Shehar | فتح پور کی سیر: تھل کا تیسرا شہر",
+ "title_ur": "فتح پور کی سیر: تھل کا تیسرا شہر",
+ "thumb_ur": "فتح پور",
+ "place": "Fatehpur, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "CityPopulation.de, Fateh Pur (1998–2023)",
+   "url": "https://citypopulation.de/en/pakistan/punjab/layyah/7170202__fateh_pur"
+  },
+  {
+   "name": "Wikipedia, Fateh Pur (third town of Layyah district)",
+   "url": "https://en.wikipedia.org/wiki/Fateh_Pur"
+  },
+  {
+   "name": "Wikipedia, Layyah (founded ~1550)",
+   "url": "https://en.wikipedia.org/wiki/Layyah"
+  },
+  {
+   "name": "Wikipedia, Layyah District (2023: 2,102,386)",
+   "url": "https://en.wikipedia.org/wiki/Layyah_District"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "تھل کا تیسرا شہر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"canal running through sandy land turned green, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تھل کی ریتلی زمین، جو نہروں نے ہری کر دی۔",
+       "hi": "थल की रेतीली ज़मीन, जो नहरों ने हरी कर दी।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"growing small town at the edge of fields\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس زمین پر ایک قصبہ، جو پچیس سال میں تین گنا ہو گیا۔",
+       "hi": "इस ज़मीन पर एक क़स्बा, जो पच्चीस साल में तीन गुना हो गया।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town among green fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے فتح پور کی سیر پر۔",
+       "hi": "आज हम चलेंगे फ़तहपुर की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.18,71.21",
+       "فتح پور",
+       "PAK",
+       "لیہ@30.96,70.94",
+       "بھکر@31.63,71.07",
+       "چوبارہ@31.13,71.53"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ فتح پور پنجاب کے ضلع لیہ کا ایک شہر ہے، اور آبادی کے لحاظ سے ضلع کا تیسرا بڑا قصبہ۔",
+       "hi": "यह फ़तहपुर पंजाब के ज़िले लैय्या का एक शहर है, और आबादी के लिहाज़ से ज़िले का तीसरा बड़ा क़स्बा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"52,255\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً باون ہزار تین سو تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन बावन हज़ार तीन सौ थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.18,71.21",
+       "فتح پور",
+       "PAK",
+       "لیہ@30.96,70.94",
+       "بھکر@31.63,71.07",
+       "چوبارہ@31.13,71.53"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو اٹھانوے میں یہ تقریباً پونے سولہ ہزار تھی، اور دو ہزار سترہ میں تقریباً چوالیس ہزار۔",
+       "hi": "उन्नीस सौ अट्ठानवे में यह तक़रीबन पौने सोलह हज़ार थी, और दो हज़ार सत्रह में तक़रीबन चवालीस हज़ार।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"road sign at a rural crossroads\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پاکستان اور بھارت میں اس نام کی کئی جگہیں ہیں۔ آج ہم لیہ والے فتح پور کی بات کر رہے ہیں۔",
+       "hi": "पाकिस्तान और भारत में इस नाम की कई जगहें हैं। आज हम लैय्या वाले फ़तहपुर की बात कर रहे हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "لیہ کا ضلع",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old town founded in a desert plain, painting style\", \"people\": false, \"stamp\": \"~1550\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ضلع کے صدر مقام لیہ شہر کو، ایک ذریعے کے مطابق، تقریباً پندرہ سو پچاس میں بلوچ قبیلے کے کمال خان میرانی نے بسایا۔",
+       "hi": "ज़िले के सदर मक़ाम लैय्या शहर को, एक ज़रिये के मुताबिक़, तक़रीबन पंद्रह सौ पचास में बलोच क़बीले के कमाल ख़ान मीरानी ने बसाया।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among fields, aerial\", \"people\": false, \"stamp\": \"2,102,386\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج پورے ضلع لیہ کی آبادی تقریباً اکیس لاکھ ہے۔",
+       "hi": "आज पूरे ज़िले लैय्या की आबादी तक़रीबन इक्कीस लाख है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.18,71.21",
+       "فتح پور",
+       "PAK",
+       "لیہ@30.96,70.94",
+       "بھکر@31.63,71.07",
+       "چوبارہ@31.13,71.53"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، لیہ، بھکر اور دُلے والا کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, लैय्या, भक्कर और दुल्लेवाला की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ریت سے ہریالی",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green fields next to sand dunes, farmers seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تھل کا یہ علاقہ کبھی ریت کا تھا۔ نہروں کے آنے کے بعد یہاں کھیت آباد ہوئے۔",
+       "hi": "थल का यह इलाक़ा कभी रेत का था। नहरों के आने के बाद यहाँ खेत आबाद हुए।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"market street with motorcycles\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور فتح پور کا بازار آس پاس کے گاؤں کا مرکز بن گیا۔",
+       "hi": "और फ़तहपुर का बाज़ार आस पास के गाँव का मरकज़ बन गया।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ فتح پور",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dunes and fields at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ریت کے کنارے ایک قصبہ، جو تیزی سے بڑھ رہا ہے۔",
+       "hi": "रेत के किनारे एक क़स्बा, जो तेज़ी से बढ़ रहा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا فتح پور۔",
+       "hi": "यह था फ़तहपुर।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

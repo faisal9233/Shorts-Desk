@@ -1,0 +1,292 @@
+{
+ "title": "Thatta ki Sair: Badshahon ka Shehar | ٹھٹھہ کی سیر: بادشاہوں کا شہر",
+ "title_ur": "ٹھٹھہ کی سیر: بادشاہوں کا شہر",
+ "thumb_ur": "ٹھٹھہ",
+ "place": "Thatta, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "UNESCO, Historical Monuments at Makli, Thatta (1981; 14th–18th c.; 93 domes)",
+   "url": "https://whc.unesco.org/en/list/143"
+  },
+  {
+   "name": "Wikipedia, Thatta (Samma; Arghun; Tarkhan; 2023: 51,723)",
+   "url": "https://en.wikipedia.org/wiki/Thatta"
+  },
+  {
+   "name": "Wikipedia, Makli Necropolis",
+   "url": "https://en.wikipedia.org/wiki/Makli_Necropolis"
+  },
+  {
+   "name": "Wikipedia, Thatta District (2023: 1,083,191)",
+   "url": "https://en.wikipedia.org/wiki/Thatta_District"
+  },
+  {
+   "name": "Dawn, Thatta: the ancient city of kings",
+   "url": "https://dawn.com/news/753604/thatta-the-ancient-city-of-kings"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "قبروں کا شہر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"vast hillside of carved stone tombs, morning light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک پہاڑی پر لاکھوں قبریں۔ پتھر پر نقش و نگار، اور صدیوں کی خاموشی۔",
+       "hi": "एक पहाड़ी पर लाखों क़ब्रें। पत्थर पर नक़्श-ओ-निगार, और सदियों की ख़ामोशी।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"intricately carved sandstone tomb with domes\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ دنیا کے سب سے بڑے قبرستانوں میں سے ایک ہے۔ اور اس کے پاؤں میں ایک شہر، جو کبھی سندھ کا دارالحکومت تھا۔",
+       "hi": "यह दुनिया के सबसे बड़े क़ब्रिस्तानों में से एक है। और इसके पाँव में एक शहर, जो कभी सिंध का दारुलहुकूमत था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a historic town with domes, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے ٹھٹھہ کی سیر پر۔",
+       "hi": "आज हम चलेंगे ठट्ठा की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "24.75,67.92",
+       "ٹھٹھہ",
+       "PAK",
+       "کراچی@24.86,67.01",
+       "مکلی@24.76,67.90",
+       "حیدرآباد@25.40,68.37"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ٹھٹھہ سندھ کا ایک تاریخی شہر، اور ضلع ٹھٹھہ کا صدر مقام ہے، کراچی کے مشرق میں۔",
+       "hi": "ठट्ठा सिंध का एक तारीख़ी शहर, और ज़िला ठट्ठा का सदर मक़ाम है, कराची के मशरिक़ में।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy old town bazaar, people seen from far\", \"people\": true, \"stamp\": \"51,723\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً پونے باون ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन पौने बावन हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages in a delta, aerial\", \"people\": false, \"stamp\": \"1,083,191\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پورے ضلع کی آبادی تقریباً دس لاکھ تراسی ہزار۔",
+       "hi": "और पूरे ज़िले की आबादी तक़रीबन दस लाख तिरासी हज़ार।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "24.75,67.92",
+       "ٹھٹھہ",
+       "PAK",
+       "کراچی@24.86,67.01",
+       "مکلی@24.76,67.90",
+       "حیدرآباد@25.40,68.37"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، کراچی کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, कराची की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "بادشاہوں کا دارالحکومت",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"medieval Sindhi court, painting style\", \"people\": false, \"stamp\": \"14th century\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "چودھویں صدی میں سمہ خاندان نے ٹھٹھہ کو اپنا دارالحکومت بنایا۔",
+       "hi": "चौदहवीं सदी में सम्मा ख़ानदान ने ठट्ठा को अपना दारुलहुकूमत बनाया।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old map of Sindh, sepia\", \"people\": false, \"stamp\": \"1520–1665\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ان کے بعد ارغون اور ترخان خاندانوں نے یہاں حکومت کی، تقریباً پندرہ سو بیس سے سولہ سو پینسٹھ تک۔",
+       "hi": "उनके बाद अरग़ून और तरख़ान ख़ानदानों ने यहाँ हुकूमत की, तक़रीबन पंद्रह सौ बीस से सोलह सौ पैंसठ तक।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rows of ancient tombs on a ridge, aerial\", \"people\": false, \"label\": \"Makli · UNESCO\", \"stamp\": \"1981\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مکلی کا قبرستان انہی صدیوں میں بنا۔ یونیسکو کے مطابق یہ چودھویں سے اٹھارویں صدی تک کی سندھ کی تہذیب کا گواہ ہے، اور انیس سو اکیاسی میں عالمی ورثہ قرار پایا۔",
+       "hi": "मकली का क़ब्रिस्तान उन्हीं सदियों में बना। यूनेस्को के मुताबिक़ यह चौदहवीं से अठारहवीं सदी तक की सिंध की तहज़ीब का गवाह है, और उन्नीस सौ इक्यासी में आलमी विरसा क़रार पाया।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "شاہ جہانی مسجد",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mosque with many domes and blue white tiles\", \"people\": false, \"label\": \"Shah Jahan Mosque\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر میں مغل بادشاہ شاہ جہاں کی بنوائی ہوئی مسجد ہے۔ کہا جاتا ہے کہ شہزادگی کے دنوں میں اس شہر نے انہیں پناہ دی تھی، اور یہ مسجد اس کا شکریہ ہے۔",
+       "hi": "शहर में मुग़ल बादशाह शाहजहाँ की बनवाई हुई मस्जिद है। कहा जाता है कि शहज़ादगी के दिनों में इस शहर ने उन्हें पनाह दी थी, और यह मस्जिद उसका शुक्रिया है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"close up of blue and white tile work under domes\", \"people\": false, \"stamp\": \"93 domes\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یونیسکو کے مطابق اس کی نیلی اور سفید عمارتوں پر ترانوے گنبد ہیں۔",
+       "hi": "यूनेस्को के मुताबिक़ इसकी नीली और सफ़ेद इमारतों पर तिरानवे गुंबद हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ ٹھٹھہ",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tombs silhouetted at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر، جو اپنے بادشاہوں سے زیادہ اپنے پتھروں میں زندہ ہے۔",
+       "hi": "एक शहर, जो अपने बादशाहों से ज़्यादा अपने पत्थरों में ज़िंदा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"historic town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا ٹھٹھہ۔",
+       "hi": "यह था ठट्ठा।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"delta road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
