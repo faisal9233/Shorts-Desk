@@ -37529,8 +37529,8 @@
   "minutes": 2.3
  },
  "223": {
-  "title": "Kamar Mushani ki Sair: Sindh ke Kinare | کمر مشانی کی سیر: سندھ کے کنارے",
-  "title_ur": "کمر مشانی کی سیر: سندھ کے کنارے",
+  "title": "Kamar Mushani ki Sair: Darya ke Kinare | کمر مشانی کی سیر: دریا کے کنارے",
+  "title_ur": "کمر مشانی کی سیر: دریا کے کنارے",
   "thumb_ur": "کمر مشانی",
   "place": "Kamar Mushani, Pakistan",
   "style": "documentary",
@@ -37552,7 +37552,7 @@
   "checked": "2026-12",
   "chapters": [
    {
-    "name": "سندھ کے کنارے کا قصبہ",
+    "name": "دریا کے کنارے کا قصبہ",
     "mood": "mystery",
     "scenes": [
      {
@@ -89140,6 +89140,270 @@
   "words": 309,
   "minutes": 2.5
  },
+ "226": {
+  "title": "Tandlianwala ki Sair: Mandi se Tehsil tak | تاندلیانوالہ کی سیر: منڈی سے تحصیل تک",
+  "title_ur": "تاندلیانوالہ کی سیر: منڈی سے تحصیل تک",
+  "thumb_ur": "تاندلیانوالہ",
+  "place": "Tandlianwala, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Tandlianwala (mandi; 1965; 1987; 2023: 49,680)",
+    "url": "https://en.wikipedia.org/wiki/Tandlianwala"
+   },
+   {
+    "name": "Wikipedia, Tandlianwala Tehsil (Ravi bridge to Sahiwal)",
+    "url": "https://en.wikipedia.org/wiki/Tandlianwala_Tehsil"
+   },
+   {
+    "name": "CityPopulation.de, Tandlianwala tehsil (1998–2023)",
+    "url": "https://www.citypopulation.de/en/pakistan/punjab/admin/faisalabad/70705__tandlianwala"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "منڈی سے تحصیل تک",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"canal cutting through dry plains, sepia, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انگریز دور میں، مغربی پنجاب کے خشک میدانوں میں نہریں آئیں۔ اور نہروں کے ساتھ منڈیاں۔",
+        "hi": "अंग्रेज़ दौर में, मग़रिबी पंजाब के ख़ुश्क मैदानों में नहरें आईं। और नहरों के साथ मंडियाँ।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy grain market\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایسی ہی ایک منڈی آج ایک بڑی تحصیل کا مرکز ہے۔",
+        "hi": "ऐसी ही एक मंडी आज एक बड़ी तहसील का मरकज़ है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town among green fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے تاندلیانوالہ کی سیر پر۔",
+        "hi": "आज हम चलेंगे तांदलियाँवाला की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "31.03,73.13",
+        "تاندلیانوالہ",
+        "PAK",
+        "فیصل آباد@31.42,73.08",
+        "ساہیوال@30.66,73.11",
+        "سمندری@31.06,72.95"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "تاندلیانوالہ پنجاب کے ضلع فیصل آباد کا ایک شہر، اور تحصیل کا صدر مقام ہے۔",
+        "hi": "तांदलियाँवाला पंजाब के ज़िले फ़ैसलाबाद का एक शहर, और तहसील का सदर मक़ाम है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"49,680\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ساڑھے انچاس ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन साढ़े उनचास हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages among fields, aerial\", \"people\": false, \"stamp\": \"540,802 → 794,873\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پوری تحصیل کی آبادی تقریباً سات لاکھ پچانوے ہزار۔ انیس سو اٹھانوے میں یہ تقریباً ساڑھے پانچ لاکھ تھی۔",
+        "hi": "और पूरी तहसील की आबादी तक़रीबन सात लाख पचानवे हज़ार। उन्नीस सौ अट्ठानवे में यह तक़रीबन साढ़े पाँच लाख थी।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک منڈی کی کہانی",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old colonial market square, sepia\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "تاندلیانوالہ مغربی پنجاب کی نہری آبادکاری کے دور میں ایک منڈی کے طور پر بسایا گیا۔",
+        "hi": "तांदलियाँवाला मग़रिबी पंजाब की नहरी आबादकारी के दौर में एक मंडी के तौर पर बसाया गया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "31.03,73.13",
+        "تاندلیانوالہ",
+        "PAK",
+        "فیصل آباد@31.42,73.08",
+        "ساہیوال@30.66,73.11",
+        "سمندری@31.06,72.95"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو پینسٹھ میں یہاں ٹاؤن کمیٹی بنی، اور انیس سو ستاسی میں اسے ذیلی تحصیل کا درجہ ملا۔",
+        "hi": "उन्नीस सौ पैंसठ में यहाँ टाउन कमेटी बनी, और उन्नीस सौ सत्तासी में इसे ज़ैली तहसील का दर्जा मिला।"
+       },
+       {
+        "ur": "یاد رہے، فیصل آباد، جڑانوالہ اور چک جھمرہ کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, फ़ैसलाबाद, जड़ाँवाला और चक झुमरा की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "راوی کا پل",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"bridge over a wide sandy river\", \"people\": false, \"label\": \"Ravi\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "تحصیل کے کنارے دریائے راوی بہتا ہے، اور اس پر بنا ایک نیا پل تاندلیانوالہ کو سیدھا ساہیوال سے جوڑتا ہے۔",
+        "hi": "तहसील के किनारे दरियाए रावी बहता है, और उस पर बना एक नया पुल तांदलियाँवाला को सीधा साहीवाल से जोड़ता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"grain market with tractor trolleys, people seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج بھی اس شہر کی پہچان اس کی منڈی ہے، جہاں آس پاس کے کھیتوں کی فصل آتی ہے۔",
+        "hi": "आज भी इस शहर की पहचान उसकी मंडी है, जहाँ आस पास के खेतों की फ़सल आती है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ تاندلیانوالہ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"fields at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک منڈی، جو ایک صدی میں ایک بڑا مرکز بن گئی۔",
+        "hi": "एक मंडी, जो एक सदी में एक बड़ा मरकज़ बन गई।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا تاندلیانوالہ۔",
+        "hi": "यह था तांदलियाँवाला।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 226,
+  "category": "Pakistan",
+  "words": 200,
+  "minutes": 1.6
+ },
  "80": {
   "title": "Tando Adam ki Sair: Khaddiyon ka Shehar | ٹنڈو آدم کی سیر: کھڈیوں کا شہر",
   "title_ur": "ٹنڈو آدم کی سیر: کھڈیوں کا شہر",
@@ -90893,6 +91157,304 @@
   "category": "Pakistan",
   "words": 219,
   "minutes": 1.8
+ },
+ "225": {
+  "title": "Tank ki Sair: Paharon ke Daaman mein | ٹانک کی سیر: پہاڑوں کے دامن میں",
+  "title_ur": "ٹانک کی سیر: پہاڑوں کے دامن میں",
+  "thumb_ur": "ٹانک",
+  "place": "Tank, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Tank (city) (2023: 49,172; 261 m)",
+    "url": "https://en.wikipedia.org/wiki/Tank_(city)"
+   },
+   {
+    "name": "Wikipedia, Tank District (2023: 470,293; Tank and Jandola)",
+    "url": "https://en.wikipedia.org/wiki/Tank_District"
+   },
+   {
+    "name": "Wikipedia, Jandola Tehsil (former FR Tank)",
+    "url": "https://en.wikipedia.org/wiki/Jandola_Tehsil"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "پہاڑوں کے دامن میں",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"plain meeting rugged mountains, morning haze\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مغرب میں اونچے پہاڑ، مشرق میں دور تک میدان۔ اور دونوں کے بیچ ایک شہر۔",
+        "hi": "मग़रिब में ऊँचे पहाड़, मशरिक़ में दूर तक मैदान। और दोनों के बीच एक शहर।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town signboard on a dusty road\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ایسا شہر جس کا نام سن کر لوگ مسکرا دیتے ہیں۔",
+        "hi": "एक ऐसा शहर जिसका नाम सुन कर लोग मुस्कुरा देते हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town at the foot of mountains, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے ٹانک کی سیر پر۔",
+        "hi": "आज हम चलेंगे टांक की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.22,70.38",
+        "ٹانک",
+        "PAK",
+        "ڈی آئی خان@31.83,70.90",
+        "بنوں@32.99,70.60",
+        "لکی مروت@32.61,70.91"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ٹانک خیبر پختونخوا کا ایک شہر، اور ضلع ٹانک کا صدر مقام ہے، ڈی آئی خان ڈویژن میں۔",
+        "hi": "टांक ख़ैबर पख़्तूनख़्वा का एक शहर, और ज़िला टांक का सदर मक़ाम है, डी आई ख़ान डिवीज़न में।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"49,172\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً انچاس ہزار دو سو تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन उनचास हज़ार दो सौ थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages on a dry plain, aerial\", \"people\": false, \"stamp\": \"470,293\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پورے ضلع کی آبادی تقریباً چار لاکھ ستر ہزار، جس میں سے صرف تقریباً دس فیصد شہر میں رہتے ہیں۔",
+        "hi": "और पूरे ज़िले की आबादी तक़रीबन चार लाख सत्तर हज़ार, जिसमें से सिर्फ़ तक़रीबन दस फ़ीसद शहर में रहते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.22,70.38",
+        "ٹانک",
+        "PAK",
+        "ڈی آئی خان@31.83,70.90",
+        "بنوں@32.99,70.60",
+        "لکی مروت@32.61,70.91"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شہر سمندر سے تقریباً دو سو اکسٹھ میٹر کی بلندی پر ہے۔",
+        "hi": "शहर समंदर से तक़रीबन दो सौ इकसठ मीटर की बुलंदी पर है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "دو تحصیلیں",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.22,70.38",
+        "ٹانک",
+        "PAK",
+        "ڈی آئی خان@31.83,70.90",
+        "بنوں@32.99,70.60",
+        "لکی مروت@32.61,70.91"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ضلع ٹانک کی دو تحصیلیں ہیں، ٹانک اور جنڈولہ۔",
+        "hi": "ज़िला टांक की दो तहसीलें हैं, टांक और जंडोला।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountain valley with a small road\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جنڈولہ پہلے فرنٹیئر ریجن ٹانک کہلاتا تھا۔ قبائلی علاقوں کے صوبے میں شامل ہونے کے بعد اسے تحصیل بنایا گیا۔",
+        "hi": "जंडोला पहले फ़्रंटियर रीजन टांक कहलाता था। क़बाइली इलाक़ों के सूबे में शामिल होने के बाद इसे तहसील बनाया गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.22,70.38",
+        "ٹانک",
+        "PAK",
+        "ڈی آئی خان@31.83,70.90",
+        "بنوں@32.99,70.60",
+        "لکی مروت@32.61,70.91"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، ڈی آئی خان، بنوں اور پہاڑپور کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, डी आई ख़ान, बन्नूँ और पहाड़पुर की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ٹانک کی زندگی",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"market street with colorful stalls, people seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ٹانک کا بازار آس پاس کے پہاڑی اور میدانی علاقوں کے لوگوں کا مرکز ہے۔",
+        "hi": "टांक का बाज़ार आस पास के पहाड़ी और मैदानी इलाक़ों के लोगों का मरकज़ है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old brick houses in a quiet lane\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سچ یہ ہے کہ اس شہر کی پرانی تاریخ کی تفصیل ہمیں زیادہ نہیں ملی۔",
+        "hi": "सच यह है कि इस शहर की पुरानी तारीख़ की तफ़सील हमें ज़्यादा नहीं मिली।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ ٹانک",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountains at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پہاڑ اور میدان کے بیچ ایک شہر۔",
+        "hi": "पहाड़ और मैदान के बीच एक शहर।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا ٹانک۔",
+        "hi": "यह था टांक।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"road toward mountains at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 225,
+  "category": "Pakistan",
+  "words": 197,
+  "minutes": 1.6
  },
  "118": {
   "title": "Taunsa Sharif ki Sair: Mazar aur Barrage | تونسہ شریف کی سیر: مزار اور بیراج",

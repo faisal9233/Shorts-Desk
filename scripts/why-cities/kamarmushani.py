@@ -2,7 +2,7 @@ from make import build
 
 S = {"speed": 0.88, "pause": 0.5}
 chapters = [
- ("سندھ کے کنارے کا قصبہ", "mystery", [
+ ("دریا کے کنارے کا قصبہ", "mystery", [
   ("دریائے سندھ کا چوڑا پاٹ، اور اس کے مغربی کنارے پر بھورے پہاڑ۔", "दरियाए सिंध का चौड़ा पाट, और उसके मग़रिबी किनारे पर भूरे पहाड़।", "wide river with brown hills on the far bank, morning", 0, S),
   ("یہاں ایک قصبہ ہے جو پچیس سال میں تقریباً تین گنا ہو گیا۔", "यहाँ एक क़स्बा है जो पच्चीस साल में तक़रीबन तीन गुना हो गया।", "growing town among fields", 0, {"hit": True}),
   ("آج ہم چلیں گے کمر مشانی کی سیر پر۔", "आज हम चलेंगे कमर मुशानी की सैर पर।", "aerial view of a town near a river and hills, golden hour", 0, {"pause": 0.6}),
@@ -33,7 +33,7 @@ sources = [
  ("CityPopulation.de, tehsil (2023: 414,100)", "https://www.citypopulation.de/en/pakistan/punjab/admin/mianwali/72003__isakhel"),
 ]
 
-build({"title": "Kamar Mushani ki Sair: Sindh ke Kinare | کمر مشانی کی سیر: سندھ کے کنارے",
-       "title_ur": "کمر مشانی کی سیر: سندھ کے کنارے", "thumb_ur": "کمر مشانی", "place": "Kamar Mushani, Pakistan"},
+build({"title": "Kamar Mushani ki Sair: Darya ke Kinare | کمر مشانی کی سیر: دریا کے کنارے",
+       "title_ur": "کمر مشانی کی سیر: دریا کے کنارے", "thumb_ur": "کمر مشانی", "place": "Kamar Mushani, Pakistan"},
       ['32.84,71.36', 'کمر مشانی', 'PAK', 'میانوالی@32.58,71.54', 'کالاباغ@32.96,71.55'],
       chapters, sources, 'kamarmushani.json')
