@@ -1,0 +1,777 @@
+{
+ "title": "Sahiwal ki Sair: Montgomery se Harappa tak | ساہیوال کی سیر: منٹگمری سے ہڑپہ تک",
+ "title_ur": "ساہیوال کی سیر: منٹگمری سے ہڑپہ تک",
+ "thumb_ur": "ساہیوال: دو ناموں کا شہر",
+ "place": "Sahiwal, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Gogera",
+   "url": "https://en.wikipedia.org/wiki/Gogera"
+  },
+  {
+   "name": "The News (TNS), Valour, deceit and betrayal in Gogera",
+   "url": "https://thenews.com.pk/tns/detail/558491-valour-deceit-betrayal-in-gogera-okara"
+  },
+  {
+   "name": "Punjab Police Sahiwal Region, History (1865 railway; HQ moved)",
+   "url": "https://rposwl.punjabpolice.gov.pk/node/843"
+  },
+  {
+   "name": "Wikipedia, Sahiwal (2023: 538,344; Montgomery; renamed)",
+   "url": "https://en.wikipedia.org/wiki/Sahiwal"
+  },
+  {
+   "name": "Wikipedia, Sahiwal District",
+   "url": "https://en.wikipedia.org/wiki/Sahiwal_District"
+  },
+  {
+   "name": "Wikipedia, Sahiwal Division",
+   "url": "https://en.wikipedia.org/wiki/Sahiwal_Division"
+  },
+  {
+   "name": "Wikipedia, Montgomery District",
+   "url": "https://en.wikipedia.org/wiki/Montgomery_District"
+  },
+  {
+   "name": "Dawn, Sir Robert Montgomery",
+   "url": "https://www.dawn.com/news/1296432"
+  },
+  {
+   "name": "FIBIS, Sahiwal",
+   "url": "https://wiki.fibis.org/w/Sahiwal"
+  },
+  {
+   "name": "Wikipedia, Harappa",
+   "url": "https://en.wikipedia.org/wiki/Harappa"
+  },
+  {
+   "name": "Wikipedia, Sahiwal cattle (27 countries)",
+   "url": "https://en.wikipedia.org/wiki/Sahiwal_cattle"
+  },
+  {
+   "name": "Wikipedia, Sahiwal Coal Power Project (2 × 660 MW; 2017)",
+   "url": "https://en.wikipedia.org/wiki/Sahiwal_Coal_Power_Project"
+  },
+  {
+   "name": "Pak Geography, Sahiwal: city, district and division",
+   "url": "https://pakgeography.com/sahiwal-a-city-district-and-division-its-history-and-facts"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "دو ناموں کا شہر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old colonial railway station sign board in a small town, sepia look\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر، جس کا نام سو سال تک ایک انگریز افسر کے نام پر رہا۔",
+       "hi": "एक शहर, जिसका नाम सौ साल तक एक अंग्रेज़ अफ़सर के नाम पर रहा।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient brick ruins of a city with drains and walls, aerial, morning light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور اس کے پاس ایک ایسا پرانا شہر دفن ہے، جو ساڑھے چار ہزار سال پرانا ہے۔",
+       "hi": "और इसके पास एक ऐसा पुराना शहर दफ़्न है, जो साढ़े चार हज़ार साल पुराना है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"reddish brown humped cow standing in a green field, morning light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور یہاں کی ایک گائے دنیا کے ستائیس ملکوں تک پہنچ چکی ہے۔",
+       "hi": "और यहाँ की एक गाय दुनिया के सत्ताईस मुल्कों तक पहुँच चुकी है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a punjabi city with green fields and a railway line, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے ساہیوال کی سیر پر۔",
+       "hi": "आज हम चलेंगे साहीवाल की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.67,73.11",
+       "ساہیوال",
+       "PAK",
+       "لاہور@31.55,74.34",
+       "ملتان@30.20,71.47",
+       "ہڑپہ@30.63,72.86"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ساہیوال پنجاب میں، لاہور اور ملتان کے بیچ ہے۔",
+       "hi": "साहीवाल पंजाब में, लाहौर और मुल्तान के बीच है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy city road with rickshaws and shops, people seen from far, afternoon\", \"people\": true, \"stamp\": \"538,344\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً پانچ لاکھ اڑتیس ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन पाँच लाख अड़तीस हज़ार थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.67,73.11",
+       "ساہیوال",
+       "PAK",
+       "لاہور@31.55,74.34",
+       "ملتان@30.20,71.47",
+       "ہڑپہ@30.63,72.86"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ ساہیوال ڈویژن کا صدر مقام ہے، جس میں اوکاڑہ اور پاکپتن کے اضلاع بھی آتے ہیں۔",
+       "hi": "यह साहीवाल डिवीज़न का सदर मक़ाम है, जिसमें ओकाड़ा और पाकपत्तन के ज़िले भी आते हैं।"
+      },
+      {
+       "ur": "پاکپتن، جس کی سیر ہم اس سلسلے کی پہلی قسط میں کر چکے ہیں، یہاں سے زیادہ دور نہیں۔",
+       "hi": "पाकपत्तन, जिसकी सैर हम इस सिलसिले की पहली क़िस्त में कर चुके हैं, यहाँ से ज़्यादा दूर नहीं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"golden wheat field at harvest with a tractor, warm light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ علاقہ پنجاب کی زرخیز زمین کا حصہ ہے، جہاں گندم، کپاس اور مکئی اگتی ہے۔",
+       "hi": "यह इलाक़ा पंजाब की ज़रख़ेज़ ज़मीन का हिस्सा है, जहाँ गेहूँ, कपास और मक्का उगती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"passenger train passing a small station platform, afternoon\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لاہور سے کراچی جانے والی بڑی ریلوے لائن بھی اسی شہر سے گزرتی ہے۔",
+       "hi": "लाहौर से कराची जाने वाली बड़ी रेलवे लाइन भी इसी शहर से गुज़रती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy cloth bazaar with colorful fabric, people seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر میں کالج، ہسپتال اور بڑے بازار ہیں، اور آس پاس کے دیہات کے لوگ یہیں خریداری کرنے آتے ہیں۔",
+       "hi": "शहर में कॉलेज, हस्पताल और बड़े बाज़ार हैं, और आस पास के देहात के लोग यहीं ख़रीदारी करने आते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "منٹگمری سے ساہیوال",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small old town with a colonial bungalow and trees, sepia look\", \"people\": false, \"label\": \"گوگیرہ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انگریز دور کے شروع میں اس ضلع کا صدر مقام گوگیرہ تھا، جو یہاں سے کچھ دور ایک قصبہ ہے۔",
+       "hi": "अंग्रेज़ दौर के शुरू में इस ज़िले का सदर मक़ाम गोगेरा था, जो यहाँ से कुछ दूर एक क़स्बा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"horsemen seen from far in a forest of thorny trees at dusk, painting style\", \"people\": true, \"stamp\": \"1857\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اٹھارہ سو ستاون میں اسی علاقے میں کھرل قبیلے کے ایک سردار نے انگریزوں کے خلاف بغاوت کی قیادت کی۔",
+       "hi": "अठारह सौ सत्तावन में इसी इलाक़े में खरल क़बीले के एक सरदार ने अंग्रेज़ों के ख़िलाफ़ बग़ावत की क़यादत की।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old jail gate broken open at night, smoke, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ گوگیرہ کی جیل توڑ کر قیدیوں کو آزاد کیا گیا، اور ستمبر میں وہ سردار ایک جھڑپ میں مارا گیا۔",
+       "hi": "कहा जाता है कि गोगेरा की जेल तोड़ कर क़ैदियों को आज़ाद किया गया, और सितंबर में वह सरदार एक झड़प में मारा गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"village singer seen from behind with a dhol at night by a fire\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج بھی اس علاقے میں اس کی بہادری کے قصے اور لوک گیت سنائے جاتے ہیں۔",
+       "hi": "आज भी इस इलाक़े में उसकी बहादुरी के क़िस्से और लोक गीत सुनाए जाते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"steam train arriving at a new small station in open country, sepia\", \"people\": false, \"stamp\": \"1865\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اٹھارہ سو پینسٹھ میں یہاں سے ریلوے لائن گزری، اور ضلع کا صدر مقام گوگیرہ سے ریلوے لائن پر ایک گاؤں میں منتقل کر دیا گیا۔",
+       "hi": "अठारह सौ पैंसठ में यहाँ से रेलवे लाइन गुज़री, और ज़िले का सदर मक़ाम गोगेरा से रेलवे लाइन पर एक गाँव में मुंतक़िल कर दिया गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old colonial office building with a name board, sepia look\", \"people\": false, \"label\": \"Montgomery\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کا نام پنجاب کے لیفٹیننٹ گورنر سر رابرٹ منٹگمری کے نام پر رکھا گیا۔ منٹگمری۔",
+       "hi": "इसका नाम पंजाब के लेफ़्टिनेंट गवर्नर सर रॉबर्ट मॉन्टगोमरी के नाम पर रखा गया। मॉन्टगोमरी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old letters and stamps with an english town name, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تقریباً سو سال تک یہ شہر اسی نام سے جانا گیا۔",
+       "hi": "तक़रीबन सौ साल तक यह शहर इसी नाम से जाना गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.67,73.11",
+       "ساہیوال",
+       "PAK",
+       "لاہور@31.55,74.34",
+       "ملتان@30.20,71.47",
+       "ہڑپہ@30.63,72.86"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر انیس سو چھیاسٹ سڑسٹھ کے آس پاس حکومت نے اس کا نام بدل کر ساہیوال رکھ دیا۔",
+       "hi": "फिर उन्नीस सौ छियासठ सड़सठ के आस पास हुकूमत ने इसका नाम बदल कर साहीवाल रख दिया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"village elders seen from far under a banyan tree, warm evening light\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ یہ نام یہاں کے ساہی قبیلے سے نکلا، جو اس علاقے میں رہتا تھا۔",
+       "hi": "कहा जाता है कि यह नाम यहाँ के साही क़बीले से निकला, जो इस इलाक़े में रहता था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"faded old english lettering on a colonial building wall, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر پرانی عمارتوں اور سرکاری کاغذوں میں آج بھی کہیں کہیں منٹگمری کا نام نظر آ جاتا ہے۔",
+       "hi": "मगर पुरानी इमारतों और सरकारी काग़ज़ों में आज भी कहीं कहीं मॉन्टगोमरी का नाम नज़र आ जाता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ہڑپہ",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.67,73.11",
+       "ساہیوال",
+       "PAK",
+       "لاہور@31.55,74.34",
+       "ملتان@30.20,71.47",
+       "ہڑپہ@30.63,72.86"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ساہیوال سے تقریباً پچیس کلومیٹر مغرب میں دنیا کی سب سے پرانی تہذیبوں میں سے ایک کا شہر ہے۔ ہڑپہ۔",
+       "hi": "साहीवाल से तक़रीबन पच्चीस किलोमीटर मग़रिब में दुनिया की सबसे पुरानी तहज़ीबों में से एक का शहर है। हड़प्पा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient brick walls and well with neat brickwork, morning light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ سندھ کی وادی کی تہذیب کا بڑا شہر تھا، اسی تہذیب کا جس کا ایک اور شہر موہنجو داڑو ہے۔",
+       "hi": "यह सिंध की वादी की तहज़ीब का बड़ा शहर था, उसी तहज़ीब का जिसका एक और शहर मोहनजोदड़ो है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"reconstruction painting of an ancient brick city with busy streets, warm light\", \"people\": true, \"stamp\": \"~4500 saal\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ شہر تقریباً ساڑھے چار ہزار سال پہلے اپنے عروج پر تھا، اور ہزاروں لوگ یہاں رہتے تھے۔",
+       "hi": "यह शहर तक़रीबन साढ़े चार हज़ार साल पहले अपने उरूज पर था, और हज़ारों लोग यहाँ रहते थे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient seal with an animal carving, macro, soft light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی شہر کے نام پر پوری تہذیب کو ہڑپہ تہذیب بھی کہا جاتا ہے۔",
+       "hi": "इसी शहर के नाम पर पूरी तहज़ीब को हड़प्पा तहज़ीब भी कहा जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient covered drain made of bricks, close up, side light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کے لوگ پکی اینٹوں کے گھر بناتے تھے، اور ان کے شہر میں نالیاں اور کنویں تھے۔",
+       "hi": "यहाँ के लोग पक्की ईंटों के घर बनाते थे, और उनके शहर में नालियाँ और कुएँ थे।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old railway track with ancient bricks under it, close up, sad\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیسویں صدی میں جب لاہور ملتان ریلوے بنی، تو ٹھیکیداروں نے ہڑپہ کی بہت سی پرانی اینٹیں اٹھا کر پٹری کے نیچے ڈال دیں۔",
+       "hi": "उन्नीसवीं सदी में जब लाहौर मुल्तान रेलवे बनी, तो ठेकेदारों ने हड़प्पा की बहुत सी पुरानी ईंटें उठा कर पटरी के नीचे डाल दीं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"early 1900s archaeological excavation with workers seen from far, sepia look\", \"people\": true, \"stamp\": \"1920–21\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو بیس اکیس میں یہاں باقاعدہ کھدائی شروع ہوئی، اور دنیا کو اس بھولی ہوئی تہذیب کا پتا چلا۔",
+       "hi": "उन्नीस सौ बीस इक्कीस में यहाँ बाक़ायदा खुदाई शुरू हुई, और दुनिया को इस भूली हुई तहज़ीब का पता चला।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient clay seals and beads displayed in a museum case, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں سے مہریں، مٹی کے برتن، زیور اور کھلونے ملے، جو آج ہڑپہ کے میوزیم میں رکھے ہیں۔",
+       "hi": "यहाँ से मुहरें, मिट्टी के बर्तन, ज़ेवर और खिलौने मिले, जो आज हड़प्पा के म्यूज़ियम में रखे हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"close up of undeciphered symbols on an ancient seal, dramatic light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ان مہروں پر ایک ایسی لکھائی ہے، جسے آج تک کوئی پوری طرح نہیں پڑھ سکا۔",
+       "hi": "इन मुहरों पर एक ऐसी लिखाई है, जिसे आज तक कोई पूरी तरह नहीं पढ़ सका।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"empty ancient street with dust blowing at dusk, mysterious\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تہذیب کیوں ختم ہوئی، اس پر آج بھی ماہرین کی رائے ایک نہیں۔",
+       "hi": "यह तहज़ीब क्यों ख़त्म हुई, इस पर आज भी माहिरीन की राय एक नहीं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ساہیوال کی گائے",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"herd of reddish brown humped cows walking on a village road, dust, sunset\", \"people\": false, \"label\": \"Sahiwal cattle\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دنیا میں گائے کی ایک نسل کا نام اسی شہر پر ہے۔ ساہیوال گائے۔",
+       "hi": "दुनिया में गाय की एक नस्ल का नाम इसी शहर पर है। साहीवाल गाय।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"farmer seen from behind milking a cow into a steel bucket, morning\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ نسل اسی علاقے میں پروان چڑھی، اور زیادہ دودھ دینے کے لیے مشہور ہوئی۔",
+       "hi": "यह नस्ल इसी इलाक़े में परवान चढ़ी, और ज़्यादा दूध देने के लिए मशहूर हुई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"close up of a reddish brown cow's hump and head, soft light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کا رنگ عام طور پر سرخی مائل بھورا ہوتا ہے، اور اس کی پیٹھ پر کوہان ہوتا ہے۔",
+       "hi": "इसका रंग आम तौर पर सुर्ख़ी माइल भूरा होता है, और इसकी पीठ पर कोहान होता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.67,73.11",
+       "ساہیوال",
+       "PAK",
+       "لاہور@31.55,74.34",
+       "ملتان@30.20,71.47",
+       "ہڑپہ@30.63,72.86"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج یہ نسل تقریباً ستائیس ملکوں میں پائی جاتی ہے۔",
+       "hi": "आज यह नस्ल तक़रीबन सत्ताईस मुल्कों में पाई जाती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cows resting under a tree in hot sun, heat haze, wide shot\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گرم موسم میں بھی یہ اچھی طرح رہتی ہے، اس لیے کئی گرم ملکوں میں اسے پالا جاتا ہے۔",
+       "hi": "गर्म मौसम में भी यह अच्छी तरह रहती है, इसलिए कई गर्म मुल्कों में इसे पाला जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cows grazing in a faraway tropical pasture with palm trees\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یوں ساہیوال کا نام کھیتوں سے نکل کر دنیا کے دوسرے کونوں تک پہنچ گیا۔",
+       "hi": "यूँ साहीवाल का नाम खेतों से निकल कर दुनिया के दूसरे कोनों तक पहुँच गया।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "بجلی کا کارخانہ",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"large power plant with cooling towers and chimneys, aerial, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ساہیوال کے پاس ایک بڑا بجلی گھر ہے، جو کوئلے سے بجلی بناتا ہے۔",
+       "hi": "साहीवाल के पास एक बड़ा बिजली घर है, जो कोयले से बिजली बनाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"workers seen from far in helmets at a power plant, daylight\", \"people\": true, \"stamp\": \"2017\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ چین پاکستان اقتصادی راہداری کے منصوبوں میں سے ایک ہے، اور دو ہزار سترہ میں اس کا افتتاح ہوا۔",
+       "hi": "यह चीन पाकिस्तान इक़्तिसादी राहदारी के मंसूबों में से एक है, और दो हज़ार सत्रह में इसका इफ़्तिताह हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"power lines stretching across fields toward a plant at sunset\", \"people\": false, \"stamp\": \"1,320 MW\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس میں چھ سو ساٹھ میگاواٹ کے دو یونٹ ہیں، یعنی کل تیرہ سو بیس میگاواٹ۔",
+       "hi": "इसमें छह सौ साठ मेगावाट के दो यूनिट हैं, यानी कुल तेरह सौ बीस मेगावाट।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"city lights at night seen from above, warm glow\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ بجلی ملک کے لاکھوں گھروں تک پہنچتی ہے۔",
+       "hi": "यह बिजली मुल्क के लाखों घरों तक पहुँचती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"smoke rising from tall chimneys against a hazy sky\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر کوئلے کے بجلی گھروں سے دھواں بھی نکلتا ہے، اس لیے ماحول پر اس کے اثر کی بحث بھی ہوتی رہی ہے۔",
+       "hi": "मगर कोयले के बिजली घरों से धुआँ भी निकलता है, इसलिए माहौल पर इसके असर की बहस भी होती रही है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ ساہیوال",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient ruins at sunset with fields beyond\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جس نے اپنا پرانا نام واپس لیا، اور جس کے پاس دنیا کی پرانی تہذیب کی یادیں دفن ہیں۔",
+       "hi": "एक शहर जिसने अपना पुराना नाम वापस लिया, और जिसके पास दुनिया की पुरानी तहज़ीब की यादें दफ़्न हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"village at dusk with cows and power lines in the distance\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جہاں ایک سردار کی بہادری کے قصے ہیں، دودھ دینے والی مشہور گائیں ہیں، اور بڑی بڑی بجلی کی مشینیں۔",
+       "hi": "जहाँ एक सरदार की बहादुरी के क़िस्से हैं, दूध देने वाली मशहूर गाएँ हैं, और बड़ी बड़ी बिजली की मशीनें।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cows walking home at dusk on a village road, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا ساہیوال۔",
+       "hi": "यह था साहीवाल।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"railway line through green fields at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
