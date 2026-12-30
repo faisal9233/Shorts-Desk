@@ -14104,6 +14104,326 @@
   "words": 704,
   "minutes": 5.6
  },
+ "138": {
+  "title": "Dipalpur ki Sair: Do Hazaar Saal ka Shehar | دیپالپور کی سیر: دو ہزار سال کا شہر",
+  "title_ur": "دیپالپور کی سیر: دو ہزار سال کا شہر",
+  "thumb_ur": "دیپالپور",
+  "place": "Dipalpur, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Dipalpur (2023: 122,759; Firoz Shah Tughlaq; founder accounts)",
+    "url": "https://en.wikipedia.org/wiki/Dipalpur"
+   },
+   {
+    "name": "Wikipedia, Depalpur Tehsil (2023: 1,592,201)",
+    "url": "https://en.wikipedia.org/wiki/Depalpur_Tehsil"
+   },
+   {
+    "name": "Journal of Social Sciences (GCUF), Depalpur: Rise and Fall of a City",
+    "url": "https://jss.gcuf.edu.pk/index.php/jss/article/view/46"
+   },
+   {
+    "name": "Jatland, Depalpur Pakistan (walls repaired)",
+    "url": "https://jatland.com/home/Depalpur_Pakistan"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "دو ہزار سال کا شہر",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old walled town on a mound, crumbling brick walls, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ٹیلے پر بنا پرانا شہر، جس کے گرد کبھی اونچی فصیل تھی۔",
+        "hi": "एक टीले पर बना पुराना शहर, जिसके गिर्द कभी ऊँची फ़सील थी।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ruined brick gateway, dust in the air\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کہا جاتا ہے کہ یہ کئی بار اجڑا، اور کئی بار دوبارہ بسا۔",
+        "hi": "कहा जाता है कि यह कई बार उजड़ा, और कई बार दोबारा बसा।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of an old town among green fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے دیپالپور کی سیر پر۔",
+        "hi": "आज हम चलेंगे दीपालपुर की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.67,73.65",
+        "دیپالپور",
+        "PAK",
+        "اوکاڑہ@30.81,73.45",
+        "حویلی لکھا@30.45,73.70",
+        "رینالہ خورد@30.88,73.60"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دیپالپور پنجاب کے ضلع اوکاڑہ کی ایک تحصیل اور شہر ہے۔",
+        "hi": "दीपालपुर पंजाब के ज़िले ओकाड़ा की एक तहसील और शहर है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy old bazaar, people seen from far\", \"people\": true, \"stamp\": \"122,759\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ تئیس ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख तेईस हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages among fields, aerial\", \"people\": false, \"stamp\": \"1,592,201\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پوری تحصیل کی آبادی تقریباً پندرہ لاکھ بانوے ہزار ہے۔",
+        "hi": "और पूरी तहसील की आबादी तक़रीबन पंद्रह लाख बानवे हज़ार है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.67,73.65",
+        "دیپالپور",
+        "PAK",
+        "اوکاڑہ@30.81,73.45",
+        "حویلی لکھا@30.45,73.70",
+        "رینالہ خورد@30.88,73.60"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، اسی ضلع کے رینالہ خورد کی سیر ہم پہلے کر چکے ہیں۔ پہلا پن بجلی گھر۔",
+        "hi": "याद रहे, इसी ज़िले के रेनाला ख़ुर्द की सैर हम पहले कर चुके हैं। पहला पन बिजली घर।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "پرانی تاریخ",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient coins and pottery shards, close up\", \"people\": false, \"stamp\": \"~2,000 سال\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ شہر تقریباً دو ہزار سال پرانا بتایا جاتا ہے۔",
+        "hi": "यह शहर तक़रीबन दो हज़ार साल पुराना बताया जाता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"archaeological dig on a mound\", \"people\": false, \"label\": \"Kushan\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق یہ قلعہ بند شہر کشان دور کی ایک پرانی بستی پر بنا ہے۔",
+        "hi": "एक ज़रिये के मुताबिक़ यह क़िलाबंद शहर कुषाण दौर की एक पुरानी बस्ती पर बना है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old manuscript map, sepia\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بانی کے بارے میں روایتیں مختلف ہیں۔ ایک مورخ کے مطابق اسے راجہ دیو پال نے بسایا، اور شاید اسی سے نام دیپالپور پڑا۔",
+        "hi": "बानी के बारे में रिवायतें मुख़्तलिफ़ हैं। एक मुअर्रिख़ के मुताबिक़ इसे राजा देव पाल ने बसाया, और शायद इसी से नाम दीपालपुर पड़ा।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "سلطان کا پسندیدہ شہر",
+    "mood": "warm",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"medieval sultanate court, painting style, figures from far\", \"people\": false, \"label\": \"فیروز شاہ تغلق\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "چودھویں صدی میں دہلی کے سلطان فیروز شاہ تغلق کو یہ شہر بہت پسند تھا۔",
+        "hi": "चौदहवीं सदी में दिल्ली के सुल्तान फ़ीरोज़ शाह तुग़लक़ को यह शहर बहुत पसंद था।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old mosque with brick domes\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کہا جاتا ہے کہ اس نے یہاں ایک بڑی مسجد بنوائی، اور ستلج سے آبپاشی کے لیے ایک نہر نکالی۔",
+        "hi": "कहा जाता है कि उसने यहाँ एक बड़ी मस्जिद बनवाई, और सतलज से आबपाशी के लिए एक नहर निकाली।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"repaired brick wall with arches\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی دور میں شہر کی فصیل کی مرمت بھی ہوئی۔",
+        "hi": "उसी दौर में शहर की फ़सील की मरम्मत भी हुई।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"narrow lane inside an old walled town, people seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج پرانے شہر کے اندر کی گلیاں اور دروازے اسی لمبی کہانی کے نشان ہیں۔",
+        "hi": "आज पुराने शहर के अंदर की गलियाँ और दरवाज़े उसी लंबी कहानी के निशान हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ دیپالپور",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old walls at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جو کئی بار اجڑا، اور ہر بار پھر سے بسا۔",
+        "hi": "एक शहर जो कई बार उजड़ा, और हर बार फिर से बसा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا دیپالپور۔",
+        "hi": "यह था दीपालपुर।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 138,
+  "category": "Pakistan",
+  "words": 227,
+  "minutes": 1.8
+ },
  "109": {
   "title": "Dokri ki Sair: Mohenjo-daro ka Parosi | دوکری کی سیر: موئن جو دڑو کا پڑوسی",
   "title_ur": "دوکری کی سیر: موئن جو دڑو کا پڑوسی",
@@ -54147,6 +54467,313 @@
   "words": 837,
   "minutes": 6.7
  },
+ "137": {
+  "title": "Raja Jang ki Sair: Purani Haveliyan | راجہ جنگ کی سیر: پرانی حویلیاں",
+  "title_ur": "راجہ جنگ کی سیر: پرانی حویلیاں",
+  "thumb_ur": "راجہ جنگ",
+  "place": "Raja Jang, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Raja Jang (1972–2023; BRB Canal; havelis; festivals)",
+    "url": "https://en.wikipedia.org/wiki/Raja_Jang"
+   },
+   {
+    "name": "CityPopulation.de, Raja Jang (2023: 66,404)",
+    "url": "https://citypopulation.de/en/pakistan/punjab/kasur/7130110__rāja_jang"
+   },
+   {
+    "name": "Wikipedia, Kasur District",
+    "url": "https://en.wikipedia.org/wiki/Kasur_District"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "پرانی حویلیاں",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"narrow old street with tall old havelis and wooden balconies, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "تنگ گلیاں، اونچی پرانی حویلیاں، اور ان کے جھروکوں پر وقت کی دھول۔",
+        "hi": "तंग गलियाँ, ऊँची पुरानी हवेलियाँ, और उनके झरोखों पर वक़्त की धूल।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"carved wooden door of an old haveli, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ گھر تقسیم سے پہلے کے دور کی کہانی سناتے ہیں۔",
+        "hi": "यह घर तक़सीम से पहले के दौर की कहानी सुनाते हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a small town beside a canal, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے راجہ جنگ کی سیر پر۔",
+        "hi": "आज हम चलेंगे राजा जंग की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "31.22,74.25",
+        "راجہ جنگ",
+        "PAK",
+        "قصور@31.12,74.45",
+        "لاہور@31.55,74.34",
+        "کوٹ رادھا کشن@31.17,74.10"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "راجہ جنگ پنجاب کے ضلع قصور کا ایک قصبہ ہے، قصور تحصیل میں۔",
+        "hi": "राजा जंग पंजाब के ज़िले क़सूर का एक क़स्बा है, क़सूर तहसील में।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"66,404\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً چھیاسٹھ ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन छियासठ हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "31.22,74.25",
+        "راجہ جنگ",
+        "PAK",
+        "قصور@31.12,74.45",
+        "لاہور@31.55,74.34",
+        "کوٹ رادھا کشن@31.17,74.10"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار سترہ میں یہ تقریباً اکتیس ہزار تھی۔ یعنی چھ سال میں دوگنی سے زیادہ۔",
+        "hi": "दो हज़ार सत्रह में यह तक़रीबन इकत्तीस हज़ार थी। यानी छह साल में दोगुनी से ज़्यादा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old small town, sepia\", \"people\": false, \"stamp\": \"1972: 13,590\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور انیس سو بہتر میں صرف تقریباً ساڑھے تیرہ ہزار۔",
+        "hi": "और उन्नीस सौ बहत्तर में सिर्फ़ तक़रीबन साढ़े तेरह हज़ार।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "نام اور تاریخ",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old portrait frame on a wall, sepia, no face visible\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس قصبے کا نام انگریز دور کی ایک شخصیت سے جڑا بتایا جاتا ہے، لیکن ذرائع میں اس کے نام پر اتفاق نہیں۔",
+        "hi": "इस क़स्बे का नाम अंग्रेज़ दौर की एक शख़्सियत से जुड़ा बताया जाता है, लेकिन ज़रायअ में उसके नाम पर इत्तिफ़ाक़ नहीं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"empty old haveli courtyard, sepia\", \"people\": false, \"stamp\": \"1947\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو سینتالیس میں یہاں کے سکھ اور ہندو خاندان چلے گئے، اور اپنی حویلیاں پیچھے چھوڑ گئے۔",
+        "hi": "उन्नीस सौ सैंतालीस में यहाँ के सिख और हिंदू ख़ानदान चले गए, और अपनी हवेलियाँ पीछे छोड़ गए।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"wide canal with trees on its banks\", \"people\": false, \"label\": \"BRB Canal\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "قصبے کے شمال مغرب میں بی آر بی نہر بہتی ہے۔",
+        "hi": "क़स्बे के शुमाल मग़रिब में बी आर बी नहर बहती है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "31.22,74.25",
+        "راجہ جنگ",
+        "PAK",
+        "قصور@31.12,74.45",
+        "لاہور@31.55,74.34",
+        "کوٹ رادھا کشن@31.17,74.10"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، قصور ضلع کے کوٹ رادھا کشن کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, क़सूर ज़िले के कोट राधा किशन की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "میلے اور رسہ کشی",
+    "mood": "festive",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"village fair with colourful stalls, people seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کے بڑے میلے دو مقامی بزرگوں، بابا فتح شاہ اور بابا خاکی شاہ، کے عرس ہیں۔",
+        "hi": "यहाँ के बड़े मेले दो मक़ामी बुज़ुर्गों, बाबा फ़तह शाह और बाबा ख़ाकी शाह, के उर्स हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"tug of war rope match in a village field, people seen from far\", \"people\": true, \"label\": \"رسہ کشی\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور یہاں کا سب سے مشہور کھیل ہے رسہ کشی۔",
+        "hi": "और यहाँ का सबसे मशहूर खेल है रस्साकशी।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ راجہ جنگ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old haveli at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک چھوٹا سا قصبہ، جو پرانی حویلیوں کے ساتھ تیزی سے بڑا ہو رہا ہے۔",
+        "hi": "एक छोटा सा क़स्बा, जो पुरानी हवेलियों के साथ तेज़ी से बड़ा हो रहा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا راجہ جنگ۔",
+        "hi": "यह था राजा जंग।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"canal road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 137,
+  "category": "Pakistan",
+  "words": 210,
+  "minutes": 1.7
+ },
  "5": {
   "title": "Rawalpindi ki Sair: Purani Galiyan, Lambi Kahani | راولپنڈی کی سیر: پرانی گلیاں، لمبی کہانی",
   "title_ur": "راولپنڈی کی سیر: پرانی گلیاں، لمبی کہانی",
@@ -55582,20 +56209,6 @@
         "hi": "आज भी लोअर बारी दोआब नहर और मुल्तान रोड के बीच अमरूद और किन्नू के बाग़ फैले हैं।"
        }
       ]
-     },
-     {
-      "visual": {
-       "kind": "cine",
-       "args": [
-        "[{\"prompt\": \"jars of fruit jam on a shelf\", \"people\": false}]"
-       ]
-      },
-      "lines": [
-       {
-        "ur": "اور یہاں کا جام اور مربہ ملک بھر میں جاتا ہے۔",
-        "hi": "और यहाँ का जैम और मुरब्बा मुल्क भर में जाता है।"
-       }
-      ]
      }
     ]
    },
@@ -55652,8 +56265,8 @@
   ],
   "no": 136,
   "category": "Pakistan",
-  "words": 211,
-  "minutes": 1.7
+  "words": 200,
+  "minutes": 1.6
  },
  "34": {
   "title": "Sadiqabad ki Sair: Do Soobon ka Sangam | صادق آباد کی سیر: دو صوبوں کا سنگم",
