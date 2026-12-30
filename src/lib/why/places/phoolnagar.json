@@ -1,0 +1,303 @@
+{
+ "title": "Phool Nagar ki Sair: Bhai Pheru se Phool Nagar | پھول نگر کی سیر: بھائی پھیرو سے پھول نگر",
+ "title_ur": "پھول نگر کی سیر: بھائی پھیرو سے پھول نگر",
+ "thumb_ur": "پھول نگر",
+ "place": "Phool Nagar, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Phool Nagar (Bhai Pheru; N-5 ~58 km from Lahore; 2023: 114,530)",
+   "url": "https://en.wikipedia.org/wiki/Phool_Nagar"
+  },
+  {
+   "name": "CityPopulation.de, Phool Nagar",
+   "url": "https://www.citypopulation.de/en/pakistan/punjab/kasur/7130307__phool_nagar/"
+  },
+  {
+   "name": "Graana, A guide to Phool Nagar",
+   "url": "https://graana.com/blog/a-guide-to-phool-nagar"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "نیا نام",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"long highway through green punjab fields with trucks, morning\", \"people\": false, \"stamp\": \"~58 km\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لاہور سے ملتان جانے والی قومی شاہراہ پر، لاہور سے تقریباً اٹھاون کلومیٹر دور، ایک شہر آتا ہے۔",
+       "hi": "लाहौर से मुल्तान जाने वाली क़ौमी शाहराह पर, लाहौर से तक़रीबन अट्ठावन किलोमीटर दूर, एक शहर आता है।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old town signboard beside a road, sepia\", \"people\": false, \"label\": \"بھائی پھیرو\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کئی پرانے لوگ آج بھی اسے اس کے پرانے نام سے پکارتے ہیں: بھائی پھیرو۔",
+       "hi": "कई पुराने लोग आज भी इसे इसके पुराने नाम से पुकारते हैं: भाई फेरू।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a punjab town along a highway, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے پھول نگر کی سیر پر۔",
+       "hi": "आज हम चलेंगे फूल नगर की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.20,73.94",
+       "پھول نگر",
+       "PAK",
+       "لاہور@31.55,74.34",
+       "قصور@31.12,74.45",
+       "پتوکی@31.02,73.85"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھول نگر پنجاب کے ضلع قصور کا ایک شہر ہے، قومی شاہراہ این فائیو پر۔",
+       "hi": "फूल नगर पंजाब के ज़िले क़सूर का एक शहर है, क़ौमी शाहराह एन फ़ाइव पर।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"114,530\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً ایک لاکھ پندرہ ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन एक लाख पंद्रह हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.20,73.94",
+       "پھول نگر",
+       "PAK",
+       "لاہور@31.55,74.34",
+       "قصور@31.12,74.45",
+       "پتوکی@31.02,73.85"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سترہ میں یہ تقریباً ترانوے ہزار تھی۔",
+       "hi": "दो हज़ार सत्रह में यह तक़रीबन तिरानवे हज़ार थी।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "بھائی پھیرو سے پھول نگر",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old small town street, sepia\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس شہر کا پرانا نام بھائی پھیرو تھا۔",
+       "hi": "इस शहर का पुराना नाम भाई फेरू था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.20,73.94",
+       "پھول نگر",
+       "PAK",
+       "لاہور@31.55,74.34",
+       "قصور@31.12,74.45",
+       "پتوکی@31.02,73.85"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار کی دہائی میں اس کا نام بدل کر پھول نگر رکھا گیا، علاقے کے ایک سابق وزیر کے نام پر۔",
+       "hi": "दो हज़ार की दहाई में इसका नाम बदल कर फूल नगर रखा गया, इलाक़े के एक साबिक़ वज़ीर के नाम पर।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old blank ledger pages, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک گائیڈ کے مطابق اس شہر کی پرانی تاریخ کے بارے میں زیادہ لکھے ہوئے دستاویز نہیں ملتے۔",
+       "hi": "एक गाइड के मुताबिक़ इस शहर की पुरानी तारीख़ के बारे में ज़्यादा लिखे हुए दस्तावेज़ नहीं मिलते।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old brick walls of a small fort, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک مقامی روایت اسے قصور کے بارہ پرانے کوٹوں میں گنتی ہے، لیکن یہ تاریخ سے زیادہ روایت ہے۔",
+       "hi": "एक मक़ामी रिवायत इसे क़सूर के बारह पुराने कोटों में गिनती है, लेकिन यह तारीख़ से ज़्यादा रिवायत है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "شاہراہ کا شہر",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"roadside restaurants with trucks parked, people seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "قومی شاہراہ پر ہونے کی وجہ سے یہاں دکانیں، ہوٹل اور ورکشاپس ہیں، اور مسافر رک کر کھانا کھاتے ہیں۔",
+       "hi": "क़ौमी शाहराह पर होने की वजह से यहाँ दुकानें, होटल और वर्कशॉप्स हैं, और मुसाफ़िर रुक कर खाना खाते हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"vegetable fields with farmers seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آس پاس کے کھیتوں میں گندم، چاول اور سبزیاں اگتی ہیں، جو لاہور کی منڈیوں تک جاتی ہیں۔",
+       "hi": "आस पास के खेतों में गेहूँ, चावल और सब्ज़ियाँ उगती हैं, जो लाहौर की मंडियों तक जाती हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old lahore skyline with mosque domes at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، لاہور کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, लाहौर की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ پھول نگر",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"highway at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جس نے نام بدلا، لیکن جس کی سڑک پر قافلے آج بھی رکتے ہیں۔",
+       "hi": "एक शहर जिसने नाम बदला, लेकिन जिसकी सड़क पर क़ाफ़िले आज भी रुकते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا پھول نگر۔",
+       "hi": "यह था फूल नगर।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"highway at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

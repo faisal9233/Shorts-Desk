@@ -1,0 +1,298 @@
+{
+ "title": "Tando Muhammad Khan ki Sair: Meeron ka Tando | ٹنڈو محمد خان کی سیر: میروں کا ٹنڈو",
+ "title_ur": "ٹنڈو محمد خان کی سیر: میروں کا ٹنڈو",
+ "thumb_ur": "ٹنڈو محمد خان",
+ "place": "Tando Muhammad Khan, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Tando Muhammad Khan (founder died 1813; 2023: 114,406)",
+   "url": "https://en.wikipedia.org/wiki/Tando_Muhammad_Khan"
+  },
+  {
+   "name": "Wikipedia, Tando Muhammad Khan District (2005; talukas)",
+   "url": "https://en.wikipedia.org/wiki/Tando_Muhammad_Khan_District"
+  },
+  {
+   "name": "CityPopulation.de, Tando Muhammad Khan",
+   "url": "https://www.citypopulation.de/en/pakistan/sindh/tando_muhammad_khan/8270301__tando_muhammad_khān/"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "میروں کا ٹنڈو",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old sindhi town gate with carved wood, morning\", \"people\": false, \"label\": \"ٹنڈو\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سندھی میں ٹنڈو کا مطلب ہے ایک سردار کی بسائی ہوئی بستی۔",
+       "hi": "सिंधी में टंडो का मतलब है एक सरदार की बसाई हुई बस्ती।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "25.12,68.54",
+       "ٹنڈو محمد خان",
+       "PAK",
+       "حیدرآباد@25.39,68.37",
+       "بدین@24.66,68.84",
+       "ٹنڈو الہ یار@25.46,68.72"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "حیدرآباد کے آس پاس ایسے کئی ٹنڈو ہیں، اور ہر ایک کسی تالپور میر سے جڑا ہے۔",
+       "hi": "हैदराबाद के आस पास ऐसे कई टंडो हैं, और हर एक किसी तालपुर मीर से जुड़ा है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a sindh town among green fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے ٹنڈو محمد خان کی سیر پر۔",
+       "hi": "आज हम चलेंगे टंडो मुहम्मद ख़ान की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "25.12,68.54",
+       "ٹنڈو محمد خان",
+       "PAK",
+       "حیدرآباد@25.39,68.37",
+       "بدین@24.66,68.84",
+       "ٹنڈو الہ یار@25.46,68.72"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ٹنڈو محمد خان سندھ میں حیدرآباد کے جنوب میں، اسی نام کے ضلع کا صدر مقام ہے۔",
+       "hi": "टंडो मुहम्मद ख़ान सिंध में हैदराबाद के दक्षिण में, इसी नाम के ज़िले का सदर मक़ाम है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"114,406\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ چودہ ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख चौदह हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "25.12,68.54",
+       "ٹنڈو محمد خان",
+       "PAK",
+       "حیدرآباد@25.39,68.37",
+       "بدین@24.66,68.84",
+       "ٹنڈو الہ یار@25.46,68.72"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ضلع کے تین تعلقے ہیں: ٹنڈو محمد خان، بلڑی شاہ کریم اور ٹنڈو غلام حیدر۔",
+       "hi": "ज़िले के तीन तअल्लुक़े हैं: टंडो मुहम्मद ख़ान, बुलड़ी शाह करीम और टंडो ग़ुलाम हैदर।"
+      },
+      {
+       "ur": "یاد رہے، ٹنڈو الہ یار اور ٹنڈو آدم کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, टंडो अल्लाह यार और टंडो आदम की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "تالپور دور",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"talpur era nobleman seen from far in a courtyard, painting style\", \"people\": false, \"label\": \"شاہوانی تالپور\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ شہر تالپور خاندان کی شاہوانی شاخ کے بانی ایک میر نے بسایا، اور اسی کے نام پر ہے۔",
+       "hi": "यह शहर तालपुर ख़ानदान की शाहवानी शाख़ के बानी एक मीर ने बसाया, और उसी के नाम पर है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old domed tomb in sindh, afternoon light\", \"people\": false, \"stamp\": \"1813\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "وہ اٹھارہ سو تیرہ میں فوت ہوئے۔",
+       "hi": "वह अठारह सौ तेरह में फ़ौत हुए।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "25.12,68.54",
+       "ٹنڈو محمد خان",
+       "PAK",
+       "حیدرآباد@25.39,68.37",
+       "بدین@24.66,68.84",
+       "ٹنڈو الہ یار@25.46,68.72"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اپریل دو ہزار پانچ میں حیدرآباد ضلع کو تقسیم کر کے یہ ضلع بنایا گیا، ساتھ ہی مٹیاری اور ٹنڈو الہ یار بھی۔",
+       "hi": "अप्रैल दो हज़ार पाँच में हैदराबाद ज़िले को तक़सीम कर के यह ज़िला बनाया गया, साथ ही मटियारी और टंडो अल्लाह यार भी।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کھیتوں کا علاقہ",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green fields along a canal, aerial\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دریائے سندھ کے قریب ہونے کی وجہ سے یہ زرخیز علاقہ ہے۔",
+       "hi": "दरियाए सिंध के क़रीब होने की वजह से यह ज़रख़ेज़ इलाक़ा है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"banana plantation with large green leaves\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گنا، چاول اور کیلے کے باغ یہاں کی پہچان ہیں۔",
+       "hi": "गन्ना, चावल और केले के बाग़ यहाँ की पहचान हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"colorful sindhi caps and ajrak in a shop\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر آس پاس کے گاؤں کا بازار ہے، جہاں سندھی اجرک اور ٹوپیاں بھی بکتی ہیں۔",
+       "hi": "शहर आस पास के गाँव का बाज़ार है, जहाँ सिंधी अजरक और टोपियाँ भी बिकती हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ ٹنڈو محمد خان",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fields at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ٹنڈو جو میروں کے دور میں بسا، اور آج کیلوں اور گنے کے کھیتوں کا مرکز ہے۔",
+       "hi": "एक टंडो जो मीरों के दौर में बसा, और आज केलों और गन्ने के खेतों का मरकज़ है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا ٹنڈو محمد خان۔",
+       "hi": "यह था टंडो मुहम्मद ख़ान।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"canal road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
