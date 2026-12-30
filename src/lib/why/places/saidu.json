@@ -1,0 +1,931 @@
+{
+ "title": "Saidu Sharif ki Sair: Swat ka Dil | سیدو شریف کی سیر: سوات کا دل",
+ "title_ur": "سیدو شریف کی سیر: سوات کا دل",
+ "thumb_ur": "سوات: مشرق کا سوئٹزرلینڈ",
+ "place": "Saidu, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Dawn, The neglected emerald mines of Swat (found 1958; leased December 2010)",
+   "url": "https://www.dawn.com/news/1122968/the-neglected-emerald-mines-of-swat"
+  },
+  {
+   "name": "GIA Gems & Gemology, Fall 1982: Pakistan emerald (goatherds, 1958)",
+   "url": "https://www.gia.edu/doc/Fall-1982-Gems-Gemology-Pakistan-Emerald-Ruby-Spinel.pdf"
+  },
+  {
+   "name": "Sustainable Gemstones, Swat Valley emeralds (Gallo-Roman earring)",
+   "url": "https://www.sustainablegemstones.org/blog/pakistans-swat-valley-emeralds-consigned-to-oblivion"
+  },
+  {
+   "name": "Dawn, Inside the Mingora emerald mine",
+   "url": "https://www.dawn.com/news/1539250"
+  },
+  {
+   "name": "Wikipedia, Barikot (Bazira)",
+   "url": "https://en.wikipedia.org/wiki/Barikot"
+  },
+  {
+   "name": "Livius, Bazira (Barikot), taken by Alexander",
+   "url": "https://www.livius.org/articles/place/bazira-barikot/"
+  },
+  {
+   "name": "UNESCO Tentative List, Barikot",
+   "url": "https://whc.unesco.org/en/tentativelists/7034"
+  },
+  {
+   "name": "Wikipedia, Mahmud Ghaznavi Mosque (Odigram), inscription 440 AH / 1048–49",
+   "url": "https://en.wikipedia.org/wiki/Mahmud_Ghaznavi_Mosque_(Odigram)"
+  },
+  {
+   "name": "The News, Ghaznavi Mosque in Swat reconnects visitors with past",
+   "url": "https://thenews.com.pk/amp/1290255-ghaznavi-mosque-in-swat-reconnects-visitors-with-past"
+  },
+  {
+   "name": "Dawn, 449,000 tourists visited Swat in 2023",
+   "url": "https://www.dawn.com/news/1802192/449000-tourists-visited-swat-in-2023"
+  },
+  {
+   "name": "Dawn, Tourists throng Swat on Eid holidays",
+   "url": "https://www.dawn.com/news/1985025"
+  },
+  {
+   "name": "Wikipedia, Saidu Sharif (Baligram, 1835, capital of Swat District)",
+   "url": "https://en.wikipedia.org/wiki/Saidu_Sharif"
+  },
+  {
+   "name": "Dawn, Devotees visit the shrine of Saidu Baba",
+   "url": "https://www.dawn.com/news/1196056"
+  },
+  {
+   "name": "Wikipedia, Swat princely state (Wali from 1926, merged 28 July 1969)",
+   "url": "https://en.wikipedia.org/wiki/Swat_(princely_state)"
+  },
+  {
+   "name": "Wikipedia, Mingora (2023: 361,112)",
+   "url": "https://en.wikipedia.org/wiki/Mingora"
+  },
+  {
+   "name": "City Population (Pakistan Bureau of Statistics), Mingora",
+   "url": "https://citypopulation.de/en/pakistan/khyberpakhtunkhwa/swat/6220102__mingora"
+  },
+  {
+   "name": "Wikipedia, List of cities in Khyber Pakhtunkhwa by population",
+   "url": "https://en.wikipedia.org/wiki/List_of_cities_in_Khyber_Pakhtunkhwa_by_population"
+  },
+  {
+   "name": "Wikivoyage, Swat Valley ('Switzerland of the East')",
+   "url": "https://en.wikivoyage.org/wiki/Swat_Valley"
+  },
+  {
+   "name": "Wikipedia, Butkara Stupa (227 minor monuments)",
+   "url": "https://en.wikipedia.org/wiki/Butkara_Stupa"
+  },
+  {
+   "name": "Dawn, Excavation at Butkara 1",
+   "url": "https://www.dawn.com/news/1891883"
+  },
+  {
+   "name": "Arkeonews, 2000-year-old coins and Kharosthi inscriptions found at Butkara",
+   "url": "https://arkeonews.net/2000-year-old-artifacts-found-at-swats-butkara-site-in-pakistan-including-coins-and-kharosthi-inscriptions/"
+  },
+  {
+   "name": "Wikipedia, Swat Museum (1959; new museum 11 December 2014)",
+   "url": "https://en.wikipedia.org/wiki/Swat_Museum"
+  },
+  {
+   "name": "Wikipedia, Malam Jabba (largest ski resort; burnt 2008; chairlift 2016)",
+   "url": "https://en.wikipedia.org/wiki/Malam_Jabba"
+  },
+  {
+   "name": "Dawn, Malam Jabba attracts crowds after snowfall",
+   "url": "https://www.dawn.com/news/1524868"
+  },
+  {
+   "name": "Swiss Agency for Development and Cooperation, Event analysis: 2022 floods in Swat Valley",
+   "url": "https://www.eda.admin.ch/publikationen/en/deza/diverse-publikationen/synthesis-report-floods-swat-valley-pakistan.html"
+  },
+  {
+   "name": "Wikipedia, Fizagat Recreation Park",
+   "url": "https://en.wikipedia.org/wiki/Fizagat_Recreation_Park"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "پہاڑوں کی گود میں",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"clear blue mountain river rushing over rocks between green pine covered hills, morning mist\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "صبح کی دھند میں، سبز پہاڑوں کے بیچ ایک دریا شور کرتا بہہ رہا ہے۔",
+       "hi": "सुबह की धुंध में, सब्ज़ पहाड़ों के बीच एक दरिया शोर करता बह रहा है।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"snow capped peaks above terraced green fields and small stone villages, aerial, soft light\", \"people\": false, \"prompt2\": \"pine forest on a steep slope with low clouds, slow drone\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دور برف سے ڈھکی چوٹیاں ہیں، اور ڈھلانوں پر چھوٹے چھوٹے گاؤں۔",
+       "hi": "दूर बर्फ़ से ढकी चोटियाँ हैं, और ढलानों पर छोटे छोटे गाँव।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient stone stupa ruins on a green hillside, morning sun, no people\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور اسی وادی میں، دو ہزار سال پرانے بدھ مت کے آثار بھی ہیں۔",
+       "hi": "और इसी वादी में, दो हज़ार साल पुराने बुद्ध मत के आसार भी हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a small town in a green valley with a river and mountains, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے سوات کے دل کی سیر پر۔ سیدو شریف۔",
+       "hi": "आज हम चलेंगे स्वात के दिल की सैर पर। सैदू शरीफ़।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.75,72.36",
+       "سیدو شریف",
+       "PAK",
+       "پشاور@34.01,71.58",
+       "اسلام آباد@33.69,73.05",
+       "~دریائے سوات@34.90,72.40"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سیدو شریف خیبر پختونخوا کی وادیٔ سوات میں ہے، اور ضلع سوات کا صدر مقام ہے۔",
+       "hi": "सैदू शरीफ़ ख़ैबर पख़्तूनख़्वा की वादी ए स्वात में है, और ज़िला स्वात का सदर मक़ाम है।"
+      },
+      {
+       "ur": "اس کے ساتھ ہی جڑا ہوا شہر مینگورہ ہے، جو سوات کا سب سے بڑا شہر ہے۔",
+       "hi": "इसके साथ ही जुड़ा हुआ शहर मिंगोरा है, जो स्वात का सबसे बड़ा शहर है।"
+      },
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں مینگورہ کی آبادی تقریباً تین لاکھ اکسٹھ ہزار تھی، یعنی خیبر پختونخوا کا تیسرا بڑا شہر۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में मिंगोरा की आबादी तक़रीबन तीन लाख इकसठ हज़ार थी, यानी ख़ैबर पख़्तूनख़्वा का तीसरा बड़ा शहर।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy mountain town bazaar with shops and people in shawls seen from behind, morning\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں زیادہ تر پشتو بولی جاتی ہے۔",
+       "hi": "यहाँ ज़्यादा तर पश्तो बोली जाती है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "بلی گرام سے سیدو شریف",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small old mountain village of stone houses beside a stream, painting style, morning\", \"people\": false, \"label\": \"بلی گرام\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پرانے زمانے میں اس جگہ کو بلی گرام کہا جاتا تھا۔",
+       "hi": "पुराने ज़माने में इस जगह को बलीग्राम कहा जाता था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"lone traveller in a robe seen from far behind walking up a mountain path at dawn, painting style\", \"people\": true, \"stamp\": \"1835\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اٹھارہ سو پینتیس میں ایک صوفی بزرگ یہاں آ کر بسے، جنہیں اخوند سوات یا سیدو بابا کہا جاتا ہے۔",
+       "hi": "अठारह सौ पैंतीस में एक सूफ़ी बुज़ुर्ग यहाँ आ कर बसे, जिन्हें अख़ुंद स्वात या सैदू बाबा कहा जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"white marble mosque with a courtyard in a green valley, morning light, no people\", \"people\": false, \"label\": \"سیدو شریف\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ان کے نام پر یہ جگہ سیدو شریف کہلانے لگی۔",
+       "hi": "उनके नाम पर यह जगह सैदू शरीफ़ कहलाने लगी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"visitors seen from far behind walking through a white marble courtyard, pigeons, soft light\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ان کا مزار ایک سفید سنگِ مرمر کی مسجد کے صحن میں ہے، اور دور دور سے لوگ یہاں آتے ہیں۔",
+       "hi": "उनका मज़ार एक सफ़ेद संग ए मरमर की मस्जिद के सहन में है, और दूर दूर से लोग यहाँ आते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old mountain fort with flags above a valley, painting style, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انہیں جدید سوات ریاست کی بنیاد رکھنے میں بھی اہم مانا جاتا ہے۔",
+       "hi": "इन्हें जदीद स्वात रियासत की बुनियाद रखने में भी अहम माना जाता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "والیٔ سوات کی ریاست",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.75,72.36",
+       "سیدو شریف",
+       "PAK",
+       "پشاور@34.01,71.58",
+       "اسلام آباد@33.69,73.05",
+       "~دریائے سوات@34.90,72.40"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بعد میں سوات ایک الگ ریاست بنی، اور سیدو شریف اس کا دارالحکومت تھا۔",
+       "hi": "बाद में स्वात एक अलग रियासत बनी, और सैदू शरीफ़ इसका दारुल हुकूमत था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old state durbar hall with carpets and wooden pillars, no people, warm light, painting style\", \"people\": false, \"label\": \"والیٔ سوات\", \"stamp\": \"1926\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو چھبیس میں ریاست کے حکمران والیٔ سوات کہلانے لگے۔",
+       "hi": "उन्नीस सौ छब्बीस में रियासत के हुक्मरान वाली ए स्वात कहलाने लगे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old stone school building with a small clock tower in a valley, sepia photograph look\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "والیوں کے دور میں یہاں سڑکیں، اسکول اور اسپتال بنے۔",
+       "hi": "वालियों के दौर में यहाँ सड़कें, स्कूल और अस्पताल बने।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green alpine valley with a river and snowy peaks, wide shot, bright day\", \"people\": false, \"label\": \"مشرق کا سوئٹزرلینڈ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ انیس سو ساٹھ کی دہائی میں ملکہ الزبتھ دوم یہاں آئیں، اور انہوں نے سوات کو مشرق کا سوئٹزرلینڈ کہا۔",
+       "hi": "कहा जाता है कि उन्नीस सौ साठ की दहाई में मलिका एलिज़ाबेथ दोम यहाँ आईं, और उन्होंने स्वात को मशरिक़ का स्विट्ज़रलैंड कहा।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old document and a pen on a wooden desk with mountains outside the window, close up\", \"people\": false, \"stamp\": \"1969\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اٹھائیس جولائی انیس سو انہتر کو سوات ریاست پاکستان میں ضم ہو گئی۔",
+       "hi": "अट्ठाईस जुलाई उन्नीस सौ उनहत्तर को स्वात रियासत पाकिस्तान में ज़म हो गई।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "بدھ مت کے آثار",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient monastery ruins with stone walls on a hillside, morning light, wide shot\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سال پہلے، یہ وادی گندھارا تہذیب کا حصہ تھی، اور بدھ مت کا بڑا مرکز تھی۔",
+       "hi": "दो हज़ार साल पहले, यह वादी गंधारा तहज़ीब का हिस्सा थी, और बुद्ध मत का बड़ा मरकज़ थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"round stone base of a large ancient stupa with smaller ruins around it, aerial\", \"people\": false, \"label\": \"بٹکڑہ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مینگورہ کے پاس بٹکڑہ کا بڑا اسٹوپا ہے، جو تقریباً بائیس سو سال پرانا مانا جاتا ہے۔",
+       "hi": "मिंगोरा के पास बुटकड़ा का बड़ा स्तूप है, जो तक़रीबन बाईस सौ साल पुराना माना जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"many small stone platforms arranged around a central ruin, top view\", \"people\": false, \"stamp\": \"227\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بڑے اسٹوپے کے گرد دو سو ستائیس چھوٹی یادگاریں ملی ہیں۔",
+       "hi": "बड़े स्तूप के गिर्द दो सौ सत्ताईस छोटी यादगारें मिली हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"archaeologists' hands brushing soil off an ancient coin at a dig site, close up\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اطالوی ماہرینِ آثار قدیمہ کئی دہائیوں سے یہاں کھدائی کر رہے ہیں، اور حال ہی میں یہاں پرانے سکے اور کھروشتی تحریریں ملیں۔",
+       "hi": "इतालवी माहिरीन ए आसार ए क़दीमा कई दहाइयों से यहाँ खुदाई कर रहे हैं, और हाल ही में यहाँ पुराने सिक्के और खरोष्ठी तहरीरें मिलीं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"museum hall with carved grey stone panels and statues behind glass, soft spotlight\", \"people\": false, \"stamp\": \"1959\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ سب سوات میوزیم میں رکھا جاتا ہے، جس کا خیال انیس سو انسٹھ میں اطالوی مشن اور والیٔ سوات نے مل کر پیش کیا۔",
+       "hi": "यह सब स्वात म्यूज़ियम में रखा जाता है, जिसका ख़याल उन्नीस सौ उनसठ में इतालवी मिशन और वाली ए स्वात ने मिल कर पेश किया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"modern museum building with stone facade and a garden, clear day\", \"people\": false, \"stamp\": \"2014\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پرانی عمارت کو نقصان پہنچنے کے بعد، گیارہ دسمبر دو ہزار چودہ کو نیا میوزیم کھلا۔",
+       "hi": "पुरानी इमारत को नुक़सान पहुँचने के बाद, ग्यारह दिसंबर दो हज़ार चौदह को नया म्यूज़ियम खुला।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "سکندر اور غزنوی",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient city ruins with stone walls on a low hill in a green valley, aerial, morning\", \"people\": false, \"label\": \"بازیرا\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سیدو شریف سے کچھ ہی دور بریکوٹ ہے، جہاں کبھی بازیرا نام کا ایک قلعہ بند شہر تھا۔",
+       "hi": "सैदू शरीफ़ से कुछ ही दूर बरीकोट है, जहाँ कभी बाज़ीरा नाम का एक क़िला बंद शहर था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient greek soldiers seen from far behind marching into a green mountain valley, painting style\", \"people\": true, \"stamp\": \"~2350 saal\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج سے تقریباً تئیس سو پچاس سال پہلے، سکندرِ اعظم کی فوج اس وادی تک پہنچی، اور بازیرا کا قلعہ فتح کیا۔",
+       "hi": "आज से तक़रीबन तेईस सौ पचास साल पहले, सिकंदर ए आज़म की फ़ौज इस वादी तक पहुँची, और बाज़ीरा का क़िला फ़तह किया।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"excavation trench showing layers of old stone walls, tools and a measuring stick, daylight\", \"people\": false, \"stamp\": \"1984\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کم از کم تین ہزار سال سے انسان آباد ہیں، اور اطالوی ماہرین انیس سو چوراسی سے یہاں کھدائی کر رہے ہیں۔",
+       "hi": "यहाँ कम अज़ कम तीन हज़ार साल से इंसान आबाद हैं, और इतालवी माहिरीन उन्नीस सौ चौरासी से यहाँ खुदाई कर रहे हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old stone mosque ruins on a terraced hillside with mountains behind, morning light\", \"people\": false, \"label\": \"اوڈیگرام\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پاس ہی اوڈیگرام میں ایک پہاڑی پر غزنوی دور کی ایک مسجد ہے۔",
+       "hi": "पास ही ओडीग्राम में एक पहाड़ी पर ग़ज़नवी दौर की एक मस्जिद है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"close up of an old carved stone inscription in Arabic script, weathered, side light\", \"people\": false, \"stamp\": \"1048\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس پر لکھی تحریر کے مطابق یہ ایک ہزار اڑتالیس کے قریب بنی، یعنی تقریباً ایک ہزار سال پرانی ہے۔",
+       "hi": "इस पर लिखी तहरीर के मुताबिक़ यह एक हज़ार अड़तालीस के क़रीब बनी, यानी तक़रीबन एक हज़ार साल पुरानी है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"restored stone prayer hall with a simple mihrab, sunlight, a few worshippers seen from far behind\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ انیس سو پچاسی کے قریب اطالوی مشن نے کھدائی میں نکالی، اور آج بھی یہاں جمعہ کی نماز ہوتی ہے۔",
+       "hi": "यह उन्नीस सौ पचासी के क़रीब इतालवी मिशन ने खुदाई में निकाली, और आज भी यहाँ जुमे की नमाज़ होती है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "زمرد کی پہاڑی",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"raw green emerald crystals in white rock, macro close up, sparkling light\", \"people\": false, \"label\": \"زمرد\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مینگورہ کے شمال میں ایک پہاڑی کے اندر ایک خزانہ چھپا ہے۔ زمرد۔",
+       "hi": "मिंगोरा के उत्तर में एक पहाड़ी के अंदर एक ख़ज़ाना छुपा है। ज़मुर्रद।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"goat herders seen from far on a rocky hillside with goats, morning light, painting style\", \"people\": true, \"stamp\": \"1958\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ انیس سو اٹھاون میں کچھ چرواہوں کو پہاڑی کی ڈھلان پر سبز پتھر ملے۔",
+       "hi": "कहा जाता है कि उन्नीस सौ अट्ठावन में कुछ चरवाहों को पहाड़ी की ढलान पर सब्ज़ पत्थर मिले।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hand holding a small green stone in open palm, close up, warm light, no face\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "وہ انہیں ریاست کے حکمران کے پاس لے گئے، اور یوں سوات کی زمرد کی کان دریافت ہوئی۔",
+       "hi": "वह इन्हें रियासत के हुक्मरान के पास ले गए, और यूँ स्वात की ज़मुर्रद की कान दरियाफ़्त हुई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient gold earring with a green stone on a black velvet cloth, macro, museum light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر فرانس کے سائنسدانوں نے ایک بہت پرانی رومی بالی میں سوات کا زمرد پہچانا، یعنی شاید یہ پتھر ہزاروں سال پہلے بھی نکالے جاتے تھے۔",
+       "hi": "मगर फ़्रांस के साइंसदानों ने एक बहुत पुरानी रोमी बाली में स्वात का ज़मुर्रद पहचाना, यानी शायद यह पत्थर हज़ारों साल पहले भी निकाले जाते थे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"entrance to a small mine tunnel in a rocky hill with tools outside, daylight, no faces\", \"people\": false, \"stamp\": \"182 acres\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دسمبر دو ہزار دس میں ایک سو بیاسی ایکڑ کی اس کان کو دس سال کے ٹھیکے پر دیا گیا۔",
+       "hi": "दिसंबर दो हज़ार दस में एक सौ बयासी एकड़ की इस कान को दस साल के ठेके पर दिया गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"craftsman's hands polishing a green gemstone on a small wheel, close up, sparks of light\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج بھی مینگورہ کے بازاروں میں کاریگر ان پتھروں کو تراش کر چمکاتے ہیں۔",
+       "hi": "आज भी मिंगोरा के बाज़ारों में कारीगर इन पत्थरों को तराश कर चमकाते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "سیاحوں کی وادی",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tourists seen from behind on a wooden bridge over a mountain river, summer, bright\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج سوات پاکستان کی سب سے مشہور سیاحتی وادیوں میں سے ہے۔",
+       "hi": "आज स्वात पाकिस्तान की सबसे मशहूर सियाहती वादियों में से है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.75,72.36",
+       "سیدو شریف",
+       "PAK",
+       "پشاور@34.01,71.58",
+       "اسلام آباد@33.69,73.05",
+       "~دریائے سوات@34.90,72.40"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سرکاری اعداد کے مطابق دو ہزار تئیس میں تقریباً ساڑھے چار لاکھ سیاح یہاں آئے، جن میں ایک سو آٹھ ملکوں کے تقریباً چار ہزار غیر ملکی بھی تھے۔",
+       "hi": "सरकारी आदाद के मुताबिक़ दो हज़ार तेईस में तक़रीबन साढ़े चार लाख सय्याह यहाँ आए, जिनमें एक सौ आठ मुल्कों के तक़रीबन चार हज़ार ग़ैर मुल्की भी थे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"calm turquoise lake surrounded by pine forest and snowy peaks, small boats, morning\", \"people\": false, \"label\": \"مہوڈنڈ جھیل\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سب سے زیادہ لوگ اوپر کالام کی طرف جاتے ہیں، جہاں مہوڈنڈ جھیل ہے۔",
+       "hi": "सबसे ज़्यादा लोग ऊपर कालाम की तरफ़ जाते हैं, जहाँ महोडंड झील है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"long line of cars on a narrow mountain road along a river, aerial, sunny\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "عید کی چھٹیوں میں تو سڑکوں پر گاڑیوں کی لمبی قطاریں لگ جاتی ہیں۔",
+       "hi": "ईद की छुट्टियों में तो सड़कों पर गाड़ियों की लंबी क़तारें लग जाती हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"plastic bottles caught between rocks in a clear mountain stream, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر ماحول کے ماہرین خبردار کرتے ہیں کہ زیادہ رش سے یہاں کے جنگل اور دریا متاثر ہو رہے ہیں۔",
+       "hi": "मगर माहौल के माहिरीन ख़बरदार करते हैं कि ज़्यादा रश से यहाँ के जंगल और दरिया मुतास्सिर हो रहे हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "برف اور اسکیئنگ",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"snowy ski slope with a chairlift and pine trees, bright winter sun, wide shot\", \"people\": false, \"label\": \"ملم جبہ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سیدو شریف سے کچھ دور ملم جبہ ہے، جہاں پاکستان کا سب سے بڑا اسکی ریزورٹ ہے۔",
+       "hi": "सैदू शरीफ़ से कुछ दूर मलम जब्बा है, जहाँ पाकिस्तान का सबसे बड़ा स्की रिज़ॉर्ट है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"people seen from far riding a chairlift over snow covered slopes, blue sky\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سردیوں میں یہاں برف پڑتی ہے، اور لوگ چیئرلفٹ پر بیٹھ کر پہاڑ کی چوٹی تک جاتے ہیں۔",
+       "hi": "सर्दियों में यहाँ बर्फ़ पड़ती है, और लोग चेयरलिफ़्ट पर बैठ कर पहाड़ की चोटी तक जाते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"burnt empty building on a snowy mountain, grey sky, quiet, no people\", \"people\": false, \"stamp\": \"2008\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار آٹھ میں شدت پسندوں نے یہ ریزورٹ جلا دیا تھا۔",
+       "hi": "दो हज़ार आठ में शिद्दत पसंदों ने यह रिज़ॉर्ट जला दिया था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"new chairlift seats moving up a snowy slope at sunrise, hopeful light\", \"people\": false, \"stamp\": \"2016\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر امن لوٹا، اور دو ہزار سولہ میں چیئرلفٹ دوبارہ لگائی گئی۔",
+       "hi": "फिर अमन लौटा, और दो हज़ार सोलह में चेयरलिफ़्ट दोबारा लगाई गई।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "دریائے سوات",
+   "mood": "sad",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"wide river in flood with brown water rushing past trees, overcast, dramatic\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دریائے سوات اس وادی کی جان ہے، مگر کبھی کبھی یہی دریا بہت خطرناک بھی ہو جاتا ہے۔",
+       "hi": "दरियाए स्वात इस वादी की जान है, मगर कभी कभी यही दरिया बहुत ख़तरनाक भी हो जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"damaged buildings along a river bank after a flood, mud and debris, no people\", \"people\": false, \"stamp\": \"2010\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار دس کے سیلاب میں دریا نے اپنا پرانا راستہ واپس لے لیا، اور بہت سی عمارتیں بہہ گئیں۔",
+       "hi": "दो हज़ार दस के सैलाब में दरिया ने अपना पुराना रास्ता वापस ले लिया, और बहुत सी इमारतें बह गईं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"river blocked by mud and boulders in a mountain valley, aerial, grey light\", \"people\": false, \"stamp\": \"2022\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار بائیس میں پھر سیلاب آیا۔ پہاڑوں سے ملبہ آیا، اور کئی جگہ دریا کا راستہ رک گیا۔",
+       "hi": "दो हज़ार बाईस में फिर सैलाब आया। पहाड़ों से मलबा आया, और कई जगह दरिया का रास्ता रुक गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"families seen from far sitting on a grassy river bank in a park, mountains behind, afternoon\", \"people\": true, \"label\": \"فضاگٹ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج بھی لوگ فضاگٹ پارک میں دریا کے کنارے بیٹھ کر ٹھنڈی ہوا کا مزہ لیتے ہیں۔",
+       "hi": "आज भी लोग फ़िज़ागट पार्क में दरिया के किनारे बैठ कर ठंडी हवा का मज़ा लेते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ سیدو شریف",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"valley at sunset with a river, stupa ruins and a white mosque, aerial\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک وادی جس نے بدھ مت کے بھکشو دیکھے، صوفیوں کو بسایا، اور ایک ریاست بنائی۔",
+       "hi": "एक वादी जिसने बुद्ध मत के भिक्षु देखे, सूफ़ियों को बसाया, और एक रियासत बनाई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountain stream flowing over stones at dusk, slow shutter, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جہاں پہاڑ اونچے ہیں، اور دریا کبھی خاموش نہیں ہوتا۔",
+       "hi": "जहाँ पहाड़ ऊँचे हैं, और दरिया कभी ख़ामोश नहीं होता।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"snowy peak glowing pink at sunset above pine forest, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا سیدو شریف، اور وادیٔ سوات۔",
+       "hi": "यह था सैदू शरीफ़, और वादी ए स्वात।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"winding mountain road through a valley at dawn with mist, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

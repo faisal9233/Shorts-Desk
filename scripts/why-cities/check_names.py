@@ -7,13 +7,13 @@ import glob, json, os, re, sys
 PLACES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "src", "lib", "why", "places")
 UR = ["محمد", "احمد", "مصطفی", "مصطفٰی", "رسول", "نبی", "پیغمبر", "آدم", "ادریس", "نوح", "ہود", "صالح", "ابراہیم", "اسماعیل", "اسحاق",
       "یعقوب", "یوسف", "لوط", "شعیب", "ایوب", "ذوالکفل", "موسی", "موسیٰ", "ہارون", "داؤد", "داود", "سلیمان", "سلیمانکی", "الیاس",
-      "الیسع", "یونس", "زکریا", "یحیی", "یحییٰ", "عیسی", "عیسیٰ", "مسیح", "عزیر"]
+      "الیسع", "یونس", "زکریا", "یحیی", "یحییٰ", "عیسی", "عیسیٰ", "عیسوی", "مسیح", "مسیحی", "عزیر"]
 LATIN = ["muhammad", "mohammad", "mohammed", "ahmad", "ahmed", "mustafa", "prophet", "adam", "idris", "nuh", "noah", "hud", "salih",
          "ibrahim", "abraham", "ismail", "ishmael", "ishaq", "isaac", "yaqub", "jacob", "yusuf", "joseph", "lut", "lot", "shuaib",
          "ayub", "job", "musa", "moses", "harun", "aaron", "dawood", "dawud", "david", "suleman", "sulaiman", "solomon", "sulemanki",
-         "ilyas", "elijah", "yunus", "jonah", "zakariya", "zakaria", "zachariah", "yahya", "john the baptist", "isa", "jesus", "christ"]
+         "ilyas", "elijah", "yunus", "jonah", "zakariya", "zakaria", "zachariah", "yahya", "john the baptist", "isa", "jesus", "christ", "bce", "bc", "ad"]
 HI = ["मुहम्मद", "मोहम्मद", "अहमद", "मुस्तफ़ा", "रसूल", "नबी", "पैग़म्बर", "आदम", "नूह", "इब्राहीम", "इस्माईल", "याक़ूब", "यूसुफ़",
-      "मूसा", "हारून", "दाऊद", "सुलेमान", "सुलैमान", "यूनुस", "ज़करिया", "ज़कारिया", "ईसा", "मसीह", "अय्यूब"]
+      "मूसा", "हारून", "दाऊद", "सुलेमान", "सुलैमान", "यूनुस", "ज़करिया", "ज़कारिया", "ईसा", "ईसवी", "मसीह", "अय्यूब"]
 
 
 def words(text):

@@ -21,7 +21,7 @@ chapters = [
   ("پرانے زمانے میں یہاں سورج کا ایک بہت مشہور مندر تھا، جس کی شہرت دور دور تک تھی۔", "पुराने ज़माने में यहाँ सूरज का एक बहुत मशहूर मंदिर था, जिसकी शोहरत दूर दूर तक थी।", "ancient temple with a tall golden spire glowing in sunrise above a walled city, painting style", 0, {}),
   ("سکندرِ اعظم کی فوج نے اپنی مہم کے دوران اس علاقے کے ایک شہر کو گھیرا۔", "सिकंदर ए आज़म की फ़ौज ने अपनी मुहिम के दौरान इस इलाक़े के एक शहर को घेरा।", "ancient greek soldiers with shields and spears seen from behind attacking a mud brick city wall, dust, painting style", 1, {}),
   ("کہا جاتا ہے کہ اسی لڑائی میں سکندر کو ایک تیر لگا اور وہ بری طرح زخمی ہوا۔", "कहा जाता है कि इसी लड़ाई में सिकंदर को एक तीर लगा और वह बुरी तरह ज़ख़्मी हुआ।", "single arrow stuck in an ancient bronze shield lying on dusty ground, close up, dramatic light", 0, {}),
-  ("سات سو بارہ عیسوی میں عرب لشکر سندھ سے ہوتا ہوا یہاں پہنچا، اور ملتان فتح کر لیا۔", "सात सौ बारह ईसवी में अरब लश्कर सिंध से होता हुआ यहाँ पहुँचा, और मुल्तान फ़तह कर लिया।", "arab cavalry with banners seen from far behind riding across a desert plain towards a walled city, painting style", 1, {"stamp": "712"}),
+  ("سن سات سو بارہ میں عرب لشکر سندھ سے ہوتا ہوا یہاں پہنچا، اور ملتان فتح کر لیا۔", "सन सात सौ बारह में अरब लश्कर सिंध से होता हुआ यहाँ पहुँचा, और मुल्तान फ़तह कर लिया।", "arab cavalry with banners seen from far behind riding across a desert plain towards a walled city, painting style", 1, {"stamp": "712"}),
   ("اس کے بعد صدیوں تک ملتان برصغیر کے بڑے تجارتی مرکزوں میں رہا۔", "इसके बाद सदियों तक मुल्तान बर्रे सग़ीर के बड़े तिजारती मरकज़ों में रहा।", "busy medieval caravan market with camels, sacks of spices and cloth, painting style, no faces", 1, {}),
  ]),
  ("اولیاء کا شہر", "emotional", [

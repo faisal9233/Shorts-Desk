@@ -19,7 +19,7 @@ chapters = [
  ]),
  ("اجودھن سے پاکپتن", "epic", [
   ("پرانے زمانے میں اس شہر کا نام اجودھن تھا۔", "पुराने ज़माने में इस शहर का नाम अजोधन था।", "ancient mud brick town on a river bank, painting style, warm dusty light, wide shot", 0, {"label": "اجودھن"}),
-  ("ضلعی حکومت کی تاریخ کے مطابق، نو سو اسی عیسوی میں امیر سبکتگین نے اس قصبے کو فتح کیا۔", "ज़िला हुकूमत की तारीख़ के मुताबिक़, नौ सौ अस्सी ईसवी में अमीर सुबुक्तगीन ने इस क़सबे को फ़तह किया।", "medieval horsemen with banners seen from far behind riding towards a mud walled town, dust, painting style", 1, {"stamp": "980"}),
+  ("ضلعی حکومت کی تاریخ کے مطابق، سن نو سو اسی میں امیر سبکتگین نے اس قصبے کو فتح کیا۔", "ज़िला हुकूमत की तारीख़ के मुताबिक़, सन नौ सौ अस्सी में अमीर सुबुक्तगीन ने इस क़सबे को फ़तह किया।", "medieval horsemen with banners seen from far behind riding towards a mud walled town, dust, painting style", 1, {"stamp": "980"}),
   ("یہاں دریائے ستلج پار کرنے کا ایک گھاٹ تھا، جس پر کشتیاں لوگوں کو اس پار لے جاتی تھیں۔", "यहाँ दरियाए सतलुज पार करने का एक घाट था, जिस पर कश्तियाँ लोगों को उस पार ले जाती थीं।", "old wooden ferry boat crossing a wide calm river with travellers seen from behind, misty morning, painting style", 1, {"b": "wooden boats tied at a river landing with steps, sunrise, no people"}),
   ("اسی گھاٹ کی وجہ سے یہ ملتان اور دہلی کے بیچ ایک پرانے تجارتی راستے پر آ گیا۔", "इसी घाट की वजह से यह मुल्तान और दिल्ली के बीच एक पुराने तिजारती रास्ते पर आ गया।", "MAP", 0, {}),
   ("پاک کا مطلب ہے صاف یا پاکیزہ، اور پتن کا مطلب ہے گھاٹ۔ یعنی پاک گھاٹ۔", "पाक का मतलब है साफ़ या पाकीज़ा, और पत्तन का मतलब है घाट। यानी पाक घाट।", "calm river water with soft ripples reflecting golden sky at sunset, slow drift", 0, {"hit": True}),
