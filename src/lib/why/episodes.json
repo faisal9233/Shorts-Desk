@@ -36412,6 +36412,285 @@
   "words": 337,
   "minutes": 2.7
  },
+ "272": {
+  "title": "Jaglot ki Sair: Jahan Teen Pahar Milte Hain | جگلوٹ کی سیر: جہاں تین پہاڑ ملتے ہیں",
+  "title_ur": "جگلوٹ کی سیر: جہاں تین پہاڑ ملتے ہیں",
+  "thumb_ur": "جگلوٹ",
+  "place": "Jaglot, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Juglot (45 km from Gilgit; Sai Nala; roads split)",
+    "url": "https://en.wikipedia.org/wiki/Juglot"
+   },
+   {
+    "name": "Gilgit-Baltistan e-Tourism, Junction of the three mountain ranges",
+    "url": "https://e-tourism.gbit.gov.pk/tourist-destinations/three-mountain-ranges"
+   },
+   {
+    "name": "Express Tribune, Jaglote: where three empires meet",
+    "url": "https://tribune.com.pk/story/1194817/entertainment"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "جہاں تین پہاڑ ملتے ہیں",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"towering barren mountains meeting at a river junction, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دنیا کے تین بڑے پہاڑی سلسلے، قراقرم، ہندوکش اور ہمالیہ، ایک جگہ آ کر ملتے ہیں۔",
+        "hi": "दुनिया के तीन बड़े पहाड़ी सिलसिले, क़राक़ुरम, हिंदूकुश और हिमालय, एक जगह आ कर मिलते हैं।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town beside a highway in mountains\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس سنگم کے پاس ایک چھوٹا سا قصبہ ہے۔",
+        "hi": "इस संगम के पास एक छोटा सा क़स्बा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a mountain town by a river, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے جگلوٹ کی سیر پر۔",
+        "hi": "आज हम चलेंगे जगलोट की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "35.69,74.62",
+        "جگلوٹ",
+        "PAK",
+        "گلگت@35.92,74.31",
+        "سکردو@35.30,75.63",
+        "چلاس@35.42,74.10"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جگلوٹ گلگت بلتستان کے ضلع گلگت کا ایک قصبہ ہے، شاہراہ قراقرم پر، گلگت شہر سے تقریباً چالیس سے پینتالیس کلومیٹر دور۔",
+        "hi": "जगलोट गिलगित बल्तिस्तान के ज़िले गिलगित का एक क़स्बा है, शाहराहे क़राक़ुरम पर, गिलगित शहर से तक़रीबन चालीस से पैंतालीस किलोमीटर दूर।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountain stream joining a big river\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ سئی نالے کے منہ پر ہے، جہاں وہ دریائے سندھ سے ملتا ہے۔",
+        "hi": "यह सई नाले के मुँह पर है, जहाँ वह दरियाए सिंध से मिलता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "35.69,74.62",
+        "جگلوٹ",
+        "PAK",
+        "گلگت@35.92,74.31",
+        "سکردو@35.30,75.63",
+        "چلاس@35.42,74.10"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہیں سے گلگت اور سکردو کی سڑکیں الگ الگ سمتوں میں جاتی ہیں۔",
+        "hi": "यहीं से गिलगित और स्कर्दू की सड़कें अलग अलग सम्तों में जाती हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "تین سلسلوں کا سنگم",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"two rivers meeting among huge mountains, aerial\", \"people\": false, \"label\": \"Karakoram · Hindu Kush · Himalaya\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جگلوٹ کے قریب، دریائے سندھ اور دریائے گلگت کے ملاپ کے پاس، ایک جگہ کو تین پہاڑی سلسلوں کا سنگم کہا جاتا ہے۔",
+        "hi": "जगलोट के क़रीब, दरियाए सिंध और दरियाए गिलगित के मिलाप के पास, एक जगह को तीन पहाड़ी सिलसिलों का संगम कहा जाता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"viewpoint sign by a mountain road\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گلگت بلتستان کی حکومت کے سیاحتی صفحے پر بھی اس جگہ کا ذکر ہے۔",
+        "hi": "गिलगित बल्तिस्तान की हुकूमत के सय्याहती सफ़हे पर भी इस जगह का ज़िक्र है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"satellite-style relief map of mountains\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعہ یہ بھی بتاتا ہے کہ سائنسی طور پر یہ سلسلے ایک بڑے پہاڑی نظام کے حصے ہیں۔",
+        "hi": "एक ज़रिया यह भी बताता है कि साइंसी तौर पर यह सिलसिले एक बड़े पहाड़ी निज़ाम के हिस्से हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "سفر کا پڑاؤ",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"travelers seen from behind at a mountain viewpoint\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شاہراہ قراقرم پر سفر کرنے والے اکثر یہاں رک کر اس منظر کو دیکھتے ہیں۔",
+        "hi": "शाहराहे क़राक़ुरम पर सफ़र करने वाले अक्सर यहाँ रुक कर इस मंज़र को देखते हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "35.69,74.62",
+        "جگلوٹ",
+        "PAK",
+        "گلگت@35.92,74.31",
+        "سکردو@35.30,75.63",
+        "چلاس@35.42,74.10"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، گلگت اور سکردو کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, गिलगित और स्कर्दू की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ جگلوٹ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountains at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جہاں دنیا کے تین بڑے پہاڑی سلسلے ملتے ہیں، وہاں ایک چھوٹا سا قصبہ۔",
+        "hi": "जहाँ दुनिया के तीन बड़े पहाड़ी सिलसिले मिलते हैं, वहाँ एक छोटा सा क़स्बा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountain town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا جگلوٹ۔",
+        "hi": "यह था जगलोट।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountain highway at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 272,
+  "category": "Pakistan",
+  "words": 193,
+  "minutes": 1.5
+ },
  "185": {
   "title": "Jahangira ki Sair: Darya ke Do Kinare | جہانگیرہ کی سیر: دریا کے دو کنارے",
   "title_ur": "جہانگیرہ کی سیر: دریا کے دو کنارے",
@@ -97722,6 +98001,285 @@
   "category": "Pakistan",
   "words": 347,
   "minutes": 2.8
+ },
+ "271": {
+  "title": "Sita Road ki Sair: Sarak ke Naam wala Qasba | سیتا روڈ کی سیر: سڑک کے نام والا قصبہ",
+  "title_ur": "سیتا روڈ کی سیر: سڑک کے نام والا قصبہ",
+  "thumb_ur": "سیتا روڈ",
+  "place": "Sita Road, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "CityPopulation.de, Sita Road (1981–2023)",
+    "url": "https://citypopulation.de/en/pakistan/sindh/dadu/8020306__sīta_road"
+   },
+   {
+    "name": "Pakistan Bureau of Statistics, 2023 Sindh table (Khairpur Nathan Shah Taluka)",
+    "url": "https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_2_sindh_districts.pdf"
+   },
+   {
+    "name": "Dawn, floodwaters surging towards Sita Road (2010)",
+    "url": "https://www.dawn.com/news/854445"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "سڑک کے نام والا قصبہ",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"flat plain with a road and a small town, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سندھ کے میدان میں ایک قصبہ، جس کے نام میں ہی روڈ کا لفظ ہے۔",
+        "hi": "सिंध के मैदान में एक क़स्बा, जिसके नाम में ही रोड का लफ़्ज़ है।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town growing among fields\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو اکیاسی میں یہاں تقریباً پونے نو ہزار لوگ تھے۔ آج تینتیس ہزار کے قریب۔",
+        "hi": "उन्नीस सौ इक्यासी में यहाँ तक़रीबन पौने नौ हज़ार लोग थे। आज तैंतीस हज़ार के क़रीब।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town among fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے سیتا روڈ کی سیر پر۔",
+        "hi": "आज हम चलेंगे सीता रोड की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "27.03,67.85",
+        "سیتا روڈ",
+        "PAK",
+        "خیرپور ناتھن شاہ@27.09,67.74",
+        "دادو@26.73,67.78",
+        "میہڑ@27.18,67.82"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سیتا روڈ سندھ کے ضلع دادو کے خیرپور ناتھن شاہ تعلقے کا ایک ٹاؤن کمیٹی ہے۔",
+        "hi": "सीता रोड सिंध के ज़िले दादू के ख़ैरपुर नाथन शाह तअल्लुक़े का एक टाउन कमेटी है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town bazaar, people seen from far\", \"people\": true, \"stamp\": \"32,760\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً پونے تینتیس ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन पौने तैंतीस हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "27.03,67.85",
+        "سیتا روڈ",
+        "PAK",
+        "خیرپور ناتھن شاہ@27.09,67.74",
+        "دادو@26.73,67.78",
+        "میہڑ@27.18,67.82"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو اٹھانوے میں یہ تقریباً چوبیس ہزار تھی، اور دو ہزار سترہ میں تقریباً اکتیس ہزار۔",
+        "hi": "उन्नीस सौ अट्ठानवे में यह तक़रीबन चौबीस हज़ार थी, और दो हज़ार सत्रह में तक़रीबन इकतीस हज़ार।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "سیلاب کا خطرہ",
+    "mood": "sad",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"floodwater across fields, no people\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ قصبہ خیرپور ناتھن شاہ کے پاس دریائے سندھ کے مغربی میدان میں ہے، جہاں سیلاب کا خطرہ رہتا ہے۔",
+        "hi": "यह क़स्बा ख़ैरपुर नाथन शाह के पास दरियाए सिंध के मग़रिबी मैदान में है, जहाँ सैलाब का ख़तरा रहता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"water moving across a plain, aerial\", \"people\": false, \"stamp\": \"2010\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار دس کے سیلاب میں ڈان کی ایک رپورٹ کے مطابق خیرپور ناتھن شاہ کے پاس گاؤں ڈوبنے کے بعد پانی سیتا روڈ کی طرف بڑھ رہا تھا۔",
+        "hi": "दो हज़ार दस के सैलाब में डॉन की एक रिपोर्ट के मुताबिक़ ख़ैरपुर नाथन शाह के पास गाँव डूबने के बाद पानी सीता रोड की तरफ़ बढ़ रहा था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "27.03,67.85",
+        "سیتا روڈ",
+        "PAK",
+        "خیرپور ناتھن شاہ@27.09,67.74",
+        "دادو@26.73,67.78",
+        "میہڑ@27.18,67.82"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، دادو، میہڑ اور خیرپور ناتھن شاہ کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, दादू, मेहड़ और ख़ैरपुर नाथन शाह की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "قصبے کی زندگی",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"market stalls, people seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج سیتا روڈ آس پاس کے گاؤں کا بازار ہے، اور یہاں کی زندگی کھیتوں کے ساتھ چلتی ہے۔",
+        "hi": "आज सीता रोड आस पास के गाँव का बाज़ार है, और यहाँ की ज़िंदगी खेतों के साथ चलती है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old road sign\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سچ یہ ہے کہ اس نام کی کہانی ہمیں کسی پکے ذریعے سے نہیں ملی۔",
+        "hi": "सच यह है कि इस नाम की कहानी हमें किसी पक्के ज़रिये से नहीं मिली।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ سیتا روڈ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"fields at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سندھ کے میدان میں ایک قصبہ، جو آہستہ آہستہ بڑھتا رہا۔",
+        "hi": "सिंध के मैदान में एक क़स्बा, जो आहिस्ता आहिस्ता बढ़ता रहा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا سیتا روڈ۔",
+        "hi": "यह था सीता रोड।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"road across a plain at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 271,
+  "category": "Pakistan",
+  "words": 212,
+  "minutes": 1.7
  },
  "59": {
   "title": "Skardu ki Sair: Paharon ka Darwaza | اسکردو کی سیر: پہاڑوں کا دروازہ",
