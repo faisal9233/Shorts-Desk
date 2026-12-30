@@ -1,0 +1,371 @@
+{
+ "title": "Kamoke ki Sair: Chawalon ki Mandi | کاموکی کی سیر: چاولوں کی منڈی",
+ "title_ur": "کاموکی کی سیر: چاولوں کی منڈی",
+ "thumb_ur": "کاموکی: غلہ منڈی",
+ "place": "Kamoke, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Kamoke (GT Road; grain market; Mughal era)",
+   "url": "https://en.wikipedia.org/wiki/Kamoke"
+  },
+  {
+   "name": "Wikipedia, Kamoke Tehsil (2023: 681,339; tehsil 1992)",
+   "url": "https://en.wikipedia.org/wiki/Kamoke_Tehsil"
+  },
+  {
+   "name": "CityPopulation.de, Kamoke (2017: 248,814; 2023: 292,023)",
+   "url": "https://citypopulation.de/en/pakistan/punjab/gujranwala/7080301__kāmoke"
+  },
+  {
+   "name": "MC Kamoke, History",
+   "url": "https://mckamoke.lgpunjab.org.pk/about-us/history/"
+  },
+  {
+   "name": "Graana, A complete guide to Kamoke",
+   "url": "https://graana.com/blog/a-complete-guide-to-kamoke"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "غلہ منڈی",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"line of tractor trolleys loaded with paddy sacks on a highway at dawn\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "صبح سویرے جی ٹی روڈ پر ٹرالیوں کی لمبی قطار لگی ہے۔ ہر ٹرالی میں دھان کی بوریاں ہیں۔",
+       "hi": "सुबह सवेरे जी टी रोड पर ट्रॉलियों की लंबी क़तार लगी है। हर ट्रॉली में धान की बोरियाँ हैं।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"huge grain market yard with heaps of paddy and traders seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ سب ایک ہی جگہ جا رہی ہیں، ایک ایسی غلہ منڈی جسے برصغیر کی بڑی منڈیوں میں گنا جاتا ہے۔",
+       "hi": "यह सब एक ही जगह जा रही हैं, एक ऐसी ग़ल्ला मंडी जिसे बर्रे सग़ीर की बड़ी मंडियों में गिना जाता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town on a highway surrounded by rice fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے کاموکی کی سیر پر۔",
+       "hi": "आज हम चलेंगे कामोकी की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.97,74.22",
+       "کاموکی",
+       "PAK",
+       "گوجرانوالہ@32.16,74.19",
+       "لاہور@31.55,74.34",
+       "مریدکے@31.80,74.26"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کاموکی پنجاب کے ضلع گوجرانوالہ کی ایک تحصیل اور شہر ہے۔",
+       "hi": "कामोकी पंजाब के ज़िले गुजराँवाला की एक तहसील और शहर है।"
+      },
+      {
+       "ur": "یہ جی ٹی روڈ پر ہے، گوجرانوالہ سے تقریباً اکیس کلومیٹر اور لاہور سے تقریباً چوالیس کلومیٹر۔",
+       "hi": "यह जी टी रोड पर है, गुजराँवाला से तक़रीबन इक्कीस किलोमीटर और लाहौर से तक़रीबन चवालीस किलोमीटर।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"train passing a small town station beside a highway\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لاہور راولپنڈی ریلوے لائن بھی یہیں سے گزرتی ہے۔",
+       "hi": "लाहौर रावलपिंडी रेलवे लाइन भी यहीं से गुज़रती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar with shops and traffic, people seen from far\", \"people\": true, \"stamp\": \"292,023\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً دو لاکھ بانوے ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन दो लाख बानवे हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"new houses at the edge of a town\", \"people\": false, \"stamp\": \"248,814\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سترہ میں یہ تقریباً دو لاکھ انچاس ہزار تھی۔",
+       "hi": "दो हज़ार सत्रह में यह तक़रीबन दो लाख उनचास हज़ार थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among rice fields, aerial\", \"people\": false, \"stamp\": \"681,339\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پوری تحصیل کی آبادی تقریباً چھ لاکھ اکاسی ہزار ہے۔",
+       "hi": "और पूरी तहसील की आबादी तक़रीबन छह लाख इक्यासी हज़ार है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پرانی بستی",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mughal era village with mud walls, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کاموکی کی بنیاد مغل دور میں پڑی۔ ایک ذریعے کے مطابق یہ بادشاہ اکبر کے زمانے میں آباد ہوا۔",
+       "hi": "कामोकी की बुनियाद मुग़ल दौर में पड़ी। एक ज़रिये के मुताबिक़ यह बादशाह अकबर के ज़माने में आबाद हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"village elders seen from far under a big banyan tree, painting style\", \"people\": true, \"label\": \"ورک\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک روایت کے مطابق اسے ورک قبیلے کے ایک سردار نے بسایا، اور شہر کا نام اسی کے نام سے نکلا۔",
+       "hi": "एक रिवायत के मुताबिक़ इसे विर्क क़बीले के एक सरदार ने बसाया, और शहर का नाम इसी के नाम से निकला।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old grand trunk road lined with trees, sepia\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ علاقہ صدیوں سے کھیتی باڑی کا مرکز رہا ہے۔ جی ٹی روڈ نے اسے بڑے شہروں سے جوڑے رکھا۔",
+       "hi": "यह इलाक़ा सदियों से खेती बाड़ी का मरकज़ रहा है। जी टी रोड ने इसे बड़े शहरों से जोड़े रखा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.97,74.22",
+       "کاموکی",
+       "PAK",
+       "گوجرانوالہ@32.16,74.19",
+       "لاہور@31.55,74.34",
+       "مریدکے@31.80,74.26"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو بانوے میں کاموکی کو تحصیل کا درجہ ملا۔",
+       "hi": "उन्नीस सौ बानवे में कामोकी को तहसील का दर्जा मिला।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "چاولوں کا شہر",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"bowl of long basmati rice grains, close up warm light\", \"people\": false, \"label\": \"چاول\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کاموکی کو چاولوں کا شہر بھی کہا جاتا ہے۔",
+       "hi": "कामोकी को चावलों का शहर भी कहा जाता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"traders seen from far inspecting paddy grains in their hands\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کی غلہ منڈی خاص طور پر چاول کی تجارت کے لیے مشہور ہے، اور بہت مصروف رہتی ہے۔",
+       "hi": "इसकी ग़ल्ला मंडी ख़ास तौर पर चावल की तिजारत के लिए मशहूर है, और बहुत मसरूफ़ रहती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rice sheller machines with polished rice pouring out, close up\", \"people\": false, \"label\": \"Rice Shellers\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر میں چاول چھڑنے والی بہت سی ملیں، یعنی رائس شیلرز، ہیں۔",
+       "hi": "शहर में चावल छड़ने वाली बहुत सी मिलें, यानी राइस शेलर्स, हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.97,74.22",
+       "کاموکی",
+       "PAK",
+       "گوجرانوالہ@32.16,74.19",
+       "لاہور@31.55,74.34",
+       "مریدکے@31.80,74.26"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گوجرانوالہ، حافظ آباد اور شیخوپورہ کا یہ پورا علاقہ باسمتی کی پٹی کہلاتا ہے۔",
+       "hi": "गुजराँवाला, हाफ़िज़ाबाद और शेख़ूपुरा का यह पूरा इलाक़ा बासमती की पट्टी कहलाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rice sacks stacked in a warehouse ready for shipping\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کا چاول ملک کے دوسرے شہروں کے ساتھ دوسرے ملکوں تک بھی جاتا ہے۔",
+       "hi": "यहाँ का चावल मुल्क के दूसरे शहरों के साथ दूसरे मुल्कों तक भी जाता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ کاموکی",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"paddy fields at sunset beside a highway\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جو جی ٹی روڈ کے کنارے مغل دور سے آباد ہے، اور آج بھی دھان کی خوشبو سے پہچانا جاتا ہے۔",
+       "hi": "एक शहर जो जी टी रोड के किनारे मुग़ल दौर से आबाद है, और आज भी धान की ख़ुशबू से पहचाना जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا کاموکی۔",
+       "hi": "यह था कामोकी।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"highway through rice fields at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
