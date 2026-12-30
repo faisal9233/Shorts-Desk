@@ -1,0 +1,293 @@
+{
+ "title": "Dunyapur ki Sair: Lodhran ki Teesri Tehsil | دنیا پور کی سیر: لودھراں کی تیسری تحصیل",
+ "title_ur": "دنیا پور کی سیر: لودھراں کی تیسری تحصیل",
+ "thumb_ur": "دنیا پور",
+ "place": "Dunyapur, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Dunyapur (2023: 51,888)",
+   "url": "https://en.wikipedia.org/wiki/Dunyapur"
+  },
+  {
+   "name": "Wikipedia, Dunyapur Tehsil (established 1889)",
+   "url": "https://en.wikipedia.org/wiki/Dunyapur_Tehsil"
+  },
+  {
+   "name": "CityPopulation.de, Dunyapur tehsil (2017–2023)",
+   "url": "https://citypopulation.de/en/pakistan/punjab/admin/lodhran/71803__dunyapur"
+  },
+  {
+   "name": "Wikipedia, Lodhran District (three tehsils)",
+   "url": "https://en.wikipedia.org/wiki/Lodhran_District"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "ایک پرانی تحصیل",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old colonial map being drawn, sepia, morning\", \"people\": false, \"stamp\": \"1889\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اٹھارہ سو نواسی۔ انگریز دور میں جنوبی پنجاب کے نقشے پر ایک نئی تحصیل بنتی ہے۔",
+       "hi": "अठारह सौ नवासी। अंग्रेज़ दौर में जुनूबी पंजाब के नक़्शे पर एक नई तहसील बनती है।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small town crossroads\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کا مرکز ایک قصبہ ہے، جس کا نام ہے دنیا پور۔",
+       "hi": "इसका मरकज़ एक क़स्बा है, जिसका नाम है दुनियापुर।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town among cotton fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے دنیا پور کی سیر پر۔",
+       "hi": "आज हम चलेंगे दुनियापुर की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "29.80,71.74",
+       "دنیا پور",
+       "PAK",
+       "لودھراں@29.54,71.63",
+       "کہروڑ پکا@29.62,71.92",
+       "ملتان@30.20,71.47"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دنیا پور پنجاب کے ضلع لودھراں کا ایک شہر، اور دنیا پور تحصیل کا صدر مقام ہے۔ ضلع کی تین تحصیلیں ہیں، لودھراں، کہروڑ پکا اور دنیا پور۔",
+       "hi": "दुनियापुर पंजाब के ज़िले लोधराँ का एक शहर, और दुनियापुर तहसील का सदर मक़ाम है। ज़िले की तीन तहसीलें हैं, लोधराँ, कहरोड़ पक्का और दुनियापुर।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"51,888\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً باون ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन बावन हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "29.80,71.74",
+       "دنیا پور",
+       "PAK",
+       "لودھراں@29.54,71.63",
+       "کہروڑ پکا@29.62,71.92",
+       "ملتان@30.20,71.47"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سترہ میں یہ تقریباً ساڑھے اکتالیس ہزار تھی۔",
+       "hi": "दो हज़ार सत्रह में यह तक़रीबन साढ़े इकतालीस हज़ार थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among fields, aerial\", \"people\": false, \"stamp\": \"571,333\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پوری تحصیل کی آبادی تقریباً پانچ لاکھ اکہتر ہزار ہے۔",
+       "hi": "और पूरी तहसील की आबादी तक़रीबन पाँच लाख इकहत्तर हज़ार है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "لودھراں کا پڑوس",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "29.80,71.74",
+       "دنیا پور",
+       "PAK",
+       "لودھراں@29.54,71.63",
+       "کہروڑ پکا@29.62,71.92",
+       "ملتان@30.20,71.47"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، لودھراں اور کہروڑ پکا کی سیر ہم پہلے کر چکے ہیں۔ اب ضلع کی تیسری تحصیل کی باری ہے۔",
+       "hi": "याद रहे, लोधराँ और कहरोड़ पक्का की सैर हम पहले कर चुके हैं। अब ज़िले की तीसरी तहसील की बारी है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old brick buildings in a small town\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دنیا پور کی تحصیل سو سال سے زیادہ پرانی ہے، لیکن اس قصبے کی اپنی تفصیلی تاریخ ہمیں زیادہ نہیں ملی۔",
+       "hi": "दुनियापुर की तहसील सौ साल से ज़्यादा पुरानी है, लेकिन इस क़स्बे की अपनी तफ़सीली तारीख़ हमें ज़्यादा नहीं मिली।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"new houses at the edge of a town\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پچھلے چھ سالوں میں اس تحصیل میں تقریباً چھہتر ہزار نئے لوگ شامل ہوئے۔",
+       "hi": "पिछले छह सालों में इस तहसील में तक़रीबन छिहत्तर हज़ार नए लोग शामिल हुए।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کھیتوں کی زندگی",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"farmers seen from far in a wide field\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دنیا پور کے آس پاس دور تک کھیت ہیں، اور شہر ان کا بازار۔",
+       "hi": "दुनियापुर के आस पास दूर तक खेत हैं, और शहर उनका बाज़ार।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tractor trolleys and carts on a country road at dawn\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "صبح سویرے ٹرالیاں اور گدھا گاڑیاں منڈی کی طرف چلتی ہیں۔",
+       "hi": "सुबह सवेरे ट्रालियाँ और गधा गाड़ियाँ मंडी की तरफ़ चलती हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ دنیا پور",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fields at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک نام جس میں پوری دنیا ہے، اور ایک قصبہ جو اپنے کھیتوں میں خوش ہے۔",
+       "hi": "एक नाम जिसमें पूरी दुनिया है, और एक क़स्बा जो अपने खेतों में ख़ुश है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا دنیا پور۔",
+       "hi": "यह था दुनियापुर।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
