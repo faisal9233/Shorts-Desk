@@ -26,6 +26,7 @@ PEOPLE = (", candid documentary footage, unposed, not looking at camera, natural
 NO_FACES = ", seen from behind, faces not visible, wide shot"
 FACE_BLEND = 0.85    # how much of the restored face is used (the rest is the original, so it stays natural)
 FACE_WEIGHT = 0.5    # GFPGAN fidelity weight: lower keeps the person's own look
+MIN_SHARP = 45      # a clip whose frames are softer than this (Laplacian variance at 960 wide) is made again
 MIN_FACE = 60        # faces narrower than this (at 1920 wide) are too far away to judge
 TRIES = 3            # new seed, then a no-faces prompt
 
@@ -276,6 +277,16 @@ class Maker:
             out, found = self.restore(img)
             if found: cv2.imwrite(path, out, [cv2.IMWRITE_JPEG_QUALITY, 94])
 
+    def blurry(self, folder):
+        """True when the whole picture is soft (out of focus or smeared): checks every 4th frame at 960 wide."""
+        import cv2, numpy as np
+        values = []
+        for name in sorted(n for n in os.listdir(folder) if n.endswith((".png", ".jpg")))[::4]:
+            img = cv2.imread(os.path.join(folder, name))
+            grey = cv2.cvtColor(cv2.resize(img, (960, round(960 * img.shape[0] / img.shape[1]))), cv2.COLOR_BGR2GRAY)
+            values.append(cv2.Laplacian(grey, cv2.CV_64F).var())
+        return bool(values) and float(np.median(values)) < MIN_SHARP
+
     def bad_faces(self, folder):
         """Faces that would look blurred or broken: big enough to see, lit, but with almost no detail. Checks every 4th frame."""
         import cv2, numpy as np
@@ -314,9 +325,10 @@ def make_clips(ep, work, models, place, progress=lambda pct, msg: None, log=prin
                 maker.generate(text, people, seed_for(place, name, attempt), src)
             maker.upscale(src, dst)
             if people: maker.restore_folder(dst)
-            if not maker.bad_faces(dst): break
+            soft = maker.blurry(dst)
+            if not soft and not maker.bad_faces(dst): break
             redone += 1
-            log(f"{name}: a face came out blurred, making the clip again ({attempt + 2} of {TRIES}).")
+            log(f"{name}: {'the picture' if soft else 'a face'} came out blurred, making the clip again ({attempt + 2} of {TRIES}).")
         with open(mark, "w") as fh: json.dump({"at": time.time()}, fh)
         took = (time.time() - started) / 60
         progress(round(100 * (i + 1) / len(todo)), f"Made {i + 1} of {len(todo)} AI clips ({took:.0f} min so far).")

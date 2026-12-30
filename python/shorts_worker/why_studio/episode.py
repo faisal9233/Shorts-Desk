@@ -21,6 +21,7 @@ SPEED = 0.95
 GAP, SCENE_GAP, CHAPTER_GAP, LEAD, END = 0.34, 0.55, 0.45, 2.6, 7.0
 CAPTION_SIZE, CAPTION_WIDTH = 50, 1640
 MIN_SECONDS = 480
+CITY_MIN_SECONDS = 60  # a small town's film is as long as its true facts allow (often 2-3 minutes)
 SHORT_MAX = 58.0
 CROSSFADE = 0.5
 # Documentary episodes ("style": "documentary"): slower, with room to breathe and a card on each chapter.
@@ -349,6 +350,31 @@ class WhyEpisode:
         return out_path
 
 
+# ---------------------------------------------------------------- the closing
+CLOSING_DROP = ("پھر ملیں گے", "تب تک", "اگلی بار", "خدا حافظ")
+
+
+def with_closing(ep, nxt=None):
+    """Ends a city film the same way every time: where we go next, take care, and subscribe, like and share.
+
+    nxt is the next city's name, {"ur": ..., "hi": ...}; without it the film says "a new city". The script's own
+    goodbye lines (see you, until then, goodbye) are replaced, so nothing is said twice."""
+    if not ep.get("place") or not ep.get("chapters"): return ep
+    scenes = ep["chapters"][-1]["scenes"]
+    scene = scenes[-1]
+    while scene["lines"] and scene["lines"][-1]["ur"].startswith(CLOSING_DROP): scene["lines"].pop()
+    if not scene["lines"] and len(scenes) > 1: scenes.pop(); scene = scenes[-1]
+    ur, hi = (nxt.get("ur"), nxt.get("hi")) if nxt and nxt.get("ur") and nxt.get("hi") else ("ایک نئے شہر", "एक नए शहर")
+    scene["lines"] += [
+        {"ur": f"اگلی بار ہم چلیں گے {ur} کی سیر پر۔", "hi": f"अगली बार हम चलेंगे {hi} की सैर पर।", "pause": 0.4},
+        {"ur": "تب تک کے لیے، اپنا خیال رکھیں۔", "hi": "तब तक के लिए, अपना ख़याल रखें।", "pause": 0.3},
+        {"ur": "اور ہمارے ساتھ دنیا کی سیر کے لیے جڑے رہیں۔ چینل کو سبسکرائب کریں، اور ویڈیو کو لائک اور شیئر کریں۔",
+         "hi": "और हमारे साथ दुनिया की सैर के लिए जुड़े रहें। चैनल को सब्सक्राइब करें, और वीडियो को लाइक और शेयर करें।", "pause": 0.4},
+        {"ur": "خدا حافظ۔", "hi": "ख़ुदा हाफ़िज़।", "pause": 0.8},
+    ]
+    return ep
+
+
 # ---------------------------------------------------------------- helpers
 def caption_chunks(text, t0, t1, measure_draw=None):
     """Splits a long sentence into caption pieces of at most two lines, timed by their length."""
@@ -508,7 +534,7 @@ def _render_part(job):
     return b - a
 
 
-def quality_check(path, ffmpeg="ffmpeg", ffprobe="ffprobe"):
+def quality_check(path, ffmpeg="ffmpeg", ffprobe="ffprobe", min_seconds=MIN_SECONDS):
     info = json.loads(subprocess.run([ffprobe, "-v", "error", "-show_entries", "stream=codec_type,codec_name,width,height,r_frame_rate:format=duration", "-of", "json", path],
                                      capture_output=True, text=True, check=True).stdout)
     seconds = float(info["format"]["duration"])
@@ -519,7 +545,7 @@ def quality_check(path, ffmpeg="ffmpeg", ffprobe="ffprobe"):
     lufs = float(found[-1]) if found else None
     black = subprocess.run([ffmpeg, "-hide_banner", "-nostats", "-i", path, "-vf", "blackdetect=d=2:pix_th=0.05", "-an", "-f", "null", "-"], capture_output=True, text=True)
     problems = []
-    if seconds < MIN_SECONDS: problems.append(f"The video is {seconds / 60:.1f} minutes; it must be at least 8.")
+    if seconds < min_seconds: problems.append(f"The video is {seconds / 60:.1f} minutes; it must be at least {min_seconds / 60:g}.")
     if not video or video[0].get("width") != W or video[0].get("height") != H: problems.append("The picture is not 1920x1080.")
     if video and video[0].get("codec_name") != "h264": problems.append("The video is not H.264.")
     if not audio or audio[0].get("codec_name") != "aac": problems.append("The video has no AAC sound.")

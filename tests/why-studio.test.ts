@@ -112,6 +112,9 @@ describe("Everyday Why daily run", () => {
     expect(startWhyToday(db, ENV, DAY1).duplicate).toBe(true);
     const job = claimWhyJob(db, DAY1)!;
     expect(job.episode.title_ur).toBe("پاکپتن کی سیر: صوفیوں کا شہر");
+    expect(job.episode.name).toEqual({ ur: "پاکپتن", hi: "पाकपत्तन" });
+    expect(job.next?.ur).toBeTruthy(); // the film ends with "next time we go to <next city>"
+    expect(job.next?.hi).toMatch(/[\u0900-\u097F]/);
     expect(job.meta?.title).toBeTruthy();
     expect(claimWhyJob(db, DAY1)).toBeNull();
     // Every written topic follows in order, one a day; the first topic without a script starts nothing and says why.

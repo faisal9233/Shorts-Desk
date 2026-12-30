@@ -13,7 +13,7 @@ Episodes: every src/lib/why/places/<name>.json with a "place" that matches a top
 A topic gets a video only once its script is written, with sources. Photos are not stored here: the laptop
 downloads freely licensed ones from Wikimedia Commons when it renders, and credits each one.
 """
-import glob, json, os, urllib.request
+import re, glob, json, os, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 URL = "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_populated_places_simple.geojson"
@@ -68,6 +68,28 @@ def topics():
     return [{"no": i + 1, "title": f"{SHOWN.get((r['name'], r['country']), r['name'])}, {r['country']}", "category": r["country"], "lat": r["lat"], "lon": r["lon"]} for i, r in enumerate(ordered)]
 
 
+# Places whose hook does not say "آج ہم چلیں گے X کی سیر پر۔": their spoken name, written in Urdu and in Devanagari for the voice.
+NAMES = {
+    "Lahore, Pakistan": ("لاہور", "लाहौर"), "Karachi, Pakistan": ("کراچی", "कराची"), "Larkana, Pakistan": ("لاڑکانہ", "लाड़काना"),
+    # Hooks that call the place by a description ("the city of saints") rather than its name.
+    "Abbottabad, Pakistan": ("ایبٹ آباد", "एबटाबाद"), "Bahawalpur, Pakistan": ("بہاولپور", "बहावलपुर"), "Faisalabad, Pakistan": ("فیصل آباد", "फ़ैसलाबाद"),
+    "Hyderabad, Pakistan": ("حیدرآباد", "हैदराबाद"), "Islamabad, Pakistan": ("اسلام آباد", "इस्लामाबाद"), "Mirpur Khas, Pakistan": ("میرپور خاص", "मीरपुर ख़ास"),
+    "Multan, Pakistan": ("ملتان", "मुल्तान"), "Pakpattan, Pakistan": ("پاکپتن", "पाकपत्तन"), "Peshawar, Pakistan": ("پشاور", "पेशावर"),
+    "Quetta, Pakistan": ("کوئٹہ", "क्वेटा"), "Rawalpindi, Pakistan": ("راولپنڈی", "रावलपिंडी"), "Saidu, Pakistan": ("سوات", "स्वात"),
+    "Sargodha, Pakistan": ("سرگودھا", "सरगोधा"), "Sialkot, Pakistan": ("سیالکوٹ", "सियालकोट"), "Sukkur, Pakistan": ("سکھر", "सक्खर"),
+}
+
+
+def spoken_name(ep, lines):
+    """The place's name as the film says it, so the previous film can say "next time we go to X"."""
+    if ep.get("place") in NAMES: ur, hi = NAMES[ep["place"]]; return {"ur": ur, "hi": hi}
+    for l in lines:
+        a = re.search(r"آج ہم چلیں گے (.+?) کی سیر پر", l["ur"]); b = re.search(r"आज हम चलेंगे (.+?) की सैर पर", l["hi"])
+        if a and b and (a.group(1) in ep.get("thumb_ur", "") or ep.get("thumb_ur", "").split(":")[0].strip() in a.group(1)):
+            return {"ur": a.group(1), "hi": b.group(1)}
+    raise SystemExit(f"{ep.get('place')}: its hook does not name the place (add it to NAMES)")
+
+
 def main():
     listing = topics()
     by_title = {t["title"]: t for t in listing}
@@ -80,6 +102,7 @@ def main():
         lines = [l for c in ep["chapters"] for s in c["scenes"] for l in s["lines"]]
         if any(not l.get("ur") or not l.get("hi") for l in lines): raise SystemExit(f"{os.path.basename(path)}: every line needs ur and hi")
         ep["no"] = topic["no"]
+        ep["name"] = spoken_name(ep, lines)
         ep["category"] = topic["category"]
         ep["words"] = sum(len(l["ur"].split()) for l in lines)
         ep["minutes"] = round(ep["words"] / WPM, 1)

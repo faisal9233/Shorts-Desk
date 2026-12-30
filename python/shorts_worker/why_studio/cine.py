@@ -189,7 +189,9 @@ def frame_crop(arr, framing):
     cw, ch = w / zoom, h / zoom
     x0, y0 = (w - cw) / 2 * (1 + fx), (h - ch) / 2 * (1 + fy)
     m = np.float32([[cw / W, 0, x0], [0, ch / H, y0]])
-    return cv2.warpAffine(np.ascontiguousarray(arr, np.float32), m, (W, H), flags=cv2.INTER_CUBIC | cv2.WARP_INVERSE_MAP, borderMode=cv2.BORDER_REFLECT)
+    out = cv2.warpAffine(np.ascontiguousarray(arr, np.float32), m, (W, H), flags=cv2.INTER_CUBIC | cv2.WARP_INVERSE_MAP, borderMode=cv2.BORDER_REFLECT)
+    blur = cv2.GaussianBlur(out, (0, 0), 1.6)
+    return cv2.addWeighted(out, 1.45, blur, -0.45, 0)  # a closer framing is scaled up: sharpen it back so nothing looks soft
 
 
 def _source_frame(shot, src, t, span, seed):

@@ -78,7 +78,8 @@ def main(argv=None):
         tell = lambda message: rep.send("voice", "active", message)
         ensure_packages(log=lambda message: tell(message + " The first time this can take 5-10 minutes."))
         check_text_layout()
-        from .episode import WhyEpisode, quality_check
+        from .episode import WhyEpisode, quality_check, with_closing
+        with_closing(job["episode"], job.get("next"))
         from . import aiclips
         ep = WhyEpisode(job, work, os.path.join(args.root, "data", "voices", "kokoro"), progress=lambda stage, pct, msg: rep.progress(stage, pct, msg))
         ep.narrate()
@@ -106,7 +107,8 @@ def main(argv=None):
         video = ep.render(os.path.join(work, "video.mp4"))
         rep.send("animation", "done", f"Rendered the 1920x1080 video ({ep.total / 60:.1f} minutes).")
         rep.send("quality", "active", "Checking length, sound level and picture.")
-        qc = quality_check(video)
+        from .episode import CITY_MIN_SECONDS, MIN_SECONDS
+        qc = quality_check(video, min_seconds=CITY_MIN_SECONDS if ep.city else MIN_SECONDS)
         if not qc["ok"]:
             rep.send("quality", "failed", " ".join(qc["problems"]))
             finish("failed", reason=" ".join(qc["problems"]))

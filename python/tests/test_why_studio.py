@@ -237,6 +237,36 @@ class CityLookTest(unittest.TestCase):
         self.assertLess(np.median(band), 40)           # on a dark strip
 
 
+class ClosingAndSharpnessTest(unittest.TestCase):
+    def test_city_film_ends_with_next_city_and_subscribe(self):
+        from shorts_worker.why_studio.episode import with_closing
+        ep = {"place": "Khai Gala, Pakistan", "chapters": [{"name": "x", "scenes": [{"visual": {"kind": "cine", "args": []}, "lines": [
+            {"ur": "یہ تھا کھائی گلہ۔", "hi": "यह था खाई गला।"}, {"ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔", "hi": "फिर मिलेंगे"}]}]}]}
+        lines = with_closing(ep, {"ur": "مٹیاری", "hi": "मटियारी"})["chapters"][0]["scenes"][0]["lines"]
+        urdu = [l["ur"] for l in lines]
+        self.assertEqual(urdu[0], "یہ تھا کھائی گلہ۔")
+        self.assertEqual(urdu[1], "اگلی بار ہم چلیں گے مٹیاری کی سیر پر۔")
+        self.assertIn("اپنا خیال رکھیں", urdu[2])
+        self.assertTrue(all(w in urdu[3] for w in ("سبسکرائب", "لائک", "شیئر")))
+        self.assertEqual(urdu[-1], "خدا حافظ۔")
+        self.assertEqual(sum("خدا حافظ" in u for u in urdu), 1)  # the old goodbye is not said twice
+        self.assertTrue(all(l["hi"] for l in lines))
+
+    def test_soft_clip_is_found(self):
+        import tempfile
+        from PIL import Image, ImageFilter
+        from shorts_worker.why_studio.aiclips import Maker
+        sharp, soft = tempfile.mkdtemp(), tempfile.mkdtemp()
+        rnd = np.random.default_rng(1)
+        img = Image.fromarray((rnd.random((540, 960, 3)) * 255).astype(np.uint8)).resize((1920, 1080), Image.NEAREST)
+        for i in range(4):
+            img.save(os.path.join(sharp, f"{i:03d}.jpg"))
+            img.filter(ImageFilter.GaussianBlur(8)).save(os.path.join(soft, f"{i:03d}.jpg"))
+        m = Maker("/nowhere")
+        self.assertFalse(m.blurry(sharp))
+        self.assertTrue(m.blurry(soft))
+
+
 class MusicTest(unittest.TestCase):
     def test_chapter_music_crossfades_tracks_at_chapter_marks(self):
         import subprocess, tempfile

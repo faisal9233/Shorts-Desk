@@ -4,7 +4,7 @@ import type { StepStatus } from "@/lib/studio/agents";
 import { openStudioDb, type StudioDb } from "@/lib/studio/db";
 import { dayKey, type LaptopRun } from "@/lib/studio/engine";
 import type { VideoMeta } from "@/lib/studio/content";
-import { WHY_TOPICS, whyEpisodeFor, whyTopicByNo, writtenScripts, type WhyEpisode, type WhyTopic } from "./catalog";
+import { nextWrittenEpisode, WHY_TOPICS, whyEpisodeFor, whyTopicByNo, writtenScripts, type WhyEpisode, type WhyTopic } from "./catalog";
 import { whyMeta, withPhotoCredits } from "./meta";
 
 /**
@@ -231,12 +231,13 @@ export function startWhyToday(db: StudioDb, env: WhyEnv, now = new Date()): { ru
   return { run: getWhyRun(db, id), duplicate: false, message: `Everyday Why: started #${topic.no} ${topic.title}.` };
 }
 
-export type WhyJob = { runId: string; day: string; topic: WhyTopic; episode: WhyEpisode; meta?: VideoMeta };
+export type WhyJob = { runId: string; day: string; topic: WhyTopic; episode: WhyEpisode; meta?: VideoMeta; next?: { ur: string; hi: string } };
 
 function jobFor(run: WhyRun): WhyJob | null {
   const topic = whyTopicByNo(run.topicNo);
   const episode = whyEpisodeFor(run.topicNo);
-  return topic && episode ? { runId: run.id, day: run.dayKey, topic, episode, meta: run.output.meta } : null;
+  const next = nextWrittenEpisode(run.topicNo)?.name;
+  return topic && episode ? { runId: run.id, day: run.dayKey, topic, episode, meta: run.output.meta, ...(next ? { next } : {}) } : null;
 }
 
 export function claimWhyJob(db: StudioDb, now = new Date()) {
