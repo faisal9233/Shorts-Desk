@@ -49291,6 +49291,307 @@
   "words": 722,
   "minutes": 5.8
  },
+ "150": {
+  "title": "Nowshera ki Sair: Darya-e-Kabul ka Kinara | نوشہرہ کی سیر: دریائے کابل کا کنارہ",
+  "title_ur": "نوشہرہ کی سیر: دریائے کابل کا کنارہ",
+  "thumb_ur": "نوشہرہ",
+  "place": "Nowshera, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Nowshera, Khyber Pakhtunkhwa (~43 km east of Peshawar)",
+    "url": "https://en.wikipedia.org/wiki/Nowshera,_Khyber_Pakhtunkhwa"
+   },
+   {
+    "name": "Wikipedia, Nowshera Cantonment (right bank of the Kabul river)",
+    "url": "https://en.wikipedia.org/wiki/Nowshera_Cantonment"
+   },
+   {
+    "name": "Wikipedia, Nowshera District (2023: 1,740,705)",
+    "url": "https://en.wikipedia.org/wiki/Nowshera_District"
+   },
+   {
+    "name": "Nowshera District Profile (2010 flood ~45% submerged)",
+    "url": "https://www.slideshare.net/slideshow/nowshera-district-profile/50677897"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "دریائے کابل کا کنارہ",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"wide river flowing past a sandy plain with hills, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "افغانستان سے آنے والا دریائے کابل، پشاور کی وادی سے گزرتا ہوا ایک ریتلے میدان تک پہنچتا ہے۔",
+        "hi": "अफ़ग़ानिस्तान से आने वाला दरियाए काबुल, पेशावर की वादी से गुज़रता हुआ एक रेतीले मैदान तक पहुँचता है।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town along a river bank, aerial\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی کنارے پر ایک شہر بسا ہے۔",
+        "hi": "इसी किनारे पर एक शहर बसा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a river town, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے نوشہرہ کی سیر پر۔",
+        "hi": "आज हम चलेंगे नौशहरा की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "34.02,71.98",
+        "نوشہرہ",
+        "PAK",
+        "پشاور@34.01,71.58",
+        "مردان@34.20,72.04",
+        "اٹک@33.77,72.36"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "نوشہرہ خیبر پختونخوا میں، پشاور سے تقریباً تینتالیس کلومیٹر مشرق میں، ضلع نوشہرہ کا صدر مقام ہے۔",
+        "hi": "नौशहरा ख़ैबर पख़्तूनख़्वा में, पेशावर से तक़रीबन तैंतालीस किलोमीटर मशरिक़ में, ज़िला नौशहरा का सदर मक़ाम है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"1,740,705\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں پورے ضلع کی آبادی تقریباً سترہ لاکھ چالیس ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में पूरे ज़िले की आबादी तक़रीबन सत्रह लाख चालीस हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "34.02,71.98",
+        "نوشہرہ",
+        "PAK",
+        "پشاور@34.01,71.58",
+        "مردان@34.20,72.04",
+        "اٹک@33.77,72.36"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ان میں سے تقریباً بیس فیصد شہروں میں رہتے ہیں۔",
+        "hi": "इनमें से तक़रीबन बीस फ़ीसद शहरों में रहते हैं।"
+       },
+       {
+        "ur": "یاد رہے، اسی وادی کے چارسدہ اور شبقدر کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, इसी वादी के चारसद्दा और शबक़दर की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "چھاؤنی",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"tree lined cantonment roads by a river, aerial\", \"people\": false, \"label\": \"Nowshera Cantt\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "نوشہرہ کی چھاؤنی دریائے کابل کے دائیں کنارے پر، ایک ریتلے میدان پر پھیلی ہے۔",
+        "hi": "नौशहरा की छावनी दरियाए काबुल के दाएँ किनारे पर, एक रेतीले मैदान पर फैली है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"colonial barracks, sepia\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ چھاؤنی انگریز دور میں بنی، اور پرانے گزیٹیئر میں بھی اس کا ذکر ملتا ہے۔",
+        "hi": "यह छावनी अंग्रेज़ दौर में बनी, और पुराने गज़ेटियर में भी इसका ज़िक्र मिलता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"neat cantonment buildings with lawns\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج بھی یہ ملک کی اہم چھاؤنیوں میں سے ایک ہے۔",
+        "hi": "आज भी यह मुल्क की अहम छावनियों में से एक है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "دو ہزار دس کا سیلاب",
+    "mood": "sad",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"flooded town streets with water, aerial\", \"people\": false, \"stamp\": \"2010\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار دس میں دریائے کابل میں بہت بڑا سیلاب آیا، اور نوشہرہ اس کی زد میں آنے والے شہروں میں تھا۔",
+        "hi": "दो हज़ार दस में दरियाए काबुल में बहुत बड़ा सैलाब आया, और नौशहरा उसकी ज़द में आने वाले शहरों में था।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "34.02,71.98",
+        "نوشہرہ",
+        "PAK",
+        "پشاور@34.01,71.58",
+        "مردان@34.20,72.04",
+        "اٹک@33.77,72.36"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ضلعی رپورٹ کے مطابق اس سیلاب میں ضلع کا تقریباً پینتالیس فیصد حصہ پانی میں ڈوب گیا تھا۔",
+        "hi": "एक ज़िलई रिपोर्ट के मुताबिक़ इस सैलाब में ज़िले का तक़रीबन पैंतालीस फ़ीसद हिस्सा पानी में डूब गया था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"rebuilt houses and market, people seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "لوگوں نے پھر سے اپنے گھر اور بازار بنائے۔",
+        "hi": "लोगों ने फिर से अपने घर और बाज़ार बनाए।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ نوشہرہ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"river at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جو دریا کے ساتھ جیتا ہے، اس کی مہربانی بھی دیکھتا ہے اور غصہ بھی۔",
+        "hi": "एक शहर जो दरिया के साथ जीता है, उसकी मेहरबानी भी देखता है और ग़ुस्सा भी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا نوشہرہ۔",
+        "hi": "यह था नौशहरा।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"GT road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 150,
+  "category": "Pakistan",
+  "words": 215,
+  "minutes": 1.7
+ },
  "31": {
   "title": "Okara ki Sair: Pehla Bijli Ghar aur Aalu ki Zameen | اوکاڑہ کی سیر: پہلا بجلی گھر اور آلو کی زمین",
   "title_ur": "اوکاڑہ کی سیر: پہلا بجلی گھر اور آلو کی زمین",
@@ -71717,6 +72018,298 @@
   "category": "Pakistan",
   "words": 279,
   "minutes": 2.2
+ },
+ "149": {
+  "title": "Thul ki Sair: Chawal ka Shehar | ٹھل کی سیر: چاول کا شہر",
+  "title_ur": "ٹھل کی سیر: چاول کا شہر",
+  "thumb_ur": "ٹھل",
+  "place": "Thul, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Thul (rice; agriculture 85%)",
+    "url": "https://en.wikipedia.org/wiki/Thul"
+   },
+   {
+    "name": "CityPopulation.de, Thul (1998–2023)",
+    "url": "https://citypopulation.de/en/pakistan/sindh/jacobabad/8050306__thul"
+   },
+   {
+    "name": "Wikipedia, Thul Tehsil (2023: 533,153; literacy 38.53%)",
+    "url": "https://en.wikipedia.org/wiki/Thul_Tehsil"
+   },
+   {
+    "name": "Wikipedia, Jacobabad District",
+    "url": "https://en.wikipedia.org/wiki/Jacobabad_District"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "چاول کا شہر",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"flooded rice paddies with green shoots, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دھان کی ہری بالیاں، پانی سے بھرے کھیت، اور دور تک پھیلی چاول کی ملیں۔",
+        "hi": "धान की हरी बालियाँ, पानी से भरे खेत, और दूर तक फैली चावल की मिलें।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"rice husking mill with sacks\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ سندھ کے ان شہروں میں سے ہے جن کی زندگی چاول سے چلتی ہے۔",
+        "hi": "यह सिंध के उन शहरों में से है जिनकी ज़िंदगी चावल से चलती है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town among rice fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے ٹھل کی سیر پر۔",
+        "hi": "आज हम चलेंगे ठुल की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "28.24,68.77",
+        "ٹھل",
+        "PAK",
+        "جیکب آباد@28.28,68.44",
+        "کندھکوٹ@28.24,69.18",
+        "شکارپور@27.96,68.64"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ٹھل سندھ کے ضلع جیکب آباد کا ایک شہر اور تعلقہ ہے۔",
+        "hi": "ठुल सिंध के ज़िले जैकबाबाद का एक शहर और तअल्लुक़ा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"88,554\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً اٹھاسی ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन अठासी हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "28.24,68.77",
+        "ٹھل",
+        "PAK",
+        "جیکب آباد@28.28,68.44",
+        "کندھکوٹ@28.24,69.18",
+        "شکارپور@27.96,68.64"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو اٹھانوے میں یہ صرف تقریباً انتیس ہزار تھی۔ یعنی پچیس سال میں تین گنا۔",
+        "hi": "उन्नीस सौ अट्ठानवे में यह सिर्फ़ तक़रीबन उनतीस हज़ार थी। यानी पच्चीस साल में तीन गुना।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages among rice fields, aerial\", \"people\": false, \"stamp\": \"533,153\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پورے تعلقے کی آبادی تقریباً پانچ لاکھ تینتیس ہزار ہے، جن میں سے تقریباً ستتر فیصد دیہات میں رہتے ہیں۔",
+        "hi": "और पूरे तअल्लुक़े की आबादी तक़रीबन पाँच लाख तैंतीस हज़ार है, जिनमें से तक़रीबन सतत्तर फ़ीसद देहात में रहते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "کھیتی ہی زندگی",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"farmers seen from far planting rice seedlings\", \"people\": true, \"stamp\": \"85%+\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق ٹھل کی پچاسی فیصد سے زیادہ آبادی کا تعلق کھیتی باڑی یا اس سے جڑے کاموں سے ہے۔",
+        "hi": "एक ज़रिये के मुताबिक़ ठुल की पचासी फ़ीसद से ज़्यादा आबादी का तअल्लुक़ खेती बाड़ी या उससे जुड़े कामों से है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"rice grains pouring from a machine, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور اسی ذریعے کے مطابق یہاں سندھ کی بڑی چاول کی صنعتوں میں سے ایک ہے۔",
+        "hi": "और उसी ज़रिये के मुताबिक़ यहाँ सिंध की बड़ी चावल की सनअतों में से एक है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"village school building with children seen from far\", \"people\": true, \"stamp\": \"38.5%\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "تعلقے میں پڑھے لکھے لوگوں کی شرح تقریباً اڑتیس فیصد ہے۔",
+        "hi": "तअल्लुक़े में पढ़े लिखे लोगों की शरह तक़रीबन अड़तीस फ़ीसद है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "گرمی اور پانی",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"heat haze over flat land\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، جیکب آباد کی سیر ہم پہلے کر چکے ہیں۔ سخت گرمی والا شہر۔ ٹھل بھی اسی گرم میدان کا حصہ ہے۔",
+        "hi": "याद रहे, जैकबाबाद की सैर हम पहले कर चुके हैं। सख़्त गर्मी वाला शहर। ठुल भी उसी गर्म मैदान का हिस्सा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"canal water flowing into rice fields\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں نہروں کا پانی ہی سب کچھ ہے۔ اسی سے دھان اگتا ہے، اور اسی سے شہر چلتا ہے۔",
+        "hi": "यहाँ नहरों का पानी ही सब कुछ है। उसी से धान उगता है, और उसी से शहर चलता है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ ٹھل",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"rice fields at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جو گرمی میں بھی ہرا رہتا ہے۔",
+        "hi": "एक शहर जो गर्मी में भी हरा रहता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا ٹھل۔",
+        "hi": "यह था ठुल।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"canal road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 149,
+  "category": "Pakistan",
+  "words": 215,
+  "minutes": 1.7
  },
  "111": {
   "title": "Toba Tek Singh ki Sair: Talaab aur Kahani | ٹوبہ ٹیک سنگھ کی سیر: تالاب اور کہانی",
