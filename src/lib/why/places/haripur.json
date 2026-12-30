@@ -1,0 +1,274 @@
+{
+ "title": "Haripur ki Sair: Hazara ka Purana Darul Hukumat | ہری پور کی سیر: ہزارہ کا پرانا دارالحکومت",
+ "title_ur": "ہری پور کی سیر: ہزارہ کا پرانا دارالحکومت",
+ "thumb_ur": "ہری پور",
+ "place": "Haripur, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Haripur, Pakistan (founding ~1822; capital till 1853; 2023: 91,915)",
+   "url": "https://en.wikipedia.org/wiki/Haripur,_Pakistan"
+  },
+  {
+   "name": "Wikipedia, Haripur District (district 1991/92; 2023; Khanpur Dam)",
+   "url": "https://en.wikipedia.org/wiki/Haripur_District"
+  },
+  {
+   "name": "Wikipedia, Tarbela Dam (Haripur District)",
+   "url": "https://en.wikipedia.org/wiki/Tarbela_Dam"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "ہزارہ کا پرانا دارالحکومت",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old town walls with green hills behind, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جو کبھی پورے ہزارہ کا دارالحکومت تھا۔ پھر ایک نیا شہر بنا، اور یہ پیچھے رہ گیا۔",
+       "hi": "एक शहर जो कभी पूरे हज़ारा का दारुलहुकूमत था। फिर एक नया शहर बना, और यह पीछे रह गया।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"huge earth-fill dam with a vast reservoir, aerial\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لیکن آج اسی کے ضلع میں دنیا کے سب سے بڑے مٹی کے ڈیموں میں سے ایک ہے۔",
+       "hi": "लेकिन आज उसी के ज़िले में दुनिया के सबसे बड़े मिट्टी के डैमों में से एक है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a city among green hills, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے ہری پور کی سیر پر۔",
+       "hi": "आज हम चलेंगे हरीपुर की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "33.99,72.93",
+       "ہری پور",
+       "PAK",
+       "ایبٹ آباد@34.15,73.21",
+       "تربیلا@34.09,72.70",
+       "خانپور@33.81,72.93"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ہری پور خیبر پختونخوا کے ہزارہ ڈویژن کا ایک شہر اور ضلع ہری پور کا صدر مقام ہے۔",
+       "hi": "हरीपुर ख़ैबर पख़्तूनख़्वा के हज़ारा डिवीज़न का एक शहर और ज़िला हरीपुर का सदर मक़ाम है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy city bazaar, people seen from far\", \"people\": true, \"stamp\": \"91,915\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً بانوے ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन बानवे हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among green hills, aerial\", \"people\": false, \"stamp\": \"~1.17 million\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پورے ضلع کی آبادی تقریباً گیارہ لاکھ ستر ہزار سے زیادہ۔",
+       "hi": "और पूरे ज़िले की आबादी तक़रीबन ग्यारह लाख सत्तर हज़ार से ज़्यादा।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ہری پور ہزارہ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old Sikh-era fortified town, painting style\", \"people\": false, \"stamp\": \"~1822\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ یہ شہر اٹھارہ سو بائیس کے آس پاس سکھ دور میں بسایا گیا، اور اس کا نام اسی دور کے ایک سکھ جرنیل کے نام پر رکھا گیا۔",
+       "hi": "कहा जाता है कि यह शहर अठारह सौ बाईस के आस पास सिख दौर में बसाया गया, और इसका नाम उसी दौर के एक सिख जरनैल के नाम पर रखा गया।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old colonial office building, sepia\", \"people\": false, \"label\": \"Haripur Hazara\", \"stamp\": \"1853\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کا سرکاری نام ہری پور ہزارہ تھا، اور یہ اٹھارہ سو ترپن تک ہزارہ کا دارالحکومت رہا۔",
+       "hi": "इसका सरकारी नाम हरीपुर हज़ारा था, और यह अठारह सौ तिरपन तक हज़ारा का दारुलहुकूमत रहा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "33.99,72.93",
+       "ہری پور",
+       "PAK",
+       "ایبٹ آباد@34.15,73.21",
+       "تربیلا@34.09,72.70",
+       "خانپور@33.81,72.93"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ایبٹ آباد نیا دارالحکومت بنا۔ اور ہری پور انیس سو اکانوے بانوے میں جا کر الگ ضلع بنا۔",
+       "hi": "फिर एबटाबाद नया दारुलहुकूमत बना। और हरीपुर उन्नीस सौ इक्यानवे बानवे में जा कर अलग ज़िला बना।"
+      },
+      {
+       "ur": "یاد رہے، ایبٹ آباد کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, एबटाबाद की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "تربیلا اور خانپور",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"huge dam spillway with roaring water\", \"people\": false, \"label\": \"Tarbela Dam\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دریائے سندھ پر بنا تربیلا ڈیم اسی ضلع میں ہے، جو ملک کو بجلی اور پانی دیتا ہے۔",
+       "hi": "दरियाए सिंध पर बना तरबेला डैम इसी ज़िले में है, जो मुल्क को बिजली और पानी देता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"blue lake among green hills with small boats seen from far\", \"people\": true, \"label\": \"Khanpur Dam\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور خانپور ڈیم کی نیلی جھیل، جہاں لوگ کشتی چلانے اور سیر کے لیے آتے ہیں۔",
+       "hi": "और ख़ानपुर डैम की नीली झील, जहाँ लोग कश्ती चलाने और सैर के लिए आते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ ہری پور",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"reservoir at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک پرانا دارالحکومت، جو آج ملک کے پانی کا رکھوالا ہے۔",
+       "hi": "एक पुराना दारुलहुकूमत, जो आज मुल्क के पानी का रखवाला है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"city at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا ہری پور۔",
+       "hi": "यह था हरीपुर।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hill road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
