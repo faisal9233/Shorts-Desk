@@ -47,5 +47,17 @@ for path in sorted(glob.glob(os.path.join(PLACES, "*.json"))):
         if h:
             bad += 1
             print(f"{os.path.basename(path)}: {h}: {t[:140]}")
+# Topic titles become YouTube titles, descriptions and tags. "Ad" here is the Arabic article ("Ad Dammam"), not
+# an era word. Titles outside Asia are listed as a reminder, to be renamed before their turn comes.
+TOPICS = os.path.join(PLACES, "..", "topics.json")
+CONTINENT = json.load(open(os.path.join(PLACES, "..", "..", "..", "..", "scripts", "why-continents.json"), encoding="utf-8"))
+for t in json.load(open(TOPICS, encoding="utf-8")):
+    h = [n for n in hits(t["title"]) if n not in ("ad", "bc")]
+    if not h: continue
+    if CONTINENT.get(t["category"]) == "Asia":
+        bad += 1
+        print(f"topic #{t['no']} {t['title']}: {h}")
+    else:
+        print(f"later (rename before its turn): topic #{t['no']} {t['title']}: {h}")
 print("names found:", bad)
 sys.exit(1 if bad else 0)

@@ -24,6 +24,9 @@ ORDER = ["Asia", "Europe", "Africa", "North America", "South America", "Oceania"
 FIRST = ["Pakpattan", "Lahore", "Karachi", "Islamabad", "Rawalpindi", "Peshawar", "Multan", "Faisalabad", "Quetta", "Hyderabad", "Gujranwala", "Sialkot", "Bahawalpur"]
 WPM = 125
 # Places Natural Earth does not list. Population: 2023 census, Pakistan Bureau of Statistics.
+# House rule: no prophet's name in any video, title or tag. These places keep their turn under the short name
+# that people there use too.
+SHOWN = {("Dera Ismail Khan", "Pakistan"): "D.I. Khan"}
 EXTRA = [{"name": "Pakpattan", "country": "Pakistan", "pop": 221280, "capital": False, "world": False, "lat": 30.344, "lon": 73.387}]
 
 
@@ -41,6 +44,7 @@ def topics():
         name, country = (p.get("nameascii") or p.get("name") or "").strip(), (p.get("adm0name") or "").strip()
         if not name or not country or (name, country) in seen: continue
         seen.add((name, country))
+        name = SHOWN.get((name, country), name)
         rows.append({"name": name, "country": country, "pop": p.get("pop_max") or 0,
                      "capital": bool(p.get("adm0cap")), "world": bool(p.get("worldcity") or p.get("megacity")),
                      "lat": round(p["latitude"], 3), "lon": round(p["longitude"], 3)})
