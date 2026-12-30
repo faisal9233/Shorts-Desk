@@ -1,0 +1,340 @@
+{
+ "title": "Tando Adam ki Sair: Khaddiyon ka Shehar | ٹنڈو آدم کی سیر: کھڈیوں کا شہر",
+ "title_ur": "ٹنڈو آدم کی سیر: کھڈیوں کا شہر",
+ "thumb_ur": "ٹنڈو آدم: پاور لومز",
+ "place": "Tando Adam, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Tando Adam Khan (2023: 174,291; power looms; industries)",
+   "url": "https://en.wikipedia.org/wiki/Tando_Adam_Khan"
+  },
+  {
+   "name": "Graana, Tando Adam Khan: history, culture, and progress (1795; Tando meaning)",
+   "url": "https://www.graana.com/blog/tando-adam-khan-history-culture-and-progress"
+  },
+  {
+   "name": "Wikipedia, Sanghar District",
+   "url": "https://en.wikipedia.org/wiki/Sanghar_District"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "کھڈیوں کی آواز",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rows of power looms weaving cloth in a workshop, warm light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دن رات ایک ہی آواز۔ کھٹ کھٹ کھٹ۔ سینکڑوں پاور لومز ایک ساتھ کپڑا بُن رہی ہیں۔",
+       "hi": "दिन रात एक ही आवाज़। खट खट खट। सैंकड़ों पावर लूम्स एक साथ कपड़ा बुन रही हैं।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rolls of fresh cloth stacked in a warehouse\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ شہر پاکستان کے سب سے بڑے پاور لوم مراکز میں سے ایک ہے۔",
+       "hi": "यह शहर पाकिस्तान के सबसे बड़े पावर लूम मराकिज़ में से एक है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a sindhi town among cotton fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے ٹنڈو آدم کی سیر پر۔",
+       "hi": "आज हम चलेंगे टंडो आदम की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "25.76,68.66",
+       "ٹنڈو آدم",
+       "PAK",
+       "سانگھڑ@26.05,68.95",
+       "حیدرآباد@25.40,68.37",
+       "نواب شاہ@26.24,68.41"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ٹنڈو آدم سندھ کے ضلع سانگھڑ کا ایک شہر اور تعلقہ ہے۔",
+       "hi": "टंडो आदम सिंध के ज़िले साँघड़ का एक शहर और तअल्लुक़ा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar with cloth shops, people seen from far\", \"people\": true, \"stamp\": \"174,291\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ چوہتر ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख चौहत्तर हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "25.76,68.66",
+       "ٹنڈو آدم",
+       "PAK",
+       "سانگھڑ@26.05,68.95",
+       "حیدرآباد@25.40,68.37",
+       "نواب شاہ@26.24,68.41"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سترہ میں یہ تقریباً ایک لاکھ باون ہزار تھی۔",
+       "hi": "दो हज़ार सत्रह में यह तक़रीबन एक लाख बावन हज़ार थी।"
+      },
+      {
+       "ur": "انیس سو پچپن تک یہ نواب شاہ ضلع کا حصہ تھا، پھر سانگھڑ ضلع میں شامل ہوا۔",
+       "hi": "उन्नीस सौ पचपन तक यह नवाबशाह ज़िले का हिस्सा था, फिर साँघड़ ज़िले में शामिल हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cotton fields meeting desert dunes\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، سانگھڑ ضلع کے سنجھورو کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, साँघड़ ज़िले के संझोरो की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ٹنڈو کا مطلب",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "25.76,68.66",
+       "ٹنڈو آدم",
+       "PAK",
+       "سانگھڑ@26.05,68.95",
+       "حیدرآباد@25.40,68.37",
+       "نواب شاہ@26.24,68.41"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سندھ میں بہت سے شہروں کے نام ٹنڈو سے شروع ہوتے ہیں۔ ٹنڈو الہ یار، ٹنڈو باگو، ٹنڈو آدم۔",
+       "hi": "सिंध में बहुत से शहरों के नाम टंडो से शुरू होते हैं। टंडो अल्लाह यार, टंडो बागो, टंडो आदम।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old camp with tents and horses, painting style\", \"people\": false, \"label\": \"ٹنڈو = چھاؤنی\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے کے مطابق ٹنڈو بلوچی زبان کا لفظ ہے، جس کا مطلب ہے چھاؤنی یا ٹھکانہ۔",
+       "hi": "एक ज़रिये के मुताबिक़ टंडो बलूची ज़बान का लफ़्ज़ है, जिसका मतलब है छावनी या ठिकाना।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old domed mausoleum in a sindhi town, afternoon light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ شہر ایک مری بلوچ سردار نے بسایا تھا، اور اسی کے نام سے پہچانا جاتا ہے۔",
+       "hi": "यह शहर एक मरी बलूच सरदार ने बसाया था, और उसी के नाम से पहचाना जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "25.76,68.66",
+       "ٹنڈو آدم",
+       "PAK",
+       "سانگھڑ@26.05,68.95",
+       "حیدرآباد@25.40,68.37",
+       "نواب شاہ@26.24,68.41"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "قیام کے سال پر ذرائع میں فرق ہے۔ ایک ذریعہ سترہ سو پچانوے بتاتا ہے۔",
+       "hi": "क़याम के साल पर ज़राए में फ़र्क़ है। एक ज़रिया सत्रह सौ पचानवे बताता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کپڑا اور کپاس",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cloth traders seen from far measuring fabric in a market\", \"people\": true, \"label\": \"Power looms\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ٹنڈو آدم کی معیشت کپڑے پر چلتی ہے۔ یہاں کپڑا بُنا بھی جاتا ہے اور بیچا بھی۔",
+       "hi": "टंडो आदम की मईशत कपड़े पर चलती है। यहाँ कपड़ा बुना भी जाता है और बेचा भी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cotton ginning factory with heaps of white cotton\", \"people\": false, \"stamp\": \"20+\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آس پاس کے کھیتوں میں کپاس اگتی ہے، اور ایک ذریعے کے مطابق یہاں بیس سے زیادہ جننگ فیکٹریاں ہیں۔",
+       "hi": "आस पास के खेतों में कपास उगती है, और एक ज़रिये के मुताबिक़ यहाँ बीस से ज़्यादा जिनिंग फ़ैक्ट्रियाँ हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small factory building with workers seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کے علاوہ یہاں دوائیں، پھلوں کے جوس اور کاغذ کی چیزیں بنانے کے کارخانے بھی ہیں۔",
+       "hi": "इसके अलावा यहाँ दवाएँ, फलों के जूस और काग़ज़ की चीज़ें बनाने के कारख़ाने भी हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cotton thread spools on a loom, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کھیت سے کپاس، فیکٹری میں دھاگہ، اور کھڈی پر کپڑا۔ پوری کہانی ایک ہی شہر میں۔",
+       "hi": "खेत से कपास, फ़ैक्ट्री में धागा, और खड्डी पर कपड़ा। पूरी कहानी एक ही शहर में।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ ٹنڈو آدم",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cotton field at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جو ایک سردار کی چھاؤنی سے شروع ہوا، اور آج کھڈیوں کی آواز سے پہچانا جاتا ہے۔",
+       "hi": "एक शहर जो एक सरदार की छावनी से शुरू हुआ, और आज खड्डियों की आवाज़ से पहचाना जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا ٹنڈو آدم۔",
+       "hi": "यह था टंडो आदम।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"canal road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
