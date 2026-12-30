@@ -227,13 +227,13 @@
      "visual": {
       "kind": "cine",
       "args": [
-       "[{\"prompt\": \"date palms beside wheat fields\", \"people\": false}]"
+       "[{\"prompt\": \"wheat fields beside a canal\", \"people\": false}]"
       ]
      },
      "lines": [
       {
-       "ur": "یہاں کھجور، گندم اور کپاس کی کاشت ہوتی ہے، اور شہر آس پاس کے گاؤں کی منڈی ہے۔",
-       "hi": "यहाँ खजूर, गेहूँ और कपास की काश्त होती है, और शहर आस पास के गाँव की मंडी है।"
+       "ur": "یہاں گندم اور کپاس کی کاشت ہوتی ہے، اور شہر آس پاس کے گاؤں کی منڈی ہے۔",
+       "hi": "यहाँ गेहूँ और कपास की काश्त होती है, और शहर आस पास के गाँव की मंडी है।"
       }
      ]
     },
@@ -261,7 +261,7 @@
      "visual": {
       "kind": "cine",
       "args": [
-       "[{\"prompt\": \"town at sunset with palms\", \"people\": false}]"
+       "[{\"prompt\": \"town at sunset with fields\", \"people\": false}]"
       ]
      },
      "lines": [
