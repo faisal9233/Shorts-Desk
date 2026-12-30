@@ -7986,6 +7986,353 @@
   "words": 329,
   "minutes": 2.6
  },
+ "73": {
+  "title": "Dajal ki Sair: Paharon ka Daman | داجل کی سیر: پہاڑوں کا دامن",
+  "title_ur": "داجل کی سیر: پہاڑوں کا دامن",
+  "thumb_ur": "داجل",
+  "place": "Dajal, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Dajal Tehsil (Khan of Kalat until 1827; crops; Dajal canal; Marri)",
+    "url": "https://en.wikipedia.org/wiki/Dajal_Tehsil"
+   },
+   {
+    "name": "CityPopulation.de, Dajal (1998–2023)",
+    "url": "https://citypopulation.de/en/pakistan/punjab/rajanpur/7270302__dājal/"
+   },
+   {
+    "name": "Pakistan Bureau of Statistics, 2017 census, Rajanpur",
+    "url": "https://www.pbs.gov.pk/sites/default/files/population/2017/results/06825.pdf"
+   },
+   {
+    "name": "Wikipedia, Dajal cattle",
+    "url": "https://en.wikipedia.org/wiki/Dajal_cattle"
+   },
+   {
+    "name": "Wikipedia, Rajanpur District",
+    "url": "https://en.wikipedia.org/wiki/Rajanpur_District"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "پہاڑوں کے دامن میں",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"flat green plains ending at brown mountains, wide shot, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پنجاب کے جنوب مغربی کونے میں، جہاں میدان ختم ہو کر پہاڑ شروع ہوتے ہیں، ایک قصبہ ہے۔",
+        "hi": "पंजाब के दक्षिण पच्छिमी कोने में, जहाँ मैदान ख़त्म हो कर पहाड़ शुरू होते हैं, एक क़स्बा है।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"strong white cattle grazing in a field\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس قصبے کے نام پر گائے کی ایک نسل بھی ہے۔",
+        "hi": "इस क़स्बे के नाम पर गाय की एक नस्ल भी है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town with new houses at its edges, aerial\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور چھ سال میں اس کی آبادی تقریباً دوگنی ہو گئی۔",
+        "hi": "और छह साल में इसकी आबादी तक़रीबन दोगुनी हो गई।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a small town with mountains in the background, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے داجل کی سیر پر۔",
+        "hi": "आज हम चलेंगे दाजल की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.56,70.38",
+        "داجل",
+        "PAK",
+        "راجن پور@29.10,70.33",
+        "ڈیرہ غازی خان@30.05,70.63",
+        "جام پور@29.64,70.60"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "داجل پنجاب کے ضلع راجن پور میں تحصیل داجل کا صدر مقام ہے۔",
+        "hi": "दाजल पंजाब के ज़िले राजनपुर में तहसील दाजल का सदर मक़ाम है।"
+       },
+       {
+        "ur": "یہ بلوچستان کی سرحد کے قریب ہے، اور پہاڑ یہاں سے صرف چند کلومیٹر دور ہیں۔",
+        "hi": "यह बलूचिस्तान की सरहद के क़रीब है, और पहाड़ यहाँ से सिर्फ़ चंद किलोमीटर दूर हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town bazaar with shops, people seen from far\", \"people\": true, \"stamp\": \"2017: 22,244\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار سترہ کی مردم شماری میں اس کی آبادی تقریباً بائیس ہزار تھی۔",
+        "hi": "दो हज़ार सत्रह की मर्दुम शुमारी में इसकी आबादी तक़रीबन बाईस हज़ार थी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town street with motorbikes and carts\", \"people\": true, \"stamp\": \"2023: ~40,666\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور ایک ذریعے کے مطابق دو ہزار تئیس میں یہ تقریباً چالیس ہزار سات سو ہو گئی۔",
+        "hi": "और एक ज़रिये के मुताबिक़ दो हज़ार तेईस में यह तक़रीबन चालीस हज़ार सात सौ हो गई।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.56,70.38",
+        "داجل",
+        "PAK",
+        "راجن پور@29.10,70.33",
+        "ڈیرہ غازی خان@30.05,70.63",
+        "جام پور@29.64,70.60"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو اٹھانوے میں یہ تقریباً پندرہ ہزار تھی۔",
+        "hi": "उन्नीस सौ अट्ठानवे में यह तक़रीबन पंद्रह हज़ार थी।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "پرانی کہانی",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small mud village at the foot of mountains, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک روایت کے مطابق داجل شروع میں ایک چھوٹا سا گاؤں تھا، اور وقت کے ساتھ اس کا نام بدلتے بدلتے داجل بن گیا۔",
+        "hi": "एक रिवायत के मुताबिक़ दाजल शुरू में एक छोटा सा गाँव था, और वक़्त के साथ इसका नाम बदलते बदलते दाजल बन गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old stone fort in dry mountain land, painting style\", \"people\": false, \"stamp\": \"1827\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کہا جاتا ہے کہ اٹھارہ سو ستائیس تک یہ علاقہ خان آف قلات کے پاس تھا۔",
+        "hi": "कहा जाता है कि अठारह सौ सत्ताईस तक यह इलाक़ा ख़ान ऑफ़ क़लात के पास था।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.56,70.38",
+        "داجل",
+        "PAK",
+        "راجن پور@29.10,70.33",
+        "ڈیرہ غازی خان@30.05,70.63",
+        "جام پور@29.64,70.60"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یعنی بلوچستان سے اس کا رشتہ صرف سرحد کا نہیں، تاریخ کا بھی ہے۔",
+        "hi": "यानी बलूचिस्तान से इसका रिश्ता सिर्फ़ सरहद का नहीं, तारीख़ का भी है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "کھیت اور مویشی",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"date palms beside a cotton field, golden light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "داجل کی زمین زرخیز ہے۔ یہاں کپاس، گندم، سبزیاں، آم اور کھجور اگتے ہیں۔",
+        "hi": "दाजल की ज़मीन ज़रख़ेज़ है। यहाँ कपास, गेहूँ, सब्ज़ियाँ, आम और खजूर उगते हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"barrage gates on a wide river releasing water\", \"people\": false, \"label\": \"تونسہ بیراج\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کھیتوں کو پانی داجل نہر سے ملتا ہے، جو دریائے سندھ پر تونسہ بیراج سے نکلتی ہے۔",
+        "hi": "खेतों को पानी दाजल नहर से मिलता है, जो दरियाए सिंध पर तौंसा बैराज से निकलती है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"white cattle pulling a cart in a village, warm light\", \"people\": false, \"label\": \"Dajal cattle\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور یہاں کی پہچان دجل نسل کی گائے بھی ہے، جو مضبوط اور محنتی جانور مانی جاتی ہے۔",
+        "hi": "और यहाँ की पहचान दाजल नस्ल की गाय भी है, जो मज़बूत और मेहनती जानवर मानी जाती है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountain road climbing to a cool green plateau\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گرمیوں میں یہاں کے لوگ ٹھنڈک کے لیے پہاڑوں پر ماڑی کے ہل سٹیشن جاتے ہیں۔",
+        "hi": "गर्मियों में यहाँ के लोग ठंडक के लिए पहाड़ों पर माड़ी के हिल स्टेशन जाते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ داجل",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountains at sunset over fields\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک قصبہ جو پہاڑوں کے دامن میں بسا ہے، اور جس کی پہچان اس کے کھیت اور مویشی ہیں۔",
+        "hi": "एक क़स्बा जो पहाड़ों के दामन में बसा है, और जिसकी पहचान इसके खेत और मवेशी हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا داجل۔",
+        "hi": "यह था दाजल।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"road toward mountains at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 73,
+  "category": "Pakistan",
+  "words": 269,
+  "minutes": 2.2
+ },
  "28": {
   "title": "Dera Ghazi Khan ki Sair: Darya aur Pahar ke Beech | ڈیرہ غازی خان کی سیر: دریا اور پہاڑ کے بیچ",
   "title_ur": "ڈیرہ غازی خان کی سیر: دریا اور پہاڑ کے بیچ",
