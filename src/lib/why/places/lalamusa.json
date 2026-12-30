@@ -1,0 +1,283 @@
+{
+ "title": "Lala Musa ki Sair: Rail ka Junction | لالہ موسیٰ کی سیر: ریل کا جنکشن",
+ "title_ur": "لالہ موسیٰ کی سیر: ریل کا جنکشن",
+ "thumb_ur": "لالہ موسیٰ",
+ "place": "Lala Musa, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Lala Musa Junction railway station (1873; junction 1880)",
+   "url": "https://en.wikipedia.org/wiki/Lala_Musa_Junction_railway_station"
+  },
+  {
+   "name": "Wikipedia, Lalamusa",
+   "url": "https://en.wikipedia.org/wiki/Lalamusa"
+  },
+  {
+   "name": "CityPopulation.de, Lala Musa (2017–2023)",
+   "url": "https://www.citypopulation.de/en/pakistan/punjab/gujrat/7090214__lalamusa"
+  },
+  {
+   "name": "Travel My Pakistan, Lalamusa (railway 1887)",
+   "url": "https://www.travelmypakistan.com/?p=2067"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "ریل کا جنکشن",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"railway tracks splitting at a junction, morning mist\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ریل کی پٹریاں جو ایک جگہ آ کر دو راستوں میں بٹ جاتی ہیں۔ ایک لاہور پشاور کی طرف، دوسری سرگودھا کی طرف۔",
+       "hi": "रेल की पटरियाँ जो एक जगह आ कर दो रास्तों में बंट जाती हैं। एक लाहौर पेशावर की तरफ़, दूसरी सरगोधा की तरफ़।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old railway station building with platform\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس جنکشن کے ساتھ ایک شہر بڑا ہوا۔",
+       "hi": "इस जंक्शन के साथ एक शहर बड़ा हुआ।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town around a railway junction, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے لالہ موسیٰ کی سیر پر۔",
+       "hi": "आज हम चलेंगे लाला मूसा की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.70,73.96",
+       "لالہ موسیٰ",
+       "PAK",
+       "گجرات@32.57,74.08",
+       "کھاریاں@32.81,73.86",
+       "منڈی بہاؤالدین@32.59,73.49"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لالہ موسیٰ پنجاب کے ضلع گجرات کا ایک شہر ہے۔",
+       "hi": "लाला मूसा पंजाब के ज़िले गुजरात का एक शहर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"121,036\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً ایک لاکھ اکیس ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन एक लाख इक्कीस हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.70,73.96",
+       "لالہ موسیٰ",
+       "PAK",
+       "گجرات@32.57,74.08",
+       "کھاریاں@32.81,73.86",
+       "منڈی بہاؤالدین@32.59,73.49"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سترہ میں یہ تقریباً ساڑھے اکانوے ہزار تھی۔",
+       "hi": "दो हज़ार सत्रह में यह तक़रीबन साढ़े इक्यानवे हज़ार थी।"
+      },
+      {
+       "ur": "یاد رہے، گجرات ضلع کے کھاریاں، ڈنگہ اور کنجاہ کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, गुजरात ज़िले के खारियाँ, डिंगा और कुंजाह की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "لالہ موسیٰ جنکشن",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"steam locomotive at an old station, sepia\", \"people\": false, \"stamp\": \"1873 · 1880\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ویکیپیڈیا کے مطابق یہاں کا ریلوے اسٹیشن اٹھارہ سو تہتر میں کھلا، اور اٹھارہ سو اسی میں جنکشن بنا۔",
+       "hi": "विकिपीडिया के मुताबिक़ यहाँ का रेलवे स्टेशन अठारह सौ तिहत्तर में खुला, और अठारह सौ अस्सी में जंक्शन बना।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old railway map, sepia\", \"people\": false, \"label\": \"1887?\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک اور ذریعہ ریلوے لائن کا سال اٹھارہ سو ستاسی بتاتا ہے۔",
+       "hi": "एक और ज़रिया रेलवे लाइन का साल अठारह सौ सत्तासी बताता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.70,73.96",
+       "لالہ موسیٰ",
+       "PAK",
+       "گجرات@32.57,74.08",
+       "کھاریاں@32.81,73.86",
+       "منڈی بہاؤالدین@32.59,73.49"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں سے ایک شاخ لائن نکلتی ہے، جو منڈی بہاؤالدین، ملکوال، سرگودھا اور جھنگ سے ہوتی ہوئی شورکوٹ تک جاتی ہے۔",
+       "hi": "यहाँ से एक शाख़ लाइन निकलती है, जो मंडी बहाउद्दीन, मलकवाल, सरगोधा और झंग से होती हुई शोरकोट तक जाती है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "جی ٹی روڈ کا شہر",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy GT road with shops, people seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ریل کے ساتھ ساتھ جی ٹی روڈ بھی یہاں سے گزرتی ہے، اس لیے بازار ہمیشہ مصروف رہتے ہیں۔",
+       "hi": "रेल के साथ साथ जी टी रोड भी यहाँ से गुज़रती है, इसलिए बाज़ार हमेशा मसरूफ़ रहते हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rice fields near a railway line\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آس پاس کے دیہات میں گندم اور چاول اگتے ہیں۔",
+       "hi": "आस पास के देहात में गेहूँ और चावल उगते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ لالہ موسیٰ",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"railway junction at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جہاں راستے ملتے ہیں، اور الگ ہوتے ہیں۔",
+       "hi": "एक शहर जहाँ रास्ते मिलते हैं, और अलग होते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا لالہ موسیٰ۔",
+       "hi": "यह था लाला मूसा।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"train leaving at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
