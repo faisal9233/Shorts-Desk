@@ -1,0 +1,292 @@
+{
+ "title": "Sangla Hill ki Sair: Maidan mein Pahari | سانگلہ ہل کی سیر: میدان میں پہاڑی",
+ "title_ur": "سانگلہ ہل کی سیر: میدان میں پہاڑی",
+ "thumb_ur": "سانگلہ ہل",
+ "place": "Sangla Hill, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Sangla Hill (103 km Lahore; 47 km Faisalabad; 2023: 103,709)",
+   "url": "https://en.wikipedia.org/wiki/Sangla_Hill"
+  },
+  {
+   "name": "Wikipedia, Sangla Hill Tehsil (2023: 269,993)",
+   "url": "https://en.wikipedia.org/wiki/Sangla_Hill_Tehsil"
+  },
+  {
+   "name": "CityPopulation.de, Sangla Hill (1998–2023)",
+   "url": "https://citypopulation.de/en/pakistan/punjab/nankana_sahib/7360201__sāngla_hill"
+  },
+  {
+   "name": "Wikipedia, Sangala (ancient city; identification debated)",
+   "url": "https://en.wikipedia.org/wiki/Sangala"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "میدان میں پہاڑی",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small rocky hill rising from flat green farmland, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پنجاب کے ہموار میدان میں دور تک کھیت ہی کھیت۔ اور اچانک، بیچ میں ایک چھوٹی سی چٹانی پہاڑی۔",
+       "hi": "पंजाब के हमवार मैदान में दूर तक खेत ही खेत। और अचानक, बीच में एक छोटी सी चट्टानी पहाड़ी।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rocky hill with a town at its foot\", \"people\": false, \"label\": \"Hill\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس شہر کا نام اسی پہاڑی سے ہے۔",
+       "hi": "इस शहर का नाम इसी पहाड़ी से है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town beside a small hill, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے سانگلہ ہل کی سیر پر۔",
+       "hi": "आज हम चलेंगे सांगला हिल की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.71,73.38",
+       "سانگلہ ہل",
+       "PAK",
+       "فیصل آباد@31.42,73.08",
+       "ننکانہ صاحب@31.45,73.71",
+       "شاہ کوٹ@31.57,73.48"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سانگلہ ہل پنجاب کے ضلع ننکانہ صاحب کی ایک تحصیل اور شہر ہے۔",
+       "hi": "सांगला हिल पंजाब के ज़िले ननकाना साहिब की एक तहसील और शहर है।"
+      },
+      {
+       "ur": "یہ لاہور سے تقریباً ایک سو تین کلومیٹر، اور فیصل آباد سے تقریباً سینتالیس کلومیٹر دور ہے۔",
+       "hi": "यह लाहौर से तक़रीबन एक सौ तीन किलोमीटर, और फ़ैसलाबाद से तक़रीबन सैंतालीस किलोमीटर दूर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"103,709\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ چار ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख चार हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.71,73.38",
+       "سانگلہ ہل",
+       "PAK",
+       "فیصل آباد@31.42,73.08",
+       "ننکانہ صاحب@31.45,73.71",
+       "شاہ کوٹ@31.57,73.48"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سترہ میں یہ صرف تقریباً اکسٹھ ہزار تھی۔",
+       "hi": "दो हज़ार सत्रह में यह सिर्फ़ तक़रीबन इकसठ हज़ार थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"white gurdwara domes\", \"people\": false, \"stamp\": \"2005\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، ننکانہ صاحب کی سیر ہم پہلے کر چکے ہیں۔ دو ہزار پانچ تک دونوں شیخوپورہ ضلع کا حصہ تھے۔",
+       "hi": "याद रहे, ननकाना साहिब की सैर हम पहले कर चुके हैं। दो हज़ार पाँच तक दोनों शेख़ूपुरा ज़िले का हिस्सा थे।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "سکندر اور سانگلہ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient army camp seen from far near a rocky hill, painting style\", \"people\": false, \"stamp\": \"~2,300 سال\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تقریباً تئیس سو سال پہلے سکندر اعظم کی فوج پنجاب سے گزری، اور اس نے سانگلہ نام کے ایک شہر کا محاصرہ کیا۔",
+       "hi": "तक़रीबन तेईस सौ साल पहले सिकंदर ए आज़म की फ़ौज पंजाब से गुज़री, और उसने सांगला नाम के एक शहर का मुहासरा किया।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old map with question marks over a hill, sepia\", \"people\": false, \"label\": \"سانگلہ؟\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کچھ مورخین کا خیال ہے کہ وہ پرانا سانگلہ یہی جگہ تھی، لیکن اس بات پر اتفاق نہیں۔",
+       "hi": "कुछ मुअर्रिख़ीन का ख़याल है कि वह पुराना सांगला यही जगह थी, लेकिन इस बात पर इत्तिफ़ाक़ नहीं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rocky hill at sunset over plains\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جو بھی ہو، یہ پہاڑی صدیوں سے اس میدان میں ایک نشانی کی طرح کھڑی ہے۔",
+       "hi": "जो भी हो, यह पहाड़ी सदियों से इस मैदान में एक निशानी की तरह खड़ी है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کھیتوں کا مرکز",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among green fields, aerial\", \"people\": false, \"stamp\": \"269,993\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پوری تحصیل کی آبادی تقریباً دو لاکھ ستر ہزار ہے، اور ان میں سے تقریباً باسٹھ فیصد دیہات میں رہتے ہیں۔",
+       "hi": "पूरी तहसील की आबादी तक़रीबन दो लाख सत्तर हज़ार है, और इनमें से तक़रीबन बासठ फ़ीसद देहात में रहते हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"grain market with trolleys, people seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آس پاس کے کھیتوں میں گندم، گنا اور چاول اگتا ہے، اور شہر ان کی منڈی ہے۔",
+       "hi": "आस पास के खेतों में गेहूँ, गन्ना और चावल उगता है, और शहर इनकी मंडी है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ سانگلہ ہل",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hill and town at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جو میدان کی واحد پہاڑی کے دامن میں بسا ہے، اور جس کے ساتھ ایک پرانی کہانی جڑی ہے۔",
+       "hi": "एक शहर जो मैदान की वाहिद पहाड़ी के दामन में बसा है, और जिसके साथ एक पुरानी कहानी जुड़ी है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا سانگلہ ہل۔",
+       "hi": "यह था सांगला हिल।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
