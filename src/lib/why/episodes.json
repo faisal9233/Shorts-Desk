@@ -1453,6 +1453,368 @@
   "words": 550,
   "minutes": 4.4
  },
+ "62": {
+  "title": "Bahawalnagar ki Sair: Nawab ka Shehar | بہاولنگر کی سیر: نواب کا شہر",
+  "title_ur": "بہاولنگر کی سیر: نواب کا شہر",
+  "thumb_ur": "بہاولنگر",
+  "place": "Bahawalnagar, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Bahawalnagar (Rojhanwali; 1904; 2023: 241,873; Sutlej)",
+    "url": "https://en.wikipedia.org/wiki/Bahawalnagar"
+   },
+   {
+    "name": "Wikipedia, Bahawalnagar District (2023: 3,550,342)",
+    "url": "https://en.wikipedia.org/wiki/Bahawalnagar_District"
+   },
+   {
+    "name": "District Government Bahawalnagar, Our history (1723–1947)",
+    "url": "https://bahawalnagar.punjab.gov.pk/node/68"
+   },
+   {
+    "name": "Pride of Pakistan, Bahawalnagar was originally known as Rojhanwali",
+    "url": "https://www.prideofpakistan.com/pakistan-city-details/Do-you-know-Bahawalnagar-was-originally-known-as-Rojhanwali/30"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "روجھاں والی",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small old railway station in dry desert land, sepia photograph look\", \"people\": false, \"label\": \"روجھاں والی\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اٹھارہ سو چورانوے کے آس پاس صحرا کے کنارے ایک ریلوے سٹیشن کھلا۔ نام تھا، روجھاں والی۔",
+        "hi": "अठारह सौ चौरानवे के आस पास सहरा के किनारे एक रेलवे स्टेशन खुला। नाम था, रोझाँ वाली।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"tiny village of mud houses at the edge of sand dunes\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آس پاس ایک چھوٹی سی بستی تھی، اور سامنے دور تک ریت۔",
+        "hi": "आस पास एक छोटी सी बस्ती थी, और सामने दूर तक रेत।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"royal procession with camels arriving at a desert town, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ایک دن ایک نواب یہاں آیا، اور اس بستی کا نام ہمیشہ کے لیے بدل گیا۔",
+        "hi": "फिर एक दिन एक नवाब यहाँ आया, और इस बस्ती का नाम हमेशा के लिए बदल गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town between green fields and desert, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے بہاولنگر کی سیر پر۔",
+        "hi": "आज हम चलेंगे बहावलनगर की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.99,73.25",
+        "بہاولنگر",
+        "PAK",
+        "بہاولپور@29.39,71.68",
+        "فورٹ عباس@29.19,72.85",
+        "پاکپتن@30.34,73.39"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بہاولنگر جنوبی پنجاب میں ضلع بہاولنگر کا صدر مقام ہے، بھارت کی سرحد کے قریب۔",
+        "hi": "बहावलनगर दक्षिणी पंजाब में ज़िला बहावलनगर का सदर मक़ाम है, भारत की सरहद के क़रीब।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"wide river with sandbanks and fields, morning haze\", \"people\": false, \"label\": \"دریائے ستلج\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دریائے ستلج شہر کے شمال میں تقریباً چھ میل کے فاصلے سے گزرتا ہے۔",
+        "hi": "दरियाए सतलज शहर के उत्तर में तक़रीबन छह मील के फ़ासले से गुज़रता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar with shops and rickshaws, people seen from far\", \"people\": true, \"stamp\": \"241,873\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً دو لاکھ بیالیس ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन दो लाख बयालीस हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages and fields stretching to the horizon, aerial\", \"people\": false, \"stamp\": \"3,550,342\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پورے ضلع کی آبادی پینتیس لاکھ سے زیادہ ہے۔",
+        "hi": "और पूरे ज़िले की आबादी पैंतीस लाख से ज़्यादा है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "نواب کا نام",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"nawab in royal attire seen from far on a decorated balcony, painting style\", \"people\": false, \"stamp\": \"1904\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ریاست بہاولپور کے نواب بہاول خان پنجم انیس سو چار میں یہاں آئے۔",
+        "hi": "रियासत बहावलपुर के नवाब बहावल ख़ान पंजुम उन्नीस सौ चार में यहाँ आए।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"crowd seen from far welcoming a royal guest with garlands, painting style\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک روایت کے مطابق لوگوں نے نواب سے اجازت مانگی کہ شہر کا نام ان کے نام پر رکھ دیا جائے، اور انہوں نے مان لیا۔",
+        "hi": "एक रिवायत के मुताबिक़ लोगों ने नवाब से इजाज़त माँगी कि शहर का नाम उनके नाम पर रख दिया जाए, और उन्होंने मान लिया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old station signboard being changed, sepia close up\", \"people\": false, \"label\": \"بہاول + نگر\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یوں روجھاں والی بن گیا بہاولنگر، یعنی بہاول کا شہر۔",
+        "hi": "यूँ रोझाँ वाली बन गया बहावलनगर, यानी बहावल का शहर।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"steam train at a junction station, sepia\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ریلوے سٹیشن کا نام بھی بدلا اور یہ بہاولنگر جنکشن کہلایا۔ اس کی تاریخ پر ذرائع میں تھوڑا فرق ہے۔",
+        "hi": "रेलवे स्टेशन का नाम भी बदला और यह बहावलनगर जंक्शन कहलाया। इसकी तारीख़ पर ज़राए में थोड़ा फ़र्क़ है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.99,73.25",
+        "بہاولنگر",
+        "PAK",
+        "بہاولپور@29.39,71.68",
+        "فورٹ عباس@29.19,72.85",
+        "پاکپتن@30.34,73.39"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ضلع کی سرکاری ویب سائٹ کے مطابق سترہ سو تئیس سے انیس سو سینتالیس تک یہ علاقہ ریاست بہاولپور کا حصہ رہا۔",
+        "hi": "ज़िले की सरकारी वेबसाइट के मुताबिक़ सत्रह सौ तेईस से उन्नीस सौ सैंतालीस तक यह इलाक़ा रियासत बहावलपुर का हिस्सा रहा।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ریت اور نہریں",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"camels walking across golden sand dunes at sunset\", \"people\": false, \"label\": \"چولستان\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ضلع کا ایک حصہ چولستان کے صحرا میں ہے، جہاں ریت کے ٹیلے اور اونٹ نظر آتے ہیں۔",
+        "hi": "ज़िले का एक हिस्सा चोलिस्तान के सहरा में है, जहाँ रेत के टीले और ऊँट नज़र आते हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"canal flowing between green fields, aerial\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دوسری طرف ستلج کی نہروں نے زمین کو ہرا بھرا کر دیا ہے۔",
+        "hi": "दूसरी तरफ़ सतलज की नहरों ने ज़मीन को हरा भरा कर दिया है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"wheat field and cotton field side by side, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کے زیادہ تر لوگ کھیتی باڑی سے جڑے ہیں، اور گندم اور کپاس یہاں کی بڑی فصلیں ہیں۔",
+        "hi": "यहाँ के ज़्यादा तर लोग खेती बाड़ी से जुड़े हैं, और गेहूँ और कपास यहाँ की बड़ी फ़सलें हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"line where green fields meet sand dunes, aerial\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ہی ضلع میں صحرا اور سبزہ، دونوں ساتھ ساتھ۔",
+        "hi": "एक ही ज़िले में सहरा और सब्ज़ा, दोनों साथ साथ।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ بہاولنگر",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"railway tracks into the desert at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جو ریلوے سٹیشن سے شروع ہوا، اور ایک نواب کے نام سے پہچانا گیا۔",
+        "hi": "एक शहर जो रेलवे स्टेशन से शुरू हुआ, और एक नवाब के नाम से पहचाना गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا بہاولنگر۔",
+        "hi": "यह था बहावलनगर।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"desert road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 62,
+  "category": "Pakistan",
+  "words": 290,
+  "minutes": 2.3
+ },
  "12": {
   "title": "Bahawalpur ki Sair: Nawabon aur Sehra ka Shehar | بہاولپور کی سیر: نوابوں اور صحرا کا شہر",
   "title_ur": "بہاولپور کی سیر: نوابوں اور صحرا کا شہر",
@@ -27515,8 +27877,8 @@
       },
       "lines": [
        {
-        "ur": "لاہور اتنا قریب ہے کہ بہت سے لوگ روز یہاں سے لاہور کام پر جاتے ہیں۔",
-        "hi": "लाहौर इतना क़रीब है कि बहुत से लोग रोज़ यहाँ से लाहौर काम पर जाते हैं।"
+        "ur": "لاہور یہاں سے بہت قریب ہے، اسی لیے دونوں شہروں کے بیچ روز بہت آنا جانا رہتا ہے۔",
+        "hi": "लाहौर यहाँ से बहुत क़रीब है, इसी लिए दोनों शहरों के बीच रोज़ बहुत आना जाना रहता है।"
        }
       ]
      },
@@ -27643,7 +28005,7 @@
   ],
   "no": 60,
   "category": "Pakistan",
-  "words": 278,
+  "words": 280,
   "minutes": 2.2
  },
  "44": {
