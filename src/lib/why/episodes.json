@@ -46462,6 +46462,312 @@
   "words": 602,
   "minutes": 4.8
  },
+ "121": {
+  "title": "Pattoki ki Sair: Phoolon ka Shehar | پتوکی کی سیر: پھولوں کا شہر",
+  "title_ur": "پتوکی کی سیر: پھولوں کا شہر",
+  "thumb_ur": "پتوکی: پھولوں کا شہر",
+  "place": "Pattoki, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Pattoki (City of Flowers; 2023: 113,735)",
+    "url": "https://en.wikipedia.org/wiki/Pattoki"
+   },
+   {
+    "name": "CityPopulation.de, Pattoki (2017–2023)",
+    "url": "https://citypopulation.de/en/pakistan/punjab/kasur/7130305__pattoki"
+   },
+   {
+    "name": "Wikipedia, Pattoki Tehsil",
+    "url": "https://en.wikipedia.org/wiki/Pattoki_Tehsil"
+   },
+   {
+    "name": "Wikipedia, Kasur District",
+    "url": "https://en.wikipedia.org/wiki/Kasur_District"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "پھولوں کا شہر",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"rows of potted flowering plants along a road, bright morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سڑک کے دونوں طرف قطاروں میں گملے، پودے اور رنگ برنگے پھول۔ میلوں تک۔",
+        "hi": "सड़क के दोनों तरफ़ क़तारों में गमले, पौधे और रंग बिरंगे फूल। मीलों तक।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"plant nursery with colorful flowers, aerial\", \"people\": false, \"label\": \"City of Flowers\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ کسی باغ کا منظر نہیں، یہ ایک شہر کی پہچان ہے۔",
+        "hi": "यह किसी बाग़ का मंज़र नहीं, यह एक शहर की पहचान है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a punjab town with green nurseries around it, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے پتوکی کی سیر پر۔",
+        "hi": "आज हम चलेंगे पत्तोकी की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "31.02,73.85",
+        "پتوکی",
+        "PAK",
+        "لاہور@31.55,74.34",
+        "پھول نگر@31.20,73.94",
+        "اوکاڑہ@30.81,73.45"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پتوکی پنجاب کے ضلع قصور کی چار تحصیلوں میں سے ایک کا صدر مقام ہے۔",
+        "hi": "पत्तोकी पंजाब के ज़िले क़सूर की चार तहसीलों में से एक का सदर मक़ाम है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"113,735\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ چودہ ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख चौदह हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "31.02,73.85",
+        "پتوکی",
+        "PAK",
+        "لاہور@31.55,74.34",
+        "پھول نگر@31.20,73.94",
+        "اوکاڑہ@30.81,73.45"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار سترہ میں یہ تقریباً اٹھاسی ہزار تھی۔",
+        "hi": "दो हज़ार सत्रह में यह तक़रीबन अट्ठासी हज़ार थी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"highway with flower stalls\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، اسی ضلع کے پھول نگر کی سیر ہم ابھی کر چکے ہیں۔ دونوں نام پھولوں والے، دونوں قومی شاہراہ پر۔",
+        "hi": "याद रहे, इसी ज़िले के फूल नगर की सैर हम अभी कर चुके हैं। दोनों नाम फूलों वाले, दोनों क़ौमी शाहराह पर।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "نرسریوں کی دنیا",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"close up of roses, marigolds and bougainvillea in pots\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پتوکی کو پھولوں کا شہر کہا جاتا ہے، کیونکہ یہاں طرح طرح کے پھول دار پودے اگائے جاتے ہیں۔",
+        "hi": "पत्तोकी को फूलों का शहर कहा जाता है, क्योंकि यहाँ तरह तरह के फूलदार पौधे उगाए जाते हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"gardener seen from behind watering rows of saplings\", \"people\": true, \"label\": \"نرسریاں\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شہر کے آس پاس پودوں کی بہت سی نرسریاں ہیں۔",
+        "hi": "शहर के आस पास पौधों की बहुत सी नर्सरियाँ हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"truck loaded with potted plants on a highway\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں سے پودے لاہور اور پنجاب کے دوسرے شہروں کے گھروں اور باغوں تک جاتے ہیں۔",
+        "hi": "यहाँ से पौधे लाहौर और पंजाब के दूसरे शहरों के घरों और बाग़ों तक जाते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"family seen from far choosing plants at a roadside nursery\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بہت سے لوگ شاہراہ پر رک کر یہاں سے گملے اور پودے خریدتے ہیں۔",
+        "hi": "बहुत से लोग शाहराह पर रुक कर यहाँ से गमले और पौधे ख़रीदते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "کھیت اور سڑک",
+    "mood": "warm",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"train passing beside green fields\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پتوکی لاہور ملتان قومی شاہراہ پر ہے، اور یہاں سے ریل بھی گزرتی ہے۔",
+        "hi": "पत्तोकी लाहौर मुल्तान क़ौमी शाहराह पर है, और यहाँ से रेल भी गुज़रती है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"farmers seen from far in a vegetable field\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آس پاس کے کھیتوں میں گندم، چاول اور سبزیاں بھی اگتی ہیں۔",
+        "hi": "आस पास के खेतों में गेहूँ, चावल और सब्ज़ियाँ भी उगती हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ پتوکی",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"flower nursery at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جو پورے پنجاب کے آنگنوں میں پھول کھلاتا ہے۔",
+        "hi": "एक शहर जो पूरे पंजाब के आँगनों में फूल खिलाता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا پتوکی۔",
+        "hi": "यह था पत्तोकी।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"highway at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 121,
+  "category": "Pakistan",
+  "words": 206,
+  "minutes": 1.6
+ },
  "6": {
   "title": "Peshawar ki Sair: Qisse, Qila aur Qahwa | پشاور کی سیر: قصے، قلعہ اور قہوہ",
   "title_ur": "پشاور کی سیر: قصے، قلعہ اور قہوہ",
@@ -56268,6 +56574,311 @@
   "words": 257,
   "minutes": 2.1
  },
+ "122": {
+  "title": "Shahdadpur ki Sair: Baap aur Betay ke Shehar | شہدادپور کی سیر: باپ اور بیٹے کے شہر",
+  "title_ur": "شہدادپور کی سیر: باپ اور بیٹے کے شہر",
+  "thumb_ur": "شہدادپور",
+  "place": "Shahdadpur, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Shahdadpur (Mir Shahdad; ~1713–1715; 2023: 113,342)",
+    "url": "https://en.wikipedia.org/wiki/Shahdadpur"
+   },
+   {
+    "name": "Wikipedia, Shahpur Chakar (Mir Chakar; Mir Shahdad tomb)",
+    "url": "https://en.wikipedia.org/wiki/Shahpur_Chakar"
+   },
+   {
+    "name": "CityPopulation.de, Shahdadpur taluka (2023: 525,164)",
+    "url": "https://citypopulation.de/en/pakistan/sindh/admin/sanghar/81604__shahdadpur"
+   },
+   {
+    "name": "Wikipedia, Sanghar District (2023: 2,308,465)",
+    "url": "https://en.wikipedia.org/wiki/Sanghar_District"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "باپ اور بیٹے کے شہر",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"two small towns among green fields, aerial, morning haze\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سندھ میں دو شہر ایک دوسرے کے قریب ہیں۔ ایک باپ کے نام پر، اور دوسرا بیٹے کے نام پر۔",
+        "hi": "सिंध में दो शहर एक दूसरे के क़रीब हैं। एक बाप के नाम पर, और दूसरा बेटे के नाम पर।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old domed tomb with carved stone, afternoon light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور بیٹے والے شہر میں باپ کا مقبرہ ہے۔",
+        "hi": "और बेटे वाले शहर में बाप का मक़बरा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a sindh town among cotton fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے شہدادپور کی سیر پر۔",
+        "hi": "आज हम चलेंगे शहदादपुर की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "25.93,68.62",
+        "شہدادپور",
+        "PAK",
+        "سانگھڑ@26.05,68.95",
+        "شاہ پور چاکر@26.15,68.65",
+        "نواب شاہ@26.25,68.41"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شہدادپور سندھ کے ضلع سانگھڑ کا ایک شہر اور تعلقہ ہے۔",
+        "hi": "शहदादपुर सिंध के ज़िले सांघड़ का एक शहर और तअल्लुक़ा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"113,342\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ تیرہ ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख तेरह हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages among fields, aerial\", \"people\": false, \"stamp\": \"525,164\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پورے تعلقے کی آبادی تقریباً پانچ لاکھ پچیس ہزار۔",
+        "hi": "और पूरे तअल्लुक़े की आबादी तक़रीबन पाँच लाख पच्चीस हज़ार।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "25.93,68.62",
+        "شہدادپور",
+        "PAK",
+        "سانگھڑ@26.05,68.95",
+        "شاہ پور چاکر@26.15,68.65",
+        "نواب شاہ@26.25,68.41"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پورا سانگھڑ ضلع تقریباً تئیس لاکھ آٹھ ہزار لوگوں کا گھر ہے۔",
+        "hi": "पूरा सांघड़ ज़िला तक़रीबन तेईस लाख आठ हज़ार लोगों का घर है।"
+       },
+       {
+        "ur": "یاد رہے، یہ شہدادکوٹ نہیں۔ وہ الگ شہر ہے، جس کی سیر ہم پہلے کر چکے ہیں، اور اس کا بانی بھی الگ تھا۔",
+        "hi": "याद रहे, यह शहदादकोट नहीं। वह अलग शहर है, जिसकी सैर हम पहले कर चुके हैं, और उसका बानी भी अलग था।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "میر شہداد",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"talpur era nobleman seen from far, painting style\", \"people\": false, \"label\": \"شہداد + پور\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شہدادپور کا نام میر شہداد تالپور کے نام پر ہے۔",
+        "hi": "शहदादपुर का नाम मीर शहदाद तालपुर के नाम पर है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "25.93,68.62",
+        "شہدادپور",
+        "PAK",
+        "سانگھڑ@26.05,68.95",
+        "شاہ پور چاکر@26.15,68.65",
+        "نواب شاہ@26.25,68.41"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق انہوں نے یہ شہر سترہ سو تیرہ سے سترہ سو پندرہ کے آس پاس لغاری منتظمین کی مدد سے بسایا، لیکن اس تاریخ کی پکی تصدیق نہیں ملتی۔",
+        "hi": "एक ज़रिये के मुताबिक़ उन्होंने यह शहर सत्रह सौ तेरह से सत्रह सौ पंद्रह के आस पास लग़ारी मुंतज़िमीन की मदद से बसाया, लेकिन इस तारीख़ की पक्की तस्दीक़ नहीं मिलती।"
+       },
+       {
+        "ur": "قریب کا قصبہ شاہ پور چاکر ان کے بیٹے میر چاکر تالپور کے نام پر ہے۔",
+        "hi": "क़रीब का क़स्बा शाहपुर चाकर उनके बेटे मीर चाकर तालपुर के नाम पर है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old sindhi tomb with a dome and carved panels\", \"people\": false, \"label\": \"میر شہداد جو قبو\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "میر شہداد کا مقبرہ، میر شہداد جو قبو، شاہ پور چاکر میں ہے، اور ایک ثقافتی ورثہ مانا جاتا ہے۔",
+        "hi": "मीर शहदाद का मक़बरा, मीर शहदाद जो क़ुबो, शाहपुर चाकर में है, और एक सक़ाफ़ती विरसा माना जाता है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "کھیتوں کا علاقہ",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"canal between green fields, aerial\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شہدادپور نہروں سے سیراب زرخیز علاقے میں ہے۔",
+        "hi": "शहदादपुर नहरों से सैराब ज़रख़ेज़ इलाक़े में है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"cotton field with pickers seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آس پاس کے کھیتوں میں کپاس اور گندم اگتی ہے، اور شہر ان کی منڈی ہے۔",
+        "hi": "आस पास के खेतों में कपास और गेहूँ उगती है, और शहर इनकी मंडी है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ شہدادپور",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old tomb at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جو ایک باپ کے نام پر بسا، اور جس کا پڑوسی شہر اس کے بیٹے کے نام پر ہے۔",
+        "hi": "एक शहर जो एक बाप के नाम पर बसा, और जिसका पड़ोसी शहर उसके बेटे के नाम पर है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا شہدادپور۔",
+        "hi": "यह था शहदादपुर।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"canal road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 122,
+  "category": "Pakistan",
+  "words": 247,
+  "minutes": 2.0
+ },
  "61": {
   "title": "Shahkot ki Sair: Sufi ka Naam | شاہکوٹ کی سیر: صوفی کا نام",
   "title_ur": "شاہکوٹ کی سیر: صوفی کا نام",
@@ -62948,13 +63559,13 @@
       "visual": {
        "kind": "cine",
        "args": [
-        "[{\"prompt\": \"banana plantation with large green leaves\", \"people\": false}]"
+        "[{\"prompt\": \"farmers seen from far working in a green field by a canal\", \"people\": false}]"
        ]
       },
       "lines": [
        {
-        "ur": "گنا، چاول اور کیلے کے باغ یہاں کی پہچان ہیں۔",
-        "hi": "गन्ना, चावल और केले के बाग़ यहाँ की पहचान हैं।"
+        "ur": "نہروں کے پانی سے یہاں کھیتی باڑی ہوتی ہے، جو زیادہ تر لوگوں کی روزی ہے۔",
+        "hi": "नहरों के पानी से यहाँ खेती बाड़ी होती है, जो ज़्यादा तर लोगों की रोज़ी है।"
        }
       ]
      },
@@ -62962,13 +63573,13 @@
       "visual": {
        "kind": "cine",
        "args": [
-        "[{\"prompt\": \"colorful sindhi caps and ajrak in a shop\", \"people\": false}]"
+        "[{\"prompt\": \"small town bazaar with shops\", \"people\": false}]"
        ]
       },
       "lines": [
        {
-        "ur": "شہر آس پاس کے گاؤں کا بازار ہے، جہاں سندھی اجرک اور ٹوپیاں بھی بکتی ہیں۔",
-        "hi": "शहर आस पास के गाँव का बाज़ार है, जहाँ सिंधी अजरक और टोपियाँ भी बिकती हैं।"
+        "ur": "شہر آس پاس کے گاؤں کا بازار ہے۔",
+        "hi": "शहर आस पास के गाँव का बाज़ार है।"
        }
       ]
      }
@@ -62987,8 +63598,8 @@
       },
       "lines": [
        {
-        "ur": "ایک ٹنڈو جو میروں کے دور میں بسا، اور آج کیلوں اور گنے کے کھیتوں کا مرکز ہے۔",
-        "hi": "एक टंडो जो मीरों के दौर में बसा, और आज केलों और गन्ने के खेतों का मरकज़ है।"
+        "ur": "ایک ٹنڈو جو میروں کے دور میں بسا، اور آج کھیتوں کے بیچ ایک بازار ہے۔",
+        "hi": "एक टंडो जो मीरों के दौर में बसा, और आज खेतों के बीच एक बाज़ार है।"
        }
       ]
      },
@@ -63027,7 +63638,7 @@
   ],
   "no": 120,
   "category": "Pakistan",
-  "words": 223,
+  "words": 219,
   "minutes": 1.8
  },
  "118": {
