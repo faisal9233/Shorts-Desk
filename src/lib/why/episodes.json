@@ -15592,6 +15592,267 @@
   "words": 201,
   "minutes": 1.6
  },
+ "316": {
+  "title": "Chuhar Jamali ki Sair: Delta ka Qasba | چوہڑ جمالی کی سیر: ڈیلٹا کا قصبہ",
+  "title_ur": "چوہڑ جمالی کی سیر: ڈیلٹا کا قصبہ",
+  "thumb_ur": "چوہڑ جمالی",
+  "place": "Chuhar Jamali, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "CityPopulation.de, Chuhar Jamali (1972–2023)",
+    "url": "https://www.citypopulation.de/en/pakistan/sindh/sujawal/8250401__chuhar_jamāli"
+   },
+   {
+    "name": "Wikipedia, List of towns in Sindh by population (Shah Bunder Taluka)",
+    "url": "https://en.wikipedia.org/wiki/List_of_towns_in_Sindh_by_population"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "ڈیلٹا کا قصبہ",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"river delta channels from above, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دریائے سندھ سمندر سے ملنے سے پہلے کئی شاخوں میں بٹ جاتا ہے۔ اس زمین کو ڈیلٹا کہتے ہیں۔",
+        "hi": "दरियाए सिंध समंदर से मिलने से पहले कई शाख़ों में बँट जाता है। इस ज़मीन को डेल्टा कहते हैं।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town among flat green fields\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس ڈیلٹا کے بیچ ایک چھوٹا سا قصبہ ہے۔",
+        "hi": "इस डेल्टा के बीच एक छोटा सा क़स्बा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a small delta town, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے چوہڑ جمالی کی سیر پر۔",
+        "hi": "आज हम चलेंगे चूहड़ जमाली की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "24.39,67.99",
+        "چوہڑ جمالی",
+        "PAK",
+        "سجاول@24.61,68.08",
+        "ٹھٹہ@24.75,67.92",
+        "شاہ بندر@24.17,67.91"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "چوہڑ جمالی سندھ کے ضلع سجاول کے شاہ بندر تعلقے کا ایک قصبہ ہے۔",
+        "hi": "चूहड़ जमाली सिंध के ज़िले सुजावल के शाह बंदर तअल्लुक़े का एक क़स्बा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town bazaar, people seen from far\", \"people\": true, \"stamp\": \"18,354\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً ساڑھے اٹھارہ ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन साढ़े अठारह हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "24.39,67.99",
+        "چوہڑ جمالی",
+        "PAK",
+        "سجاول@24.61,68.08",
+        "ٹھٹہ@24.75,67.92",
+        "شاہ بندر@24.17,67.91"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو بہتر میں یہ تقریباً ساڑھے پانچ ہزار تھی، انیس سو اٹھانوے میں تقریباً ساڑھے تیرہ ہزار، اور دو ہزار سترہ میں تقریباً پونے اٹھارہ ہزار۔",
+        "hi": "उन्नीस सौ बहत्तर में यह तक़रीबन साढ़े पाँच हज़ार थी, उन्नीस सौ अट्ठानवे में तक़रीबन साढ़े तेरह हज़ार, और दो हज़ार सत्रह में तक़रीबन पौने अठारह हज़ार।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ڈیلٹا کی زندگی",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"flat delta fields with water channels\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ڈیلٹا کی زمین ہموار ہے، اور یہاں کی زندگی پانی، کھیتوں اور سمندر کے قریب ہونے کے ساتھ جڑی ہے۔",
+        "hi": "डेल्टा की ज़मीन हमवार है, और यहाँ की ज़िंदगी पानी, खेतों और समंदर के क़रीब होने के साथ जुड़ी है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"quiet village lane\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سچ یہ ہے کہ اس قصبے کی اپنی تاریخ کا کوئی پکا ذریعہ ہمیں نہیں ملا۔",
+        "hi": "सच यह है कि इस क़स्बे की अपनी तारीख़ का कोई पक्का ज़रिया हमें नहीं मिला।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "24.39,67.99",
+        "چوہڑ جمالی",
+        "PAK",
+        "سجاول@24.61,68.08",
+        "ٹھٹہ@24.75,67.92",
+        "شاہ بندر@24.17,67.91"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، ٹھٹہ، گھارو اور بدین کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, ठट्ठा, घारो और बदीन की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "قصبے کی رونق",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"market stalls, people seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج چوہڑ جمالی آس پاس کے گاؤں کا بازار ہے، اور پچاس سال میں تین گنا سے زیادہ بڑا ہو چکا ہے۔",
+        "hi": "आज चूहड़ जमाली आस पास के गाँव का बाज़ार है, और पचास साल में तीन गुना से ज़्यादा बड़ा हो चुका है।",
+        "hit": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ چوہڑ جمالی",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"delta at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جہاں دریا سمندر سے ملتا ہے، اس کے قریب ایک چھوٹا سا قصبہ۔",
+        "hi": "जहाँ दरिया समंदर से मिलता है, उसके क़रीब एक छोटा सा क़स्बा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا چوہڑ جمالی۔",
+        "hi": "यह था चूहड़ जमाली।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"delta road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 316,
+  "category": "Pakistan",
+  "words": 192,
+  "minutes": 1.5
+ },
  "171": {
   "title": "Chuharkana ki Sair: Sacha Sauda | چوہڑکانہ کی سیر: سچا سودا",
   "title_ur": "چوہڑکانہ کی سیر: سچا سودا",
@@ -119103,6 +119364,266 @@
   "category": "Pakistan",
   "words": 309,
   "minutes": 2.5
+ },
+ "315": {
+  "title": "Warah ki Sair: Paharon ki Taraf Aakhri Bazar | وارہ کی سیر: پہاڑوں کی طرف آخری بازار",
+  "title_ur": "وارہ کی سیر: پہاڑوں کی طرف آخری بازار",
+  "thumb_ur": "وارہ",
+  "place": "Warah, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "CityPopulation.de, Warah (1981–2023)",
+    "url": "https://www.citypopulation.de/en/pakistan/sindh/qambar_shahdadkot/8240706__wārāh/"
+   },
+   {
+    "name": "Wikipedia, Warah Tehsil (2023: 253,681; Junani)",
+    "url": "https://en.wikipedia.org/wiki/Warah_Tehsil"
+   },
+   {
+    "name": "Wikipedia, Qambar Shahdadkot District",
+    "url": "https://en.wikipedia.org/wiki/Qambar_Shahdadkot_District"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "پہاڑوں کی طرف آخری بازار",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"green plain meeting dry mountains, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سندھ کا ہرا میدان مغرب کی طرف بڑھتا ہے، اور آگے کھیرتھر کے خشک پہاڑ شروع ہوتے ہیں۔",
+        "hi": "सिंध का हरा मैदान मग़रिब की तरफ़ बढ़ता है, और आगे खीरथर के ख़ुश्क पहाड़ शुरू होते हैं।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"growing small town among fields\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس میدان کے کنارے ایک قصبہ ہے، جو چالیس سال میں تقریباً چھ گنا بڑا ہوا۔",
+        "hi": "इस मैदान के किनारे एक क़स्बा है, जो चालीस साल में तक़रीबन छह गुना बड़ा हुआ।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town at the edge of a plain, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے وارہ کی سیر پر۔",
+        "hi": "आज हम चलेंगे वारा की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "27.45,67.80",
+        "وارہ",
+        "PAK",
+        "قمبر@27.59,68.00",
+        "نصیرآباد@27.38,67.92",
+        "شہدادکوٹ@27.85,67.91"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "وارہ سندھ کے ضلع قمبر شہدادکوٹ کا ایک قصبہ، اور وارہ تحصیل کا صدر مقام ہے۔",
+        "hi": "वारा सिंध के ज़िले क़मबर शहदादकोट का एक क़स्बा, और वारा तहसील का सदर मक़ाम है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town bazaar, people seen from far\", \"people\": true, \"stamp\": \"6,652 → 37,926 → 38,394\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً سوا اڑتیس ہزار تھی۔ انیس سو اکیاسی میں یہ صرف تقریباً ساڑھے چھ ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन सवा अड़तीस हज़ार थी। उन्नीस सौ इक्यासी में यह सिर्फ़ तक़रीबन साढ़े छह हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages among rice fields, aerial\", \"people\": false, \"stamp\": \"tehsil 253,681\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پوری تحصیل کی آبادی تقریباً ڈھائی لاکھ ہے، اور اس کا زیادہ حصہ گاؤں میں رہتا ہے۔",
+        "hi": "पूरी तहसील की आबादी तक़रीबन ढाई लाख है, और इसका ज़्यादा हिस्सा गाँव में रहता है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "پرانی کہانی",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old ruins on a plain, sepia\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق چودہویں صدی کے وسط میں اس علاقے میں سومرا دور کا ایک قصبہ تھا، جس کا نام جونانی بتایا جاتا ہے۔",
+        "hi": "एक ज़रिये के मुताबिक़ चौदहवीं सदी के वस्त में इस इलाक़े में सूमरा दौर का एक क़स्बा था, जिसका नाम जूनानी बताया जाता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old manuscript\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ بات زیادہ تفصیل سے ہمیں کسی پکے ذریعے میں نہیں ملی۔",
+        "hi": "यह बात ज़्यादा तफ़सील से हमें किसी पक्के ज़रिये में नहीं मिली।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "27.45,67.80",
+        "وارہ",
+        "PAK",
+        "قمبر@27.59,68.00",
+        "نصیرآباد@27.38,67.92",
+        "شہدادکوٹ@27.85,67.91"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، قمبر، شہدادکوٹ اور نصیرآباد کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, क़मबर, शहदादकोट और नसीराबाद की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "آج کا وارہ",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"market stalls, people seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج وارہ آس پاس کے بہت سے گاؤں کا بازار اور تحصیل کا مرکز ہے۔",
+        "hi": "आज वारा आस पास के बहुत से गाँव का बाज़ार और तहसील का मरकज़ है।",
+        "hit": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ وارہ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountains at sunset over fields\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "میدان اور پہاڑوں کی سرحد پر ایک بڑھتا ہوا قصبہ۔",
+        "hi": "मैदान और पहाड़ों की सरहद पर एक बढ़ता हुआ क़स्बा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا وارہ۔",
+        "hi": "यह था वारा।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"canal road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 315,
+  "category": "Pakistan",
+  "words": 190,
+  "minutes": 1.5
  },
  "219": {
   "title": "Washuk ki Sair: Door Daraz ka Sehra | واشک کی سیر: دور دراز کا صحرا",
