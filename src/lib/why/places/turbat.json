@@ -1,0 +1,740 @@
+{
+ "title": "Turbat ki Sair: Zameen ka Sab se Garam Din | تربت کی سیر: زمین کا سب سے گرم دن",
+ "title_ur": "تربت کی سیر: زمین کا سب سے گرم دن",
+ "thumb_ur": "تربت: ۵۳٫۷ ڈگری",
+ "place": "Turbat, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Turbat (2023: 268,625; Makran capital)",
+   "url": "https://en.wikipedia.org/wiki/Turbat"
+  },
+  {
+   "name": "Wikipedia, Kech District (2017: 909,116)",
+   "url": "https://en.wikipedia.org/wiki/Kech_District"
+  },
+  {
+   "name": "Balochistan High Court, Turbat district history",
+   "url": "https://bhc.gov.pk/district-judiciary/turbat/introduction/history"
+  },
+  {
+   "name": "WMO, WMO verifies 3rd and 4th hottest temperature recorded on Earth (Turbat 53.7 °C)",
+   "url": "https://wmo.int/media/news/wmo-verifies-3rd-and-4th-hottest-temperature-recorded-earth"
+  },
+  {
+   "name": "Weather Underground, Historic heat wave sweeps Asia",
+   "url": "https://www.wunderground.com/cat6/historic-heat-wave-sweeps-asia-middle-east-and-europe"
+  },
+  {
+   "name": "Wikipedia, Miri Qalat (Stein 1927; French mission 1990–97)",
+   "url": "https://en.wikipedia.org/wiki/Miri_Qalat"
+  },
+  {
+   "name": "Harvard White-Levy, The site of Miri Qalat and the Kech-Makran",
+   "url": "https://whitelevy.fas.harvard.edu/site-miri-qalat-and-kech-makran-balochistan-pakistan-during-second-half-3rd-millennium-bc-0"
+  },
+  {
+   "name": "Dawn, Revisiting the past",
+   "url": "https://www.dawn.com/news/1636622"
+  },
+  {
+   "name": "Wikipedia, Sassui Punnhun",
+   "url": "https://en.wikipedia.org/wiki/Sassui_Punnhun"
+  },
+  {
+   "name": "Wikipedia, Mirani Dam (July 2006; Cyclone Yemyin 2007)",
+   "url": "https://en.wikipedia.org/wiki/Mirani_Dam"
+  },
+  {
+   "name": "SMEDA, District profile of Kech (2023)",
+   "url": "https://smeda.org/phocadownload/Balochistan/District_Profiles/District%20Profile%20of%20Kech%20Mar-2023.pdf"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "تریپن ڈگری",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dry desert valley with date palms under a blazing sun, heat haze\", \"people\": false, \"stamp\": \"28.05.2017\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اٹھائیس مئی دو ہزار سترہ۔ بلوچستان کی ایک وادی میں سورج آگ برسا رہا ہے۔",
+       "hi": "अट्ठाईस मई दो हज़ार सत्रह। बलूचिस्तान की एक वादी में सूरज आग बरसा रहा है।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"thermometer at extreme heat in bright sunlight, close up\", \"people\": false, \"stamp\": \"53.7°C\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تھرمامیٹر تریپن اعشاریہ سات ڈگری سینٹی گریڈ تک پہنچ جاتا ہے۔",
+       "hi": "थर्मामीटर तिरपन दशमलव सात डिग्री सेंटीग्रेड तक पहुँच जाता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ruined mud fort on a mound at sunset, desert valley, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ پاکستان کی تاریخ کا سب سے زیادہ درجہ حرارت تھا۔ اور اسی وادی میں ایک شہزادے اور اس کی محبوبہ کی کہانی بھی پلی ہے۔",
+       "hi": "यह पाकिस्तान की तारीख़ का सबसे ज़्यादा दर्जा ए हरारत था। और इसी वादी में एक शहज़ादे और उसकी महबूबा की कहानी भी पली है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a desert town with date palm groves along a river, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے تربت کی سیر پر۔",
+       "hi": "आज हम चलेंगे तुर्बत की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "26.00,63.05",
+       "تربت",
+       "PAK",
+       "گوادر@25.12,62.32",
+       "کراچی@24.86,67.01",
+       "پنجگور@26.97,64.09"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تربت بلوچستان کے جنوب مغرب میں، مکران کے علاقے میں ہے۔",
+       "hi": "तुर्बत बलूचिस्तान के जुनूब मग़रिब में, मकरान के इलाक़े में है।"
+      },
+      {
+       "ur": "یہاں سے ایران کی سرحد زیادہ دور نہیں، اور بحیرہ عرب کا ساحل بھی جنوب میں ہے۔",
+       "hi": "यहाँ से ईरान की सरहद ज़्यादा दूर नहीं, और बहीरा ए अरब का साहिल भी जुनूब में है।"
+      },
+      {
+       "ur": "یہ دریائے کیچ کے بائیں کنارے پر بسا ہے، اور ضلع کیچ کا صدر مقام ہے۔",
+       "hi": "यह दरियाए केच के बाएँ किनारे पर बसा है, और ज़िला केच का सदर मक़ाम है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy desert town bazaar with shops and people seen from far, afternoon\", \"people\": true, \"stamp\": \"268,625\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں تربت کی آبادی تقریباً دو لاکھ اڑسٹھ ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में तुर्बत की आबादी तक़रीबन दो लाख अड़सठ हज़ार थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "26.00,63.05",
+       "تربت",
+       "PAK",
+       "گوادر@25.12,62.32",
+       "کراچی@24.86,67.01",
+       "پنجگور@26.97,64.09"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ کوئٹہ کے بعد بلوچستان کا دوسرا سب سے بڑا شہر ہے۔",
+       "hi": "यह क्वेटा के बाद बलूचिस्तान का दूसरा सबसे बड़ा शहर है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"village houses among date palms in a valley, aerial, morning\", \"people\": false, \"stamp\": \"909,116\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سترہ میں پورے ضلع کیچ کی آبادی تقریباً نو لاکھ نو ہزار تھی۔",
+       "hi": "दो हज़ार सत्रह में पूरे ज़िले केच की आबादी तक़रीबन नौ लाख नौ हज़ार थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"colorful balochi embroidery with mirror work on fabric, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں بلوچی زبان بولی جاتی ہے، اور بلوچ ثقافت کے رنگ ہر طرف نظر آتے ہیں۔",
+       "hi": "यहाँ बलूची ज़बान बोली जाती है, और बलूच सक़ाफ़त के रंग हर तरफ़ नज़र आते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old mud palace walls with wooden doors, afternoon light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انگریز دور میں یہ مکران کی ریاست کا تاریخی دارالحکومت تھا۔",
+       "hi": "अंग्रेज़ दौर में यह मकरान की रियासत का तारीख़ी दारुल हुकूमत था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old stone graves on a desert hillside at sunset, quiet\", \"people\": false, \"label\": \"تربت\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ تربت کا مطلب ہے قبروں کی جگہ۔",
+       "hi": "कहा जाता है कि तुर्बत का मतलब है क़ब्रों की जगह।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "زمین کا سب سے گرم دن",
+   "mood": "sad",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"sun over a desert town with shimmering air, wide shot\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مئی دو ہزار سترہ میں تربت نے تاریخ بنا دی۔",
+       "hi": "मई दो हज़ार सत्रह में तुर्बत ने तारीख़ बना दी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "26.00,63.05",
+       "تربت",
+       "PAK",
+       "گوادر@25.12,62.32",
+       "کراچی@24.86,67.01",
+       "پنجگور@26.97,64.09"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "عالمی موسمیاتی ادارے نے تصدیق کی کہ یہاں تریپن اعشاریہ سات ڈگری درجہ حرارت ریکارڈ ہوا۔",
+       "hi": "आलमी मौसमियाती इदारे ने तसदीक़ की कि यहाँ तिरपन दशमलव सात डिग्री दर्जा ए हरारत रिकॉर्ड हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"weather station in a desert under harsh sun, close up of instruments\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ پاکستان کا اب تک کا سب سے زیادہ درجہ حرارت ہے، اور دنیا میں ریکارڈ ہونے والے سب سے زیادہ درجہ حرارتوں میں سے ایک۔",
+       "hi": "यह पाकिस्तान का अब तक का सबसे ज़्यादा दर्जा ए हरारत है, और दुनिया में रिकॉर्ड होने वाले सबसे ज़्यादा दर्जा ए हरारतों में से एक।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"scientist's hand checking data charts on a desk, soft light\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شروع میں چون ڈگری بتایا گیا تھا، مگر جانچ کے بعد اسے تھوڑا کم کیا گیا۔",
+       "hi": "शुरू में चौवन डिग्री बताया गया था, मगर जाँच के बाद इसे थोड़ा कम किया गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"desert town street at night with people seen from far at shops, lights\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایسی گرمی میں لوگ دن کو گھروں میں رہتے ہیں، اور کام صبح سویرے یا رات کو ہوتا ہے۔",
+       "hi": "ऐसी गर्मी में लोग दिन को घरों में रहते हैं, और काम सुबह सवेरे या रात को होता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"thick mud walls of a traditional house with small windows, afternoon\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گھروں کی دیواریں موٹی بنائی جاتی ہیں، تاکہ اندر کچھ ٹھنڈک رہے۔",
+       "hi": "घरों की दीवारें मोटी बनाई जाती हैं, ताकि अंदर कुछ ठंडक रहे।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "میری قلات",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"large earthen mound with ruined fort walls on top, aerial, morning\", \"people\": false, \"label\": \"میری قلات\", \"stamp\": \"6 km\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تربت سے تقریباً چھ کلومیٹر شمال مغرب میں، دریا کے دوسرے کنارے پر ایک بڑا ٹیلہ ہے۔ میری قلات۔",
+       "hi": "तुर्बत से तक़रीबन छह किलोमीटर उत्तर पच्छिम में, दरिया के दूसरे किनारे पर एक बड़ा टीला है। मीरी क़लात।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "26.00,63.05",
+       "تربت",
+       "PAK",
+       "گوادر@25.12,62.32",
+       "کراچی@24.86,67.01",
+       "پنجگور@26.97,64.09"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ ٹیلہ تقریباً تین سو میٹر لمبا اور ایک سو پچیس میٹر چوڑا ہے۔",
+       "hi": "यह टीला तक़रीबन तीन सौ मीटर लंबा और एक सौ पच्चीस मीटर चौड़ा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"explorer seen from far with camels at an ancient mound, sepia look\", \"people\": true, \"stamp\": \"1927\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو ستائیس میں مشہور ماہر آثار اوریل سٹائن نے اسے دریافت کیا۔",
+       "hi": "उन्नीस सौ सत्ताईस में मशहूर माहिर ए आसार ऑरेल स्टाइन ने इसे दरयाफ़्त किया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"archaeologists seen from far digging trenches on a mound, sunny\", \"people\": true, \"stamp\": \"1990–97\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر انیس سو نوے سے ستانوے تک ایک فرانسیسی ٹیم نے یہاں کھدائی کی۔",
+       "hi": "फिर उन्नीस सौ नब्बे से सत्तानवे तक एक फ़्रांसीसी टीम ने यहाँ खुदाई की।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient painted pottery shards in a tray, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انہیں پتا چلا کہ یہاں پانچ ہزار سال سے بھی پہلے لوگ رہتے تھے۔",
+       "hi": "उन्हें पता चला कि यहाँ पाँच हज़ार साल से भी पहले लोग रहते थे।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"excavated foundations of ancient mud brick houses, aerial\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں سے رنگین نقش والے مٹی کے برتن، اوزار اور گھروں کی بنیادیں ملیں۔",
+       "hi": "यहाँ से रंगीन नक़्श वाले मिट्टी के बर्तन, औज़ार और घरों की बुनियादें मिलीं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mud fort towers at dusk with dust blowing, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "روایتوں میں کہا جاتا ہے کہ اس قلعے پر صدیوں میں کئی حکمران آئے اور گئے، مگر اس کا پکا ثبوت کم ہے۔",
+       "hi": "रिवायतों में कहा जाता है कि इस क़िले पर सदियों में कई हुक्मरान आए और गए, मगर इसका पक्का सुबूत कम है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"crumbling mud fort walls with towers against a blue sky\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ٹیلے کے اوپر جو قلعہ ہے، وہ بہت بعد کا ہے۔ ایک ذریعہ اسے سولہویں صدی کا بتاتا ہے۔",
+       "hi": "टीले के ऊपर जो क़िला है, वह बहुत बाद का है। एक ज़रिया इसे सोलहवीं सदी का बताता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"eroded mud walls with cracks, grey light, sad\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر آج یہ قلعہ اور اس کے آثار ٹوٹ پھوٹ کا شکار ہیں، اور کھدائی بھی ادھوری ہے۔",
+       "hi": "मगर आज यह क़िला और इसके आसार टूट फूट का शिकार हैं, और खुदाई भी अधूरी है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "سسی پنوں",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"silhouette of a fort on a hill at dusk, romantic mood\", \"people\": false, \"label\": \"سسی پنوں\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مقامی روایت میری قلات کو ایک مشہور محبت کی کہانی سے جوڑتی ہے۔ سسی پنوں۔",
+       "hi": "मक़ामी रिवायत मीरी क़लात को एक मशहूर मोहब्बत की कहानी से जोड़ती है। सस्सी पुन्नूँ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"young man seen from far on a camel in a desert caravan, painting style\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پنوں، کیچ کا ایک شہزادہ تھا، اور سسی دور سندھ کے بھمبور کی ایک لڑکی۔",
+       "hi": "पुन्नूँ, केच का एक शहज़ादा था, और सस्सी दूर सिंध के भंभोर की एक लड़की।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old painting of a prince's court in a desert fort, no face detail\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ پنوں ہوت قبیلے کا شہزادہ تھا، اور یہ کہانی بارہویں صدی کے آس پاس کی ہے۔",
+       "hi": "कहा जाता है कि पुन्नूँ होत क़बीले का शहज़ादा था, और यह कहानी बारहवीं सदी के आस पास की है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"camels leaving at night under the moon, painting style, sad\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دونوں کو محبت ہو گئی، مگر پنوں کے بھائی اسے زبردستی واپس کیچ لے آئے۔",
+       "hi": "दोनों को मोहब्बत हो गई, मगर पुन्नूँ के भाई उसे ज़बरदस्ती वापस केच ले आए।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"footprints in hot desert sand leading into the distance, sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہانی کے مطابق سسی ننگے پاؤں ریگستان میں اس کے پیچھے نکل پڑی۔",
+       "hi": "कहानी के मुताबिक़ सस्सी नंगे पाँव रेगिस्तान में उसके पीछे निकल पड़ी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"folk singer seen from behind with a stringed instrument at night by a fire\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ ایک لوک کہانی ہے، اور اسے سندھ کے شاعر شاہ عبداللطیف بھٹائی نے بھی اپنی شاعری میں گایا۔",
+       "hi": "यह एक लोक कहानी है, और इसे सिंध के शायर शाह अब्दुल लतीफ़ भिटाई ने भी अपनी शायरी में गाया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"musicians seen from far performing at a village gathering at night\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج بھی سندھ، پنجاب اور بلوچستان میں اس کہانی کے گیت گائے جاتے ہیں۔",
+       "hi": "आज भी सिंध, पंजाब और बलूचिस्तान में इस कहानी के गीत गाए जाते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "میرانی ڈیم اور کھجوریں",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dam with a reservoir among barren hills, aerial, afternoon\", \"people\": false, \"label\": \"میرانی ڈیم\", \"stamp\": \"2006\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تربت کے پاس دریائے کیچ پر میرانی ڈیم ہے، جو جولائی دو ہزار چھ میں مکمل ہوا۔",
+       "hi": "तुर्बत के पास दरियाए केच पर मीरानी डैम है, जो जुलाई दो हज़ार छह में मुकम्मल हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"water flowing through a canal toward a desert town, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس میں کیچ اور نہنگ دریاؤں کا پانی جمع ہوتا ہے، اور یہ تربت اور گوادر کو پینے کا پانی دیتا ہے۔",
+       "hi": "इसमें केच और निहंग दरियाओं का पानी जमा होता है, और यह तुर्बत और ग्वादर को पीने का पानी देता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small irrigation channel running through date palm farms, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ڈیم کا دوسرا بڑا مقصد آس پاس کے کھیتوں کو پانی دینا بھی ہے۔",
+       "hi": "डैम का दूसरा बड़ा मक़सद आस पास के खेतों को पानी देना भी है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"flooded village with palm trees under water, grey sky\", \"people\": false, \"stamp\": \"2007\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جون دو ہزار سات کے سمندری طوفان میں ڈیم کے پیچھے پانی رکنے سے اوپر کے علاقوں میں بڑی تباہی ہوئی۔",
+       "hi": "जून दो हज़ार सात के समुंदरी तूफ़ान में डैम के पीछे पानी रुकने से ऊपर के इलाक़ों में बड़ी तबाही हुई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dense date palm grove with clusters of dates, golden light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کیچ کی وادی کھجوروں کے لیے مشہور ہے، اور یہاں کھجور کے گھنے باغ ہیں۔",
+       "hi": "केच की वादी खजूरों के लिए मशहूर है, और यहाँ खजूर के घने बाग़ हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dates drying on mats in the sun, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گرمیوں میں جب کھجوریں پکتی ہیں، تو پورا علاقہ ان کی کٹائی اور سکھانے میں لگ جاتا ہے۔",
+       "hi": "गर्मियों में जब खजूरें पकती हैं, तो पूरा इलाक़ा इनकी कटाई और सुखाने में लग जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"sacks of dates loaded on a truck, workers seen from behind\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں سے کھجوریں ملک کے دوسرے حصوں میں بھی جاتی ہیں، اور یہ بہت سے گھرانوں کی روزی کا ذریعہ ہیں۔",
+       "hi": "यहाँ से खजूरें मुल्क के दूसरे हिस्सों में भी जाती हैं, और यह बहुत से घरानों की रोज़ी का ज़रिया हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ تربت",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"date palms silhouetted at sunset in a desert valley\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جس نے زمین کی سب سے سخت گرمی جھیلی، جہاں پانچ ہزار سال پرانا ٹیلہ ہے، اور جہاں پنوں کی یاد بسی ہے۔",
+       "hi": "एक शहर जिसने ज़मीन की सबसे सख़्त गर्मी झेली, जहाँ पाँच हज़ार साल पुराना टीला है, और जहाँ पुन्नूँ की याद बसी है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"desert town lights at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا تربت۔",
+       "hi": "यह था तुर्बत।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"desert road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
