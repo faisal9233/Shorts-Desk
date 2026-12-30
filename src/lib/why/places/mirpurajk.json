@@ -1,0 +1,311 @@
+{
+ "title": "Mirpur ki Sair: Doobay Shehar ki Kahani | میرپور کی سیر: ڈوبے شہر کی کہانی",
+ "title_ur": "میرپور کی سیر: ڈوبے شہر کی کہانی",
+ "thumb_ur": "میرپور: لٹل انگلینڈ",
+ "place": "Mirpur (AJK), Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Mirpur, Azad Kashmir (New Mirpur City; Little England; pound sterling)",
+   "url": "https://en.wikipedia.org/wiki/Mirpur,_Azad_Kashmir"
+  },
+  {
+   "name": "Wikipedia, Mangla Dam (1961–1965)",
+   "url": "https://en.wikipedia.org/wiki/Mangla_Dam"
+  },
+  {
+   "name": "The Friday Times, A city under water",
+   "url": "https://thefridaytimes.com/26-Jan-2018/a-city-under-water"
+  },
+  {
+   "name": "Wikipedia, Mirpuri diaspora",
+   "url": "https://en.wikipedia.org/wiki/Mirpuri_diaspora"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "پانی کے نیچے شہر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ruins of old walls emerging from a lake bed at low water, morning mist\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جب جھیل کا پانی کم ہوتا ہے، تو اس کی تہہ سے پرانی گلیاں اور ٹوٹی دیواریں نکل آتی ہیں۔",
+       "hi": "जब झील का पानी कम होता है, तो उसकी तह से पुरानी गलियाँ और टूटी दीवारें निकल आती हैं।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"huge reservoir lake with hills around, aerial\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ ایک پورا شہر تھا، جو ایک ڈیم کی جھیل میں ڈوب گیا۔",
+       "hi": "यह एक पूरा शहर था, जो एक डैम की झील में डूब गया।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a modern city beside a large lake, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے میرپور کی سیر پر، آزاد کشمیر میں۔",
+       "hi": "आज हम चलेंगे मीरपुर की सैर पर, आज़ाद कश्मीर में।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "33.15,73.75",
+       "میرپور",
+       "PAK",
+       "منگلا@33.14,73.64",
+       "جہلم@32.94,73.73",
+       "مظفرآباد@34.37,73.47"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "میرپور آزاد کشمیر کا دوسرا بڑا شہر ہے، منگلا جھیل کے کنارے۔",
+       "hi": "मीरपुर आज़ाद कश्मीर का दूसरा बड़ा शहर है, मंगला झील के किनारे।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountain city with rivers meeting\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، آزاد کشمیر کے مظفرآباد کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, आज़ाद कश्मीर के मुज़फ़्फ़राबाद की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"wide roads and modern houses, aerial\", \"people\": false, \"label\": \"New Mirpur City\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج کا میرپور ایک نیا شہر ہے، جسے سرکاری طور پر نیو میرپور سٹی کہا جاتا ہے۔",
+       "hi": "आज का मीरपुर एक नया शहर है, जिसे सरकारी तौर पर न्यू मीरपुर सिटी कहा जाता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "منگلا ڈیم",
+   "mood": "sad",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"huge earth dam with spillway, aerial\", \"people\": false, \"stamp\": \"1961–1965\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "منگلا ڈیم دریائے جہلم پر انیس سو اکسٹھ سے انیس سو پینسٹھ کے بیچ بنا۔",
+       "hi": "मंगला डैम दरियाए जेहलम पर उन्नीस सौ इकसठ से उन्नीस सौ पैंसठ के बीच बना।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"water slowly covering empty village houses, no people\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جب جھیل بھری، تو پرانا میرپور شہر اور سینکڑوں گاؤں پانی میں ڈوب گئے۔",
+       "hi": "जब झील भरी, तो पुराना मीरपुर शहर और सैंकड़ों गाँव पानी में डूब गए।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"families seen from far leaving a village with belongings, sepia\", \"people\": true, \"stamp\": \"110,000+\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے کے مطابق ایک لاکھ دس ہزار سے زیادہ لوگوں کو اپنے گھر چھوڑنے پڑے۔",
+       "hi": "एक ज़रिये के मुताबिक़ एक लाख दस हज़ार से ज़्यादा लोगों को अपने घर छोड़ने पड़े।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"new town being built on a hillside near a lake, sepia\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ان کے لیے جھیل کے کنارے نیا میرپور بسایا گیا۔",
+       "hi": "उनके लिए झील के किनारे नया मीरपुर बसाया गया।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "لٹل انگلینڈ",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"airplane taking off at dusk\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی دور میں میرپور کے بہت سے لوگ برطانیہ جا کر بس گئے۔",
+       "hi": "इसी दौर में मीरपुर के बहुत से लोग बरतानिया जा कर बस गए।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"street in an english town with south asian shops, people seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج برطانیہ میں بسنے والے پاکستانیوں میں ایک بڑی تعداد میرپوری ہے۔",
+       "hi": "आज बरतानिया में बसने वाले पाकिस्तानियों में एक बड़ी तादाद मीरपुरी है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"big modern houses on a hillside\", \"people\": false, \"label\": \"Little England\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی لیے میرپور کو کبھی کبھی لٹل انگلینڈ بھی کہا جاتا ہے۔",
+       "hi": "इसी लिए मीरपुर को कभी कभी लिटिल इंग्लैंड भी कहा जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"shop shelves with imported goods\", \"people\": false, \"stamp\": \"£\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کی دکانوں میں برطانوی چیزیں ملتی ہیں، اور کئی دکانیں پاؤنڈ بھی قبول کرتی ہیں۔",
+       "hi": "यहाँ की दुकानों में बरतानवी चीज़ें मिलती हैं, और कई दुकानें पाउंड भी क़बूल करती हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ میرپور",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mangla lake at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جو ایک بار ڈوبا، پھر جھیل کے کنارے نئے سرے سے کھڑا ہوا۔",
+       "hi": "एक शहर जो एक बार डूबा, फिर झील के किनारे नए सिरे से खड़ा हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"city at dusk by a lake, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا میرپور۔",
+       "hi": "यह था मीरपुर।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"lakeside road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -12440,6 +12440,316 @@
   "words": 704,
   "minutes": 5.6
  },
+ "109": {
+  "title": "Dokri ki Sair: Mohenjo-daro ka Parosi | دوکری کی سیر: موئن جو دڑو کا پڑوسی",
+  "title_ur": "دوکری کی سیر: موئن جو دڑو کا پڑوسی",
+  "thumb_ur": "دوکری",
+  "place": "Dokri, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "CityPopulation.de, Dokri town (2023: 27,125)",
+    "url": "https://citypopulation.de/en/pakistan/sindh/larkana/8110204__dokri"
+   },
+   {
+    "name": "CityPopulation.de, Dokri taluka (2023: 257,394)",
+    "url": "https://www.citypopulation.de/en/pakistan/sindh/admin/larkana/81102__dokri"
+   },
+   {
+    "name": "Wikipedia, Larkana District (Moenjodaro airport ~5 km from Dokri)",
+    "url": "https://en.wikipedia.org/wiki/Larkana_District"
+   },
+   {
+    "name": "Wikipedia, Dokri",
+    "url": "https://en.wikipedia.org/wiki/Dokri"
+   },
+   {
+    "name": "UNESCO, Archaeological Ruins at Moenjodaro",
+    "url": "https://whc.unesco.org/en/list/138/"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "پرانے شہر کا پڑوسی",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient brick ruins of an indus valley city with a great bath, morning light\", \"people\": false, \"stamp\": \"~4,500 سال\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پکی اینٹوں کی گلیاں، کنویں اور ایک بڑا تالاب۔ یہ سب تقریباً ساڑھے چار ہزار سال پرانا ہے۔",
+        "hi": "पक्की ईंटों की गलियाँ, कुएँ और एक बड़ा तालाब। यह सब तक़रीबन साढ़े चार हज़ार साल पुराना है।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small modern sindh town near ancient ruins, aerial\", \"people\": false, \"label\": \"موئن جو دڑو\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ موئن جو دڑو ہے۔ اور اس کے قریب ایک چھوٹا سا آج کا قصبہ ہے۔",
+        "hi": "यह मोएन जो दड़ो है। और इसके क़रीब एक छोटा सा आज का क़स्बा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a small town among rice fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے دوکری کی سیر پر۔",
+        "hi": "आज हम चलेंगे दोकरी की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "27.37,68.10",
+        "دوکری",
+        "PAK",
+        "لاڑکانہ@27.56,68.21",
+        "موئن جو دڑو@27.33,68.14",
+        "دادو@26.73,67.78"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دوکری سندھ کے ضلع لاڑکانہ کا ایک قصبہ اور تعلقے کا صدر مقام ہے۔",
+        "hi": "दोकरी सिंध के ज़िले लाड़काना का एक क़स्बा और तअल्लुक़े का सदर मक़ाम है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town street with shops, people seen from far\", \"people\": true, \"stamp\": \"27,125\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں قصبے کی آبادی تقریباً ستائیس ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में क़स्बे की आबादी तक़रीबन सत्ताईस हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages among rice fields, aerial\", \"people\": false, \"stamp\": \"257,394\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پورے دوکری تعلقے کی آبادی تقریباً دو لاکھ ستاون ہزار۔",
+        "hi": "और पूरे दोकरी तअल्लुक़े की आबादी तक़रीबन दो लाख सत्तावन हज़ार।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "27.37,68.10",
+        "دوکری",
+        "PAK",
+        "لاڑکانہ@27.56,68.21",
+        "موئن جو دڑو@27.33,68.14",
+        "دادو@26.73,67.78"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "موئن جو دڑو کا ہوائی اڈہ لاڑکانہ سے تقریباً اٹھائیس کلومیٹر جنوب میں، اور دوکری سے صرف تقریباً پانچ کلومیٹر دور ہے۔",
+        "hi": "मोएन जो दड़ो का हवाई अड्डा लाड़काना से तक़रीबन अट्ठाईस किलोमीटर दक्षिण में, और दोकरी से सिर्फ़ तक़रीबन पाँच किलोमीटर दूर है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ہزاروں سال پرانا پڑوس",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient city reconstruction with brick houses and streets, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "موئن جو دڑو وادی سندھ کی تہذیب کے سب سے بڑے شہروں میں سے ایک تھا۔",
+        "hi": "मोएन जो दड़ो वादी ए सिंध की तहज़ीब के सबसे बड़े शहरों में से एक था।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient brick drain along a street, close up\", \"people\": false, \"label\": \"Great Bath\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس کی گلیاں سیدھی تھیں، گھروں میں نالیاں تھیں، اور شہر میں ایک بڑا غسل خانہ تھا۔",
+        "hi": "इसकी गलियाँ सीधी थीं, घरों में नालियाँ थीं, और शहर में एक बड़ा ग़ुस्ल ख़ाना था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"visitors seen from far walking among ancient ruins\", \"people\": true, \"label\": \"UNESCO\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج یہ یونیسکو کا عالمی ورثہ ہے، اور اس کے کھنڈر دیکھنے لوگ دور دور سے آتے ہیں۔",
+        "hi": "आज यह यूनेस्को का आलमी विरसा है, और इसके खंडर देखने लोग दूर दूर से आते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old fort on a hill in sindh\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، کوٹ ڈیجی کی پرانی تہذیب کا ذکر ہم خیرپور کی سیر میں کر چکے ہیں۔",
+        "hi": "याद रहे, कोट डीजी की पुरानी तहज़ीब का ज़िक्र हम ख़ैरपुर की सैर में कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "چاول کے کھیت",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"flooded rice paddies with farmers seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج کا دوکری کھیتی باڑی کا علاقہ ہے، اور لاڑکانہ کا یہ حصہ چاول کے لیے جانا جاتا ہے۔",
+        "hi": "आज का दोकरी खेती बाड़ी का इलाक़ा है, और लाड़काना का यह हिस्सा चावल के लिए जाना जाता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"river indus with green banks, aerial\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دریائے سندھ کا پانی آج بھی اس زمین کو زندگی دیتا ہے، جیسے ہزاروں سال پہلے دیتا تھا۔",
+        "hi": "दरियाए सिंध का पानी आज भी इस ज़मीन को ज़िंदगी देता है, जैसे हज़ारों साल पहले देता था।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ دوکری",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient ruins at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک چھوٹا سا قصبہ، جس کا پڑوسی دنیا کے سب سے پرانے شہروں میں سے ایک ہے۔",
+        "hi": "एक छोटा सा क़स्बा, जिसका पड़ोसी दुनिया के सबसे पुराने शहरों में से एक है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا دوکری۔",
+        "hi": "यह था दोकरी।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 109,
+  "category": "Pakistan",
+  "words": 239,
+  "minutes": 1.9
+ },
  "87": {
   "title": "Eminabad ki Sair: Saidpur ki Kahani | ایمن آباد کی سیر: سید پور کی کہانی",
   "title_ur": "ایمن آباد کی سیر: سید پور کی کہانی",
@@ -36896,6 +37206,321 @@
   "category": "Pakistan",
   "words": 235,
   "minutes": 1.9
+ },
+ "110": {
+  "title": "Mirpur ki Sair: Doobay Shehar ki Kahani | میرپور کی سیر: ڈوبے شہر کی کہانی",
+  "title_ur": "میرپور کی سیر: ڈوبے شہر کی کہانی",
+  "thumb_ur": "میرپور: لٹل انگلینڈ",
+  "place": "Mirpur (AJK), Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Mirpur, Azad Kashmir (New Mirpur City; Little England; pound sterling)",
+    "url": "https://en.wikipedia.org/wiki/Mirpur,_Azad_Kashmir"
+   },
+   {
+    "name": "Wikipedia, Mangla Dam (1961–1965)",
+    "url": "https://en.wikipedia.org/wiki/Mangla_Dam"
+   },
+   {
+    "name": "The Friday Times, A city under water",
+    "url": "https://thefridaytimes.com/26-Jan-2018/a-city-under-water"
+   },
+   {
+    "name": "Wikipedia, Mirpuri diaspora",
+    "url": "https://en.wikipedia.org/wiki/Mirpuri_diaspora"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "پانی کے نیچے شہر",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ruins of old walls emerging from a lake bed at low water, morning mist\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جب جھیل کا پانی کم ہوتا ہے، تو اس کی تہہ سے پرانی گلیاں اور ٹوٹی دیواریں نکل آتی ہیں۔",
+        "hi": "जब झील का पानी कम होता है, तो उसकी तह से पुरानी गलियाँ और टूटी दीवारें निकल आती हैं।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"huge reservoir lake with hills around, aerial\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ ایک پورا شہر تھا، جو ایک ڈیم کی جھیل میں ڈوب گیا۔",
+        "hi": "यह एक पूरा शहर था, जो एक डैम की झील में डूब गया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a modern city beside a large lake, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے میرپور کی سیر پر، آزاد کشمیر میں۔",
+        "hi": "आज हम चलेंगे मीरपुर की सैर पर, आज़ाद कश्मीर में।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "33.15,73.75",
+        "میرپور",
+        "PAK",
+        "منگلا@33.14,73.64",
+        "جہلم@32.94,73.73",
+        "مظفرآباد@34.37,73.47"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "میرپور آزاد کشمیر کا دوسرا بڑا شہر ہے، منگلا جھیل کے کنارے۔",
+        "hi": "मीरपुर आज़ाद कश्मीर का दूसरा बड़ा शहर है, मंगला झील के किनारे।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountain city with rivers meeting\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، آزاد کشمیر کے مظفرآباد کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, आज़ाद कश्मीर के मुज़फ़्फ़राबाद की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"wide roads and modern houses, aerial\", \"people\": false, \"label\": \"New Mirpur City\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج کا میرپور ایک نیا شہر ہے، جسے سرکاری طور پر نیو میرپور سٹی کہا جاتا ہے۔",
+        "hi": "आज का मीरपुर एक नया शहर है, जिसे सरकारी तौर पर न्यू मीरपुर सिटी कहा जाता है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "منگلا ڈیم",
+    "mood": "sad",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"huge earth dam with spillway, aerial\", \"people\": false, \"stamp\": \"1961–1965\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "منگلا ڈیم دریائے جہلم پر انیس سو اکسٹھ سے انیس سو پینسٹھ کے بیچ بنا۔",
+        "hi": "मंगला डैम दरियाए जेहलम पर उन्नीस सौ इकसठ से उन्नीस सौ पैंसठ के बीच बना।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"water slowly covering empty village houses, no people\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جب جھیل بھری، تو پرانا میرپور شہر اور سینکڑوں گاؤں پانی میں ڈوب گئے۔",
+        "hi": "जब झील भरी, तो पुराना मीरपुर शहर और सैंकड़ों गाँव पानी में डूब गए।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"families seen from far leaving a village with belongings, sepia\", \"people\": true, \"stamp\": \"110,000+\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق ایک لاکھ دس ہزار سے زیادہ لوگوں کو اپنے گھر چھوڑنے پڑے۔",
+        "hi": "एक ज़रिये के मुताबिक़ एक लाख दस हज़ार से ज़्यादा लोगों को अपने घर छोड़ने पड़े।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"new town being built on a hillside near a lake, sepia\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ان کے لیے جھیل کے کنارے نیا میرپور بسایا گیا۔",
+        "hi": "उनके लिए झील के किनारे नया मीरपुर बसाया गया।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "لٹل انگلینڈ",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"airplane taking off at dusk\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی دور میں میرپور کے بہت سے لوگ برطانیہ جا کر بس گئے۔",
+        "hi": "इसी दौर में मीरपुर के बहुत से लोग बरतानिया जा कर बस गए।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"street in an english town with south asian shops, people seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج برطانیہ میں بسنے والے پاکستانیوں میں ایک بڑی تعداد میرپوری ہے۔",
+        "hi": "आज बरतानिया में बसने वाले पाकिस्तानियों में एक बड़ी तादाद मीरपुरी है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"big modern houses on a hillside\", \"people\": false, \"label\": \"Little England\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی لیے میرپور کو کبھی کبھی لٹل انگلینڈ بھی کہا جاتا ہے۔",
+        "hi": "इसी लिए मीरपुर को कभी कभी लिटिल इंग्लैंड भी कहा जाता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"shop shelves with imported goods\", \"people\": false, \"stamp\": \"£\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کی دکانوں میں برطانوی چیزیں ملتی ہیں، اور کئی دکانیں پاؤنڈ بھی قبول کرتی ہیں۔",
+        "hi": "यहाँ की दुकानों में बरतानवी चीज़ें मिलती हैं, और कई दुकानें पाउंड भी क़बूल करती हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ میرپور",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mangla lake at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جو ایک بار ڈوبا، پھر جھیل کے کنارے نئے سرے سے کھڑا ہوا۔",
+        "hi": "एक शहर जो एक बार डूबा, फिर झील के किनारे नए सिरे से खड़ा हुआ।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"city at dusk by a lake, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا میرپور۔",
+        "hi": "यह था मीरपुर।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"lakeside road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 110,
+  "category": "Pakistan",
+  "words": 223,
+  "minutes": 1.8
  },
  "21": {
   "title": "Mirpur Khas ki Sair: Aamon ka Shehar | میرپور خاص کی سیر: آموں کا شہر",
