@@ -24,7 +24,7 @@ chapters = [
   ("خیرپور سے کچھ دور ایک چٹانی پہاڑی پر کوٹ ڈیجی کا قلعہ ہے، جو تالپور دور میں بنا۔", "ख़ैरपुर से कुछ दूर एक चट्टानी पहाड़ी पर कोट डीजी का क़िला है, जो तालपुर दौर में बना।", "massive brick fort with round bastions on a rocky ridge", 0, {"label": "کوٹ ڈیجی قلعہ", "hit": True}),
   ("ایک ذریعے کے مطابق یہ سترہ سو پچاسی سے سترہ سو پچانوے کے بیچ بنایا گیا۔", "एक ज़रिये के मुताबिक़ यह सत्रह सौ पचासी से सत्रह सौ पचानवे के बीच बनाया गया।", "fort walls with zigzag battlements, afternoon", 0, {"stamp": "1785–1795"}),
   ("مگر اسی جگہ اس سے کہیں پرانا راز بھی چھپا ہے۔", "मगर इसी जगह इससे कहीं पुराना राज़ भी छुपा है।", "archaeological trench with ancient brick layers", 0, {}),
-  ("کوٹ ڈیجی کی کھدائی میں ہڑپہ سے بھی پہلے کی ایک بستی ملی۔ یہ تہذیب تقریباً پانچ ہزار تین سو سے چار ہزار چھ سو سال پرانی بتائی جاتی ہے۔", "कोट डीजी की खुदाई में हड़प्पा से भी पहले की एक बस्ती मिली। यह तहज़ीब तक़रीबन पाँच हज़ार तीन सौ से चार हज़ार छह सौ साल पुरानी बताई जाती है।", "ancient pottery shards with painted patterns, close up", 0, {"label": "Kot Diji culture", "stamp": "~3300–2600 BCE"}),
+  ("کوٹ ڈیجی کی کھدائی میں ہڑپہ سے بھی پہلے کی ایک بستی ملی۔ یہ تہذیب تقریباً پانچ ہزار تین سو سے چار ہزار چھ سو سال پرانی بتائی جاتی ہے۔", "कोट डीजी की खुदाई में हड़प्पा से भी पहले की एक बस्ती मिली। यह तहज़ीब तक़रीबन पाँच हज़ार तीन सौ से चार हज़ार छह सौ साल पुरानी बताई जाती है।", "ancient pottery shards with painted patterns, close up", 0, {"label": "Kot Diji culture", "stamp": "~5,000 سال"}),
  ]),
  ("سنہری فصل", "upbeat", [
   ("خیرپور کی سب سے مشہور کھجور اصیل ہے۔", "ख़ैरपुर की सबसे मशहूर खजूर असील है।", "fresh yellow aseel dates in a basket, close up", 0, {"label": "اصیل", "hit": True}),
@@ -45,7 +45,7 @@ sources = [
  ("Wikipedia, Khairpur District (2023: 2,597,535)", "https://en.wikipedia.org/wiki/Khairpur_District"),
  ("Daily Times, History of Khairpur and the royal Talpurs of Sindh", "https://dailytimes.com.pk/230879/history-of-khairpur-and-the-royal-talpurs-of-sindh/"),
  ("Dawn, Kot Diji Fort: a symbol of the Talpur dynasty", "https://www.dawn.com/news/1177325"),
- ("Wikipedia, Kot Diji (c. 3300–2600 BCE)", "https://en.wikipedia.org/wiki/Kot_Diji"),
+ ("Wikipedia, Kot Diji (Kot Diji culture)", "https://en.wikipedia.org/wiki/Kot_Diji"),
  ("Dawn, Khairpur's story of dates and the SEZ", "https://www.dawn.com/news/1603376"),
  ("Dawn, Dynamics of date farming in Khairpur (Aseel)", "https://www.dawn.com/news/1354359"),
  ("Express Tribune, Experts call for boosting date palm industry", "https://tribune.com.pk/story/2487102/entertainment"),

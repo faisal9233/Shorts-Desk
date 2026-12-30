@@ -27,7 +27,7 @@
    "url": "https://www.dawn.com/news/1177325"
   },
   {
-   "name": "Wikipedia, Kot Diji (c. 3300–2600 BCE)",
+   "name": "Wikipedia, Kot Diji (Kot Diji culture)",
    "url": "https://en.wikipedia.org/wiki/Kot_Diji"
   },
   {
@@ -288,7 +288,7 @@
      "visual": {
       "kind": "cine",
       "args": [
-       "[{\"prompt\": \"ancient pottery shards with painted patterns, close up\", \"people\": false, \"label\": \"Kot Diji culture\", \"stamp\": \"~3300–2600 BCE\"}]"
+       "[{\"prompt\": \"ancient pottery shards with painted patterns, close up\", \"people\": false, \"label\": \"Kot Diji culture\", \"stamp\": \"~5,000 سال\"}]"
       ]
      },
      "lines": [
