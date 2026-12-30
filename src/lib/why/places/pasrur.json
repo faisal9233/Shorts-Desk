@@ -1,0 +1,298 @@
+{
+ "title": "Pasrur ki Sair: Babur ke Daur ka Qasba | پسرور کی سیر: بابر کے دور کا قصبہ",
+ "title_ur": "پسرور کی سیر: بابر کے دور کا قصبہ",
+ "thumb_ur": "پسرور",
+ "place": "Pasrur, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Pasrur (founded in Babur's reign; 1901; 2023: 102,717)",
+   "url": "https://en.wikipedia.org/wiki/Pasrur"
+  },
+  {
+   "name": "Wikipedia, Pasrur Tehsil (2023: 970,366)",
+   "url": "https://en.wikipedia.org/wiki/Pasrur_Tehsil"
+  },
+  {
+   "name": "CityPopulation.de, Pasrur",
+   "url": "https://citypopulation.de/en/pakistan/punjab/sialkot/7320309__pasrūr"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "بابر کے دور کا قصبہ",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mughal cavalry crossing plains, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سولہویں صدی۔ ہندوستان میں ایک نئی سلطنت کی بنیاد پڑ رہی ہے۔",
+       "hi": "सोलहवीं सदी। हिंदुस्तान में एक नई सल्तनत की बुनियाद पड़ रही है।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"village founder seen from far marking land, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی دور میں سیالکوٹ کے قریب ایک جٹ سردار ایک نئی بستی بساتا ہے۔",
+       "hi": "उसी दौर में सियालकोट के क़रीब एक जट सरदार एक नई बस्ती बसाता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a punjab town among green fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے پسرور کی سیر پر۔",
+       "hi": "आज हम चलेंगे पसरूर की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.26,74.66",
+       "پسرور",
+       "PAK",
+       "سیالکوٹ@32.49,74.53",
+       "نارووال@32.10,74.87",
+       "ڈسکہ@32.32,74.35"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پسرور پنجاب کے ضلع سیالکوٹ کی ایک تحصیل اور شہر ہے۔",
+       "hi": "पसरूर पंजाब के ज़िले सियालकोट की एक तहसील और शहर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"102,717\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ تین ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख तीन हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old small town street, sepia\", \"people\": false, \"stamp\": \"1901: 8,335\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو ایک میں یہاں صرف تقریباً آٹھ ہزار تین سو لوگ تھے۔",
+       "hi": "उन्नीस सौ एक में यहाँ सिर्फ़ तक़रीबन आठ हज़ार तीन सौ लोग थे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among rice fields, aerial\", \"people\": false, \"stamp\": \"970,366\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پوری تحصیل کی آبادی تقریباً نو لاکھ ستر ہزار ہے، جن میں سے تقریباً چھیاسی فیصد دیہات میں رہتے ہیں۔",
+       "hi": "और पूरी तहसील की आबादी तक़रीबन नौ लाख सत्तर हज़ार है, जिनमें से तक़रीबन छियासी फ़ीसद देहात में रहते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "بانی اور تحصیل",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"early village with mud walls, painting style\", \"people\": false, \"label\": \"باجوہ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پسرور مغل بادشاہ بابر کے دور میں ایک جٹ، چوہدری متیکا باجوہ، نے بسایا۔",
+       "hi": "पसरूर मुग़ल बादशाह बाबर के दौर में एक जट, चौधरी मतीका बाजवा, ने बसाया।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"colonial tehsil office, sepia\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انگریزوں کے دور میں پسرور سیالکوٹ ضلع کی درمیانی تحصیل کا صدر مقام بنا۔",
+       "hi": "अंग्रेज़ों के दौर में पसरूर सियालकोट ज़िले की दरमियानी तहसील का सदर मक़ाम बना।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.26,74.66",
+       "پسرور",
+       "PAK",
+       "سیالکوٹ@32.49,74.53",
+       "نارووال@32.10,74.87",
+       "ڈسکہ@32.32,74.35"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، سیالکوٹ ضلع کے ڈسکہ اور سمبڑیال کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, सियालकोट ज़िले के डसका और सम्बड़ियाल की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کھیتوں کا علاقہ",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rice paddies with farmers seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پسرور کے آس پاس کا علاقہ زیادہ تر دیہاتی ہے، اور یہاں چاول اور گندم کی کاشت ہوتی ہے۔",
+       "hi": "पसरूर के आस पास का इलाक़ा ज़्यादा तर देहाती है, और यहाँ चावल और गेहूँ की काश्त होती है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"grain market with trolleys\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر ان سینکڑوں گاؤں کا بازار اور مرکز ہے۔",
+       "hi": "शहर इन सैंकड़ों गाँव का बाज़ार और मरकज़ है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"workers seen from far entering a factory gate\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سیالکوٹ کے قریب ہونے کی وجہ سے یہاں کے بہت سے لوگ وہاں کی صنعتوں میں بھی کام کرتے ہیں۔",
+       "hi": "सियालकोट के क़रीब होने की वजह से यहाँ के बहुत से लोग वहाँ की सनअतों में भी काम करते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ پسرور",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fields at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک پرانا قصبہ، جو بابر کے دور میں بسا، اور آج بھی کھیتوں کے بیچ زندہ ہے۔",
+       "hi": "एक पुराना क़स्बा, जो बाबर के दौर में बसा, और आज भी खेतों के बीच ज़िंदा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا پسرور۔",
+       "hi": "यह था पसरूर।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
