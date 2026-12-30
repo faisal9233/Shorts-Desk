@@ -1,0 +1,648 @@
+{
+ "title": "Sadiqabad ki Sair: Do Soobon ka Sangam | صادق آباد کی سیر: دو صوبوں کا سنگم",
+ "title_ur": "صادق آباد کی سیر: دو صوبوں کا سنگم",
+ "thumb_ur": "صادق آباد: آخری نواب کا شہر",
+ "place": "Sadiqabad, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Sadiqabad, Punjab (2017: ~238,313; named after the last Nawab)",
+   "url": "https://en.wikipedia.org/wiki/Sadiqabad,_Punjab"
+  },
+  {
+   "name": "Wikipedia, Sadiqabad Tehsil",
+   "url": "https://en.wikipedia.org/wiki/Sadiqabad_Tehsil"
+  },
+  {
+   "name": "CityPopulation.de, Sadiqabad Tehsil (2023: 1,381,759)",
+   "url": "https://www.citypopulation.de/en/pakistan/punjab/admin/rahim_yar_khan/72602__sadiqabad"
+  },
+  {
+   "name": "Wikipedia, Sadeq Khan V, last Nawab of Bahawalpur (1907–1955)",
+   "url": "https://en.wikipedia.org/wiki/Sadeq_Mohammad_Khan_V"
+  },
+  {
+   "name": "Wikipedia, Bahawalpur (princely state)",
+   "url": "https://en.wikipedia.org/wiki/Bahawalpur_(princely_state)"
+  },
+  {
+   "name": "Wikipedia, Fauji Fertilizer Company",
+   "url": "https://en.wikipedia.org/wiki/Fauji_Fertilizer_Company"
+  },
+  {
+   "name": "Wikipedia, Machi Goth",
+   "url": "https://en.wikipedia.org/wiki/Machi_Goth"
+  },
+  {
+   "name": "Business Recorder, Goth Machhi design capacity (Mari gas)",
+   "url": "https://www.brecorder.com/news/3070383"
+  },
+  {
+   "name": "World Bank, Fauji Fertilizer project",
+   "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P010106"
+  },
+  {
+   "name": "Wikipedia, Bhong Mosque",
+   "url": "https://en.wikipedia.org/wiki/Bhong_Mosque"
+  },
+  {
+   "name": "District Government Rahim Yar Khan, District industries",
+   "url": "https://rykhan.punjab.gov.pk/node/127"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "دو صوبوں کی سرحد",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"highway with a provincial border sign and fields on both sides, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک سڑک ہے۔ اس کے ایک طرف پنجاب ہے، اور کچھ ہی آگے سندھ شروع ہو جاتا ہے۔",
+       "hi": "एक सड़क है। इसके एक तरफ़ पंजाब है, और कुछ ही आगे सिंध शुरू हो जाता है।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"people seen from far chatting at a roadside tea stall, warm light\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں لوگ ایک ہی جملے میں پنجابی، سرائیکی اور سندھی کے لفظ ملا دیتے ہیں۔",
+       "hi": "यहाँ लोग एक ही जुमले में पंजाबी, सराइकी और सिंधी के लफ़्ज़ मिला देते हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old royal palace gate with guards seen from far, painting style\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور اس شہر کا نام ایک ایسے نواب کے نام پر ہے، جو اپنی ریاست کا آخری حکمران تھا۔",
+       "hi": "और इस शहर का नाम एक ऐसे नवाब के नाम पर है, जो अपनी रियासत का आख़िरी हुक्मरान था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town with factories and cotton fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے صادق آباد کی سیر پر۔",
+       "hi": "आज हम चलेंगे सादिक़ाबाद की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "28.31,70.13",
+       "صادق آباد",
+       "PAK",
+       "رحیم یار خان@28.42,70.30",
+       "سکھر@27.70,68.86",
+       "بھونگ@28.36,69.91"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "صادق آباد پنجاب کے ضلع رحیم یار خان کی ایک تحصیل اور شہر ہے۔",
+       "hi": "सादिक़ाबाद पंजाब के ज़िले रहीम यार ख़ान की एक तहसील और शहर है।"
+      },
+      {
+       "ur": "یہ پنجاب کا تقریباً آخری بڑا شہر ہے، اور اس کے بالکل پاس سندھ کی سرحد ہے۔",
+       "hi": "यह पंजाब का तक़रीबन आख़िरी बड़ा शहर है, और इसके बिल्कुल पास सिंध की सरहद है।"
+      },
+      {
+       "ur": "اس کے مغرب میں دریائے سندھ ہے، اور جنوب مشرق کی طرف ریت کا علاقہ چولستان شروع ہوتا ہے۔",
+       "hi": "इसके मग़रिब में दरियाए सिंध है, और जुनूब मशरिक़ की तरफ़ रेत का इलाक़ा चोलिस्तान शुरू होता है।"
+      },
+      {
+       "ur": "سرحد کے اُس پار سندھ کے قصبے گھوٹکی اور ڈہرکی ہیں، جہاں بھی کھاد اور گیس کی صنعت ہے۔",
+       "hi": "सरहद के उस पार सिंध के क़स्बे घोटकी और डहरकी हैं, जहाँ भी खाद और गैस की सनअत है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town road with rickshaws and shops, people seen from far, afternoon\", \"people\": true, \"stamp\": \"~238,000\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سترہ کی مردم شماری میں شہر کی آبادی تقریباً دو لاکھ اڑتیس ہزار تھی۔",
+       "hi": "दो हज़ार सत्रह की मर्दुम शुमारी में शहर की आबादी तक़रीबन दो लाख अड़तीस हज़ार थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages and fields with canals, aerial, morning\", \"people\": false, \"stamp\": \"1,381,759\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور دو ہزار تئیس میں پوری تحصیل کی آبادی تقریباً تیرہ لاکھ بیاسی ہزار تھی۔",
+       "hi": "और दो हज़ार तेईस में पूरी तहसील की आबादी तक़रीबन तेरह लाख बयासी हज़ार थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"long trucks on a highway beside a railway track, sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کراچی سے لاہور جانے والی قومی شاہراہ اور ریلوے لائن دونوں اسی علاقے سے گزرتی ہیں۔",
+       "hi": "कराची से लाहौर जाने वाली क़ौमी शाहराह और रेलवे लाइन दोनों इसी इलाक़े से गुज़रती हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"roadside truck stop with colorful trucks and tea stalls at night, lights\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی لیے یہاں ٹرکوں کے اڈے، ہوٹل اور ورکشاپس بہت ہیں، اور شہر رات کو بھی جاگتا رہتا ہے۔",
+       "hi": "इसी लिए यहाँ ट्रकों के अड्डे, होटल और वर्कशॉप्स बहुत हैं, और शहर रात को भी जागता रहता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "آخری نواب",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "28.31,70.13",
+       "صادق آباد",
+       "PAK",
+       "رحیم یار خان@28.42,70.30",
+       "سکھر@27.70,68.86",
+       "بھونگ@28.36,69.91"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کبھی یہ پورا علاقہ ریاست بہاولپور کا حصہ تھا، جس پر عباسی نواب حکومت کرتے تھے۔",
+       "hi": "कभी यह पूरा इलाक़ा रियासत बहावलपुर का हिस्सा था, जिस पर अब्बासी नवाब हुकूमत करते थे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old royal court painting with nobles seen from far, rich colors\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بہاولپور ریاست اٹھارہویں صدی میں قائم ہوئی، اور تقریباً دو سو سال تک قائم رہی۔",
+       "hi": "बहावलपुर रियासत अठारहवीं सदी में क़ायम हुई, और तक़रीबन दो सौ साल तक क़ायम रही।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"grand white palace with domes and gardens, painting style, golden light\", \"people\": false, \"stamp\": \"1907–1955\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس ریاست کے بارہویں اور آخری نواب، صادق خان پنجم، نے انیس سو سات سے انیس سو پچپن تک حکومت کی۔",
+       "hi": "इस रियासत के बारहवें और आख़िरी नवाब, सादिक़ ख़ान पंजुम, ने उन्नीस सौ सात से उन्नीस सौ पचपन तक हुकूमत की।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town name board at an old gate, close up\", \"people\": false, \"label\": \"صادق آباد\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انہی کے نام پر اس شہر کا نام صادق آباد رکھا گیا۔",
+       "hi": "इन्हीं के नाम पर इस शहर का नाम सादिक़ाबाद रखा गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"newly built town with straight roads, sepia photograph look\", \"people\": true, \"stamp\": \"1948\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے کے مطابق نئے شہر کا افتتاح انیس سو اڑتالیس میں ہوا، یعنی پاکستان بننے کے ایک سال بعد۔",
+       "hi": "एक ज़रिये के मुताबिक़ नए शहर का इफ़्तिताह उन्नीस सौ अड़तालीस में हुआ, यानी पाकिस्तान बनने के एक साल बाद।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green flag raised over an old palace, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "نواب صادق خان پنجم نے پاکستان بننے کے بعد اپنی ریاست کو پاکستان سے ملایا۔",
+       "hi": "नवाब सादिक़ ख़ान पंजुम ने पाकिस्तान बनने के बाद अपनी रियासत को पाकिस्तान से मिलाया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"grand old college building with arches and lawns, morning light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ان کا دور بہاولپور میں تعلیم، نہروں اور عمارتوں کی تعمیر کے لیے یاد کیا جاتا ہے۔",
+       "hi": "उनका दौर बहावलपुर में तालीम, नहरों और इमारतों की तामीर के लिए याद किया जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old map with state borders fading away, parchment\", \"people\": false, \"stamp\": \"1955\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر انیس سو پچپن میں ریاست بہاولپور ختم ہو کر مغربی پاکستان میں شامل ہو گئی۔",
+       "hi": "फिर उन्नीस सौ पचपन में रियासत बहावलपुर ख़त्म हो कर मग़रिबी पाकिस्तान में शामिल हो गई।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کھاد کا کارخانہ",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"large fertilizer plant with towers and pipes, aerial, morning\", \"people\": false, \"label\": \"گوٹھ ماچھی\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "صادق آباد کے پاس گوٹھ ماچھی میں پاکستان کے سب سے بڑے کھاد کے کارخانوں میں سے ایک ہے۔",
+       "hi": "सादिक़ाबाद के पास गोठ माछी में पाकिस्तान के सबसे बड़े खाद के कारख़ानों में से एक है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"workers seen from far in helmets inside a chemical plant, daylight\", \"people\": true, \"stamp\": \"1979–82\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ فوجی فرٹیلائزر کمپنی کا پہلا یوریا کا کارخانہ تھا، جو انیس سو اناسی بیاسی کے دوران شروع ہوا۔",
+       "hi": "यह फ़ौजी फ़र्टिलाइज़र कंपनी का पहला यूरिया का कारख़ाना था, जो उन्नीस सौ उनासी बयासी के दौरान शुरू हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"white urea granules pouring onto a conveyor, close up\", \"people\": false, \"stamp\": \"~1.33M t/yr\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک رپورٹ کے مطابق آج یہاں سال میں تقریباً تیرہ لاکھ ٹن یوریا بنانے کی صلاحیت ہے۔",
+       "hi": "एक रिपोर्ट के मुताबिक़ आज यहाँ साल में तक़रीबन तेरह लाख टन यूरिया बनाने की सलाहियत है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"gas pipeline crossing a desert landscape, wide shot\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کے لیے گیس سندھ کے ماڑی کے گیس فیلڈز سے آتی ہے۔",
+       "hi": "इसके लिए गैस सिंध के माड़ी के गैस फ़ील्ड्ज़ से आती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"simple diagram style animation of gas to ammonia to urea, clean graphics\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہی گیس کھاد بنانے کا اصل خام مال ہے۔ گیس سے پہلے امونیا بنتی ہے، اور پھر امونیا سے یوریا۔",
+       "hi": "यही गैस खाद बनाने का असल ख़ाम माल है। गैस से पहले अमोनिया बनती है, और फिर अमोनिया से यूरिया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"farmer seen from behind spreading fertilizer in a green wheat field\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں بننے والی کھاد ملک بھر کے کسانوں تک جاتی ہے، اور گندم اور کپاس کی فصل بڑھاتی ہے۔",
+       "hi": "यहाँ बनने वाली खाद मुल्क भर के किसानों तक जाती है, और गेहूँ और कपास की फ़सल बढ़ाती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"neat residential colony with trees and a school building, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کارخانے کے ساتھ ملازمین کے لیے ایک الگ کالونی، سکول اور ہسپتال بھی بنے ہیں۔",
+       "hi": "कारख़ाने के साथ मुलाज़िमीन के लिए एक अलग कॉलोनी, स्कूल और हस्पताल भी बने हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "بھونگ کی مسجد",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"richly decorated village mosque with colorful tiles and gold, golden hour\", \"people\": false, \"label\": \"بھونگ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "صادق آباد تحصیل میں ہی بھونگ کا گاؤں ہے، جہاں کی مسجد دنیا بھر میں مشہور ہے۔",
+       "hi": "सादिक़ाबाद तहसील में ही भोंग का गाँव है, जहाँ की मस्जिद दुनिया भर में मशहूर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"craftsmen's hands setting colored tiles, close up\", \"people\": true, \"stamp\": \"1932–1982\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس پر انیس سو بتیس سے انیس سو بیاسی تک، تقریباً پچاس سال کام ہوا۔",
+       "hi": "इस पर उन्नीस सौ बत्तीस से उन्नीस सौ बयासी तक, तक़रीबन पचास साल काम हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ornate mosque courtyard with marble and mirror work, afternoon\", \"people\": false, \"stamp\": \"1986\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو چھیاسی میں اسے آغا خان ایوارڈ ملا۔ اس کی پوری کہانی ہم رحیم یار خان کی قسط میں سنا چکے ہیں۔",
+       "hi": "उन्नीस सौ छियासी में इसे आग़ा ख़ान अवॉर्ड मिला। इसकी पूरी कहानी हम रहीम यार ख़ान की क़िस्त में सुना चुके हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"visitors seen from far at the gate of an ornate mosque, evening\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "صادق آباد آنے والے بہت سے لوگ بھونگ کی مسجد دیکھنے ضرور جاتے ہیں۔",
+       "hi": "सादिक़ाबाद आने वाले बहुत से लोग भोंग की मस्जिद देखने ज़रूर जाते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کپاس اور گنا",
+   "mood": "festive",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cotton field with white bolls and pickers seen from far, sunny\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "صادق آباد کے آس پاس کے کھیتوں میں کپاس اور گنا بہت اگتا ہے۔",
+       "hi": "सादिक़ाबाद के आस पास के खेतों में कपास और गन्ना बहुत उगता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"canal water flowing into green fields under a hot sun\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گرمیوں میں یہاں بہت سخت گرمی پڑتی ہے، مگر نہری پانی سے کھیت سبز رہتے ہیں۔",
+       "hi": "गर्मियों में यहाँ बहुत सख़्त गर्मी पड़ती है, मगर नहरी पानी से खेत सब्ज़ रहते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"women seen from far in colorful clothes picking cotton, golden light\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کپاس کی چنائی کے موسم میں عورتیں رنگ برنگے کپڑوں میں کھیتوں میں کام کرتی ہیں، اور کھیت سفید ہو جاتے ہیں۔",
+       "hi": "कपास की चुनाई के मौसम में औरतें रंग बिरंगे कपड़ों में खेतों में काम करती हैं, और खेत सफ़ेद हो जाते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tractor trolleys loaded with sugarcane on a rural road, dust\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "رحیم یار خان ضلع میں چھ شوگر ملیں ہیں، اور ان کے لیے گنا ان کھیتوں سے بھی جاتا ہے۔",
+       "hi": "रहीम यार ख़ान ज़िले में छह शुगर मिलें हैं, और इनके लिए गन्ना इन खेतों से भी जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"market with cotton bales and grain sacks, traders seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کی منڈیوں میں کپاس کی گانٹھیں، گندم کی بوریاں اور سبزیاں بکتی ہیں۔",
+       "hi": "यहाँ की मंडियों में कपास की गाँठें, गेहूँ की बोरियाँ और सब्ज़ियाँ बिकती हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"street food stall with roasting meat and tea at night, warm light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شام کو بازاروں میں سجّی، دال اور چائے کے ڈھابوں پر رونق ہوتی ہے۔",
+       "hi": "शाम को बाज़ारों में सज्जी, दाल और चाय के ढाबों पर रौनक़ होती है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ صادق آباد",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"highway at sunset with factory lights far away\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جو ایک نواب کے نام پر بسا، جو دو صوبوں کو جوڑتا ہے، اور جہاں سے ملک بھر کے کھیتوں کو کھاد جاتی ہے۔",
+       "hi": "एक शहर जो एक नवाब के नाम पर बसा, जो दो सूबों को जोड़ता है, और जहाँ से मुल्क भर के खेतों को खाद जाती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cotton field at dusk with warm sky, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا صادق آباد۔",
+       "hi": "यह था सादिक़ाबाद।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"road through cotton fields at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
