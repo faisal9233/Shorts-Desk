@@ -1,0 +1,279 @@
+{
+ "title": "Chawinda ki Sair: Sarhad ke Paas | چونڈہ کی سیر: سرحد کے پاس",
+ "title_ur": "چونڈہ کی سیر: سرحد کے پاس",
+ "thumb_ur": "چونڈہ",
+ "place": "Chawinda, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "CityPopulation.de, Chawinda (1972–2023)",
+   "url": "https://www.citypopulation.de/en/pakistan/punjab/sialkot/7320302__chawinda"
+  },
+  {
+   "name": "Wikipedia, Chawinda (Pasrur Tehsil)",
+   "url": "https://en.wikipedia.org/wiki/Chawinda"
+  },
+  {
+   "name": "Wikipedia, Pasrur Tehsil (2023: 970,366)",
+   "url": "https://en.wikipedia.org/wiki/Pasrur_Tehsil"
+  },
+  {
+   "name": "Wikipedia, Sialkot District (2023: 4,499,394)",
+   "url": "https://en.wikipedia.org/wiki/Sialkot_District"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "سرحد کے پاس کا قصبہ",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green wheat fields with distant hills, morning haze\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سیالکوٹ کے مشرق میں، جموں کی سرحد کے قریب ہرے کھیت اور چھوٹے گاؤں۔",
+       "hi": "सियालकोट के मशरिक़ में, जम्मू की सरहद के क़रीब हरे खेत और छोटे गाँव।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small town among fields\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ان کے بیچ ایک قصبہ ہے، جس کی آبادی پچاس سال میں تقریباً تین گنا ہو گئی۔",
+       "hi": "इनके बीच एक क़स्बा है, जिसकी आबादी पचास साल में तक़रीबन तीन गुना हो गई।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town among fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے چونڈہ کی سیر پر۔",
+       "hi": "आज हम चलेंगे चविंडा की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.34,74.71",
+       "چونڈہ",
+       "PAK",
+       "پسرور@32.26,74.66",
+       "سیالکوٹ@32.49,74.53",
+       "ظفروال@32.35,74.90"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "چونڈہ پنجاب کے ضلع سیالکوٹ کی تحصیل پسرور کا ایک قصبہ ہے، جموں کی سرحد کے قریب۔",
+       "hi": "चविंडा पंजाब के ज़िले सियालकोट की तहसील पसरूर का एक क़स्बा है, जम्मू की सरहद के क़रीब।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small town bazaar, people seen from far\", \"people\": true, \"stamp\": \"29,140\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً انتیس ہزار ایک سو تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन उनतीस हज़ार एक सौ थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.34,74.71",
+       "چونڈہ",
+       "PAK",
+       "پسرور@32.26,74.66",
+       "سیالکوٹ@32.49,74.53",
+       "ظفروال@32.35,74.90"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو بہتر میں یہ تقریباً ساڑھے دس ہزار تھی، انیس سو اٹھانوے میں تقریباً اکیس ہزار، اور دو ہزار سترہ میں تقریباً ستائیس ہزار۔",
+       "hi": "उन्नीस सौ बहत्तर में यह तक़रीबन साढ़े दस हज़ार थी, उन्नीस सौ अट्ठानवे में तक़रीबन इक्कीस हज़ार, और दो हज़ार सत्रह में तक़रीबन सत्ताईस हज़ार।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پسرور کا علاقہ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among fields, aerial\", \"people\": false, \"stamp\": \"tehsil 970,366\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "چونڈہ پسرور تحصیل کا حصہ ہے، جس کی آبادی دو ہزار تئیس میں تقریباً ساڑھے نو لاکھ سے زیادہ تھی۔",
+       "hi": "चविंडा पसरूर तहसील का हिस्सा है, जिसकी आबादी दो हज़ार तेईस में तक़रीबन साढ़े नौ लाख से ज़्यादा थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy Sialkot street seen from far\", \"people\": true, \"stamp\": \"4,499,394\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پورے ضلع سیالکوٹ کی آبادی تقریباً پینتالیس لاکھ ہے۔",
+       "hi": "और पूरे ज़िले सियालकोट की आबादी तक़रीबन पैंतालीस लाख है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.34,74.71",
+       "چونڈہ",
+       "PAK",
+       "پسرور@32.26,74.66",
+       "سیالکوٹ@32.49,74.53",
+       "ظفروال@32.35,74.90"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، سیالکوٹ اور پسرور کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, सियालकोट और पसरूर की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کھیتوں کی زندگی",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"farmers seen from far in wheat fields\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج چونڈہ آس پاس کے گاؤں کا بازار ہے، اور یہاں کی زندگی کھیتوں کے ساتھ چلتی ہے۔",
+       "hi": "आज चविंडा आस पास के गाँव का बाज़ार है, और यहाँ की ज़िंदगी खेतों के साथ चलती है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"quiet lane\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سچ یہ ہے کہ اس قصبے کی بنیاد کی تفصیل ہمیں کسی پکے ذریعے سے نہیں ملی۔",
+       "hi": "सच यह है कि इस क़स्बे की बुनियाद की तफ़सील हमें किसी पक्के ज़रिये से नहीं मिली।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ چونڈہ",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fields at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سرحد کے قریب ہرے کھیتوں کے بیچ ایک قصبہ۔",
+       "hi": "सरहद के क़रीब हरे खेतों के बीच एक क़स्बा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا چونڈہ۔",
+       "hi": "यह था चविंडा।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

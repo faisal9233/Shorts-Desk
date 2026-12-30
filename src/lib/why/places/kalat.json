@@ -1,0 +1,261 @@
+{
+ "title": "Kalat ki Sair: Khanon ka Darul Hukumat | قلات کی سیر: خانوں کا دارالحکومت",
+ "title_ur": "قلات کی سیر: خانوں کا دارالحکومت",
+ "thumb_ur": "قلات",
+ "place": "Kalat, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Kalat, Balochistan (2017–2023; Kalat-e-Naseer)",
+   "url": "https://en.wikipedia.org/wiki/Kalat,_Balochistan"
+  },
+  {
+   "name": "Wikipedia, Khanate of Kalat (1666; 14 Oct 1955)",
+   "url": "https://en.wikipedia.org/wiki/Khanate_of_Kalat"
+  },
+  {
+   "name": "CityPopulation.de, Kalat",
+   "url": "https://citypopulation.de/en/pakistan/balochistan/209__kalat"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "خانوں کا دارالحکومت",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old palace ruins on a mound with mountains behind, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بلوچستان کے اونچے پہاڑ، سرد ہوا، اور ایک ٹیلے پر پرانے شاہی محل کے آثار۔",
+       "hi": "बलूचिस्तान के ऊँचे पहाड़, सर्द हवा, और एक टीले पर पुराने शाही महल के आसार।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old town walls\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تقریباً تین سو سال تک یہ شہر ایک بڑی ریاست کا دارالحکومت رہا۔",
+       "hi": "तक़रीबन तीन सौ साल तक यह शहर एक बड़ी रियासत का दारुल हुकूमत रहा।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town in a mountain valley, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے قلات کی سیر پر۔",
+       "hi": "आज हम चलेंगे क़लात की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "29.03,66.59",
+       "قلات",
+       "PAK",
+       "مستونگ@29.80,66.85",
+       "خضدار@27.81,66.61",
+       "سوراب@28.49,66.26"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "قلات بلوچستان کا ایک شہر، اور ضلع قلات کا صدر مقام ہے۔",
+       "hi": "क़लात बलूचिस्तान का एक शहर, और ज़िला क़लात का सदर मक़ाम है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town bazaar, people seen from far\", \"people\": true, \"stamp\": \"36,864 → 44,440\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً ساڑھے چوالیس ہزار تھی۔ دو ہزار سترہ میں یہ تقریباً سینتیس ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन साढ़े चवालीस हज़ार थी। दो हज़ार सत्रह में यह तक़रीबन सैंतीस हज़ार थी।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خانیت قلات",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tribal elders seen from behind in a mountain valley, painting style\", \"people\": true, \"stamp\": \"1666\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سولہ سو چھیاسٹھ میں وسطی بلوچستان کے براہوی قبیلوں کے اتحاد سے خانیت قلات بنی۔ یہ بلوچستان کی پہلی متحد ریاست کہی جاتی ہے۔",
+       "hi": "सोलह सौ छियासठ में वस्ती बलूचिस्तान के ब्राहवी क़बीलों के इत्तेहाद से ख़ानियत क़लात बनी। यह बलूचिस्तान की पहली मुत्तहिद रियासत कही जाती है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old palace walls on a hill\", \"people\": false, \"label\": \"Kalat-e-Naseer\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "قلات شہر اس کا دارالحکومت تھا۔ شہر کے بیچ خان کا شاہی محل تھا، جو قلاتِ نصیر کہلاتا تھا۔",
+       "hi": "क़लात शहर इसका दारुल हुकूमत था। शहर के बीच ख़ान का शाही महल था, जो क़लाते नसीर कहलाता था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "29.03,66.59",
+       "قلات",
+       "PAK",
+       "مستونگ@29.80,66.85",
+       "خضدار@27.81,66.61",
+       "سوراب@28.49,66.26"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "چودہ اکتوبر انیس سو پچپن کو یہ ریاست مغربی پاکستان میں شامل ہو کر ختم ہو گئی۔",
+       "hi": "चौदह अक्तूबर उन्नीस सौ पचपन को यह रियासत मग़रिबी पाकिस्तान में शामिल हो कर ख़त्म हो गई।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پہاڑوں کا شہر",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountain town with a busy market\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "قلات پہاڑوں کے بیچ اونچائی پر بسا ہے، اور آس پاس کے گاؤں کا مرکز ہے۔",
+       "hi": "क़लात पहाड़ों के बीच ऊँचाई पर बसा है, और आस पास के गाँव का मरकज़ है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "29.03,66.59",
+       "قلات",
+       "PAK",
+       "مستونگ@29.80,66.85",
+       "خضدار@27.81,66.61",
+       "سوراب@28.49,66.26"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، مستونگ، خضدار اور کوئٹہ کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, मस्तूँग, ख़ुज़दार और क्वेटा की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ قلات",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"palace ruins at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پہاڑوں کے بیچ، تین سو سال کی ریاست کا پرانا دارالحکومت۔",
+       "hi": "पहाड़ों के बीच, तीन सौ साल की रियासत का पुराना दारुल हुकूमत।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountain town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا قلات۔",
+       "hi": "यह था क़लात।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountain road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
