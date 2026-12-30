@@ -1,0 +1,400 @@
+{
+ "title": "Jhelum ki Sair: Sikandar aur Porus | جہلم کی سیر: سکندر اور پورس",
+ "title_ur": "جہلم کی سیر: سکندر اور پورس",
+ "thumb_ur": "جہلم: سکندر بمقابلہ پورس",
+ "place": "Jhelum, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Jhelum (Hydaspes; Rohtas; Mangla; City of Soldiers; timber)",
+   "url": "https://en.wikipedia.org/wiki/Jhelum"
+  },
+  {
+   "name": "Wikipedia, History of Jhelum",
+   "url": "https://en.wikipedia.org/wiki/History_of_Jhelum"
+  },
+  {
+   "name": "CityPopulation.de, Jhelum (MC 2023: 291,022)",
+   "url": "https://citypopulation.de/en/pakistan/punjab/jhelum/7120102__jhelum/"
+  },
+  {
+   "name": "Wikipedia, Jhelum District (2023: 1,382,308)",
+   "url": "https://en.wikipedia.org/wiki/Jhelum_District"
+  },
+  {
+   "name": "Livius, Hydaspes",
+   "url": "https://www.livius.org/battle/hydaspes/"
+  },
+  {
+   "name": "Wikipedia, Rohtas Fort",
+   "url": "https://en.wikipedia.org/wiki/Rohtas_Fort"
+  },
+  {
+   "name": "Wikipedia, Mangla Dam",
+   "url": "https://en.wikipedia.org/wiki/Mangla_Dam"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "دریا کے کنارے جنگ",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient army with war elephants facing soldiers across a wide river, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تقریباً تئیس سو پچاس سال پہلے۔ ایک چوڑے دریا کے ایک کنارے پر یونانی فوج کھڑی ہے، اور دوسرے کنارے پر ایک مقامی بادشاہ اپنے ہاتھیوں کے ساتھ۔",
+       "hi": "तक़रीबन तेईस सौ पचास साल पहले। एक चौड़े दरिया के एक किनारे पर यूनानी फ़ौज खड़ी है, और दूसरे किनारे पर एक मक़ामी बादशाह अपने हाथियों के साथ।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"war elephant charging in a battle, dramatic painting, no gore\", \"people\": false, \"label\": \"Hydaspes\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سکندر اور پورس کی یہ جنگ تاریخ کی مشہور ترین جنگوں میں سے ایک ہے۔",
+       "hi": "सिकंदर और पोरस की यह जंग तारीख़ की मशहूर तरीन जंगों में से एक है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"wide river at sunrise with a city on its bank\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور جس دریا کے کنارے یہ لڑی گئی، اسی کے نام پر آج ایک شہر ہے۔",
+       "hi": "और जिस दरिया के किनारे यह लड़ी गई, उसी के नाम पर आज एक शहर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a city beside a river with hills behind, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے جہلم کی سیر پر۔",
+       "hi": "आज हम चलेंगे जेहलम की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.93,73.73",
+       "جہلم",
+       "PAK",
+       "قلعہ روہتاس@32.96,73.58",
+       "منگلا@33.14,73.64",
+       "گجرات@32.57,74.08"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جہلم پنجاب میں دریائے جہلم کے کنارے، ضلع جہلم کا صدر مقام ہے۔",
+       "hi": "जेहलम पंजाब में दरियाए जेहलम के किनारे, ज़िला जेहलम का सदर मक़ाम है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy city street with shops, people seen from far\", \"people\": true, \"stamp\": \"~291,022\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے کے مطابق دو ہزار تئیس میں شہر کی آبادی تقریباً دو لاکھ اکانوے ہزار تھی۔",
+       "hi": "एक ज़रिये के मुताबिक़ दो हज़ार तेईस में शहर की आबादी तक़रीबन दो लाख इक्यानवे हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green hills and villages, aerial\", \"people\": false, \"stamp\": \"1,382,308\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پورے ضلع کی آبادی تقریباً تیرہ لاکھ بیاسی ہزار۔",
+       "hi": "और पूरे ज़िले की आबादी तक़रीबन तेरह लाख बयासी हज़ार।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"soldiers seen from far marching on a parade ground\", \"people\": true, \"label\": \"City of Soldiers\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جہلم کو فوجیوں کا شہر کہا جاتا ہے۔ صدیوں سے یہاں کے بہت سے لوگ فوج میں جاتے رہے ہیں۔",
+       "hi": "जेहलम को फ़ौजियों का शहर कहा जाता है। सदियों से यहाँ के बहुत से लोग फ़ौज में जाते रहे हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پورس کی سرزمین",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old greek map with a river marked, parchment\", \"people\": false, \"label\": \"Hydaspes\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ہائڈاسپیز، یونانیوں نے دریائے جہلم کو یہی نام دیا تھا۔",
+       "hi": "हाइडास्पीज़, यूनानियों ने दरियाए जेहलम को यही नाम दिया था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"river bend with flat land, morning mist\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ یہ جنگ شہر کے قریب دریا کے کنارے ہوئی، مگر ٹھیک جگہ پر ماہرین میں اختلاف ہے۔",
+       "hi": "कहा जाता है कि यह जंग शहर के क़रीब दरिया के किनारे हुई, मगर ठीक जगह पर माहिरीन में इख़्तिलाफ़ है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient king's palace on a river, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک خیال یہ بھی ہے کہ یہ شہر کبھی پورس کی سلطنت کا دارالحکومت تھا۔",
+       "hi": "एक ख़याल यह भी है कि यह शहर कभी पोरस की सल्तनत का दारुल हुकूमत था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"two kings seen from far meeting after a battle, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جنگ کے بعد سکندر نے پورس کی بہادری سے متاثر ہو کر اسے اس کی سلطنت واپس دے دی، ایسا یونانی مورخ لکھتے ہیں۔",
+       "hi": "जंग के बाद सिकंदर ने पोरस की बहादुरी से मुतास्सिर हो कर उसे उसकी सल्तनत वापस दे दी, ऐसा यूनानी मुअर्रिख़ लिखते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "قلعہ روہتاس",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"massive stone fort walls winding over hills\", \"people\": false, \"label\": \"قلعہ روہتاس\", \"stamp\": \"~18 km\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر سے تقریباً اٹھارہ کلومیٹر شمال مغرب میں، ایک گھاٹی میں قلعہ روہتاس ہے۔",
+       "hi": "शहर से तक़रीबन अठारह किलोमीटर उत्तर पच्छिम में, एक घाटी में क़िला रोहतास है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"grand fort gate with arches, afternoon light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسے سولہویں صدی میں شیر شاہ سوری نے بنوایا۔",
+       "hi": "इसे सोलहवीं सदी में शेर शाह सूरी ने बनवाया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fort ramparts at sunset with a wide view\", \"people\": false, \"label\": \"UNESCO\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ پاکستان کے ان چھ مقامات میں سے ہے جو یونیسکو کے عالمی ورثے میں شامل ہیں۔",
+       "hi": "यह पाकिस्तान के उन छह मक़ामात में से है जो यूनेस्को के आलमी विरसे में शामिल हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "لکڑی اور ڈیم",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"logs floating down a river, sepia photograph look\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کبھی کشمیر کے جنگلوں سے لکڑی کے لٹھے دریا میں بہہ کر جہلم آتے تھے، اور یہ پورے پنجاب کی لکڑی کی منڈی تھا۔",
+       "hi": "कभी कश्मीर के जंगलों से लकड़ी के लट्ठे दरिया में बह कर जेहलम आते थे, और यह पूरे पंजाब की लकड़ी की मंडी था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"huge dam with a reservoir among hills, aerial\", \"people\": false, \"label\": \"منگلا ڈیم\", \"stamp\": \"1967\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر انیس سو سڑسٹھ میں شہر سے تقریباً تیس کلومیٹر دور منگلا ڈیم بنا۔",
+       "hi": "फिर उन्नीस सौ सड़सठ में शहर से तक़रीबन तीस किलोमीटर दूर मंगला डैम बना।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"empty old timber yard by a river\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ڈیم کے بعد لٹھے دریا میں بہہ کر نہیں آ سکتے تھے، اور لکڑی کی وہ تجارت ختم ہو گئی۔",
+       "hi": "डैम के बाद लट्ठे दरिया में बह कर नहीं आ सकते थे, और लकड़ी की वह तिजारत ख़त्म हो गई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"power lines stretching from a dam over hills\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر منگلا ڈیم ملک کو بجلی اور پانی دینے والے سب سے بڑے منصوبوں میں سے ایک بن گیا۔",
+       "hi": "मगर मंगला डैम मुल्क को बिजली और पानी देने वाले सबसे बड़े मंसूबों में से एक बन गया।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ جہلم",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"river at sunset with fort silhouette\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جہاں سکندر اور پورس لڑے، جہاں شیر شاہ کا قلعہ ہے، اور جس کے بیٹے آج بھی وطن کی حفاظت کرتے ہیں۔",
+       "hi": "एक शहर जहाँ सिकंदर और पोरस लड़े, जहाँ शेर शाह का क़िला है, और जिसके बेटे आज भी वतन की हिफ़ाज़त करते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"city at dusk on the river, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا جہلم۔",
+       "hi": "यह था जेहलम।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"river road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
