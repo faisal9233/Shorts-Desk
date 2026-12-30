@@ -1,0 +1,264 @@
+{
+ "title": "Lalian ki Sair: Gaon se Tehsil tak | لالیاں کی سیر: گاؤں سے تحصیل تک",
+ "title_ur": "لالیاں کی سیر: گاؤں سے تحصیل تک",
+ "thumb_ur": "لالیاں",
+ "place": "Lalian, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Lalian (1867 police station; 1928 town committee; 2009 tehsil; 2023: 52,542)",
+   "url": "https://en.wikipedia.org/wiki/Lalian"
+  },
+  {
+   "name": "CityPopulation.de, Lalian tehsil (2023: 500,786)",
+   "url": "https://www.citypopulation.de/en/pakistan/punjab/admin/chiniot/73502__lalian"
+  },
+  {
+   "name": "Wikipedia, Lalian Tehsil",
+   "url": "https://en.wikipedia.org/wiki/Lalian_Tehsil"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "گاؤں سے تحصیل تک",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old village police post building, sepia, morning\", \"people\": false, \"stamp\": \"1867\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اٹھارہ سو سڑسٹھ۔ ایک گاؤں میں پولیس کا تھانہ بنتا ہے۔",
+       "hi": "अठारह सौ सड़सठ। एक गाँव में पुलिस का थाना बनता है।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"modern town street\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ڈیڑھ سو سال بعد، وہی گاؤں ایک تحصیل کا صدر مقام ہے۔",
+       "hi": "डेढ़ सौ साल बाद, वही गाँव एक तहसील का सदर मक़ाम है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town among fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے لالیاں کی سیر پر۔",
+       "hi": "आज हम चलेंगे लालियाँ की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.82,72.80",
+       "لالیاں",
+       "PAK",
+       "چنیوٹ@31.72,72.98",
+       "سرگودھا@32.08,72.67",
+       "جھنگ@31.27,72.32"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لالیاں پنجاب کے ضلع چنیوٹ کا ایک شہر ہے، سرگودھا روڈ پر، چنیوٹ سے تقریباً بائیس کلومیٹر۔",
+       "hi": "लालियाँ पंजाब के ज़िले चिनियोट का एक शहर है, सरगोधा रोड पर, चिनियोट से तक़रीबन बाईस किलोमीटर।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"52,542\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً ساڑھے باون ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन साढ़े बावन हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among fields, aerial\", \"people\": false, \"stamp\": \"500,786\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پوری تحصیل کی آبادی تقریباً پانچ لاکھ۔",
+       "hi": "और पूरी तहसील की आबादी तक़रीबन पाँच लाख।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "لالیاں کا سفر",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old town committee building, sepia\", \"people\": false, \"stamp\": \"1928\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لالیاں پہلے ایک گاؤں تھا۔ انیس سو اٹھائیس میں یہاں ٹاؤن کمیٹی بنی، گڑھ مہاراجہ کے ساتھ ہی۔",
+       "hi": "लालियाँ पहले एक गाँव था। उन्नीस सौ अट्ठाईस में यहाँ टाउन कमेटी बनी, गढ़ महाराजा के साथ ही।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.82,72.80",
+       "لالیاں",
+       "PAK",
+       "چنیوٹ@31.72,72.98",
+       "سرگودھا@32.08,72.67",
+       "جھنگ@31.27,72.32"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار نو تک یہ ضلع جھنگ کی چنیوٹ تحصیل کا حصہ تھا۔",
+       "hi": "दो हज़ार नौ तक यह ज़िला झंग की चिनियोट तहसील का हिस्सा था।"
+      },
+      {
+       "ur": "پھر چنیوٹ نیا ضلع بنا، اور دو فروری دو ہزار نو کو لالیاں اس کی تحصیل بن گیا۔",
+       "hi": "फिर चिनियोट नया ज़िला बना, और दो फ़रवरी दो हज़ार नौ को लालियाँ उसकी तहसील बन गया।"
+      },
+      {
+       "ur": "یاد رہے، چنیوٹ اور جھنگ کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, चिनियोट और झंग की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "چناب کا علاقہ",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"sugarcane fields with farmers seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لالیاں چناب کے قریب کا زرعی علاقہ ہے، جہاں گندم، گنا اور چاول اگتے ہیں۔",
+       "hi": "लालियाँ चनाब के क़रीब का ज़रई इलाक़ा है, जहाँ गेहूँ, गन्ना और चावल उगते हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy road with trucks and shops\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سرگودھا روڈ پر ہونے کی وجہ سے یہاں کا بازار ہمیشہ مصروف رہتا ہے۔",
+       "hi": "सरगोधा रोड पर होने की वजह से यहाँ का बाज़ार हमेशा मसरूफ़ रहता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ لالیاں",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fields at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک گاؤں جو آہستہ آہستہ ایک تحصیل بن گیا۔",
+       "hi": "एक गाँव जो आहिस्ता आहिस्ता एक तहसील बन गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا لالیاں۔",
+       "hi": "यह था लालियाँ।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
