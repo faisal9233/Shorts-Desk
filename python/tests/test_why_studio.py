@@ -189,6 +189,54 @@ class CineTest(unittest.TestCase):
         self.assertGreater(b[540, 960, 0], a[540, 960, 0] + 40)  # moved forward
 
 
+class CityLookTest(unittest.TestCase):
+    """The city films: a new shot every few seconds, the Urdu title banner, and the warm grade."""
+
+    def test_long_lines_get_more_clips_and_cut_every_few_seconds(self):
+        from shorts_worker.why_studio import aiclips, cine
+        shot = lambda **k: {"visual": {"kind": "cine", "args": [json.dumps([k])]}, "lines": []}
+        ep = {"chapters": [{"name": "a", "scenes": [shot(prompt="sea", people=False), shot(prompt="bazaar", people=True)]}]}
+        names = aiclips.shots(ep, [3.0, 11.0])
+        self.assertEqual([n for n, _, _ in names], ["L000", "L001", "L001b", "L001c"])
+        self.assertTrue(all("behind" in p or "distance" in p or p == "bazaar" for n, p, _ in names if n.startswith("L001")))  # no faces filling the frame
+        aiclips.attach(ep, "/w", [3.0, 11.0])
+        second = json.loads(ep["chapters"][0]["scenes"][1]["visual"]["args"][0])[0]
+        self.assertEqual(len(second["clips"]), 3)
+        for dur, sources in ((3, 1), (7, 1), (12, 1), (11, 3), (5, 3)):
+            plan = cine.cut_plan(dur, sources)
+            self.assertAlmostEqual(plan[-1][1], dur)
+            self.assertTrue(all(b - a <= 4.6 or len(plan) == 1 for a, b, _, _ in plan), (dur, plan))
+            self.assertTrue(all(b - a >= cine.MIN_CUT - 0.01 for a, b, _, _ in plan) or len(plan) == 1)
+
+    def test_one_clip_line_cuts_to_a_new_framing(self):
+        import tempfile
+        from PIL import Image
+        from shorts_worker.why_studio import cine
+        folder = tempfile.mkdtemp(prefix="why-cut-")
+        for i in range(4):
+            im = Image.fromarray(np.tile(np.linspace(0, 255, 640, dtype=np.uint8)[None, :, None], (360, 1, 3)))
+            im.save(os.path.join(folder, f"{i:03d}.png"))
+        shot = {"clip": folder}
+        before, after = cine.cut_frame(shot, 3.3, 7.0, 1), cine.cut_frame(shot, 3.7, 7.0, 1)
+        self.assertGreater(np.abs(before - after).mean(), 8)  # a visible cut at 3.5 s
+
+    def test_city_frames_are_warm_and_carry_the_title_banner(self):
+        import tempfile
+        from shorts_worker.why_studio import look as L
+        from shorts_worker.why_studio.episode import BANNER_TOP
+        from PIL import Image
+        grey = Image.new("RGB", (1920, 1080), (150, 150, 150))
+        r, g, b = L.warm_grade(grey).getpixel((5, 5))
+        self.assertGreater(r, b + 10)
+        e = pilot(tempfile.mkdtemp(prefix="why-city-"))
+        e.city = True
+        scene = next(s for s in e.scenes if s["kind"] == "cine")
+        img = np.asarray(e.picture(scene["t0"] + 1.5), np.float32)
+        band = img[BANNER_TOP + 6:, 300:1900]
+        self.assertGreater(band.max(), 180)            # the title is written in the banner
+        self.assertLess(np.median(band), 40)           # on a dark strip
+
+
 class MusicTest(unittest.TestCase):
     def test_chapter_music_crossfades_tracks_at_chapter_marks(self):
         import subprocess, tempfile

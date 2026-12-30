@@ -16,13 +16,23 @@ import { publishStudioRun } from "./uploaders";
  */
 export const STUDIO_RESET_ID = "2026-12-15-lessons";
 
-export function studioResetPath(root: string) {
-  return join(root, "data", "studio-reset.json");
+/**
+ * Everyday Why's fresh start: the first test videos (Lahore, Karachi) were made with the old look, so the laptop deletes
+ * every Everyday Why run it keeps, once, and every city is made new with the new cuts, title banner and warm grade.
+ */
+export const WHY_RESET_ID = "2026-12-30-new-city-look";
+
+function resetIdOf(profile?: StudioProfile) {
+  return profile?.resetId || STUDIO_RESET_ID;
 }
 
-export function studioResetDone(root: string) {
+export function studioResetPath(root: string, profile?: StudioProfile) {
+  return join(root, "data", profile?.resetFile || "studio-reset.json");
+}
+
+export function studioResetDone(root: string, profile?: StudioProfile) {
   try {
-    return (JSON.parse(readFileSync(studioResetPath(root), "utf8")) as { id?: string }).id === STUDIO_RESET_ID;
+    return (JSON.parse(readFileSync(studioResetPath(root, profile), "utf8")) as { id?: string }).id === resetIdOf(profile);
   } catch {
     return false;
   }
@@ -39,8 +49,8 @@ function stopRender(pid: number) {
 }
 
 /** Stops any studio render and deletes every studio run kept on this laptop. Returns how many runs were removed. */
-export function resetStudioFolder(root: string, alive: (pid: number) => boolean = processAlive) {
-  const folder = studioFolder(root);
+export function resetStudioFolder(root: string, alive: (pid: number) => boolean = processAlive, profile?: StudioProfile) {
+  const folder = studioFolder(root, profile);
   let removed = 0;
   if (existsSync(folder)) {
     for (const name of readdirSync(folder)) {
@@ -52,7 +62,7 @@ export function resetStudioFolder(root: string, alive: (pid: number) => boolean 
     }
   }
   mkdirSync(join(root, "data"), { recursive: true });
-  writeJson(studioResetPath(root), { id: STUDIO_RESET_ID });
+  writeJson(studioResetPath(root, profile), { id: resetIdOf(profile) });
   return removed;
 }
 
@@ -78,10 +88,18 @@ export function studioPython(env: NodeJS.ProcessEnv = process.env, platform = pr
 }
 
 /** One studio on the laptop: where its runs live, which Python module makes a video, and which desk routes it talks to. */
-export type StudioProfile = { name: string; folder: string; module: string; api: string; reset: boolean };
+export type StudioProfile = { name: string; folder: string; module: string; api: string; reset: boolean; resetId?: string; resetFile?: string };
 
 export const KIDS_PROFILE: StudioProfile = { name: "Studio", folder: "studio", module: "shorts_worker.kids_studio.run", api: "/api/studio/worker", reset: true };
-export const WHY_PROFILE: StudioProfile = { name: "Everyday Why", folder: "why-studio", module: "shorts_worker.why_studio.run", api: "/api/why/worker", reset: false };
+export const WHY_PROFILE: StudioProfile = {
+  name: "Everyday Why",
+  folder: "why-studio",
+  module: "shorts_worker.why_studio.run",
+  api: "/api/why/worker",
+  reset: true,
+  resetId: WHY_RESET_ID,
+  resetFile: "why-studio-reset.json",
+};
 
 export function studioFolder(root: string, profile: StudioProfile = KIDS_PROFILE) {
   return join(root, "data", profile.folder);
@@ -192,7 +210,8 @@ export async function tickStudio(input: {
   const headers = { authorization: `Bearer ${input.token}`, "content-type": "application/json" };
   const folder = studioFolder(input.root, profile);
   const api = `${deskUrl}${profile.api}`;
-  const resetMessage = !profile.reset || studioResetDone(input.root) ? "" : `Studio: started fresh; removed ${resetStudioFolder(input.root, alive)} old run(s) from this laptop.`;
+  const resetMessage =
+    !profile.reset || studioResetDone(input.root, profile) ? "" : `${profile.name}: started fresh; removed ${resetStudioFolder(input.root, alive, profile)} old run(s) from this laptop.`;
   mkdirSync(folder, { recursive: true });
 
   const launch = (runDir: string, previous: Started | null) => {
@@ -293,7 +312,7 @@ export async function tickStudio(input: {
     const response = await fetchImpl(`${api}/next`, {
       method: "POST",
       headers,
-      body: JSON.stringify({ busy, resetAck: STUDIO_RESET_ID, runs: recent.map((run) => run.laptop), ...(restore.length ? { restore } : {}) }),
+      body: JSON.stringify({ busy, resetAck: resetIdOf(profile), runs: recent.map((run) => run.laptop), ...(restore.length ? { restore } : {}) }),
     });
     if (!response.ok) return null;
     return (await response.json().catch(() => null)) as { job?: LaptopJobFile | null; missing?: string[]; restored?: number } | null;

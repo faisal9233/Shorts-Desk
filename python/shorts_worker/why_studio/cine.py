@@ -159,19 +159,69 @@ def _dust(d, t, seed, a=1.0):
         d.ellipse((x - r[i], y - r[i], x + r[i], y + r[i]), fill=(255, 240, 215, int(70 * k * a)))
 
 
+CUT = 3.5          # a new shot about every 3.5 seconds
+MIN_CUT = 2.2      # but never shorter than this
+DISSOLVE = 0.15    # a very short mix between two different clips; framings of one clip cut hard
+# Framings of one clip, so a long line cuts to a new shot even with one clip: (zoom, x, y) with x, y in -1..1 of the spare room.
+FRAMINGS = ((1.0, 0.0, 0.0), (1.28, -0.8, 0.2), (1.22, 0.8, -0.3), (1.34, 0.0, 0.5))
+
+
+def cut_plan(dur, sources):
+    """Splits a line into shots of about CUT seconds: [(start, end, source, framing)].
+
+    Each source (clip) gets an even share of the line; when a share is still long, it cuts between framings of that clip."""
+    n = max(1, round(dur / CUT))
+    n = max(min(n, int(dur / MIN_CUT)), 1, min(sources, int(dur / MIN_CUT) or 1))
+    plan, used = [], {}
+    for i in range(n):
+        src = min(sources - 1, i * sources // n)
+        plan.append((dur * i / n, dur * (i + 1) / n, src, used.get(src, 0)))
+        used[src] = used.get(src, 0) + 1
+    return plan
+
+
+def frame_crop(arr, framing):
+    """The picture re-framed: zoomed in on one part of it, the way a second camera would see it."""
+    zoom, fx, fy = FRAMINGS[framing % len(FRAMINGS)]
+    if zoom == 1.0: return arr
+    cv2 = _cv2()
+    h, w = arr.shape[:2]
+    cw, ch = w / zoom, h / zoom
+    x0, y0 = (w - cw) / 2 * (1 + fx), (h - ch) / 2 * (1 + fy)
+    m = np.float32([[cw / W, 0, x0], [0, ch / H, y0]])
+    return cv2.warpAffine(np.ascontiguousarray(arr, np.float32), m, (W, H), flags=cv2.INTER_CUBIC | cv2.WARP_INVERSE_MAP, borderMode=cv2.BORDER_REFLECT)
+
+
+def _source_frame(shot, src, t, span, seed):
+    clips = shot.get("clips") or ([shot["clip"]] if shot.get("clip") else [])
+    if clips: return clip_frame(clips[src], t, span, seed + src)
+    return shot_frame(shot["path"], shot.get("depth"), t, span, seed + src)
+
+
+def cut_frame(shot, t, dur, seed):
+    """The frame at t of a line that cuts to a new shot every few seconds."""
+    clips = shot.get("clips") or ([shot["clip"]] if shot.get("clip") else [])
+    plan = cut_plan(dur, max(1, len(clips)))
+    k = next((i for i, p in enumerate(plan) if t < p[1]), len(plan) - 1)
+    a, b, src, framing = plan[k]
+    # One clip plays on through all its framings, so its motion carries across the cut.
+    s0 = min(p[0] for p in plan if p[2] == src); s1 = max(p[1] for p in plan if p[2] == src)
+    if clips: arr = frame_crop(_source_frame(shot, src, t - s0, s1 - s0, seed), framing)
+    else: arr = frame_crop(_source_frame(shot, framing, t - a, b - a, seed), 0)  # a still: each cut gets its own camera move
+    if k and t - a < DISSOLVE and plan[k - 1][2] != src:
+        pa, pb, psrc, pframing = plan[k - 1]
+        q0 = min(p[0] for p in plan if p[2] == psrc); q1 = max(p[1] for p in plan if p[2] == psrc)
+        before = frame_crop(_source_frame(shot, psrc, t - q0, q1 - q0, seed), pframing)
+        w = (t - a) / DISSOLVE
+        arr = before * (1 - w) + arr * w
+    return arr
+
+
 def draw_cine(img, d, args, t, dur, seed, spans=None):
     shots = json.loads(args[0]) if args and args[0].startswith("[") else []
     if not shots: return
     shot = shots[0]
-    if shot.get("clips") and len(shot["clips"]) > 1:  # a long line cuts to a second clip halfway, with a short dissolve
-        half, k = dur / 2, 0.35
-        second = clip_frame(shot["clips"][1], max(0.0, t - half), dur - half, seed + 1)
-        if t >= half + k: arr = second
-        else:
-            arr = clip_frame(shot["clips"][0], t, half + k, seed)
-            if t > half: arr = arr * (1 - (t - half) / k) + second * ((t - half) / k)
-    elif shot.get("clip"): arr = clip_frame(shot["clip"], t, dur, seed)
-    else: arr = shot_frame(shot["path"], shot.get("depth"), t, dur, seed)
+    arr = cut_frame(shot, t, dur, seed)
     img.paste(Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8)).convert("RGBA"), (0, 0))
     dust = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     _dust(ImageDraw.Draw(dust), t, seed)

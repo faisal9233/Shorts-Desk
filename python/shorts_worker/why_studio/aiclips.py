@@ -44,35 +44,64 @@ PACKAGES = {"torch": "torch", "diffusers": "diffusers", "transformers": "transfo
             "safetensors": "safetensors", "huggingface_hub": "huggingface_hub", "cv2": "opencv-python", "facexlib": "facexlib"}
 
 
-def shots(ep):
-    """The cine shots of an episode in order, with their clip names: [(name, prompt, people)]."""
+CUT = 3.5          # a new shot about every 3.5 seconds
+MAX_CLIPS = 3      # AI clips per line at most; longer lines also cut between framings of the same clip
+# Extra angles for a long line. People are only ever shown from a distance or from behind, so no face fills the frame.
+ANGLES = {False: (", wide establishing shot", ", close-up detail shot", ", low angle shot"),
+          True: (", wide shot from a distance", ", seen from behind, medium shot", ", hands at work, close-up")}
+
+
+def clips_for(seconds):
+    """How many AI clips a line of this length gets: one per CUT seconds, at most MAX_CLIPS."""
+    return 1 if not seconds else max(1, min(MAX_CLIPS, round(seconds / CUT)))
+
+
+def _line_shots(name, shot, seconds):
+    people = bool(shot.get("people"))
+    out = [(name, shot["prompt"], people)]
+    if shot.get("prompt2"): out.append((name + "b", shot["prompt2"], people))
+    angles = iter(ANGLES[people])
+    while len(out) < clips_for(seconds):
+        out.append((name + "bcd"[len(out) - 1], shot["prompt"] + next(angles), people))
+    return out
+
+
+def shots(ep, durations=None):
+    """The cine shots of an episode in order, with their clip names: [(name, prompt, people)].
+
+    durations (seconds of each prompt line, in order) give long lines more than one clip, so the picture changes every few seconds."""
     out, n = [], 0
     for chapter in ep["chapters"]:
         for scene in chapter["scenes"]:
             if scene["visual"]["kind"] != "cine": continue
             shot = json.loads(scene["visual"]["args"][0])[0]
             if "prompt" not in shot: continue
-            name = f"L{n:03d}"
-            out.append((name, shot["prompt"], bool(shot.get("people"))))
-            if shot.get("prompt2"): out.append((name + "b", shot["prompt2"], bool(shot.get("people"))))
+            out.extend(_line_shots(f"L{n:03d}", shot, durations[n] if durations and n < len(durations) else 0))
             n += 1
     return out
 
 
-def attach(ep, work):
-    """Points every prompt shot at its clip folder (clips/Lnnn; the renderer uses clips_hd/Lnnn when it is there)."""
+def attach(ep, work, durations=None):
+    """Points every prompt shot at its clip folders (clips/Lnnn, Lnnnb...; the renderer uses clips_hd/... when it is there)."""
     n = 0
     for chapter in ep["chapters"]:
         for scene in chapter["scenes"]:
             if scene["visual"]["kind"] != "cine": continue
             shot = json.loads(scene["visual"]["args"][0])[0]
             if "prompt" not in shot: continue
-            clip = os.path.join(work, "clips", f"L{n:03d}")
+            names = [name for name, _, _ in _line_shots(f"L{n:03d}", shot, durations[n] if durations and n < len(durations) else 0)]
+            clip = os.path.join(work, "clips", names[0])
             shot.update({"clip": clip, "path": os.path.join(clip, "000.png"), "ai": True})
-            if shot.get("prompt2"): shot["clips"] = [clip, clip + "b"]
+            shot.pop("clips", None)
+            if len(names) > 1: shot["clips"] = [os.path.join(work, "clips", name) for name in names]
             scene["visual"]["args"] = [json.dumps([shot], ensure_ascii=False)]
             n += 1
     return ep
+
+
+def line_durations(scenes):
+    """Seconds of every prompt line, in the order shots() counts them, from a laid-out episode."""
+    return [s["t1"] - s["t0"] for s in scenes if s["kind"] == "cine" and s["args"] and '"prompt"' in s["args"][0]]
 
 
 def seed_for(place, name, attempt=0):
@@ -268,10 +297,10 @@ class Maker:
         return bad
 
 
-def make_clips(ep, work, models, place, progress=lambda pct, msg: None, log=print):
+def make_clips(ep, work, models, place, progress=lambda pct, msg: None, log=print, durations=None):
     """Makes every clip of the episode (resumable). Returns a short report."""
     ensure_packages(log)
-    todo = shots(ep)
+    todo = shots(ep, durations)
     maker = Maker(models)
     raw, hd = os.path.join(work, "clips"), os.path.join(work, "clips_hd")
     redone, started = 0, time.time()

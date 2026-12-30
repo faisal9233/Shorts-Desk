@@ -38,6 +38,8 @@ class WhyEpisode:
         self.voice_dir = voice_dir
         self.progress = progress
         self.doc = self.ep.get("style") == "documentary"
+        # City films: warm cinematic colour and the Urdu title fixed in a banner along the bottom.
+        self.city = bool(self.ep.get("place"))
         os.makedirs(workdir, exist_ok=True)
 
     # ------------------------------------------------------------ voice and timeline
@@ -207,12 +209,14 @@ class WhyEpisode:
             img = Image.blend(before, img, V.ease(local / CROSSFADE))
         if scene.get("card") and local < DOC_CARD + 0.6:
             img = self.chapter_card(img, scene["chapter"], local)
-        img = L.vignette(L.grade(img if scene["kind"] in ("photo", "board", "cine") else L.bloom(img)))
+        look = L.warm_grade if self.city else L.grade
+        img = L.vignette(look(img if scene["kind"] in ("photo", "board", "cine") else L.bloom(img)))
         d = ImageDraw.Draw(img)
         if chrome: self.chrome(d, t)
+        if chrome and self.city: draw_banner(d, self.ep["title_ur"])
         if captions:
             text = self.caption_at(t)
-            if text: draw_caption(d, text)
+            if text: draw_caption(d, text, bottom=BANNER_TOP - 14 if self.city and chrome else 1020)
         return L.grain(img, int(t * FPS))
 
     def chapter_card(self, img, chapter, local):
@@ -296,7 +300,7 @@ class WhyEpisode:
         shot = (json.loads(pick["args"][0]) or [{}])[0] if pick["kind"] in STAMPED and pick["args"][0].startswith("[") else None
         if shot and shot.get("path"):
             from PIL import ImageOps
-            img = L.vignette(L.grade(ImageOps.fit(Image.open(shot["path"]).convert("RGB"), (W, H), Image.LANCZOS)))
+            img = L.vignette((L.warm_grade if self.city else L.grade)(ImageOps.fit(Image.open(shot["path"]).convert("RGB"), (W, H), Image.LANCZOS)))
         else:
             img = self.picture(pick["t0"] + min(4.0, (pick["t1"] - pick["t0"]) * 0.6), captions=False, chrome=False)
         img = img.crop((420, 0, W, H)).resize((W - 420, H))
@@ -382,7 +386,22 @@ def balanced_width(d, text, size, width):
 _caption_layout = {}
 
 
-def draw_caption(d, text):
+BANNER_H = 64
+BANNER_TOP = H - BANNER_H
+BANNER_GOLD = (214, 164, 82)
+
+
+def draw_banner(d, title):
+    """The episode's Urdu title, fixed in a thin dark banner along the bottom of every frame."""
+    d.rectangle((0, BANNER_TOP, W, H), fill=(12, 9, 7))
+    d.rectangle((0, BANNER_TOP, W, BANNER_TOP + 2), fill=BANNER_GOLD)
+    d.rectangle((W - 22, BANNER_TOP + 12, W - 16, H - 12), fill=BANNER_GOLD)
+    size = 28
+    draw_block(d, title, W - 44, BANNER_TOP + (BANNER_H - line_height(size, True)) / 2 - 4, size, (240, 232, 218), W - 520, 1, align="right")
+    d.text((44, BANNER_TOP + BANNER_H / 2 + 1), "EVERYDAY WHY", font=font(24, False, "black"), fill=BANNER_GOLD, anchor="lm")
+
+
+def draw_caption(d, text, bottom=1020):
     """Subtitles the documentary way: no box, white Nastaliq with a soft dark shadow underneath."""
     if text not in _caption_layout:
         size, lines = fit(d, text, CAPTION_SIZE, CAPTION_WIDTH, 2)
@@ -393,7 +412,7 @@ def draw_caption(d, text):
     size, count, width, widest = _caption_layout[text]
     lh = line_height(size, is_urdu(text))
     h = lh * count
-    top = 1020 - h
+    top = bottom - h
     img = d._image
     shadow = L._shapes.get_or(("subshadow", text), lambda: _caption_shadow(text, size, width, widest, h))
     img.paste((0, 0, 0), (int(W / 2 - shadow.width / 2), int(top - 40)), shadow)

@@ -80,10 +80,14 @@ def main(argv=None):
         check_text_layout()
         from .episode import WhyEpisode, quality_check
         from . import aiclips
-        ai_shots = aiclips.shots(job["episode"])
-        if ai_shots: aiclips.attach(job["episode"], work)
         ep = WhyEpisode(job, work, os.path.join(args.root, "data", "voices", "kokoro"), progress=lambda stage, pct, msg: rep.progress(stage, pct, msg))
         ep.narrate()
+        # The voice sets each line's length; a long line gets more AI clips, so the picture changes every few seconds.
+        durations = aiclips.line_durations(ep.scenes)
+        ai_shots = aiclips.shots(job["episode"], durations)
+        if ai_shots:
+            aiclips.attach(job["episode"], work, durations)
+            ep.layout()
         credits = ep.prepare_photos()
         if any(s["kind"] == "photo" for s in ep.scenes):
             rep.send("voice", "active", f"Downloaded {len(credits)} freely licensed photos from Wikimedia Commons.")
@@ -94,7 +98,8 @@ def main(argv=None):
         if ai_shots:
             rep.send("animation", "active", f"Making {len(ai_shots)} AI video clips on this laptop. This takes many hours; the kids video always goes first.")
             made = aiclips.make_clips(job["episode"], work, os.path.join(args.root, "data", "models", "why"), job["episode"].get("place") or str(job["episode"].get("no", "")),
-                                      progress=lambda pct, msg: rep.progress("animation", min(pct, 99), msg), log=lambda msg: rep.send("animation", "active", msg))
+                                      progress=lambda pct, msg: rep.progress("animation", min(pct, 99), msg), log=lambda msg: rep.send("animation", "active", msg),
+                                      durations=durations)
             rep.send("animation", "active", f"All {made['clips']} AI clips are ready" + (f" ({made['redone']} made again for a clearer face)." if made["redone"] else "."))
         rep.send("animation", "active", "Drawing the pictures, maps and the Urdu captions.")
         thumb = ep.thumbnail(os.path.join(work, "thumbnail.png"))

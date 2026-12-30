@@ -113,6 +113,22 @@ def grade(img):
     return img.point(_cached("grade", _grade_lut))
 
 
+def _warm_lut():
+    """The warm cinematic look of the city films: a soft S curve, golden highlights, deep warm shadows and a little lift in the blacks."""
+    x = np.linspace(0, 1, 256)
+    s = x + 0.35 * (x * x * (3 - 2 * x) - x)            # S curve: a little more contrast in the middle
+    mid = np.sin(np.pi * s)                              # strongest in the mid tones, none at pure black or white
+    hi = np.clip((s - 0.45) / 0.55, 0, 1)                # how far into the highlights
+    r = 0.012 + s * 0.988 + 0.050 * mid + 0.02 * hi * s
+    g = 0.008 + s * 0.992 + 0.012 * mid
+    b = 0.020 + s * 0.980 - 0.050 * mid - 0.03 * hi * s
+    return [int(v) for ch in (r, g, b) for v in np.clip(ch * 255 + 0.5, 0, 255)]
+
+
+def warm_grade(img):
+    return img.point(_cached("warm", _warm_lut))
+
+
 def _vignette():
     y = np.linspace(-1, 1, H)[:, None]
     x = np.linspace(-1, 1, W)[None, :]

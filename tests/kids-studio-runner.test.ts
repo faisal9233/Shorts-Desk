@@ -4,7 +4,7 @@ import { join } from "path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { openStudioDb, type StudioDb } from "@/lib/studio/db";
 import { getRun, laptopNext, listRuns, restoreLaptopRun, startToday, stepsOf, topicStatus, type StudioEnv } from "@/lib/studio/engine";
-import { KIDS_PROFILE, publishFinal, STUDIO_RESET_ID, studioPython, studioResetDone, tickStudio, WHY_PROFILE } from "@/lib/studio/studio-runner";
+import { KIDS_PROFILE, publishFinal, STUDIO_RESET_ID, studioPython, studioResetDone, tickStudio, WHY_PROFILE, WHY_RESET_ID } from "@/lib/studio/studio-runner";
 
 const ENV: StudioEnv = { youtubeConnected: true, facebookConnected: true, workerOnline: true };
 const DAY1 = new Date("2026-12-13T06:00:00Z");
@@ -104,6 +104,7 @@ describe("laptop side", () => {
     const root = join(dir, "laptop");
     const whyRun = join(root, "data", "why-studio", "why-1");
     mkdirSync(whyRun, { recursive: true });
+    writeFileSync(join(root, "data", "why-studio-reset.json"), JSON.stringify({ id: WHY_RESET_ID }));
     writeFileSync(join(whyRun, "job.json"), JSON.stringify({ runId: "why-1", day: "2026-12-13", topic: { no: 2 } }));
     writeFileSync(join(whyRun, "started.json"), JSON.stringify({ pid: 777, at: 1, starts: 1 }));
     const running = new Set([777]);
@@ -138,6 +139,25 @@ describe("laptop side", () => {
     const started = JSON.parse(readFileSync(join(whyRun, "started.json"), "utf8"));
     expect(started.pid).toBe(888);
     expect(started.starts).toBe(1);
+  });
+
+  it("starts Everyday Why fresh once: the old test videos are deleted and never handed back to the desk", async () => {
+    const root = join(dir, "why-fresh");
+    const old = join(root, "data", "why-studio", "lahore-test");
+    mkdirSync(old, { recursive: true });
+    writeFileSync(join(old, "job.json"), JSON.stringify({ runId: "lahore-test", day: "2026-12-20", topic: { no: 2 } }));
+    writeFileSync(join(old, "status.json"), JSON.stringify({ state: "done", at: 1 }));
+    writeFileSync(join(old, "video.mp4"), "old");
+    const kids = join(root, "data", "studio", "kids-keep");
+    mkdirSync(kids, { recursive: true });
+    writeFileSync(join(root, "data", "studio-reset.json"), JSON.stringify({ id: STUDIO_RESET_ID }));
+    const desk = fakeDesk([{ ok: true, job: null, missing: [] }]);
+    const message = await tickStudio({ deskUrl: "https://desk.example", token: TOKEN, root, fetchImpl: desk.fetchImpl, spawnRender: () => 1, alive: () => false, profile: WHY_PROFILE });
+    expect(message).toContain("Everyday Why: started fresh; removed 1 old run(s)");
+    expect(existsSync(old)).toBe(false);
+    expect(existsSync(kids)).toBe(true); // the kids studio is never touched
+    expect(studioResetDone(root, WHY_PROFILE)).toBe(true);
+    expect(desk.calls.at(-1)!.body).toMatchObject({ resetAck: WHY_RESET_ID, runs: [] });
   });
 
   it("restarts a render the laptop lost, gives the desk back forgotten runs, and uploads a finished video", async () => {
