@@ -1,0 +1,1087 @@
+{
+ "title": "Hyderabad ki Sair: Hawaon aur Churiyon ka Shehar | حیدرآباد کی سیر: ہواؤں اور چوڑیوں کا شہر",
+ "title_ur": "حیدرآباد کی سیر: ہواؤں اور چوڑیوں کا شہر",
+ "thumb_ur": "حیدرآباد: سندھ کا دل",
+ "place": "Hyderabad, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Dawn, The palla, the shrine, the catch and the cook (imports from Iran)",
+   "url": "https://www.dawn.com/news/1204243"
+  },
+  {
+   "name": "Wikipedia, Bhit Shah",
+   "url": "https://en.wikipedia.org/wiki/Bhit"
+  },
+  {
+   "name": "Wikipedia, Shah Abdul Latif Bhittai (died 21 December 1752)",
+   "url": "https://en.wikipedia.org/wiki/Shah_Abdul_Latif_Bhittai"
+  },
+  {
+   "name": "Wikipedia, Shrine of Shah Abdul Latif Bhittai (urs, up to 500,000 visitors)",
+   "url": "https://en.wikipedia.org/wiki/Shrine_of_Shah_Abdul_Latif_Bhittai"
+  },
+  {
+   "name": "The Express Tribune, Thousands of devotees throng Bhittai's shrine",
+   "url": "https://tribune.com.pk/story/1833310/thousands-devotees-throng-bhittais-shrine"
+  },
+  {
+   "name": "Wikipedia, Hyderabad, Sindh (Neroon Kot, 1768, east bank of the Indus)",
+   "url": "https://en.wikipedia.org/wiki/Hyderabad,_Sindh"
+  },
+  {
+   "name": "Wikipedia, History of Hyderabad, Sindh (Khudabad floods, 1789, Miani)",
+   "url": "https://en.wikipedia.org/wiki/History_of_Hyderabad,_Sindh"
+  },
+  {
+   "name": "Wikipedia, Hyderabad District, Sindh (2023: 2,432,540)",
+   "url": "https://en.wikipedia.org/wiki/Hyderabad_District,_Sindh"
+  },
+  {
+   "name": "Wikipedia, List of cities in Sindh by population",
+   "url": "https://en.wikipedia.org/wiki/List_of_cities_in_Sindh_by_population"
+  },
+  {
+   "name": "Wikipedia, Pacco Qillo (completed 1769)",
+   "url": "https://en.wikipedia.org/wiki/Pacco_Qillo"
+  },
+  {
+   "name": "Dawn, Crumbling majesty: the fascinating Pakka Qila",
+   "url": "https://www.dawn.com/news/1145533"
+  },
+  {
+   "name": "Wikipedia, Talpur dynasty",
+   "url": "https://en.wikipedia.org/wiki/Talpur_dynasty"
+  },
+  {
+   "name": "Wikipedia, Battle of Miani (17 February 1843)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Miani"
+  },
+  {
+   "name": "Wikipedia, Tombs of the Talpur Mirs",
+   "url": "https://en.wikipedia.org/wiki/Tombs_of_Talpur_Mirs"
+  },
+  {
+   "name": "Dawn, Histories forgotten: the crumbling tombs of Talpur Mirs",
+   "url": "https://www.dawn.com/news/1131734/histories-forgotten-the-crumbling-tombs-of-talpur-mirs"
+  },
+  {
+   "name": "The Express Tribune, The story of Hyderabad, Sindh (windcatchers)",
+   "url": "https://tribune.com.pk/article/32552/the-story-of-hyderabad-sindh"
+  },
+  {
+   "name": "The Express Tribune, Hyderabad's glass bangles",
+   "url": "https://tribune.com.pk/story/365180/entertainment"
+  },
+  {
+   "name": "Wikipedia, The Crafts of Sindh",
+   "url": "https://en.wikipedia.org/wiki/The_Crafts_of_Sindh"
+  },
+  {
+   "name": "Kupi, Hyderabad: Shahi Bazaar, bangles and rabri",
+   "url": "https://kupi.com/en/explore/pakistan/hyderabad"
+  },
+  {
+   "name": "Wikipedia, Mukhi House (built 1920)",
+   "url": "https://en.wikipedia.org/wiki/Mukhi_House"
+  },
+  {
+   "name": "Dawn, Heritage: the marvellous Mukhi House museum",
+   "url": "https://www.dawn.com/news/1903789"
+  },
+  {
+   "name": "Graana, Famous places in Hyderabad (Sindh Museum, Rani Bagh)",
+   "url": "https://graana.com/blog/list-of-famous-places-in-hyderabad"
+  },
+  {
+   "name": "Sindh Irrigation Department, Kotri Barrage (January 1950 to March 1955)",
+   "url": "https://irrigation.sindh.gov.pk/public/KotriBarrage"
+  },
+  {
+   "name": "Wikipedia, Kotri Barrage",
+   "url": "https://en.wikipedia.org/wiki/Kotri_Barrage"
+  },
+  {
+   "name": "Wikipedia, University of Sindh (to Hyderabad 1951, Jamshoro campus)",
+   "url": "https://en.wikipedia.org/wiki/University_of_Sindh"
+  },
+  {
+   "name": "Dawn, Epicurious: flavours of Sindh",
+   "url": "https://www.dawn.com/news/1424884"
+  },
+  {
+   "name": "Dawn, The bangles are glass but the wills are iron (home-based women workers)",
+   "url": "https://www.dawn.com/news/1486051"
+  },
+  {
+   "name": "Dawn, Delicate Eid bangles go from furnace to forearms (over a dozen people per bangle)",
+   "url": "https://www.dawn.com/news/1826570"
+  },
+  {
+   "name": "Dawn, The myth and magic of palla fish",
+   "url": "https://www.dawn.com/news/1860327"
+  },
+  {
+   "name": "The Express Tribune, Pakistan's prized palla fish is near extinction",
+   "url": "https://tribune.com.pk/story/2332276/entertainment"
+  },
+  {
+   "name": "Wikipedia, Navalrai Clock Tower, Hyderabad (1914)",
+   "url": "https://en.wikipedia.org/wiki/Navalrai_Clock_Tower,_Hyderabad"
+  },
+  {
+   "name": "The Friday Times, A tale of two clock towers",
+   "url": "https://www.thefridaytimes.com/25-Sep-2020/a-tale-of-two-clock-towers"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "ہواؤں اور چوڑیوں کا شہر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"narrow market lane full of colourful glass bangles stacked on poles glowing under lights, evening\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شام ہو رہی ہے، اور ایک تنگ گلی میں ہزاروں رنگین چوڑیاں روشنی میں چمک رہی ہیں۔",
+       "hi": "शाम हो रही है, और एक तंग गली में हज़ारों रंगीन चूड़ियाँ रोशनी में चमक रही हैं।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old city rooftops with many square wind catcher towers facing one direction, golden hour\", \"people\": false, \"prompt2\": \"close up of an old wooden wind catcher on a flat roof, sky behind\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "چھتوں پر عجیب سی چمنیاں کھڑی ہیں، جو ہوا کو پکڑ کر گھروں کے اندر بھیجتی تھیں۔",
+       "hi": "छतों पर अजीब सी चिमनियाँ खड़ी हैं, जो हवा को पकड़ कर घरों के अंदर भेजती थीं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"wide brown river at sunset with a small wooden boat, reflections, calm\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پاس ہی دریائے سندھ بہہ رہا ہے، جیسے صدیوں سے بہتا آیا ہے۔",
+       "hi": "पास ही दरियाए सिंध बह रहा है, जैसे सदियों से बहता आया है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a busy old city near a wide river with a fort on a hill, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے سندھ کے دل کی سیر پر۔ حیدرآباد۔",
+       "hi": "आज हम चलेंगे सिंध के दिल की सैर पर। हैदराबाद।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "25.39,68.37",
+       "حیدرآباد",
+       "PAK",
+       "کراچی@24.86,67.01",
+       "سکھر@27.70,68.86",
+       "~سندھ@25.80,68.20"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "حیدرآباد سندھ میں ہے، دریائے سندھ کے مشرقی کنارے پر، کراچی سے تقریباً ڈیڑھ سو کلومیٹر دور۔",
+       "hi": "हैदराबाद सिंध में है, दरियाए सिंध के मशरिक़ी किनारे पर, कराची से तक़रीबन डेढ़ सौ किलोमीटर दूर।"
+      },
+      {
+       "ur": "یہ کراچی کے بعد سندھ کا دوسرا بڑا شہر ہے۔",
+       "hi": "यह कराची के बाद सिंध का दूसरा बड़ा शहर है।"
+      },
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں حیدرآباد ضلع کی آبادی تقریباً چوبیس لاکھ تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में हैदराबाद ज़िले की आबादी तक़रीबन चौबीस लाख थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy city street with rickshaws and people seen from behind, afternoon sun\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں سندھی اور اردو دونوں زبانیں عام بولی جاتی ہیں۔",
+       "hi": "यहाँ सिंधी और उर्दू दोनों ज़बानें आम बोली जाती हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "نیرون کوٹ سے حیدرآباد",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small fishing village of reed huts on a river bank with boats, painting style, morning mist\", \"people\": false, \"label\": \"نیرون کوٹ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بہت پہلے یہاں دریا کے کنارے مچھیروں کی ایک چھوٹی سی بستی تھی، جسے نیرون کوٹ کہا جاتا تھا۔",
+       "hi": "बहुत पहले यहाँ दरिया के किनारे मछेरों की एक छोटी सी बस्ती थी, जिसे नेरून कोट कहा जाता था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient ruins of mud walls on a low hill by a river, dusty light, no people\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ نام اس کے ایک پرانے حکمران نیرون کے نام پر تھا۔",
+       "hi": "यह नाम इसके एक पुराने हुक्मरान नेरून के नाम पर था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"flood water spreading over a town and fields, broken walls, painting style, grey sky\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اٹھارہویں صدی میں دریائے سندھ اپنا راستہ بدل رہا تھا، اور کلہوڑا حکمرانوں کا دارالحکومت خدا آباد بار بار سیلاب میں ڈوب رہا تھا۔",
+       "hi": "अठारहवीं सदी में दरियाए सिंध अपना रास्ता बदल रहा था, और कल्होड़ा हुक्मरानों का दारुल हुकूमत ख़ुदाबाद बार बार सैलाब में डूब रहा था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"royal procession with flags and elephants seen from far approaching a hill by a river, painting style\", \"people\": true, \"stamp\": \"1768\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تب سترہ سو اڑسٹھ میں میاں غلام شاہ کلہوڑو نے یہاں ایک نیا شہر بسایا، حیدرآباد۔",
+       "hi": "तब सत्रह सौ अड़सठ में मियाँ ग़ुलाम शाह कल्होड़ो ने यहाँ एक नया शहर बसाया, हैदराबाद।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "25.39,68.37",
+       "حیدرآباد",
+       "PAK",
+       "کراچی@24.86,67.01",
+       "سکھر@27.70,68.86",
+       "~سندھ@25.80,68.20"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "نیا شہر ایک اونچی جگہ پر تھا، تاکہ سیلاب سے محفوظ رہے۔",
+       "hi": "नया शहर एक ऊँची जगह पर था, ताकि सैलाब से महफ़ूज़ रहे।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پکا قلعہ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"massive old fort walls of baked red bricks with round bastions, afternoon sun, wide shot\", \"people\": false, \"label\": \"پکو قلعو\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر کی حفاظت کے لیے پکی اینٹوں کا ایک مضبوط قلعہ بنایا گیا۔",
+       "hi": "शहर की हिफ़ाज़त के लिए पक्की ईंटों का एक मज़बूत क़िला बनाया गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"close up of old weathered brick wall texture with a carved gate, warm light\", \"people\": false, \"stamp\": \"1769\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سندھی میں اسے پکو قلعو کہتے ہیں، یعنی مضبوط قلعہ۔ یہ سترہ سو انہتر میں مکمل ہوا۔",
+       "hi": "सिंधी में इसे पक्को क़िलो कहते हैं, यानी मज़बूत क़िला। यह सत्रह सौ उनहत्तर में मुकम्मल हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"royal court hall with carpets, cushions and carved wooden pillars, no faces visible, lamp light, painting style\", \"people\": false, \"stamp\": \"1789\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر تالپور میروں کا دور آیا۔ سترہ سو نواسی میں میر فتح علی نے اپنا دارالحکومت یہاں منتقل کیا۔",
+       "hi": "फिर तालपुर मीरों का दौर आया। सत्रह सौ नवासी में मीर फ़तह अली ने अपना दारुल हुकूमत यहाँ मुंतक़िल किया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old fort gate at sunset with flags on the walls, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تالپوروں نے تقریباً ساٹھ سال سندھ پر حکومت کی۔",
+       "hi": "तालपुरों ने तक़रीबन साठ साल सिंध पर हुकूमत की।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"crumbling old fort wall with small houses built against it, laundry drying, afternoon\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج قلعے کی دیواروں کا بڑا حصہ ٹوٹ پھوٹ کا شکار ہے، اور اس کے اندر لوگ گھر بنا کر رہتے ہیں۔",
+       "hi": "आज क़िले की दीवारों का बड़ा हिस्सा टूट फूट का शिकार है, और इसके अंदर लोग घर बना कर रहते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "میانی کی جنگ",
+   "mood": "sad",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"british soldiers in red coats seen from far marching across a dusty plain, painting style\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر انگریز آئے۔",
+       "hi": "फिर अंग्रेज़ आए।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cannon smoke over a riverside battlefield with trees, dramatic sky, painting style, no faces\", \"people\": false, \"stamp\": \"1843\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سترہ فروری اٹھارہ سو تینتالیس کو، حیدرآباد کے قریب میانی کے میدان میں جنگ ہوئی۔",
+       "hi": "सत्रह फ़रवरी अठारह सौ तैंतालीस को, हैदराबाद के क़रीब मियानी के मैदान में जंग हुई।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"broken sword and a torn flag lying on dusty ground, close up, sad light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تالپور میروں کو شکست ہوئی، اور سندھ انگریزوں کے قبضے میں چلا گیا۔",
+       "hi": "तालपुर मीरों को शिकस्त हुई, और सिंध अंग्रेज़ों के क़ब्ज़े में चला गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"group of old domed tombs with blue and white tiles and carved stone, afternoon light, no people\", \"people\": false, \"label\": \"میراں جو قبو\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تالپور حکمرانوں کے مقبرے آج بھی شہر کے ہیرآباد علاقے میں ہیں، جنہیں میراں جو قبو کہا جاتا ہے۔",
+       "hi": "तालपुर हुक्मरानों के मक़बरे आज भी शहर के हीराबाद इलाक़े में हैं, जिन्हें मीरां जो क़ुब्बो कहा जाता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ہواؤں کا شہر",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old city seen from above with dozens of wind catcher towers on rooftops, hazy afternoon\", \"people\": false, \"label\": \"بادگیر\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "حیدرآباد کو کبھی ہواؤں کو پکڑنے والے گھروں کا شہر کہا جاتا تھا۔",
+       "hi": "हैदराबाद को कभी हवाओं को पकड़ने वाले घरों का शहर कहा जाता था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"simple animated style cutaway of a house with a wind catcher pulling cool air down into rooms, arrows\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گھروں کی چھت پر بادگیر بنائے جاتے تھے، جو سمندر کی طرف سے آنے والی ٹھنڈی ہوا کو اندر لے جاتے تھے۔",
+       "hi": "घरों की छत पर बादगीर बनाए जाते थे, जो समुंदर की तरफ़ से आने वाली ठंडी हवा को अंदर ले जाते थे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cool shaded old room with a breeze moving thin curtains, quiet, warm light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بجلی اور پنکھے سے پہلے، یہ گرمی سے بچنے کا ایک خوبصورت طریقہ تھا۔",
+       "hi": "बिजली और पंखे से पहले, यह गर्मी से बचने का एक ख़ूबसूरत तरीक़ा था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old stone clock tower in a crowded market square, shops around, afternoon light\", \"people\": false, \"label\": \"گھنٹہ گھر\", \"stamp\": \"1914\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بازار کے بیچ ایک گھنٹہ گھر بھی ہے، جو انیس سو چودہ میں بنا، اور ایک مقامی افسر نول رائے کے نام پر ہے۔",
+       "hi": "बाज़ार के बीच एक घंटा घर भी है, जो उन्नीस सौ चौदह में बना, और एक मक़ामी अफ़सर नवल राय के नाम पर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"close up of an old stopped clock face with broken hands, weathered, pigeons nearby\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر اس کی گھڑی کئی سالوں سے رکی ہوئی ہے۔",
+       "hi": "मगर इसकी घड़ी कई सालों से रुकी हुई है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"single old wind catcher standing on a crumbling rooftop against a pink evening sky\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ان میں سے بہت سے بادگیر ٹوٹ چکے ہیں، مگر کچھ اب بھی پرانی چھتوں پر کھڑے ہیں۔",
+       "hi": "आज इनमें से बहुत से बादगीर टूट चुके हैं, मगर कुछ अब भी पुरानी छतों पर खड़े हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "چوڑیاں اور شاہی بازار",
+   "mood": "festive",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hundreds of colourful glass bangles arranged in rows in a shop, sparkling, close up\", \"people\": false, \"label\": \"چوڑیاں\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "حیدرآباد پورے پاکستان میں اپنی شیشے کی چوڑیوں کے لیے مشہور ہے۔",
+       "hi": "हैदराबाद पूरे पाकिस्तान में अपनी शीशे की चूड़ियों के लिए मशहूर है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"craftsman's hands shaping molten glass into a ring near a glowing furnace, close up\", \"people\": true, \"prompt2\": \"hands painting gold patterns on glass bangles, close up\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شیشے کو آگ میں پگھلا کر، گول کر کے، پھر رنگ اور چمک چڑھائی جاتی ہے۔",
+       "hi": "शीशे को आग में पिघला कर, गोल कर के, फिर रंग और चमक चढ़ाई जाती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"women's hands sorting and joining glass bangles in a home workshop, warm light, no faces\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک چوڑی بننے میں درجن سے زیادہ ہاتھ لگتے ہیں، اور زیادہ تر کام گھروں میں بیٹھی خواتین کرتی ہیں۔",
+       "hi": "एक चूड़ी बनने में दर्जन से ज़्यादा हाथ लगते हैं, और ज़्यादा तर काम घरों में बैठी ख़्वातीन करती हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"very long crowded covered bazaar street stretching into the distance, shoppers seen from behind\", \"people\": true, \"label\": \"شاہی بازار\", \"stamp\": \"~2 km\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور شہر کا شاہی بازار، ایشیا کے لمبے بازاروں میں گنا جاتا ہے، تقریباً دو کلومیٹر لمبا۔",
+       "hi": "और शहर का शाही बाज़ार, एशिया के लंबे बाज़ारों में गिना जाता है, तक़रीबन दो किलोमीटर लंबा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"stack of folded red and blue ajrak block printed cloth in a shop, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کپڑا، زیور، برتن، اور سندھ کی مشہور اجرک، سب کچھ ملتا ہے۔",
+       "hi": "यहाँ कपड़ा, ज़ेवर, बर्तन, और सिंध की मशहूर अजरक, सब कुछ मिलता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پرانے گھر اور عجائب گھر",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"elegant old two storey mansion with carved wooden balconies and coloured glass windows, morning\", \"people\": false, \"label\": \"مکھی ہاؤس\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر میں ایک خوبصورت پرانی حویلی ہے، مکھی ہاؤس۔",
+       "hi": "शहर में एक ख़ूबसूरत पुरानी हवेली है, मुखी हाउस।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"sepia photograph look of an old mansion facade with a horse carriage in front\", \"people\": false, \"stamp\": \"1920\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ انیس سو بیس میں ایک تاجر جیٹھانند مکھی نے بنوائی تھی۔",
+       "hi": "यह उन्नीस सौ बीस में एक ताजिर जेठानंद मुखी ने बनवाई थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"museum room with antique furniture, stained glass light on the floor, visitors seen from behind\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بحالی کے بعد اب یہ ایک عجائب گھر ہے، جہاں لوگ پرانے سندھ کی جھلک دیکھنے آتے ہیں۔",
+       "hi": "बहाली के बाद अब यह एक अजायब घर है, जहाँ लोग पुराने सिंध की झलक देखने आते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"museum display of ancient clay pots and figurines behind glass, soft spotlight\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور سندھ میوزیم میں وادیٔ سندھ کی پرانی تہذیب کے نمونے اور اجرک کے رنگ بھی دیکھے جا سکتے ہیں۔",
+       "hi": "और सिंध म्यूज़ियम में वादी ए सिंध की पुरानी तहज़ीब के नमूने और अजरक के रंग भी देखे जा सकते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small paddle boats on a park lake with trees, families seen from far, evening\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پاس ہی رانی باغ ہے، جہاں لوگ جھیل میں کشتی چلانے آتے ہیں۔",
+       "hi": "पास ही रानी बाग़ है, जहाँ लोग झील में कश्ती चलाने आते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "دریا اور بیراج",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"long concrete barrage with many gates across a wide river, water rushing, aerial\", \"people\": false, \"label\": \"کوٹری بیراج\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "حیدرآباد اور جامشورو کے بیچ دریائے سندھ پر کوٹری بیراج ہے۔",
+       "hi": "हैदराबाद और जामशोरो के बीच दरियाए सिंध पर कोटरी बैराज है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"vintage 1950s photo look of construction cranes over a river barrage\", \"people\": false, \"stamp\": \"1955\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس پر کام انیس سو پچاس میں شروع ہوا، اور مارچ انیس سو پچپن میں یہ مکمل ہوا۔",
+       "hi": "इस पर काम उन्नीस सौ पचास में शुरू हुआ, और मार्च उन्नीस सौ पचपन में यह मुकम्मल हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green rice and sugarcane fields along a canal in flat land, aerial, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس بیراج سے نکلنے والی نہریں زیریں سندھ کے کھیتوں کو پانی دیتی ہیں۔",
+       "hi": "इस बैराज से निकलने वाली नहरें ज़ेरीं सिंध के खेतों को पानी देती हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"large university campus with buildings and trees near low hills, students seen from far\", \"people\": true, \"stamp\": \"1951\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دریا کے پار جامشورو میں سندھ یونیورسٹی ہے، جو انیس سو اکیاون میں کراچی سے حیدرآباد آئی، اور پھر جامشورو کے نئے کیمپس میں گئی۔",
+       "hi": "दरिया के पार जामशोरो में सिंध यूनिवर्सिटी है, जो उन्नीस सौ इक्यावन में कराची से हैदराबाद आई, और फिर जामशोरो के नए कैंपस में गई।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "شاہ لطیف کی بستی",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "25.39,68.37",
+       "حیدرآباد",
+       "PAK",
+       "کراچی@24.86,67.01",
+       "سکھر@27.70,68.86",
+       "~سندھ@25.80,68.20"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "حیدرآباد سے تقریباً پچپن کلومیٹر دور ایک چھوٹا سا قصبہ ہے، بھٹ شاہ۔",
+       "hi": "हैदराबाद से तक़रीबन पचपन किलोमीटर दूर एक छोटा सा क़स्बा है, भिट शाह।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"white shrine with a blue tiled dome and courtyard at sunset, pigeons flying, no people close\", \"people\": false, \"label\": \"شاہ لطیف بھٹائی\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں سندھ کے سب سے بڑے صوفی شاعر، شاہ عبداللطیف بھٹائی کا مزار ہے۔",
+       "hi": "यहाँ सिंध के सबसे बड़े सूफ़ी शायर, शाह अब्दुल लतीफ़ भिटाई का मज़ार है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old handwritten book with sindhi script open on a wooden stand, candle light, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ان کا کلام شاہ جو رسالو کہلاتا ہے، اور سندھ کے لوگ آج بھی اسے گا کر پڑھتے ہیں۔",
+       "hi": "उनका कलाम शाह जो रिसालो कहलाता है, और सिंध के लोग आज भी इसे गा कर पढ़ते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"single lamp burning in a quiet shrine corridor at night, soft light\", \"people\": false, \"stamp\": \"1752\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ان کا انتقال اکیس دسمبر سترہ سو باون کو ہوا۔",
+       "hi": "उनका इंतक़ाल इक्कीस दिसंबर सत्रह सौ बावन को हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"huge crowd seen from far around a lit up shrine at night, festive lights\", \"people\": true, \"stamp\": \"500,000\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ہر سال ان کے عرس پر تین دنوں میں پانچ لاکھ تک لوگ یہاں آتے ہیں۔",
+       "hi": "हर साल उनके उर्स पर तीन दिनों में पाँच लाख तक लोग यहाँ आते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"musicians in black robes seen from behind playing long necked string instruments in a courtyard at night\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ رات کو یہاں فقیر طنبورے پر ان کا کلام گاتے ہیں، اور یہ آواز دور تک جاتی ہے۔",
+       "hi": "कहा जाता है कि रात को यहाँ फ़क़ीर तंबूरे पर उनका कलाम गाते हैं, और यह आवाज़ दूर तक जाती है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "حیدرآباد کے ذائقے",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"bowl of thick creamy rabri topped with pistachios and almonds, close up, soft light\", \"people\": false, \"label\": \"ربڑی\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور اب کھانے کی باری۔ حیدرآباد کی سب سے مشہور مٹھائی، ربڑی۔",
+       "hi": "और अब खाने की बारी। हैदराबाद की सबसे मशहूर मिठाई, रबड़ी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"milk simmering in a huge iron pan with layers of cream being pulled to the side, steam\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دودھ کو گھنٹوں پکا کر گاڑھا کیا جاتا ہے، پھر چینی، الائچی اور میوے ڈالے جاتے ہیں۔",
+       "hi": "दूध को घंटों पका कर गाढ़ा किया जाता है, फिर चीनी, इलायची और मेवे डाले जाते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"boxes of sweets being packed at a busy sweet shop counter, hands only\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لوگ دوسرے شہروں سے آتے ہیں تو ربڑی کا ڈبہ ساتھ لے جانا نہیں بھولتے۔",
+       "hi": "लोग दूसरे शहरों से आते हैं तो रबड़ी का डिब्बा साथ ले जाना नहीं भूलते।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fried river fish pieces on a plate with lemon at a riverside stall, evening, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور ربڑی کے ساتھ ساتھ، حیدرآباد کی پلا مچھلی بھی بہت مشہور ہے۔",
+       "hi": "और रबड़ी के साथ साथ, हैदराबाद की पल्ला मछली भी बहुत मशहूर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"silver fish swimming upstream in murky river water, underwater view, light rays\", \"people\": false, \"stamp\": \"60–70 km\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پلا ایک عجیب مچھلی ہے۔ یہ برسات کے موسم میں سمندر سے دریائے سندھ میں داخل ہوتی ہے، اور ایک دن میں ساٹھ ستر کلومیٹر تک تیر جاتی ہے۔",
+       "hi": "पल्ला एक अजीब मछली है। यह बरसात के मौसम में समुंदर से दरियाए सिंध में दाख़िल होती है, और एक दिन में साठ सत्तर किलोमीटर तक तैर जाती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"plate of fried silver fish pieces with rice and lemon on a table, steam, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں پلا فرائی، پلا پلاؤ اور پلا بریانی بنائی جاتی ہے۔",
+       "hi": "यहाँ पल्ला फ़्राई, पल्ला पुलाव और पल्ला बिरयानी बनाई जाती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old fisherman's boat with an empty net on a river bank at dusk, quiet, no faces\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر بیراجوں، پانی کی کمی اور غیر قانونی جالوں کی وجہ سے اب یہ مچھلی بہت کم ملتی ہے۔",
+       "hi": "मगर बैराजों, पानी की कमी और ग़ैर क़ानूनी जालों की वजह से अब यह मछली बहुत कम मिलती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fishermen seen from far pulling a net from a wide river at sunrise, mist\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو نوے کی دہائی تک روزانہ سینکڑوں پلا پکڑی جاتی تھیں۔ اب کبھی کبھی دن بھر میں صرف پانچ دس۔",
+       "hi": "उन्नीस सौ नब्बे की दहाई तक रोज़ाना सैकड़ों पल्ला पकड़ी जाती थीं। अब कभी कभी दिन भर में सिर्फ़ पाँच दस।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ice boxes full of silver fish at a busy wholesale fish market, morning, no faces\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی کمی کی وجہ سے اب کچھ پلا ایران سے بھی منگوائی جاتی ہے۔",
+       "hi": "इसी कमी की वजह से अब कुछ पल्ला ईरान से भी मँगवाई जाती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small wooden fishing boat drifting on a calm river at golden hour, silhouette\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور مچھیرے دعا کرتے ہیں کہ دریا میں پانی پورا رہے، تاکہ یہ مچھلی واپس آتی رہے۔",
+       "hi": "और मछेरे दुआ करते हैं कि दरिया में पानी पूरा रहे, ताकि यह मछली वापस आती रहे।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ حیدرآباد",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old fort walls and city rooftops at sunset with birds flying, aerial\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جو سیلاب سے بچنے کے لیے بنا، تالپوروں کا دارالحکومت بنا، اور آج سندھ کا دل ہے۔",
+       "hi": "एक शहर जो सैलाब से बचने के लिए बना, तालपुरों का दारुल हुकूमत बना, और आज सिंध का दिल है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"glass bangles clinking on a wrist in soft light, close up, no face\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جہاں چوڑیوں کی کھنک، اور دریا کی ہوا، آج بھی ساتھ ساتھ چلتی ہیں۔",
+       "hi": "जहाँ चूड़ियों की खनक, और दरिया की हवा, आज भी साथ साथ चलती हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"wind catcher towers silhouetted against an orange sky, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا حیدرآباد۔",
+       "hi": "यह था हैदराबाद।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"boat drifting on a wide river at dawn with mist, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
