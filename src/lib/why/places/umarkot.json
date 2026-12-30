@@ -1,0 +1,334 @@
+{
+ "title": "Umarkot ki Sair: Sehra ka Qila | عمرکوٹ کی سیر: صحرا کا قلعہ",
+ "title_ur": "عمرکوٹ کی سیر: صحرا کا قلعہ",
+ "thumb_ur": "عمرکوٹ: 1542",
+ "place": "Umarkot, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Umerkot (Akbar 1542; Shiv Mandir; 2023: 144,558)",
+   "url": "https://en.wikipedia.org/wiki/Umerkot"
+  },
+  {
+   "name": "Wikipedia, Umerkot District",
+   "url": "https://en.wikipedia.org/wiki/Umerkot_District"
+  },
+  {
+   "name": "Wikipedia, Umarkot Fort (Sodha Rajputs)",
+   "url": "https://en.wikipedia.org/wiki/Umarkot_Fort"
+  },
+  {
+   "name": "Express Tribune, Umerkot Qila stands tall in history",
+   "url": "https://tribune.com.pk/story/2320096/entertainment"
+  },
+  {
+   "name": "Anadolu, Pakistan's Thar Desert boasts rich architecture",
+   "url": "https://aa.com.tr/en/asia-pacific/pakistans-thar-desert-boasts-rich-architecture/2363213"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "صحرا میں پیدائش",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small caravan seen from far crossing desert dunes at dusk, painting style\", \"people\": false, \"stamp\": \"1542\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پندرہ سو بیالیس۔ ایک شکست خوردہ بادشاہ اپنے ساتھیوں کے ساتھ صحرا میں پناہ ڈھونڈ رہا ہے۔",
+       "hi": "पंद्रह सौ बयालीस। एक शिकस्त ख़ुर्दा बादशाह अपने साथियों के साथ सहरा में पनाह ढूँढ रहा है।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old desert fort with round bastions at night, lantern light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک قلعے کے راجپوت حکمران اسے پناہ دیتے ہیں۔ اور یہیں اس کے ہاں ایک بیٹا پیدا ہوتا ہے۔",
+       "hi": "एक क़िले के राजपूत हुक्मरान उसे पनाह देते हैं। और यहीं उसके हाँ एक बेटा पैदा होता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"grand mughal court seen from far, painting style\", \"people\": false, \"label\": \"اکبر\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "وہ بیٹا بڑا ہو کر مغل بادشاہ اکبر بنا۔",
+       "hi": "वह बेटा बड़ा हो कर मुग़ल बादशाह अकबर बना।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a desert town with a fort, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے عمرکوٹ کی سیر پر۔",
+       "hi": "आज हम चलेंगे उमरकोट की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "25.36,69.74",
+       "عمرکوٹ",
+       "PAK",
+       "میرپور خاص@25.53,69.01",
+       "مٹھی@24.74,69.80",
+       "کنری@25.18,69.56"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "عمرکوٹ سندھ میں تھر کے صحرا کے کنارے، ضلع عمرکوٹ کا صدر مقام ہے۔",
+       "hi": "उमरकोट सिंध में थर के सहरा के किनारे, ज़िला उमरकोट का सदर मक़ाम है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy desert town bazaar, people seen from far\", \"people\": true, \"stamp\": \"144,558\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ پینتالیس ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख पैंतालीस हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"desert villages with round huts, aerial\", \"people\": false, \"stamp\": \"~1.16M\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پورے ضلع کی آبادی تقریباً ساڑھے گیارہ لاکھ۔",
+       "hi": "और पूरे ज़िले की आबादी तक़रीबन साढ़े ग्यारह लाख।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"colorful desert market with mixed crowd seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ پاکستان کے ان چند علاقوں میں سے ہے جہاں ہندو اور مسلمان بڑی تعداد میں ساتھ ساتھ رہتے ہیں۔",
+       "hi": "यह पाकिस्तान के उन चंद इलाक़ों में से है जहाँ हिंदू और मुसलमान बड़ी तादाद में साथ साथ रहते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "عمرکوٹ کا قلعہ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"massive brick fort walls in the desert, morning light\", \"people\": false, \"label\": \"عمرکوٹ قلعہ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "عمرکوٹ کا قلعہ تقریباً گیارہویں صدی کا بتایا جاتا ہے، اور یہ علاقہ سوڈھا راجپوتوں کا تھا۔",
+       "hi": "उमरकोट का क़िला तक़रीबन ग्यारहवीं सदी का बताया जाता है, और यह इलाक़ा सोढा राजपूतों का था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mughal horsemen seen from far approaching a desert fort, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اکبر کے والد ہمایوں شیر شاہ سوری سے ہار کر بھاگ رہے تھے، جب انہیں یہاں پناہ ملی۔",
+       "hi": "अकबर के वालिद हुमायूँ शेर शाह सूरी से हार कर भाग रहे थे, जब उन्हें यहाँ पनाह मिली।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "25.36,69.74",
+       "عمرکوٹ",
+       "PAK",
+       "میرپور خاص@25.53,69.01",
+       "مٹھی@24.74,69.80",
+       "کنری@25.18,69.56"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اکبر کی پیدائش کی جگہ پر ذرائع میں فرق ہے۔ کچھ کہتے ہیں قلعے کے اندر، اور کچھ قلعے سے تقریباً پانچ کلومیٹر دور۔",
+       "hi": "अकबर की पैदाइश की जगह पर ज़राए में फ़र्क़ है। कुछ कहते हैं क़िले के अंदर, और कुछ क़िले से तक़रीबन पाँच किलोमीटर दूर।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small monument in open desert land under a wide sky\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس دوسری جگہ پر آج ایک یادگار بنی ہوئی ہے۔",
+       "hi": "इस दूसरी जगह पर आज एक यादगार बनी हुई है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "شیو مندر",
+   "mood": "festive",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old white hindu temple in the desert, soft morning light\", \"people\": false, \"label\": \"شیو مندر\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر سے تقریباً چھ کلومیٹر دور ایک پرانا شیو مندر ہے، جو سندھ کے سب سے پرانے اور معتبر مندروں میں گنا جاتا ہے۔",
+       "hi": "शहर से तक़रीबन छह किलोमीटर दूर एक पुराना शिव मंदिर है, जो सिंध के सबसे पुराने और मोतबर मंदिरों में गिना जाता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"huge festival crowd seen from far around a temple at night, lamps\", \"people\": true, \"stamp\": \"~250,000\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں ہر سال مہا شیو راتری کا میلہ لگتا ہے، جس میں تقریباً ڈھائی لاکھ لوگ آتے ہیں۔",
+       "hi": "यहाँ हर साल महा शिवरात्रि का मेला लगता है, जिसमें तक़रीबन ढाई लाख लोग आते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"colorful lamps and flowers at a festival, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ پاکستان کے سب سے بڑے مذہبی میلوں میں سے ایک ہے۔",
+       "hi": "यह पाकिस्तान के सबसे बड़े मज़हबी मेलों में से एक है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ عمرکوٹ",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"desert fort at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک صحرائی شہر، جہاں ایک قلعے نے ایک بھاگتے بادشاہ کو پناہ دی، اور جہاں آج بھی میلوں میں ہزاروں لوگ جمع ہوتے ہیں۔",
+       "hi": "एक सहराई शहर, जहाँ एक क़िले ने एक भागते बादशाह को पनाह दी, और जहाँ आज भी मेलों में हज़ारों लोग जमा होते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"desert town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا عمرکوٹ۔",
+       "hi": "यह था उमरकोट।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"desert road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
