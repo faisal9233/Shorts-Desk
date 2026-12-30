@@ -34665,5 +34665,708 @@
   "category": "Pakistan",
   "words": 710,
   "minutes": 5.7
+ },
+ "38": {
+  "title": "Zhob ki Sair: Chilghoze ke Jangal | ژوب کی سیر: چلغوزے کے جنگل",
+  "title_ur": "ژوب کی سیر: چلغوزے کے جنگل",
+  "thumb_ur": "ژوب: فورٹ سنڈیمن سے ژوب تک",
+  "place": "Zhob, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "UrduPoint, FAO inaugurates chilgoza processing unit in Sherani",
+    "url": "https://www.urdupoint.com/en/business/fao-inaugurates-chilgoza-processing-unit-in-s-1286897.html"
+   },
+   {
+    "name": "Wikipedia, Zhob (Apozai; Fort Sandeman; 1976 rename; 2023: 46,976)",
+    "url": "https://en.wikipedia.org/wiki/Zhob"
+   },
+   {
+    "name": "Wikipedia, Zhob District (2017: 310,544)",
+    "url": "https://en.wikipedia.org/wiki/Zhob_District"
+   },
+   {
+    "name": "Balochistan High Court, Zhob district history",
+    "url": "https://bhc.gov.pk/district-judiciary/zhob/introduction/history"
+   },
+   {
+    "name": "Wikipedia, Sandeman Fort (1890)",
+    "url": "https://en.wikipedia.org/wiki/Sandeman_Fort"
+   },
+   {
+    "name": "Express Tribune, WCLA to help restore historic Sandeman Fort in Zhob",
+    "url": "https://tribune.com.pk/story/2056783/entertainment"
+   },
+   {
+    "name": "FIBIS, Fort Sandeman (1901 census 3,552)",
+    "url": "https://wiki.fibis.org/w/Zhob"
+   },
+   {
+    "name": "The News (TNS), Exploring the hidden charm of Shinghar",
+    "url": "https://thenews.com.pk/tns/detail/858378-exploring-the-hidden-charm-of-shinghar"
+   },
+   {
+    "name": "Wikipedia, Sherani District wildfire (2022)",
+    "url": "https://en.wikipedia.org/wiki/Sherani_District_wildfire"
+   },
+   {
+    "name": "The Friday Times, 3 burnt to death as forest fire remains uncontained",
+    "url": "https://thefridaytimes.com/20-May-2022/3-burnt-to-death-in-balochistan-as-forest-fire-remains-uncontained-for-10-days"
+   },
+   {
+    "name": "Express Tribune, Thousands lose livelihood in Shirani fire",
+    "url": "https://tribune.com.pk/story/2357723/entertainment"
+   },
+   {
+    "name": "Express Tribune, The resilient tribesmen and Balochistan's chilghoza trees",
+    "url": "https://tribune.com.pk/article/89612/the-resilient-tribesmen-and-balochistans-chilghoza-trees"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "دو نام",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town beside a river in a wide mountain valley, morning haze\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک پہاڑی وادی میں ایک دریا کے کنارے ایک چھوٹا سا شہر ہے۔",
+        "hi": "एक पहाड़ी वादी में एक दरिया के किनारे एक छोटा सा शहर है।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old map with handwritten place names crossed out, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس شہر کے تین نام رہے ہیں۔ ایک قبیلے کا، ایک انگریز افسر کا، اور ایک دریا کا۔",
+        "hi": "इस शहर के तीन नाम रहे हैं। एक क़बीले का, एक अंग्रेज़ अफ़सर का, और एक दरिया का।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"pine forest on high mountain slopes, golden light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور اس کے پاس کے پہاڑوں پر وہ جنگل ہے جہاں چلغوزہ اگتا ہے۔",
+        "hi": "और इसके पास के पहाड़ों पर वह जंगल है जहाँ चिलग़ोज़ा उगता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a mountain town with a fort on a hill, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے ژوب کی سیر پر۔",
+        "hi": "आज हम चलेंगे झोब की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "31.34,69.45",
+        "ژوب",
+        "PAK",
+        "کوئٹہ@30.18,67.00",
+        "ڈیرہ اسماعیل خان@31.83,70.90",
+        "شنغر@31.30,69.80"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ژوب بلوچستان کے شمال مشرق میں ہے، خیبر پختونخوا کی سرحد کے قریب۔",
+        "hi": "झोब बलूचिस्तान के उत्तर पूरब में है, ख़ैबर पख़्तूनख़्वा की सरहद के क़रीब।"
+       },
+       {
+        "ur": "کوئٹہ سے ڈیرہ اسماعیل خان جانے والی سڑک اسی شہر سے گزرتی ہے، اس لیے یہ دو صوبوں کو جوڑنے والا پڑاؤ ہے۔",
+        "hi": "क्वेटा से डेरा इस्माइल ख़ान जाने वाली सड़क इसी शहर से गुज़रती है, इस लिए यह दो सूबों को जोड़ने वाला पड़ाव है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"brown barren mountains surrounding a valley town, wide shot\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شہر چاروں طرف سے خشک، بھورے پہاڑوں میں گھرا ہے۔",
+        "hi": "शहर चारों तरफ़ से ख़ुश्क, भूरे पहाड़ों में घिरा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small river flowing through green fields in a dry valley, afternoon\", \"people\": false, \"label\": \"دریائے ژوب\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ دریائے ژوب کے کنارے بسا ہے، اور اسی دریا کا پانی آس پاس کے کھیتوں کو سیراب کرتا ہے۔",
+        "hi": "यह दरियाए झोब के किनारे बसा है, और इसी दरिया का पानी आस पास के खेतों को सैराब करता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"muddy river in flood after rain in a rocky valley, grey sky\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گرمیوں میں دریا میں پانی کم ہو جاتا ہے، مگر برسات میں یہ اچانک بھر کر تیز بہنے لگتا ہے۔",
+        "hi": "गर्मियों में दरिया में पानी कम हो जाता है, मगर बरसात में यह अचानक भर कर तेज़ बहने लगता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town bazaar with shops and people seen from far, morning\", \"people\": true, \"stamp\": \"46,976\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں ژوب شہر کی آبادی تقریباً سینتالیس ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में झोब शहर की आबादी तक़रीबन सैंतालीस हज़ार थी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages scattered in a mountain valley, aerial\", \"people\": false, \"stamp\": \"310,544\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار سترہ میں پورے ضلع کی آبادی تقریباً تین لاکھ دس ہزار تھی۔",
+        "hi": "दो हज़ार सत्रह में पूरे ज़िले की आबादी तक़रीबन तीन लाख दस हज़ार थी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"elders seen from far sitting on charpais in a village courtyard\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں زیادہ تر پشتو بولی جاتی ہے، اور یہ ضلع ژوب کا صدر مقام ہے۔",
+        "hi": "यहाँ ज़्यादा तर पश्तो बोली जाती है, और यह ज़िला झोब का सदर मक़ाम है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"men seen from far wrapped in wool shawls on a cold morning street\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سردیوں میں یہاں سخت ٹھنڈ پڑتی ہے، اور لوگ موٹی چادروں میں لپٹے نظر آتے ہیں۔",
+        "hi": "सर्दियों में यहाँ सख़्त ठंड पड़ती है, और लोग मोटी चादरों में लिपटे नज़र आते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "اپوزئی سے فورٹ سنڈیمن",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old village of mud houses in a valley, painting style\", \"people\": false, \"label\": \"اپوزئی\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پہلے اس جگہ کو اپوزئی کہا جاتا تھا۔",
+        "hi": "पहले इस जगह को अपोज़ई कहा जाता था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"few mud houses and grazing goats in a valley, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ نام یہاں رہنے والے ایک مقامی قبیلے سے جڑا بتایا جاتا ہے۔ اُس وقت یہ صرف چند گھروں کی ایک بستی تھی۔",
+        "hi": "यह नाम यहाँ रहने वाले एक मक़ामी क़बीले से जुड़ा बताया जाता है। उस वक़्त यह सिर्फ़ चंद घरों की एक बस्ती थी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"british soldiers seen from far marching through a mountain pass, sepia\", \"people\": true, \"stamp\": \"1889\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دسمبر اٹھارہ سو نواسی میں انگریزوں نے اس پر قبضہ کیا۔",
+        "hi": "दिसंबर अठारह सौ नवासी में अंग्रेज़ों ने इस पर क़ब्ज़ा किया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "31.34,69.45",
+        "ژوب",
+        "PAK",
+        "کوئٹہ@30.18,67.00",
+        "ڈیرہ اسماعیل خان@31.83,70.90",
+        "شنغر@31.30,69.80"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انگریز اس علاقے کو افغانستان کی سرحد کے قریب ایک اہم فوجی جگہ سمجھتے تھے۔",
+        "hi": "अंग्रेज़ इस इलाक़े को अफ़ग़ानिस्तान की सरहद के क़रीब एक अहम फ़ौजी जगह समझते थे।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old signboard reading fort sandeman, sepia photograph look\", \"people\": false, \"label\": \"Fort Sandeman\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور اس کا نام اپنے ایک افسر رابرٹ سنڈیمن کے نام پر فورٹ سنڈیمن رکھ دیا۔",
+        "hi": "और इसका नाम अपने एक अफ़सर रॉबर्ट सैंडेमन के नाम पर फ़ोर्ट सैंडेमन रख दिया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"tribal elders and a colonial officer seen from far at a meeting under a tree, painting style\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سنڈیمن ایک انگریز منتظم تھا، جس نے قبائلی سرداروں سے معاہدے کر کے اس علاقے میں انگریزی اثر پھیلایا۔",
+        "hi": "सैंडेमन एक अंग्रेज़ मुंतज़िम था, जिसने क़बाइली सरदारों से मुआहिदे कर के इस इलाक़े में अंग्रेज़ी असर फैलाया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"colonial fort with white walls on a hill above a town, morning\", \"people\": false, \"stamp\": \"1890\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اگلے سال، اٹھارہ سو نوے میں، یہاں ایک قلعہ بنایا گیا جسے آج سنڈیمن قلعہ کہا جاتا ہے۔",
+        "hi": "अगले साल, अठारह सौ नब्बे में, यहाँ एक क़िला बनाया गया जिसे आज सैंडेमन क़िला कहा जाता है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"view from fort walls over a wide valley, morning light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "قلعہ ایک اونچی جگہ پر ہے، جہاں سے پوری وادی پر نظر رکھی جا سکتی تھی۔",
+        "hi": "क़िला एक ऊँची जगह पर है, जहाँ से पूरी वादी पर नज़र रखी जा सकती थी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "31.34,69.45",
+        "ژوب",
+        "PAK",
+        "کوئٹہ@30.18,67.00",
+        "ڈیرہ اسماعیل خان@31.83,70.90",
+        "شنغر@31.30,69.80"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی سال ژوب کا ضلع بھی بنا۔",
+        "hi": "उसी साल झोब का ज़िला भी बना।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old census register page with handwriting, sepia close up\", \"people\": false, \"stamp\": \"3,552\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو ایک کی مردم شماری میں اس قصبے کی آبادی صرف تقریباً ساڑھے تین ہزار تھی۔",
+        "hi": "उन्नीस सौ एक की मर्दुम शुमारी में इस क़स्बे की आबादी सिर्फ़ तक़रीबन साढ़े तीन हज़ार थी।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "نیا نام",
+    "mood": "warm",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old railway style station sign with english name, faded paint\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پاکستان بننے کے بعد بھی کئی سال تک یہ شہر انگریز افسر کے نام سے جانا جاتا رہا۔",
+        "hi": "पाकिस्तान बनने के बाद भी कई साल तक यह शहर अंग्रेज़ अफ़सर के नाम से जाना जाता रहा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"official document with a stamp being signed, close up of hand\", \"people\": true, \"stamp\": \"30.07.1976\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر تیس جولائی انیس سو چھہتر کو اس وقت کے وزیر اعظم ذوالفقار علی بھٹو نے اس کا نام بدل دیا۔",
+        "hi": "फिर तीस जुलाई उन्नीस सौ छिहत्तर को उस वक़्त के वज़ीर ए आज़म ज़ुल्फ़िक़ार अली भुट्टो ने इसका नाम बदल दिया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"river flowing past a town at sunset, wide shot\", \"people\": false, \"label\": \"ژوب\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "نیا نام دریا کے نام پر رکھا گیا۔ ژوب۔",
+        "hi": "नया नाम दरिया के नाम पर रखा गया। झोब।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"new town signboard with local script by a road, sunny\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یوں شہر نے انگریز دور کی پہچان چھوڑ کر اپنی زمین کی پہچان اپنا لی۔",
+        "hi": "यूँ शहर ने अंग्रेज़ दौर की पहचान छोड़ कर अपनी ज़मीन की पहचान अपना ली।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"workers seen from far repairing old fort walls, sunny\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج پرانا قلعہ تاریخ کی نشانی ہے، اور ایک رپورٹ کے مطابق اسے بحال کرنے کا منصوبہ بھی بنا۔",
+        "hi": "आज पुराना क़िला तारीख़ की निशानी है, और एक रिपोर्ट के मुताबिक़ इसे बहाल करने का मंसूबा भी बना।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old rifles and photographs displayed in a small museum room, soft light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق قلعے کا کچھ حصہ میوزیم کے طور پر بھی استعمال ہوا ہے۔",
+        "hi": "एक ज़रिये के मुताबिक़ क़िले का कुछ हिस्सा म्यूज़ियम के तौर पर भी इस्तेमाल हुआ है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "چلغوزے کا جنگل",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"dense pine forest on mountain ridges, aerial, morning mist\", \"people\": false, \"label\": \"شنغر\", \"stamp\": \"~50 km\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ژوب سے تقریباً پچاس کلومیٹر دور، شیرانی ضلع کے پہاڑوں میں شنغر کا جنگل ہے۔",
+        "hi": "झोब से तक़रीबन पचास किलोमीटर दूर, शीरानी ज़िले के पहाड़ों में शिंग़र का जंगल है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"chilghoza pine cones on a tree branch, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک رپورٹ کے مطابق یہ پاکستان میں چلغوزے کا سب سے بڑا جنگل ہے۔",
+        "hi": "एक रिपोर्ट के मुताबिक़ यह पाकिस्तान में चिलग़ोज़े का सबसे बड़ा जंगल है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small stone forest lodge among tall pines, misty morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں جنگل کے بیچ ایک فارسٹ لاج بھی ہے، جہاں ٹھہر کر لوگ ٹھنڈی ہوا اور خاموشی کا مزہ لیتے ہیں۔",
+        "hi": "यहाँ जंगल के बीच एक फ़ॉरेस्ट लॉज भी है, जहाँ ठहर कर लोग ठंडी हवा और ख़ामोशी का मज़ा लेते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villagers seen from far collecting pine cones in baskets, autumn light\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ درخت گاؤں کے لوگوں کی ملکیت ہیں، اور وہ چلغوزے بیچ کر روزی کماتے ہیں۔",
+        "hi": "यह दरख़्त गाँव के लोगों की मिल्कियत हैं, और वह चिलग़ोज़े बेच कर रोज़ी कमाते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"bowl of shelled pine nuts on a wooden table, close up, warm light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "چلغوزہ بازار میں بہت مہنگا بکتا ہے، اور سردیوں میں اسے خاص سوغات سمجھا جاتا ہے۔",
+        "hi": "चिलग़ोज़ा बाज़ार में बहुत महंगा बिकता है, और सर्दियों में इसे ख़ास सौग़ात समझा जाता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"pine cones heating near a fire and opening, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کونز کو آگ پر گرم کیا جاتا ہے، تاکہ وہ کھلیں اور ان کے اندر سے دانے نکلیں۔",
+        "hi": "कोन्ज़ को आग पर गर्म किया जाता है, ताकि वह खुलें और इनके अंदर से दाने निकलें।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small processing room with nut sorting trays, workers seen from behind\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایف اے او نے شیرانی میں چلغوزے کی پروسیسنگ کا ایک یونٹ بھی کھولا، تاکہ مقامی لوگوں کو بہتر دام ملیں۔",
+        "hi": "एफ़ ए ओ ने शीरानी में चिलग़ोज़े की प्रोसेसिंग का एक यूनिट भी खोला, ताकि मक़ामी लोगों को बेहतर दाम मिलें।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"forest fire smoke rising over mountain ridges, dusk\", \"people\": false, \"stamp\": \"2022\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مئی دو ہزار بائیس میں شیرانی کے جنگل میں بڑی آگ لگی، جو کئی دن تک قابو میں نہ آئی۔",
+        "hi": "मई दो हज़ार बाईस में शीरानी के जंगल में बड़ी आग लगी, जो कई दिन तक क़ाबू में न आई।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"burnt tree trunks on a mountainside, grey light, sad\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آگ بجھانے کی کوشش میں تین مقامی لوگ جان سے گئے، اور ہزاروں لوگوں کی روزی متاثر ہوئی۔",
+        "hi": "आग बुझाने की कोशिश में तीन मक़ामी लोग जान से गए, और हज़ारों लोगों की रोज़ी मुतास्सिर हुई।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"young pine saplings growing on a mountain slope, hopeful morning light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس جنگل کا بچنا ژوب اور شیرانی کے لوگوں کے لیے بہت ضروری ہے۔",
+        "hi": "इस जंगल का बचना झोब और शीरानी के लोगों के लिए बहुत ज़रूरी है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ ژوب",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"fort on a hill above the town at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جس نے اپنا پرانا نام واپس دریا سے لیا، اور جس کے پہاڑوں پر چلغوزے کے جنگل ہیں۔",
+        "hi": "एक शहर जिसने अपना पुराना नाम वापस दरिया से लिया, और जिसके पहाड़ों पर चिलग़ोज़े के जंगल हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountain valley town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا ژوب۔",
+        "hi": "यह था झोब।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountain road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 38,
+  "category": "Pakistan",
+  "words": 654,
+  "minutes": 5.2
  }
 }
