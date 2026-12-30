@@ -9951,8 +9951,8 @@
       },
       "lines": [
        {
-        "ur": "یہ سندھ کے سب سے بڑے شاعر کا شہر ہے۔",
-        "hi": "यह सिंध के सबसे बड़े शायर का शहर है।",
+        "ur": "یہ سندھ کے ایک عظیم صوفی شاعر کا شہر ہے۔",
+        "hi": "यह सिंध के एक अज़ीम सूफ़ी शायर का शहर है।",
         "hit": true
        }
       ]
@@ -52766,6 +52766,266 @@
   "words": 773,
   "minutes": 6.2
  },
+ "313": {
+  "title": "Khai Gala ki Sair: Poonch ki Paharion Mein | کھائی گلہ کی سیر: پونچھ کی پہاڑیوں میں",
+  "title_ur": "کھائی گلہ کی سیر: پونچھ کی پہاڑیوں میں",
+  "thumb_ur": "کھائی گلہ",
+  "place": "Khai Gala, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Khai Gala (Rawalakot Tehsil; villages; Sudhan)",
+    "url": "https://en.wikipedia.org/wiki/Khai_Gala"
+   },
+   {
+    "name": "Mapcarta, Khai Gala (population ~19,100)",
+    "url": "https://mapcarta.com/15117906"
+   },
+   {
+    "name": "Wikipedia, Poonch District (AJK)",
+    "url": "https://en.wikipedia.org/wiki/Poonch_District,_Pakistan"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "پونچھ کی پہاڑیوں میں",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"pine-covered hills with green meadows, morning mist\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گھنے جنگلوں سے ڈھکی پہاڑیاں، اور ان کے بیچ ہرے میدان۔",
+        "hi": "घने जंगलों से ढकी पहाड़ियाँ, और उनके बीच हरे मैदान।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small hill town with tin roofs\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "راولاکوٹ کے قریب، ان پہاڑیوں میں ایک قصبہ ہے۔",
+        "hi": "रावलाकोट के क़रीब, इन पहाड़ियों में एक क़स्बा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a hill town among pines, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے کھائی گلہ کی سیر پر۔",
+        "hi": "आज हम चलेंगे खाई गला की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "33.85,73.83",
+        "کھائی گلہ",
+        "PAK",
+        "راولاکوٹ@33.86,73.76",
+        "ہجیرہ@33.77,73.90",
+        "پلندری@33.72,73.68"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کھائی گلہ آزاد کشمیر کے ضلع پونچھ کی راولاکوٹ تحصیل کا ایک قصبہ ہے۔",
+        "hi": "खाई गला आज़ाद कश्मीर के ज़िले पुंछ की रावलाकोट तहसील का एक क़स्बा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages on terraced hillsides\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس کے آس پاس برمنگ اور علی سوجل جیسے گاؤں ہیں۔",
+        "hi": "इसके आस पास बरमंग और अली सोजल जैसे गाँव हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"hill bazaar, people seen from far\", \"people\": true, \"stamp\": \"~19,100\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک جغرافیائی ذریعہ اس کی آبادی تقریباً انیس ہزار بتاتا ہے۔ مردم شماری کا پکا عدد ہمیں نہیں ملا۔",
+        "hi": "एक जुग़राफ़ियाई ज़रिया इसकी आबादी तक़रीबन उन्नीस हज़ार बताता है। मर्दुम शुमारी का पक्का अदद हमें नहीं मिला।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "پہاڑی زندگی",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"frosty pine forest at dawn\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ علاقہ پیر پنجال کے پہاڑی سلسلے کے دامن میں ہے۔",
+        "hi": "यह इलाक़ा पीर पंजाल के पहाड़ी सिलसिले के दामन में है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"village elders seen from behind on a hill\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ذرائع کے مطابق یہاں کی زیادہ آبادی سدھن قبیلے سے ہے، لیکن اس بارے میں ذرائع پوری طرح متفق نہیں۔",
+        "hi": "ज़राए के मुताबिक़ यहाँ की ज़्यादा आबादी सुधन क़बीले से है, लेकिन इस बारे में ज़राए पूरी तरह मुत्तफ़िक़ नहीं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "33.85,73.83",
+        "کھائی گلہ",
+        "PAK",
+        "راولاکوٹ@33.86,73.76",
+        "ہجیرہ@33.77,73.90",
+        "پلندری@33.72,73.68"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، راولاکوٹ، ہجیرہ اور پلندری کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, रावलाकोट, हजीरा और पलंदरी की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "قصبے کی رونق",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small shops on a hill road, seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کھائی گلہ کا چھوٹا سا بازار آس پاس کے پہاڑی گاؤں کی ضرورتیں پوری کرتا ہے۔",
+        "hi": "खाई गला का छोटा सा बाज़ार आस पास के पहाड़ी गाँव की ज़रूरतें पूरी करता है।",
+        "hit": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ کھائی گلہ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"hills at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جنگلوں اور پہاڑیوں کے بیچ ایک چھوٹا سا قصبہ۔",
+        "hi": "जंगलों और पहाड़ियों के बीच एक छोटा सा क़स्बा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"hill town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا کھائی گلہ۔",
+        "hi": "यह था खाई गला।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountain road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 313,
+  "category": "Pakistan",
+  "words": 157,
+  "minutes": 1.3
+ },
  "78": {
   "title": "Khairpur ki Sair: Khajoor ki Riyasat | خیرپور کی سیر: کھجور کی ریاست",
   "title_ur": "خیرپور کی سیر: کھجور کی ریاست",
@@ -70571,6 +70831,256 @@
   "category": "Pakistan",
   "words": 196,
   "minutes": 1.6
+ },
+ "314": {
+  "title": "Matiari ki Sair: Naye Zile ka Purana Shehar | مٹیاری کی سیر: نئے ضلع کا پرانا شہر",
+  "title_ur": "مٹیاری کی سیر: نئے ضلع کا پرانا شہر",
+  "thumb_ur": "مٹیاری",
+  "place": "Matiari, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Matiari District (2023: 849,383; 23.9% urban)",
+    "url": "https://en.wikipedia.org/wiki/Matiari_District"
+   },
+   {
+    "name": "District Matiari, Government of Sindh (4 April 2005)",
+    "url": "https://matiari.gos.pk/?p=1860"
+   },
+   {
+    "name": "Wikipedia, Matiari",
+    "url": "https://en.wikipedia.org/wiki/Matiari"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "نئے ضلع کا پرانا شہر",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"green plain with old town near river, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "حیدرآباد کے شمال میں، دریائے سندھ کے مشرقی میدان میں ایک پرانا شہر۔",
+        "hi": "हैदराबाद के शुमाल में, दरियाए सिंध के मशरिक़ी मैदान में एक पुराना शहर।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"government building in a small town\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار پانچ میں یہ ایک نئے ضلع کا صدر مقام بنا۔",
+        "hi": "दो हज़ार पाँच में यह एक नए ज़िले का सदर मक़ाम बना।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town among fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے مٹیاری کی سیر پر۔",
+        "hi": "आज हम चलेंगे मटियारी की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "25.60,68.45",
+        "مٹیاری",
+        "PAK",
+        "حیدرآباد@25.40,68.37",
+        "ہالا@25.81,68.42",
+        "بھٹ شاہ@25.81,68.49"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مٹیاری سندھ کا ایک شہر، اور ضلع مٹیاری کا صدر مقام ہے۔",
+        "hi": "मटियारी सिंध का एक शहर, और ज़िला मटियारी का सदर मक़ाम है।"
+       },
+       {
+        "ur": "پہلے یہ ضلع حیدرآباد کا ایک تعلقہ تھا۔ سندھ حکومت کے مطابق چار اپریل دو ہزار پانچ کو یہ الگ ضلع بنا۔",
+        "hi": "पहले यह ज़िला हैदराबाद का एक तअल्लुक़ा था। सिंध हुकूमत के मुताबिक़ चार अप्रैल दो हज़ार पाँच को यह अलग ज़िला बना।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages among fields, aerial\", \"people\": false, \"stamp\": \"849,383 · 24% urban\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس میں پورے ضلع کی آبادی تقریباً ساڑھے آٹھ لاکھ تھی، جن میں تقریباً چوبیس فیصد لوگ شہروں میں رہتے ہیں۔",
+        "hi": "दो हज़ार तेईस में पूरे ज़िले की आबादी तक़रीबन साढ़े आठ लाख थी, जिनमें तक़रीबन चौबीस फ़ीसद लोग शहरों में रहते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "پرانا شہر",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old havelis with wooden balconies, sepia\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک مقامی ذریعے کے مطابق مٹیاری کو ہرات سے آئے سید خاندانوں نے بسایا، جہاں پہلے ایک چھوٹا سا گاؤں تھا۔",
+        "hi": "एक मक़ामी ज़रिये के मुताबिक़ मटियारी को हेरात से आए सैयद ख़ानदानों ने बसाया, जहाँ पहले एक छोटा सा गाँव था।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old manuscript\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ بات مقامی روایت پر مبنی ہے، اور اس کا کوئی سرکاری ذریعہ ہمیں نہیں ملا۔",
+        "hi": "यह बात मक़ामी रिवायत पर मबनी है, और इसका कोई सरकारी ज़रिया हमें नहीं मिला।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "25.60,68.45",
+        "مٹیاری",
+        "PAK",
+        "حیدرآباد@25.40,68.37",
+        "ہالا@25.81,68.42",
+        "بھٹ شاہ@25.81,68.49"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، بھٹ شاہ، ہالا اور حیدرآباد کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, भिट शाह, हाला और हैदराबाद की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "آج کا مٹیاری",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"highway traffic near a town, seen from far\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج مٹیاری ایک چھوٹے ضلع کا مرکز ہے، اور قومی شاہراہ بھی اس کے قریب سے گزرتی ہے۔",
+        "hi": "आज मटियारी एक छोटे ज़िले का मरकज़ है, और क़ौमी शाहराह भी इसके क़रीब से गुज़रती है।",
+        "hit": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ مٹیاری",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"fields at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک پرانا شہر، جو نئے ضلع کا دل بنا۔",
+        "hi": "एक पुराना शहर, जो नए ज़िले का दिल बना।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا مٹیاری۔",
+        "hi": "यह था मटियारी।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 314,
+  "category": "Pakistan",
+  "words": 182,
+  "minutes": 1.5
  },
  "199": {
   "title": "Matli ki Sair: Soomron ka Doosra Darul Hukumat | ماتلی کی سیر: سومروں کا دوسرا دارالحکومت",

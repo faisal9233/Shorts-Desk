@@ -4,7 +4,7 @@ S = {"speed": 0.88, "pause": 0.5}
 chapters = [
  ("شاعر کا شہر", "mystery", [
   ("سندھ کا ایک ریتلا ٹیلا، اس پر نیلی ٹائلوں والا ایک سفید مزار، اور شام کو گونجتی ہوئی شاعری۔", "सिंध का एक रेतीला टीला, उस पर नीली टाइलों वाला एक सफ़ेद मज़ार, और शाम को गूँजती हुई शायरी।", "white shrine with blue tiles on a mound at dusk, no people", 0, S),
-  ("یہ سندھ کے سب سے بڑے شاعر کا شہر ہے۔", "यह सिंध के सबसे बड़े शायर का शहर है।", "old manuscript of poetry, warm light", 0, {"hit": True}),
+  ("یہ سندھ کے ایک عظیم صوفی شاعر کا شہر ہے۔", "यह सिंध के एक अज़ीम सूफ़ी शायर का शहर है।", "old manuscript of poetry, warm light", 0, {"hit": True}),
   ("آج ہم چلیں گے بھٹ شاہ کی سیر پر۔", "आज हम चलेंगे भिट शाह की सैर पर।", "aerial view of a town around a shrine, golden hour", 0, {"pause": 0.6}),
  ]),
  ("ایک نظر میں", "modern", [
