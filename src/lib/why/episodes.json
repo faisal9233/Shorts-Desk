@@ -36149,6 +36149,312 @@
   "words": 460,
   "minutes": 3.7
  },
+ "72": {
+  "title": "Qadirpur Ran ki Sair: Aam aur Kinnow | قادرپور راں کی سیر: آم اور کینو",
+  "title_ur": "قادرپور راں کی سیر: آم اور کینو",
+  "thumb_ur": "قادرپور راں",
+  "place": "Qadirpur Ran, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Qadirpur Ran (Raan tribe; mangoes and citrus; Sidhnai canal; wards and UCs)",
+    "url": "https://en.wikipedia.org/wiki/Qadirpur_Ran"
+   },
+   {
+    "name": "CityPopulation.de, Qadirpur Ran (1981–2023)",
+    "url": "https://citypopulation.de/en/pakistan/punjab/multan/7210111__qādirpur_rān/"
+   },
+   {
+    "name": "Wikipedia, History of Multan",
+    "url": "https://en.wikipedia.org/wiki/History_of_Multan"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "ملتان کے دروازے پر",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"highway lined with mango orchards, morning light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "لاہور سے ملتان جاتے ہوئے، ملتان پہنچنے سے کچھ پہلے، سڑک کے کنارے آموں اور کینو کے باغ شروع ہو جاتے ہیں۔",
+        "hi": "लाहौर से मुल्तान जाते हुए, मुल्तान पहुँचने से कुछ पहले, सड़क के किनारे आमों और कीनू के बाग़ शुरू हो जाते हैं।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town street with shops beside orchards\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انہی باغوں کے بیچ ایک چھوٹا سا قصبہ ہے، جس کا نام ایک قبیلے سے جڑا ہے۔",
+        "hi": "इन्हीं बाग़ों के बीच एक छोटा सा क़स्बा है, जिसका नाम एक क़बीले से जुड़ा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a small town among orchards, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے قادرپور راں کی سیر پر۔",
+        "hi": "आज हम चलेंगे क़ादिरपुर राँ की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.29,71.67",
+        "قادرپور راں",
+        "PAK",
+        "ملتان@30.20,71.47",
+        "خانیوال@30.30,71.93",
+        "شجاع آباد@29.88,71.29"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "قادرپور راں پنجاب کے ضلع ملتان کا ایک قصبہ ہے، لاہور ملتان ہائی وے پر۔",
+        "hi": "क़ादिरपुर राँ पंजाब के ज़िले मुल्तान का एक क़स्बा है, लाहौर मुल्तान हाईवे पर।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town bazaar with shops and rickshaws, people seen from far\", \"people\": true, \"stamp\": \"27,278\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً ستائیس ہزار تین سو تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन सत्ताईस हज़ार तीन सौ थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.29,71.67",
+        "قادرپور راں",
+        "PAK",
+        "ملتان@30.20,71.47",
+        "خانیوال@30.30,71.93",
+        "شجاع آباد@29.88,71.29"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو اکاسی میں یہ تقریباً ساڑھے گیارہ ہزار تھی، یعنی چالیس سال میں دوگنی سے زیادہ۔",
+        "hi": "उन्नीस सौ इक्यासी में यह तक़रीबन साढ़े ग्यारह हज़ार थी, यानी चालीस साल में दोगुनी से ज़्यादा।"
+       },
+       {
+        "ur": "قصبے میں چودہ وارڈ اور تین یونین کونسلیں ہیں، قادرپور راں شہر، شرقی اور غربی۔",
+        "hi": "क़स्बे में चौदह वार्ड और तीन यूनियन कौंसिलें हैं, क़ादिरपुर राँ शहर, शर्क़ी और ग़र्बी।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "نام کی کہانی",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"village elders seen from far sitting on charpais under a tree\", \"people\": true, \"label\": \"قادرپور + راں\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق قصبے کے نام کا دوسرا حصہ، راں، یہاں آباد راں قبیلے سے آیا ہے۔",
+        "hi": "एक ज़रिये के मुताबिक़ क़स्बे के नाम का दूसरा हिस्सा, राँ, यहाँ आबाद राँ क़बीले से आया है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old multan skyline with blue tiled domes, painting style\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "قادرپور راں ملتان کے اس پرانے خطے کا حصہ ہے، جو صدیوں تک پنجاب کا سب سے بڑا شہر اور دارالحکومت رہا۔",
+        "hi": "क़ादिरपुर राँ मुल्तान के उस पुराने ख़ित्ते का हिस्सा है, जो सदियों तक पंजाब का सबसे बड़ा शहर और दारुल हुकूमत रहा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"blue glazed tiles on an old shrine wall, close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، ملتان کی سیر ہم پہلے کر چکے ہیں۔ مزاروں اور نیلی ٹائلوں والا شہر۔",
+        "hi": "याद रहे, मुल्तान की सैर हम पहले कर चुके हैं। मज़ारों और नीली टाइलों वाला शहर।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "آم اور کینو",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ripe mangoes hanging on a tree, close up\", \"people\": false, \"label\": \"آم · کینو\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "قادرپور راں ایک زرخیز علاقے میں ہے، جو آموں اور کینو کے لیے مشہور ہے۔",
+        "hi": "क़ादिरपुर राँ एक ज़रख़ेज़ इलाक़े में है, जो आमों और कीनू के लिए मशहूर है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"canal flowing beside orchards, aerial\", \"people\": false, \"label\": \"سدھنائی نہر\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کھیتوں اور باغوں کو پانی سدھنائی نہر سے ملتا ہے، جو قصبے کے قریب سے گزرتی ہے۔",
+        "hi": "खेतों और बाग़ों को पानी सिधनाई नहर से मिलता है, जो क़स्बे के क़रीब से गुज़रती है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"workers seen from far packing oranges into crates\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "گرمیوں میں آموں کا موسم آتا ہے، اور سردیوں میں کینو کا۔ یوں باغ سارا سال مصروف رہتے ہیں۔",
+        "hi": "गर्मियों में आमों का मौसम आता है, और सर्दियों में कीनू का। यूँ बाग़ सारा साल मसरूफ़ रहते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"college building with students seen from far walking in\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں ایک سرکاری ڈگری کالج بھی ہے، جہاں آس پاس کے گاؤں کے طالب علم پڑھنے آتے ہیں۔",
+        "hi": "यहाँ एक सरकारी डिग्री कॉलेज भी है, जहाँ आस पास के गाँव के तालिब ए इल्म पढ़ने आते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ قادرپور راں",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"orchard at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک چھوٹا سا قصبہ، جو ملتان کے دروازے پر آموں اور کینو کے باغوں کے بیچ بسا ہے۔",
+        "hi": "एक छोटा सा क़स्बा, जो मुल्तान के दरवाज़े पर आमों और कीनू के बाग़ों के बीच बसा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا قادرپور راں۔",
+        "hi": "यह था क़ादिरपुर राँ।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"highway through orchards at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 72,
+  "category": "Pakistan",
+  "words": 269,
+  "minutes": 2.2
+ },
  "9": {
   "title": "Quetta ki Sair: Paharon mein Qila | کوئٹہ کی سیر: پہاڑوں میں قلعہ",
   "title_ur": "کوئٹہ کی سیر: پہاڑوں میں قلعہ",
