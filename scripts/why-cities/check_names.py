@@ -10,7 +10,7 @@ UR = ["محمد", "احمد", "مصطفی", "مصطفٰی", "رسول", "نبی"
       "الیسع", "یونس", "زکریا", "یحیی", "یحییٰ", "عیسی", "عیسیٰ", "عیسوی", "مسیح", "مسیحی", "عزیر"]
 LATIN = ["muhammad", "mohammad", "mohammed", "ahmad", "ahmed", "mustafa", "prophet", "adam", "idris", "nuh", "noah", "hud", "salih",
          "ibrahim", "abraham", "ismail", "ishmael", "ishaq", "isaac", "yaqub", "jacob", "yusuf", "joseph", "lut", "lot", "shuaib",
-         "ayub", "job", "musa", "moses", "harun", "aaron", "dawood", "dawud", "david", "suleman", "sulaiman", "solomon", "sulemanki",
+         "ayub", "job", "musa", "moses", "harun", "aaron", "dawood", "dawud", "daud", "david", "suleman", "sulaiman", "solomon", "sulemanki",
          "ilyas", "elijah", "yunus", "jonah", "zakariya", "zakaria", "zachariah", "yahya", "john the baptist", "isa", "jesus", "christ", "bce", "bc", "ad"]
 HI = ["मुहम्मद", "मोहम्मद", "अहमद", "मुस्तफ़ा", "रसूल", "नबी", "पैग़म्बर", "आदम", "नूह", "इब्राहीम", "इस्माईल", "याक़ूब", "यूसुफ़",
       "मूसा", "हारून", "दाऊद", "सुलेमान", "सुलैमान", "यूनुस", "ज़करिया", "ज़कारिया", "ईसा", "ईसवी", "मसीह", "अय्यूब"]
@@ -28,7 +28,9 @@ def hits(text):
     for name in UR + HI:
         if name in tokens or any(t.startswith(name) and t[len(name):] in ("کی", "کے", "को", "की", "के") for t in tokens): found.append(name)
     for name in LATIN:
-        if (" " in name and name in low) or name in tokens: found.append(name)
+        # Long names also count at the start of a place name: "Ahmadpur", "Harunabad", "Mustafabad".
+        if (" " in name and name in low) or name in tokens or (len(name) >= 5 and any(t.startswith(name) for t in tokens)):
+            found.append(name)
     return found
 
 
