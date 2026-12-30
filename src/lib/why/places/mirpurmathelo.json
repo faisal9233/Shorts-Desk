@@ -1,0 +1,289 @@
+{
+ "title": "Mirpur Mathelo ki Sair: Karkhanon ke Beech | میرپور ماتھیلو کی سیر: کارخانوں کے بیچ",
+ "title_ur": "میرپور ماتھیلو کی سیر: کارخانوں کے بیچ",
+ "thumb_ur": "میرپور ماتھیلو",
+ "place": "Mirpur Mathelo, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Mirpur Mathelo (2023: 74,651; Daharki plants ~10 km; Shadani Darbar)",
+   "url": "https://en.wikipedia.org/wiki/Mirpur_Mathelo"
+  },
+  {
+   "name": "CityPopulation.de, Mirpur Mathelo",
+   "url": "https://citypopulation.de/en/pakistan/sindh/ghotki/8030403__mīrpur_māthelo"
+  },
+  {
+   "name": "Wikipedia, Ghotki District (2023: 1,772,609)",
+   "url": "https://en.wikipedia.org/wiki/Ghotki_District"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "صنعتوں کے بیچ",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"industrial plants among green fields, aerial, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سندھ کا شمالی کونا۔ گیس کے کنویں، کھاد کے کارخانے، اور بجلی گھر۔",
+       "hi": "सिंध का शुमाली कोना। गैस के कुएँ, खाद के कारख़ाने, और बिजली घर।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old town street with shops\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور ان سب کے بیچ ایک پرانا شہر۔",
+       "hi": "और इन सब के बीच एक पुराना शहर।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town among fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے میرپور ماتھیلو کی سیر پر۔",
+       "hi": "आज हम चलेंगे मीरपुर माथेलो की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "28.02,69.55",
+       "میرپور ماتھیلو",
+       "PAK",
+       "ڈہرکی@28.05,69.70",
+       "گھوٹکی@28.01,69.32",
+       "سکھر@27.70,68.86"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "میرپور ماتھیلو سندھ کے ضلع گھوٹکی کا ایک شہر اور تعلقہ ہے۔ ایک ذریعے کے مطابق ضلع کا صدر مقام بھی یہی ہے۔",
+       "hi": "मीरपुर माथेलो सिंध के ज़िले घोटकी का एक शहर और तअल्लुक़ा है। एक ज़रिये के मुताबिक़ ज़िले का सदर मक़ाम भी यही है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"74,651\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً پچہتر ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन पचहत्तर हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among fields, aerial\", \"people\": false, \"stamp\": \"350,647\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پورے تعلقے کی آبادی تقریباً تین لاکھ اکاون ہزار۔",
+       "hi": "और पूरे तअल्लुक़े की आबादी तक़रीबन तीन लाख इक्यावन हज़ार।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "28.02,69.55",
+       "میرپور ماتھیلو",
+       "PAK",
+       "ڈہرکی@28.05,69.70",
+       "گھوٹکی@28.01,69.32",
+       "سکھر@27.70,68.86"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پورے گھوٹکی ضلع کی آبادی تقریباً سترہ لاکھ تہتر ہزار ہے۔",
+       "hi": "पूरे घोटकी ज़िले की आबादी तक़रीबन सत्रह लाख तिहत्तर हज़ार है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پڑوس کے کارخانے",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fertilizer plant towers at dusk\", \"people\": false, \"stamp\": \"~10 km\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر سے تقریباً دس کلومیٹر دور ڈہرکی میں کھاد کے بڑے کارخانے، ماری گیس کمپنی اور ایک بجلی گھر ہیں۔",
+       "hi": "शहर से तक़रीबन दस किलोमीटर दूर डहरकी में खाद के बड़े कारख़ाने, मारी गैस कंपनी और एक बिजली घर हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "28.02,69.55",
+       "میرپور ماتھیلو",
+       "PAK",
+       "ڈہرکی@28.05,69.70",
+       "گھوٹکی@28.01,69.32",
+       "سکھر@27.70,68.86"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، ڈہرکی کی سیر ہم پہلے کر چکے ہیں۔ کھاد کا شہر۔",
+       "hi": "याद रहे, डहरकी की सैर हम पहले कर चुके हैं। खाद का शहर।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"workers seen from far at a plant gate\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ان کارخانوں کی وجہ سے میرپور ماتھیلو کے بہت سے لوگ وہاں کام کرتے ہیں۔",
+       "hi": "इन कारख़ानों की वजह से मीरपुर माथेलो के बहुत से लोग वहाँ काम करते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "شادانی دربار",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old white temple complex with domes, people seen from far\", \"people\": true, \"label\": \"Shadani Darbar\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی شہر میں تاریخی شادانی دربار ہے، جو ہندو برادری کا ایک مشہور مقدس مقام ہے۔",
+       "hi": "इसी शहर में तारीख़ी शादानी दरबार है, जो हिंदू बिरादरी का एक मशहूर मुक़द्दस मक़ाम है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"festival crowd with lights seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "خاص موقعوں پر یہاں دور دور سے زائرین آتے ہیں۔",
+       "hi": "ख़ास मौक़ों पर यहाँ दूर दूर से ज़ायरीन आते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ میرپور ماتھیلو",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fields at sunset with plant lights\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جہاں کارخانے، کھیت اور پرانے دربار ساتھ ساتھ ہیں۔",
+       "hi": "एक शहर जहाँ कारख़ाने, खेत और पुराने दरबार साथ साथ हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا میرپور ماتھیلو۔",
+       "hi": "यह था मीरपुर माथेलो।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"highway at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
