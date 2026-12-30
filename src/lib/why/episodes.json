@@ -32600,6 +32600,285 @@
   "words": 195,
   "minutes": 1.6
  },
+ "287": {
+  "title": "Harappa ki Sair: Ek Gumshuda Tehzeeb | ہڑپہ کی سیر: ایک گمشدہ تہذیب",
+  "title_ur": "ہڑپہ کی سیر: ایک گمشدہ تہذیب",
+  "thumb_ur": "ہڑپہ",
+  "place": "Harappa, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Harappa (24 km west of Sahiwal; type site; HARP 1986)",
+    "url": "https://en.wikipedia.org/wiki/Harappa"
+   },
+   {
+    "name": "Harappa.com, First excavations at Harappa (1920–21)",
+    "url": "https://www.harappa.com/slideshows/first-excavations-harappa"
+   },
+   {
+    "name": "Harappa.com, Harappa: new discoveries on its origins and growth",
+    "url": "https://www.harappa.com/content/harappa-new-discoveries-its-origins-and-growth"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "ایک گمشدہ تہذیب",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient brick mounds on a plain at dawn\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پنجاب کے ایک گاؤں کے پاس، مٹی کے ٹیلوں کے نیچے ایک پوری تہذیب دفن تھی۔",
+        "hi": "पंजाब के एक गाँव के पास, मिट्टी के टीलों के नीचे एक पूरी तहज़ीब दफ़न थी।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"excavated brick walls and streets\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "تقریباً ساڑھے چار ہزار سال پہلے یہاں ایک بڑا شہر آباد تھا۔",
+        "hi": "तक़रीबन साढ़े चार हज़ार साल पहले यहाँ एक बड़ा शहर आबाद था।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of an archaeological site beside a village, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے ہڑپہ کی سیر پر۔",
+        "hi": "आज हम चलेंगे हड़प्पा की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.63,72.87",
+        "ہڑپہ",
+        "PAK",
+        "ساہیوال@30.67,73.11",
+        "چیچہ وطنی@30.53,72.69",
+        "اوکاڑہ@30.81,73.45"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ہڑپہ پنجاب میں ساہیوال سے تقریباً چوبیس کلومیٹر مغرب میں ہے، دریائے راوی کے پرانے راستے کے قریب۔",
+        "hi": "हड़प्पा पंजाब में साहीवाल से तक़रीबन चौबीस किलोमीटर मग़रिब में है, दरियाए रावी के पुराने रास्ते के क़रीब।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"village street near the site, people seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آثار قدیمہ کی یہ جگہ پاس کے ایک موجودہ گاؤں کے نام پر ہڑپہ کہلاتی ہے۔",
+        "hi": "आसारे क़दीमा की यह जगह पास के एक मौजूदा गाँव के नाम पर हड़प्पा कहलाती है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.63,72.87",
+        "ہڑپہ",
+        "PAK",
+        "ساہیوال@30.67,73.11",
+        "چیچہ وطنی@30.53,72.69",
+        "اوکاڑہ@30.81,73.45"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سچ یہ ہے کہ آج کے ہڑپہ قصبے کی آبادی کا پکا عدد ہمیں نہیں ملا۔",
+        "hi": "सच यह है कि आज के हड़प्पा क़स्बे की आबादी का पक्का अदद हमें नहीं मिला।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "تہذیب کا نام",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"museum display of ancient seals and pottery\", \"people\": false, \"label\": \"Indus Valley Civilisation\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "وادی سندھ کی پوری تہذیب کو اکثر ہڑپہ تہذیب کہا جاتا ہے، کیونکہ یہ اس تہذیب کی پہلی جگہ تھی جہاں باقاعدہ کھدائی ہوئی۔",
+        "hi": "वादिए सिंध की पूरी तहज़ीब को अक्सर हड़प्पा तहज़ीब कहा जाता है, क्योंकि यह उस तहज़ीब की पहली जगह थी जहाँ बाक़ायदा खुदाई हुई।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old excavation photo, sepia\", \"people\": false, \"stamp\": \"1920–21\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بڑی کھدائی انیس سو بیس اور اکیس کی سردیوں میں رائے بہادر دیا رام ساہنی نے شروع کی۔",
+        "hi": "बड़ी खुदाई उन्नीस सौ बीस और इक्कीस की सर्दियों में राय बहादुर दया राम साहनी ने शुरू की।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"archaeologists seen from behind working at a trench\", \"people\": true, \"stamp\": \"1986\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو چھیاسی سے ایک بین الاقوامی منصوبے کے تحت یہاں نئی اور تفصیلی کھدائیاں ہوئیں۔",
+        "hi": "उन्नीस सौ छियासी से एक बैनुल अक़वामी मंसूबे के तहत यहाँ नई और तफ़सीली खुदाइयाँ हुईं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "آج کا ہڑپہ",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"visitors seen from behind walking among ancient walls\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج یہاں ایک عجائب گھر ہے، اور لوگ پرانی گلیوں، کنوؤں اور اینٹوں کو دیکھنے آتے ہیں۔",
+        "hi": "आज यहाँ एक अजायब घर है, और लोग पुरानी गलियों, कुओं और ईंटों को देखने आते हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.63,72.87",
+        "ہڑپہ",
+        "PAK",
+        "ساہیوال@30.67,73.11",
+        "چیچہ وطنی@30.53,72.69",
+        "اوکاڑہ@30.81,73.45"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، ساہیوال، چیچہ وطنی اور اوکاڑہ کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, साहीवाल, चीचा वतनी और ओकाड़ा की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ ہڑپہ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ancient mound at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک چھوٹا سا گاؤں، جس کا نام دنیا کی ایک بڑی پرانی تہذیب کی پہچان بن گیا۔",
+        "hi": "एक छोटा सा गाँव, जिसका नाम दुनिया की एक बड़ी पुरानी तहज़ीब की पहचान बन गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"site at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا ہڑپہ۔",
+        "hi": "यह था हड़प्पा।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 287,
+  "category": "Pakistan",
+  "words": 206,
+  "minutes": 1.6
+ },
  "186": {
   "title": "Haripur ki Sair: Hazara ka Purana Darul Hukumat | ہری پور کی سیر: ہزارہ کا پرانا دارالحکومت",
   "title_ur": "ہری پور کی سیر: ہزارہ کا پرانا دارالحکومت",
@@ -79334,6 +79613,285 @@
   "category": "Pakistan",
   "words": 1038,
   "minutes": 8.3
+ },
+ "288": {
+  "title": "Pallandri ki Sair: Sudhnoti ka Markaz | پلندری کی سیر: سدھنوتی کا مرکز",
+  "title_ur": "پلندری کی سیر: سدھنوتی کا مرکز",
+  "thumb_ur": "پلندری",
+  "place": "Pallandri, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Sudhanoti District (Pallandri; 1,372 m; 97 km; 2017)",
+    "url": "https://en.wikipedia.org/wiki/Sudhanoti_District"
+   },
+   {
+    "name": "Wikipedia, Pallandri Tehsil (Sudhan)",
+    "url": "https://en.wikipedia.org/wiki/Pallandri_Tehsil"
+   },
+   {
+    "name": "P&D Department AJK, AJK at a Glance",
+    "url": "https://www.pndajk.gov.pk/uploadfiles/downloads/AJK At a Glance 2025.pdf"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "سدھنوتی کا صدر مقام",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"green hills with a small town on a ridge, morning mist\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دریائے جہلم کے پار، ہرے پہاڑوں پر بسا ایک چھوٹا سا شہر۔",
+        "hi": "दरियाए जेहलम के पार, हरे पहाड़ों पर बसा एक छोटा सा शहर।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"winding road up into hills\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "راولپنڈی سے بس تقریباً ستانوے کلومیٹر دور۔",
+        "hi": "रावलपिंडी से बस तक़रीबन सत्तानवे किलोमीटर दूर।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a hill town, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے پلندری کی سیر پر۔",
+        "hi": "आज हम चलेंगे पलंदरी की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "33.72,73.68",
+        "پلندری",
+        "PAK",
+        "راولاکوٹ@33.86,73.76",
+        "کوٹلی@33.52,73.90",
+        "راولپنڈی@33.60,73.04"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پلندری آزاد کشمیر کے ضلع سدھنوتی کا صدر مقام ہے۔",
+        "hi": "पलंदरी आज़ाद कश्मीर के ज़िले सुधनोती का सदर मक़ाम है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"bridge over a river in a gorge\", \"people\": false, \"stamp\": \"1,372 m\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ سمندر سے تقریباً تیرہ سو بہتر میٹر کی بلندی پر ہے، اور آزاد پتن کی سڑک سے راولپنڈی سے جڑا ہے۔",
+        "hi": "यह समंदर से तक़रीबन तेरह सौ बहत्तर मीटर की बुलंदी पर है, और आज़ाद पत्तन की सड़क से रावलपिंडी से जुड़ा है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"hill town bazaar, people seen from far\", \"people\": true, \"stamp\": \"23,243 · district 297,584\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق دو ہزار سترہ میں شہر کی آبادی تقریباً تئیس ہزار تھی، اور پورے ضلع کی تقریباً تین لاکھ۔",
+        "hi": "एक ज़रिये के मुताबिक़ दो हज़ार सत्रह में शहर की आबादी तक़रीबन तेईस हज़ार थी, और पूरे ज़िले की तक़रीबन तीन लाख।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "سدھن قبیلہ",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"village elders seen from behind on a hillside\", \"people\": true, \"label\": \"Sudhan\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پلندری سدھن قبیلے کا مرکز ہے، اور تحصیل کی زیادہ آبادی اسی قبیلے سے ہے۔",
+        "hi": "पलंदरी सुधन क़बीले का मरकज़ है, और तहसील की ज़्यादा आबादी इसी क़बीले से है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old map, sepia\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیسویں صدی کے دوسرے حصے میں سدھنوتی پونچھ کی جاگیر کی ایک تحصیل بنا۔",
+        "hi": "उन्नीसवीं सदी के दूसरे हिस्से में सुधनोती पुंछ की जागीर की एक तहसील बना।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "33.72,73.68",
+        "پلندری",
+        "PAK",
+        "راولاکوٹ@33.86,73.76",
+        "کوٹلی@33.52,73.90",
+        "راولپنڈی@33.60,73.04"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "بعد میں یہ پونچھ ضلع سے الگ ہو کر اپنا ضلع بنا، اور پلندری اس کا صدر مقام۔",
+        "hi": "बाद में यह पुंछ ज़िले से अलग हो कर अपना ज़िला बना, और पलंदरी इसका सदर मक़ाम।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "آج کا پلندری",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"terraced fields and houses on hills\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج پلندری آس پاس کے پہاڑی گاؤں کا بازار اور دفتری مرکز ہے۔",
+        "hi": "आज पलंदरी आस पास के पहाड़ी गाँव का बाज़ार और दफ़्तरी मरकज़ है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "33.72,73.68",
+        "پلندری",
+        "PAK",
+        "راولاکوٹ@33.86,73.76",
+        "کوٹلی@33.52,73.90",
+        "راولپنڈی@33.60,73.04"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، راولاکوٹ، ہجیرہ اور کوٹلی کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, रावलाकोट, हजीरा और कोटली की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ پلندری",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"hills at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ہرے پہاڑوں پر، ایک قبیلے کی پہچان والا شہر۔",
+        "hi": "हरे पहाड़ों पर, एक क़बीले की पहचान वाला शहर।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"hill town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا پلندری۔",
+        "hi": "यह था पलंदरी।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mountain road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 288,
+  "category": "Pakistan",
+  "words": 177,
+  "minutes": 1.4
  },
  "132": {
   "title": "Pano Aqil ki Sair: Shehar aur Chhaoni | پنوعاقل کی سیر: شہر اور چھاؤنی",
