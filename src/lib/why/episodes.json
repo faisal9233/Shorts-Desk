@@ -24349,6 +24349,313 @@
   "words": 313,
   "minutes": 2.5
  },
+ "160": {
+  "title": "Hujra Shah Muqim ki Sair: Ek Hujre ka Qasba | حجرہ شاہ مقیم کی سیر: ایک حجرے کا قصبہ",
+  "title_ur": "حجرہ شاہ مقیم کی سیر: ایک حجرے کا قصبہ",
+  "thumb_ur": "حجرہ شاہ مقیم",
+  "place": "Hujra Shah Muqim, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Hujra Shah Muqeem (shrine; gurdwara; union councils)",
+    "url": "https://en.wikipedia.org/wiki/Hujra_Shah_Muqeem"
+   },
+   {
+    "name": "CityPopulation.de, Hujra Shah Muqim (1972–2023)",
+    "url": "https://citypopulation.de/en/pakistan/punjab/okara/7240312__hujra_shāh_muqīm/"
+   },
+   {
+    "name": "Wikipedia, Dipalpur (name of Hujra Shah Muqeem)",
+    "url": "https://en.wikipedia.org/wiki/Dipalpur"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "حجرہ",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small old domed room with light through a window, morning\", \"people\": false, \"label\": \"حجرہ\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "حجرہ، یعنی ایک چھوٹا کمرہ، جہاں کوئی درویش عبادت کرتا ہو۔",
+        "hi": "हुजरा, यानी एक छोटा कमरा, जहाँ कोई दरवेश इबादत करता हो।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town around an old shrine dome\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ایسے ہی حجرے کے نام پر ایک پورا قصبہ بس گیا۔",
+        "hi": "एक ऐसे ही हुजरे के नाम पर एक पूरा क़स्बा बस गया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town among green fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے حجرہ شاہ مقیم کی سیر پر۔",
+        "hi": "आज हम चलेंगे हुजरा शाह मुक़ीम की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.74,73.82",
+        "حجرہ شاہ مقیم",
+        "PAK",
+        "دیپالپور@30.67,73.65",
+        "اوکاڑہ@30.81,73.45",
+        "رینالہ خورد@30.88,73.60"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "حجرہ شاہ مقیم پنجاب کے ضلع اوکاڑہ کا ایک قصبہ ہے، دیپالپور کے قریب۔",
+        "hi": "हुजरा शाह मुक़ीम पंजाब के ज़िले ओकाड़ा का एक क़स्बा है, दीपालपुर के क़रीब।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"95,921\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً چھیانوے ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन छियानवे हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old small town street, sepia\", \"people\": false, \"stamp\": \"1972: 16,629\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو بہتر میں یہ صرف تقریباً ساڑھے سولہ ہزار تھی۔",
+        "hi": "उन्नीस सौ बहत्तर में यह सिर्फ़ तक़रीबन साढ़े सोलह हज़ार थी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.74,73.82",
+        "حجرہ شاہ مقیم",
+        "PAK",
+        "دیپالپور@30.67,73.65",
+        "اوکاڑہ@30.81,73.45",
+        "رینالہ خورد@30.88,73.60"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ قصبہ تین یونین کونسلوں میں بٹا ہوا ہے۔",
+        "hi": "यह क़स्बा तीन यूनियन काउंसिलों में बंटा हुआ है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "مزار اور گوردوارہ",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"shrine courtyard with green domes, people seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں ایک صوفی مزار ہے، جہاں کئی صوفی بزرگ اور ان کے خاندان کے لوگ دفن ہیں۔",
+        "hi": "यहाँ एक सूफ़ी मज़ार है, जहाँ कई सूफ़ी बुज़ुर्ग और उनके ख़ानदान के लोग दफ़्न हैं।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old manuscript, sepia\", \"people\": false, \"label\": \"شاہ مقیم\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق اس قصبے کا نام شاہ مقیم سے پڑا، جنہوں نے اپنے دادا کا کام آگے بڑھایا۔",
+        "hi": "एक ज़रिये के मुताबिक़ इस क़स्बे का नाम शाह मुक़ीम से पड़ा, जिन्होंने अपने दादा का काम आगे बढ़ाया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old gurdwara building with small domes\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی قصبے میں ایک تاریخی گوردوارہ بھی ہے۔",
+        "hi": "इसी क़स्बे में एक तारीख़ी गुरुद्वारा भी है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.74,73.82",
+        "حجرہ شاہ مقیم",
+        "PAK",
+        "دیپالپور@30.67,73.65",
+        "اوکاڑہ@30.81,73.45",
+        "رینالہ خورد@30.88,73.60"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، قریب کے شہر دیپالپور کی سیر ہم پہلے کر چکے ہیں۔ دو ہزار سال پرانا شہر۔",
+        "hi": "याद रहे, क़रीब के शहर दीपालपुर की सैर हम पहले कर चुके हैं। दो हज़ार साल पुराना शहर।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "کھیتوں کا علاقہ",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"maize field with farmers seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آس پاس کے کھیتوں میں گندم، چاول اور مکئی اگتی ہے۔",
+        "hi": "आस पास के खेतों में गेहूँ, चावल और मक्का उगती है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"colourful fair stalls, people seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "عرس کے دنوں میں دور دور سے لوگ یہاں آتے ہیں، اور بازار میں میلہ لگتا ہے۔",
+        "hi": "उर्स के दिनों में दूर दूर से लोग यहाँ आते हैं, और बाज़ार में मेला लगता है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ حجرہ شاہ مقیم",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"shrine dome at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک چھوٹے سے حجرے سے شروع ہونے والا قصبہ۔",
+        "hi": "एक छोटे से हुजरे से शुरू होने वाला क़स्बा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا حجرہ شاہ مقیم۔",
+        "hi": "यह था हुजरा शाह मुक़ीम।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 160,
+  "category": "Pakistan",
+  "words": 197,
+  "minutes": 1.6
+ },
  "10": {
   "title": "Hyderabad ki Sair: Hawaon aur Churiyon ka Shehar | حیدرآباد کی سیر: ہواؤں اور چوڑیوں کا شہر",
   "title_ur": "حیدرآباد کی سیر: ہواؤں اور چوڑیوں کا شہر",
@@ -77391,6 +77698,304 @@
   "category": "Pakistan",
   "words": 282,
   "minutes": 2.3
+ },
+ "159": {
+  "title": "Zahir Pir ki Sair: Shahrah ka Qasba | ظاہر پیر کی سیر: شاہراہ کا قصبہ",
+  "title_ur": "ظاہر پیر کی سیر: شاہراہ کا قصبہ",
+  "thumb_ur": "ظاہر پیر",
+  "place": "Zahir Pir, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Zahir Pir (N-5; M-5; distances; 2023: 76,979)",
+    "url": "https://en.wikipedia.org/wiki/Z%C4%81hir_P%C4%ABr"
+   },
+   {
+    "name": "CityPopulation.de, Zahir Pir (1998–2023)",
+    "url": "https://citypopulation.de/en/pakistan/punjab/rahim_yar_khan/7260411__zāhir_pīr/"
+   },
+   {
+    "name": "Wikipedia, Rahim Yar Khan District",
+    "url": "https://en.wikipedia.org/wiki/Rahim_Yar_Khan_District"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "شاہراہ کا قصبہ",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"national highway with trucks passing a small town, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کراچی سے پشاور تک جاتی قومی شاہراہ۔ اور اس پر، سندھ دریا سے کچھ ہی دور، ایک تیزی سے بڑھتا قصبہ۔",
+        "hi": "कराची से पेशावर तक जाती क़ौमी शाहराह। और उस पर, सिंध दरिया से कुछ ही दूर, एक तेज़ी से बढ़ता क़स्बा।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"new shops along a highway\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پچیس سال میں اس کی آبادی ڈھائی گنا ہو گئی۔",
+        "hi": "पच्चीस साल में इसकी आबादी ढाई गुना हो गई।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town along a highway among fields, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے ظاہر پیر کی سیر پر۔",
+        "hi": "आज हम चलेंगे ज़ाहिर पीर की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "28.81,70.52",
+        "ظاہر پیر",
+        "PAK",
+        "خانپور@28.65,70.66",
+        "رحیم یار خان@28.42,70.30",
+        "لیاقت پور@29.01,70.95"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ظاہر پیر پنجاب کے ضلع رحیم یار خان کی تحصیل خانپور کا ایک شہر ہے۔",
+        "hi": "ज़ाहिर पीर पंजाब के ज़िले रहीम यार ख़ान की तहसील ख़ानपुर का एक शहर है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"76,979\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً ستتر ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन सतत्तर हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "28.81,70.52",
+        "ظاہر پیر",
+        "PAK",
+        "خانپور@28.65,70.66",
+        "رحیم یار خان@28.42,70.30",
+        "لیاقت پور@29.01,70.95"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار سترہ میں یہ تقریباً ساڑھے اڑتالیس ہزار تھی، اور انیس سو اٹھانوے میں تقریباً ساڑھے انتیس ہزار۔",
+        "hi": "दो हज़ार सत्रह में यह तक़रीबन साढ़े अड़तालीस हज़ार थी, और उन्नीस सौ अट्ठानवे में तक़रीबन साढ़े उनतीस हज़ार।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "سڑکوں کا جنکشن",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"motorway interchange with loops, aerial\", \"people\": false, \"label\": \"N-5 · M-5\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ظاہر پیر قومی شاہراہ این فائیو پر ہے، اور یہاں ایم فائیو موٹروے کا انٹرچینج بھی ہے۔",
+        "hi": "ज़ाहिर पीर क़ौमी शाहराह एन फ़ाइव पर है, और यहाँ एम फ़ाइव मोटरवे का इंटरचेंज भी है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "28.81,70.52",
+        "ظاہر پیر",
+        "PAK",
+        "خانپور@28.65,70.66",
+        "رحیم یار خان@28.42,70.30",
+        "لیاقت پور@29.01,70.95"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں سے رحیم یار خان تقریباً پینسٹھ کلومیٹر، اور خانپور تقریباً پچیس کلومیٹر ہے۔",
+        "hi": "यहाँ से रहीम यार ख़ान तक़रीबन पैंसठ किलोमीटर, और ख़ानपुर तक़रीबन पच्चीस किलोमीटर है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"long bridge over a wide river\", \"people\": false, \"stamp\": \"11 km\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دریائے سندھ کے کنارے چاچڑاں شریف صرف تقریباً گیارہ کلومیٹر دور ہے، اور ایک پل کے ذریعے یہ دریا پار کوٹ مٹھن سے بھی جڑا ہے۔",
+        "hi": "दरियाए सिंध के किनारे चाचड़ाँ शरीफ़ सिर्फ़ तक़रीबन ग्यारह किलोमीटर दूर है, और एक पुल के ज़रिये यह दरिया पार कोट मिट्ठन से भी जुड़ा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "28.81,70.52",
+        "ظاہر پیر",
+        "PAK",
+        "خانپور@28.65,70.66",
+        "رحیم یار خان@28.42,70.30",
+        "لیاقت پور@29.01,70.95"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، خانپور کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, ख़ानपुर की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "کھیت اور بازار",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"cotton fields with pickers seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آس پاس کے علاقے میں کپاس، گنا اور گندم اگتی ہے۔",
+        "hi": "आस पास के इलाक़े में कपास, गन्ना और गेहूँ उगती है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"roadside dhaba with trucks at night\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور شاہراہ کے کنارے ہوٹل اور دکانیں دن رات کھلی رہتی ہیں۔",
+        "hi": "और शाहराह के किनारे होटल और दुकानें दिन रात खुली रहती हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ ظاہر پیر",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"highway at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک قصبہ جو سڑکوں کے ساتھ بڑا ہو رہا ہے۔",
+        "hi": "एक क़स्बा जो सड़कों के साथ बड़ा हो रहा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا ظاہر پیر۔",
+        "hi": "यह था ज़ाहिर पीर।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"highway at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 159,
+  "category": "Pakistan",
+  "words": 203,
+  "minutes": 1.6
  },
  "38": {
   "title": "Zhob ki Sair: Chilghoze ke Jangal | ژوب کی سیر: چلغوزے کے جنگل",
