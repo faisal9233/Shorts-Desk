@@ -1,0 +1,270 @@
+{
+ "title": "Johi ki Sair: Kirthar ke Daman Mein | جوہی کی سیر: کھیرتھر کے دامن میں",
+ "title_ur": "جوہی کی سیر: کھیرتھر کے دامن میں",
+ "thumb_ur": "جوہی",
+ "place": "Johi, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "CityPopulation.de, Johi (2017–2023)",
+   "url": "https://citypopulation.de/en/pakistan/sindh/dadu/8020204__johi"
+  },
+  {
+   "name": "Wikipedia, Johi, Dadu (history; Thul Hairo Khan; Kachho)",
+   "url": "https://en.wikipedia.org/wiki/Johi,_Dadu"
+  },
+  {
+   "name": "Wikipedia, Johi Tehsil (3,616 km²; 2023: 333,179)",
+   "url": "https://en.wikipedia.org/wiki/Johi_Tehsil"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "کھیرتھر کے دامن میں",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dry riverbeds running from mountains into a plain, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کھیرتھر کے پہاڑوں سے برساتی نالے اترتے ہیں، اور کاچھو کے خشک میدان کی طرف بہتے ہیں۔",
+       "hi": "खीरथर के पहाड़ों से बरसाती नाले उतरते हैं, और काछो के ख़ुश्क मैदान की तरफ़ बहते हैं।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old mud brick ruins near a town, sepia\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس میدان کے کنارے ایک قصبہ ہے، جس کی شروعات کا کسی کو پکا پتا نہیں۔",
+       "hi": "इस मैदान के किनारे एक क़स्बा है, जिसकी शुरूआत का किसी को पक्का पता नहीं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town at the edge of a desert plain, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے جوہی کی سیر پر۔",
+       "hi": "आज हम चलेंगे जोही की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "26.69,67.61",
+       "جوہی",
+       "PAK",
+       "دادو@26.73,67.78",
+       "بھان@26.56,67.72",
+       "سہون@26.42,67.86"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جوہی سندھ کے ضلع دادو کا ایک قصبہ، اور جوہی تعلقے کا صدر مقام ہے۔ یہ تعلقہ تقریباً تین ہزار چھ سو مربع کلومیٹر پر پھیلا ہے۔",
+       "hi": "जोही सिंध के ज़िले दादू का एक क़स्बा, और जोही तअल्लुक़े का सदर मक़ाम है। यह तअल्लुक़ा तक़रीबन तीन हज़ार छह सौ मुरब्बा किलोमीटर पर फैला है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town bazaar, people seen from far\", \"people\": true, \"stamp\": \"29,031 → 40,086\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں قصبے کی آبادی تقریباً چالیس ہزار تھی۔ دو ہزار سترہ میں یہ تقریباً انتیس ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में क़स्बे की आबादी तक़रीबन चालीस हज़ार थी। दो हज़ार सत्रह में यह तक़रीबन उनतीस हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages on a plain, aerial\", \"people\": false, \"stamp\": \"taluka 333,179\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پورے تعلقے کی آبادی تقریباً سوا تین لاکھ ہے۔",
+       "hi": "पूरे तअल्लुक़े की आबादी तक़रीबन सवा तीन लाख है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پرانی کہانی",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"broken pottery and old bricks on the ground\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "قصبے میں بکھرے پرانے آثار بتاتے ہیں کہ یہ جگہ پرانی ہو سکتی ہے، لیکن اس کی ٹھیک شروعات معلوم نہیں۔",
+       "hi": "क़स्बे में बिखरे पुराने आसार बताते हैं कि यह जगह पुरानी हो सकती है, लेकिन इसकी ठीक शुरूआत मालूम नहीं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old colonial map, sepia\", \"people\": false, \"stamp\": \"1907 · 1931\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انگریز دور میں جوہی انیس سو سات تک ضلع کراچی کا تعلقہ تھا، پھر لاڑکانہ میں گیا، اور انیس سو اکتیس میں نئے ضلع دادو کا حصہ بنا۔",
+       "hi": "अंग्रेज़ दौर में जोही उन्नीस सौ सात तक ज़िला कराची का तअल्लुक़ा था, फिर लाड़काना में गया, और उन्नीस सौ इकत्तीस में नए ज़िले दादू का हिस्सा बना।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient brick stupa mound on a plain\", \"people\": false, \"label\": \"Thul Hairo Khan\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "قصبے کے شمال مغرب میں ٹھل ہیرو خان کے نام سے ایک پرانا بدھ مت دور کا اسٹوپا بتایا جاتا ہے۔",
+       "hi": "क़स्बे के शुमाल मग़रिब में ठुल हीरो ख़ान के नाम से एक पुराना बुद्ध मत दौर का स्तूपा बताया जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "26.69,67.61",
+       "جوہی",
+       "PAK",
+       "دادو@26.73,67.78",
+       "بھان@26.56,67.72",
+       "سہون@26.42,67.86"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، دادو، سہون اور بھان سعیدآباد کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, दादू, सहवन और भान सईदाबाद की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "آج کا جوہی",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"market stalls, people seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج جوہی کاچھو کے بہت سے گاؤں کا بازار ہے، اور تیزی سے بڑھ رہا ہے۔",
+       "hi": "आज जोही काछो के बहुत से गाँव का बाज़ार है, और तेज़ी से बढ़ रहा है।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ جوہی",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountains at sunset over a plain\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پہاڑوں اور میدان کے بیچ، ایک پرانا قصبہ۔",
+       "hi": "पहाड़ों और मैदान के बीच, एक पुराना क़स्बा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا جوہی۔",
+       "hi": "यह था जोही।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"desert road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
