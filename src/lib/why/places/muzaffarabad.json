@@ -1,0 +1,604 @@
+{
+ "title": "Muzaffarabad ki Sair: Do Daryaon ka Milap | مظفرآباد کی سیر: دو دریاؤں کا ملاپ",
+ "title_ur": "مظفرآباد کی سیر: دو دریاؤں کا ملاپ",
+ "thumb_ur": "مظفرآباد: نیلم اور جہلم",
+ "place": "Muzaffarabad, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Muzaffarabad (founded 1646; 737 m; capital; 2005 damage)",
+   "url": "https://en.wikipedia.org/wiki/Muzaffarabad"
+  },
+  {
+   "name": "Wikivoyage, Muzaffarabad (~150,000 in 2017)",
+   "url": "https://en.wikivoyage.org/wiki/Muzaffarabad"
+  },
+  {
+   "name": "Wikipedia, Red Fort, Muzaffarabad",
+   "url": "https://en.wikipedia.org/wiki/Red_Fort,_Muzaffarabad"
+  },
+  {
+   "name": "The Friday Times, The other red fort",
+   "url": "https://thefridaytimes.com/05-May-2017/the-other-red-fort"
+  },
+  {
+   "name": "Express Tribune, Earthquake 2005: Muzaffarabad",
+   "url": "https://tribune.com.pk/story/269667/entertainment"
+  },
+  {
+   "name": "Al Jazeera, Kashmir fort defenceless in quake (2005)",
+   "url": "https://www.aljazeera.com/news/2005/10/29/kashmir-fort-defenceless-in-quake"
+  },
+  {
+   "name": "Wikipedia, 2005 Kashmir earthquake (Mw 7.6)",
+   "url": "https://en.wikipedia.org/wiki/2005_Kashmir_earthquake"
+  },
+  {
+   "name": "History.com, Kashmir earthquake",
+   "url": "https://history.com/articles/kashmir-earthquake"
+  },
+  {
+   "name": "Dawn, Muzaffarabad in ruins",
+   "url": "https://www.dawn.com/news/160659"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "دو دریاؤں کا ملاپ",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"confluence of a blue green river and a muddy river among green mountains, aerial\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پہاڑوں کے بیچ دو دریا آ کر ملتے ہیں۔ ایک کا پانی سبزی مائل نیلا، اور دوسرے کا مٹیالا۔",
+       "hi": "पहाड़ों के बीच दो दरिया आ कर मिलते हैं। एक का पानी सब्ज़ी माइल नीला, और दूसरे का मटियाला।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hillside city along a river valley, morning haze\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی ملاپ کے پاس ایک شہر ہے، جسے ایک سلطان نے تقریباً پونے چار سو سال پہلے بسایا تھا۔",
+       "hi": "इसी मिलाप के पास एक शहर है, जिसे एक सुल्तान ने तक़रीबन पौने चार सौ साल पहले बसाया था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cracked mountainside above a town, grey sky\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور آٹھ اکتوبر دو ہزار پانچ کو یہی شہر ایک بڑے زلزلے کے مرکز کے بالکل پاس تھا۔",
+       "hi": "और आठ अक्तूबर दो हज़ार पाँच को यही शहर एक बड़े ज़लज़ले के मरकज़ के बिल्कुल पास था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a city on green hills along two rivers, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے مظفرآباد کی سیر پر۔",
+       "hi": "आज हम चलेंगे मुज़फ़्फ़राबाद की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.37,73.47",
+       "مظفرآباد",
+       "PAK",
+       "اسلام آباد@33.68,73.05",
+       "مانسہرہ@34.33,73.20",
+       "باغ@33.98,73.78"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مظفرآباد آزاد کشمیر کا دارالحکومت اور سب سے بڑا شہر ہے۔",
+       "hi": "मुज़फ़्फ़राबाद आज़ाद कश्मीर का दारुल हुकूमत और सबसे बड़ा शहर है।"
+      },
+      {
+       "ur": "یہ اسلام آباد سے شمال مشرق میں ہے، اور سڑک کا سفر پہاڑی موڑوں سے بھرا ہوا ہے۔",
+       "hi": "यह इस्लामाबाद से उत्तर पूरब में है, और सड़क का सफ़र पहाड़ी मोड़ों से भरा हुआ है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green forested mountains surrounding a city, morning\", \"people\": false, \"stamp\": \"737 m\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ سمندر سے تقریباً سات سو سینتیس میٹر اونچا ہے، اور چاروں طرف سرسبز پہاڑ ہیں۔",
+       "hi": "यह समुंदर से तक़रीबन सात सौ सैंतीस मीटर ऊँचा है, और चारों तरफ़ सरसब्ज़ पहाड़ हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.37,73.47",
+       "مظفرآباد",
+       "PAK",
+       "اسلام آباد@33.68,73.05",
+       "مانسہرہ@34.33,73.20",
+       "باغ@33.98,73.78"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر کے بیچ سے دریائے نیلم گزرتا ہے، اور دومیل کے مقام پر دریائے جہلم سے مل جاتا ہے۔",
+       "hi": "शहर के बीच से दरियाए नीलम गुज़रता है, और दोमेल के मक़ाम पर दरियाए जेहलम से मिल जाता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cool mist over a fast flowing river at dawn\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ دریائے نیلم ہی شہر کے موسم پر سب سے زیادہ اثر ڈالتا ہے۔",
+       "hi": "कहा जाता है कि दरियाए नीलम ही शहर के मौसम पर सबसे ज़्यादा असर डालता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy hillside market street with shops, people seen from far\", \"people\": true, \"stamp\": \"~150,000\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک اندازے کے مطابق دو ہزار سترہ میں شہر کی آبادی تقریباً ڈیڑھ لاکھ تھی۔",
+       "hi": "एक अंदाज़े के मुताबिक़ दो हज़ार सत्रह में शहर की आबादी तक़रीबन डेढ़ लाख थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"government offices and people seen from far on a hillside road\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں اسمبلی، ہائی کورٹ اور سرکاری دفتر ہیں، اور آس پاس کے علاقوں کے لوگ کام کاج کے لیے یہاں آتے ہیں۔",
+       "hi": "यहाँ असेंबली, हाई कोर्ट और सरकारी दफ़्तर हैं, और आस पास के इलाक़ों के लोग काम काज के लिए यहाँ आते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "سلطان کا شہر",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountain chieftain seen from far on horseback above a river, painting style\", \"people\": true, \"stamp\": \"1646\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے کے مطابق یہ شہر سولہ سو چھیالیس میں سلطان مظفر خان نے بسایا۔",
+       "hi": "एक ज़रिये के मुताबिक़ यह शहर सोलह सौ छियालीस में सुल्तान मुज़फ़्फ़र ख़ान ने बसाया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old map with a hand drawn town name near rivers, parchment\", \"people\": false, \"label\": \"مظفر + آباد\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "وہ بمبہ قبیلے کے سردار تھے، اور شہر کا نام انہی کے نام پر پڑا۔ مظفر کا آباد کیا ہوا، مظفرآباد۔",
+       "hi": "वह बम्बा क़बीले के सरदार थे, और शहर का नाम इन्हीं के नाम पर पड़ा। मुज़फ़्फ़र का आबाद किया हुआ, मुज़फ़्फ़राबाद।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old red stone fort on a river bend surrounded by hills, afternoon\", \"people\": false, \"label\": \"رتہ قلعہ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انہوں نے دریا کے کنارے ایک قلعہ بھی بنوایا، جسے آج لال قلعہ یا رتہ قلعہ کہا جاتا ہے۔",
+       "hi": "उन्होंने दरिया के किनारे एक क़िला भी बनवाया, जिसे आज लाल क़िला या रत्ता क़िला कहा जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"stone masons seen from far building fort walls, painting style\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے کے مطابق قلعے کا کام سولہویں صدی میں شروع ہوا، اور سلطان مظفر خان کے دور میں مکمل ہوا۔",
+       "hi": "एक ज़रिये के मुताबिक़ क़िले का काम सोलहवीं सदी में शुरू हुआ, और सुल्तान मुज़फ़्फ़र ख़ान के दौर में मुकम्मल हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fort walls on a river bank with water flowing around, aerial\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "قلعہ دریائے نیلم کے کنارے ہے، اور دریا اسے قدرتی حفاظت دیتا تھا۔",
+       "hi": "क़िला दरियाए नीलम के किनारे है, और दरिया इसे क़ुदरती हिफ़ाज़त देता था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old fort gate with heavy wooden doors, side light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بعد کے زمانوں میں یہ علاقہ کئی حکمرانوں کے ہاتھ میں آیا، اور قلعہ ہر دور کا گواہ بنا رہا۔",
+       "hi": "बाद के ज़मानों में यह इलाक़ा कई हुक्मरानों के हाथ में आया, और क़िला हर दौर का गवाह बना रहा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"government buildings on a hillside with flags, daylight\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو اڑتالیس انچاس کے بعد مظفرآباد کو آزاد جموں و کشمیر کا دارالحکومت بنایا گیا۔",
+       "hi": "उन्नीस सौ अड़तालीस उनचास के बाद मुज़फ़्फ़राबाद को आज़ाद जम्मू व कश्मीर का दारुल हुकूमत बनाया गया।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "آٹھ اکتوبر",
+   "mood": "sad",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"seismograph needle swinging wildly, close up\", \"people\": false, \"stamp\": \"Mw 7.6\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آٹھ اکتوبر دو ہزار پانچ کی صبح سات اعشاریہ چھ شدت کا زلزلہ آیا۔",
+       "hi": "आठ अक्तूबर दो हज़ार पाँच की सुबह सात दशमलव छह शिद्दत का ज़लज़ला आया।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.37,73.47",
+       "مظفرآباد",
+       "PAK",
+       "اسلام آباد@33.68,73.05",
+       "مانسہرہ@34.33,73.20",
+       "باغ@33.98,73.78"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کا مرکز مظفرآباد کے بہت قریب تھا۔",
+       "hi": "इसका मरकज़ मुज़फ़्फ़राबाद के बहुत क़रीब था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"empty school bag lying in dust, close up, sad\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "صبح کا وقت تھا، بچے سکولوں میں تھے، اور لوگ کام پر جا رہے تھے۔",
+       "hi": "सुबह का वक़्त था, बच्चे स्कूलों में थे, और लोग काम पर जा रहे थे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"collapsed buildings on a hillside city, dust, sad\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر کی تقریباً آدھی عمارتیں گر گئیں، جن میں زیادہ تر سرکاری عمارتیں بھی شامل تھیں۔",
+       "hi": "शहर की तक़रीबन आधी इमारतें गिर गईं, जिनमें ज़्यादा तर सरकारी इमारतें भी शामिल थीं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"candles burning at dusk in memory, close up\", \"people\": false, \"stamp\": \"100,000+\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پورے علاقے میں کم از کم ایک لاکھ لوگ جان سے گئے۔",
+       "hi": "पूरे इलाक़े में कम अज़ कम एक लाख लोग जान से गए।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"landslide blocking a mountain road with helicopters in the sky\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پہاڑوں سے مٹی کے تودے گرے، سڑکیں بند ہو گئیں، اور کئی دن تک امداد پہنچانا مشکل رہا۔",
+       "hi": "पहाड़ों से मिट्टी के तोदे गिरे, सड़कें बंद हो गईं, और कई दिन तक इमदाद पहुँचाना मुश्किल रहा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"relief tents in a valley with volunteers seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ملک بھر اور دنیا بھر سے لوگ مدد کے لیے پہنچے۔",
+       "hi": "मुल्क भर और दुनिया भर से लोग मदद के लिए पहुँचे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ruined fort walls with fallen stones, grey light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک رپورٹ کے مطابق لال قلعے کا بھی ساٹھ فیصد سے زیادہ حصہ تباہ ہو گیا۔",
+       "hi": "एक रिपोर्ट के मुताबिक़ लाल क़िले का भी साठ फ़ीसद से ज़्यादा हिस्सा तबाह हो गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rebuilt city with new buildings on hills, sunny morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر شہر نے پھر سے کھڑا ہونا سیکھا۔ نئی عمارتیں بنیں، سکول کھلے، اور بازار پھر سے آباد ہوئے۔",
+       "hi": "मगर शहर ने फिर से खड़ा होना सीखा। नई इमारतें बनीं, स्कूल खुले, और बाज़ार फिर से आबाद हुए।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "وادیوں کا دروازہ",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"winding road along a turquoise river in a deep green valley\", \"people\": false, \"label\": \"وادی نیلم\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مظفرآباد سے ہی وادی نیلم کا راستہ شروع ہوتا ہے، جو اپنی خوبصورتی کے لیے مشہور ہے۔",
+       "hi": "मुज़फ़्फ़राबाद से ही वादी ए नीलम का रास्ता शुरू होता है, जो अपनी ख़ूबसूरती के लिए मशहूर है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"suspension bridge over a turquoise river in a forest valley\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دریائے نیلم کے ساتھ ساتھ چلتی سڑک گاؤں، پلوں اور ہرے بھرے جنگلوں سے گزرتی ہے۔",
+       "hi": "दरियाए नीलम के साथ साथ चलती सड़क गाँव, पुलों और हरे भरे जंगलों से गुज़रती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"waterfall in a forest with tourists seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گرمیوں میں ہزاروں سیاح یہاں سے گزر کر پہاڑوں، جھرنوں اور جنگلوں کی طرف جاتے ہیں۔",
+       "hi": "गर्मियों में हज़ारों सय्याह यहाँ से गुज़र कर पहाड़ों, झरनों और जंगलों की तरफ़ जाते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"steep street with stairs and houses overlooking a river\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر کی گلیاں پہاڑی ڈھلوانوں پر اوپر نیچے جاتی ہیں، اور ہر موڑ سے دریا کا نظارہ ملتا ہے۔",
+       "hi": "शहर की गलियाँ पहाड़ी ढलवानों पर ऊपर नीचे जाती हैं, और हर मोड़ से दरिया का नज़ारा मिलता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cup of pink kashmiri tea with nuts on top, close up, warm light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کشمیری چائے، یعنی گلابی نون چائے، شوق سے پی جاتی ہے۔",
+       "hi": "यहाँ कश्मीरी चाय, यानी गुलाबी नून चाय, शौक़ से पी जाती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"snow on distant peaks above a green valley city, winter morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سردیوں میں آس پاس کی چوٹیوں پر برف پڑتی ہے، مگر شہر میں موسم نسبتاً معتدل رہتا ہے۔",
+       "hi": "सर्दियों में आस पास की चोटियों पर बर्फ़ पड़ती है, मगर शहर में मौसम निस्बतन मोतदिल रहता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ مظفرآباد",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"two rivers meeting at sunset among mountains\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جو دو دریاؤں کے ملاپ پر بسا، جس نے زلزلے میں سب کچھ کھویا، اور پھر سے اٹھ کھڑا ہوا۔",
+       "hi": "एक शहर जो दो दरियाओं के मिलाप पर बसा, जिसने ज़लज़ले में सब कुछ खोया, और फिर से उठ खड़ा हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hillside city lights at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا مظفرآباد۔",
+       "hi": "यह था मुज़फ़्फ़राबाद।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountain river road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
