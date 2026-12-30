@@ -29822,6 +29822,340 @@
   "words": 884,
   "minutes": 7.1
  },
+ "85": {
+  "title": "Layyah ki Sair: Thal ka Shehar | لیہ کی سیر: تھل کا شہر",
+  "title_ur": "لیہ کی سیر: تھل کا شہر",
+  "thumb_ur": "لیہ: تھل",
+  "place": "Layyah, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Punjab Police Layyah, History (Kamal Khan ~1550; Jaskani 1610–1787)",
+    "url": "https://dpolayyah.punjabpolice.gov.pk/history"
+   },
+   {
+    "name": "Wikipedia, Layyah District (2023: 2,102,386; Sindh Sagar Doab)",
+    "url": "https://en.wikipedia.org/wiki/Layyah_District"
+   },
+   {
+    "name": "Wikipedia, Layyah Tehsil (2023 city: 151,274)",
+    "url": "https://en.wikipedia.org/wiki/Layyah_Tehsil"
+   },
+   {
+    "name": "Wikipedia, Thal Desert (~10,000 km²)",
+    "url": "https://en.wikipedia.org/wiki/Thal_Desert"
+   },
+   {
+    "name": "UVAS Layyah campus, A brief history of Layyah",
+    "url": "https://uvas.edu.pk/other_campuses/Layyah/history.htm"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "ریت اور دریا",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"wide river on one side and sand dunes on the other, aerial, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک طرف دریائے سندھ کا چوڑا پانی، اور دوسری طرف دور تک پھیلے ریت کے ٹیلے۔",
+        "hi": "एक तरफ़ दरियाए सिंध का चौड़ा पानी, और दूसरी तरफ़ दूर तक फैले रेत के टीले।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old town among palm trees between river and desert, golden light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ان دونوں کے بیچ ایک شہر ہے، جو تقریباً پونے پانچ سو سال پہلے بسا۔",
+        "hi": "इन दोनों के बीच एक शहर है, जो तक़रीबन पौने पाँच सौ साल पहले बसा।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town between a river and a desert, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے لیہ کی سیر پر۔",
+        "hi": "आज हम चलेंगे लैया की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.96,70.94",
+        "لیہ",
+        "PAK",
+        "ڈیرہ غازی خان@30.05,70.63",
+        "بھکر@31.63,71.06",
+        "مظفرگڑھ@30.07,71.19"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "لیہ پنجاب میں ضلع لیہ کا صدر مقام ہے، دریائے سندھ کے مشرقی کنارے کے قریب۔",
+        "hi": "लैया पंजाब में ज़िला लैया का सदर मक़ाम है, दरियाए सिंध के मशरिक़ी किनारे के क़रीब।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"151,274\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ اکاون ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख इक्यावन हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages in sandy land with green patches, aerial\", \"people\": false, \"stamp\": \"2,102,386\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور پورے ضلع کی آبادی تقریباً اکیس لاکھ دو ہزار۔",
+        "hi": "और पूरे ज़िले की आबादी तक़रीबन इक्कीस लाख दो हज़ार।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.96,70.94",
+        "لیہ",
+        "PAK",
+        "ڈیرہ غازی خان@30.05,70.63",
+        "بھکر@31.63,71.06",
+        "مظفرگڑھ@30.07,71.19"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ضلع کا مغربی حصہ دریا کا سیلابی میدان ہے، اور مشرقی حصہ بارانی ریگستان، یعنی تھل۔",
+        "hi": "ज़िले का मग़रिबी हिस्सा दरिया का सैलाबी मैदान है, और मशरिक़ी हिस्सा बारानी रेगिस्तान, यानी थल।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "کمال خان کا شہر",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"baloch chieftain seen from far on horseback near a river, painting style\", \"people\": false, \"stamp\": \"~1550\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق لیہ تقریباً پندرہ سو پچاس میں کمال خان میرانی نے بسایا، جو ایک بلوچ سردار تھا۔",
+        "hi": "एक ज़रिये के मुताबिक़ लैया तक़रीबन पंद्रह सौ पचास में कमाल ख़ान मीरानी ने बसाया, जो एक बलूच सरदार था।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.96,70.94",
+        "لیہ",
+        "PAK",
+        "ڈیرہ غازی خان@30.05,70.63",
+        "بھکر@31.63,71.06",
+        "مظفرگڑھ@30.07,71.19"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "وہ اسی خاندان سے تھا جس نے ڈیرہ غازی خان کی بنیاد رکھی۔",
+        "hi": "वह उसी ख़ानदान से था जिसने डेरा ग़ाज़ी ख़ान की बुनियाद रखी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old fort walls in sandy land, painting style\", \"people\": false, \"stamp\": \"1610–1787\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "تقریباً سولہ سو دس میں جسکانی بلوچوں نے میرانیوں سے یہ علاقہ لے لیا، اور سترہ سو ستاسی تک یہاں حکومت کی۔",
+        "hi": "तक़रीबन सोलह सौ दस में जसकानी बलूचों ने मीरानियों से यह इलाक़ा ले लिया, और सत्रह सौ सत्तासी तक यहाँ हुकूमत की।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "تھل کا ریگستان",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"rolling sand dunes with sparse bushes, golden hour\", \"people\": false, \"stamp\": \"~10,000 km²\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "لیہ تھل کے ریگستان کا حصہ ہے، جو تقریباً دس ہزار مربع کلومیٹر پر پھیلا ہے۔",
+        "hi": "लैया थल के रेगिस्तान का हिस्सा है, जो तक़रीबन दस हज़ार मुरब्बा किलोमीटर पर फैला है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "30.96,70.94",
+        "لیہ",
+        "PAK",
+        "ڈیرہ غازی خان@30.05,70.63",
+        "بھکر@31.63,71.06",
+        "مظفرگڑھ@30.07,71.19"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ ریگستان سندھ ساگر دوآب میں ہے، یعنی دریائے سندھ اور دریائے جہلم و چناب کے بیچ کی زمین۔",
+        "hi": "यह रेगिस्तान सिंध सागर दोआब में है, यानी दरियाए सिंध और दरियाए जेहलम व चनाब के बीच की ज़मीन।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"canal cutting through sandy land with green fields beside it\", \"people\": false, \"label\": \"تھل کینال\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "تھل کینال کے آنے کے بعد ریت کے بیچ بھی کھیت لہلہانے لگے۔",
+        "hi": "थल कैनाल के आने के बाद रेत के बीच भी खेत लहलहाने लगे।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"farmer seen from far plowing sandy land with a tractor\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کے لوگ سخت گرمی اور ریت کے باوجود محنت سے کھیتی باڑی کرتے ہیں۔",
+        "hi": "यहाँ के लोग सख़्त गर्मी और रेत के बावजूद मेहनत से खेती बाड़ी करते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ لیہ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"sand dunes at sunset with a green field\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جو دریا اور ریگستان کے بیچ بسا ہے، اور جس نے ریت کو بھی ہرا کر دکھایا۔",
+        "hi": "एक शहर जो दरिया और रेगिस्तान के बीच बसा है, और जिसने रेत को भी हरा कर दिखाया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا لیہ۔",
+        "hi": "यह था लैया।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"desert road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 85,
+  "category": "Pakistan",
+  "words": 248,
+  "minutes": 2.0
+ },
  "39": {
   "title": "Mansehra ki Sair: Pattharon par Likhe Hukm | مانسہرہ کی سیر: پتھروں پر لکھے حکم",
   "title_ur": "مانسہرہ کی سیر: پتھروں پر لکھے حکم",
@@ -48521,6 +48855,340 @@
   "category": "Pakistan",
   "words": 350,
   "minutes": 2.8
+ },
+ "86": {
+  "title": "Shujaabad ki Sair: Aamon ka Shehar | شجاع آباد کی سیر: آموں کا شہر",
+  "title_ur": "شجاع آباد کی سیر: آموں کا شہر",
+  "thumb_ur": "شجاع آباد: آم",
+  "place": "Shujaabad, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Shujabad (Shuja Khan; walls 1767–1772; mangoes; 2023: 151,115)",
+    "url": "https://en.wikipedia.org/wiki/Shujabad"
+   },
+   {
+    "name": "Wikipedia, Shuja Khan (died ~1776 at Shujabad)",
+    "url": "https://en.wikipedia.org/wiki/Shuja_Khan"
+   },
+   {
+    "name": "Wikipedia, Shujabad Tehsil (2017: 609,631)",
+    "url": "https://en.wikipedia.org/wiki/Shujabad_Tehsil"
+   },
+   {
+    "name": "MC Shujabad, History",
+    "url": "https://mcshujabad.lgpunjab.org.pk/?p=507"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "آموں کی بادشاہت",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mango market with heaps of yellow mangoes, bright morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "جون کی گرمی میں ایک منڈی میں ہر طرف آموں کے ڈھیر لگے ہیں، اور ہوا میں میٹھی خوشبو ہے۔",
+        "hi": "जून की गर्मी में एक मंडी में हर तरफ़ आमों के ढेर लगे हैं, और हवा में मीठी ख़ुशबू है।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"ripe mango cut open, juicy close up\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اس شہر کا نام آموں کے ساتھ ایسے جڑا ہے جیسے دونوں ایک ہی ہوں۔",
+        "hi": "इस शहर का नाम आमों के साथ ऐसे जुड़ा है जैसे दोनों एक ही हों।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old brick fort wall with a gate, afternoon\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اور اسے ایک افغان نواب نے قلعہ بند شہر کے طور پر بسایا تھا۔",
+        "hi": "और इसे एक अफ़ग़ान नवाब ने क़िलाबंद शहर के तौर पर बसाया था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town surrounded by mango orchards, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے شجاع آباد کی سیر پر۔",
+        "hi": "आज हम चलेंगे शुजाआबाद की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.88,71.29",
+        "شجاع آباد",
+        "PAK",
+        "ملتان@30.20,71.47",
+        "جلالپور پیروالہ@29.51,71.22",
+        "لودھراں@29.54,71.63"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شجاع آباد پنجاب کے ضلع ملتان کی ایک تحصیل اور شہر ہے، ملتان کے جنوب میں۔",
+        "hi": "शुजाआबाद पंजाब के ज़िले मुल्तान की एक तहसील और शहर है, मुल्तान के दक्षिण में।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"151,115\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ اکاون ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख इक्यावन हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages among orchards, aerial\", \"people\": false, \"stamp\": \"2017: 609,631\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار سترہ میں پوری تحصیل کی آبادی تقریباً چھ لاکھ دس ہزار تھی۔",
+        "hi": "दो हज़ार सत्रह में पूरी तहसील की आबादी तक़रीबन छह लाख दस हज़ार थी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"orchard road beside a highway\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، اسی ضلع کے قادرپور راں کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, इसी ज़िले के क़ादिरपुर राँ की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "نواب شجاع خان",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"afghan nobleman seen from far in a courtyard, painting style\", \"people\": false, \"label\": \"شجاع + آباد\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شجاع آباد کا نام نواب شجاع خان کے نام پر ہے، جو ملتان کے ایک افغان حکمران تھے۔",
+        "hi": "शुजाआबाद का नाम नवाब शुजा ख़ान के नाम पर है, जो मुल्तान के एक अफ़ग़ान हुक्मरान थे।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "29.88,71.29",
+        "شجاع آباد",
+        "PAK",
+        "ملتان@30.20,71.47",
+        "جلالپور پیروالہ@29.51,71.22",
+        "لودھراں@29.54,71.63"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انہوں نے یہ شہر اٹھارہویں صدی کے وسط میں، تقریباً سترہ سو پچاس کی دہائی میں، بسایا۔",
+        "hi": "उन्होंने यह शहर अठारहवीं सदी के वस्त में, तक़रीबन सत्रह सौ पचास की दहाई में, बसाया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"thick old city wall with bastions, painting style\", \"people\": false, \"stamp\": \"1767–1772\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق شہر کی قلعہ بند دیوار سترہ سو سڑسٹھ سے سترہ سو بہتر کے بیچ بنی۔",
+        "hi": "एक ज़रिये के मुताबिक़ शहर की क़िलाबंद दीवार सत्रह सौ सड़सठ से सत्रह सौ बहत्तर के बीच बनी।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"quiet old fort courtyard at dusk\", \"people\": false, \"stamp\": \"~1776\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "نواب شجاع خان اپنی زندگی کے آخری دن اسی قلعے میں گزار کر یہیں فوت ہوئے۔",
+        "hi": "नवाब शुजा ख़ान अपनी ज़िंदगी के आख़िरी दिन इसी क़िले में गुज़ार कर यहीं फ़ौत हुए।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "آموں کا شہر",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mango orchard with heavy fruit, morning light\", \"people\": false, \"label\": \"آم\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "شجاع آباد پاکستان میں آموں کے لیے سب سے مشہور جگہوں میں سے ایک ہے۔",
+        "hi": "शुजाआबाद पाकिस्तान में आमों के लिए सबसे मशहूर जगहों में से एक है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"workers seen from far packing mangoes into boxes\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کی منڈیاں آموں کے موسم میں بہت مصروف ہوتی ہیں، اور آم پورے ملک اور باہر بھیجے جاتے ہیں۔",
+        "hi": "यहाँ की मंडियाँ आमों के मौसम में बहुत मसरूफ़ होती हैं, और आम पूरे मुल्क और बाहर भेजे जाते हैं।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"trucks loaded with mango crates leaving a market\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آموں کا کاروبار یہاں کی معیشت کی ریڑھ کی ہڈی ہے۔",
+        "hi": "आमों का कारोबार यहाँ की मईशत की रीढ़ की हड्डी है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ شجاع آباد",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"mango orchard at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک شہر جو ایک نواب کے قلعے میں پیدا ہوا، اور آج آموں کی مٹھاس سے پہچانا جاتا ہے۔",
+        "hi": "एक शहर जो एक नवाब के क़िले में पैदा हुआ, और आज आमों की मिठास से पहचाना जाता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا شجاع آباد۔",
+        "hi": "यह था शुजाआबाद।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"orchard road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 86,
+  "category": "Pakistan",
+  "words": 268,
+  "minutes": 2.1
  },
  "17": {
   "title": "Sialkot ki Sair: Duniya ko Football Dene Wala Shehar | سیالکوٹ کی سیر: دنیا کو فٹ بال دینے والا شہر",

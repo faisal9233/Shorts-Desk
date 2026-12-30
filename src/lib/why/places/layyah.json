@@ -1,0 +1,330 @@
+{
+ "title": "Layyah ki Sair: Thal ka Shehar | لیہ کی سیر: تھل کا شہر",
+ "title_ur": "لیہ کی سیر: تھل کا شہر",
+ "thumb_ur": "لیہ: تھل",
+ "place": "Layyah, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Punjab Police Layyah, History (Kamal Khan ~1550; Jaskani 1610–1787)",
+   "url": "https://dpolayyah.punjabpolice.gov.pk/history"
+  },
+  {
+   "name": "Wikipedia, Layyah District (2023: 2,102,386; Sindh Sagar Doab)",
+   "url": "https://en.wikipedia.org/wiki/Layyah_District"
+  },
+  {
+   "name": "Wikipedia, Layyah Tehsil (2023 city: 151,274)",
+   "url": "https://en.wikipedia.org/wiki/Layyah_Tehsil"
+  },
+  {
+   "name": "Wikipedia, Thal Desert (~10,000 km²)",
+   "url": "https://en.wikipedia.org/wiki/Thal_Desert"
+  },
+  {
+   "name": "UVAS Layyah campus, A brief history of Layyah",
+   "url": "https://uvas.edu.pk/other_campuses/Layyah/history.htm"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "ریت اور دریا",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"wide river on one side and sand dunes on the other, aerial, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک طرف دریائے سندھ کا چوڑا پانی، اور دوسری طرف دور تک پھیلے ریت کے ٹیلے۔",
+       "hi": "एक तरफ़ दरियाए सिंध का चौड़ा पानी, और दूसरी तरफ़ दूर तक फैले रेत के टीले।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old town among palm trees between river and desert, golden light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ان دونوں کے بیچ ایک شہر ہے، جو تقریباً پونے پانچ سو سال پہلے بسا۔",
+       "hi": "इन दोनों के बीच एक शहर है, जो तक़रीबन पौने पाँच सौ साल पहले बसा।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town between a river and a desert, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے لیہ کی سیر پر۔",
+       "hi": "आज हम चलेंगे लैया की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.96,70.94",
+       "لیہ",
+       "PAK",
+       "ڈیرہ غازی خان@30.05,70.63",
+       "بھکر@31.63,71.06",
+       "مظفرگڑھ@30.07,71.19"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لیہ پنجاب میں ضلع لیہ کا صدر مقام ہے، دریائے سندھ کے مشرقی کنارے کے قریب۔",
+       "hi": "लैया पंजाब में ज़िला लैया का सदर मक़ाम है, दरियाए सिंध के मशरिक़ी किनारे के क़रीब।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"151,274\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ اکاون ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख इक्यावन हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages in sandy land with green patches, aerial\", \"people\": false, \"stamp\": \"2,102,386\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پورے ضلع کی آبادی تقریباً اکیس لاکھ دو ہزار۔",
+       "hi": "और पूरे ज़िले की आबादी तक़रीबन इक्कीस लाख दो हज़ार।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.96,70.94",
+       "لیہ",
+       "PAK",
+       "ڈیرہ غازی خان@30.05,70.63",
+       "بھکر@31.63,71.06",
+       "مظفرگڑھ@30.07,71.19"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ضلع کا مغربی حصہ دریا کا سیلابی میدان ہے، اور مشرقی حصہ بارانی ریگستان، یعنی تھل۔",
+       "hi": "ज़िले का मग़रिबी हिस्सा दरिया का सैलाबी मैदान है, और मशरिक़ी हिस्सा बारानी रेगिस्तान, यानी थल।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کمال خان کا شہر",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"baloch chieftain seen from far on horseback near a river, painting style\", \"people\": false, \"stamp\": \"~1550\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے کے مطابق لیہ تقریباً پندرہ سو پچاس میں کمال خان میرانی نے بسایا، جو ایک بلوچ سردار تھا۔",
+       "hi": "एक ज़रिये के मुताबिक़ लैया तक़रीबन पंद्रह सौ पचास में कमाल ख़ान मीरानी ने बसाया, जो एक बलूच सरदार था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.96,70.94",
+       "لیہ",
+       "PAK",
+       "ڈیرہ غازی خان@30.05,70.63",
+       "بھکر@31.63,71.06",
+       "مظفرگڑھ@30.07,71.19"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "وہ اسی خاندان سے تھا جس نے ڈیرہ غازی خان کی بنیاد رکھی۔",
+       "hi": "वह उसी ख़ानदान से था जिसने डेरा ग़ाज़ी ख़ान की बुनियाद रखी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old fort walls in sandy land, painting style\", \"people\": false, \"stamp\": \"1610–1787\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تقریباً سولہ سو دس میں جسکانی بلوچوں نے میرانیوں سے یہ علاقہ لے لیا، اور سترہ سو ستاسی تک یہاں حکومت کی۔",
+       "hi": "तक़रीबन सोलह सौ दस में जसकानी बलूचों ने मीरानियों से यह इलाक़ा ले लिया, और सत्रह सौ सत्तासी तक यहाँ हुकूमत की।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "تھل کا ریگستان",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rolling sand dunes with sparse bushes, golden hour\", \"people\": false, \"stamp\": \"~10,000 km²\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لیہ تھل کے ریگستان کا حصہ ہے، جو تقریباً دس ہزار مربع کلومیٹر پر پھیلا ہے۔",
+       "hi": "लैया थल के रेगिस्तान का हिस्सा है, जो तक़रीबन दस हज़ार मुरब्बा किलोमीटर पर फैला है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.96,70.94",
+       "لیہ",
+       "PAK",
+       "ڈیرہ غازی خان@30.05,70.63",
+       "بھکر@31.63,71.06",
+       "مظفرگڑھ@30.07,71.19"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ ریگستان سندھ ساگر دوآب میں ہے، یعنی دریائے سندھ اور دریائے جہلم و چناب کے بیچ کی زمین۔",
+       "hi": "यह रेगिस्तान सिंध सागर दोआब में है, यानी दरियाए सिंध और दरियाए जेहलम व चनाब के बीच की ज़मीन।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"canal cutting through sandy land with green fields beside it\", \"people\": false, \"label\": \"تھل کینال\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تھل کینال کے آنے کے بعد ریت کے بیچ بھی کھیت لہلہانے لگے۔",
+       "hi": "थल कैनाल के आने के बाद रेत के बीच भी खेत लहलहाने लगे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"farmer seen from far plowing sandy land with a tractor\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کے لوگ سخت گرمی اور ریت کے باوجود محنت سے کھیتی باڑی کرتے ہیں۔",
+       "hi": "यहाँ के लोग सख़्त गर्मी और रेत के बावजूद मेहनत से खेती बाड़ी करते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ لیہ",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"sand dunes at sunset with a green field\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جو دریا اور ریگستان کے بیچ بسا ہے، اور جس نے ریت کو بھی ہرا کر دکھایا۔",
+       "hi": "एक शहर जो दरिया और रेगिस्तान के बीच बसा है, और जिसने रेत को भी हरा कर दिखाया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا لیہ۔",
+       "hi": "यह था लैया।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"desert road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
