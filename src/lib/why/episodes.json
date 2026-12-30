@@ -16504,6 +16504,285 @@
   "words": 212,
   "minutes": 1.7
  },
+ "275": {
+  "title": "Daud Khel ki Sair: Karkhanon ka Qasba | داؤد خیل کی سیر: کارخانوں کا قصبہ",
+  "title_ur": "داؤد خیل کی سیر: کارخانوں کا قصبہ",
+  "thumb_ur": "داؤد خیل",
+  "place": "Daud Khel, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Daud Khel (35 km N of Mianwali; 207 m; cement; fertilizer; Niazi)",
+    "url": "https://en.wikipedia.org/wiki/Daud_Khel"
+   },
+   {
+    "name": "CityPopulation.de, Daud Khel (2017–2023)",
+    "url": "https://www.citypopulation.de/en/pakistan/punjab/mianwali/7200102__dāūd_khel"
+   },
+   {
+    "name": "Dawn, cement and fertiliser plants near Daud Khel",
+    "url": "https://www.dawn.com/news/1647379"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "کارخانوں کا قصبہ",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"cement factory chimneys below brown hills near a river, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دریائے سندھ کے کنارے، نمک کے پہاڑوں کے نیچے، اونچی چمنیاں اور سیمنٹ کے بڑے کارخانے۔",
+        "hi": "दरियाए सिंध के किनारे, नमक के पहाड़ों के नीचे, ऊँची चिमनियाँ और सीमेंट के बड़े कारख़ाने।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small industrial town\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ان کے پاس ایک قصبہ ہے، جو کئی دہائیوں سے صنعت کا مرکز ہے۔",
+        "hi": "इनके पास एक क़स्बा है, जो कई दहाइयों से सनअत का मरकज़ है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a town with factories near hills, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے داؤد خیل کی سیر پر۔",
+        "hi": "आज हम चलेंगे दाऊद ख़ेल की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.88,71.57",
+        "داؤد خیل",
+        "PAK",
+        "میانوالی@32.58,71.54",
+        "کالاباغ@32.96,71.55",
+        "کمر مشانی@32.84,71.36"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "داؤد خیل پنجاب کے ضلع میانوالی کا ایک قصبہ ہے، میانوالی شہر سے تقریباً پینتیس کلومیٹر شمال میں، اور کالاباغ کے قریب۔",
+        "hi": "दाऊद ख़ेल पंजाब के ज़िले मियाँवाली का एक क़स्बा है, मियाँवाली शहर से तक़रीबन पैंतीस किलोमीटर शुमाल में, और कालाबाग़ के क़रीब।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town bazaar, people seen from far\", \"people\": true, \"stamp\": \"28,546 → 33,141\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً تینتیس ہزار تھی۔ دو ہزار سترہ میں یہ تقریباً ساڑھے اٹھائیس ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन तैंतीस हज़ार थी। दो हज़ार सत्रह में यह तक़रीबन साढ़े अट्ठाईस हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.88,71.57",
+        "داؤد خیل",
+        "PAK",
+        "میانوالی@32.58,71.54",
+        "کالاباغ@32.96,71.55",
+        "کمر مشانی@32.84,71.36"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "قصبہ سمندر سے تقریباً دو سو سات میٹر کی بلندی پر ہے۔",
+        "hi": "क़स्बा समंदर से तक़रीबन दो सौ सात मीटर की बुलंदी पर है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "صنعت کا مرکز",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"industrial plant with conveyor belts\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں ایک بڑا سیمنٹ کا کارخانہ اور کھاد بنانے کا کارخانہ ہے۔",
+        "hi": "यहाँ एक बड़ा सीमेंट का कारख़ाना और खाद बनाने का कारख़ाना है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"limestone quarry in hills\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ڈان کے مطابق اس علاقے میں خام مال بہت ہونے کی وجہ سے سیمنٹ کے دو بڑے کارخانے ہیں، اور کھاد کا کارخانہ کئی دہائیوں سے چل رہا ہے۔",
+        "hi": "डॉन के मुताबिक़ इस इलाक़े में ख़ाम माल बहुत होने की वजह से सीमेंट के दो बड़े कारख़ाने हैं, और खाद का कारख़ाना कई दहाइयों से चल रहा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.88,71.57",
+        "داؤد خیل",
+        "PAK",
+        "میانوالی@32.58,71.54",
+        "کالاباغ@32.96,71.55",
+        "کمر مشانی@32.84,71.36"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، میانوالی اور کمر مشانی کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, मियाँवाली और कमर मुशानी की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "لوگ اور زندگی",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"workers seen from far walking to a factory gate at dawn\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں کی زیادہ آبادی نیازی قبیلے سے تعلق رکھتی ہے۔",
+        "hi": "यहाँ की ज़्यादा आबादी नियाज़ी क़बीले से तअल्लुक़ रखती है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy road with trucks near a factory\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کارخانوں کی وجہ سے آس پاس کے بہت سے لوگوں کو روزگار ملتا ہے۔",
+        "hi": "कारख़ानों की वजह से आस पास के बहुत से लोगों को रोज़गार मिलता है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ داؤد خیل",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"factory chimneys at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دریا اور پہاڑ کے بیچ کارخانوں کا ایک قصبہ۔",
+        "hi": "दरिया और पहाड़ के बीच कारख़ानों का एक क़स्बा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا داؤد خیل۔",
+        "hi": "यह था दाऊद ख़ेल।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"road along hills at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 275,
+  "category": "Pakistan",
+  "words": 199,
+  "minutes": 1.6
+ },
  "105": {
   "title": "Daur ki Sair: Khet aur Maweshi | دوڑ کی سیر: کھیت اور مویشی",
   "title_ur": "دوڑ کی سیر: کھیت اور مویشی",
@@ -66795,6 +67074,289 @@
   "category": "Pakistan",
   "words": 188,
   "minutes": 1.5
+ },
+ "276": {
+  "title": "Mitha Tiwana ki Sair: Tiwanon ka Qasba | مٹھہ ٹوانہ کی سیر: ٹوانوں کا قصبہ",
+  "title_ur": "مٹھہ ٹوانہ کی سیر: ٹوانوں کا قصبہ",
+  "thumb_ur": "مٹھہ ٹوانہ",
+  "place": "Mitha Tiwana, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "CityPopulation.de, Mitha Tiwana (1972–2017)",
+    "url": "https://citypopulation.de/en/pakistan/punjab/khushab/7150110__mitha_tiwāna/"
+   },
+   {
+    "name": "Wikipedia, Tiwana family of Shahpur (~1680 founding)",
+    "url": "https://en.wikipedia.org/wiki/Tiwana_family_of_Shahpur"
+   },
+   {
+    "name": "Wikipedia, Mitha Tiwana railway station",
+    "url": "https://en.wikipedia.org/wiki/Mitha_Tiwana_railway_station"
+   },
+   {
+    "name": "Wikipedia, Khushab District (2023: 1,501,089)",
+    "url": "https://en.wikipedia.org/wiki/Khushab_District"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "ٹوانوں کا قصبہ",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"sandy plain edge with a small town, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "تھل کے ریتلے میدان کا کنارہ، اور اس پر ایک قصبہ، جو ایک خاندان کے نام سے پہچانا جاتا ہے۔",
+        "hi": "थल के रेतीले मैदान का किनारा, और उस पर एक क़स्बा, जो एक ख़ानदान के नाम से पहचाना जाता है।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old haveli gate, sepia\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ قصبہ تقریباً ساڑھے تین سو سال پہلے بسایا گیا۔",
+        "hi": "यह क़स्बा तक़रीबन साढ़े तीन सौ साल पहले बसाया गया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of an old town on a plain, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے مٹھہ ٹوانہ کی سیر پر۔",
+        "hi": "आज हम चलेंगे मिट्ठा टिवाना की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.25,72.11",
+        "مٹھہ ٹوانہ",
+        "PAK",
+        "خوشاب@32.30,72.35",
+        "جوہرآباد@32.29,72.28",
+        "نورپور تھل@31.87,71.91"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "مٹھہ ٹوانہ پنجاب کے ضلع خوشاب کا ایک قصبہ ہے۔",
+        "hi": "मिट्ठा टिवाना पंजाब के ज़िले ख़ुशाब का एक क़स्बा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town bazaar, people seen from far\", \"people\": true, \"stamp\": \"33,562 (2017)\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار سترہ کی مردم شماری میں اس کی آبادی تقریباً ساڑھے تینتیس ہزار تھی۔",
+        "hi": "दो हज़ार सत्रह की मर्दुम शुमारी में इसकी आबादी तक़रीबन साढ़े तैंतीस हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.25,72.11",
+        "مٹھہ ٹوانہ",
+        "PAK",
+        "خوشاب@32.30,72.35",
+        "جوہرآباد@32.29,72.28",
+        "نورپور تھل@31.87,71.91"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دلچسپ بات یہ ہے کہ انیس سو بہتر میں یہ تقریباً چھبیس ہزار تھی، لیکن انیس سو اٹھانوے میں کم ہو کر تقریباً چوبیس ہزار رہ گئی۔",
+        "hi": "दिलचस्प बात यह है कि उन्नीस सौ बहत्तर में यह तक़रीबन छब्बीस हज़ार थी, लेकिन उन्नीस सौ अट्ठानवे में कम हो कर तक़रीबन चौबीस हज़ार रह गई।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ٹوانہ خاندان",
+    "mood": "epic",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old family fort, sepia\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک ذریعے کے مطابق ٹوانہ خاندان کے بانی سترہویں صدی کے وسط میں خوشاب کے علاقے میں آ کر بسے۔",
+        "hi": "एक ज़रिये के मुताबिक़ टिवाना ख़ानदान के बानी सत्रहवीं सदी के वस्त में ख़ुशाब के इलाक़े में आ कर बसे।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"busy old market, painting style\", \"people\": false, \"stamp\": \"~1680\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "تقریباً سولہ سو اسی میں ان کے بیٹے نے مٹھہ ٹوانہ بسایا، اور اٹھارہویں صدی میں یہ ایک خوشحال قصبہ بن گیا۔",
+        "hi": "तक़रीबन सोलह सौ अस्सी में उनके बेटे ने मिट्ठा टिवाना बसाया, और अठारहवीं सदी में यह एक ख़ुशहाल क़स्बा बन गया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "32.25,72.11",
+        "مٹھہ ٹوانہ",
+        "PAK",
+        "خوشاب@32.30,72.35",
+        "جوہرآباد@32.29,72.28",
+        "نورپور تھل@31.87,71.91"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یاد رہے، خوشاب اور جوہرآباد کی سیر ہم پہلے کر چکے ہیں۔",
+        "hi": "याद रहे, ख़ुशाब और जौहराबाद की सैर हम पहले कर चुके हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ریل اور قصبہ",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small railway station on a plain\", \"people\": false, \"stamp\": \"district 1,501,089\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہاں ایک ریلوے اسٹیشن بھی ہے، اور ضلع خوشاب کی آبادی آج تقریباً پندرہ لاکھ ہے۔",
+        "hi": "यहाँ एक रेलवे स्टेशन भी है, और ज़िला ख़ुशाब की आबादी आज तक़रीबन पंद्रह लाख है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"market street, people seen from far\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج قصبے کا بازار آس پاس کے گاؤں کا مرکز ہے۔",
+        "hi": "आज क़स्बे का बाज़ार आस पास के गाँव का मरकज़ है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ مٹھہ ٹوانہ",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"plain at sunset\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک خاندان کا بسایا ہوا، صدیوں پرانا قصبہ۔",
+        "hi": "एक ख़ानदान का बसाया हुआ, सदियों पुराना क़स्बा।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا مٹھہ ٹوانہ۔",
+        "hi": "यह था मिट्ठा टिवाना।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 276,
+  "category": "Pakistan",
+  "words": 195,
+  "minutes": 1.6
  },
  "195": {
   "title": "Mithi ki Sair: Thar ka Dil | مٹھی کی سیر: تھر کا دل",
