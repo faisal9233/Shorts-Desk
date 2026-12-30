@@ -1,0 +1,261 @@
+{
+ "title": "Radhan ki Sair: Rail ki Patri ka Qasba | راڈھن کی سیر: ریل کی پٹری کا قصبہ",
+ "title_ur": "راڈھن کی سیر: ریل کی پٹری کا قصبہ",
+ "thumb_ur": "راڈھن",
+ "place": "Goth Radhan, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Pakistan Bureau of Statistics, Census 2023 Table 2 Sindh districts (Radhan TC)",
+   "url": "https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_2_sindh_districts.pdf"
+  },
+  {
+   "name": "Wikipedia, List of towns in Sindh by population",
+   "url": "https://en.wikipedia.org/wiki/List_of_towns_in_Sindh_by_population"
+  },
+  {
+   "name": "Wikipedia, Radhan railway station",
+   "url": "https://en.wikipedia.org/wiki/Radhan_railway_station"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "ریل کی پٹری کا قصبہ",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"railway line across green fields, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سندھ کے مغربی میدان میں ریل کی ایک پٹری، اور اس کے کنارے ایک قصبہ۔",
+       "hi": "सिंध के मग़रिबी मैदान में रेल की एक पटरी, और उसके किनारे एक क़स्बा।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small old railway station\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کا اپنا ریلوے اسٹیشن ہے، اور نام بھی یہی ہے۔",
+       "hi": "इसका अपना रेलवे स्टेशन है, और नाम भी यही है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town by a railway, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے راڈھن کی سیر پر۔",
+       "hi": "आज हम चलेंगे राढन की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "27.20,67.95",
+       "راڈھن",
+       "PAK",
+       "میہڑ@27.18,67.82",
+       "دادو@26.73,67.78",
+       "لاڑکانہ@27.56,68.21"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "راڈھن سندھ کے ضلع دادو کے میہڑ تعلقے کا ایک قصبہ ہے، اور اس کی ٹاؤن کونسل ہے۔",
+       "hi": "राढन सिंध के ज़िले दादू के मेहड़ तअल्लुक़े का एक क़स्बा है, और इसकी टाउन कौंसल है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town bazaar, people seen from far\", \"people\": true, \"stamp\": \"28,900 → 32,721\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً پونے تینتیس ہزار تھی۔ دو ہزار سترہ میں یہ تقریباً انتیس ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन पौने तैंतीस हज़ार थी। दो हज़ार सत्रह में यह तक़रीबन उनतीस हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "27.20,67.95",
+       "راڈھن",
+       "PAK",
+       "میہڑ@27.18,67.82",
+       "دادو@26.73,67.78",
+       "لاڑکانہ@27.56,68.21"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کچھ پرانے صفحات اس کی آبادی پچاس ہزار لکھتے ہیں، لیکن مردم شماری کے مطابق یہ عدد درست نہیں۔",
+       "hi": "कुछ पुराने सफ़हात इसकी आबादी पचास हज़ार लिखते हैं, लेकिन मर्दुम शुमारी के मुताबिक़ यह अदद दुरुस्त नहीं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "راڈھن اسٹیشن",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"train arriving at a small station, seen from far\", \"people\": true, \"label\": \"Radhan railway station\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "راڈھن کا ریلوے اسٹیشن اس علاقے کو سندھ کے دوسرے شہروں سے جوڑتا ہے۔",
+       "hi": "राढन का रेलवे स्टेशन इस इलाक़े को सिंध के दूसरे शहरों से जोड़ता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"quiet old lane\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سچ یہ ہے کہ اس قصبے کی پرانی تاریخ کا کوئی پکا ذریعہ ہمیں نہیں ملا۔",
+       "hi": "सच यह है कि इस क़स्बे की पुरानी तारीख़ का कोई पक्का ज़रिया हमें नहीं मिला।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "27.20,67.95",
+       "راڈھن",
+       "PAK",
+       "میہڑ@27.18,67.82",
+       "دادو@26.73,67.78",
+       "لاڑکانہ@27.56,68.21"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، میہڑ، دادو اور خیرپور ناتھن شاہ کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, मेहड़, दादू और ख़ैरपुर नाथन शाह की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "قصبے کی زندگی",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"farmers seen from far in rice fields\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج راڈھن آس پاس کے گاؤں کا بازار ہے، اور یہاں کی زندگی کھیتوں کے ساتھ چلتی ہے۔",
+       "hi": "आज राढन आस पास के गाँव का बाज़ार है, और यहाँ की ज़िंदगी खेतों के साथ चलती है।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ راڈھن",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"railway at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ریل کی پٹری کے کنارے، ایک بڑھتا ہوا قصبہ۔",
+       "hi": "रेल की पटरी के किनारे, एक बढ़ता हुआ क़स्बा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا راڈھن۔",
+       "hi": "यह था राढन।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
