@@ -40613,6 +40613,412 @@
   "words": 839,
   "minutes": 6.7
  },
+ "56": {
+  "title": "Sinjhoro ki Sair: Registan ke Kinare | سنجھورو کی سیر: ریگستان کے کنارے",
+  "title_ur": "سنجھورو کی سیر: ریگستان کے کنارے",
+  "thumb_ur": "سنجھورو",
+  "place": "Sinjhoro, Pakistan",
+  "style": "documentary",
+  "ai": true,
+  "sources": [
+   {
+    "name": "Wikipedia, Sinjhoro (~12 km west of Sanghar)",
+    "url": "https://en.wikipedia.org/wiki/Sinjhoro"
+   },
+   {
+    "name": "Wikipedia, Sinjhoro Tehsil (907 km²; 8 UCs)",
+    "url": "https://en.wikipedia.org/wiki/Sinjhoro_Tehsil"
+   },
+   {
+    "name": "CityPopulation.de, Sinjhoro Taluka (1998–2023)",
+    "url": "https://citypopulation.de/en/pakistan/sindh/admin/sanghar/81605__sinjhoro"
+   },
+   {
+    "name": "Wikipedia, Sanghar District (1941 taluks)",
+    "url": "https://en.wikipedia.org/wiki/Sanghar_District"
+   },
+   {
+    "name": "Dawn, Sanghar's white lint losing its stronghold",
+    "url": "https://www.dawn.com/news/1616459"
+   },
+   {
+    "name": "Dawn, Sindh's man-made Chotiari reservoir turns into environmental disaster",
+    "url": "https://www.dawn.com/news/1521319"
+   },
+   {
+    "name": "Wikipedia, Chotiari Dam",
+    "url": "https://en.wikipedia.org/wiki/Chotiari_Dam"
+   },
+   {
+    "name": "Dawn, Chotiari Dam: a rare ecosystem that must be protected",
+    "url": "https://dawn.com/news/1139407"
+   }
+  ],
+  "checked": "2026-12",
+  "chapters": [
+   {
+    "name": "ریگستان کے کنارے",
+    "mood": "mystery",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"green cotton fields meeting white sand dunes, aerial, morning\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سندھ کے ضلع سانگھڑ میں ایک طرف ہرے بھرے کپاس کے کھیت ہیں، اور دوسری طرف ریت کے ٹیلوں والا اچھڑو تھر۔",
+        "hi": "सिंध के ज़िले साँघड़ में एक तरफ़ हरे भरे कपास के खेत हैं, और दूसरी तरफ़ रेत के टीलों वाला अछड़ो थर।",
+        "speed": 0.88,
+        "pause": 0.5
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small sindhi town with low houses and palm trees, afternoon\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "اسی ضلع میں ایک چھوٹا سا قصبہ ہے، جس کی تحصیل کی آبادی پچیس سال میں تقریباً دوگنی ہو گئی۔",
+        "hi": "इसी ज़िले में एक छोटा सा क़स्बा है, जिसकी तहसील की आबादी पच्चीस साल में तक़रीबन दोगुनी हो गई।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"aerial view of a small town among cotton fields and canals, golden hour\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "آج ہم چلیں گے سنجھورو کی سیر پر۔",
+        "hi": "आज हम चलेंगे संझोरो की सैर पर।",
+        "pause": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ایک نظر میں",
+    "mood": "modern",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "26.03,68.81",
+        "سنجھورو",
+        "PAK",
+        "سانگھڑ@26.05,68.95",
+        "نواب شاہ@26.24,68.41",
+        "میرپور خاص@25.53,69.01"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سنجھورو سندھ کے ضلع سانگھڑ کا ایک قصبہ اور تعلقہ ہے۔",
+        "hi": "संझोरो सिंध के ज़िले साँघड़ का एक क़स्बा और तअल्लुक़ा है।"
+       },
+       {
+        "ur": "یہ سانگھڑ شہر سے تقریباً بارہ کلومیٹر مغرب میں ہے۔",
+        "hi": "यह साँघड़ शहर से तक़रीबन बारह किलोमीटर मग़रिब में है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"villages among fields and canals, aerial\", \"people\": false, \"stamp\": \"354,709\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "دو ہزار تئیس کی مردم شماری میں تعلقے کی آبادی تقریباً تین لاکھ پچپن ہزار تھی۔",
+        "hi": "दो हज़ार तेईस की मर्दुम शुमारी में तअल्लुक़े की आबादी तक़रीबन तीन लाख पचपन हज़ार थी।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "26.03,68.81",
+        "سنجھورو",
+        "PAK",
+        "سانگھڑ@26.05,68.95",
+        "نواب شاہ@26.24,68.41",
+        "میرپور خاص@25.53,69.01"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو اٹھانوے میں یہ تقریباً دو لاکھ تھی، اور دو ہزار سترہ میں تین لاکھ سترہ ہزار۔",
+        "hi": "उन्नीस सौ अट्ठानवे में यह तक़रीबन दो लाख थी, और दो हज़ार सत्रह में तीन लाख सत्रह हज़ार।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"village courtyard with women seen from far working, warm light\", \"people\": true, \"stamp\": \"59,834\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ان میں سے تقریباً ساٹھ ہزار لوگ شہری علاقوں میں رہتے ہیں، اور باقی دیہات میں۔",
+        "hi": "इनमें से तक़रीबन साठ हज़ार लोग शहरी इलाक़ों में रहते हैं, और बाक़ी देहात में।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "26.03,68.81",
+        "سنجھورو",
+        "PAK",
+        "سانگھڑ@26.05,68.95",
+        "نواب شاہ@26.24,68.41",
+        "میرپور خاص@25.53,69.01"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "تعلقے کا رقبہ تقریباً نو سو سات مربع کلومیٹر ہے، اور یہ آٹھ یونین کونسلوں میں بٹا ہے۔",
+        "hi": "तअल्लुक़े का रक़बा तक़रीबन नौ सौ सात मुरब्बा किलोमीटर है, और यह आठ यूनियन कौंसिलों में बटा है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"old census register page, sepia close up\", \"people\": false, \"stamp\": \"1941\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "انیس سو اکتالیس میں سنجھورو تعلقہ نواب شاہ ضلع کا حصہ تھا۔",
+        "hi": "उन्नीस सौ इकतालीस में संझोरो तअल्लुक़ा नवाबशाह ज़िले का हिस्सा था।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "کپاس کا ضلع",
+    "mood": "upbeat",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"cotton pickers seen from far in colorful clothes, golden light\", \"people\": true, \"label\": \"کپاس\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "سانگھڑ ضلع سندھ میں کپاس کے بڑے علاقوں میں سے ایک ہے۔",
+        "hi": "साँघड़ ज़िला सिंध में कपास के बड़े इलाक़ों में से एक है।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"cotton bales stacked high in a yard\", \"people\": false, \"stamp\": \"526,886 bales\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک رپورٹ کے مطابق دو ہزار اٹھارہ انیس میں ضلع میں تقریباً پانچ لاکھ ستائیس ہزار گانٹھیں کپاس پیدا ہوئی۔",
+        "hi": "एक रिपोर्ट के मुताबिक़ दो हज़ार अठारह उन्नीस में ज़िले में तक़रीबन पाँच लाख सत्ताईस हज़ार गाँठें कपास पैदा हुई।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "map",
+       "args": [
+        "26.03,68.81",
+        "سنجھورو",
+        "PAK",
+        "سانگھڑ@26.05,68.95",
+        "نواب شاہ@26.24,68.41",
+        "میرپور خاص@25.53,69.01"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کبھی سانگھڑ سندھ کا سب سے زیادہ کپاس پیدا کرنے والا ضلع تھا۔",
+        "hi": "कभी साँघड़ सिंध का सबसे ज़्यादा कपास पैदा करने वाला ज़िला था।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"wide canal with water flowing through flat land, aerial\", \"people\": false, \"label\": \"نارا نہر\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "کھیتوں کو پانی نارا نہر اور اس کی شاخوں سے ملتا ہے۔",
+        "hi": "खेतों को पानी नारा नहर और इसकी शाख़ों से मिलता है।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "چوٹیاری کی کہانی",
+    "mood": "sad",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"large reservoir at the edge of a sandy desert, aerial\", \"people\": false, \"label\": \"چوٹیاری\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ضلع میں چوٹیاری کا آبی ذخیرہ ہے، جو اچھڑو تھر کے کنارے پر بنایا گیا۔",
+        "hi": "ज़िले में चोटियारी का आबी ज़ख़ीरा है, जो अछड़ो थर के किनारे पर बनाया गया।",
+        "hit": true
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"canal gates releasing water into a reservoir\", \"people\": false, \"stamp\": \"2002–03\"}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ دو ہزار دو تین کے آس پاس مکمل ہوا، اور اسے نارا نہر کی شاخ رانٹو نہر سے بھرا جاتا ہے۔",
+        "hi": "यह दो हज़ार दो तीन के आस पास मुकम्मल हुआ, और इसे नारा नहर की शाख़ रांटो नहर से भरा जाता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"natural wetland with reeds, birds and trees, morning mist\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ ذخیرہ مکھی اور باقر جیسی قدرتی جھیلوں اور مکھی کے جنگل کی جگہ پر بنا، جہاں پرندے، رینگنے والے جانور اور ہرن رہتے تھے۔",
+        "hi": "यह ज़ख़ीरा मक्खी और बाक़र जैसी क़ुदरती झीलों और मक्खी के जंगल की जगह पर बना, जहाँ परिंदे, रेंगने वाले जानवर और हिरन रहते थे।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"salt crusted waterlogged field with dead plants, grey light\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "رپورٹوں کے مطابق ذخیرے سے رسنے والے پانی نے آس پاس کی کپاس کی زمین کو سیم اور تھور سے نقصان پہنچایا۔",
+        "hi": "रिपोर्टों के मुताबिक़ ज़ख़ीरे से रिसने वाले पानी ने आस पास की कपास की ज़मीन को सेम और थूर से नुक़सान पहुँचाया।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"farmer seen from behind looking at damaged land at dusk\", \"people\": true}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ کہانی دکھاتی ہے کہ پانی کے بڑے منصوبے سوچ سمجھ کر نہ بنیں تو فائدے کے ساتھ نقصان بھی لاتے ہیں۔",
+        "hi": "यह कहानी दिखाती है कि पानी के बड़े मंसूबे सोच समझ कर न बनें तो फ़ायदे के साथ नुक़सान भी लाते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "خدا حافظ سنجھورو",
+    "mood": "emotional",
+    "scenes": [
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"sunset over cotton fields with dunes in the distance\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "ایک چھوٹا قصبہ، جو ریگستان اور کپاس کے کھیتوں کے بیچ بسا ہے، اور پانی کے سہارے جیتا ہے۔",
+        "hi": "एक छोटा क़स्बा, जो रेगिस्तान और कपास के खेतों के बीच बसा है, और पानी के सहारे जीता है।"
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"small town at dusk, slow push in\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "یہ تھا سنجھورو۔",
+        "hi": "यह था संझोरो।",
+        "pause": 0.6
+       }
+      ]
+     },
+     {
+      "visual": {
+       "kind": "cine",
+       "args": [
+        "[{\"prompt\": \"canal road at dawn, slow drone forward\", \"people\": false}]"
+       ]
+      },
+      "lines": [
+       {
+        "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+        "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+        "pause": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "no": 56,
+  "category": "Pakistan",
+  "words": 347,
+  "minutes": 2.8
+ },
  "18": {
   "title": "Sukkur ki Sair: Darya, Jazeere aur Barrage | سکھر کی سیر: دریا، جزیرے اور بیراج",
   "title_ur": "سکھر کی سیر: دریا، جزیرے اور بیراج",
