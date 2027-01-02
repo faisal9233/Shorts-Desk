@@ -8,14 +8,16 @@ import { canManageYoutube } from "@/lib/studio/marketing";
  */
 export const WHY_CHANNEL_NAME = "Dunya Ki Sair";
 export const WHY_ENV = {
-  youtube: "EVERYDAY_WHY_YOUTUBE_CHANNEL_ID",
-  facebook: "EVERYDAY_WHY_FACEBOOK_PAGE_ID",
+  youtube: "DUNYA_KI_SAIR_YOUTUBE_CHANNEL_ID",
+  facebook: "DUNYA_KI_SAIR_FACEBOOK_PAGE_ID",
   kidsYoutube: "KIDS_YOUTUBE_CHANNEL_ID",
 } as const;
 
 const read = (name: string) => process.env[name]?.trim() || null;
-export const whyYoutubeId = () => read(WHY_ENV.youtube);
-export const whyFacebookPageId = () => read(WHY_ENV.facebook);
+/** The channel's earlier names, still read if a desk was set up with them. */
+const OLD_ENV = { youtube: "EVERYDAY_WHY_YOUTUBE_CHANNEL_ID", facebook: "EVERYDAY_WHY_FACEBOOK_PAGE_ID" } as const;
+export const whyYoutubeId = () => read(WHY_ENV.youtube) || read(OLD_ENV.youtube);
+export const whyFacebookPageId = () => read(WHY_ENV.facebook) || read(OLD_ENV.facebook);
 export const kidsYoutubeId = () => read(WHY_ENV.kidsYoutube);
 
 /** The desk's record for the Dunya Ki Sair channel. Made once; never the kids pilot. */

@@ -3,11 +3,11 @@ import { tmpdir } from "os";
 import { join } from "path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { ShortsStore } from "@/lib/shorts/db";
-import { checkConnectedChannel, ensureWhyChannel, kidsChannel, routeMirror, uploadRefusal, WHY_CHANNEL_NAME } from "@/lib/why/channel";
+import { checkConnectedChannel, ensureWhyChannel, kidsChannel, routeMirror, uploadRefusal, WHY_CHANNEL_NAME, whyFacebookPageId, whyYoutubeId } from "@/lib/why/channel";
 import { saveFacebookPages, facebookPageToken, whyFacebookPage } from "@/lib/studio/facebook";
 
 const SECRET = "a-test-secret-that-is-long-enough";
-const NAMES = ["EVERYDAY_WHY_YOUTUBE_CHANNEL_ID", "EVERYDAY_WHY_FACEBOOK_PAGE_ID", "KIDS_YOUTUBE_CHANNEL_ID"];
+const NAMES = ["DUNYA_KI_SAIR_YOUTUBE_CHANNEL_ID", "DUNYA_KI_SAIR_FACEBOOK_PAGE_ID", "EVERYDAY_WHY_YOUTUBE_CHANNEL_ID", "EVERYDAY_WHY_FACEBOOK_PAGE_ID", "KIDS_YOUTUBE_CHANNEL_ID"];
 const saved = Object.fromEntries(NAMES.map((name) => [name, process.env[name]]));
 let dir: string;
 let store: ShortsStore;
@@ -16,9 +16,9 @@ beforeEach(() => {
   dir = mkdtempSync(join(tmpdir(), "why-"));
   store = ShortsStore.open(join(dir, "desk.sqlite"), SECRET);
   store.createChannel({ name: "Pilot explainers", niche: "kids", dailyTarget: 1 });
-  process.env.EVERYDAY_WHY_YOUTUBE_CHANNEL_ID = "UCwhy";
+  process.env.DUNYA_KI_SAIR_YOUTUBE_CHANNEL_ID = "UCwhy";
   process.env.KIDS_YOUTUBE_CHANNEL_ID = "UCkids";
-  process.env.EVERYDAY_WHY_FACEBOOK_PAGE_ID = "333";
+  process.env.DUNYA_KI_SAIR_FACEBOOK_PAGE_ID = "333";
 });
 
 afterEach(() => {
@@ -32,6 +32,17 @@ afterEach(() => {
 const token = { accessToken: "A", refreshToken: "R", expiry: new Date(Date.now() + 3600e3).toISOString(), scope: "https://www.googleapis.com/auth/youtube" };
 
 describe("Dunya Ki Sair channel", () => {
+  it("reads DUNYA_KI_SAIR_* on Render, and the earlier EVERYDAY_WHY_* names if only those are set", () => {
+    expect(whyYoutubeId()).toBe("UCwhy");
+    expect(whyFacebookPageId()).toBe("333");
+    delete process.env.DUNYA_KI_SAIR_YOUTUBE_CHANNEL_ID;
+    delete process.env.DUNYA_KI_SAIR_FACEBOOK_PAGE_ID;
+    process.env.EVERYDAY_WHY_YOUTUBE_CHANNEL_ID = "UCold";
+    process.env.EVERYDAY_WHY_FACEBOOK_PAGE_ID = "444";
+    expect(whyYoutubeId()).toBe("UCold");
+    expect(whyFacebookPageId()).toBe("444");
+  });
+
   it("has its own record and never becomes the kids channel", () => {
     const why = ensureWhyChannel(store);
     expect(why.name).toBe(WHY_CHANNEL_NAME);
