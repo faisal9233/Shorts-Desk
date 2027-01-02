@@ -1,0 +1,348 @@
+{
+ "title": "Gojra ki Sair: Hockey ki Nursery | گوجرہ کی سیر: ہاکی کی نرسری",
+ "title_ur": "گوجرہ کی سیر: ہاکی کی نرسری",
+ "thumb_ur": "گوجرہ: ہاکی",
+ "place": "Gojra, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Gojra (1896; 2023: 214,349; 112 international players)",
+   "url": "https://en.wikipedia.org/wiki/Gojra"
+  },
+  {
+   "name": "Wikipedia, Gojra Tehsil (2017: 656,007)",
+   "url": "https://en.wikipedia.org/wiki/Gojra_Tehsil"
+  },
+  {
+   "name": "Dawn, Hockey: how Gojra became great",
+   "url": "https://www.dawn.com/news/1435509"
+  },
+  {
+   "name": "Dawn, Hockey: the 'ustad' of Gojra",
+   "url": "https://dawn.com/news/1746563"
+  },
+  {
+   "name": "Wikipedia, Toba Tek Singh District (1982)",
+   "url": "https://en.wikipedia.org/wiki/Toba_Tek_Singh_District"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "ہاکی کی نرسری",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"kids seen from far playing field hockey on a dusty ground at sunset\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شام ہوتے ہی ایک کچے میدان میں بچے ہاکی اسٹکس لے کر جمع ہو جاتے ہیں۔",
+       "hi": "शाम होते ही एक कच्चे मैदान में बच्चे हॉकी स्टिक्स ले कर जमा हो जाते हैं।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hockey stick hitting a ball, close up, dust flying\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گیند کی آواز، دوڑتے قدم، اور ایک ہی خواب، پاکستان کی ٹیم۔",
+       "hi": "गेंद की आवाज़, दौड़ते क़दम, और एक ही ख़्वाब, पाकिस्तान की टीम।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old hockey trophies and medals in a glass cabinet\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس چھوٹے سے شہر نے پاکستان کو سب سے زیادہ ہاکی کھلاڑی دیے ہیں۔",
+       "hi": "इस छोटे से शहर ने पाकिस्तान को सबसे ज़्यादा हॉकी खिलाड़ी दिए हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a small punjab city among fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے گوجرہ کی سیر پر۔",
+       "hi": "आज हम चलेंगे गोजरा की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.15,72.68",
+       "گوجرہ",
+       "PAK",
+       "ٹوبہ ٹیک سنگھ@30.97,72.48",
+       "فیصل آباد@31.42,73.08",
+       "جھنگ@31.27,72.32"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گوجرہ پنجاب کے ضلع ٹوبہ ٹیک سنگھ کی ایک تحصیل اور شہر ہے، فیصل آباد کے جنوب مغرب میں۔",
+       "hi": "गोजरा पंजाब के ज़िले टोबा टेक सिंह की एक तहसील और शहर है, फ़ैसलाबाद के दक्षिण पच्छिम में।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy city bazaar with shops, people seen from far\", \"people\": true, \"stamp\": \"214,349\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً دو لاکھ چودہ ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन दो लाख चौदह हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among wheat fields, aerial\", \"people\": false, \"stamp\": \"656,007\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سترہ میں پوری تحصیل کی آبادی تقریباً چھ لاکھ چھپن ہزار تھی۔",
+       "hi": "दो हज़ार सत्रह में पूरी तहसील की आबादी तक़रीबन छह लाख छप्पन हज़ार थी।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "منڈی کا شہر",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"colonial era grain market with brick buildings, sepia look\", \"people\": false, \"stamp\": \"1896\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گوجرہ اٹھارہ سو چھیانوے میں انگریز دور میں بسایا گیا۔",
+       "hi": "गोजरा अठारह सौ छियानवे में अंग्रेज़ दौर में बसाया गया।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"bullock carts loaded with grain sacks at a market, sepia painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ نہری کالونیوں کے زمانے میں فصلوں کی منڈی کے طور پر بنا، جہاں آس پاس کے کسان اپنی پیداوار بیچتے تھے۔",
+       "hi": "यह नहरी कॉलोनियों के ज़माने में फ़सलों की मंडी के तौर पर बना, जहाँ आस पास के किसान अपनी पैदावार बेचते थे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"refugees seen from far arriving by train, sepia\", \"people\": true, \"stamp\": \"1947\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو سینتالیس کے بعد یہاں کے ہندو اور سکھ بھارت چلے گئے، اور بھارت سے آنے والے مسلمان یہاں آباد ہوئے۔",
+       "hi": "उन्नीस सौ सैंतालीस के बाद यहाँ के हिंदू और सिख भारत चले गए, और भारत से आने वाले मुसलमान यहाँ आबाद हुए।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.15,72.68",
+       "گوجرہ",
+       "PAK",
+       "ٹوبہ ٹیک سنگھ@30.97,72.48",
+       "فیصل آباد@31.42,73.08",
+       "جھنگ@31.27,72.32"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو بیاسی میں ٹوبہ ٹیک سنگھ کو الگ ضلع بنایا گیا، اور گوجرہ اس کی ایک تحصیل بنا۔",
+       "hi": "उन्नीस सौ बयासी में टोबा टेक सिंह को अलग ज़िला बनाया गया, और गोजरा इसकी एक तहसील बना।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ہاکی کا شہر",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hockey players seen from far training on a green turf at dawn\", \"people\": true, \"label\": \"ہاکی کی نرسری\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گوجرہ کو پاکستان ہاکی کی نرسری کہا جاتا ہے۔",
+       "hi": "गोजरा को पाकिस्तान हॉकी की नर्सरी कहा जाता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old newspaper page with hockey photos, sepia close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ڈان اخبار کے مطابق قومی ٹیموں کو سب سے زیادہ ہاکی کھلاڑی اسی شہر نے دیے ہیں۔",
+       "hi": "डॉन अख़बार के मुताबिक़ क़ौमी टीमों को सबसे ज़्यादा हॉकी खिलाड़ी इसी शहर ने दिए हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"pakistan green hockey jersey hanging on a wall\", \"people\": false, \"stamp\": \"112\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے کے مطابق یہاں سے ایک سو بارہ کھلاڑی بین الاقوامی سطح تک پہنچے۔",
+       "hi": "एक ज़रिये के मुताबिक़ यहाँ से एक सौ बारह खिलाड़ी बैन उल अक़वामी सतह तक पहुँचे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"teacher seen from behind coaching children with hockey sticks, warm light\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ سب ایک سکول کے فزیکل ٹریننگ استاد سے شروع ہوا، جس نے بچوں کو ہاکی کھیلنا سکھایا۔",
+       "hi": "यह सब एक स्कूल के फ़िज़िकल ट्रेनिंग उस्ताद से शुरू हुआ, जिसने बच्चों को हॉकी खेलना सिखाया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"kids seen from far running with hockey sticks on a field\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج بھی یہاں کے بچے اسی خواب کے ساتھ میدان میں اترتے ہیں۔",
+       "hi": "आज भी यहाँ के बच्चे इसी ख़्वाब के साथ मैदान में उतरते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ گوجرہ",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"empty hockey ground at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک منڈی کا شہر، جو ہاکی کے کھلاڑیوں کی وجہ سے پورے ملک میں پہچانا جاتا ہے۔",
+       "hi": "एक मंडी का शहर, जो हॉकी के खिलाड़ियों की वजह से पूरे मुल्क में पहचाना जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"city at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا گوجرہ۔",
+       "hi": "यह था गोजरा।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

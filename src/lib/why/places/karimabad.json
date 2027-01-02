@@ -1,0 +1,295 @@
+{
+ "title": "Karimabad ki Sair: Hunza ka Dil | کریم آباد کی سیر: ہنزہ کا دل",
+ "title_ur": "کریم آباد کی سیر: ہنزہ کا دل",
+ "thumb_ur": "کریم آباد",
+ "place": "Karimabad, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Karimabad, Gilgit-Baltistan (Hunza District capital)",
+   "url": "https://en.wikipedia.org/wiki/Karimabad,_Gilgit-Baltistan"
+  },
+  {
+   "name": "Wikipedia, Baltit Fort (UNESCO tentative list 2004; restoration)",
+   "url": "https://en.wikipedia.org/wiki/Baltit_Fort"
+  },
+  {
+   "name": "Wikipedia, Altit Fort (2011 UNESCO Asia-Pacific award)",
+   "url": "https://en.wikipedia.org/wiki/Altit_Fort"
+  },
+  {
+   "name": "AKDN, Conservation and development in Gilgit-Baltistan",
+   "url": "https://the.akdn/en/where-we-work/south-asia/pakistan/conservation-and-development-in-gilgit-baltistan-pakistan"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "ہنزہ کا دل",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"snow peaks above a valley with an old fort on a slope, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "برف سے ڈھکی چوٹیاں، سیڑھی نما کھیت، اور پہاڑ کی ڈھلوان پر ایک پرانا قلعہ۔",
+       "hi": "बर्फ़ से ढकी चोटियाँ, सीढ़ी नुमा खेत, और पहाड़ की ढलान पर एक पुराना क़िला।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"terraced village on a mountainside\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ وادی ہنزہ ہے، اور اس کا مرکزی قصبہ یہاں ہے۔",
+       "hi": "यह वादी हुंज़ा है, और इसका मरकज़ी क़स्बा यहाँ है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a mountain town under snow peaks, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے کریم آباد کی سیر پر۔",
+       "hi": "आज हम चलेंगे करीमाबाद की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "36.33,74.66",
+       "کریم آباد",
+       "PAK",
+       "گلگت@35.92,74.31",
+       "التت@36.32,74.68",
+       "علی آباد@36.31,74.62"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کریم آباد گلگت بلتستان میں ضلع ہنزہ کا صدر مقام ہے۔",
+       "hi": "करीमाबाद गिलगित बल्तिस्तान में ज़िला हुंज़ा का सदर मक़ाम है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"narrow stone lanes, people seen from behind\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کی آبادی کے بارے میں ذرائع کے عدد بہت مختلف ہیں، اور سب پرانے ہیں۔ اس لیے ہم کوئی پکا عدد نہیں بتا رہے۔",
+       "hi": "इसकी आबादी के बारे में ज़राए के अदद बहुत मुख़्तलिफ़ हैं, और सब पुराने हैं। इसलिए हम कोई पक्का अदद नहीं बता रहे।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "بلتت کا قلعہ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old wooden and stone fort on a hill above a valley\", \"people\": false, \"label\": \"Baltit Fort\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کریم آباد کے اوپر بلتت قلعہ ہے، جو صدیوں تک ہنزہ کے حکمرانوں کا گھر رہا۔",
+       "hi": "करीमाबाद के ऊपर बलतित क़िला है, जो सदियों तक हुंज़ा के हुक्मरानों का घर रहा।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fort walls close up\", \"people\": false, \"stamp\": \"UNESCO tentative 2004\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار چار سے یہ قلعہ یونیسکو کی ممکنہ عالمی ورثہ کی فہرست میں ہے۔",
+       "hi": "दो हज़ार चार से यह क़िला यूनेस्को की मुमकिना आलमी विरसा की फ़ेहरिस्त में है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"restored old stone houses\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ثقافتی ٹرسٹ نے اس قلعے کی مرمت کی، اور کریم آباد کے پرانے حصے کو بھی سنبھالا۔",
+       "hi": "एक सक़ाफ़ती ट्रस्ट ने इस क़िले की मरम्मत की, और करीमाबाद के पुराने हिस्से को भी सँभाला।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "التت کا قلعہ",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fort tower on a cliff above a river\", \"people\": false, \"label\": \"Altit Fort\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "قریب ہی التت کا قلعہ ہے، جسے کئی سو سال پرانا بتایا جاتا ہے۔",
+       "hi": "क़रीब ही अलतित का क़िला है, जिसे कई सौ साल पुराना बताया जाता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fort courtyard\", \"people\": false, \"stamp\": \"2011\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار گیارہ میں اسے ثقافتی ورثہ بچانے پر یونیسکو کا ایشیا پیسفک ایوارڈ ملا۔",
+       "hi": "दो हज़ार ग्यारह में इसे सक़ाफ़ती विरसा बचाने पर यूनेस्को का एशिया पैसिफ़िक अवार्ड मिला।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "36.33,74.66",
+       "کریم آباد",
+       "PAK",
+       "گلگت@35.92,74.31",
+       "التت@36.32,74.68",
+       "علی آباد@36.31,74.62"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، گلگت کی سیر ہم پہلے کر چکے ہیں، جو یہاں سے جنوب میں ہے۔",
+       "hi": "याद रहे, गिलगित की सैर हम पहले कर चुके हैं, जो यहाँ से जुनूब में है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "سیاحوں کی منزل",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tourists seen from behind looking at mountains\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج کریم آباد پاکستان آنے والے سیاحوں کی ایک مشہور منزل ہے۔",
+       "hi": "आज करीमाबाद पाकिस्तान आने वाले सय्याहों की एक मशहूर मंज़िल है।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ کریم آباد",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"snow peaks glowing at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "برف پوش چوٹیوں کے نیچے، دو پرانے قلعوں والا قصبہ۔",
+       "hi": "बर्फ़पोश चोटियों के नीचे, दो पुराने क़िलों वाला क़स्बा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountain town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا کریم آباد۔",
+       "hi": "यह था करीमाबाद।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountain highway at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

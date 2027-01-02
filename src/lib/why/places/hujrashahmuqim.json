@@ -1,0 +1,303 @@
+{
+ "title": "Hujra Shah Muqim ki Sair: Ek Hujre ka Qasba | حجرہ شاہ مقیم کی سیر: ایک حجرے کا قصبہ",
+ "title_ur": "حجرہ شاہ مقیم کی سیر: ایک حجرے کا قصبہ",
+ "thumb_ur": "حجرہ شاہ مقیم",
+ "place": "Hujra Shah Muqim, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Hujra Shah Muqeem (shrine; gurdwara; union councils)",
+   "url": "https://en.wikipedia.org/wiki/Hujra_Shah_Muqeem"
+  },
+  {
+   "name": "CityPopulation.de, Hujra Shah Muqim (1972–2023)",
+   "url": "https://citypopulation.de/en/pakistan/punjab/okara/7240312__hujra_shāh_muqīm/"
+  },
+  {
+   "name": "Wikipedia, Dipalpur (name of Hujra Shah Muqeem)",
+   "url": "https://en.wikipedia.org/wiki/Dipalpur"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "حجرہ",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small old domed room with light through a window, morning\", \"people\": false, \"label\": \"حجرہ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "حجرہ، یعنی ایک چھوٹا کمرہ، جہاں کوئی درویش عبادت کرتا ہو۔",
+       "hi": "हुजरा, यानी एक छोटा कमरा, जहाँ कोई दरवेश इबादत करता हो।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town around an old shrine dome\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ایسے ہی حجرے کے نام پر ایک پورا قصبہ بس گیا۔",
+       "hi": "एक ऐसे ही हुजरे के नाम पर एक पूरा क़स्बा बस गया।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town among green fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے حجرہ شاہ مقیم کی سیر پر۔",
+       "hi": "आज हम चलेंगे हुजरा शाह मुक़ीम की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.74,73.82",
+       "حجرہ شاہ مقیم",
+       "PAK",
+       "دیپالپور@30.67,73.65",
+       "اوکاڑہ@30.81,73.45",
+       "رینالہ خورد@30.88,73.60"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "حجرہ شاہ مقیم پنجاب کے ضلع اوکاڑہ کا ایک قصبہ ہے، دیپالپور کے قریب۔",
+       "hi": "हुजरा शाह मुक़ीम पंजाब के ज़िले ओकाड़ा का एक क़स्बा है, दीपालपुर के क़रीब।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"95,921\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً چھیانوے ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन छियानवे हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old small town street, sepia\", \"people\": false, \"stamp\": \"1972: 16,629\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو بہتر میں یہ صرف تقریباً ساڑھے سولہ ہزار تھی۔",
+       "hi": "उन्नीस सौ बहत्तर में यह सिर्फ़ तक़रीबन साढ़े सोलह हज़ार थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.74,73.82",
+       "حجرہ شاہ مقیم",
+       "PAK",
+       "دیپالپور@30.67,73.65",
+       "اوکاڑہ@30.81,73.45",
+       "رینالہ خورد@30.88,73.60"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ قصبہ تین یونین کونسلوں میں بٹا ہوا ہے۔",
+       "hi": "यह क़स्बा तीन यूनियन काउंसिलों में बंटा हुआ है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "مزار اور گوردوارہ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"shrine courtyard with green domes, people seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں ایک صوفی مزار ہے، جہاں کئی صوفی بزرگ اور ان کے خاندان کے لوگ دفن ہیں۔",
+       "hi": "यहाँ एक सूफ़ी मज़ार है, जहाँ कई सूफ़ी बुज़ुर्ग और उनके ख़ानदान के लोग दफ़्न हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old manuscript, sepia\", \"people\": false, \"label\": \"شاہ مقیم\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے کے مطابق اس قصبے کا نام شاہ مقیم سے پڑا، جنہوں نے اپنے دادا کا کام آگے بڑھایا۔",
+       "hi": "एक ज़रिये के मुताबिक़ इस क़स्बे का नाम शाह मुक़ीम से पड़ा, जिन्होंने अपने दादा का काम आगे बढ़ाया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old gurdwara building with small domes\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی قصبے میں ایک تاریخی گوردوارہ بھی ہے۔",
+       "hi": "इसी क़स्बे में एक तारीख़ी गुरुद्वारा भी है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.74,73.82",
+       "حجرہ شاہ مقیم",
+       "PAK",
+       "دیپالپور@30.67,73.65",
+       "اوکاڑہ@30.81,73.45",
+       "رینالہ خورد@30.88,73.60"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، قریب کے شہر دیپالپور کی سیر ہم پہلے کر چکے ہیں۔ دو ہزار سال پرانا شہر۔",
+       "hi": "याद रहे, क़रीब के शहर दीपालपुर की सैर हम पहले कर चुके हैं। दो हज़ार साल पुराना शहर।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کھیتوں کا علاقہ",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"maize field with farmers seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آس پاس کے کھیتوں میں گندم، چاول اور مکئی اگتی ہے۔",
+       "hi": "आस पास के खेतों में गेहूँ, चावल और मक्का उगती है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"colourful fair stalls, people seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "عرس کے دنوں میں دور دور سے لوگ یہاں آتے ہیں، اور بازار میں میلہ لگتا ہے۔",
+       "hi": "उर्स के दिनों में दूर दूर से लोग यहाँ आते हैं, और बाज़ार में मेला लगता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ حجرہ شاہ مقیم",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"shrine dome at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک چھوٹے سے حجرے سے شروع ہونے والا قصبہ۔",
+       "hi": "एक छोटे से हुजरे से शुरू होने वाला क़स्बा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا حجرہ شاہ مقیم۔",
+       "hi": "यह था हुजरा शाह मुक़ीम।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

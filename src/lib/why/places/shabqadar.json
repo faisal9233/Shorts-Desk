@@ -1,0 +1,301 @@
+{
+ "title": "Shabqadar ki Sair: Shankargarh ka Qila | شبقدر کی سیر: شنکر گڑھ کا قلعہ",
+ "title_ur": "شبقدر کی سیر: شنکر گڑھ کا قلعہ",
+ "thumb_ur": "شبقدر",
+ "place": "Shabqadar, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Shabqadar (fort 1837; 1916 air power; 2023: 102,340)",
+   "url": "https://en.wikipedia.org/wiki/Shabqadar"
+  },
+  {
+   "name": "Dawn, The weeping willows of Shabqadar",
+   "url": "https://dawn.com/news/1572914"
+  },
+  {
+   "name": "Daily Times, Shankargarh-Shabqadar: a historical city",
+   "url": "https://dailytimes.com.pk/151508/shankargarh-shabqadar-historical-city-lost-identity/"
+  },
+  {
+   "name": "Wikipedia, Shabqadar Tehsil (2023: 440,524)",
+   "url": "https://en.wikipedia.org/wiki/Shabqadar_Tehsil"
+  },
+  {
+   "name": "FIBIS, Shabqadar Fort",
+   "url": "https://wiki.fibis.org/w/Shabqadar_Fort"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "شنکر گڑھ کا قلعہ",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old frontier fort with thick walls at the foot of brown hills, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پشاور کے شمال میں، پہاڑوں کے دامن پر، ایک پرانا قلعہ کھڑا ہے۔",
+       "hi": "पेशावर के शुमाल में, पहाड़ों के दामन पर, एक पुराना क़िला खड़ा है।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fort gate with old wooden doors, close up\", \"people\": false, \"label\": \"شنکر گڑھ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جب یہ بنا، تو اس کا نام شنکر گڑھ تھا۔",
+       "hi": "जब यह बना, तो इसका नाम शंकरगढ़ था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town near hills with a fort, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے شبقدر کی سیر پر۔",
+       "hi": "आज हम चलेंगे शबक़दर की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.22,71.55",
+       "شبقدر",
+       "PAK",
+       "پشاور@34.01,71.58",
+       "چارسدہ@34.15,71.73",
+       "مردان@34.20,72.04"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شبقدر خیبر پختونخوا کے ضلع چارسدہ کی ایک تحصیل اور شہر ہے، مہمند کے پہاڑوں کے قریب۔",
+       "hi": "शबक़दर ख़ैबर पख़्तूनख़्वा के ज़िले चारसद्दा की एक तहसील और शहर है, मोहमंद के पहाड़ों के क़रीब।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"102,340\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ دو ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख दो हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among green fields, aerial\", \"people\": false, \"stamp\": \"440,524\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پوری تحصیل کی آبادی تقریباً چار لاکھ چالیس ہزار۔",
+       "hi": "और पूरी तहसील की आबादी तक़रीबन चार लाख चालीस हज़ार।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient mound among fields\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، چارسدہ کی سیر ہم پہلے کر چکے ہیں۔ گندھارا کا پرانا دارالحکومت۔",
+       "hi": "याद रहे, चारसद्दा की सैर हम पहले कर चुके हैं। गंधारा का पुराना दारुल हुकूमत।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "قلعے کی کہانی",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"sikh era fort walls, painting style\", \"people\": false, \"stamp\": \"1837\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ قلعہ عام طور پر اٹھارہ سو سینتیس کا بتایا جاتا ہے، سکھ دور میں پشاور کے گرد بنے قلعوں میں سے ایک۔",
+       "hi": "यह क़िला आम तौर पर अठारह सौ सैंतीस का बताया जाता है, सिख दौर में पेशावर के गिर्द बने क़िलों में से एक।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"colonial soldiers' barracks inside a fort, sepia\", \"people\": false, \"stamp\": \"1849 · 1851\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اٹھارہ سو انچاس میں انگریز آئے، اور اٹھارہ سو اکاون میں انہوں نے قلعہ دوبارہ تعمیر کیا۔",
+       "hi": "अठारह सौ उनचास में अंग्रेज़ आए, और अठारह सौ इक्यावन में उन्होंने क़िला दोबारा तामीर किया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"early biplane flying over brown hills, sepia\", \"people\": false, \"stamp\": \"15 Nov 1916\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پندرہ نومبر انیس سو سولہ کو یہاں ایک سرحدی جھڑپ میں، اس خطے میں پہلی بار انگریزوں نے ہوائی جہاز استعمال کیے۔",
+       "hi": "पंद्रह नवंबर उन्नीस सौ सोलह को यहाँ एक सरहदी झड़प में, इस ख़ित्ते में पहली बार अंग्रेज़ों ने हवाई जहाज़ इस्तेमाल किए।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fort courtyard with old trees\", \"people\": false, \"stamp\": \"1921–22\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو اکیس بائیس سے یہ قلعہ فرنٹیئر کانسٹیبلری کا مرکز ہے، اور آج بھی استعمال میں ہے۔",
+       "hi": "उन्नीस सौ इक्कीस बाईस से यह क़िला फ़्रंटियर कॉन्स्टेबुलरी का मरकज़ है, और आज भी इस्तेमाल में है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "بید مجنوں کے درخت",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"weeping willow trees inside an old fort courtyard, soft light\", \"people\": false, \"label\": \"Weeping willows\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ڈان کی ایک رپورٹ میں قلعے کے اندر لگے بید مجنوں کے پرانے درختوں کا ذکر ہے، جو اس جگہ کو ایک خاص خوبصورتی دیتے ہیں۔",
+       "hi": "डॉन की एक रिपोर्ट में क़िले के अंदर लगे बेद ए मजनूँ के पुराने दरख़्तों का ज़िक्र है, जो इस जगह को एक ख़ास ख़ूबसूरती देते हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"sugarcane fields near hills\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "قلعے کے باہر شہر کا بازار ہے، اور آس پاس کے کھیتوں میں گنا اور گندم اگتی ہے۔",
+       "hi": "क़िले के बाहर शहर का बाज़ार है, और आस पास के खेतों में गन्ना और गेहूँ उगती है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ شبقدر",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fort at sunset with hills\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جس کا قلعہ تقریباً دو سو سال سے پہاڑوں کی طرف دیکھ رہا ہے۔",
+       "hi": "एक शहर जिसका क़िला तक़रीबन दो सौ साल से पहाड़ों की तरफ़ देख रहा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا شبقدر۔",
+       "hi": "यह था शबक़दर।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

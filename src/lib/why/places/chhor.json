@@ -1,0 +1,275 @@
+{
+ "title": "Chhor ki Sair: Registan ke Kinare | چھور کی سیر: ریگستان کے کنارے",
+ "title_ur": "چھور کی سیر: ریگستان کے کنارے",
+ "thumb_ur": "چھور",
+ "place": "Chhor, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "CityPopulation.de, Chhor (2023)",
+   "url": "https://www.citypopulation.de/en/pakistan/sindh/umerkot/8280401__chhor_old"
+  },
+  {
+   "name": "Wikipedia, Chhor, Sindh (1998–2023)",
+   "url": "https://en.wikipedia.org/wiki/Chhor,_Sindh"
+  },
+  {
+   "name": "Wikipedia, Umerkot District (2023: 1,159,831)",
+   "url": "https://en.wikipedia.org/wiki/Umerkot_District"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "ریگستان کے کنارے",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fields fading into sand dunes, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سندھ کے کھیت آہستہ آہستہ ریت میں بدلتے ہیں، اور سامنے تھر کے ٹیلے نظر آنے لگتے ہیں۔",
+       "hi": "सिंध के खेत आहिस्ता आहिस्ता रेत में बदलते हैं, और सामने थर के टीले नज़र आने लगते हैं।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small desert town with low houses\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی کنارے پر ایک چھوٹا سا قصبہ ہے۔",
+       "hi": "इसी किनारे पर एक छोटा सा क़स्बा है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a desert edge town, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے چھور کی سیر پر۔",
+       "hi": "आज हम चलेंगे छोर की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "25.51,69.78",
+       "چھور",
+       "PAK",
+       "عمرکوٹ@25.36,69.74",
+       "کنری@25.18,69.57",
+       "مٹھی@24.74,69.80"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "چھور سندھ کے ضلع عمرکوٹ کا ایک قصبہ ہے۔",
+       "hi": "छोर सिंध के ज़िले उमरकोट का एक क़स्बा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small town bazaar, people seen from far\", \"people\": true, \"stamp\": \"21,178\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً اکیس ہزار دو سو تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन इक्कीस हज़ार दो सौ थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "25.51,69.78",
+       "چھور",
+       "PAK",
+       "عمرکوٹ@25.36,69.74",
+       "کنری@25.18,69.57",
+       "مٹھی@24.74,69.80"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو اٹھانوے میں یہ تقریباً چودہ ہزار تھی، اور دو ہزار سترہ میں تقریباً بیس ہزار۔",
+       "hi": "उन्नीस सौ अट्ठानवे में यह तक़रीबन चौदह हज़ार थी, और दो हज़ार सत्रह में तक़रीबन बीस हज़ार।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "عمرکوٹ کا ضلع",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages on the desert edge, aerial\", \"people\": false, \"stamp\": \"1,159,831\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ضلع عمرکوٹ کی آبادی دو ہزار تئیس میں تقریباً ساڑھے گیارہ لاکھ تھی۔",
+       "hi": "ज़िला उमरकोट की आबादी दो हज़ार तेईस में तक़रीबन साढ़े ग्यारह लाख थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"colorful market stalls, people seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ ضلع اپنی ملی جلی آبادی کے لیے جانا جاتا ہے، جہاں مختلف مذاہب اور برادریوں کے لوگ ساتھ رہتے ہیں۔",
+       "hi": "यह ज़िला अपनी मिली जुली आबादी के लिए जाना जाता है, जहाँ मुख़्तलिफ़ मज़ाहिब और बिरादरियों के लोग साथ रहते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "25.51,69.78",
+       "چھور",
+       "PAK",
+       "عمرکوٹ@25.36,69.74",
+       "کنری@25.18,69.57",
+       "مٹھی@24.74,69.80"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، عمرکوٹ، کنری اور مٹھی کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, उमरकोट, कुनरी और मिट्ठी की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ریت کی زندگی",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"camels walking on dunes, seen from far\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں سے آگے ریگستان کی زندگی شروع ہوتی ہے، جہاں اونٹ، بکریاں اور بارش کی فصلیں اہم ہیں۔",
+       "hi": "यहाँ से आगे रेगिस्तान की ज़िंदगी शुरू होती है, जहाँ ऊँट, बकरियाँ और बारिश की फ़सलें अहम हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"quiet sandy lane\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سچ یہ ہے کہ اس قصبے کی پرانی تاریخ کا پکا ذریعہ ہمیں نہیں ملا۔",
+       "hi": "सच यह है कि इस क़स्बे की पुरानी तारीख़ का पक्का ज़रिया हमें नहीं मिला।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ چھور",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dunes at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کھیتوں اور ریگستان کی سرحد پر ایک قصبہ۔",
+       "hi": "खेतों और रेगिस्तान की सरहद पर एक क़स्बा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا چھور۔",
+       "hi": "यह था छोर।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"desert road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

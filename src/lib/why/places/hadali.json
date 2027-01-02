@@ -1,0 +1,275 @@
+{
+ "title": "Hadali ki Sair: Khushab ke Khet | ہڈالی کی سیر: خوشاب کے کھیت",
+ "title_ur": "ہڈالی کی سیر: خوشاب کے کھیت",
+ "thumb_ur": "ہڈالی",
+ "place": "Hadali, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, List of towns in Punjab, Pakistan by population (Hadali 2017/2023)",
+   "url": "https://en.wikipedia.org/wiki/List_of_towns_in_Punjab,_Pakistan_by_population"
+  },
+  {
+   "name": "Wikipedia, Hadali (union councils; British period)",
+   "url": "https://en.wikipedia.org/wiki/Hadali"
+  },
+  {
+   "name": "WordDisk, Hadali (Rajputs; crops)",
+   "url": "https://worddisk.com/wiki/Hadali"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "جہلم کے کنارے",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"flat farmland with distant low hills, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ضلع خوشاب کے میدان۔ ایک طرف دریائے جہلم، دوسری طرف دور نمک کے پہاڑ۔",
+       "hi": "ज़िला ख़ुशाब के मैदान। एक तरफ़ दरियाए जेहलम, दूसरी तरफ़ दूर नमक के पहाड़।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small town among sugarcane fields\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ان کھیتوں کے بیچ ایک قصبہ ہے۔",
+       "hi": "इन खेतों के बीच एक क़स्बा है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town among green fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے ہڈالی کی سیر پر۔",
+       "hi": "आज हम चलेंगे हडाली की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.30,72.19",
+       "ہڈالی",
+       "PAK",
+       "خوشاب@32.30,72.35",
+       "جوہرآباد@32.29,72.43",
+       "سرگودھا@32.08,72.67"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ہڈالی پنجاب کے ضلع خوشاب کا ایک قصبہ ہے، جو دو یونین کونسلوں میں بٹا ہے۔",
+       "hi": "हडाली पंजाब के ज़िले ख़ुशाब का एक क़स्बा है, जो दो यूनियन काउंसिलों में बंटा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy small bazaar, people seen from far\", \"people\": true, \"stamp\": \"45,302\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً پینتالیس ہزار تین سو تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन पैंतालीस हज़ार तीन सौ थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.30,72.19",
+       "ہڈالی",
+       "PAK",
+       "خوشاب@32.30,72.35",
+       "جوہرآباد@32.29,72.43",
+       "سرگودھا@32.08,72.67"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دلچسپ بات یہ ہے کہ دو ہزار سترہ میں یہ تقریباً ساڑھے تریپن ہزار گنی گئی تھی۔ یعنی گنتی میں کمی آئی۔",
+       "hi": "दिलचस्प बात यह है कि दो हज़ार सत्रह में यह तक़रीबन साढ़े तिरपन हज़ार गिनी गई थी। यानी गिनती में कमी आई।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خوشاب کا علاقہ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old village houses with wooden doors\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے کے مطابق یہاں کے کچھ پرانے خاندان ہندوستان سے آ کر بسنے والے راجپوت ہیں۔",
+       "hi": "एक ज़रिये के मुताबिक़ यहाँ के कुछ पुराने ख़ानदान हिंदुस्तान से आ कर बसने वाले राजपूत हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old colonial road with a canal, sepia\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انگریز دور میں اس پورے علاقے کی آبادی اور اہمیت بڑھی۔",
+       "hi": "अंग्रेज़ दौर में इस पूरे इलाक़े की आबादी और अहमियत बढ़ी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.30,72.19",
+       "ہڈالی",
+       "PAK",
+       "خوشاب@32.30,72.35",
+       "جوہرآباد@32.29,72.43",
+       "سرگودھا@32.08,72.67"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، خوشاب اور جوہرآباد کی طرف کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, ख़ुशाब और जौहराबाद की तरफ़ की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "گنا، گندم اور چاول",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"sugarcane harvest, farmers seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ہڈالی کی زندگی کھیتی سے چلتی ہے۔ یہاں کی بڑی فصلیں گنا، گندم اور چاول ہیں۔",
+       "hi": "हडाली की ज़िंदगी खेती से चलती है। यहाँ की बड़ी फ़सलें गन्ना, गेहूँ और चावल हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"line of tractor trolleys loaded with sugarcane\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گنے کے موسم میں ٹرالیاں قطار میں ملوں کی طرف جاتی ہیں۔",
+       "hi": "गन्ने के मौसम में ट्रालियाँ क़तार में मिलों की तरफ़ जाती हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ ہڈالی",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fields at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک قصبہ جو اپنے کھیتوں اور اپنے لوگوں سے پہچانا جاتا ہے۔",
+       "hi": "एक क़स्बा जो अपने खेतों और अपने लोगों से पहचाना जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا ہڈالی۔",
+       "hi": "यह था हडाली।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

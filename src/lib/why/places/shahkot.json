@@ -1,0 +1,344 @@
+{
+ "title": "Shahkot ki Sair: Sufi ka Naam | شاہکوٹ کی سیر: صوفی کا نام",
+ "title_ur": "شاہکوٹ کی سیر: صوفی کا نام",
+ "thumb_ur": "شاہکوٹ",
+ "place": "Shahkot, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Shah Kot Tehsil",
+   "url": "https://en.wikipedia.org/wiki/Shah_Kot_Tehsil"
+  },
+  {
+   "name": "CityPopulation.de, Shahkot (2017: 73,491; 2023: 89,638)",
+   "url": "https://citypopulation.de/en/pakistan/punjab/nankana_sahib/7360302__shāhkot/"
+  },
+  {
+   "name": "CityPopulation.de, Nankana Sahib (Shahkot Tehsil 2023: 299,815)",
+   "url": "https://citypopulation.de/en/pakistan/punjab/736__nankana_sahib"
+  },
+  {
+   "name": "Wikipedia, Nankana Sahib District (2005)",
+   "url": "https://en.wikipedia.org/wiki/Nankana_Sahib_District"
+  },
+  {
+   "name": "Graana, Shahkot town: a complete lowdown (Terrath Garh; Murad Shah; 1960; hill park)",
+   "url": "https://graana.com/blog/shahkot-town-a-complete-lowdown"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "پرانا نام",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old village with mud walls and a small fort, painting style\", \"people\": false, \"label\": \"تیرتھ گڑھ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ چودھویں صدی میں اس جگہ کا نام کچھ اور تھا، تیرتھ گڑھ۔",
+       "hi": "कहा जाता है कि चौदहवीं सदी में इस जगह का नाम कुछ और था, तीरथ गढ़।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small rural sufi shrine with a green dome at dusk\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر یہ نام بدلا، اور ایک صوفی بزرگ کی نسبت سے نیا نام پڑا۔",
+       "hi": "फिर यह नाम बदला, और एक सूफ़ी बुज़ुर्ग की निस्बत से नया नाम पड़ा।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a small town among fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے شاہکوٹ کی سیر پر۔",
+       "hi": "आज हम चलेंगे शाहकोट की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.57,73.48",
+       "شاہکوٹ",
+       "PAK",
+       "ننکانہ صاحب@31.45,73.71",
+       "فیصل آباد@31.42,73.08",
+       "سانگلہ ہل@31.71,73.38"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شاہکوٹ پنجاب کے ضلع ننکانہ صاحب کی ایک تحصیل اور قصبہ ہے۔",
+       "hi": "शाहकोट पंजाब के ज़िले ननकाना साहिब की एक तहसील और क़स्बा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town bazaar with shops and rickshaws, people seen from far\", \"people\": true, \"stamp\": \"89,638\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں قصبے کی آبادی تقریباً نواسی ہزار چھ سو تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में क़स्बे की आबादी तक़रीबन नवासी हज़ार छह सौ थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.57,73.48",
+       "شاہکوٹ",
+       "PAK",
+       "ننکانہ صاحب@31.45,73.71",
+       "فیصل آباد@31.42,73.08",
+       "سانگلہ ہل@31.71,73.38"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سترہ میں یہ تقریباً تہتر ہزار پانچ سو تھی۔",
+       "hi": "दो हज़ार सत्रह में यह तक़रीबन तिहत्तर हज़ार पाँच सौ थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among wheat fields, aerial\", \"people\": false, \"stamp\": \"299,815\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پوری تحصیل کی آبادی تقریباً تین لاکھ ہے۔",
+       "hi": "और पूरी तहसील की आबादी तक़रीबन तीन लाख है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.57,73.48",
+       "شاہکوٹ",
+       "PAK",
+       "ننکانہ صاحب@31.45,73.71",
+       "فیصل آباد@31.42,73.08",
+       "سانگلہ ہل@31.71,73.38"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ننکانہ صاحب ضلع دو ہزار پانچ میں شیخوپورہ سے الگ کر کے بنایا گیا تھا۔",
+       "hi": "ननकाना साहिब ज़िला दो हज़ार पाँच में शेख़ूपुरा से अलग कर के बनाया गया था।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "صوفی کا نام",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"people seen from far visiting a sufi shrine courtyard\", \"people\": true, \"label\": \"شاہ + کوٹ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے کے مطابق شاہکوٹ کا نام مشہور صوفی بزرگ مراد شاہ کے نام پر رکھا گیا۔",
+       "hi": "एक ज़रिये के मुताबिक़ शाहकोट का नाम मशहूर सूफ़ी बुज़ुर्ग मुराद शाह के नाम पर रखा गया।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old brick fort wall with a wooden gate, close up\", \"people\": false, \"label\": \"کوٹ = قلعہ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کوٹ کا مطلب ہے قلعہ یا قلعہ بند بستی۔ پنجاب میں بہت سے شہروں کے نام میں یہ لفظ آتا ہے۔",
+       "hi": "कोट का मतलब है क़िला या क़िलाबंद बस्ती। पंजाब में बहुत से शहरों के नाम में यह लफ़्ज़ आता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old municipal office building, sepia look\", \"people\": false, \"stamp\": \"1960\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو ساٹھ میں شاہکوٹ کو ٹاؤن کمیٹی کا درجہ ملا۔",
+       "hi": "उन्नीस सौ साठ में शाहकोट को टाउन कमेटी का दर्जा मिला।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small rocky hill with a park and walking path, afternoon\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج یہاں ایک پہاڑی پارک بھی ہے، جسے ایک تھیم پارک میں بدلنے کا منصوبہ ہے۔",
+       "hi": "आज यहाँ एक पहाड़ी पार्क भी है, जिसे एक थीम पार्क में बदलने का मंसूबा है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کھیتوں کے بیچ",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.57,73.48",
+       "شاہکوٹ",
+       "PAK",
+       "ننکانہ صاحب@31.45,73.71",
+       "فیصل آباد@31.42,73.08",
+       "سانگلہ ہل@31.71,73.38"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شاہکوٹ ننکانہ صاحب اور فیصل آباد کے بیچ کا علاقہ ہے، جہاں زمین زرخیز اور کھیت ہرے بھرے ہیں۔",
+       "hi": "शाहकोट ननकाना साहिब और फ़ैसलाबाद के बीच का इलाक़ा है, जहाँ ज़मीन ज़रख़ेज़ और खेत हरे भरे हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"farmer seen from far driving a tractor in a field at dawn\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کے لوگ زیادہ تر کھیتی باڑی اور چھوٹے کاروبار سے روزی کماتے ہیں۔",
+       "hi": "यहाँ के लोग ज़्यादा तर खेती बाड़ी और छोटे कारोबार से रोज़ी कमाते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"new shops and houses on a town road\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "قصبے کی آبادی ہر سال بڑھ رہی ہے، اور یہ ایک چھوٹے شہر کی شکل لے رہا ہے۔",
+       "hi": "क़स्बे की आबादी हर साल बढ़ रही है, और यह एक छोटे शहर की शक्ल ले रहा है।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ شاہکوٹ",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fields at sunset with a shrine dome in the distance\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک قصبہ جس کا نام ایک صوفی سے جڑا ہے، اور جس کی جڑیں صدیوں پرانی ہیں۔",
+       "hi": "एक क़स्बा जिसका नाम एक सूफ़ी से जुड़ा है, और जिसकी जड़ें सदियों पुरानी हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا شاہکوٹ۔",
+       "hi": "यह था शाहकोट।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

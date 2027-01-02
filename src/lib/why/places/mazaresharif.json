@@ -1,0 +1,266 @@
+{
+ "title": "Mazar-e-Sharif ki Sair: Neeli Masjid ka Shehar | مزار شریف کی سیر: نیلی مسجد کا شہر",
+ "title_ur": "مزار شریف کی سیر: نیلی مسجد کا شہر",
+ "thumb_ur": "مزار شریف",
+ "place": "Mazar-e Sharif, Afghanistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Mazar-i-Sharif (Balkh capital; name; Nowruz; Hairatan bridge)",
+   "url": "https://en.wikipedia.org/wiki/Mazar-i-Sharif"
+  },
+  {
+   "name": "Wikipedia, Blue Mosque, Mazar-i-Sharif (15th century; white pigeons)",
+   "url": "https://en.wikipedia.org/wiki/Blue_Mosque,_Mazar-i-Sharif"
+  },
+  {
+   "name": "Wikipedia, Afghanistan–Uzbekistan Friendship Bridge (Hairatan)",
+   "url": "https://en.wikipedia.org/wiki/Afghanistan%E2%80%93Uzbekistan_Friendship_Bridge"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "نیلی مسجد کا شہر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"white pigeons flying over a courtyard of a blue tiled mosque\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "نیلی ٹائلوں کی ایک عمارت، اور اس کے صحن میں سینکڑوں سفید کبوتر۔",
+       "hi": "नीली टाइलों की एक इमारत, और उसके सहन में सैकड़ों सफ़ेद कबूतर।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"blue domes above city rooftops, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ شہر اسی عمارت کے گرد بسا ہے۔",
+       "hi": "यह शहर इसी इमारत के गिर्द बसा है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a flat city with a blue mosque in the center, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے مزار شریف کی سیر پر۔",
+       "hi": "आज हम चलेंगे मज़ार-ए-शरीफ़ की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "36.70,67.11",
+       "مزار شریف",
+       "AFG",
+       "بلخ@36.76,66.90",
+       "حیرتان@37.22,67.42",
+       "کابل@34.53,69.17"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مزار شریف افغانستان کے شمال میں صوبہ بلخ کا صدر مقام ہے۔",
+       "hi": "मज़ार-ए-शरीफ़ अफ़ग़ानिस्तान के उत्तर में सूबा बल्ख़ का सदर मक़ाम है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"wide street with traffic, people seen from behind\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ ملک کے بڑے شہروں میں سے ایک ہے۔ آبادی کے پکے اعداد نہیں ملتے۔",
+       "hi": "यह मुल्क के बड़े शहरों में से एक है। आबादी के पक्के अदद नहीं मिलते।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "روضہ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"blue tiled shrine entrance, close-up of tile patterns\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر کا نام ہی اس کی پہچان ہے: مزار شریف، یعنی ایک مقدس مزار۔",
+       "hi": "शहर का नाम ही उसकी पहचान है: मज़ार-ए-शरीफ़, यानी एक मुक़द्दस मज़ार।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"blue mosque at golden hour, wide shot\", \"people\": false, \"label\": \"Blue Mosque\", \"stamp\": \"15th century\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ نیلی مسجد پندرہویں صدی میں بنی، اور بعد میں کئی بار سنواری گئی۔",
+       "hi": "यह नीली मस्जिद पंद्रहवीं सदी में बनी, और बाद में कई बार सँवारी गई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"flock of white pigeons on marble paving\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کے صحن کے سفید کبوتر بہت مشہور ہیں۔",
+       "hi": "इसके सहन के सफ़ेद कबूतर बहुत मशहूर हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "نوروز",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"crowd at a spring festival seen from far behind, flags\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں نوروز، یعنی بہار کا نیا سال، بڑے میلے کے ساتھ منایا جاتا ہے۔",
+       "hi": "यहाँ नौरोज़, यानी बहार का नया साल, बड़े मेले के साथ मनाया जाता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"field of wild red tulips on green hills\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آس پاس کے میدانوں میں بہار میں سرخ گل لالہ کھلتے ہیں۔",
+       "hi": "आस पास के मैदानों में बहार में सुर्ख़ गुल-ए-लाला खिलते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "دریا کی سرحد",
+   "mood": "suspense",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "36.70,67.11",
+       "مزار شریف",
+       "AFG",
+       "بلخ@36.76,66.90",
+       "حیرتان@37.22,67.42",
+       "کابل@34.53,69.17"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شمال میں دریائے آمو کے پار ازبکستان ہے، اور حیرتان میں دونوں کو ایک پل ملاتا ہے۔",
+       "hi": "उत्तर में दरिया-ए-आमू के पार उज़्बेकिस्तान है, और हैरतान में दोनों को एक पुल मिलाता है।",
+       "hit": true
+      },
+      {
+       "ur": "اور مغرب میں قدیم شہر بلخ ہے، جس کی سیر ہم جلد کریں گے۔",
+       "hi": "और मग़रिब में क़दीम शहर बल्ख़ है, जिसकी सैर हम जल्द करेंगे।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ مزار شریف",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"blue mosque at dusk with pigeons\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "نیلی ٹائلیں، سفید کبوتر، اور سرخ گل لالہ۔",
+       "hi": "नीली टाइलें, सफ़ेद कबूतर, और सुर्ख़ गुल-ए-लाला।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"city at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا مزار شریف۔",
+       "hi": "यह था मज़ार-ए-शरीफ़।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

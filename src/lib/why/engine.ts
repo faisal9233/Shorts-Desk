@@ -4,11 +4,11 @@ import type { StepStatus } from "@/lib/studio/agents";
 import { openStudioDb, type StudioDb } from "@/lib/studio/db";
 import { dayKey, type LaptopRun } from "@/lib/studio/engine";
 import type { VideoMeta } from "@/lib/studio/content";
-import { WHY_TOPICS, whyEpisodeFor, whyTopicByNo, writtenScripts, type WhyEpisode, type WhyTopic } from "./catalog";
+import { nextWrittenEpisode, WHY_TOPICS, whyEpisodeFor, whyTopicByNo, writtenScripts, type WhyEpisode, type WhyTopic } from "./catalog";
 import { whyMeta, withPhotoCredits } from "./meta";
 
 /**
- * Everyday Why's daily work. It mirrors the kids studio (one video a day, made on the laptop, uploaded to
+ * Dunya Ki Sair's daily work. It mirrors the kids studio (one video a day, made on the laptop, uploaded to
  * YouTube and Facebook) but keeps its own database, its own topics and one extra rule: a finished video
  * waits for the owner's OK until the owner turns on automatic publishing.
  */
@@ -25,8 +25,8 @@ export const WHY_AGENTS: readonly WhyAgent[] = [
   { id: "animation", name: "Animation Agent", role: "Draws the diagrams and Urdu captions and renders 1920x1080.", minutes: 45 },
   { id: "quality", name: "Quality Agent", role: "Checks length (8+ minutes), sound level and picture; cuts the Short.", minutes: 3 },
   { id: "review", name: "Owner Review", role: "Waits for your OK before the upload, until auto-publish is on.", minutes: 1 },
-  { id: "youtube", name: "YouTube Agent", role: "Uploads to the Everyday Why channel (not made for kids).", minutes: 5 },
-  { id: "facebook", name: "Facebook Agent", role: "Posts the video on the Everyday Why page.", minutes: 5 },
+  { id: "youtube", name: "YouTube Agent", role: "Uploads to the Dunya Ki Sair channel (not made for kids).", minutes: 5 },
+  { id: "facebook", name: "Facebook Agent", role: "Posts the video on the Dunya Ki Sair page.", minutes: 5 },
   { id: "marketing", name: "Marketing Agent", role: "Adds the playlist, the Short and the real chapters.", minutes: 5 },
 ];
 const BY_ID = new Map(WHY_AGENTS.map((agent) => [agent.id, agent]));
@@ -50,10 +50,34 @@ export function whyDbPath(root = process.cwd()) {
   return process.env.SHORTS_WHY_DB || join(root, "data", "why-studio.sqlite");
 }
 
+/** The topic list's numbering. 2: Pakpattan became #1, so every earlier topic moved one place down. */
+const TOPIC_ORDER = "2";
+
 export function openWhyDb(file = whyDbPath()) {
   const db = openStudioDb(file);
   db.exec("CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY, value TEXT NOT NULL);");
+  renumberTopics(db);
   return db;
+}
+
+/** Keeps saved runs on the same city when the topic list is renumbered (order 1 → 2: every number + 1). */
+function renumberTopics(db: StudioDb) {
+  const row = db.prepare("SELECT value FROM settings WHERE key = 'topic_order'").get() as { value: string } | undefined;
+  if (row?.value === TOPIC_ORDER) return;
+  const saved = (db.prepare("SELECT COUNT(*) AS n FROM runs").get() as { n: number }).n + (db.prepare("SELECT COUNT(*) AS n FROM topic_progress").get() as { n: number }).n;
+  db.exec("BEGIN");
+  try {
+    if (saved > 0 && !row) {
+      db.exec("UPDATE runs SET topic_no = topic_no + 1");
+      db.exec("UPDATE topic_progress SET topic_no = -(topic_no + 1)");
+      db.exec("UPDATE topic_progress SET topic_no = -topic_no");
+    }
+    db.prepare("INSERT INTO settings (key, value) VALUES ('topic_order', ?) ON CONFLICT(key) DO UPDATE SET value = excluded.value").run(TOPIC_ORDER);
+    db.exec("COMMIT");
+  } catch (error) {
+    db.exec("ROLLBACK");
+    throw error;
+  }
 }
 
 export function withWhy<T>(work: (db: StudioDb) => T): T {
@@ -184,12 +208,12 @@ function setTopic(db: StudioDb, no: number, status: "in_progress" | "done", runI
 export function startWhyToday(db: StudioDb, env: WhyEnv, now = new Date()): { run: WhyRun | null; duplicate: boolean; message: string } {
   const key = dayKey(now);
   const existing = whyRunForDay(db, key);
-  if (existing) return { run: existing, duplicate: true, message: "Everyday Why: today's video is already in progress." };
+  if (existing) return { run: existing, duplicate: true, message: "Dunya Ki Sair: today's video is already in progress." };
   const topic = nextWhyTopic(db);
-  if (!topic) return { run: null, duplicate: false, message: "Everyday Why: every topic is finished. Add more topics." };
+  if (!topic) return { run: null, duplicate: false, message: "Dunya Ki Sair: every topic is finished. Add more topics." };
   const episode = whyEpisodeFor(topic.no);
   if (!episode) {
-    return { run: null, duplicate: false, message: `Everyday Why: topic #${topic.no} (${topic.title}) has no written script yet, so no video was started. Ask for the next scripts.` };
+    return { run: null, duplicate: false, message: `Dunya Ki Sair: topic #${topic.no} (${topic.title}) has no written script yet, so no video was started. Ask for the next scripts.` };
   }
   const id = randomUUID();
   db.prepare("INSERT INTO runs (id, day_key, topic_no, status, started_at) VALUES (?, ?, ?, 'working', ?)").run(id, key, topic.no, now.toISOString());
@@ -204,15 +228,16 @@ export function startWhyToday(db: StudioDb, env: WhyEnv, now = new Date()): { ru
   setStep(db, id, "voice", "waiting", env.workerOnline ? "Queued for the laptop." : "Waiting for the laptop to come online.", now);
   setStep(db, id, "review", "waiting", autoPublish(db) ? "Automatic publishing is on." : "After the quality check, the video waits for your OK.", now);
   writeWhyReport(db, id);
-  return { run: getWhyRun(db, id), duplicate: false, message: `Everyday Why: started #${topic.no} ${topic.title}.` };
+  return { run: getWhyRun(db, id), duplicate: false, message: `Dunya Ki Sair: started #${topic.no} ${topic.title}.` };
 }
 
-export type WhyJob = { runId: string; day: string; topic: WhyTopic; episode: WhyEpisode; meta?: VideoMeta };
+export type WhyJob = { runId: string; day: string; topic: WhyTopic; episode: WhyEpisode; meta?: VideoMeta; next?: { ur: string; hi: string } };
 
 function jobFor(run: WhyRun): WhyJob | null {
   const topic = whyTopicByNo(run.topicNo);
   const episode = whyEpisodeFor(run.topicNo);
-  return topic && episode ? { runId: run.id, day: run.dayKey, topic, episode, meta: run.output.meta } : null;
+  const next = nextWrittenEpisode(run.topicNo)?.name;
+  return topic && episode ? { runId: run.id, day: run.dayKey, topic, episode, meta: run.output.meta, ...(next ? { next } : {}) } : null;
 }
 
 export function claimWhyJob(db: StudioDb, now = new Date()) {
@@ -230,11 +255,11 @@ export function claimWhyJob(db: StudioDb, now = new Date()) {
 /** After a desk restart (Render's disk is wiped), the laptop gives back the runs it keeps. */
 export function restoreWhyRun(db: StudioDb, laptop: LaptopRun, now = new Date()) {
   if (getWhyRun(db, laptop.runId) || whyRunForDay(db, laptop.day)) return false;
-  const topic = whyTopicByNo(laptop.topicNo);
-  const episode = whyEpisodeFor(laptop.topicNo);
+  // The laptop may hold a number from an older topic list: find the run's place by its title, never by number alone.
+  const no = whyEpisodeFor(laptop.topicNo)?.title_ur === laptop.title ? laptop.topicNo : WHY_TOPICS.find((t) => whyEpisodeFor(t.no)?.title_ur === laptop.title)?.no;
+  const topic = no ? whyTopicByNo(no) : null;
+  const episode = no ? whyEpisodeFor(no) : null;
   if (!topic || !episode) return false;
-  // A run made from an older topic list (the science series) must not come back under a new place's name.
-  if (laptop.title !== episode.title_ur) return false;
   const status: WhyRunStatus = laptop.state === "rendering" || laptop.state === "failed" ? "working" : laptop.state;
   db.prepare("INSERT INTO runs (id, day_key, topic_no, status, started_at, finished_at) VALUES (?, ?, ?, ?, ?, ?)").run(
     laptop.runId,
@@ -311,8 +336,8 @@ export function applyWhyUpdate(db: StudioDb, env: WhyEnv, update: WhyUpdate, now
       setStep(db, run.id, "review", "blocked", reviewMessage(run.id), now);
       for (const agent of ["youtube", "facebook"] as const) setStep(db, run.id, agent, "blocked", "Waiting for your OK on the Home page.", now);
     }
-    if (!env.youtubeConnected) setStep(db, run.id, "youtube", "blocked", "The video is ready, but the Everyday Why channel is not connected.", now);
-    if (!env.facebookConnected) setStep(db, run.id, "facebook", "blocked", "The video is ready, but the Everyday Why page is not connected.", now);
+    if (!env.youtubeConnected) setStep(db, run.id, "youtube", "blocked", "The video is ready, but the Dunya Ki Sair channel is not connected.", now);
+    if (!env.facebookConnected) setStep(db, run.id, "facebook", "blocked", "The video is ready, but the Dunya Ki Sair page is not connected.", now);
   }
   settle(db, run.id, now);
   return { ok: true as const, run: getWhyRun(db, run.id) };
@@ -353,7 +378,7 @@ export function writeWhyReport(db: StudioDb, runId: string) {
   const topic = whyTopicByNo(run.topicNo);
   const steps = whyStepsOf(db, runId);
   const lines = [
-    `Everyday Why report for ${run.dayKey}`,
+    `Dunya Ki Sair report for ${run.dayKey}`,
     `Topic #${run.topicNo}: ${topic?.title || "Unknown"} (${topic?.category || ""})`,
     `Progress: ${whyProgress(steps).percent}% done.`,
     "",
@@ -377,7 +402,7 @@ export function whyCounts(db: StudioDb) {
   };
 }
 
-/** The small, client-safe shape of Everyday Why's day. */
+/** The small, client-safe shape of Dunya Ki Sair's day. */
 export function whyTodayView(db: StudioDb, now = new Date()) {
   const run = whyRunForDay(db, dayKey(now));
   const steps = run ? whyStepsOf(db, run.id) : null;

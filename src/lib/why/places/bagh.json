@@ -1,0 +1,293 @@
+{
+ "title": "Bagh ki Sair: Paharon ka Bagh | باغ کی سیر: پہاڑوں کا باغ",
+ "title_ur": "باغ کی سیر: پہاڑوں کا باغ",
+ "thumb_ur": "باغ",
+ "place": "Bagh, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Bagh District (1988; 2017: 371,919; 770 km²; Bagh Fort)",
+   "url": "https://en.wikipedia.org/wiki/Bagh_District"
+  },
+  {
+   "name": "Wikipedia, Bagh, Azad Kashmir (2017: 33,548)",
+   "url": "https://en.wikipedia.org/wiki/Bagh,_Azad_Kashmir"
+  },
+  {
+   "name": "P&D AJK, AJK at a Glance",
+   "url": "https://pndajk.gov.pk/uploadfiles/downloads/AJK at a Glance 2023.pdf"
+  },
+  {
+   "name": "Wikipedia, 2005 Kashmir earthquake",
+   "url": "https://en.wikipedia.org/wiki/2005_Kashmir_earthquake"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "پہاڑوں کا باغ",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green forested mountains with scattered houses, morning mist\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ہرے بھرے پہاڑ، گھنے جنگل، اور ان کی ڈھلانوں پر بکھرے گھر۔",
+       "hi": "हरे भरे पहाड़, घने जंगल, और उनकी ढलानों पर बिखरे घर।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hill town in a green valley\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ان پہاڑوں کے بیچ ایک شہر ہے، جس کا نام ہی باغ ہے۔",
+       "hi": "इन पहाड़ों के बीच एक शहर है, जिसका नाम ही बाग़ है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a hill town among pine forests, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے باغ کی سیر پر۔",
+       "hi": "आज हम चलेंगे बाग़ की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "33.98,73.78",
+       "باغ",
+       "PAK",
+       "راولاکوٹ@33.86,73.76",
+       "مظفرآباد@34.37,73.47",
+       "مری@33.91,73.39"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "باغ آزاد کشمیر کا ایک شہر، اور ضلع باغ کا صدر مقام ہے، پونچھ ڈویژن میں۔",
+       "hi": "बाग़ आज़ाद कश्मीर का एक शहर, और ज़िला बाग़ का सदर मक़ाम है, पुंछ डिवीज़न में।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hill town bazaar, people seen from far\", \"people\": true, \"stamp\": \"33,548 (2017)\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سترہ کی مردم شماری میں شہر کی آبادی تقریباً ساڑھے تینتیس ہزار تھی۔",
+       "hi": "दो हज़ार सत्रह की मर्दुम शुमारी में शहर की आबादी तक़रीबन साढ़े तैंतीस हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages on mountain slopes, aerial\", \"people\": false, \"stamp\": \"371,919 · 770 km²\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پورے ضلع کی آبادی تقریباً تین لاکھ بہتر ہزار، جو تقریباً سات سو ستر مربع کلومیٹر پر پھیلا ہے۔",
+       "hi": "और पूरे ज़िले की आबादी तक़रीबन तीन लाख बहत्तर हज़ार, जो तक़रीबन सात सौ सत्तर मुरब्बा किलोमीटर पर फैला है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ضلع بننے تک",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old map of the hills, sepia\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو سینتالیس سے پہلے باغ پونچھ ضلع کی ایک تحصیل تھا۔",
+       "hi": "उन्नीस सौ सैंतालीस से पहले बाग़ पुंछ ज़िले की एक तहसील था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "33.98,73.78",
+       "باغ",
+       "PAK",
+       "راولاکوٹ@33.86,73.76",
+       "مظفرآباد@34.37,73.47",
+       "مری@33.91,73.39"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو اٹھاسی میں اسے پونچھ سے الگ کر کے نیا ضلع بنایا گیا۔",
+       "hi": "उन्नीस सौ अट्ठासी में इसे पुंछ से अलग कर के नया ज़िला बनाया गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old stone fort ruins on a hill\", \"people\": false, \"label\": \"Bagh Fort\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ضلع میں باغ قلعہ نام کا ایک آثار قدیمہ کا مقام بھی ہے۔",
+       "hi": "ज़िले में बाग़ क़िला नाम का एक आसारे क़दीमा का मक़ाम भी है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "زلزلہ اور نئی تعمیر",
+   "mood": "sad",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cracked mountain road, aftermath, no people\", \"people\": false, \"stamp\": \"2005\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار پانچ کے بڑے زلزلے نے اس علاقے کو بہت نقصان پہنچایا۔",
+       "hi": "दो हज़ार पाँच के बड़े ज़लज़ले ने इस इलाक़े को बहुत नुक़सान पहुँचाया।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rebuilt houses on a hillside\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کے بعد شہر دوبارہ تعمیر ہوا، اور زندگی پھر سے چل پڑی۔",
+       "hi": "इसके बाद शहर दोबारा तामीर हुआ, और ज़िंदगी फिर से चल पड़ी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "33.98,73.78",
+       "باغ",
+       "PAK",
+       "راولاکوٹ@33.86,73.76",
+       "مظفرآباد@34.37,73.47",
+       "مری@33.91,73.39"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، راولاکوٹ، مظفرآباد اور کوٹلی کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, रावलाकोट, मुज़फ़्फ़राबाद और कोटली की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ باغ",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountains at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جنگلوں کے بیچ، ایک شہر جس کا نام ہی باغ ہے۔",
+       "hi": "जंगलों के बीच, एक शहर जिसका नाम ही बाग़ है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hill town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا باغ۔",
+       "hi": "यह था बाग़।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountain road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,384 @@
+{
+ "title": "Chak Jhumra ki Sair: Patriyon ka Sangam | چک جھمرہ کی سیر: پٹریوں کا سنگم",
+ "title_ur": "چک جھمرہ کی سیر: پٹریوں کا سنگم",
+ "thumb_ur": "چک جھمرہ جنکشن",
+ "place": "Chak Jhumra, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Chak Jhumra (2023: 60,131; ~21 km NE of Faisalabad)",
+   "url": "https://en.wikipedia.org/wiki/Chak_Jhumra"
+  },
+  {
+   "name": "Wikipedia, Chak Jhumra Junction railway station (1896)",
+   "url": "https://en.wikipedia.org/wiki/Chak_Jhumra_Junction_railway_station"
+  },
+  {
+   "name": "CityPopulation.de, Chak Jhumra Tehsil (2023: 385,169)",
+   "url": "https://citypopulation.de/en/pakistan/punjab/admin/faisalabad/70703__chak_jhumra"
+  },
+  {
+   "name": "Board of Investment, M3 Industrial City (4,356 acres)",
+   "url": "https://www.invest.gov.pk/sites/default/files/2020-09/M3 Industrial.pdf"
+  },
+  {
+   "name": "Government of Punjab, Special Economic Zones",
+   "url": "https://punjab.gov.pk/node/6247"
+  },
+  {
+   "name": "Express Tribune, Allama Iqbal Industrial City",
+   "url": "https://tribune.com.pk/allama-iqbal-industrial-city"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "پٹریوں کا کراس",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.57,73.18",
+       "چک جھمرہ",
+       "PAK",
+       "فیصل آباد@31.42,73.08",
+       "سانگلہ ہل@31.71,73.38",
+       "سرگودھا@32.08,72.67"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "نقشے پر دو ریلوے لائنیں ایک دوسرے کو کاٹتی ہیں۔ ایک جنوب سے شمال جاتی ہے، اور دوسری مشرق سے مغرب۔",
+       "hi": "नक़्शे पर दो रेलवे लाइनें एक दूसरे को काटती हैं। एक दक्षिण से उत्तर जाती है, और दूसरी पूरब से पच्छिम।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old brick railway station with a platform and signal, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جہاں یہ ملتی ہیں، وہاں ایک سو تیس سال پرانا سٹیشن ہے۔",
+       "hi": "जहाँ यह मिलती हैं, वहाँ एक सौ तीस साल पुराना स्टेशन है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"grain market with sacks near a railway track, sepia look\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس سٹیشن کے ساتھ ایک قصبہ بسا، جو کبھی کپاس اور اناج کی منڈی تھا۔",
+       "hi": "इस स्टेशन के साथ एक क़स्बा बसा, जो कभी कपास और अनाज की मंडी था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a small town with railway lines among fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے چک جھمرہ کی سیر پر۔",
+       "hi": "आज हम चलेंगे चक झुमरा की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.57,73.18",
+       "چک جھمرہ",
+       "PAK",
+       "فیصل آباد@31.42,73.08",
+       "سانگلہ ہل@31.71,73.38",
+       "سرگودھا@32.08,72.67"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "چک جھمرہ پنجاب کے ضلع فیصل آباد کی ایک تحصیل اور شہر ہے۔",
+       "hi": "चक झुमरा पंजाब के ज़िले फ़ैसलाबाद की एक तहसील और शहर है।"
+      },
+      {
+       "ur": "یہ فیصل آباد سے تقریباً اکیس کلومیٹر شمال مشرق میں، فیصل آباد سانگلہ ہل روڈ پر ہے۔",
+       "hi": "यह फ़ैसलाबाद से तक़रीबन इक्कीस किलोमीटर उत्तर पूरब में, फ़ैसलाबाद साँगला हिल रोड पर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town bazaar with shops and carts, people seen from far\", \"people\": true, \"stamp\": \"60,131\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ساٹھ ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन साठ हज़ार थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages and wheat fields, aerial\", \"people\": false, \"stamp\": \"385,169\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پوری تحصیل کی آبادی تقریباً تین لاکھ پچاسی ہزار۔",
+       "hi": "और पूरी तहसील की आबादी तक़रीबन तीन लाख पचासी हज़ार।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old government building with arches, afternoon\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ یہ فیصل آباد کی سب سے پرانی تحصیلوں میں سے ایک ہے۔",
+       "hi": "कहा जाता है कि यह फ़ैसलाबाद की सबसे पुरानी तहसीलों में से एक है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "جنکشن",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"steam train at an old junction station, sepia photograph look\", \"people\": false, \"stamp\": \"1896\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "چک جھمرہ جنکشن کا سٹیشن اٹھارہ سو چھیانوے میں کھلا۔",
+       "hi": "चक झुमरा जंक्शन का स्टेशन अठारह सौ छियानवे में खुला।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.57,73.18",
+       "چک جھمرہ",
+       "PAK",
+       "فیصل آباد@31.42,73.08",
+       "سانگلہ ہل@31.71,73.38",
+       "سرگودھا@32.08,72.67"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں خانیوال وزیرآباد لائن اور سانگلہ ہل کندیاں لائن آپس میں ملتی ہیں۔",
+       "hi": "यहाँ ख़ानेवाल वज़ीराबाद लाइन और साँगला हिल कुंदियाँ लाइन आपस में मिलती हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"two railway tracks crossing in flat farmland, aerial\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک لائن اسے فیصل آباد سے جوڑتی ہے، اور دوسری سرگودھا سے۔",
+       "hi": "एक लाइन इसे फ़ैसलाबाद से जोड़ती है, और दूसरी सरगोधा से।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old railway map with routes drawn, parchment\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، کندیاں جنکشن کی سیر ہم پہلے کر چکے ہیں۔ یہ دونوں سٹیشن ایک ہی پرانے ریلوے نظام کا حصہ ہیں۔",
+       "hi": "याद रहे, कुंदियाँ जंक्शन की सैर हम पहले कर चुके हैं। यह दोनों स्टेशन एक ही पुराने रेलवे निज़ाम का हिस्सा हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"goods wagons being loaded with cotton bales, sepia\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پاکستان بننے سے پہلے یہاں اناج اور کپاس کی منڈی تھی، اور ریل سے یہ مال دور دور تک جاتا تھا۔",
+       "hi": "पाकिस्तान बनने से पहले यहाँ अनाज और कपास की मंडी थी, और रेल से यह माल दूर दूर तक जाता था।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "صنعتی شہر",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"new industrial estate with wide roads and factory sheds, aerial\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج فیصل آباد کے اس علاقے میں بڑے بڑے صنعتی منصوبے بن رہے ہیں۔",
+       "hi": "आज फ़ैसलाबाद के इस इलाक़े में बड़े बड़े सनअती मंसूबे बन रहे हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"factory buildings under construction near a motorway\", \"people\": false, \"label\": \"Allama Iqbal Industrial City\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "موٹروے کے پاس ایم تھری انڈسٹریل سٹی اور علامہ اقبال انڈسٹریل سٹی بنائے گئے ہیں۔",
+       "hi": "मोटरवे के पास एम थ्री इंडस्ट्रियल सिटी और अल्लामा इक़बाल इंडस्ट्रियल सिटी बनाए गए हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.57,73.18",
+       "چک جھمرہ",
+       "PAK",
+       "فیصل آباد@31.42,73.08",
+       "سانگلہ ہل@31.71,73.38",
+       "سرگودھا@32.08,72.67"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "علامہ اقبال انڈسٹریل سٹی سی پیک کے تحت ایک خصوصی اقتصادی زون ہے۔",
+       "hi": "अल्लामा इक़बाल इंडस्ट्रियल सिटी सी पैक के तहत एक ख़ुसूसी इक़्तिसादी ज़ोन है।"
+      },
+      {
+       "ur": "ایم تھری انڈسٹریل سٹی کا رقبہ تقریباً چار ہزار تین سو چھپن ایکڑ ہے۔",
+       "hi": "एम थ्री इंडस्ट्रियल सिटी का रक़बा तक़रीबन चार हज़ार तीन सौ छप्पन एकड़ है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"textile looms working in a factory, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "فیصل آباد ٹیکسٹائل کا شہر ہے، اور یہ نئے کارخانے اسی صنعت کو مزید آگے لے جانے کے لیے ہیں۔",
+       "hi": "फ़ैसलाबाद टेक्सटाइल का शहर है, और यह नए कारख़ाने इसी सनअत को मज़ीद आगे ले जाने के लिए हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ چک جھمرہ",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"railway junction at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک قصبہ جہاں پٹریاں ملتی ہیں، جو کبھی کپاس کی منڈی تھا، اور آج صنعت کے نئے دور کی طرف دیکھ رہا ہے۔",
+       "hi": "एक क़स्बा जहाँ पटरियाँ मिलती हैं, जो कभी कपास की मंडी था, और आज सनअत के नए दौर की तरफ़ देख रहा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا چک جھمرہ۔",
+       "hi": "यह था चक झुमरा।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"railway track at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

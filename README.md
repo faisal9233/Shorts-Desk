@@ -79,9 +79,9 @@ The Page token is stored encrypted with `TOKEN_SECRET` and copied to the laptop 
 
 Everyday Why is a separate Urdu science channel, not made for kids. It has its own database (`data/why-studio.sqlite`), its own topics and its own runs, and it uploads only to the Everyday Why YouTube channel and Facebook Page.
 
-- On Render, add `EVERYDAY_WHY_YOUTUBE_CHANNEL_ID` (starts with `UC`) and `EVERYDAY_WHY_FACEBOOK_PAGE_ID`. Optionally add `KIDS_YOUTUBE_CHANNEL_ID`, so the two channels can never be mixed up.
+- On Render, add `DUNYA_KI_SAIR_YOUTUBE_CHANNEL_ID` (starts with `UC`) and `DUNYA_KI_SAIR_FACEBOOK_PAGE_ID`. Optionally add `KIDS_YOUTUBE_CHANNEL_ID`, so the two channels can never be mixed up.
 - On the Social tab, click Connect Everyday Why YouTube and pick the Everyday Why channel. Reconnect Facebook once with both Pages ticked.
-- The Start Today Work button on Home starts one video on each channel.
+- Home has two buttons: "1. Start Kids Channel" starts today's Faisal and Bunny video, and "2. Start City Series" starts today's Everyday Why city video. Press the second once the kids video is done.
 - Topics are places of the world (7,270 from Natural Earth, Pakistan first with Lahore at #1). A place gets a video only once its documentary script is written in `src/lib/why/places/<name>.json`, with sources. Each sentence is written twice: `ur` in Urdu script for the captions and `hi` in Devanagari for the voice. Photo scenes name Wikimedia Commons searches; the laptop downloads freely licensed photos when it renders and credits each one on screen and in the description. Run `python scripts/build-why-places.py` after editing.
 - The laptop makes the video with the Kokoro voice `hf_alpha` (Apache-2.0), Noto Nastaliq Urdu captions (OFL), drawn diagrams and original music. It keeps the files in `data/why-studio/<run>/`.
 - A finished video waits for your OK: watch `video.mp4` on the laptop, then press Approve on Home. After the first approval you may tick "Publish by itself".

@@ -18,8 +18,6 @@ export type TodayView = {
 
 export function TodayWork({ initial, why }: { initial: TodayView; why: WhyTodayView }) {
   const [today, setToday] = useState(initial);
-  const [whyView, setWhyView] = useState<WhyTodayView | null>(null);
-  const whyStarted = Boolean((whyView || why).run);
   const [pending, setPending] = useState(false);
   const [notice, setNotice] = useState("");
 
@@ -27,11 +25,10 @@ export function TodayWork({ initial, why }: { initial: TodayView; why: WhyTodayV
     setPending(true);
     setNotice("");
     const response = await deskFetch("/api/studio/start", { method: "POST" });
-    const body = (await response.json().catch(() => null)) as { message?: string; today?: TodayView; why?: WhyTodayView } | null;
+    const body = (await response.json().catch(() => null)) as { message?: string; today?: TodayView } | null;
     setPending(false);
     setNotice(body?.message || "Today's work could not be started.");
     if (body?.today) setToday(body.today);
-    if (body?.why) setWhyView(body.why);
   }
 
   const working = Boolean(today.run && today.run.status !== "published");
@@ -46,7 +43,7 @@ export function TodayWork({ initial, why }: { initial: TodayView; why: WhyTodayV
   }, [working]);
 
   const done = today.run?.status === "published";
-  const bothStarted = Boolean(today.run) && whyStarted;
+  const started = Boolean(today.run);
   return (
     <>
     <section className="space-y-5 rounded-3xl border border-line bg-white p-6">
@@ -62,8 +59,8 @@ export function TodayWork({ initial, why }: { initial: TodayView; why: WhyTodayV
             </p>
           ) : null}
         </div>
-        <Button onClick={start} disabled={pending || bothStarted} className="h-12 px-6 text-base">
-          {pending ? "Starting…" : bothStarted ? (done ? "Today's videos are started" : "Today's work is running") : "Start Today Work (both channels)"}
+        <Button onClick={start} disabled={pending || started} className="h-12 px-6 text-base">
+          {pending ? "Starting…" : started ? (done ? "Today's kids video is done" : "Kids video is being made") : "1. Start Kids Channel"}
         </Button>
       </div>
       {notice ? <p className="text-sm text-muted">{notice}</p> : null}
@@ -76,7 +73,7 @@ export function TodayWork({ initial, why }: { initial: TodayView; why: WhyTodayV
         <ProgressBar percent={today.progress.percent} />
         <p className="text-sm text-muted">
           Time: today&apos;s video takes about {minutesText(today.progress.minutesTotal)} of work.{" "}
-          {today.run ? `About ${minutesText(today.progress.minutesLeft)} left.` : "Press Start Today Work to begin."}
+          {today.run ? `About ${minutesText(today.progress.minutesLeft)} left.` : "Press 1. Start Kids Channel to begin."}
         </p>
       </div>
 
@@ -103,8 +100,7 @@ export function TodayWork({ initial, why }: { initial: TodayView; why: WhyTodayV
         )}
       </div>
     </section>
-    {/* A new view from the Start button remounts the card with it. */}
-    <WhyWork key={whyView ? `started-${whyView.run?.id || "none"}` : "initial"} initial={whyView || why} />
+    <WhyWork initial={why} kidsBusy={working} />
     </>
   );
 }

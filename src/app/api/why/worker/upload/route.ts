@@ -8,7 +8,7 @@ import { whyUploadInstruction } from "@/lib/why/publish";
 
 const Body = z.object({ runId: z.string().min(1).max(80), platform: z.enum(["youtube", "facebook"]) });
 
-/** The laptop asks before each Everyday Why upload. The token it gets is used once and never stored on the laptop. */
+/** The laptop asks before each Dunya Ki Sair upload. The token it gets is used once and never stored on the laptop. */
 export async function POST(request: Request) {
   if (!workerAuthorized(request.headers.get("authorization"), process.env.WORKER_TOKEN)) return deskJson({ upload: false, message: "The worker token was not accepted." }, 401);
   const parsed = Body.safeParse(await request.json().catch(() => null));

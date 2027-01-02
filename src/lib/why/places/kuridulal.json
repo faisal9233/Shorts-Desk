@@ -1,0 +1,252 @@
+{
+ "title": "Kuri Dulal ki Sair: Pothohar ka Qasba | کوری دولال کی سیر: پوٹھوہار کا قصبہ",
+ "title_ur": "کوری دولال کی سیر: پوٹھوہار کا قصبہ",
+ "thumb_ur": "کوری دولال",
+ "place": "Kuri Dulal, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Kuri Dolal (Gujar Khan Tehsil; union council; ~22,000)",
+   "url": "https://en.wikipedia.org/wiki/Kuri_Dolal"
+  },
+  {
+   "name": "Wikipedia, Gujar Khan Tehsil",
+   "url": "https://en.wikipedia.org/wiki/Gujar_Khan_Tehsil"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "پوٹھوہار کا قصبہ",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rolling ravine land with terraced fields, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پوٹھوہار کی اونچی نیچی زمین، کٹے پھٹے نالے، اور بارش پر چلنے والے کھیت۔",
+       "hi": "पोठोहार की ऊँची नीची ज़मीन, कटे फटे नाले, और बारिश पर चलने वाले खेत।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small town among fields\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس زمین میں ایک قصبہ ہے، جو اپنی یونین کونسل کا مرکز ہے۔",
+       "hi": "इस ज़मीन में एक क़स्बा है, जो अपनी यूनियन कौंसल का मरकज़ है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a small town on a plateau, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے کوری دولال کی سیر پر۔",
+       "hi": "आज हम चलेंगे कूरी दोलाल की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "33.38,73.26",
+       "کوری دولال",
+       "PAK",
+       "گوجر خان@33.25,73.30",
+       "کہوٹہ@33.59,73.39",
+       "راولپنڈی@33.60,73.04"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کوری دولال پنجاب کے ضلع راولپنڈی کی تحصیل گوجر خان کا ایک قصبہ ہے۔",
+       "hi": "कूरी दोलाल पंजाब के ज़िले रावलपिंडी की तहसील गूजर ख़ान का एक क़स्बा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"village houses on a ridge\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ یونین کونسل کوری دولال کا صدر مقام ہے، اور آس پاس کے کئی گاؤں اس یونین کونسل میں آتے ہیں۔",
+       "hi": "यह यूनियन कौंसल कूरी दोलाल का सदर मक़ाम है, और आस पास के कई गाँव इस यूनियन कौंसल में आते हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"village street, people seen from far\", \"people\": true, \"stamp\": \"~22,000\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے کے مطابق اس کی آبادی تقریباً بائیس ہزار ہے۔ مردم شماری کا الگ عدد ہمیں نہیں ملا۔",
+       "hi": "एक ज़रिये के मुताबिक़ इसकी आबादी तक़रीबन बाईस हज़ार है। मर्दुम शुमारी का अलग अदद हमें नहीं मिला।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پوٹھوہار کی زندگی",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"farmer seen from behind plowing a field\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پوٹھوہار کے اس علاقے میں کھیت زیادہ تر بارش کے پانی پر چلتے ہیں۔",
+       "hi": "पोठोहार के इस इलाक़े में खेत ज़्यादातर बारिश के पानी पर चलते हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old village well\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سچ یہ ہے کہ اس قصبے کی تاریخ کے بارے میں ہمیں کوئی پکا ذریعہ نہیں ملا۔",
+       "hi": "सच यह है कि इस क़स्बे की तारीख़ के बारे में हमें कोई पक्का ज़रिया नहीं मिला।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "33.38,73.26",
+       "کوری دولال",
+       "PAK",
+       "گوجر خان@33.25,73.30",
+       "کہوٹہ@33.59,73.39",
+       "راولپنڈی@33.60,73.04"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، گوجر خان، کہوٹہ اور راولپنڈی کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, गूजर ख़ान, कहूटा और रावलपिंडी की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "گاؤں کی رونق",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small shops in a village bazaar, seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کا چھوٹا سا بازار آس پاس کے گاؤں کی ضرورتیں پوری کرتا ہے۔",
+       "hi": "यहाँ का छोटा सा बाज़ार आस पास के गाँव की ज़रूरतें पूरी करता है।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ کوری دولال",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ravines at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پوٹھوہار کی اونچی نیچی زمین پر ایک چھوٹا سا قصبہ۔",
+       "hi": "पोठोहार की ऊँची नीची ज़मीन पर एक छोटा सा क़स्बा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"village at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا کوری دولال۔",
+       "hi": "यह था कूरी दोलाल।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

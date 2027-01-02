@@ -1,0 +1,158 @@
+{
+ "title": "Maidan Shehar ki Sair: Kabul ke Paas | میدان شہر کی سیر: کابل کے پاس",
+ "title_ur": "میدان شہر کی سیر: کابل کے پاس",
+ "thumb_ur": "میدان شہر",
+ "place": "Mayda Shahr, Afghanistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Maidan Shar (Wardak capital; near Kabul; highway)",
+   "url": "https://en.wikipedia.org/wiki/Maidan_Shar"
+  },
+  {
+   "name": "Wikipedia, Maidan Wardak Province (agriculture)",
+   "url": "https://en.wikipedia.org/wiki/Maidan_Wardak_Province"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "کابل کے پاس",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"highway through an open mountain valley, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کابل سے نکلتے ہی ایک کھلی وادی، اور جنوب کی طرف جاتی بڑی سڑک۔",
+       "hi": "काबुल से निकलते ही एक खुली वादी, और दक्षिण की तरफ़ जाती बड़ी सड़क।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a small town in a wide valley, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے میدان شہر کی سیر پر۔",
+       "hi": "आज हम चलेंगे मैदान शहर की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.40,68.87",
+       "میدان شہر",
+       "AFG",
+       "کابل@34.53,69.17",
+       "غزنی@33.55,68.42",
+       "بامیان@34.82,67.82"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "میدان شہر صوبہ میدان وردک کا صدر مقام ہے، کابل سے کچھ ہی دور مغرب میں۔",
+       "hi": "मैदान शहर सूबा मैदान वरदक का सदर मक़ाम है, काबुल से कुछ ही दूर मग़रिब में।"
+      },
+      {
+       "ur": "یہ کابل اور قندھار کو ملانے والی شاہراہ کے پاس ہے۔",
+       "hi": "यह काबुल और कंधार को मिलाने वाली शाहराह के पास है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small market, people seen from behind\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ ایک چھوٹا شہر ہے، اور اس کی آبادی کے پکے اعداد نہیں ملتے۔",
+       "hi": "यह एक छोटा शहर है, और इसकी आबादी के पक्के अदद नहीं मिलते।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پہاڑی کھیت",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"apple orchard below bare mountains, farmers seen from a distance\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "وردک کے پہاڑی دیہات میں سیب، خوبانی اور گندم اگائی جاتی ہے۔",
+       "hi": "वरदक के पहाड़ी देहात में सेब, ख़ूबानी और गेहूँ उगाई जाती है।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ میدان شہر",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"valley at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کھلی وادی، اور جنوب کو جاتی سڑک۔",
+       "hi": "खुली वादी, और दक्षिण को जाती सड़क।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا میدان شہر۔",
+       "hi": "यह था मैदान शहर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

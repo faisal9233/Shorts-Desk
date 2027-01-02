@@ -1,0 +1,257 @@
+{
+ "title": "Sarai Naurang ki Sair: Marwat ka Doosra Shehar | سرائے نورنگ کی سیر: مروت کا دوسرا شہر",
+ "title_ur": "سرائے نورنگ کی سیر: مروت کا دوسرا شہر",
+ "thumb_ur": "سرائے نورنگ",
+ "place": "Sarai Naurang, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "CityPopulation.de, Serai Naurang (1998–2023)",
+   "url": "https://www.citypopulation.de/en/pakistan/khyberpakhtunkhwa/lakki_marwat/6130202__serai_naurang"
+  },
+  {
+   "name": "Wikipedia, Sarai Naurang Tehsil (2017; second-largest city)",
+   "url": "https://en.wikipedia.org/wiki/Sarai_Naurang_Tehsil"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "مروت کا دوسرا بڑا شہر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"wide dry plain with a town and distant hills, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جنوبی خیبر پختونخوا کا ایک کھلا، خشک میدان، اور اس پر بڑھتا ہوا ایک شہر۔",
+       "hi": "जुनूबी ख़ैबर पख़्तूनख़्वा का एक खुला, ख़ुश्क मैदान, और उस पर बढ़ता हुआ एक शहर।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"new houses spreading on a plain\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پچیس سال میں اس کی آبادی تقریباً دوگنی ہو گئی۔",
+       "hi": "पच्चीस साल में इसकी आबादी तक़रीबन दोगुनी हो गई।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town on a plain, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے سرائے نورنگ کی سیر پر۔",
+       "hi": "आज हम चलेंगे सराय नौरंग की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.83,70.78",
+       "سرائے نورنگ",
+       "PAK",
+       "لکی مروت@32.61,70.91",
+       "بنوں@32.99,70.60",
+       "ٹانک@32.22,70.38"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سرائے نورنگ خیبر پختونخوا کے ضلع لکی مروت کا ایک شہر، اور اپنی تحصیل کا مرکز ہے۔",
+       "hi": "सराय नौरंग ख़ैबर पख़्तूनख़्वा के ज़िले लक्की मरवत का एक शहर, और अपनी तहसील का मरकज़ है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town street, seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ ضلع لکی مروت کا دوسرا اور بنوں ڈویژن کا تیسرا بڑا شہر بتایا جاتا ہے۔",
+       "hi": "यह ज़िला लक्की मरवत का दूसरा और बन्नूँ डिवीज़न का तीसरा बड़ा शहर बताया जाता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.83,70.78",
+       "سرائے نورنگ",
+       "PAK",
+       "لکی مروت@32.61,70.91",
+       "بنوں@32.99,70.60",
+       "ٹانک@32.22,70.38"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً سوا بتیس ہزار تھی۔ انیس سو اٹھانوے میں یہ تقریباً ساڑھے سولہ ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन सवा बत्तीस हज़ार थी। उन्नीस सौ अट्ठानवे में यह तक़रीबन साढ़े सोलह हज़ार थी।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "تحصیل اور گاؤں",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mud-walled villages on a plain, aerial\", \"people\": false, \"stamp\": \"tehsil 296,908 (2017)\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سترہ میں پوری تحصیل کی آبادی تقریباً تین لاکھ تھی، اور اس کا زیادہ حصہ گاؤں میں رہتا ہے۔",
+       "hi": "दो हज़ार सत्रह में पूरी तहसील की आबादी तक़रीबन तीन लाख थी, और इसका ज़्यादा हिस्सा गाँव में रहता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old caravan inn ruins, sepia\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سچ یہ ہے کہ اس شہر کی بنیاد کی تاریخ کا پکا ذریعہ ہمیں نہیں ملا۔",
+       "hi": "सच यह है कि इस शहर की बुनियाद की तारीख़ का पक्का ज़रिया हमें नहीं मिला।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.83,70.78",
+       "سرائے نورنگ",
+       "PAK",
+       "لکی مروت@32.61,70.91",
+       "بنوں@32.99,70.60",
+       "ٹانک@32.22,70.38"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، لکی مروت اور بنوں کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, लक्की मरवत और बन्नूँ की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "آج کا شہر",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"market stalls, people seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج سرائے نورنگ آس پاس کے گاؤں کا بڑا بازار ہے۔",
+       "hi": "आज सराय नौरंग आस पास के गाँव का बड़ा बाज़ार है।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ سرائے نورنگ",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"plain at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کھلے میدان پر، تیزی سے بڑھتا ایک شہر۔",
+       "hi": "खुले मैदान पर, तेज़ी से बढ़ता एक शहर।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا سرائے نورنگ۔",
+       "hi": "यह था सराय नौरंग।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"road across a plain at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

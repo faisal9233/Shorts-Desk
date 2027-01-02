@@ -120,7 +120,7 @@ def draw_map(img, d, args, t, dur, seed):
         V.line(d, [(tx, ty), (tx + 300, ty)], V.DIM, 2, a)
         draw_block(d, name, tx + 150, ty - 74, 58, V.mix(V.BG, V.TXT, a), 300, 1)
         V.kicker(d, f"{abs(lat0):.2f}°{'N' if lat0 >= 0 else 'S'}   {abs(lon0):.2f}°{'E' if lon0 >= 0 else 'W'}", tx + 4, ty + 26, V.WARM, a)
-    V.kicker(d, "MAP DATA: NATURAL EARTH", W - 80, V.BOTTOM + 8, V.DIM, 0.7 * k, "rm")
+    # Natural Earth is public domain: the credit lives in the description, not on the picture.
 
 
 # ---------------------------------------------------------------- landmark line drawings

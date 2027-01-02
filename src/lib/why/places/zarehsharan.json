@@ -1,0 +1,173 @@
+{
+ "title": "Sharana ki Sair: Paktika ka Markaz | شرنہ کی سیر: پکتیکا کا مرکز",
+ "title_ur": "شرنہ کی سیر: پکتیکا کا مرکز",
+ "thumb_ur": "شرنہ",
+ "place": "Zareh Sharan, Afghanistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Sharana (Paktika capital)",
+   "url": "https://en.wikipedia.org/wiki/Sharana"
+  },
+  {
+   "name": "Wikipedia, Paktika Province (border with Pakistan; livelihoods)",
+   "url": "https://en.wikipedia.org/wiki/Paktika_Province"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "پکتیکا کا مرکز",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dry hills around an open plain with a small town, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "خشک پہاڑیوں کے بیچ ایک کھلا میدان، اور اس پر ایک چھوٹا شہر۔",
+       "hi": "ख़ुश्क पहाड़ियों के बीच एक खुला मैदान, और उस पर एक छोटा शहर।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a small town among hills, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے شرنہ کی سیر پر۔",
+       "hi": "आज हम चलेंगे शरना की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "33.14,68.79",
+       "شرنہ",
+       "AFG",
+       "غزنی@33.55,68.42",
+       "گردیز@33.60,69.22",
+       "وانا@32.30,69.57"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شرنہ، جسے زڑہ شرن بھی کہتے ہیں، افغانستان کے جنوب مشرق میں صوبہ پکتیکا کا صدر مقام ہے۔",
+       "hi": "शरना, जिसे ज़ड़ा शरन भी कहते हैं, अफ़ग़ानिस्तान के दक्षिण पूर्व में सूबा पकतीका का सदर मक़ाम है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small bazaar, people seen from behind\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ ایک چھوٹا شہر ہے، اور اس کی آبادی کے پکے اعداد نہیں ملتے۔",
+       "hi": "यह एक छोटा शहर है, और इसकी आबादी के पक्के अदद नहीं मिलते।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پہاڑی صوبہ",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "33.14,68.79",
+       "شرنہ",
+       "AFG",
+       "غزنی@33.55,68.42",
+       "گردیز@33.60,69.22",
+       "وانا@32.30,69.57"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پکتیکا کی مشرقی سرحد پاکستان سے ملتی ہے، اور اس کا بڑا حصہ پہاڑی اور خشک ہے۔",
+       "hi": "पकतीका की मशरिक़ी सरहद पाकिस्तान से मिलती है, और इसका बड़ा हिस्सा पहाड़ी और ख़ुश्क है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"goats on a dry hillside, herder seen from far behind\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کے لوگ زیادہ تر کھیتی اور مویشی پال کر گزارا کرتے ہیں۔",
+       "hi": "यहाँ के लोग ज़्यादातर खेती और मवेशी पाल कर गुज़ारा करते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ شرنہ",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hills at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "خشک پہاڑیاں، اور ایک کھلا میدان۔",
+       "hi": "ख़ुश्क पहाड़ियाँ, और एक खुला मैदान।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا شرنہ۔",
+       "hi": "यह था शरना।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

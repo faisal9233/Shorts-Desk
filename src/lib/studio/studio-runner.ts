@@ -16,13 +16,23 @@ import { publishStudioRun } from "./uploaders";
  */
 export const STUDIO_RESET_ID = "2026-12-15-lessons";
 
-export function studioResetPath(root: string) {
-  return join(root, "data", "studio-reset.json");
+/**
+ * Dunya Ki Sair's fresh start: the first test videos (Lahore, Karachi) were made with the old look, so the laptop deletes
+ * every Dunya Ki Sair run it keeps, once, and every city is made new with the new cuts, title banner and warm grade.
+ */
+export const WHY_RESET_ID = "2026-12-30-new-city-look";
+
+function resetIdOf(profile?: StudioProfile) {
+  return profile?.resetId || STUDIO_RESET_ID;
 }
 
-export function studioResetDone(root: string) {
+export function studioResetPath(root: string, profile?: StudioProfile) {
+  return join(root, "data", profile?.resetFile || "studio-reset.json");
+}
+
+export function studioResetDone(root: string, profile?: StudioProfile) {
   try {
-    return (JSON.parse(readFileSync(studioResetPath(root), "utf8")) as { id?: string }).id === STUDIO_RESET_ID;
+    return (JSON.parse(readFileSync(studioResetPath(root, profile), "utf8")) as { id?: string }).id === resetIdOf(profile);
   } catch {
     return false;
   }
@@ -39,8 +49,8 @@ function stopRender(pid: number) {
 }
 
 /** Stops any studio render and deletes every studio run kept on this laptop. Returns how many runs were removed. */
-export function resetStudioFolder(root: string, alive: (pid: number) => boolean = processAlive) {
-  const folder = studioFolder(root);
+export function resetStudioFolder(root: string, alive: (pid: number) => boolean = processAlive, profile?: StudioProfile) {
+  const folder = studioFolder(root, profile);
   let removed = 0;
   if (existsSync(folder)) {
     for (const name of readdirSync(folder)) {
@@ -52,7 +62,7 @@ export function resetStudioFolder(root: string, alive: (pid: number) => boolean 
     }
   }
   mkdirSync(join(root, "data"), { recursive: true });
-  writeJson(studioResetPath(root), { id: STUDIO_RESET_ID });
+  writeJson(studioResetPath(root, profile), { id: resetIdOf(profile) });
   return removed;
 }
 
@@ -63,7 +73,7 @@ const KEEP_VIDEO_DAYS = 7;
 /** The Marketing Agent is tried this many times (10 minutes apart) before the video counts as finished without it. */
 export const MARKETING_TRIES = 6;
 
-type Started = { pid: number; at: number; starts: number };
+type Started = { pid: number; at: number; starts: number; paused?: boolean };
 type Status = { state: "done" | "failed"; at?: number; video?: string; thumbnail?: string; short?: string; chapters?: Chapter[]; seconds?: number; reason?: string };
 type LaptopJobFile = { runId: string; day?: string; topic?: { no: number } } & Record<string, unknown>;
 type LaptopRunReport = { runId: string; day: string; topicNo: number; state: "rendering" | "made" | "published" | "failed"; title?: string; seconds?: number; youtubeUrl?: string; facebookUrl?: string; shortUrl?: string };
@@ -78,13 +88,41 @@ export function studioPython(env: NodeJS.ProcessEnv = process.env, platform = pr
 }
 
 /** One studio on the laptop: where its runs live, which Python module makes a video, and which desk routes it talks to. */
-export type StudioProfile = { name: string; folder: string; module: string; api: string; reset: boolean };
+export type StudioProfile = { name: string; folder: string; module: string; api: string; reset: boolean; resetId?: string; resetFile?: string };
 
 export const KIDS_PROFILE: StudioProfile = { name: "Studio", folder: "studio", module: "shorts_worker.kids_studio.run", api: "/api/studio/worker", reset: true };
-export const WHY_PROFILE: StudioProfile = { name: "Everyday Why", folder: "why-studio", module: "shorts_worker.why_studio.run", api: "/api/why/worker", reset: false };
+export const WHY_PROFILE: StudioProfile = {
+  name: "Dunya Ki Sair",
+  folder: "why-studio",
+  module: "shorts_worker.why_studio.run",
+  api: "/api/why/worker",
+  reset: true,
+  resetId: WHY_RESET_ID,
+  resetFile: "why-studio-reset.json",
+};
 
 export function studioFolder(root: string, profile: StudioProfile = KIDS_PROFILE) {
   return join(root, "data", profile.folder);
+}
+
+/**
+ * Stops this studio's running render so another studio can go first (the kids video never waits for Dunya Ki Sair).
+ * The run is marked paused: it starts again later and resumes, and the pause does not count as a failed start.
+ */
+export function pauseStudio(root: string, profile: StudioProfile, alive: (pid: number) => boolean = processAlive, stop: (pid: number) => void = stopRender) {
+  const folder = studioFolder(root, profile);
+  if (!existsSync(folder)) return 0;
+  let paused = 0;
+  for (const name of readdirSync(folder)) {
+    const dir = join(folder, name);
+    if (existsSync(join(dir, "status.json"))) continue;
+    const started = readJson<Started>(join(dir, "started.json"));
+    if (!started || !alive(started.pid)) continue;
+    stop(started.pid);
+    writeJson(join(dir, "started.json"), { ...started, paused: true } satisfies Started);
+    paused += 1;
+  }
+  return paused;
 }
 
 /** True while a render of this studio is running on the laptop. Studios take turns, so two videos never render at once. */
@@ -157,6 +195,9 @@ export async function tickStudio(input: {
   profile?: StudioProfile;
   /** Other studios on this laptop: while one of them renders, this one starts nothing new. */
   waitFor?: StudioProfile[];
+  /** Other studios this one goes before: when this one has a video to make, their render is paused (it resumes later). */
+  preempt?: StudioProfile[];
+  stop?: (pid: number) => void;
 }): Promise<string> {
   const profile = input.profile || KIDS_PROFILE;
   const fetchImpl = input.fetchImpl || fetch;
@@ -169,10 +210,11 @@ export async function tickStudio(input: {
   const headers = { authorization: `Bearer ${input.token}`, "content-type": "application/json" };
   const folder = studioFolder(input.root, profile);
   const api = `${deskUrl}${profile.api}`;
-  const resetMessage = !profile.reset || studioResetDone(input.root) ? "" : `Studio: started fresh; removed ${resetStudioFolder(input.root, alive)} old run(s) from this laptop.`;
+  const resetMessage =
+    !profile.reset || studioResetDone(input.root, profile) ? "" : `${profile.name}: started fresh; removed ${resetStudioFolder(input.root, alive, profile)} old run(s) from this laptop.`;
   mkdirSync(folder, { recursive: true });
 
-  const start = (runDir: string, previous: Started | null) => {
+  const launch = (runDir: string, previous: Started | null) => {
     const command = [...studioPython(env), "-m", profile.module, "--job", join(runDir, "job.json"), "--root", input.root];
     const pid = spawnRender({
       command,
@@ -189,12 +231,21 @@ export async function tickStudio(input: {
       }).catch(() => undefined);
       return false;
     }
-    writeJson(join(runDir, "started.json"), { pid, at: now, starts: (previous?.starts || 0) + 1 } satisfies Started);
+    writeJson(join(runDir, "started.json"), { pid, at: now, starts: (previous?.starts || 0) + (previous?.paused ? 0 : 1) } satisfies Started);
     return true;
   };
 
   const messages: string[] = resetMessage ? [resetMessage] : [];
-  let busy = (input.waitFor || []).some((other) => studioRendering(input.root, other, alive));
+  const preempt = input.preempt || [];
+  // Before this studio starts a render, a studio it goes before is paused (its work is kept and resumes later).
+  const start = (runDir: string, previous: Started | null) => {
+    for (const other of preempt) {
+      const paused = pauseStudio(input.root, other, alive, input.stop || stopRender);
+      if (paused) messages.push(`${other.name}: paused so ${profile.name} goes first; it resumes afterwards.`);
+    }
+    return launch(runDir, previous);
+  };
+  let busy = (input.waitFor || []).filter((other) => !preempt.includes(other)).some((other) => studioRendering(input.root, other, alive));
   if (busy) messages.push(`${profile.name}: waits while another studio renders on this laptop.`);
   const runs = readdirSync(folder)
     .map((name) => join(folder, name))
@@ -261,7 +312,7 @@ export async function tickStudio(input: {
     const response = await fetchImpl(`${api}/next`, {
       method: "POST",
       headers,
-      body: JSON.stringify({ busy, resetAck: STUDIO_RESET_ID, runs: recent.map((run) => run.laptop), ...(restore.length ? { restore } : {}) }),
+      body: JSON.stringify({ busy, resetAck: resetIdOf(profile), runs: recent.map((run) => run.laptop), ...(restore.length ? { restore } : {}) }),
     });
     if (!response.ok) return null;
     return (await response.json().catch(() => null)) as { job?: LaptopJobFile | null; missing?: string[]; restored?: number } | null;

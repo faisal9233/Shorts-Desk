@@ -1,0 +1,1198 @@
+{
+ "title": "Rawalpindi ki Sair: Purani Galiyan, Lambi Kahani | راولپنڈی کی سیر: پرانی گلیاں، لمبی کہانی",
+ "title_ur": "راولپنڈی کی سیر: پرانی گلیاں، لمبی کہانی",
+ "thumb_ur": "راولپنڈی: گکھڑوں سے آج تک",
+ "place": "Rawalpindi, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Dawn, Walking through Rawalpindi's Bhabra Bazaar",
+   "url": "https://www.dawn.com/news/1331459"
+  },
+  {
+   "name": "Wikipedia, Bhabra Bazar",
+   "url": "https://en.wikipedia.org/wiki/Bhabra_Bazar"
+  },
+  {
+   "name": "Dawn, A driver's pride and joy (truck art in Rawalpindi)",
+   "url": "https://www.dawn.com/news/1199360"
+  },
+  {
+   "name": "Wikipedia, the national park in Rawalpindi (Topi Rakh, 1959)",
+   "url": "https://en.wikipedia.org/wiki/Ayub_National_Park"
+  },
+  {
+   "name": "The Express Tribune, the park's charm endures (313 acres)",
+   "url": "https://tribune.com.pk/story/2586983/ayub-parks-charm-endures-fares-dont"
+  },
+  {
+   "name": "Dawn, Gordon College: legacy of the colonial era (1893)",
+   "url": "https://www.dawn.com/news/1347056"
+  },
+  {
+   "name": "Wikipedia, Rawalpindi (Gakhars, Jhanda Khan, 1765, 1849, cantonment)",
+   "url": "https://en.wikipedia.org/wiki/Rawalpindi"
+  },
+  {
+   "name": "Rawalpindi District Government, History",
+   "url": "https://rawalpindi.punjab.gov.pk/history"
+  },
+  {
+   "name": "City Population (Pakistan Bureau of Statistics), Rawalpindi tehsil, 2023 census (3,744,590)",
+   "url": "https://citypopulation.de/en/pakistan/punjab/admin/rawalpindi/72801__rawalpindi"
+  },
+  {
+   "name": "UNESCO World Heritage, Taxila (1980)",
+   "url": "https://whc.unesco.org/en/list/139"
+  },
+  {
+   "name": "Wikipedia, Sirkap",
+   "url": "https://en.wikipedia.org/wiki/Sirkap"
+  },
+  {
+   "name": "Wikipedia, Dharmarajika Stupa",
+   "url": "https://en.wikipedia.org/wiki/Dharmarajika_Stupa"
+  },
+  {
+   "name": "The News, Raja Bazaar: a colonial era business legacy",
+   "url": "https://thenews.com.pk/print/1242246-raja-bazaar-a-colonial-era-business-legacy"
+  },
+  {
+   "name": "The Express Tribune, Raja Bazaar set for opening after facelift (July 2026)",
+   "url": "https://tribune.com.pk/story/2615140/raja-bazaar-set-for-opening-after-facelift"
+  },
+  {
+   "name": "Wikipedia, Liaquat National Bagh (formerly Company Bagh)",
+   "url": "https://en.wikipedia.org/wiki/Liaquat_National_Bagh"
+  },
+  {
+   "name": "Wikipedia, Assassination of Liaquat Ali Khan (16 October 1951)",
+   "url": "https://en.wikipedia.org/wiki/Assassination_of_Liaquat_Ali_Khan"
+  },
+  {
+   "name": "Wikipedia, Assassination of Benazir Bhutto (27 December 2007)",
+   "url": "https://en.wikipedia.org/wiki/Assassination_of_Benazir_Bhutto"
+  },
+  {
+   "name": "Wikipedia, Lai Nullah (23 July 2001, 620 mm)",
+   "url": "https://en.wikipedia.org/wiki/Lai_Nullah"
+  },
+  {
+   "name": "Dawn, Efforts afoot to keep Leh Nullah at bay",
+   "url": "https://www.dawn.com/news/1842985"
+  },
+  {
+   "name": "Wikipedia, Rawalpindi Cricket Stadium (first Test December 1993)",
+   "url": "https://en.wikipedia.org/wiki/Rawalpindi_Cricket_Stadium"
+  },
+  {
+   "name": "Dawn, Stadium stories: famous Pakistan cricket grounds",
+   "url": "https://www.dawn.com/news/1319194"
+  },
+  {
+   "name": "Wikipedia, Rawalpindi–Islamabad Metrobus (4 June 2015)",
+   "url": "https://en.wikipedia.org/wiki/Rawalpindi%E2%80%93Islamabad_Metrobus"
+  },
+  {
+   "name": "The Express Tribune, Ring Road opening delayed yet again (Nov 2026)",
+   "url": "https://tribune.com.pk/story/2638747/ring-road-opening-delayed-yet-again"
+  },
+  {
+   "name": "Dawn, Rawalpindi Ring Road near completion",
+   "url": "https://www.dawn.com/news/2011313"
+  },
+  {
+   "name": "Dawn, Kartarpura food street (since 1946)",
+   "url": "https://www.dawn.com/news/1898348"
+  },
+  {
+   "name": "Dawn, A trip to Rawalpindi's many colourful food streets",
+   "url": "https://www.dawn.com/news/1374457"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "پرانی گلیوں کا شہر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"metal shop shutters rolling up in a narrow old bazaar at dawn, soft blue light, no people\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "صبح کے چھ بجے ہیں، اور ایک پرانے بازار کے شٹر ایک ایک کر کے اٹھ رہے ہیں۔",
+       "hi": "सुबह के छह बजे हैं, और एक पुराने बाज़ार के शटर एक एक कर के उठ रहे हैं।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"narrow lane with old brick buildings and wooden balconies, a tea stall with a steaming kettle, morning\", \"people\": false, \"prompt2\": \"tea being poured from a height into small glasses at a roadside stall, hands only, steam\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گلیاں تنگ ہیں، عمارتیں پرانی، اور ہر موڑ پر چائے کی خوشبو۔",
+       "hi": "गलियाँ तंग हैं, इमारतें पुरानी, और हर मोड़ पर चाय की ख़ुशबू।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old caravan road through dry hills at sunset, dust, vintage painting look, wide shot\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ شہر صدیوں سے فوجوں، تاجروں اور مسافروں کا راستہ رہا ہے۔",
+       "hi": "यह शहर सदियों से फ़ौजों, ताजिरों और मुसाफ़िरों का रास्ता रहा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a dense old city at golden hour, rooftops, minarets and green hills far behind\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے پوٹھوہار کے دل کی سیر پر۔ راولپنڈی۔",
+       "hi": "आज हम चलेंगे पोठोहार के दिल की सैर पर। रावलपिंडी।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "33.60,73.04",
+       "راولپنڈی",
+       "PAK",
+       "لاہور@31.55,74.34",
+       "کراچی@24.86,67.01",
+       "~پوٹھوہار@33.20,72.70"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "راولپنڈی پنجاب کے شمال میں، پوٹھوہار کے پٹھاری علاقے میں ہے۔",
+       "hi": "रावलपिंडी पंजाब के उत्तर में, पोठोहार के पठारी इलाक़े में है।"
+      },
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں راولپنڈی تحصیل کی آبادی تقریباً سینتیس لاکھ تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में रावलपिंडी तहसील की आबादी तक़रीबन सैंतीस लाख थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"two cities next to each other seen from a hill at dusk, a dense old city and a green planned city, lights coming on\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کے بالکل ساتھ اسلام آباد ہے، اسی لیے دونوں کو جڑواں شہر کہتے ہیں۔",
+       "hi": "इसके बिलकुल साथ इस्लामाबाद है, इसी लिए दोनों को जुड़वाँ शहर कहते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"winding mountain road with pine trees leading up from a city towards snowy hills, cars driving, aerial\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور مری اور شمال کے پہاڑوں کو جانے والے بہت سے مسافر، یہیں سے گزرتے ہیں۔",
+       "hi": "और मरी और शुमाल के पहाड़ों को जाने वाले बहुत से मुसाफ़िर, यहीं से गुज़रते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "گکھڑوں سے انگریزوں تک",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"medieval stone fort on a hill in a dry plateau, horsemen far away, dust, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس علاقے پر صدیوں تک گکھڑ قبیلے کے سرداروں کا راج رہا۔",
+       "hi": "इस इलाक़े पर सदियों तक गक्खड़ क़बीले के सरदारों का राज रहा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ruined village of mud and stone being rebuilt, workers seen from far, medieval, warm dusty light\", \"people\": true, \"prompt2\": \"old mud brick houses and a well in a medieval village, morning\", \"label\": \"روایت\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ پندرہویں صدی کے آخر میں گکھڑ سردار جھنڈا خان نے اس اجڑی بستی کو پھر سے آباد کیا، اور اسے راولپنڈی کا نام دیا۔",
+       "hi": "कहा जाता है कि पंद्रहवीं सदी के आख़िर में गक्खड़ सरदार झंडा ख़ान ने इस उजड़ी बस्ती को फिर से आबाद किया, और इसे रावलपिंडी का नाम दिया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"18th century market town with traders unloading goods from camels, painting style, warm light, faces not visible\", \"people\": true, \"stamp\": \"1765\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سترہ سو پینسٹھ میں سکھ سرداروں نے گکھڑوں سے یہ شہر لے لیا، اور تاجروں کو یہاں بسنے کی دعوت دی۔",
+       "hi": "सत्रह सौ पैंसठ में सिख सरदारों ने गक्खड़ों से यह शहर ले लिया, और ताजिरों को यहाँ बसने की दावत दी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old muskets and swords laid down on the ground in a dry field, smoke, 19th century, painting style\", \"people\": false, \"stamp\": \"1849\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر چودہ مارچ اٹھارہ سو انچاس کو، راولپنڈی کے پاس سکھ فوج نے انگریزوں کے سامنے ہتھیار ڈال دیے۔",
+       "hi": "फिर चौदह मार्च अठारह सौ उनचास को, रावलपिंडी के पास सिख फ़ौज ने अंग्रेज़ों के सामने हथियार डाल दिए।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"colonial era cantonment with neat barracks, wide roads and old trees, vintage sepia photograph look\", \"people\": false, \"prompt2\": \"old colonial church with a bell tower among tall trees, sepia\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انگریزوں نے یہاں ایک بڑی چھاؤنی بنائی، اور پرانے شہر کے جنوب میں ایک نیا شہر ابھر آیا۔",
+       "hi": "अंग्रेज़ों ने यहाँ एक बड़ी छावनी बनाई, और पुराने शहर के दक्षिण में एक नया शहर उभर आया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tree lined cantonment road with old colonial buildings and a green flag, daytime, no people\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج بھی پاکستان کی فوج کا جنرل ہیڈکوارٹر اسی شہر میں ہے۔",
+       "hi": "आज भी पाकिस्तान की फ़ौज का जनरल हेडक्वार्टर इसी शहर में है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ٹیکسلا: ہزاروں سال پرانا پڑوسی",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient stone ruins on a green hillside at dawn, mist, low sun, wide shot\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "راولپنڈی سے کچھ ہی دور، زمین کے نیچے ایک بہت پرانی دنیا سوئی ہوئی تھی۔",
+       "hi": "रावलपिंडी से कुछ ही दूर, ज़मीन के नीचे एक बहुत पुरानी दुनिया सोई हुई थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"excavated ancient city with stone walls laid out in a grid, aerial drone view, soft light\", \"people\": false, \"label\": \"ٹیکسلا\", \"stamp\": \"1980\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ ٹیکسلا ہے، جسے یونیسکو نے انیس سو اسی میں عالمی ورثہ قرار دیا۔",
+       "hi": "यह टैक्सिला है, जिसे यूनेस्को ने उन्नीस सौ अस्सी में आलमी विरसा क़रार दिया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"walking along an ancient stone street between low ruined walls, green hills behind\", \"people\": false, \"label\": \"سرکپ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں سرکپ نام کا ایک قلعہ بند شہر ہے، جس کی سیدھی گلیاں آج بھی صاف نظر آتی ہیں۔",
+       "hi": "यहाँ सिरकप नाम का एक क़िलाबंद शहर है, जिसकी सीधी गलियाँ आज भी साफ़ नज़र आती हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"large round ancient buddhist stupa of stone and earth with ruined monastery cells around it, golden hour\", \"people\": false, \"prompt2\": \"close up of ancient carved stone figures in gandhara style, soft side light\", \"label\": \"دھرم راجیکا\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور دھرم راجیکا کا گول اسٹوپا، جو کئی صدیوں پرانا ہے۔",
+       "hi": "और धर्मराजिका का गोल स्तूपा, जो कई सदियों पुराना है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"close up of worn ancient stone steps with a visitor's feet walking, only feet visible\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سوچیے، جن پتھروں پر آج ہم چل رہے ہیں، ان پر دو ہزار سال پہلے بھی لوگ چلتے تھے۔",
+       "hi": "सोचिए, जिन पत्थरों पर आज हम चल रहे हैं, उन पर दो हज़ार साल पहले भी लोग चलते थे।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "راجہ بازار",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"very busy old bazaar with colourful shops, hanging signs and crowds seen from above, afternoon\", \"people\": true, \"label\": \"راجہ بازار\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پرانے راولپنڈی کا دل راجہ بازار ہے۔",
+       "hi": "पुराने रावलपिंडी का दिल राजा बाज़ार है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"shops full of cloth rolls, utensils and spices in an old market, shopkeepers seen from the side, warm light\", \"people\": true, \"prompt2\": \"colourful bangles and fabrics hanging in a narrow bazaar lane, no faces\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ڈیڑھ سو سال سے زیادہ عرصے سے یہ پرانے شہر کا سب سے بڑا تجارتی مرکز رہا ہے۔",
+       "hi": "डेढ़ सौ साल से ज़्यादा अरसे से यह पुराने शहर का सबसे बड़ा तिजारती मरकज़ रहा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"pakistani men in shalwar kameez seen from behind pushing through a crowded bazaar with carts\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کپڑا، برتن، مصالحے، سب کچھ ملتا ہے، اور ساتھ ملتی ہے بہت سی بھیڑ۔",
+       "hi": "यहाँ कपड़ा, बर्तन, मसाले, सब कुछ मिलता है, और साथ मिलती है बहुत सी भीड़।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"renovated pedestrian street in an old bazaar with new paving and lamps, evening, people seen from far\", \"people\": true, \"stamp\": \"2026\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار چھبیس میں بازار کا ایک حصہ نیا بنا کر پیدل چلنے والوں کے لیے کھول دیا گیا، کھانے کی گلی کے ساتھ۔",
+       "hi": "दो हज़ार छब्बीस में बाज़ार का एक हिस्सा नया बना कर पैदल चलने वालों के लिए खोल दिया गया, खाने की गली के साथ।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "لکڑی کی کھڑکیاں اور پرانی حویلیاں",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"narrow old bazaar lane with tall old havelis with carved wooden balconies on both sides, soft light, no people\", \"people\": false, \"label\": \"بھابڑا بازار\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "راجہ بازار کے پاس ایک اور پرانا بازار ہے، بھابڑا بازار۔",
+       "hi": "राजा बाज़ार के पास एक और पुराना बाज़ार है, भाबड़ा बाज़ार।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old goldsmith workshop with small tools and a lamp on a wooden table, hands only visible, warm light\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کا نام ان تاجروں اور سناروں پر ہے جو بٹوارے سے پہلے یہاں کاروبار کرتے تھے۔",
+       "hi": "इसका नाम उन ताजिरों और सुनारों पर है जो बटवारे से पहले यहाँ कारोबार करते थे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"close up of an intricately carved wooden window jharokha on an old haveli, sunlight and shadow\", \"people\": false, \"prompt2\": \"old carved wooden door with brass studs in a narrow lane, slow push in\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ان کی دولت آج بھی ان کی حویلیوں میں نظر آتی ہے، نقش و نگار والے جھروکے اور لکڑی کی بالکونیاں۔",
+       "hi": "उनकी दौलत आज भी उनकी हवेलियों में नज़र आती है, नक़्श ओ निगार वाले झरोखे और लकड़ी की बालकनियाँ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"inside an old haveli, carved wooden ceiling and painted walls, dusty sunlight beams, empty\", \"people\": false, \"label\": \"سجان سنگھ حویلی\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہیں سجان سنگھ کی حویلی ہے، جس کے دروازوں اور چھتوں پر لکڑی کا خوبصورت کام ہے۔",
+       "hi": "यहीं सुजान सिंह की हवेली है, जिसके दरवाज़ों और छतों पर लकड़ी का ख़ूबसूरत काम है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"vintage black and white scene of families with bundles and trunks walking into an old city lane, seen from behind\", \"people\": true, \"stamp\": \"1947\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بٹوارے کے بعد لدھیانہ، دہلی اور فیروزپور سے آنے والے بہت سے خاندان انہی گلیوں میں آ کر بسے۔",
+       "hi": "बटवारे के बाद लुधियाना, दिल्ली और फ़िरोज़पुर से आने वाले बहुत से ख़ानदान इन्हीं गलियों में आ कर बसे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"crumbling old haveli facade with broken wooden balcony and plants growing from cracks, overcast\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بہت سی حویلیاں اب کمزور ہو چکی ہیں، اور لوگ چاہتے ہیں کہ انہیں بچایا جائے۔",
+       "hi": "बहुत सी हवेलियाँ अब कमज़ोर हो चुकी हैं, और लोग चाहते हैं कि इन्हें बचाया जाए।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ٹرکوں پر رنگ",
+   "mood": "festive",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"colourful decorated pakistani truck with painted flowers, mirrors and chains driving on a highway, sunny\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پاکستان کی سڑکوں پر چلتے رنگین ٹرک تو آپ نے دیکھے ہوں گے۔",
+       "hi": "पाकिस्तान की सड़कों पर चलते रंगीन ट्रक तो आपने देखे होंगे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"truck art workshop with several trucks being painted in a dusty yard, artists seen from behind on ladders\", \"people\": true, \"prompt2\": \"close up of a brush painting bright flowers and a peacock on a truck panel, hand only\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مقامی کاریگروں کے مطابق راولپنڈی اس فن کے بڑے مرکزوں میں سے ہے۔",
+       "hi": "मक़ामी कारीगरों के मुताबिक़ रावलपिंडी इस फ़न के बड़े मरकज़ों में से है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"shiny reflective sticker patterns on a truck in the sun, sparkling, close up\", \"people\": false, \"label\": \"چمک پٹی\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں خاص طور پر چمک پٹی، یعنی چمکدار اسٹیکروں کا کام بہت پسند کیا جاتا ہے۔",
+       "hi": "यहाँ ख़ास तौर पर चमक पट्टी, यानी चमकदार स्टिकरों का काम बहुत पसंद किया जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"decorated truck driving on a mountain road at sunset, chains and bells swinging\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ہر ٹرک اپنے ڈرائیور کا فخر ہوتا ہے، ایک چلتی پھرتی تصویر۔",
+       "hi": "हर ट्रक अपने ड्राइवर का फ़ख़्र होता है, एक चलती फिरती तस्वीर।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "لیاقت باغ",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"quiet old public park with big trees and a memorial hall, grey afternoon, slow push in, no people\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر کے بیچ ایک باغ ہے، جس نے پاکستان کی تاریخ کے دو بہت دکھ بھرے دن دیکھے۔",
+       "hi": "शहर के बीच एक बाग़ है, जिसने पाकिस्तान की तारीख़ के दो बहुत दुख भरे दिन देखे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"vintage sepia view of a colonial era garden with a bandstand and old trees\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پہلے اسے کمپنی باغ کہتے تھے۔",
+       "hi": "पहले इसे कंपनी बाग़ कहते थे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"empty stage with an old microphone and scattered chairs in a park, black and white, sombre\", \"people\": false, \"stamp\": \"1951\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سولہ اکتوبر انیس سو اکیاون کو، یہاں ایک جلسے میں ملک کے پہلے وزیرِ اعظم لیاقت علی خان کو گولی مار دی گئی۔",
+       "hi": "सोलह अक्तूबर उन्नीस सौ इक्यावन को, यहाँ एक जलसे में मुल्क के पहले वज़ीर ए आज़म लियाक़त अली ख़ान को गोली मार दी गई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"stone gate of a park with an old name plate, trees, soft light\", \"people\": false, \"label\": \"لیاقت باغ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی کے بعد اس کا نام لیاقت باغ رکھا گیا۔",
+       "hi": "इसी के बाद इसका नाम लियाक़त बाग़ रखा गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"candles and roses at the gate of a park at night, rain, no people\", \"people\": false, \"stamp\": \"2007\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور ستائیس دسمبر دو ہزار سات کو، اسی باغ سے نکلتے ہوئے بے نظیر بھٹو کو قتل کر دیا گیا۔",
+       "hi": "और सत्ताईस दिसंबर दो हज़ार सात को, इसी बाग़ से निकलते हुए बेनज़ीर भुट्टो को क़त्ल कर दिया गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old man seen from behind sitting alone on a bench under a big tree in a park, autumn leaves\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج یہ باغ خاموش ہے، مگر شہر کے لوگ ان دنوں کو نہیں بھولے۔",
+       "hi": "आज यह बाग़ ख़ामोश है, मगर शहर के लोग उन दिनों को नहीं भूले।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "باغ اور درس گاہیں",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"large green park with tall old trees, a lake and walking paths, morning light, aerial\", \"people\": false, \"label\": \"نیشنل پارک\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر میں سانس لینے کی جگہ بھی ہے۔ ایک بڑا نیشنل پارک۔",
+       "hi": "शहर में साँस लेने की जगह भी है। एक बड़ा नेशनल पार्क।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dense old forest with sunlight through branches, quiet path, vintage warm tone\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انگریزوں کے دور میں یہ جنگل ٹوپی رکھ کہلاتا تھا، اور پوٹھوہاری زبان میں رکھ کا مطلب ہے جنگل۔",
+       "hi": "अंग्रेज़ों के दौर में यह जंगल टोपी रख कहलाता था, और पोठोहारी ज़बान में रख का मतलब है जंगल।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"families seen from behind having a picnic on grass under trees in a big park, children running far away\", \"people\": true, \"stamp\": \"1959\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو انسٹھ میں اسے نیشنل پارک بنایا گیا، اور آج یہ تقریباً تین سو تیرہ ایکڑ پر پھیلا ہے۔",
+       "hi": "उन्नीस सौ उनसठ में इसे नेशनल पार्क बनाया गया, और आज यह तक़रीबन तीन सौ तेरह एकड़ पर फैला है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"modern city park with fountains, lawns and a family entertainment building in the evening, people far away\", \"people\": true, \"label\": \"جناح پارک\", \"stamp\": \"2006\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر کے بیچ جناح پارک ہے، جو پرانی ضلعی جیل کی جگہ پر بنا اور دو ہزار چھ میں کھلا۔",
+       "hi": "शहर के बीच जिन्ना पार्क है, जो पुरानी ज़िला जेल की जगह पर बना और दो हज़ार छह में खुला।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old red brick colonial college building with arches and a clock, students seen from behind walking, afternoon\", \"people\": true, \"label\": \"گورڈن کالج\", \"stamp\": \"1893\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور اٹھارہ سو ترانوے میں یہاں گورڈن کالج شروع ہوا، جو ملک کے پرانے تعلیمی اداروں میں سے ہے۔",
+       "hi": "और अठारह सौ तिरानवे में यहाँ गॉर्डन कॉलेज शुरू हुआ, जो मुल्क के पुराने तालीमी इदारों में से है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old wooden desks in an empty colonial era classroom with sunlight through tall windows\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بٹوارے تک یہ شہر کا اکیلا کالج تھا۔",
+       "hi": "बटवारे तक यह शहर का अकेला कॉलेज था।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "نالہ لئی",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"narrow stream flowing through a dense city between houses, dry season, aerial\", \"people\": false, \"label\": \"نالہ لئی\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر کے بیچ سے ایک نالہ گزرتا ہے، جو عام دنوں میں بہت پتلا سا لگتا ہے۔",
+       "hi": "शहर के बीच से एक नाला गुज़रता है, जो आम दिनों में बहुत पतला सा लगता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"extremely heavy monsoon rain pouring on rooftops, dark sky, lightning, dramatic\", \"people\": false, \"stamp\": \"620 mm\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لیکن تئیس جولائی دو ہزار ایک کو، چند گھنٹوں میں چھ سو بیس ملی میٹر بارش ہوئی۔",
+       "hi": "लेकिन तेईस जुलाई दो हज़ार एक को, चंद घंटों में छह सौ बीस मिलीमीटर बारिश हुई।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"brown flood water rushing through city streets between houses, cars half submerged, grey sky, no people\", \"people\": false, \"prompt2\": \"flooded houses with water up to the windows, debris floating, aerial\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "نالہ دریا بن گیا، شہر کے بہت سے حصے ڈوب گئے، اور درجنوں لوگ جان سے گئے۔",
+       "hi": "नाला दरिया बन गया, शहर के बहुत से हिस्से डूब गए, और दर्जनों लोग जान से गए।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"people seen from behind standing on a bridge watching a swollen brown stream after rain\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج بھی ہر مون سون میں شہر کے لوگ اس نالے کو ڈر کر دیکھتے ہیں۔",
+       "hi": "आज भी हर मॉनसून में शहर के लोग इस नाले को डर कर देखते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"architect plans of a road beside a stream spread on a table, rolled papers, hands only\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کے ساتھ ایک بڑی سڑک بنانے کا منصوبہ برسوں سے بات چیت اور مطالعے میں ہی ہے۔",
+       "hi": "इसके साथ एक बड़ी सड़क बनाने का मंसूबा बरसों से बातचीत और मुतालए में ही है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کرکٹ کا شہر",
+   "mood": "festive",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"boys playing street cricket in a narrow lane in the evening, seen from far behind, tape ball\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "راولپنڈی والوں کو کرکٹ سے بہت پیار ہے۔",
+       "hi": "रावलपिंडी वालों को क्रिकेट से बहुत प्यार है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cricket stadium with green field and floodlights, players in white far away, sunny day, wide shot\", \"people\": false, \"prompt2\": \"red cricket ball and wooden stumps on a green pitch, close up\", \"stamp\": \"1993\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر کے راولپنڈی کرکٹ اسٹیڈیم میں پہلا ٹیسٹ میچ دسمبر انیس سو ترانوے میں ہوا، پاکستان اور زمبابوے کے درمیان۔",
+       "hi": "शहर के रावलपिंडी क्रिकेट स्टेडियम में पहला टेस्ट मैच दिसंबर उन्नीस सौ तिरानवे में हुआ, पाकिस्तान और ज़िम्बाब्वे के दरमियान।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"crowd in a stadium celebrating with green flags, seen from behind, confetti\", \"people\": true, \"stamp\": \"52\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پاکستان نے وہ میچ باون رنز سے جیتا۔",
+       "hi": "पाकिस्तान ने वह मैच बावन रन से जीता।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"stadium at night under floodlights full of fans waving green flags, aerial\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج بھی جب یہاں میچ ہوتا ہے، تو پورا شہر سبز رنگ میں رنگ جاتا ہے۔",
+       "hi": "आज भी जब यहाँ मैच होता है, तो पूरा शहर सब्ज़ रंग में रंग जाता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "آج کا راولپنڈی",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy road in rawalpindi at evening with buses, rickshaws and motorbikes, light trails\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اب چلتے ہیں آج کے راولپنڈی کی سڑکوں پر۔",
+       "hi": "अब चलते हैं आज के रावलपिंडी की सड़कों पर।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"red metro bus running on an elevated concrete track above a crowded old city road\", \"people\": false, \"stamp\": \"2015\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "چار جون دو ہزار پندرہ سے میٹرو بس صدر سے اسلام آباد تک ایک اونچے راستے پر چلتی ہے۔",
+       "hi": "चार जून दो हज़ार पंद्रह से मेट्रो बस सदर से इस्लामाबाद तक एक ऊँचे रास्ते पर चलती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"orange metro bus driving on a dedicated lane on a wide highway towards an airport, morning\", \"people\": false, \"stamp\": \"2022\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اپریل دو ہزار بائیس میں میٹرو کی اورنج لائن کھلی، جو پشاور موڑ سے نئے ایئرپورٹ تک جاتی ہے۔",
+       "hi": "अप्रैल दो हज़ार बाईस में मेट्रो की ऑरेंज लाइन खुली, जो पेशावर मोड़ से नए एयरपोर्ट तक जाती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"new wide highway curving around a city with an interchange, very few cars, aerial drone shot\", \"people\": false, \"stamp\": \"38 km\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور شہر کے گرد اڑتیس کلومیٹر لمبی رنگ روڈ بنی ہے، تاکہ بھاری ٹریفک شہر کے اندر نہ آئے۔",
+       "hi": "और शहर के गिर्द अड़तीस किलोमीटर लंबी रिंग रोड बनी है, ताकि भारी ट्रैफ़िक शहर के अंदर न आए।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"empty toll plaza under construction on a new highway, barriers, cloudy sky, no people\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر جب یہ ویڈیو بنی، نومبر دو ہزار چھبیس تک، اس کا افتتاح بار بار ٹل رہا تھا۔",
+       "hi": "मगर जब यह वीडियो बनी, नवंबर दो हज़ार छब्बीस तक, इसका इफ़्तिताह बार बार टल रहा था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"traffic jam on a city road at dusk, many cars and motorbikes, headlights, aerial\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر بڑھ رہا ہے، اور ساتھ بڑھ رہا ہے ٹریفک۔",
+       "hi": "शहर बढ़ रहा है, और साथ बढ़ रहा है ट्रैफ़िक।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پنڈی کے ذائقے",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"big pot of nihari bubbling on a fire in an old restaurant, steam, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور اب، پنڈی کا سب سے مزیدار حصہ۔ کھانا۔",
+       "hi": "और अब, पिंडी का सबसे मज़ेदार हिस्सा। खाना।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old food street at night with many small restaurants, cooks behind big pots, people seen from behind\", \"people\": true, \"label\": \"کرتارپورہ\", \"stamp\": \"1946\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کرتارپورہ کی گلی انیس سو چھیالیس سے دیسی کھانوں کے لیے مشہور ہے۔",
+       "hi": "करतारपुरा की गली उन्नीस सौ छियालीस से देसी खानों के लिए मशहूर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"bowl of nihari with fresh naan and lemon on a table, close up, steam\", \"people\": false, \"prompt2\": \"tall glass of lassi being poured, close up, hands only\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں صبح سویرے نہاری، سری پائے اور لسی ملتی ہے، اور رات کو گرم گرم تکے۔",
+       "hi": "यहाँ सुबह सवेरे निहारी, सिरी पाए और लस्सी मिलती है, और रात को गर्म गर्म तिक्के।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old restaurant kitchen with a huge copper pot and a cook ladling nihari, seen from the side, steam, early morning\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ یہاں کی سب سے مشہور نہاری کی دکان انیس سو سینتالیس سے چل رہی ہے۔",
+       "hi": "कहा जाता है कि यहाँ की सबसे मशहूर निहारी की दुकान उन्नीस सौ सैंतालीस से चल रही है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"plate of chicken pulao with two shami kebabs and salad on a table, close up, warm light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پلاؤ کباب، جو پنڈی کی پہچان بن گیا ہے۔",
+       "hi": "और पुलाव कबाब, जो पिंडी की पहचान बन गया है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"street food stall frying samosas in a big pan in the evening, crowd seen from behind\", \"people\": true, \"label\": \"صدر\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "صدر میں بینک روڈ پر شام کو چاٹ، سموسے اور گول گپوں کی رونق ہوتی ہے۔",
+       "hi": "सदर में बैंक रोड पर शाम को चाट, समोसे और गोल गप्पों की रौनक़ होती है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ راولپنڈی",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of an old dense city at sunset with old and new buildings, golden light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جو سکھوں، انگریزوں اور پاکستان، سب کے زمانے دیکھ چکا ہے۔",
+       "hi": "एक शहर जो सिखों, अंग्रेज़ों और पाकिस्तान, सब के ज़माने देख चुका है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"narrow old lane at dusk with lanterns and a cat sitting on steps, warm light, no people\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جس کی گلیوں میں تاریخ بھی ہے، شور بھی، اور بہت سی محبت بھی۔",
+       "hi": "जिसकी गलियों में तारीख़ भी है, शोर भी, और बहुत सी मोहब्बत भी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"friends seen from behind sitting at a roadside tea stall at night talking, cups of tea, warm bulb light\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جہاں صبح نہاری سے شروع ہوتی ہے، اور رات کرکٹ کی باتوں پر ختم۔",
+       "hi": "जहाँ सुबह निहारी से शुरू होती है, और रात क्रिकेट की बातों पर ख़त्म।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"city lights of rawalpindi at night seen from a distance, hills behind\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا راولپنڈی۔",
+       "hi": "यह था रावलपिंडी।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"road leading towards green hills at dawn with mist, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

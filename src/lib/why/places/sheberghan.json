@@ -1,0 +1,217 @@
+{
+ "title": "Sheberghan ki Sair: Sone ka Teela | شبرغان کی سیر: سونے کا ٹیلا",
+ "title_ur": "شبرغان کی سیر: سونے کا ٹیلا",
+ "thumb_ur": "شبرغان",
+ "place": "Sheberghan, Afghanistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Sheberghan (Jowzjan capital; gas fields)",
+   "url": "https://en.wikipedia.org/wiki/Sheberghan"
+  },
+  {
+   "name": "Wikipedia, Tillya Tepe (1978 excavation; about 20,000 gold objects; recovered 2003)",
+   "url": "https://en.wikipedia.org/wiki/Tillya_Tepe"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "سونے کا ٹیلا",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient gold jewelry with turquoise on dark cloth, close-up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو اٹھہتر میں ایک ٹیلے کے نیچے سے سونے کے ہزاروں زیور نکلے۔",
+       "hi": "उन्नीस सौ अठहत्तर में एक टीले के नीचे से सोने के हज़ारों ज़ेवर निकले।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"low dusty mound in a flat plain, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ خزانہ اس شہر کے قریب ملا۔",
+       "hi": "यह ख़ज़ाना इस शहर के क़रीब मिला।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a flat town on a plain, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے شبرغان کی سیر پر۔",
+       "hi": "आज हम चलेंगे शबरग़ान की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "36.66,65.74",
+       "شبرغان",
+       "AFG",
+       "مزار شریف@36.70,67.11",
+       "میمنہ@35.93,64.77",
+       "اندخوئی@36.93,65.10"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شبرغان افغانستان کے شمال میں صوبہ جوزجان کا صدر مقام ہے۔",
+       "hi": "शबरग़ान अफ़ग़ानिस्तान के उत्तर में सूबा जौज़जान का सदर मक़ाम है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town street, people seen from behind\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آبادی کے پکے اعداد نہیں ملتے۔",
+       "hi": "आबादी के पक्के अदद नहीं मिलते।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "طلا تپہ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"archaeological dig on a mound, tools and brushes\", \"people\": false, \"label\": \"Tillya Tepe\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس جگہ کا نام طلا تپہ ہے، یعنی سونے کا ٹیلا۔",
+       "hi": "इस जगह का नाम तिल्ला तपा है, यानी सोने का टीला।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"golden crown made of thin gold leaves, close-up\", \"people\": false, \"stamp\": \"~20,000\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "قبروں سے بیس ہزار کے قریب سونے کی چیزیں ملیں، جو تقریباً دو ہزار سال پرانی ہیں۔",
+       "hi": "क़ब्रों से बीस हज़ार के क़रीब सोने की चीज़ें मिलीं, जो तक़रीबन दो हज़ार साल पुरानी हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old bank vault door opening, dim light\", \"people\": false, \"stamp\": \"2003\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جنگ کے سالوں میں یہ خزانہ چھپا دیا گیا، اور دو ہزار تین میں دوبارہ سامنے آیا۔",
+       "hi": "जंग के सालों में यह ख़ज़ाना छुपा दिया गया, और दो हज़ार तीन में दोबारा सामने आया।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "گیس کا شہر",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"gas pipelines across a flat plain\", \"people\": false, \"stamp\": \"1960s\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شبرغان کے آس پاس قدرتی گیس کے ذخیرے ہیں، جن پر انیس سو ساٹھ کی دہائی میں کام شروع ہوا۔",
+       "hi": "शबरग़ान के आस पास क़ुदरती गैस के ज़ख़ीरे हैं, जिन पर उन्नीस सौ साठ की दहाई में काम शुरू हुआ।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ شبرغان",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"plain at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ٹیلا، اور اس کے نیچے چھپا سونا۔",
+       "hi": "एक टीला, और उसके नीचे छुपा सोना।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا شبرغان۔",
+       "hi": "यह था शबरग़ान।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

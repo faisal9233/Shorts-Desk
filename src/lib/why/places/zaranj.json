@@ -1,0 +1,211 @@
+{
+ "title": "Zaranj ki Sair: Seestan ka Shehar | زرنج کی سیر: سیستان کا شہر",
+ "title_ur": "زرنج کی سیر: سیستان کا شہر",
+ "thumb_ur": "زرنج",
+ "place": "Zaranj, Afghanistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Zaranj (Nimruz capital; history; border with Iran)",
+   "url": "https://en.wikipedia.org/wiki/Zaranj"
+  },
+  {
+   "name": "Wikipedia, Zaranj–Delaram Highway (2009)",
+   "url": "https://en.wikipedia.org/wiki/Zaranj%E2%80%93Delaram_Highway"
+  },
+  {
+   "name": "Wikipedia, Hamun Lake (Helmand ends here)",
+   "url": "https://en.wikipedia.org/wiki/Hamun_Lake"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "سیستان کا شہر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dust storm over a flat desert town, hazy sun\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ریت کے طوفان، ایک بہت پرانی سرزمین، اور سرحد کے اس پار ایران۔",
+       "hi": "रेत के तूफ़ान, एक बहुत पुरानी सरज़मीन, और सरहद के उस पार ईरान।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a desert border town, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے زرنج کی سیر پر۔",
+       "hi": "आज हम चलेंगे ज़रंज की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.96,61.86",
+       "زرنج",
+       "AFG",
+       "دلارام@32.16,63.42",
+       "لشکر گاہ@31.58,64.36",
+       "فراہ@32.37,62.11"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "زرنج افغانستان کے جنوب مغرب میں صوبہ نیمروز کا صدر مقام ہے، بالکل ایران کی سرحد پر۔",
+       "hi": "ज़रंज अफ़ग़ानिस्तान के दक्षिण पश्चिम में सूबा नीमरोज़ का सदर मक़ाम है, बिल्कुल ईरान की सरहद पर।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dusty market, people seen from behind\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آبادی کے پکے اعداد نہیں ملتے۔",
+       "hi": "आबादी के पक्के अदद नहीं मिलते।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پرانا نام",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient ruined mud cities in a desert\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "زرنج بہت پرانا نام ہے۔ صدیوں پہلے یہ سیستان کے علاقے کا مرکزی شہر تھا۔",
+       "hi": "ज़रंज बहुत पुराना नाम है। सदियों पहले यह सीस्तान के इलाक़े का मरकज़ी शहर था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"shallow lake with reeds in a desert\", \"people\": false, \"label\": \"Hamun lakes\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دریائے ہلمند کا پانی اسی علاقے میں ہامون جھیلوں میں جا کر ختم ہوتا ہے۔",
+       "hi": "दरिया-ए-हेलमंद का पानी इसी इलाक़े में हामून झीलों में जा कर ख़त्म होता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "نئی سڑک",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.96,61.86",
+       "زرنج",
+       "AFG",
+       "دلارام@32.16,63.42",
+       "لشکر گاہ@31.58,64.36",
+       "فراہ@32.37,62.11"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار نو میں زرنج سے دلارام تک ایک نئی سڑک بنی، جو اسے ملک کی بڑی شاہراہ سے ملاتی ہے۔",
+       "hi": "दो हज़ार नौ में ज़रंज से दिलाराम तक एक नई सड़क बनी, जो इसे मुल्क की बड़ी शाहराह से मिलाती है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"trucks on a desert highway\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی لیے یہ سرحدی تجارت کا ایک اہم شہر ہے۔",
+       "hi": "इसी लिए यह सरहदी तिजारत का एक अहम शहर है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ زرنج",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"desert at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "صحرا، جھیلیں، اور سرحد کا شہر۔",
+       "hi": "सहरा, झीलें, और सरहद का शहर।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"border town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا زرنج۔",
+       "hi": "यह था ज़रंज।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

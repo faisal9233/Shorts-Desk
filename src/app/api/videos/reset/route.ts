@@ -53,7 +53,7 @@ export async function POST(request: Request) {
   if (report.filesLeftOnAnotherComputer) parts.push(`${report.filesLeftOnAnotherComputer} files are on another computer and were not deleted here.`);
   if (laptopWaiting) parts.push("The laptop worker deletes its copies on the next check-in. This report does not claim those copies are gone yet.");
   if (!preserved) parts.push("The channel check after reset did not match. Review Channels before starting another run.");
-  parts.push("The YouTube connection, Everyday Why channel, Daily Video Target, and worker registration were left in place.");
+  parts.push("The YouTube connection, Dunya Ki Sair channel, Daily Video Target, and worker registration were left in place.");
   return deskJson({
     ok: preserved,
     complete,

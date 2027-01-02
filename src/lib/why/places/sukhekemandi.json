@@ -1,0 +1,275 @@
+{
+ "title": "Sukheke Mandi ki Sair: Chawal ki Zameen | سکھیکی منڈی کی سیر: چاول کی زمین",
+ "title_ur": "سکھیکی منڈی کی سیر: چاول کی زمین",
+ "thumb_ur": "سکھیکی منڈی",
+ "place": "Sukheke Mandi, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Sukheke Mandi (location; roads; rail; wheat and rice)",
+   "url": "https://en.wikipedia.org/wiki/Sukheke_Mandi"
+  },
+  {
+   "name": "CityPopulation.de, Sukheke (2017–2023)",
+   "url": "https://www.citypopulation.de/en/pakistan/punjab/hafizabad/7100207__sukheke"
+  },
+  {
+   "name": "Wikipedia, Hafizabad District (2023; rice exports)",
+   "url": "https://en.wikipedia.org/wiki/Hafizabad_District"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "چاول کی زمین",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"flooded rice paddies reflecting the sky, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پانی سے بھرے دھان کے کھیت، جن میں آسمان کا عکس۔",
+       "hi": "पानी से भरे धान के खेत, जिनमें आसमान का अक्स।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small market town among rice fields\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ پنجاب کی چاول کی پٹی ہے، اور یہاں ایک منڈی کا قصبہ ہے۔",
+       "hi": "यह पंजाब की चावल की पट्टी है, और यहाँ एक मंडी का क़स्बा है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town among green rice fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے سکھیکی منڈی کی سیر پر۔",
+       "hi": "आज हम चलेंगे सुखेकी मंडी की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.87,73.51",
+       "سکھیکی منڈی",
+       "PAK",
+       "حافظ آباد@32.07,73.69",
+       "پنڈی بھٹیاں@31.90,73.27",
+       "جھنگ@31.27,72.32"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سکھیکی منڈی پنجاب کے ضلع حافظ آباد کا ایک قصبہ ہے، حافظ آباد شہر سے تقریباً تیس کلومیٹر، اور پنڈی بھٹیاں سے تقریباً تئیس کلومیٹر۔",
+       "hi": "सुखेकी मंडी पंजाब के ज़िले हाफ़िज़ाबाद का एक क़स्बा है, हाफ़िज़ाबाद शहर से तक़रीबन तीस किलोमीटर, और पिंडी भट्टियाँ से तक़रीबन तेईस किलोमीटर।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"50,458\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً ساڑھے پچاس ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन साढ़े पचास हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.87,73.51",
+       "سکھیکی منڈی",
+       "PAK",
+       "حافظ آباد@32.07,73.69",
+       "پنڈی بھٹیاں@31.90,73.27",
+       "جھنگ@31.27,72.32"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سترہ میں یہ تقریباً ساڑھے بیالیس ہزار تھی۔",
+       "hi": "दो हज़ार सत्रह में यह तक़रीबन साढ़े बयालीस हज़ार थी।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "سڑک، ریل اور موٹروے",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"motorway interchange near fields, aerial\", \"people\": false, \"label\": \"M-2\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ قصبہ سرگودھا لاہور روڈ اور فیصل آباد وزیرآباد ریلوے لائن پر ہے، اور ایم ٹو موٹروے کا ایک انٹرچینج بھی پاس ہے۔",
+       "hi": "यह क़स्बा सरगोधा लाहौर रोड और फ़ैसलाबाद वज़ीराबाद रेलवे लाइन पर है, और एम टू मोटरवे का एक इंटरचेंज भी पास है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.87,73.51",
+       "سکھیکی منڈی",
+       "PAK",
+       "حافظ آباد@32.07,73.69",
+       "پنڈی بھٹیاں@31.90,73.27",
+       "جھنگ@31.27,72.32"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، حافظ آباد اور پنڈی بھٹیاں کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, हाफ़िज़ाबाद और पिंडी भट्टियाँ की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among rice fields, aerial\", \"people\": false, \"stamp\": \"1,319,909\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پورے ضلع حافظ آباد کی آبادی دو ہزار تئیس میں تقریباً تیرہ لاکھ بیس ہزار تھی۔",
+       "hi": "पूरे ज़िले हाफ़िज़ाबाद की आबादी दो हज़ार तेईस में तक़रीबन तेरह लाख बीस हज़ार थी।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "گندم اور چاول",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"farmers seen from far transplanting rice\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سکھیکی منڈی ایک زرعی قصبہ ہے، اور گندم اور چاول کے لیے جانا جاتا ہے۔",
+       "hi": "सुखेकी मंडी एक ज़रई क़स्बा है, और गेहूँ और चावल के लिए जाना जाता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rice sacks stacked in a warehouse\", \"people\": false, \"stamp\": \"~10%\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے کے مطابق ملک کی چاول کی برآمد کا تقریباً دس فیصد حافظ آباد کے علاقے سے آتا ہے۔",
+       "hi": "एक ज़रिये के मुताबिक़ मुल्क की चावल की बरामद का तक़रीबन दस फ़ीसद हाफ़िज़ाबाद के इलाक़े से आता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ سکھیکی منڈی",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rice fields at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک قصبہ، جس کے کھیت ملک کے دسترخوان تک پہنچتے ہیں۔",
+       "hi": "एक क़स्बा, जिसके खेत मुल्क के दस्तरख़्वान तक पहुँचते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا سکھیکی منڈی۔",
+       "hi": "यह था सुखेकी मंडी।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

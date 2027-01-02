@@ -1,0 +1,586 @@
+{
+ "title": "Arifwala ki Sair: Nehar se Bana Shehar | عارف والا کی سیر: نہر سے بنا شہر",
+ "title_ur": "عارف والا کی سیر: نہر سے بنا شہر",
+ "thumb_ur": "عارف والا: نیلی بار کا شہر",
+ "place": "Arifwala, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Arif Wala (2023: 157,063)",
+   "url": "https://en.wikipedia.org/wiki/Arif_Wala"
+  },
+  {
+   "name": "Wikipedia, Arif Wala Tehsil (30 UCs; ~75% rural; industries)",
+   "url": "https://en.wikipedia.org/wiki/Arif_Wala_Tehsil"
+  },
+  {
+   "name": "CityPopulation.de, Arifwala Tehsil (2023: 999,278)",
+   "url": "https://citypopulation.de/en/pakistan/punjab/admin/pakpattan/72502__arifwala"
+  },
+  {
+   "name": "Wikipedia, Lower Bari Doab Canal (1914; Balloki 1911–13)",
+   "url": "https://en.wikipedia.org/wiki/Lower_Bari_Doab_Canal"
+  },
+  {
+   "name": "Wikipedia, Punjab Canal Colonies (Lower Bari Doab 1914–24)",
+   "url": "https://en.wikipedia.org/wiki/Punjab_Canal_Colonies"
+  },
+  {
+   "name": "Dawn, Canal colonisation in the Punjab (Neeli Bar)",
+   "url": "https://www.dawn.com/news/621464"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "نیلی بار",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dry scrubland with grazing cattle under a pale sky, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سو سال پہلے یہاں دور دور تک خشک جنگل اور چراگاہیں تھیں۔ لوگ اس علاقے کو نیلی بار کہتے تھے۔",
+       "hi": "सौ साल पहले यहाँ दूर दूर तक ख़ुश्क जंगल और चरागाहें थीं। लोग इस इलाक़े को नीली बार कहते थे।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cracked dry earth with thorny bushes, harsh sun\", \"people\": false, \"label\": \"بار\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بار کا مطلب ہے وہ اونچی، خشک زمین جہاں دریا کا پانی نہ پہنچتا ہو۔",
+       "hi": "बार का मतलब है वह ऊँची, ख़ुश्क ज़मीन जहाँ दरिया का पानी न पहुँचता हो।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"canal water reaching dry land turning into green fields, time lapse feel\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ایک نہر آئی، اور ریت کی جگہ کپاس کے کھیت لہلہانے لگے۔",
+       "hi": "फिर एक नहर आई, और रेत की जगह कपास के खेत लहलहाने लगे।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town with markets and traffic, aerial, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس نہر کے کنارے ایک گاؤں بسا، جو آج ڈیڑھ لاکھ سے زیادہ لوگوں کا شہر ہے۔",
+       "hi": "इस नहर के किनारे एक गाँव बसा, जो आज डेढ़ लाख से ज़्यादा लोगों का शहर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a farm town surrounded by cotton fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے عارف والا کی سیر پر۔",
+       "hi": "आज हम चलेंगे आरिफ़ वाला की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.29,73.07",
+       "عارف والا",
+       "PAK",
+       "پاکپتن@30.34,73.39",
+       "ساہیوال@30.66,73.11",
+       "وہاڑی@30.04,72.35"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "عارف والا پنجاب کے ضلع پاکپتن کی ایک تحصیل اور شہر ہے۔",
+       "hi": "आरिफ़ वाला पंजाब के ज़िले पाकपत्तन की एक तहसील और शहर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old shrine dome at sunset, distant view\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، پاکپتن کی سیر سے ہی ہم نے یہ سلسلہ شروع کیا تھا۔",
+       "hi": "याद रहे, पाकपत्तन की सैर से ही हमने यह सिलसिला शुरू किया था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.29,73.07",
+       "عارف والا",
+       "PAK",
+       "پاکپتن@30.34,73.39",
+       "ساہیوال@30.66,73.11",
+       "وہاڑی@30.04,72.35"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "عارف والا پاکپتن کے مغرب میں ہے، اور یہاں سے ساہیوال اور وہاڑی بھی زیادہ دور نہیں۔",
+       "hi": "आरिफ़ वाला पाकपत्तन के मग़रिब में है, और यहाँ से साहीवाल और वहाड़ी भी ज़्यादा दूर नहीं।"
+      },
+      {
+       "ur": "آبادی کے لحاظ سے یہ پاکستان کا تقریباً سترواں بڑا شہر ہے۔",
+       "hi": "आबादी के लिहाज़ से यह पाकिस्तान का तक़रीबन सत्तरवाँ बड़ा शहर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy bazaar with rickshaws and shops, people seen from far, afternoon\", \"people\": true, \"stamp\": \"157,063\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں عارف والا شہر کی آبادی تقریباً ایک لاکھ ستاون ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में आरिफ़ वाला शहर की आबादी तक़रीबन एक लाख सत्तावन हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among wheat fields, aerial\", \"people\": false, \"stamp\": \"999,278\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پوری تحصیل کی آبادی تقریباً دس لاکھ تک پہنچ گئی ہے۔",
+       "hi": "और पूरी तहसील की आबादी तक़रीबन दस लाख तक पहुँच गई है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"farmer seen from behind walking along a field path at dawn\", \"people\": true, \"stamp\": \"~75%\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تحصیل کے تقریباً تین چوتھائی لوگ دیہات میں رہتے ہیں، اور ان میں سے زیادہ تر کسان ہیں۔",
+       "hi": "तहसील के तक़रीबन तीन चौथाई लोग देहात में रहते हैं, और इनमें से ज़्यादा तर किसान हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.29,73.07",
+       "عارف والا",
+       "PAK",
+       "پاکپتن@30.34,73.39",
+       "ساہیوال@30.66,73.11",
+       "وہاڑی@30.04,72.35"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تحصیل تیس یونین کونسلوں میں بٹی ہوئی ہے۔",
+       "hi": "तहसील तीस यूनियन कौंसिलों में बटी हुई है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"grain market with sacks and traders talking, people seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں پنجابی بولی جاتی ہے، اور شہر کی زندگی منڈی اور کھیتوں کے موسم کے ساتھ چلتی ہے۔",
+       "hi": "यहाँ पंजाबी बोली जाती है, और शहर की ज़िंदगी मंडी और खेतों के मौसम के साथ चलती है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "نہر کا تحفہ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small village of mud houses with a well, sepia painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیسویں صدی میں یہ صرف ایک چھوٹا سا گاؤں تھا، جسے چک کے نمبر سے پہچانا جاتا تھا۔",
+       "hi": "उन्नीसवीं सदी में यह सिर्फ़ एक छोटा सा गाँव था, जिसे चक के नंबर से पहचाना जाता था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.29,73.07",
+       "عارف والا",
+       "PAK",
+       "پاکپتن@30.34,73.39",
+       "ساہیوال@30.66,73.11",
+       "وہاڑی@30.04,72.35"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے کے مطابق دریائے ستلج کے پاس سے لے کر آج کے عارف والا تک کا علاقہ نیلی بار کہلاتا تھا۔",
+       "hi": "एक ज़रिये के मुताबिक़ दरियाए सतलज के पास से ले कर आज के आरिफ़ वाला तक का इलाक़ा नीली बार कहलाता था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"herders seen from far with buffaloes at a pond, painting style\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کے لوگ زیادہ تر مویشی پالتے تھے، اور بارش کے پانی پر گزارا کرتے تھے۔",
+       "hi": "यहाँ के लोग ज़्यादा तर मवेशी पालते थे, और बारिश के पानी पर गुज़ारा करते थे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old barrage with gates across a river, sepia photograph look\", \"people\": false, \"stamp\": \"1911–13\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر انگریزوں نے دریائے راوی پر بلوکی بیراج بنایا، جو انیس سو گیارہ سے تیرہ کے بیچ مکمل ہوا۔",
+       "hi": "फिर अंग्रेज़ों ने दरियाए रावी पर बल्लोकी बैराज बनाया, जो उन्नीस सौ ग्यारह से तेरह के बीच मुकम्मल हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"long straight canal through flat land, aerial, morning\", \"people\": false, \"label\": \"لوئر باری دوآب\", \"stamp\": \"1914\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو چودہ میں یہاں سے لوئر باری دوآب نہر نکالی گئی۔",
+       "hi": "उन्नीस सौ चौदह में यहाँ से लोअर बारी दोआब नहर निकाली गई।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.29,73.07",
+       "عارف والا",
+       "PAK",
+       "پاکپتن@30.34,73.39",
+       "ساہیوال@30.66,73.11",
+       "وہاڑی@30.04,72.35"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ نہر ساہیوال، جو اُس وقت منٹگمری کہلاتا تھا، اور ملتان کے اضلاع کی زمینوں تک پانی لے گئی۔",
+       "hi": "यह नहर साहीवाल, जो उस वक़्त मोंटगोमरी कहलाता था, और मुल्तान के अज़ला की ज़मीनों तक पानी ले गई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"settlers seen from far with bullock carts arriving at new fields, painting style\", \"people\": true, \"stamp\": \"1914–1924\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو چودہ سے انیس سو چوبیس تک اس نہر کے کنارے نئی بستیاں، یعنی چک، بسائے گئے۔",
+       "hi": "उन्नीस सौ चौदह से उन्नीस सौ चौबीस तक इस नहर के किनारे नई बस्तियाँ, यानी चक, बसाए गए।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"village signboard with a chak number by a canal road\", \"people\": false, \"label\": \"چک نمبر\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ہر چک کو ایک نمبر دیا گیا، اور آج بھی یہاں کے بہت سے گاؤں انہی نمبروں سے جانے جاتے ہیں۔",
+       "hi": "हर चक को एक नंबर दिया गया, और आज भी यहाँ के बहुत से गाँव इन्हीं नंबरों से जाने जाते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.29,73.07",
+       "عارف والا",
+       "PAK",
+       "پاکپتن@30.34,73.39",
+       "ساہیوال@30.66,73.11",
+       "وہاڑی@30.04,72.35"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "قبولہ، عارف والا اور وہاڑی جیسے قصبے اسی نہری آبادکاری کے ساتھ بڑھے۔",
+       "hi": "क़बूला, आरिफ़ वाला और वहाड़ी जैसे क़स्बे इसी नहरी आबादकारी के साथ बढ़े।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"golden wheat field with farmers seen from far harvesting\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کسانوں کو زمینیں الاٹ ہوئیں، اور جہاں پہلے جنگل تھا وہاں گندم اور کپاس اگنے لگی۔",
+       "hi": "किसानों को ज़मीनें अलॉट हुईं, और जहाँ पहले जंगल था वहाँ गेहूँ और कपास उगने लगी।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کپاس کا شہر",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tractor ploughing a field with birds following, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج عارف والا کی معیشت کھیتی باڑی پر چلتی ہے۔",
+       "hi": "आज आरिफ़ वाला की मईशत खेती बाड़ी पर चलती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"potato harvest with sacks in a field, workers seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کپاس، گندم، چاول، آلو اور اناج کی کاشت ہوتی ہے۔",
+       "hi": "यहाँ कपास, गेहूँ, चावल, आलू और अनाज की काश्त होती है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green wheat field in winter morning fog\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سردیوں میں کھیت گندم سے سبز ہوتے ہیں، اور گرمیوں میں کپاس اور چاول کی باری آتی ہے۔",
+       "hi": "सर्दियों में खेत गेहूँ से सब्ज़ होते हैं, और गर्मियों में कपास और चावल की बारी आती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cotton ginning factory with heaps of white cotton, workers seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر میں کپاس کی جننگ اور پریسنگ کے کارخانے ہیں، جہاں کپاس سے بیج الگ کر کے اس کی گانٹھیں بنائی جاتی ہیں۔",
+       "hi": "शहर में कपास की जिनिंग और प्रेसिंग के कारख़ाने हैं, जहाँ कपास से बीज अलग कर के इसकी गाँठें बनाई जाती हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"flour mill with sacks stacked high, warm light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آٹے کی ملیں، چاول کی ملیں، اور کھانے کے تیل اور گھی کے کارخانے بھی یہاں ہیں۔",
+       "hi": "आटे की मिलें, चावल की मिलें, और खाने के तेल और घी के कारख़ाने भी यहाँ हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"warehouse with stacked fertilizer bags, trucks outside\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کھاد کی کمپنیوں کے دفتر اور گودام بھی یہاں ہیں، کیونکہ آس پاس ہزاروں ایکڑ زمین کاشت ہوتی ہے۔",
+       "hi": "खाद की कंपनियों के दफ़्तर और गोदाम भी यहाँ हैं, क्योंकि आस पास हज़ारों एकड़ ज़मीन काश्त होती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cotton market with trucks and traders, dusty golden light\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کپاس کی چنائی کے موسم میں پورا علاقہ سفید ہو جاتا ہے، اور منڈیوں میں رونق لگ جاتی ہے۔",
+       "hi": "कपास की चुनाई के मौसम में पूरा इलाक़ा सफ़ेद हो जाता है, और मंडियों में रौनक़ लग जाती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"roadside tea hotel at night with men seen from far on benches\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شام کو شہر کے بازاروں میں چائے کے ہوٹل آباد ہوتے ہیں، اور کسان دن بھر کی منڈی کا حال سناتے ہیں۔",
+       "hi": "शाम को शहर के बाज़ारों में चाय के होटल आबाद होते हैं, और किसान दिन भर की मंडी का हाल सुनाते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ عارف والا",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"canal at sunset with fields on both sides\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جو ایک نہر کے پانی سے پیدا ہوا، اور آج ہزاروں کسانوں کی محنت سے پلتا ہے۔",
+       "hi": "एक शहर जो एक नहर के पानी से पैदा हुआ, और आज हज़ारों किसानों की मेहनत से पलता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"farm town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا عارف والا۔",
+       "hi": "यह था आरिफ़ वाला।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"canal road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

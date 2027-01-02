@@ -1,0 +1,301 @@
+{
+ "title": "Shakargarh ki Sair: Chaar mein se Aik | شکرگڑھ کی سیر: چار میں سے ایک",
+ "title_ur": "شکرگڑھ کی سیر: چار میں سے ایک",
+ "thumb_ur": "شکرگڑھ",
+ "place": "Shakargarh, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Shakargarh Tehsil (1853; Radcliffe Award; 2023: 769,339; city 126,742)",
+   "url": "https://en.wikipedia.org/wiki/Shakargarh_Tehsil"
+  },
+  {
+   "name": "Wikipedia, Shakargarh",
+   "url": "https://en.wikipedia.org/wiki/Shakargarh"
+  },
+  {
+   "name": "Wikipedia, Narowal District (1991)",
+   "url": "https://en.wikipedia.org/wiki/Narowal_District"
+  },
+  {
+   "name": "Punjab Gazetteers, Narowal Gazetteer",
+   "url": "https://gazetteers.punjab.gov.pk/uploads/flipbooks/narowal/2021/files/basic-html/page40.html"
+  },
+  {
+   "name": "CityPopulation.de, Shakargarh",
+   "url": "https://www.citypopulation.de/en/pakistan/punjab/narowal/7230208__shakargarh"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "چار میں سے ایک",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old map on a desk with a pencil line being drawn, sepia\", \"people\": false, \"stamp\": \"1947\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو سینتالیس۔ نقشے پر ایک لکیر کھینچی جاتی ہے۔ ایک ضلع کی چار تحصیلیں ہیں۔",
+       "hi": "उन्नीस सौ सैंतालीस। नक़्शे पर एक लकीर खींची जाती है। एक ज़िले की चार तहसीलें हैं।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.26,75.16",
+       "شکرگڑھ",
+       "PAK",
+       "نارووال@32.10,74.87",
+       "کرتارپور@32.09,75.02",
+       "سیالکوٹ@32.49,74.53"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تین ایک طرف چلی جاتی ہیں، اور صرف ایک دوسری طرف آتی ہے۔",
+       "hi": "तीन एक तरफ़ चली जाती हैं, और सिर्फ़ एक दूसरी तरफ़ आती है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town near a river with hills in the far north, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے شکرگڑھ کی سیر پر۔",
+       "hi": "आज हम चलेंगे शकरगढ़ की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.26,75.16",
+       "شکرگڑھ",
+       "PAK",
+       "نارووال@32.10,74.87",
+       "کرتارپور@32.09,75.02",
+       "سیالکوٹ@32.49,74.53"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شکرگڑھ پنجاب کے ضلع نارووال کی ایک تحصیل اور شہر ہے، دریائے راوی کے کنارے۔",
+       "hi": "शकरगढ़ पंजाब के ज़िले नारोवाल की एक तहसील और शहर है, दरियाए रावी के किनारे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"126,742\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ ستائیس ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख सत्ताईस हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among green fields, aerial\", \"people\": false, \"stamp\": \"769,339\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پوری تحصیل کی آبادی تقریباً سات لاکھ انہتر ہزار، جن میں سے صرف تقریباً سولہ فیصد شہروں میں رہتے ہیں۔",
+       "hi": "और पूरी तहसील की आबादी तक़रीबन सात लाख उनहत्तर हज़ार, जिनमें से सिर्फ़ तक़रीबन सोलह फ़ीसद शहरों में रहते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"white gurdwara domes behind trees\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، نارووال کی سیر ہم پہلے کر چکے ہیں۔ کرتارپور بھی اسی شکرگڑھ تحصیل میں ہے۔",
+       "hi": "याद रहे, नारोवाल की सैर हम पहले कर चुके हैं। करतारपुर भी इसी शकरगढ़ तहसील में है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "گورداسپور سے نارووال تک",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"colonial district office, sepia\", \"people\": false, \"stamp\": \"1853\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شکرگڑھ تحصیل اٹھارہ سو تریپن میں بنی، اور یہ ضلع گورداسپور کا حصہ تھی۔",
+       "hi": "शकरगढ़ तहसील अठारह सौ तिरपन में बनी, और यह ज़िला गुरदासपुर का हिस्सा थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.26,75.16",
+       "شکرگڑھ",
+       "PAK",
+       "نارووال@32.10,74.87",
+       "کرتارپور@32.09,75.02",
+       "سیالکوٹ@32.49,74.53"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو سینتالیس میں ریڈکلف ایوارڈ کے تحت گورداسپور کی تین تحصیلیں بھارت کو ملیں، اور صرف شکرگڑھ پاکستان میں آئی۔",
+       "hi": "उन्नीस सौ सैंतालीस में रेडक्लिफ़ अवार्ड के तहत गुरदासपुर की तीन तहसीलें भारत को मिलीं, और सिर्फ़ शकरगढ़ पाकिस्तान में आई।"
+      },
+      {
+       "ur": "بعد میں یہ سیالکوٹ ضلع کا حصہ بنی، اور انیس سو اکانوے میں نیا ضلع نارووال بنا۔",
+       "hi": "बाद में यह सियालकोट ज़िले का हिस्सा बनी, और उन्नीस सौ इक्यानवे में नया ज़िला नारोवाल बना।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "راوی کے پار",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"wide river ravi with green banks, aerial\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دریائے راوی شکرگڑھ کو ضلع کے باقی حصے سے الگ کرتا ہے، اور شمال میں یہ جموں کی سرحد کو چھوتا ہے۔",
+       "hi": "दरियाए रावी शकरगढ़ को ज़िले के बाक़ी हिस्से से अलग करता है, और शुमाल में यह जम्मू की सरहद को छूता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"farmers seen from far in a rice field\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کی زمین سرسبز ہے، اور لوگ زیادہ تر کھیتی باڑی کرتے ہیں۔",
+       "hi": "यहाँ की ज़मीन सरसब्ज़ है, और लोग ज़्यादा तर खेती बाड़ी करते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green fields with distant blue mountains on the horizon\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "صاف دنوں میں شمال کی طرف دور پہاڑ بھی نظر آتے ہیں۔",
+       "hi": "साफ़ दिनों में शुमाल की तरफ़ दूर पहाड़ भी नज़र आते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ شکرگڑھ",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"river ravi at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "چار میں سے ایک تحصیل، جو تقسیم کے وقت اس طرف آئی، اور آج راوی کے کنارے بستی ہے۔",
+       "hi": "चार में से एक तहसील, जो तक़सीम के वक़्त इस तरफ़ आई, और आज रावी के किनारे बसती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا شکرگڑھ۔",
+       "hi": "यह था शकरगढ़।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

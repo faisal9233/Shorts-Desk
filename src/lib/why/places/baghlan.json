@@ -1,0 +1,230 @@
+{
+ "title": "Baghlan ki Sair: Cheeni aur Khandar | بغلان کی سیر: چینی اور کھنڈر",
+ "title_ur": "بغلان کی سیر: چینی اور کھنڈر",
+ "thumb_ur": "بغلان",
+ "place": "Baghlan, Afghanistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Baghlan (city; sugar factory; Kunduz River)",
+   "url": "https://en.wikipedia.org/wiki/Baghlan"
+  },
+  {
+   "name": "Wikipedia, Surkh Kotal (Kushan temple near Baghlan)",
+   "url": "https://en.wikipedia.org/wiki/Surkh_Kotal"
+  },
+  {
+   "name": "Wikipedia, Rabatak inscription (found 1993; Kanishka)",
+   "url": "https://en.wikipedia.org/wiki/Rabatak_inscription"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "چینی اور کھنڈر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ruins of terraced stone steps on a dry hill, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک پرانی چینی مل، اور اس کے پاس پہاڑی پر دو ہزار سال پرانا مندر۔",
+       "hi": "एक पुरानी चीनी मिल, और उसके पास पहाड़ी पर दो हज़ार साल पुराना मंदिर।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town in a green river valley, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے بغلان کی سیر پر۔",
+       "hi": "आज हम चलेंगे बग़लान की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "36.14,68.70",
+       "بغلان",
+       "AFG",
+       "پل خمری@35.95,68.70",
+       "قندوز@36.73,68.87",
+       "سرخ کوتل@36.05,68.60"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بغلان افغانستان کے شمال میں صوبہ بغلان کا شہر ہے، دریائے قندوز کی وادی میں۔",
+       "hi": "बग़लान अफ़ग़ानिस्तान के उत्तर में सूबा बग़लान का शहर है, दरिया-ए-क़ुंदुज़ की वादी में।"
+      },
+      {
+       "ur": "صوبے کا صدر مقام یہ نہیں، بلکہ جنوب میں پل خمری ہے۔",
+       "hi": "सूबे का सदर मक़ाम यह नहीं, बल्कि दक्षिण में पुल-ए-ख़ुमरी है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small market, people seen from behind\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آبادی کے پکے اعداد نہیں ملتے۔",
+       "hi": "आबादी के पक्के अदद नहीं मिलते।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "چینی کا کارخانہ",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old sugar factory building with a tall chimney\", \"people\": false, \"stamp\": \"1940s\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو چالیس کی دہائی میں یہاں چقندر سے چینی بنانے کا کارخانہ لگا۔",
+       "hi": "उन्नीस सौ चालीस की दहाई में यहाँ चुक़ंदर से चीनी बनाने का कारख़ाना लगा।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"sugar beets piled in a field, close-up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ ملک کے پہلے بڑے کارخانوں میں سے ایک تھا۔",
+       "hi": "यह मुल्क के पहले बड़े कारख़ानों में से एक था।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "سرخ کوتل",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient terraced temple ruins on a red hill\", \"people\": false, \"label\": \"Surkh Kotal\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "قریب ہی سرخ کوتل ہے، جہاں کُشان بادشاہوں کا ایک بڑا مندر ملا۔",
+       "hi": "क़रीब ही सुर्ख़ कोतल है, जहाँ कुशान बादशाहों का एक बड़ा मंदिर मिला।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient stone tablet with carved script, close-up\", \"people\": false, \"label\": \"Rabatak inscription\", \"stamp\": \"1993\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو ترانوے میں یہاں ایک کتبہ ملا، جس میں کُشان بادشاہ کنشک کا ذکر ہے۔",
+       "hi": "उन्नीस सौ तिरानवे में यहाँ एक कतबा मिला, जिसमें कुशान बादशाह कनिष्क का ज़िक्र है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "36.14,68.70",
+       "بغلان",
+       "AFG",
+       "پل خمری@35.95,68.70",
+       "قندوز@36.73,68.87",
+       "سرخ کوتل@36.05,68.60"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، کنشک کا دور پشاور سے بھی جڑا ہے، جس کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, कनिष्क का दौर पेशावर से भी जुड़ा है, जिसकी सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ بغلان",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"valley at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "چینی کا کارخانہ، اور پہاڑی پر کُشانوں کی یاد۔",
+       "hi": "चीनी का कारख़ाना, और पहाड़ी पर कुशानों की याद।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا بغلان۔",
+       "hi": "यह था बग़लान।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

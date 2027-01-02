@@ -1,0 +1,428 @@
+{
+ "title": "Sahiwal (Sargodha) ki Sair: Jhelum ke Kinare | ساہیوال (سرگودھا) کی سیر: جہلم کے کنارے",
+ "title_ur": "ساہیوال (سرگودھا) کی سیر: جہلم کے کنارے",
+ "thumb_ur": "ساہیوال، سرگودھا",
+ "place": "Sahiwal (Sargodha), Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Sahiwal Tehsil, Sargodha (~40 km; Jhelum mounds)",
+   "url": "https://en.wikipedia.org/wiki/Sahiwal_Tehsil,_Sargodha"
+  },
+  {
+   "name": "Wikipedia, Sahiwal, Sargodha (2023: 57,374)",
+   "url": "https://en.wikipedia.org/wiki/Sahiwal,_Sargodha"
+  },
+  {
+   "name": "CityPopulation.de, Sahiwal Tehsil (2017: 340,695; 2023: 407,487)",
+   "url": "https://www.citypopulation.de/en/pakistan/punjab/admin/sargodha/73004__sahiwal"
+  },
+  {
+   "name": "Wikipedia, Sargodha District (2023: 4,334,448)",
+   "url": "https://en.wikipedia.org/wiki/Sargodha_District"
+  },
+  {
+   "name": "Dawn, Sargodha's citrus claim to fame",
+   "url": "https://www.dawn.com/news/1596833/sarghodas-citrus-claim-to-fame"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "دو ساہیوال",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"two road signs pointing in different directions on a rural highway, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پاکستان میں ساہیوال نام کے دو شہر ہیں۔ ایک بڑا شہر جو اپنا ضلع ہے، اور ایک چھوٹا قصبہ جو سرگودھا کی گود میں بسا ہے۔",
+       "hi": "पाकिस्तान में साहीवाल नाम के दो शहर हैं। एक बड़ा शहर जो अपना ज़िला है, और एक छोटा क़स्बा जो सरगोधा की गोद में बसा है।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"wide river with sandy banks and fields, golden light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم اس دوسرے ساہیوال کی بات کریں گے، جو دریائے جہلم کے پاس ہے۔",
+       "hi": "आज हम इस दूसरे साहीवाल की बात करेंगे, जो दरियाए जेहलम के पास है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old earthen mounds near a river with village houses, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ یہ بستی بہت پرانی ہے، اور کبھی دریا کے کنارے ٹیلوں پر آباد تھی۔",
+       "hi": "कहा जाता है कि यह बस्ती बहुत पुरानी है, और कभी दरिया के किनारे टीलों पर आबाद थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a small town among citrus orchards, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے ساہیوال، سرگودھا کی سیر پر۔",
+       "hi": "आज हम चलेंगे साहीवाल, सरगोधा की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.97,72.33",
+       "ساہیوال",
+       "PAK",
+       "سرگودھا@32.08,72.67",
+       "جھنگ@31.27,72.32",
+       "خوشاب@32.30,72.35"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ساہیوال پنجاب کے ضلع سرگودھا کی سات تحصیلوں میں سے ایک ہے۔",
+       "hi": "साहीवाल पंजाब के ज़िले सरगोधा की सात तहसीलों में से एक है।"
+      },
+      {
+       "ur": "یہ سرگودھا شہر سے تقریباً چالیس کلومیٹر دور، سرگودھا ملتان روڈ پر ہے۔",
+       "hi": "यह सरगोधा शहर से तक़रीबन चालीस किलोमीटर दूर, सरगोधा मुल्तान रोड पर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small town bazaar with shops and people seen from far, morning\", \"people\": true, \"stamp\": \"57,374\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں ساہیوال قصبے کی آبادی تقریباً ستاون ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में साहीवाल क़स्बे की आबादी तक़रीबन सत्तावन हज़ार थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among green fields, aerial\", \"people\": false, \"stamp\": \"407,487\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پوری تحصیل کی آبادی تقریباً چار لاکھ سات ہزار۔",
+       "hi": "और पूरी तहसील की आबादी तक़रीबन चार लाख सात हज़ार।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"new houses at the edge of a village, daylight\", \"people\": false, \"stamp\": \"340,695\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سترہ میں تحصیل کی آبادی تقریباً تین لاکھ اکتالیس ہزار تھی، یعنی چھ سال میں ساٹھ ہزار سے زیادہ لوگ بڑھ گئے۔",
+       "hi": "दो हज़ार सत्रह में तहसील की आबादी तक़रीबन तीन लाख इकतालीस हज़ार थी, यानी छह साल में साठ हज़ार से ज़्यादा लोग बढ़ गए।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"elders seen from far on charpais under a tree, afternoon\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں زیادہ تر لوگ پنجابی بولتے ہیں۔",
+       "hi": "यहाँ ज़्यादा तर लोग पंजाबी बोलते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "دریا کے ٹیلے",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"pottery shards on a mound, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک مقامی روایت کے مطابق ماہرین آثار سمجھتے ہیں کہ یہاں بہت پرانے زمانے سے لوگ آباد ہیں۔",
+       "hi": "एक मक़ामी रिवायत के मुताबिक़ माहिरीन ए आसार समझते हैं कि यहाँ बहुत पुराने ज़माने से लोग आबाद हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"three low mounds beside a river at dusk, painting style\", \"people\": false, \"stamp\": \"3 ٹیلے\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ پرانا ساہیوال دریائے جہلم کے کنارے تین ٹیلوں پر پھیلا ہوا تھا۔",
+       "hi": "कहा जाता है कि पुराना साहीवाल दरियाए जेहलम के किनारे तीन टीलों पर फैला हुआ था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old manuscript and a magnifying glass on a table, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر سچ یہ ہے کہ اس کے بارے میں پکے تاریخی ثبوت کم ملتے ہیں، اور یہ باتیں زیادہ تر روایتوں پر چلتی ہیں۔",
+       "hi": "मगर सच यह है कि इसके बारे में पक्के तारीख़ी सुबूत कम मिलते हैं, और यह बातें ज़्यादा तर रिवायतों पर चलती हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"river bank with green crops and grazing buffaloes, morning\", \"people\": false, \"label\": \"دریائے جہلم\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دریائے جہلم آج بھی اس علاقے کی زندگی ہے۔ اس کے کنارے کی زمین بہت زرخیز ہے۔",
+       "hi": "दरियाए जेहलम आज भी इस इलाक़े की ज़िंदगी है। इसके किनारे की ज़मीन बहुत ज़रख़ेज़ है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"flooded fields beside a river under grey clouds\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر برسات میں یہی دریا کبھی کبھی کناروں سے باہر نکل کر کھیتوں کو بھی ڈبو دیتا ہے۔",
+       "hi": "मगर बरसात में यही दरिया कभी कभी किनारों से बाहर निकल कर खेतों को भी डुबो देता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کینو کی زمین",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"citrus orchard full of bright oranges, golden light\", \"people\": false, \"label\": \"کینو\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ساہیوال سرگودھا ضلع میں ہے، اور سرگودھا پورے ملک میں کینو کے لیے مشہور ہے۔",
+       "hi": "साहीवाल सरगोधा ज़िले में है, और सरगोधा पूरे मुल्क में कीनू के लिए मशहूर है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tractor trolley full of oranges on a village road\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سردیوں میں باغوں میں نارنجی رنگ کے کینو لٹکتے ہیں، اور ٹرالیاں بھر بھر کر منڈی جاتی ہیں۔",
+       "hi": "सर्दियों में बाग़ों में नारंजी रंग के कीनू लटकते हैं, और ट्रॉलियाँ भर भर कर मंडी जाती हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"buffaloes at a village pond with sugarcane fields behind\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں گندم، گنا اور چارہ بھی اگایا جاتا ہے، اور بہت سے گھرانے بھینسیں اور گائیں پالتے ہیں۔",
+       "hi": "यहाँ गेहूँ, गन्ना और चारा भी उगाया जाता है, और बहुत से घराने भैंसें और गाएँ पालते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.97,72.33",
+       "ساہیوال",
+       "PAK",
+       "سرگودھا@32.08,72.67",
+       "جھنگ@31.27,72.32",
+       "خوشاب@32.30,72.35"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پورے سرگودھا ضلع کی آبادی تقریباً تینتالیس لاکھ ہے، اور ساہیوال اس کا ایک اہم دیہی حصہ ہے۔",
+       "hi": "पूरे सरगोधा ज़िले की आबादी तक़रीबन तैंतालीस लाख है, और साहीवाल इसका एक अहम देही हिस्सा है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "قصبے کی زندگی",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"morning vegetable market with carts, people seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "صبح سویرے قصبے کی منڈی کھلتی ہے، اور آس پاس کے دیہات سے لوگ سبزیاں، دودھ اور اناج لے کر آتے ہیں۔",
+       "hi": "सुबह सवेरे क़स्बे की मंडी खुलती है, और आस पास के देहात से लोग सब्ज़ियाँ, दूध और अनाज ले कर आते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"highway through a small town with buses and trucks, afternoon\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سرگودھا ملتان روڈ پر ہونے کی وجہ سے یہاں سے بسیں اور ٹرک دن رات گزرتے ہیں۔",
+       "hi": "सरगोधा मुल्तान रोड पर होने की वजह से यहाँ से बसें और ट्रक दिन रात गुज़रते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"roadside tea stall at dusk with men seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شام کو چائے کے ڈھابوں پر رونق ہوتی ہے، اور دن بھر کی باتیں ہوتی ہیں۔",
+       "hi": "शाम को चाय के ढाबों पर रौनक़ होती है, और दिन भर की बातें होती हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ ساہیوال",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"river at sunset with orchards on the bank\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک چھوٹا قصبہ جو دریائے جہلم کے پاس پرانے ٹیلوں کی کہانی سناتا ہے، اور کینو کے باغوں میں گھرا ہے۔",
+       "hi": "एक छोटा क़स्बा जो दरियाए जेहलम के पास पुराने टीलों की कहानी सुनाता है, और कीनू के बाग़ों में घिरा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا ساہیوال، سرگودھا۔",
+       "hi": "यह था साहीवाल, सरगोधा।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

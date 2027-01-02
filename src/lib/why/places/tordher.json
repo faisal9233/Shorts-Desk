@@ -1,0 +1,253 @@
+{
+ "title": "Tordher ki Sair: Swabi ka Bazaar | تور ڈھیر کی سیر: صوابی کا بازار",
+ "title_ur": "تور ڈھیر کی سیر: صوابی کا بازار",
+ "thumb_ur": "تور ڈھیر",
+ "place": "Tordher, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Tordher (Lahor Tehsil; second trading town; Pul/Depo)",
+   "url": "https://en.wikipedia.org/wiki/Tordher"
+  },
+  {
+   "name": "CityPopulation.de, Tordher (2023: 46,320)",
+   "url": "https://citypopulation.de/en/pakistan/khyberpakhtunkhwa/swabi/6210302__tordher"
+  },
+  {
+   "name": "Pakistan Bureau of Statistics, 2017 census, Swabi",
+   "url": "https://www.pbs.gov.pk/sites/default/files/population/2017/results/01525.pdf"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "صوابی کا دوسرا بازار",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy small town bazaar with fruit carts, morning, people seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "خیبر پختونخوا کے ضلع صوابی میں ایک قصبہ ہے، جسے ضلع کا دوسرا بڑا تجارتی مرکز کہا جاتا ہے۔",
+       "hi": "ख़ैबर पख़्तूनख़्वा के ज़िले सवाबी में एक क़स्बा है, जिसे ज़िले का दूसरा बड़ा तिजारती मरकज़ कहा जाता है।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old bridge over a small stream with a village, sepia look\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کا ایک پرانا نام بھی تھا، پل یا ڈپو۔",
+       "hi": "इसका एक पुराना नाम भी था, पुल या डिपो।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town among green fields with hills behind, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے تور ڈھیر کی سیر پر۔",
+       "hi": "आज हम चलेंगे तोर ढेर की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.05,72.37",
+       "تور ڈھیر",
+       "PAK",
+       "صوابی@34.12,72.47",
+       "مردان@34.20,72.04",
+       "نوشہرہ@34.02,71.98"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تور ڈھیر خیبر پختونخوا کے ضلع صوابی کی لاہور تحصیل میں ہے۔",
+       "hi": "तोर ढेर ख़ैबर पख़्तूनख़्वा के ज़िले सवाबी की लाहौर तहसील में है।"
+      },
+      {
+       "ur": "یہ پنجاب والا لاہور شہر نہیں۔ صوابی ضلع کی ایک تحصیل کا نام بھی لاہور ہے۔",
+       "hi": "यह पंजाब वाला लाहौर शहर नहीं। सवाबी ज़िले की एक तहसील का नाम भी लाहौर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"village streets with houses and trees, people seen from far\", \"people\": true, \"stamp\": \"46,320\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں تور ڈھیر کی آبادی تقریباً چھیالیس ہزار تین سو تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में तोर ढेर की आबादी तक़रीबन छियालीस हज़ार तीन सौ थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.05,72.37",
+       "تور ڈھیر",
+       "PAK",
+       "صوابی@34.12,72.47",
+       "مردان@34.20,72.04",
+       "نوشہرہ@34.02,71.98"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سترہ میں یہ تقریباً اکتالیس ہزار تین سو تھی۔",
+       "hi": "दो हज़ार सत्रह में यह तक़रीबन इकतालीस हज़ार तीन सौ थी।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "تجارت کا مرکز",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"shops selling grain, cloth and hardware in a small bazaar\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "صوابی شہر کے بعد تور ڈھیر ضلع کا دوسرا بڑا تجارتی قصبہ ہے۔",
+       "hi": "सवाबी शहर के बाद तोर ढेर ज़िले का दूसरा बड़ा तिजारती क़स्बा है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villagers seen from far carrying goods on a dirt road\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آس پاس کے گاؤں کے لوگ یہاں خرید و فروخت کے لیے آتے ہیں۔",
+       "hi": "आस पास के गाँव के लोग यहाँ ख़रीद ओ फ़रोख़्त के लिए आते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green fields with mountains on the horizon\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "صوابی ضلع زرخیز میدانوں کا علاقہ ہے، جہاں کھیتی باڑی لوگوں کی روزی کا بڑا ذریعہ ہے۔",
+       "hi": "सवाबी ज़िला ज़रख़ेज़ मैदानों का इलाक़ा है, जहाँ खेती बाड़ी लोगों की रोज़ी का बड़ा ज़रिया है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"men seen from far sitting in a village hujra courtyard\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں پشتو زبان بولی جاتی ہے، اور مہمان نوازی یہاں کی پہچان ہے۔",
+       "hi": "यहाँ पश्तो ज़बान बोली जाती है, और मेहमान नवाज़ी यहाँ की पहचान है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ تور ڈھیر",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fields at sunset with hills behind\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک چھوٹا سا قصبہ، جو صوابی کے کھیتوں کے بیچ تجارت کا ایک اہم مرکز ہے۔",
+       "hi": "एक छोटा सा क़स्बा, जो सवाबी के खेतों के बीच तिजारत का एक अहम मरकज़ है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا تور ڈھیر۔",
+       "hi": "यह था तोर ढेर।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

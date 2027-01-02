@@ -1,0 +1,311 @@
+{
+ "title": "Khanpur ki Sair: Katoron ka Shehar | خان پور کی سیر: کٹوروں کا شہر",
+ "title_ur": "خان پور کی سیر: کٹوروں کا شہر",
+ "thumb_ur": "خان پور کٹورا",
+ "place": "Khanpur, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Khanpur Katora (bowls; Indus boundary)",
+   "url": "https://en.wikipedia.org/wiki/Khanpur_Katora"
+  },
+  {
+   "name": "Wikipedia, Khanpur Katora Tehsil (2023: 1,169,138)",
+   "url": "https://en.wikipedia.org/wiki/Khanpur_Katora_Tehsil"
+  },
+  {
+   "name": "CityPopulation.de, Khanpur (2023: 247,170)",
+   "url": "https://citypopulation.de/en/pakistan/punjab/rahim_yar_khan/7260408__khānpur"
+  },
+  {
+   "name": "Rahim Yar Khan District Government (canals 1932; Cholistan)",
+   "url": "https://rykhan.punjab.gov.pk/node/182"
+  },
+  {
+   "name": "Wikipedia, Rahim Yar Khan District",
+   "url": "https://en.wikipedia.org/wiki/Rahim_Yar_Khan_District"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "کٹورے کا شہر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"potter's wheel spinning with a clay bowl taking shape, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کمہار کا چاک گھومتا ہے، اور گیلی مٹی سے ایک کٹورا بنتا ہے۔",
+       "hi": "कुम्हार का चाक घूमता है, और गीली मिट्टी से एक कटोरा बनता है।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rows of clay bowls drying in the sun\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ ایک شہر کو انہی کٹوروں کی وجہ سے ایک دوسرا نام ملا۔",
+       "hi": "कहा जाता है कि एक शहर को इन्हीं कटोरों की वजह से एक दूसरा नाम मिला।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town among green fields with desert beyond, golden hour\", \"people\": false, \"label\": \"خان پور کٹورا\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے خان پور کی سیر پر، جسے خان پور کٹورا بھی کہتے ہیں۔",
+       "hi": "आज हम चलेंगे ख़ानपुर की सैर पर, जिसे ख़ानपुर कटोरा भी कहते हैं।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "28.65,70.66",
+       "خان پور",
+       "PAK",
+       "رحیم یار خان@28.42,70.30",
+       "لیاقت پور@28.92,70.95",
+       "بہاولپور@29.40,71.68"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "خان پور جنوبی پنجاب کے ضلع رحیم یار خان کی ایک تحصیل اور شہر ہے۔",
+       "hi": "ख़ानपुर दक्षिणी पंजाब के ज़िले रहीम यार ख़ान की एक तहसील और शहर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"247,170\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً دو لاکھ سینتالیس ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन दो लाख सैंतालीस हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among fields, aerial\", \"people\": false, \"stamp\": \"1,169,138\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پوری تحصیل کی آبادی تقریباً گیارہ لاکھ انہتر ہزار۔",
+       "hi": "और पूरी तहसील की आबादी तक़रीबन ग्यारह लाख उनहत्तर हज़ार।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "28.65,70.66",
+       "خان پور",
+       "PAK",
+       "رحیم یار خان@28.42,70.30",
+       "لیاقت پور@28.92,70.95",
+       "بہاولپور@29.40,71.68"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تحصیل کی شمالی سرحد دریائے سندھ ہے، اور جنوب میں چولستان کا صحرا۔",
+       "hi": "तहसील की शुमाली सरहद दरियाए सिंध है, और दक्षिण में चोलिस्तान का सहरा।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "نہروں نے بدلا",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old nawab era palace gate, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ علاقہ ریاست بہاولپور کا حصہ تھا۔",
+       "hi": "यह इलाक़ा रियासत बहावलपुर का हिस्सा था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"wide canal flowing through flat land, sepia\", \"people\": false, \"label\": \"پنجند و عباسیہ نہر\", \"stamp\": \"1 April 1932\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یکم اپریل انیس سو بتیس کو پنجند نہر اور عباسیہ نہر کھلیں، جو اس ضلع کو سیراب کرنے کے لیے بنائی گئی تھیں۔",
+       "hi": "पहली अप्रैल उन्नीस सौ बत्तीस को पंजनद नहर और अब्बासिया नहर खुलीं, जो इस ज़िले को सैराब करने के लिए बनाई गई थीं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "28.65,70.66",
+       "خان پور",
+       "PAK",
+       "رحیم یار خان@28.42,70.30",
+       "لیاقت پور@28.92,70.95",
+       "بہاولپور@29.40,71.68"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ضلع کی سرکاری ویب سائٹ کے مطابق اس پانی سے آنے والی خوشحالی سے خان پور، لیاقت پور، رحیم یار خان اور صادق آباد تیزی سے بڑھے۔",
+       "hi": "ज़िले की सरकारी वेबसाइट के मुताबिक़ इस पानी से आने वाली ख़ुशहाली से ख़ानपुर, लियाक़तपुर, रहीम यार ख़ान और सादिक़ाबाद तेज़ी से बढ़े।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کھیت اور صحرا",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"sugarcane fields beside a canal, golden light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج خان پور زرخیز کھیتوں کا علاقہ ہے، جہاں گنا، کپاس اور گندم اگتی ہے۔",
+       "hi": "आज ख़ानपुर ज़रख़ेज़ खेतों का इलाक़ा है, जहाँ गन्ना, कपास और गेहूँ उगती है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"camels seen from far walking across desert dunes\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور مشہور چولستان کا صحرا بڑی حد تک اسی خان پور کے علاقے میں ہے۔",
+       "hi": "और मशहूर चोलिस्तान का सहरा बड़ी हद तक इसी ख़ानपुर के इलाक़े में है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green farmland ending at sand dunes, aerial\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک طرف ہری بھری نہریں، اور دوسری طرف ریت کے سمندر۔",
+       "hi": "एक तरफ़ हरी भरी नहरें, और दूसरी तरफ़ रेत के समंदर।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ خان پور",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"clay bowls at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جو کٹوروں کی مٹی سے پہچانا گیا، اور نہروں کے پانی سے بڑا ہوا۔",
+       "hi": "एक शहर जो कटोरों की मिट्टी से पहचाना गया, और नहरों के पानी से बड़ा हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا خان پور۔",
+       "hi": "यह था ख़ानपुर।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"desert road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

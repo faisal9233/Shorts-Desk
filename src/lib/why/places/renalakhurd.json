@@ -1,0 +1,288 @@
+{
+ "title": "Renala Khurd ki Sair: Pakistan ka Pehla Pan Bijli Ghar | رینالہ خورد کی سیر: پہلا پن بجلی گھر",
+ "title_ur": "رینالہ خورد کی سیر: پہلا پن بجلی گھر",
+ "thumb_ur": "رینالہ خورد",
+ "place": "Renala Khurd, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Renala Khurd Hydropower Plant (1925; Sir Ganga Ram; WAPDA)",
+   "url": "https://en.wikipedia.org/wiki/Renala_Khurd_Hydropower_Plant"
+  },
+  {
+   "name": "Wikipedia, Renala Khurd (orchards between LBDC and Multan Road)",
+   "url": "https://en.wikipedia.org/wiki/Renala_Khurd"
+  },
+  {
+   "name": "CityPopulation.de, Renala Khurd (2023: 100,054)",
+   "url": "https://www.citypopulation.de/en/pakistan/punjab/okara/7240205__renala_khurd"
+  },
+  {
+   "name": "Wikipedia, Renala Khurd Tehsil",
+   "url": "https://en.wikipedia.org/wiki/Renala_Khurd_Tehsil"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "پہلا پن بجلی گھر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old brick powerhouse on a canal, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک نہر، ایک پرانی عمارت، اور اندر سو سال سے گھومتی مشینیں۔",
+       "hi": "एक नहर, एक पुरानी इमारत, और अंदर सौ साल से घूमती मशीनें।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old turbines inside a powerhouse\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ پاکستان کا پہلا پن بجلی گھر کہا جاتا ہے۔",
+       "hi": "यह पाकिस्तान का पहला पन बिजली घर कहा जाता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town among orchards, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے رینالہ خورد کی سیر پر۔",
+       "hi": "आज हम चलेंगे रेनाला ख़ुर्द की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.88,73.60",
+       "رینالہ خورد",
+       "PAK",
+       "اوکاڑہ@30.81,73.45",
+       "پتوکی@31.02,73.85",
+       "حویلی لکھا@30.45,73.70"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "رینالہ خورد پنجاب کے ضلع اوکاڑہ کی ایک تحصیل اور شہر ہے۔",
+       "hi": "रेनाला ख़ुर्द पंजाब के ज़िले ओकाड़ा की एक तहसील और शहर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"100,054\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.88,73.60",
+       "رینالہ خورد",
+       "PAK",
+       "اوکاڑہ@30.81,73.45",
+       "پتوکی@31.02,73.85",
+       "حویلی لکھا@30.45,73.70"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، اسی علاقے کے حویلی لکھا کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, इसी इलाक़े के हवेली लखा की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "سر گنگا رام کا بجلی گھر",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"early 20th century engineers seen from far at a canal, sepia\", \"people\": false, \"label\": \"Sir Ganga Ram\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ بجلی گھر انجینئر سر گنگا رام نے بنوایا۔",
+       "hi": "यह बिजली घर इंजीनियर सर गंगा राम ने बनवाया।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old ribbon cutting at a powerhouse, sepia\", \"people\": false, \"stamp\": \"22 March 1925\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کام انیس سو بائیس میں شروع ہوا، اور بائیس مارچ انیس سو پچیس کو یہ چل پڑا۔",
+       "hi": "काम उन्नीस सौ बाईस में शुरू हुआ, और बाईस मार्च उन्नीस सौ पच्चीस को यह चल पड़ा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"water rushing through canal gates\", \"people\": false, \"stamp\": \"~1.1 MW\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ نہر کے بہتے پانی سے چلتا ہے، اس میں پانچ یونٹ ہیں، اور اس کی کل صلاحیت تقریباً ایک اعشاریہ ایک میگاواٹ ہے۔",
+       "hi": "यह नहर के बहते पानी से चलता है, इसमें पाँच यूनिट हैं, और इसकी कुल सलाहियत तक़रीबन एक दशमलव एक मेगावाट है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"powerhouse exterior with trees\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج یہ واپڈا کے پاس ہے۔",
+       "hi": "आज यह वापडा के पास है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "باغوں کا شہر",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"citrus orchard rows, aerial\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ بجلی گھر اصل میں یہاں کے پھلوں کے بڑے باغات اور ان کے کارخانے کو بجلی دینے کے لیے بنا تھا۔",
+       "hi": "यह बिजली घर असल में यहाँ के फलों के बड़े बाग़ात और उनके कारख़ाने को बिजली देने के लिए बना था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"guava and kinnow orchard with fruit, close up\", \"people\": false, \"label\": \"امرود · کینو\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج بھی لوئر باری دوآب نہر اور ملتان روڈ کے بیچ امرود اور کینو کے باغ پھیلے ہیں۔",
+       "hi": "आज भी लोअर बारी दोआब नहर और मुल्तान रोड के बीच अमरूद और किन्नू के बाग़ फैले हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ رینالہ خورد",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"orchard at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جہاں سو سال پہلے نہر کے پانی سے بجلی بنی، اور آج بھی باغ مہکتے ہیں۔",
+       "hi": "एक शहर जहाँ सौ साल पहले नहर के पानी से बिजली बनी, और आज भी बाग़ महकते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا رینالہ خورد۔",
+       "hi": "यह था रेनाला ख़ुर्द।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"canal road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

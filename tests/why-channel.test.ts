@@ -3,11 +3,11 @@ import { tmpdir } from "os";
 import { join } from "path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { ShortsStore } from "@/lib/shorts/db";
-import { checkConnectedChannel, ensureWhyChannel, kidsChannel, routeMirror, uploadRefusal, WHY_CHANNEL_NAME } from "@/lib/why/channel";
+import { checkConnectedChannel, ensureWhyChannel, kidsChannel, routeMirror, uploadRefusal, WHY_CHANNEL_NAME, whyFacebookPageId, whyYoutubeId } from "@/lib/why/channel";
 import { saveFacebookPages, facebookPageToken, whyFacebookPage } from "@/lib/studio/facebook";
 
 const SECRET = "a-test-secret-that-is-long-enough";
-const NAMES = ["EVERYDAY_WHY_YOUTUBE_CHANNEL_ID", "EVERYDAY_WHY_FACEBOOK_PAGE_ID", "KIDS_YOUTUBE_CHANNEL_ID"];
+const NAMES = ["DUNYA_KI_SAIR_YOUTUBE_CHANNEL_ID", "DUNYA_KI_SAIR_FACEBOOK_PAGE_ID", "EVERYDAY_WHY_YOUTUBE_CHANNEL_ID", "EVERYDAY_WHY_FACEBOOK_PAGE_ID", "KIDS_YOUTUBE_CHANNEL_ID"];
 const saved = Object.fromEntries(NAMES.map((name) => [name, process.env[name]]));
 let dir: string;
 let store: ShortsStore;
@@ -16,9 +16,9 @@ beforeEach(() => {
   dir = mkdtempSync(join(tmpdir(), "why-"));
   store = ShortsStore.open(join(dir, "desk.sqlite"), SECRET);
   store.createChannel({ name: "Pilot explainers", niche: "kids", dailyTarget: 1 });
-  process.env.EVERYDAY_WHY_YOUTUBE_CHANNEL_ID = "UCwhy";
+  process.env.DUNYA_KI_SAIR_YOUTUBE_CHANNEL_ID = "UCwhy";
   process.env.KIDS_YOUTUBE_CHANNEL_ID = "UCkids";
-  process.env.EVERYDAY_WHY_FACEBOOK_PAGE_ID = "333";
+  process.env.DUNYA_KI_SAIR_FACEBOOK_PAGE_ID = "333";
 });
 
 afterEach(() => {
@@ -31,7 +31,18 @@ afterEach(() => {
 
 const token = { accessToken: "A", refreshToken: "R", expiry: new Date(Date.now() + 3600e3).toISOString(), scope: "https://www.googleapis.com/auth/youtube" };
 
-describe("Everyday Why channel", () => {
+describe("Dunya Ki Sair channel", () => {
+  it("reads DUNYA_KI_SAIR_* on Render, and the earlier EVERYDAY_WHY_* names if only those are set", () => {
+    expect(whyYoutubeId()).toBe("UCwhy");
+    expect(whyFacebookPageId()).toBe("333");
+    delete process.env.DUNYA_KI_SAIR_YOUTUBE_CHANNEL_ID;
+    delete process.env.DUNYA_KI_SAIR_FACEBOOK_PAGE_ID;
+    process.env.EVERYDAY_WHY_YOUTUBE_CHANNEL_ID = "UCold";
+    process.env.EVERYDAY_WHY_FACEBOOK_PAGE_ID = "444";
+    expect(whyYoutubeId()).toBe("UCold");
+    expect(whyFacebookPageId()).toBe("444");
+  });
+
   it("has its own record and never becomes the kids channel", () => {
     const why = ensureWhyChannel(store);
     expect(why.name).toBe(WHY_CHANNEL_NAME);
@@ -63,7 +74,7 @@ describe("Everyday Why channel", () => {
     expect(store.hasToken(kids.id)).toBe(false);
   });
 
-  it("brings a saved Everyday Why connection back to its own record after Render restarts", () => {
+  it("brings a saved Dunya Ki Sair connection back to its own record after Render restarts", () => {
     const why = ensureWhyChannel(store);
     store.saveToken(why.id, token);
     store.setConnection(why.id, "connected", "UCwhy");
@@ -78,14 +89,14 @@ describe("Everyday Why channel", () => {
     expect(routeMirror(fresh, { ...mirror, youtubeChannelId: "UCkids" })).toBeNull();
   });
 
-  it("never posts Faisal & Bunny videos to the Everyday Why Page", () => {
+  it("never posts Faisal & Bunny videos to the Dunya Ki Sair Page", () => {
     saveFacebookPages(store, [
-      { id: "333", name: "Everyday Why", token: "WHY-TOKEN" },
+      { id: "333", name: "Dunya Ki Sair", token: "WHY-TOKEN" },
       { id: "222", name: "Faisal & Bunny", token: "FB-TOKEN" },
     ]);
     expect(facebookPageToken(store)?.pageId).toBe("222");
     expect(whyFacebookPage(store)?.token).toBe("WHY-TOKEN");
-    saveFacebookPages(store, [{ id: "333", name: "Everyday Why", token: "WHY-TOKEN" }]);
+    saveFacebookPages(store, [{ id: "333", name: "Dunya Ki Sair", token: "WHY-TOKEN" }]);
     expect(facebookPageToken(store)).toBeNull();
   });
 });

@@ -1,0 +1,325 @@
+{
+ "title": "Badin ki Sair: Tel aur Samundar | بدین کی سیر: تیل اور سمندر",
+ "title_ur": "بدین کی سیر: تیل اور سمندر",
+ "thumb_ur": "بدین",
+ "place": "Badin, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Badin (2023: 117,455; 1981: 23,657)",
+   "url": "https://en.wikipedia.org/wiki/Badin"
+  },
+  {
+   "name": "Wikipedia, Badin District (1975; 2023: 1,947,081; cyclone 1999)",
+   "url": "https://en.wikipedia.org/wiki/Badin_District"
+  },
+  {
+   "name": "Sindh PWD, Badin (~50% of crude oil; poorest districts)",
+   "url": "https://pwd.sindh.gov.pk/badin"
+  },
+  {
+   "name": "Dawn, The Badin saga",
+   "url": "https://www.dawn.com/news/1589272"
+  },
+  {
+   "name": "Dawn, Sea intrusion in Thatta and Badin",
+   "url": "https://www.dawn.com/news/736158"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "تیل اور سمندر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"oil pumpjack in flat farmland at sunrise\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک طرف تیل کے کنویں، جن سے ملک کا بڑا حصہ تیل آتا ہے۔",
+       "hi": "एक तरफ़ तेल के कुएँ, जिनसे मुल्क का बड़ा हिस्सा तेल आता है।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"sea water flooding coastal farmland with dead trees, aerial\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور دوسری طرف سمندر، جو آہستہ آہستہ زمین کو نگل رہا ہے۔",
+       "hi": "और दूसरी तरफ़ समंदर, जो आहिस्ता आहिस्ता ज़मीन को निगल रहा है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a sindh town near the coast, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے بدین کی سیر پر۔",
+       "hi": "आज हम चलेंगे बदीन की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "24.66,68.84",
+       "بدین",
+       "PAK",
+       "حیدرآباد@25.39,68.37",
+       "ٹھٹھہ@24.75,67.92",
+       "تلہار@24.89,68.81"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بدین جنوبی سندھ میں، سمندر کے قریب، ضلع بدین کا صدر مقام ہے۔",
+       "hi": "बदीन दक्षिणी सिंध में, समंदर के क़रीब, ज़िला बदीन का सदर मक़ाम है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"117,455\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ سترہ ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख सत्रह हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "24.66,68.84",
+       "بدین",
+       "PAK",
+       "حیدرآباد@25.39,68.37",
+       "ٹھٹھہ@24.75,67.92",
+       "تلہار@24.89,68.81"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو اکیاسی میں یہ صرف تقریباً چوبیس ہزار تھی۔ یعنی تقریباً پانچ گنا اضافہ۔",
+       "hi": "उन्नीस सौ इक्यासी में यह सिर्फ़ तक़रीबन चौबीस हज़ार थी। यानी तक़रीबन पाँच गुना इज़ाफ़ा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among rice fields, aerial\", \"people\": false, \"stamp\": \"1,947,081\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پورے ضلع کی آبادی تقریباً انیس لاکھ سینتالیس ہزار ہے۔",
+       "hi": "और पूरे ज़िले की आबादी तक़रीबन उन्नीस लाख सैंतालीस हज़ार है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "24.66,68.84",
+       "بدین",
+       "PAK",
+       "حیدرآباد@25.39,68.37",
+       "ٹھٹھہ@24.75,67.92",
+       "تلہار@24.89,68.81"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بدین ضلع انیس سو پچہتر میں حیدرآباد ضلع کو تقسیم کر کے بنایا گیا۔",
+       "hi": "बदीन ज़िला उन्नीस सौ पचहत्तर में हैदराबाद ज़िले को तक़सीम कर के बनाया गया।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "تیل کا ضلع",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"oil field with several pumpjacks, aerial\", \"people\": false, \"stamp\": \"~50%\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سندھ حکومت کے مطابق ملک کا تقریباً آدھا خام تیل بدین ضلع کے کنوؤں سے نکلتا ہے۔",
+       "hi": "सिंध हुकूमत के मुताबिक़ मुल्क का तक़रीबन आधा ख़ाम तेल बदीन ज़िले के कुओं से निकलता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"simple village houses with dusty lanes, no faces\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لیکن اسی ذریعے کے مطابق یہ ضلع پھر بھی سندھ کے غریب ترین اضلاع میں سے ایک ہے۔",
+       "hi": "लेकिन उसी ज़रिये के मुताबिक़ यह ज़िला फिर भी सिंध के ग़रीब तरीन अज़ला में से एक है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "سمندر کا بڑھتا قدم",
+   "mood": "sad",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"saline white land with abandoned fields near the sea\", \"people\": false, \"stamp\": \"1.2M acres\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ڈان کی ایک رپورٹ کے مطابق ٹھٹھہ اور بدین کی تقریباً بارہ لاکھ ایکڑ ساحلی زمین سمندر میں جا چکی ہے۔",
+       "hi": "डॉन की एक रिपोर्ट के मुताबिक़ ठट्ठा और बदीन की तक़रीबन बारह लाख एकड़ साहिली ज़मीन समंदर में जा चुकी है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"waves washing over a mud bank, close up\", \"people\": false, \"stamp\": \"~18 acres/day\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک اندازے کے مطابق ہر روز تقریباً اٹھارہ ایکڑ زمین سمندر کھا جاتا ہے۔",
+       "hi": "एक अंदाज़े के मुताबिक़ हर रोज़ तक़रीबन अठारह एकड़ ज़मीन समंदर खा जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dark storm clouds over a coastal fishing village, no people\", \"people\": false, \"stamp\": \"May 1999\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مئی انیس سو ننانوے کے ایک سمندری طوفان میں دو سو سے زیادہ لوگ جان سے گئے، جن میں ماہی گیر بھی تھے۔",
+       "hi": "मई उन्नीस सौ निन्यानवे के एक समंदरी तूफ़ान में दो सौ से ज़्यादा लोग जान से गए, जिनमें माही गीर भी थे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fishing boats seen from far on a calm coast\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج بھی یہاں کے ماہی گیر اور کسان سمندر کے ساتھ جینا سیکھ رہے ہیں۔",
+       "hi": "आज भी यहाँ के माही गीर और किसान समंदर के साथ जीना सीख रहे हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ بدین",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"coast at sunset with distant oil pump\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جس کی زمین کے نیچے تیل ہے، اور جس کے کنارے سمندر کھڑا ہے۔",
+       "hi": "एक शहर जिसकी ज़मीन के नीचे तेल है, और जिसके किनारे समंदर खड़ा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا بدین۔",
+       "hi": "यह था बदीन।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"coastal road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

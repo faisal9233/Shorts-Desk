@@ -1,4 +1,4 @@
-"""Everyday Why: one long video (8 to 12 minutes, 1920x1080) from a written Urdu script.
+"""Dunya Ki Sair: one long video (8 to 12 minutes, 1920x1080) from a written Urdu script.
 
 Steps: narrate every sentence with Kokoro (voice hf_alpha, reading Devanagari), lay out the timeline,
 mix the original background music under the voice, draw every frame, encode, then check the result.
@@ -21,10 +21,14 @@ SPEED = 0.95
 GAP, SCENE_GAP, CHAPTER_GAP, LEAD, END = 0.34, 0.55, 0.45, 2.6, 7.0
 CAPTION_SIZE, CAPTION_WIDTH = 50, 1640
 MIN_SECONDS = 480
+CITY_MIN_SECONDS = 60  # a small town's film is as long as its true facts allow (often 2-3 minutes)
 SHORT_MAX = 58.0
 CROSSFADE = 0.5
 # Documentary episodes ("style": "documentary"): slower, with room to breathe and a card on each chapter.
 DOC_SPEED, DOC_CHAPTER_GAP, DOC_CARD, DOC_QUESTION_PAUSE = 0.9, 1.3, 2.8, 0.45
+
+
+STAMPED = ("board", "cine")  # one shot per scene, a stamp on the spoken word
 
 
 class WhyEpisode:
@@ -35,6 +39,8 @@ class WhyEpisode:
         self.voice_dir = voice_dir
         self.progress = progress
         self.doc = self.ep.get("style") == "documentary"
+        # City films: warm cinematic colour and the Urdu title fixed in a banner along the bottom.
+        self.city = bool(self.ep.get("place"))
         os.makedirs(workdir, exist_ok=True)
 
     # ------------------------------------------------------------ voice and timeline
@@ -79,14 +85,14 @@ class WhyEpisode:
                 if kind == "title": t += LEAD
                 if self.doc and ci and si == 0: t += DOC_CARD
                 spans = []
-                if kind == "board": self.whooshes.append(max(0.0, t - 0.25))
+                if kind in STAMPED: self.whooshes.append(max(0.0, t - 0.25))
                 for li, line in enumerate(scene["lines"]):
                     clip = self.clips[(ci, si, li)]
                     length = len(clip) / SR
                     self.voice_at.append((t, (ci, si, li)))
                     spans.append((t - start, length, line["ur"]))
                     if line.get("hit"): self.hits.append(max(0.0, t - 0.15))
-                    if kind == "board":
+                    if kind in STAMPED:
                         shot = (json.loads(scene["visual"]["args"][0]) or [{}])[0] if scene["visual"]["args"][0].startswith("[") else {}
                         if shot.get("stamp"):
                             from .board import word_time
@@ -135,6 +141,9 @@ class WhyEpisode:
             bed, fx = suspense_score(n / SR, [m[0] for m in self.chapter_marks], getattr(self, "hits", []), seed=int(self.ep.get("no", 1)), sr=SR)
         else:
             bed, fx = background_music(n / SR, seed=int(self.ep["no"])), np.zeros(n, np.float32)
+        if self.ep.get("music"):  # real tracks, one per chapter, chosen for its mood
+            from .music import chapter_music
+            bed = chapter_music(n / SR, [m[0] for m in self.chapter_marks], self.ep["music"], SR) * 2.2
         music = np.pad(bed, (0, max(0, n - len(bed))))[:n]
         fx = np.pad(fx, (0, max(0, n - len(fx))))[:n]
         if getattr(self, "whooshes", None) or getattr(self, "thuds", None):
@@ -185,9 +194,10 @@ class WhyEpisode:
         d = ImageDraw.Draw(layer)
         drawer = V.DRAWERS.get(scene["kind"])
         if scene["kind"] == "title": V.draw_title(layer, d, scene["args"], local, dur, scene["seed"], self.ep["title_ur"])
-        elif scene["kind"] == "board": drawer(layer, d, scene["args"], local, dur, scene["seed"], spans=scene.get("spans"))
+        elif scene["kind"] in STAMPED: drawer(layer, d, scene["args"], local, dur, scene["seed"], spans=scene.get("spans"))
         elif drawer: drawer(layer, d, scene["args"], local, dur, scene["seed"])
         frame.alpha_composite(layer)
+        if scene["kind"] == "cine": return frame.convert("RGB")  # it moves its own camera
         return L.camera(frame.convert("RGB"), local, dur, scene["seed"])
 
     def picture(self, t, captions=True, chrome=True):
@@ -200,12 +210,14 @@ class WhyEpisode:
             img = Image.blend(before, img, V.ease(local / CROSSFADE))
         if scene.get("card") and local < DOC_CARD + 0.6:
             img = self.chapter_card(img, scene["chapter"], local)
-        img = L.vignette(L.grade(img if scene["kind"] in ("photo", "board") else L.bloom(img)))
+        look = L.warm_grade if self.city else L.grade
+        img = L.vignette(look(img if scene["kind"] in ("photo", "board", "cine") else L.bloom(img)))
         d = ImageDraw.Draw(img)
         if chrome: self.chrome(d, t)
+        if chrome and self.city: draw_banner(d, self.ep["title_ur"])
         if captions:
             text = self.caption_at(t)
-            if text: draw_caption(d, text)
+            if text: draw_caption(d, text, bottom=BANNER_TOP - 14 if self.city and chrome else 1020)
         return L.grain(img, int(t * FPS))
 
     def chapter_card(self, img, chapter, local):
@@ -238,7 +250,6 @@ class WhyEpisode:
         d.text((80, 64), f"{index + 1:02d}", font=font(30, False, "black"), fill=V.mix(V.BG, V.ACC, k), anchor="lm")
         d.line([(124, 64), (124 + 56 * k, 64)], fill=V.mix(V.BG, V.DIM, k), width=2)
         draw_block(d, name, W - 80, 40, 38, V.mix(V.BG, V.TXT, k), 900, 1, align="right")
-        d.text((80, 1040), "EVERYDAY WHY", font=font(20, False, "black"), fill=V.DIM, anchor="lm")
 
     def frame(self, n):
         return self.picture(n / FPS)
@@ -286,11 +297,11 @@ class WhyEpisode:
         return [{"at": at, "name": name} for at, name in kept] if len(kept) >= 3 else []
 
     def thumbnail(self, out_path):
-        pick = next((s for s in self.scenes if s["kind"] in ("board", "photo", "monument", "sky", "spectrum", "compare", "scatter", "wave")), self.scenes[0])
-        shot = (json.loads(pick["args"][0]) or [{}])[0] if pick["kind"] == "board" and pick["args"][0].startswith("[") else None
+        pick = next((s for s in self.scenes if s["kind"] in ("cine", "board", "photo", "monument", "sky", "spectrum", "compare", "scatter", "wave")), self.scenes[0])
+        shot = (json.loads(pick["args"][0]) or [{}])[0] if pick["kind"] in STAMPED and pick["args"][0].startswith("[") else None
         if shot and shot.get("path"):
             from PIL import ImageOps
-            img = L.vignette(L.grade(ImageOps.fit(Image.open(shot["path"]).convert("RGB"), (W, H), Image.LANCZOS)))
+            img = L.vignette((L.warm_grade if self.city else L.grade)(ImageOps.fit(Image.open(shot["path"]).convert("RGB"), (W, H), Image.LANCZOS)))
         else:
             img = self.picture(pick["t0"] + min(4.0, (pick["t1"] - pick["t0"]) * 0.6), captions=False, chrome=False)
         img = img.crop((420, 0, W, H)).resize((W - 420, H))
@@ -304,7 +315,7 @@ class WhyEpisode:
         top = 560 - block_height(d, text, 116, 980, 3) / 2
         draw_block(d, text, 1840, top, 116, V.YELLOW, 980, 3, align="right", stroke=6, stroke_fill=V.NAVY)
         d.rounded_rectangle((60, 60, 520, 150), radius=30, outline=V.ACC, width=4)
-        d.text((290, 105), "EVERYDAY WHY", font=font(46, False, "black"), fill=V.ACC, anchor="mm")
+        d.text((290, 105), "DUNYA KI SAIR", font=font(46, False, "black"), fill=V.ACC, anchor="mm")
         img.resize((1280, 720), Image.LANCZOS).save(out_path, optimize=True)
         return out_path
 
@@ -325,7 +336,6 @@ class WhyEpisode:
         draw_block(d, self.ep["title_ur"], 540, 230, 96, V.YELLOW, 880, 2)
         d.rounded_rectangle((90, 1450, 990, 1620), radius=44, fill=(230, 33, 23, 245))
         draw_block(d, "پوری ویڈیو چینل پر دیکھیں", 540, 1478, 62, V.WHITE, 840, 1)
-        d.text((540, 1700), "EVERYDAY WHY", font=font(54, False, "black"), fill=V.CYAN, anchor="mm")
         layer.save(overlay)
         graph = ("[0:v]split=2[a][b];[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=24:2[bg];"
                  "[b]scale=1080:-2[fg];[bg][fg]overlay=0:(H-h)/2+60[v];[v][1:v]overlay=0:0[out]")
@@ -338,6 +348,31 @@ class WhyEpisode:
         finally:
             if os.path.exists(overlay): os.remove(overlay)
         return out_path
+
+
+# ---------------------------------------------------------------- the closing
+CLOSING_DROP = ("پھر ملیں گے", "تب تک", "اگلی بار", "خدا حافظ")
+
+
+def with_closing(ep, nxt=None):
+    """Ends a city film the same way every time: where we go next, take care, and subscribe, like and share.
+
+    nxt is the next city's name, {"ur": ..., "hi": ...}; without it the film says "a new city". The script's own
+    goodbye lines (see you, until then, goodbye) are replaced, so nothing is said twice."""
+    if not ep.get("place") or not ep.get("chapters"): return ep
+    scenes = ep["chapters"][-1]["scenes"]
+    scene = scenes[-1]
+    while scene["lines"] and scene["lines"][-1]["ur"].startswith(CLOSING_DROP): scene["lines"].pop()
+    if not scene["lines"] and len(scenes) > 1: scenes.pop(); scene = scenes[-1]
+    ur, hi = (nxt.get("ur"), nxt.get("hi")) if nxt and nxt.get("ur") and nxt.get("hi") else ("ایک نئے شہر", "एक नए शहर")
+    scene["lines"] += [
+        {"ur": f"اگلی بار ہم چلیں گے {ur} کی سیر پر۔", "hi": f"अगली बार हम चलेंगे {hi} की सैर पर।", "pause": 0.4},
+        {"ur": "تب تک کے لیے، اپنا خیال رکھیں۔", "hi": "तब तक के लिए, अपना ख़याल रखें।", "pause": 0.3},
+        {"ur": "اور ہمارے ساتھ دنیا کی سیر کے لیے جڑے رہیں۔ چینل کو سبسکرائب کریں، اور ویڈیو کو لائک اور شیئر کریں۔",
+         "hi": "और हमारे साथ दुनिया की सैर के लिए जुड़े रहें। चैनल को सब्सक्राइब करें, और वीडियो को लाइक और शेयर करें।", "pause": 0.4},
+        {"ur": "خدا حافظ۔", "hi": "ख़ुदा हाफ़िज़।", "pause": 0.8},
+    ]
+    return ep
 
 
 # ---------------------------------------------------------------- helpers
@@ -377,7 +412,22 @@ def balanced_width(d, text, size, width):
 _caption_layout = {}
 
 
-def draw_caption(d, text):
+BANNER_H = 64
+BANNER_TOP = H - BANNER_H
+BANNER_GOLD = (214, 164, 82)
+
+
+def draw_banner(d, title):
+    """The episode's Urdu title, fixed in a thin dark banner along the bottom of every frame."""
+    d.rectangle((0, BANNER_TOP, W, H), fill=(12, 9, 7))
+    d.rectangle((0, BANNER_TOP, W, BANNER_TOP + 2), fill=BANNER_GOLD)
+    d.rectangle((W - 22, BANNER_TOP + 12, W - 16, H - 12), fill=BANNER_GOLD)
+    size = 28
+    draw_block(d, title, W - 44, BANNER_TOP + (BANNER_H - line_height(size, True)) / 2 - 4, size, (240, 232, 218), W - 520, 1, align="right")
+    d.text((44, BANNER_TOP + BANNER_H / 2 + 1), "DUNYA KI SAIR", font=font(24, False, "black"), fill=BANNER_GOLD, anchor="lm")
+
+
+def draw_caption(d, text, bottom=1020):
     """Subtitles the documentary way: no box, white Nastaliq with a soft dark shadow underneath."""
     if text not in _caption_layout:
         size, lines = fit(d, text, CAPTION_SIZE, CAPTION_WIDTH, 2)
@@ -388,7 +438,7 @@ def draw_caption(d, text):
     size, count, width, widest = _caption_layout[text]
     lh = line_height(size, is_urdu(text))
     h = lh * count
-    top = 1020 - h
+    top = bottom - h
     img = d._image
     shadow = L._shapes.get_or(("subshadow", text), lambda: _caption_shadow(text, size, width, widest, h))
     img.paste((0, 0, 0), (int(W / 2 - shadow.width / 2), int(top - 40)), shadow)
@@ -484,7 +534,7 @@ def _render_part(job):
     return b - a
 
 
-def quality_check(path, ffmpeg="ffmpeg", ffprobe="ffprobe"):
+def quality_check(path, ffmpeg="ffmpeg", ffprobe="ffprobe", min_seconds=MIN_SECONDS):
     info = json.loads(subprocess.run([ffprobe, "-v", "error", "-show_entries", "stream=codec_type,codec_name,width,height,r_frame_rate:format=duration", "-of", "json", path],
                                      capture_output=True, text=True, check=True).stdout)
     seconds = float(info["format"]["duration"])
@@ -495,7 +545,7 @@ def quality_check(path, ffmpeg="ffmpeg", ffprobe="ffprobe"):
     lufs = float(found[-1]) if found else None
     black = subprocess.run([ffmpeg, "-hide_banner", "-nostats", "-i", path, "-vf", "blackdetect=d=2:pix_th=0.05", "-an", "-f", "null", "-"], capture_output=True, text=True)
     problems = []
-    if seconds < MIN_SECONDS: problems.append(f"The video is {seconds / 60:.1f} minutes; it must be at least 8.")
+    if seconds < min_seconds: problems.append(f"The video is {seconds / 60:.1f} minutes; it must be at least {min_seconds / 60:g}.")
     if not video or video[0].get("width") != W or video[0].get("height") != H: problems.append("The picture is not 1920x1080.")
     if video and video[0].get("codec_name") != "h264": problems.append("The video is not H.264.")
     if not audio or audio[0].get("codec_name") != "aac": problems.append("The video has no AAC sound.")

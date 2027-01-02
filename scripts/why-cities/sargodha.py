@@ -1,0 +1,108 @@
+from make import build
+
+S = {"speed": 0.88, "pause": 0.5}
+chapters = [
+ ("کینو کی خوشبو", "mystery", [
+  ("سردیوں کی صبح ہے، اور دور تک درختوں پر نارنجی رنگ کے پھل لٹک رہے ہیں۔", "सर्दियों की सुबह है, और दूर तक दरख़्तों पर नारंजी रंग के फल लटक रहे हैं।", "endless rows of citrus trees heavy with orange fruit in winter morning mist", 0, S),
+  ("ہوا میں کینو کی خوشبو ہے، اور ٹرالیاں پھلوں سے بھری ہوئی منڈی کی طرف جا رہی ہیں۔", "हवा में कीनू की ख़ुशबू है, और ट्रॉलियाँ फलों से भरी हुई मंडी की तरफ़ जा रही हैं।", "tractor trolley piled with oranges on a village road, seen from behind, soft light", 0, {"b": "hands picking a ripe orange from a branch, close up"}),
+  ("اور آسمان پر، کبھی کبھی لڑاکا طیاروں کی گرج سنائی دیتی ہے۔", "और आसमान पर, कभी कभी लड़ाका तय्यारों की गरज सुनाई देती है।", "two fighter jets flying low over green fields, motion blur, blue sky", 0, {"hit": True}),
+  ("آج ہم چلیں گے کینو اور شاہینوں کے شہر کی سیر پر۔ سرگودھا۔", "आज हम चलेंगे कीनू और शाहीनों के शहर की सैर पर। सरगोधा।", "aerial view of a flat green city with straight roads and orchards around, golden hour", 0, {"pause": 0.6}),
+ ]),
+ ("ایک نظر میں", "modern", [
+  ("سرگودھا پنجاب کے بیچ میں، دریائے جہلم اور دریائے چناب کے درمیان ہے۔", "सरगोधा पंजाब के बीच में, दरियाए जेहलम और दरियाए चनाब के दरमियान है।", "MAP", 0, {}),
+  ("اس علاقے کو چج دوآب کہتے ہیں، یعنی دو دریاؤں کے بیچ کی زمین۔", "इस इलाक़े को चज दोआब कहते हैं, यानी दो दरियाओं के बीच की ज़मीन।", "MAP", 0, {"label": "چج دوآب"}),
+  ("دو ہزار تئیس کی مردم شماری کے مطابق شہر کی آبادی تقریباً آٹھ سے دس لاکھ کے بیچ ہے، حد بندی کے حساب سے۔", "दो हज़ार तेईस की मर्दुम शुमारी के मुताबिक़ शहर की आबादी तक़रीबन आठ से दस लाख के बीच है, हद बंदी के हिसाब से।", "MAP", 0, {}),
+  ("اور پورے ضلع میں تقریباً تینتالیس لاکھ لوگ رہتے ہیں۔", "और पूरे ज़िले में तक़रीबन तैंतालीस लाख लोग रहते हैं।", "busy city chowk with rickshaws and motorbikes, people seen from far, afternoon", 1, {"stamp": "4,334,448"}),
+ ]),
+ ("نہر سے بنا شہر", "epic", [
+  ("سو سال پہلے یہاں زیادہ تر خشک میدان تھا، جسے بار کہتے تھے۔", "सौ साल पहले यहाँ ज़्यादा तर ख़ुश्क मैदान था, जिसे बार कहते थे।", "dry flat scrubland with thorny bushes and a few camels far away, hot haze, painting style", 0, {}),
+  ("پھر انگریزوں نے دریائے جہلم سے ایک بڑی نہر نکالی، اور اس خشک زمین تک پانی پہنچایا۔", "फिर अंग्रेज़ों ने दरियाए जेहलम से एक बड़ी नहर निकाली, और इस ख़ुश्क ज़मीन तक पानी पहुँचाया।", "wide new canal cutting through dry land with workers seen from far, sepia painting", 1, {}),
+  ("اسے نہری کالونی کہا گیا۔ لوگوں کو یہاں زمینیں دی گئیں، اور نئے گاؤں بسائے گئے۔", "इसे नहरी कॉलोनी कहा गया। लोगों को यहाँ ज़मीनें दी गईं, और नए गाँव बसाए गए।", "neat rows of new mud brick villages beside a canal and young fields, aerial, painting style", 0, {"label": "نہری کالونی"}),
+  ("یہ لوئر جہلم کالونی انیس سو دو سے انیس سو چھ کے بیچ بسائی گئی۔", "यह लोअर जेहलम कॉलोनी उन्नीस सौ दो से उन्नीस सौ छह के बीच बसाई गई।", "MAP", 0, {"stamp": "1902–1906"}),
+  ("زمین کو سیدھی لکیروں میں ٹکڑوں میں بانٹا گیا، اور ہر گاؤں کو ایک نمبر ملا، جسے چک کہتے ہیں۔", "ज़मीन को सीधी लकीरों में टुकड़ों में बाँटा गया, और हर गाँव को एक नंबर मिला, जिसे चक कहते हैं।", "aerial view of perfectly square farm plots divided by straight canals and roads, morning", 0, {"label": "چک"}),
+  ("اسی لیے آج بھی یہاں کے بہت سے گاؤں نام کے بجائے نمبر سے پہچانے جاتے ہیں، جیسے چک نمبر تیرہ۔", "इसी लिए आज भी यहाँ के बहुत से गाँव नाम के बजाए नंबर से पहचाने जाते हैं, जैसे चक नंबर तेरह।", "village road sign with a number painted on a small concrete board, fields behind, daylight", 0, {"stamp": "Chak 13"}),
+  ("اور اس کالونی کے صدر مقام کے طور پر، انیس سو تین کے قریب ایک نیا شہر بسایا گیا۔ سرگودھا۔", "और इस कॉलोनी के सदर मक़ाम के तौर पर, उन्नीस सौ तीन के क़रीब एक नया शहर बसाया गया। सरगोधा।", "small new colonial town with straight roads and a few brick buildings, sepia photograph look", 0, {"stamp": "1903", "hit": True}),
+  ("اسی سال یہاں طاعون کی وبا بھی پھیلی، اور شروع کے دن بہت مشکل تھے۔", "उसी साल यहाँ ताऊन की वबा भी फैली, और शुरू के दिन बहुत मुश्किल थे।", "empty dusty street of an old town at dusk, sad mood, no people", 0, {}),
+  ("اسی لیے سرگودھا کی سڑکیں سیدھی اور کھلی ہیں، کیونکہ یہ ایک منصوبے کے تحت بنا شہر ہے۔", "इसी लिए सरगोधा की सड़कें सीधी और खुली हैं, क्योंकि यह एक मंसूबे के तहत बना शहर है।", "straight wide tree lined road in a city, aerial, morning", 0, {}),
+ ]),
+ ("نام کی کہانی", "warm", [
+  ("سرگودھا کا نام کہاں سے آیا؟ اس کی سب سے مشہور کہانی یہ ہے۔", "सरगोधा का नाम कहाँ से आया? इसकी सबसे मशहूर कहानी यह है।", "small pond with reeds and an old tree beside it, still water, morning light", 0, {}),
+  ("سر کا مطلب ہے تالاب، اور گودھا ایک سادھو کا نام بتایا جاتا ہے، جو یہاں ایک تالاب کے پاس رہتا تھا۔", "सर का मतलब है तालाब, और गोधा एक साधू का नाम बताया जाता है, जो यहाँ एक तालाब के पास रहता था।", "simple hut beside a pond under a large tree in dry land, painting style, soft light", 0, {"label": "سر + گودھا"}),
+  ("یعنی، گودھا کا تالاب۔", "यानी, गोधा का तालाब।", "reflection of sky in a calm pond, ripples, close up", 0, {"hit": True}),
+  ("مگر کچھ لوگ کہتے ہیں کہ اس نام کی اصل جڑ ابھی پوری طرح واضح نہیں۔", "मगर कुछ लोग कहते हैं कि इस नाम की असल जड़ अभी पूरी तरह वाज़ेह नहीं।", "old map of punjab with handwritten place names, close up, warm light", 0, {}),
+ ]),
+ ("پرانا بھیرہ", "epic", [
+  ("سرگودھا نیا شہر ہے، مگر اس کے ضلع میں ایک بہت پرانا شہر ہے۔ بھیرہ۔", "सरगोधा नया शहर है, मगर इसके ज़िले में एक बहुत पुराना शहर है। भेरा।", "old walled town with narrow lanes and brick houses beside a river, aerial, golden light", 0, {"label": "بھیرہ"}),
+  ("کہا جاتا ہے کہ سکندر کے زمانے میں یہاں کے پاس ایک مقامی بادشاہ سوفائٹیز کی راجدھانی تھی۔", "कहा जाता है कि सिकंदर के ज़माने में यहाँ के पास एक मक़ामी बादशाह सोफ़ाइटीज़ की राजधानी थी।", "ancient army with horses crossing a river plain, painting style, dramatic sky", 1, {}),
+  ("ایک انگریز ماہر آثار کے مطابق پرانے زمانے میں اس جگہ کا نام جوب ناتھ نگر بھی تھا۔", "एक अंग्रेज़ माहिर ए आसार के मुताबिक़ पुराने ज़माने में इस जगह का नाम जोब नाथ नगर भी था।", "old hand drawn archaeological survey map with notes in english, close up", 0, {}),
+  ("پندرہ سو پینتالیس کے قریب پرانا بھیرہ لڑائیوں میں برباد ہو گیا۔", "पंद्रह सौ पैंतालीस के क़रीब पुराना भेरा लड़ाइयों में बर्बाद हो गया।", "ruined old town walls with smoke in the distance, painting style, sad mood", 0, {"stamp": "1545"}),
+  ("پھر شیر شاہ سوری کے دور میں دریائے جہلم کے کنارے نیا بھیرہ بسایا گیا، جس کے آٹھ دروازے تھے۔", "फिर शेर शाह सूरी के दौर में दरियाए जेहलम के किनारे नया भेरा बसाया गया, जिसके आठ दरवाज़े थे।", "old brick city gate with an arch and a narrow street behind, afternoon light", 0, {"stamp": "8"}),
+  ("اور پندرہ سو اکتالیس میں یہاں ایک جامع مسجد بنوائی گئی، جو آج بھی شیر شاہ سوری مسجد کہلاتی ہے۔", "और पंद्रह सौ इकतालीस में यहाँ एक जामा मस्जिद बनवाई गई, जो आज भी शेर शाह सूरी मस्जिद कहलाती है।", "old mosque with white domes and a courtyard in a historic town, morning, no people close", 0, {"stamp": "1541"}),
+  ("اس کی بنیاد اسی دور کی ہے، مگر اوپر کی عمارت بعد میں دوبارہ بنائی گئی۔ آج اس کے احاطے میں ایک لائبریری بھی ہے۔", "इसकी बुनियाद उसी दौर की है, मगर ऊपर की इमारत बाद में दोबारा बनाई गई। आज इसके अहाते में एक लाइब्रेरी भी है।", "old wooden bookshelves with books in a quiet room with arched windows, soft light", 0, {}),
+ ]),
+ ("شاہینوں کا گھر", "epic", [
+  ("سرگودھا کی دوسری بڑی پہچان ہے اس کا ہوائی اڈہ۔", "सरगोधा की दूसरी बड़ी पहचान है इसका हवाई अड्डा।", "military airbase runway with hangars at sunrise, wide shot, no faces", 0, {}),
+  ("یہ شہر کے بالکل پاس ہے، اور اس کے ساتھ آس پاس کچھ اور ہوائی پٹیاں بھی تھیں، جنہیں مل کر سرگودھا کمپلیکس کہا جاتا تھا۔", "यह शहर के बिल्कुल पास है, और इसके साथ आस पास कुछ और हवाई पट्टियाँ भी थीं, जिन्हें मिल कर सरगोधा कॉम्प्लेक्स कहा जाता था।", "MAP", 0, {}),
+  ("یہاں انیس سو تیس کی دہائی میں انگریزوں کی رائل ایئر فورس نے ایک ہوائی پٹی بنائی تھی۔", "यहाँ उन्नीस सौ तीस की दहाई में अंग्रेज़ों की रॉयल एयर फ़ोर्स ने एक हवाई पट्टी बनाई थी।", "old propeller planes on a dusty airstrip, sepia photograph look", 0, {"stamp": "1930s"}),
+  ("انیس سو انسٹھ میں یہ باقاعدہ پی اے ایف بیس سرگودھا بنا۔", "उन्नीस सौ उनसठ में यह बाक़ायदा पी ए एफ़ बेस सरगोधा बना।", "row of fighter jets parked on a tarmac, morning light, wide", 0, {"stamp": "1959"}),
+  ("انیس سو پینسٹھ کی جنگ میں یہ اڈہ پاک فضائیہ کا سب سے اہم اڈہ ثابت ہوا، اور سات ستمبر کی فضائی لڑائیاں آج بھی یاد کی جاتی ہیں۔", "उन्नीस सौ पैंसठ की जंग में यह अड्डा पाक फ़िज़ाइया का सबसे अहम अड्डा साबित हुआ, और सात सितंबर की फ़िज़ाई लड़ाइयाँ आज भी याद की जाती हैं।", "vintage jets flying in formation over fields, black and white look", 0, {"stamp": "7.9.1965", "hit": True}),
+  ("دو ہزار تین میں اس کا نام بدل کر پی اے ایف بیس مصحف رکھ دیا گیا۔", "दो हज़ार तीन में इसका नाम बदल कर पी ए एफ़ बेस मुसहफ़ रख दिया गया।", "airbase gate with flags and a sign board, daylight, no faces", 0, {"stamp": "2003"}),
+  ("اسی لیے بہت سے لوگ سرگودھا کو شاہینوں کا شہر بھی کہتے ہیں۔", "इसी लिए बहुत से लोग सरगोधा को शाहीनों का शहर भी कहते हैं।", "falcon flying over green fields at sunset, slow motion", 0, {"label": "شاہینوں کا شہر"}),
+ ]),
+ ("کینو کا دارالحکومت", "upbeat", [
+  ("اور اب سرگودھا کی سب سے میٹھی پہچان۔ کینو۔", "और अब सरगोधा की सबसे मीठी पहचान। कीनू।", "pile of shiny bright kinnow oranges in a market crate, close up", 0, {"label": "کینو", "hit": True}),
+  ("پاکستان کے ترش پھلوں کا ایک بہت بڑا حصہ سرگودھا سے آتا ہے۔ اندازے الگ الگ ہیں، مگر کئی رپورٹوں کے مطابق آدھے سے زیادہ۔", "पाकिस्तान के तुर्श फलों का एक बहुत बड़ा हिस्सा सरगोधा से आता है। अंदाज़े अलग अलग हैं, मगर कई रिपोर्टों के मुताबिक़ आधे से ज़्यादा।", "aerial view of huge citrus orchards in neat rows, winter sun", 0, {"stamp": "50%+"}),
+  ("پاکستان ہر سال بیس لاکھ ٹن سے زیادہ ترش پھل اگاتا ہے، اور اس کا نوے فیصد سے زیادہ صرف پنجاب میں ہوتا ہے۔", "पाकिस्तान हर साल बीस लाख टन से ज़्यादा तुर्श फल उगाता है, और इसका नब्बे फ़ीसद से ज़्यादा सिर्फ़ पंजाब में होता है।", "MAP", 0, {"stamp": "2.2m tonnes"}),
+  ("سردیوں میں یہاں کی فیکٹریوں میں کینو دھوئے جاتے ہیں، چمکائے جاتے ہیں، اور ڈبوں میں بند ہوتے ہیں۔", "सर्दियों में यहाँ की फ़ैक्ट्रियों में कीनू धोए जाते हैं, चमकाए जाते हैं, और डिब्बों में बंद होते हैं।", "oranges moving on a conveyor belt through washing and waxing machines, factory light", 0, {}),
+  ("ان فیکٹریوں میں سردیوں کے موسم میں بہت سے مقامی لوگوں کو روزگار ملتا ہے۔", "इन फ़ैक्ट्रियों में सर्दियों के मौसम में बहुत से मक़ामी लोगों को रोज़गार मिलता है।", "workers seen from behind sorting oranges by hand on a long table, warm factory light", 1, {}),
+  ("اور پاکستان کے ترش پھلوں کی برآمد کا بڑا حصہ کینو ہی ہے، جو دوسرے ملکوں تک جاتا ہے۔", "और पाकिस्तान के तुर्श फलों की बरामद का बड़ा हिस्सा कीनू ही है, जो दूसरे मुल्कों तक जाता है।", "stacked cardboard boxes of oranges in a warehouse, workers seen from behind", 1, {}),
+  ("مگر کسانوں کو پانی کی کمی، بیماریوں اور پرانے باغوں جیسے مسئلوں کا سامنا بھی ہے۔", "मगर किसानों को पानी की कमी, बीमारियों और पुराने बाग़ों जैसे मसलों का सामना भी है।", "farmer seen from behind looking at a dry orchard with yellow leaves, evening", 1, {}),
+ ]),
+ ("پڑھائی کا شہر", "warm", [
+  ("سرگودھا کی ایک اور پہچان اس کی یونیورسٹی ہے۔", "सरगोधा की एक और पहचान इसकी यूनिवर्सिटी है।", "large university campus with brick buildings and green lawns, students seen from far, morning", 1, {}),
+  ("اس کی کہانی انیس سو سولہ کے ایک اسکول سے شروع ہوتی ہے، جو انیس سو انتیس میں ایک کالج بن گیا۔", "इसकी कहानी उन्नीस सौ सोलह के एक स्कूल से शुरू होती है, जो उन्नीस सौ उनतीस में एक कॉलेज बन गया।", "old colonial college building with arches and a clock, sepia photograph look", 0, {"stamp": "1929"}),
+  ("یہ کالج پہلے شاہ پور میں تھا، اور انیس سو چھیالیس میں سرگودھا شہر منتقل ہوا۔", "यह कॉलेज पहले शाहपुर में था, और उन्नीस सौ छियालीस में सरगोधा शहर मुंतक़िल हुआ।", "MAP", 0, {"stamp": "1946"}),
+  ("اور نومبر دو ہزار دو میں اسے یونیورسٹی کا درجہ ملا، یونیورسٹی آف سرگودھا۔", "और नवंबर दो हज़ार दो में इसे यूनिवर्सिटी का दर्जा मिला, यूनिवर्सिटी ऑफ़ सरगोधा।", "university main gate with a sign board and trees, students seen from behind walking in", 1, {"stamp": "2002", "hit": True}),
+  ("آج آس پاس کے چکوں سے ہزاروں نوجوان یہاں پڑھنے آتے ہیں۔", "आज आस पास के चकों से हज़ारों नौजवान यहाँ पढ़ने आते हैं।", "students seen from behind with books walking on a campus path under trees, afternoon", 1, {}),
+ ]),
+ ("کرانہ کی پہاڑیاں", "mystery", [
+  ("سرگودھا کے پاس میدان کے بیچ اچانک کچھ کالی بھوری پہاڑیاں اٹھتی ہیں۔ کرانہ کی پہاڑیاں۔", "सरगोधा के पास मैदान के बीच अचानक कुछ काली भूरी पहाड़ियाँ उठती हैं। किराना की पहाड़ियाँ।", "low dark rocky hills rising suddenly from a flat green plain, aerial, morning haze", 0, {"label": "کرانہ"}),
+  ("ان کے پتھر بہت پرانے ہیں۔ ایک تحقیق کے مطابق تقریباً ستاسی کروڑ سال پرانے۔", "इनके पत्थर बहुत पुराने हैं। एक तहक़ीक़ के मुताबिक़ तक़रीबन सत्तासी करोड़ साल पुराने।", "close up of ancient dark layered rock with cracks and lichen, side light", 0, {"stamp": "~870 million yrs", "hit": True}),
+  ("یعنی یہ پہاڑیاں ڈائنوسار سے بھی بہت پہلے کی ہیں۔", "यानी यह पहाड़ियाँ डायनासोर से भी बहुत पहले की हैं।", "barren ancient landscape with rocks under a dramatic sky, painting style", 0, {}),
+  ("آج ان پہاڑیوں سے نکلنے والی بجری پنجاب بھر میں سڑکیں اور عمارتیں بنانے میں کام آتی ہے۔", "आज इन पहाड़ियों से निकलने वाली बजरी पंजाब भर में सड़कें और इमारतें बनाने में काम आती है।", "stone crusher with piles of gravel at the foot of a rocky hill, dust, daylight", 0, {}),
+ ]),
+ ("خدا حافظ سرگودھا", "emotional", [
+  ("ایک شہر جو نہر کے پانی سے پیدا ہوا، اور آج پاکستان کو کینو اور شاہین دیتا ہے۔", "एक शहर जो नहर के पानी से पैदा हुआ, और आज पाकिस्तान को कीनू और शाहीन देता है।", "canal at sunset with orchards on both sides, golden reflections", 0, {}),
+  ("جہاں میٹھے پھلوں کے باغ ہیں، اور آسمان پر شاہین اڑتے ہیں۔", "जहाँ मीठे फलों के बाग़ हैं, और आसमान पर शाहीन उड़ते हैं।", "jet contrail across an orange evening sky above orchards", 0, {}),
+  ("یہ تھا سرگودھا۔", "यह था सरगोधा।", "city lights at dusk with straight roads glowing, slow push in", 0, {"pause": 0.6}),
+  ("پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔", "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।", "road between citrus orchards at dawn, slow drone forward", 0, {"pause": 0.8}),
+ ]),
+]
+
+sources = [
+ ("University of Sargodha, Our history (school 1916; college 1929; moved to Sargodha 1946)", "https://su.edu.pk/page/our_history"),
+ ("Wikipedia, University of Sargodha (university status 2002)", "https://en.wikipedia.org/wiki/University_of_Sargodha"),
+ ("Dawn, Canal colonisation in the Punjab", "https://www.dawn.com/news/621464/canal-colonisation-in-the-punjab"),
+ ("Express Tribune, The new land in Punjab", "https://tribune.com.pk/story/411007/the-new-land-in-punjab"),
+ ("Wikipedia, Sargodha (canal colony headquarters; 1903; name)", "https://en.wikipedia.org/wiki/Sargodha"),
+ ("Wikipedia, Sargodha District (2023: 4,334,448)", "https://en.wikipedia.org/wiki/Sargodha_District"),
+ ("CityPopulation.de, Sargodha (2023 census, PBS)", "https://www.citypopulation.de/en/pakistan/punjab/730__sargodha"),
+ ("Wikipedia, Punjab Canal Colonies", "https://en.wikipedia.org/wiki/Punjab_Canal_Colonies"),
+ ("Graana, A walk through Sargodha city", "https://graana.com/blog/a-walk-through-the-sargodha-city"),
+ ("Wikipedia, Bhera", "https://en.wikipedia.org/wiki/Bhera"),
+ ("Dawn, Bhera: town on the river (mosque 1541)", "https://www.dawn.com/news/1492841"),
+ ("The Friday Times, Bhera of old", "https://www.thefridaytimes.com/2021/01/01/bhera-of-old/"),
+ ("Express Tribune, Suri and Khilji mosques", "https://tribune.com.pk/story/1314249/entertainment"),
+ ("Wikipedia, PAF Base Mushaf (1930s airstrip; 1959; renamed 2003; 1965)", "https://en.wikipedia.org/wiki/PAF_Base_Mushaf"),
+ ("Wikipedia, Indo-Pakistani air war of 1965", "https://en.wikipedia.org/wiki/Indo-Pakistani_air_war_of_1965"),
+ ("Dawn, Sargodha's citrus claim to fame", "https://www.dawn.com/news/1596833/sarghodas-citrus-claim-to-fame"),
+ ("Express Tribune, Sargodha's kinnows dominate fruit exports", "https://tribune.com.pk/story/2368733/entertainment"),
+ ("Dawn, Agriculture: running out of juice", "https://www.dawn.com/news/1670982"),
+ ("Scilit, Petrography and age of the rocks of Bulland Hill, Kirana Hills (870±40 million years)", "https://scilit.com/publications/cefd24dd01a463fea473d69528ea43c5"),
+ ("Wikipedia, Kirana Hills", "https://en.wikipedia.org/wiki/Kirana_Hills"),
+]
+
+build({"title": "Sargodha ki Sair: Kinnow aur Shaheenon ka Shehar | سرگودھا کی سیر: کینو اور شاہینوں کا شہر",
+       "title_ur": "سرگودھا کی سیر: کینو اور شاہینوں کا شہر", "thumb_ur": "سرگودھا: کینو کا دیس", "place": "Sargodha, Pakistan"},
+      ['32.08,72.67', 'سرگودھا', 'PAK', 'لاہور@31.55,74.34', 'فیصل آباد@31.42,73.08', 'بھیرہ@32.48,72.91'],
+      chapters, sources, 'sargodha.json')

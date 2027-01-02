@@ -1,0 +1,601 @@
+{
+ "title": "Battagram ki Sair: Hawa mein Latki Doli | بٹگرام کی سیر: ہوا میں لٹکی ڈولی",
+ "title_ur": "بٹگرام کی سیر: ہوا میں لٹکی ڈولی",
+ "thumb_ur": "بٹگرام: آٹھ زندگیاں",
+ "place": "Battagram, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Yahoo/HuffPost, 8 people rescued after getting stuck 900 feet above ground",
+   "url": "https://uk.news.yahoo.com/8-people-rescued-pakistan-getting-185625478.html"
+  },
+  {
+   "name": "Wikipedia, Battagram District (district July 1993)",
+   "url": "https://en.wikipedia.org/wiki/Battagram_District"
+  },
+  {
+   "name": "CityPopulation.de, Batagram District (2023: 554,133)",
+   "url": "https://www.citypopulation.de/en/pakistan/khyberpakhtunkhwa/admin/603__batagram"
+  },
+  {
+   "name": "Wikipedia, Allai District (23 January 2023)",
+   "url": "https://en.wikipedia.org/wiki/Allai_District"
+  },
+  {
+   "name": "Wikipedia, Karakoram Highway",
+   "url": "https://en.wikipedia.org/wiki/Karakoram_Highway"
+  },
+  {
+   "name": "Wikipedia, Youyi Bridge (Thakot; renamed 2004)",
+   "url": "https://en.wikipedia.org/wiki/Youyi_Bridge"
+  },
+  {
+   "name": "Dawn, Bridge on Karakoram Highway renamed",
+   "url": "https://www.dawn.com/news/367772"
+  },
+  {
+   "name": "Dawn, Battagram cable car: all 8 passengers rescued",
+   "url": "https://www.dawn.com/news/1771546"
+  },
+  {
+   "name": "NPR, Pakistan rescue: cable car children trapped",
+   "url": "https://www.npr.org/2023/08/22/1195189302/pakistan-rescue-cable-car-children-trapped"
+  },
+  {
+   "name": "Al Jazeera, Eight rescued from dangling cable car in Pakistan",
+   "url": "https://www.aljazeera.com/news/2023/8/22/eight-rescued-from-dangling-cable-car-in-pakistan-after-day-long-ordeal"
+  },
+  {
+   "name": "Irish Times, All eight people rescued from cable car",
+   "url": "https://www.irishtimes.com/world/asia-pacific/2023/08/22/all-eight-people-rescued-from-cable-car-dangling-above-pakistan-ravine/"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "ہوا میں لٹکی ڈولی",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small cable car hanging over a deep green ravine, morning haze\", \"people\": false, \"stamp\": \"22.08.2023\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بائیس اگست دو ہزار تئیس کی صبح۔ ایک گہری کھائی کے اوپر ایک چھوٹی سی ڈولی اچانک رک جاتی ہے۔",
+       "hi": "बाईस अगस्त दो हज़ार तेईस की सुबह। एक गहरी खाई के ऊपर एक छोटी सी डोली अचानक रुक जाती है।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"looking down from a high cable into a deep valley, dizzy view\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس میں چھ سکول کے بچے اور دو بڑے بیٹھے ہیں، اور نیچے سینکڑوں فٹ گہرائی ہے۔",
+       "hi": "इसमें छह स्कूल के बच्चे और दो बड़े बैठे हैं, और नीचे सैकड़ों फ़ुट गहराई है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"people seen from far watching a tv screen in a tea shop, tense\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پورا ملک سانس روکے دیکھتا رہا کہ آگے کیا ہو گا۔",
+       "hi": "पूरा मुल्क साँस रोके देखता रहा कि आगे क्या होगा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a small town in green mountains, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے بٹگرام کی سیر پر۔",
+       "hi": "आज हम चलेंगे बटग्राम की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.68,73.02",
+       "بٹگرام",
+       "PAK",
+       "مانسہرہ@34.33,73.20",
+       "تھاکوٹ@34.86,72.92",
+       "الائی@34.82,73.10"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بٹگرام خیبر پختونخوا کے ہزارہ ڈویژن کا ایک پہاڑی ضلع ہے۔",
+       "hi": "बटग्राम ख़ैबर पख़्तूनख़्वा के हज़ारा डिवीज़न का एक पहाड़ी ज़िला है।"
+      },
+      {
+       "ur": "یہ مانسہرہ کے شمال مغرب میں ہے، اور اس کا رقبہ تقریباً تیرہ سو مربع کلومیٹر ہے۔",
+       "hi": "यह मानसेहरा के उत्तर पच्छिम में है, और इसका रक़बा तक़रीबन तेरह सौ मुरब्बा किलोमीटर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"pine forest on steep slopes with a stream below, misty morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کی زمین اونچی نیچی ہے۔ ہر طرف ڈھلوانیں، ندیاں اور چیڑ کے جنگل ہیں۔",
+       "hi": "यहाँ की ज़मीन ऊँची नीची है। हर तरफ़ ढलवानें, नदियाँ और चीड़ के जंगल हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.68,73.02",
+       "بٹگرام",
+       "PAK",
+       "مانسہرہ@34.33,73.20",
+       "تھاکوٹ@34.86,72.92",
+       "الائی@34.82,73.10"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پہلے یہ مانسہرہ ضلع کی ایک تحصیل تھا۔ جولائی انیس سو ترانوے میں اسے الگ ضلع بنایا گیا۔",
+       "hi": "पहले यह मानसेहरा ज़िले की एक तहसील था। जुलाई उन्नीस सौ तिरानवे में इसे अलग ज़िला बनाया गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"terraced fields and villages on steep slopes, aerial\", \"people\": false, \"stamp\": \"554,133\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں ضلع کی آبادی تقریباً پانچ لاکھ چون ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में ज़िले की आबादी तक़रीबन पाँच लाख चव्वन हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.68,73.02",
+       "بٹگرام",
+       "PAK",
+       "مانسہرہ@34.33,73.20",
+       "تھاکوٹ@34.86,72.92",
+       "الائی@34.82,73.10"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس میں سے بٹگرام تحصیل میں تقریباً تین لاکھ چھتیس ہزار، اور الائی میں تقریباً دو لاکھ اٹھارہ ہزار لوگ تھے۔",
+       "hi": "इसमें से बटग्राम तहसील में तक़रीबन तीन लाख छत्तीस हज़ार, और अलाई में तक़रीबन दो लाख अठारह हज़ार लोग थे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountain valley with scattered houses and forests, morning\", \"people\": false, \"label\": \"الائی\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جنوری دو ہزار تئیس میں الائی کو بھی الگ ضلع بنانے کا اعلان ہوا۔",
+       "hi": "जनवरी दो हज़ार तेईस में अलाई को भी अलग ज़िला बनाने का ऐलान हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"shepherd seen from far with goats on a mountain path\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں پشتو زیادہ بولی جاتی ہے، اور لوگ زیادہ تر کھیتی باڑی اور مویشی پال کر گزارا کرتے ہیں۔",
+       "hi": "यहाँ पश्तो ज़्यादा बोली जाती है, और लोग ज़्यादा तर खेती बाड़ी और मवेशी पाल कर गुज़ारा करते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"terraced maize fields on a mountain slope, golden light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پہاڑی ڈھلوانوں پر سیڑھی دار کھیت بنائے گئے ہیں، جن میں مکئی اور گندم اگتی ہے۔",
+       "hi": "पहाड़ी ढलवानों पर सीढ़ीदार खेत बनाए गए हैं, जिनमें मक्की और गेहूँ उगती है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "شاہراہ قراقرم",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountain highway winding through a town with trucks, aerial\", \"people\": false, \"label\": \"KKH\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بٹگرام شاہراہ قراقرم کے بڑے شہروں میں سے ایک ہے۔",
+       "hi": "बटग्राम शाहराह ए क़राक़ुरम के बड़े शहरों में से एक है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.68,73.02",
+       "بٹگرام",
+       "PAK",
+       "مانسہرہ@34.33,73.20",
+       "تھاکوٹ@34.86,72.92",
+       "الائی@34.82,73.10"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تقریباً تیرہ سو کلومیٹر لمبی سڑک ہے، جو پاکستان کو چین سے جوڑتی ہے۔",
+       "hi": "यह तक़रीबन तेरह सौ किलोमीटर लंबी सड़क है, जो पाकिस्तान को चीन से जोड़ती है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"highway meeting a wide grey river in a deep gorge, afternoon\", \"people\": false, \"label\": \"تھاکوٹ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ضلع کے تھاکوٹ مقام پر یہ سڑک پہلی بار دریائے سندھ سے ملتی ہے، اور پھر دور تک دریا کے ساتھ چلتی ہے۔",
+       "hi": "ज़िले के थाकोट मक़ाम पर यह सड़क पहली बार दरियाए सिंध से मिलती है, और फिर दूर तक दरिया के साथ चलती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"road carved into cliffs above a river gorge, dramatic\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں سے آگے سڑک جگلوٹ تک دریائے سندھ کے کنارے کنارے پہاڑوں میں راستہ بناتی ہے۔",
+       "hi": "यहाँ से आगे सड़क जगलोट तक दरियाए सिंध के किनारे किनारे पहाड़ों में रास्ता बनाती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"arched bridge over a mountain river with trucks crossing\", \"people\": false, \"label\": \"Youyi Bridge\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تھاکوٹ میں دریائے سندھ پر ایک پل ہے، جسے یویی پل، یعنی دوستی کا پل کہا جاتا ہے۔",
+       "hi": "थाकोट में दरियाए सिंध पर एक पुल है, जिसे यूयी पुल, यानी दोस्ती का पुल कहा जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"memorial plaque on a rock beside a mountain road, close up\", \"people\": false, \"stamp\": \"2004\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار چار میں اس کا یہ چینی نام رکھا گیا، ان پاکستانی اور چینی مزدوروں کی یاد میں جو شاہراہ بناتے ہوئے جان سے گئے۔",
+       "hi": "दो हज़ार चार में इसका यह चीनी नाम रखा गया, उन पाकिस्तानी और चीनी मज़दूरों की याद में जो शाहराह बनाते हुए जान से गए।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"two bridges side by side over a river, wide shot\", \"people\": false, \"stamp\": \"1966–78\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پرانا پل انیس سو چھیاسٹھ سے اٹھہتر کے بیچ بنا تھا، اور نیا پل اسی کے ساتھ ہے۔",
+       "hi": "पुराना पुल उन्नीस सौ छियासठ से अठहत्तर के बीच बना था, और नया पुल इसी के साथ है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"new road construction on a mountain side with machinery\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مستقبل میں دریا پر بننے والے ڈیموں کی وجہ سے شاہراہ کا کچھ حصہ پانی میں ڈوب جائے گا، اور نیا راستہ بنایا جا رہا ہے۔",
+       "hi": "मुस्तक़बिल में दरिया पर बनने वाले डैमों की वजह से शाहराह का कुछ हिस्सा पानी में डूब जाएगा, और नया रास्ता बनाया जा रहा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"decorated trucks on a mountain highway, afternoon\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ہر روز سامان سے لدے ٹرک اور سیاحوں کی گاڑیاں اسی راستے سے گزرتی ہیں۔",
+       "hi": "हर रोज़ सामान से लदे ट्रक और सय्याहों की गाड़ियाँ इसी रास्ते से गुज़रती हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ریسکیو",
+   "mood": "sad",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cable car stuck mid air between two mountains, wide shot\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اب واپس اسی ڈولی کی طرف چلتے ہیں، جو الائی کی ایک کھائی کے اوپر لٹکی ہوئی تھی۔",
+       "hi": "अब वापस इसी डोली की तरफ़ चलते हैं, जो अलाई की एक खाई के ऊपर लटकी हुई थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"broken steel cable close up against the sky\", \"people\": false, \"stamp\": \"10–16\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک تار ٹوٹ گیا تھا، اور ڈولی بیچ راستے میں رک گئی۔ بچوں کی عمریں دس سے سولہ سال کے بیچ تھیں۔",
+       "hi": "एक तार टूट गया था, और डोली बीच रास्ते में रुक गई। बच्चों की उम्रें दस से सोलह साल के बीच थीं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"children seen from far walking on a mountain trail with school bags\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ بچے روز اسی ڈولی سے سکول جاتے تھے، کیونکہ پہاڑوں میں سڑک کا سفر بہت لمبا ہے۔",
+       "hi": "यह बच्चे रोज़ इसी डोली से स्कूल जाते थे, क्योंकि पहाड़ों में सड़क का सफ़र बहुत लंबा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.68,73.02",
+       "بٹگرام",
+       "PAK",
+       "مانسہرہ@34.33,73.20",
+       "تھاکوٹ@34.86,72.92",
+       "الائی@34.82,73.10"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ڈولی زمین سے تقریباً نو سو فٹ اوپر تھی۔",
+       "hi": "डोली ज़मीन से तक़रीबन नौ सौ फ़ुट ऊपर थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"military helicopter hovering near a cable car over a valley\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "فوج کے کمانڈوز ہیلی کاپٹر لے کر پہنچے، اور مقامی لوگوں نے بھی اپنے طریقے سے مدد کی۔",
+       "hi": "फ़ौज के कमांडोज़ हेलीकॉप्टर ले कर पहुँचे, और मक़ामी लोगों ने भी अपने तरीक़े से मदद की।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cable car swaying in the wind, close up, tense\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ہیلی کاپٹر کی ہوا سے ڈولی ہلنے لگتی تھی، اس لیے کام بہت احتیاط سے کرنا پڑا۔",
+       "hi": "हेलीकॉप्टर की हवा से डोली हिलने लगती थी, इस लिए काम बहुत एहतियात से करना पड़ा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small rescue chair moving on a cable at night with torch light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شام کے بعد مقامی ماہرین کی مدد سے ایک عارضی چیئر لفٹ کے ذریعے بچوں کو ایک ایک کر کے نکالا گیا۔",
+       "hi": "शाम के बाद मक़ामी माहिरीन की मदद से एक आरज़ी चेयर लिफ़्ट के ज़रिये बच्चों को एक एक कर के निकाला गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"crowd seen from far cheering at night with torch lights in a valley\", \"people\": true, \"stamp\": \"8/8\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تقریباً چودہ پندرہ گھنٹے کی کوشش کے بعد، رات کو، آخرکار سب آٹھ لوگ بحفاظت نیچے اتار لیے گئے۔",
+       "hi": "तक़रीबन चौदह पंद्रह घंटे की कोशिश के बाद, रात को, आख़िरकार सब आठ लोग बहिफ़ाज़त नीचे उतार लिए गए।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"inspector seen from far checking cable car machinery\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس واقعے کے بعد حکومت نے ملک بھر میں ایسی ڈولیوں کی جانچ کا اعلان کیا۔",
+       "hi": "इस वाक़िये के बाद हुकूमत ने मुल्क भर में ऐसी डोलियों की जाँच का ऐलान किया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"children seen from far crossing a new footbridge in mountains, sunny\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ واقعہ یاد دلاتا ہے کہ پہاڑوں میں رہنے والوں کے لیے محفوظ سڑکیں اور پل کتنے ضروری ہیں۔",
+       "hi": "यह वाक़िया याद दिलाता है कि पहाड़ों में रहने वालों के लिए महफ़ूज़ सड़कें और पुल कितने ज़रूरी हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ بٹگرام",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green mountains at sunset with a river below\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ضلع جہاں سے شاہراہ قراقرم دریائے سندھ سے ملتی ہے، اور جہاں ایک رات پورا ملک آٹھ لوگوں کے لیے دعا کرتا رہا۔",
+       "hi": "एक ज़िला जहाँ से शाहराह ए क़राक़ुरम दरियाए सिंध से मिलती है, और जहाँ एक रात पूरा मुल्क आठ लोगों के लिए दुआ करता रहा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountain town lights at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا بٹگرام۔",
+       "hi": "यह था बटग्राम।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountain highway at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

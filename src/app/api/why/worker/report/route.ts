@@ -16,7 +16,7 @@ const Update = z.object({
   credits: z.array(z.string().min(1).max(300)).max(60).optional(),
 });
 
-/** The laptop reports each agent's progress on Everyday Why's video. */
+/** The laptop reports each agent's progress on Dunya Ki Sair's video. */
 export async function POST(request: Request) {
   if (!workerAuthorized(request.headers.get("authorization"), process.env.WORKER_TOKEN)) return deskJson({ ok: false, message: "The worker token was not accepted." }, 401);
   const parsed = Update.safeParse(await request.json().catch(() => null));

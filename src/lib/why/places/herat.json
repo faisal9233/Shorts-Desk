@@ -1,0 +1,280 @@
+{
+ "title": "Herat ki Sair: Meenaron ka Shehar | ہرات کی سیر: میناروں کا شہر",
+ "title_ur": "ہرات کی سیر: میناروں کا شہر",
+ "thumb_ur": "ہرات",
+ "place": "Herat, Afghanistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Herat (Hari River; Timurid capital; Jami and Behzad; glass and carpets)",
+   "url": "https://en.wikipedia.org/wiki/Herat"
+  },
+  {
+   "name": "Wikipedia, Musalla Complex (Gawhar Shad; surviving minarets)",
+   "url": "https://en.wikipedia.org/wiki/Musalla_Complex"
+  },
+  {
+   "name": "Wikipedia, Citadel of Herat",
+   "url": "https://en.wikipedia.org/wiki/Citadel_of_Herat"
+  },
+  {
+   "name": "Wikipedia, Great Mosque of Herat",
+   "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Herat"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "میناروں کا شہر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tall old minarets with blue tiles against a pale sky\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "نیلی ٹائلوں والے مینار، جو صدیوں سے ہوا میں جھکے کھڑے ہیں۔",
+       "hi": "नीली टाइलों वाले मीनार, जो सदियों से हवा में झुके खड़े हैं।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"persian miniature painting style courtyard, soft light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کبھی بادشاہ، شاعر اور مصور ایک ہی دربار میں بیٹھتے تھے۔",
+       "hi": "यहाँ कभी बादशाह, शायर और मुसव्विर एक ही दरबार में बैठते थे।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of an old city with a citadel, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے ہرات کی سیر پر۔",
+       "hi": "आज हम चलेंगे हेरात की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.35,62.20",
+       "ہرات",
+       "AFG",
+       "کابل@34.53,69.17",
+       "اسلام قلعہ@34.66,61.07",
+       "قندھار@31.61,65.70"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ہرات افغانستان کے مغرب میں، دریائے ہری رود کی وادی میں ہے۔",
+       "hi": "हेरात अफ़ग़ानिस्तान के मग़रिब में, दरिया-ए-हरी रूद की वादी में है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy old street, people seen from behind\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ ملک کے بڑے شہروں میں سے ایک ہے۔ آبادی کے پکے اعداد نہیں ملتے۔",
+       "hi": "यह मुल्क के बड़े शहरों में से एक है। आबादी के पक्के अदद नहीं मिलते।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "تیموری دور",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"grand timurid architecture with turquoise domes\", \"people\": false, \"stamp\": \"15th century\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پندرہویں صدی میں ہرات تیموری سلطنت کا دارالحکومت بنا۔",
+       "hi": "पंद्रहवीं सदी में हेरात तैमूरी सल्तनत का दारुल हुकूमत बना।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"lonely tilted minarets in an open field\", \"people\": false, \"label\": \"Musalla Complex\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ملکہ گوہر شاد نے یہاں ایک بڑا مدرسہ اور مسجد بنوائی۔ آج اس کے چند مینار ہی باقی ہیں۔",
+       "hi": "मलिका गौहर शाद ने यहाँ एक बड़ा मदरसा और मस्जिद बनवाई। आज इसके चंद मीनार ही बाक़ी हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old manuscript pages with miniature paintings, close-up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شاعر جامی اور مصور بہزاد، دونوں اسی دور میں ہرات میں رہے۔",
+       "hi": "शायर जामी और मुसव्विर बहज़ाद, दोनों इसी दौर में हेरात में रहे।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "قلعہ اور مسجد",
+   "mood": "suspense",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"massive mud brick citadel with round towers\", \"people\": false, \"label\": \"Herat Citadel\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر کے بیچ میں ایک بڑا قلعہ ہے، جس کی کئی بار مرمت ہوئی۔",
+       "hi": "शहर के बीच में एक बड़ा क़िला है, जिसकी कई बार मरम्मत हुई।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"courtyard with intricate blue and white tile work\", \"people\": false, \"label\": \"Friday Mosque of Herat\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور ہرات کی جامع مسجد اپنی رنگین ٹائلوں کے لیے مشہور ہے۔",
+       "hi": "और हेरात की जामा मस्जिद अपनी रंगीन टाइलों के लिए मशहूर है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ہنر کا شہر",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hand blown blue glass on a shelf, close-up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ہرات اپنے نیلے شیشے اور قالینوں کے لیے بھی جانا جاتا ہے۔",
+       "hi": "हेरात अपने नीले शीशे और क़ालीनों के लिए भी जाना जाता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.35,62.20",
+       "ہرات",
+       "AFG",
+       "کابل@34.53,69.17",
+       "اسلام قلعہ@34.66,61.07",
+       "قندھار@31.61,65.70"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ ایران کی سرحد کے قریب ہے، اور صدیوں سے تجارتی راستوں پر رہا ہے۔",
+       "hi": "यह ईरान की सरहद के क़रीब है, और सदियों से तिजारती रास्तों पर रहा है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ ہرات",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"minarets at dusk\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جھکے ہوئے مینار، پرانا قلعہ، اور شاعروں کی یادیں۔",
+       "hi": "झुके हुए मीनार, पुराना क़िला, और शायरों की यादें।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old city at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا ہرات۔",
+       "hi": "यह था हेरात।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

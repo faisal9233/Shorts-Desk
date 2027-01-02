@@ -1,0 +1,604 @@
+{
+ "title": "Chunian ki Sair: Insaan ka Lagaya Jangal | چونیاں کی سیر: انسان کا لگایا جنگل",
+ "title_ur": "چونیاں کی سیر: انسان کا لگایا جنگل",
+ "thumb_ur": "چونیاں: چھانگا مانگا",
+ "place": "Chunian, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Chunian (Mughal arms; Chunni legend; ~70 km from Lahore)",
+   "url": "https://en.wikipedia.org/wiki/Chunian"
+  },
+  {
+   "name": "Wikipedia, Chunian Tehsil (27 UCs; Changa Manga)",
+   "url": "https://en.wikipedia.org/wiki/Chunian_Tehsil"
+  },
+  {
+   "name": "Pakistan Bureau of Statistics, 2017 census results (Chunian Tehsil)",
+   "url": "https://www.pbs.gov.pk/sites/default/files/population/2017/results/05423.pdf"
+  },
+  {
+   "name": "Express Tribune, The folklore of Chunian",
+   "url": "https://tribune.com.pk/story/65244/the-folklore-of-chunian"
+  },
+  {
+   "name": "Wikipedia, Changa Manga (1866; 12,000 acres)",
+   "url": "https://en.wikipedia.org/wiki/Changa_Manga"
+  },
+  {
+   "name": "IRFCA, Changa Manga Forest Railway",
+   "url": "https://irfca.org/articles/changa-manga-forest-railway.html"
+  },
+  {
+   "name": "FIBIS, Changa Manga Forest Tramway",
+   "url": "https://wiki.fibis.org/w/Changa_Manga_Forest_Tramway"
+  },
+  {
+   "name": "Express Tribune, A trip inside the world of Changa Manga",
+   "url": "https://tribune.com.pk/story/1380183/close-nature-trip-inside-wild-wonderful-world-changa-manga/"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "انسان کا لگایا جنگل",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rows of tall trees in a planted forest, morning light through leaves\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک جنگل، جس کے درخت کسی نے بیج بکھیر کر نہیں، بلکہ قطاروں میں ناپ تول کر لگائے۔",
+       "hi": "एक जंगल, जिसके दरख़्त किसी ने बीज बिखेर कर नहीं, बल्कि क़तारों में नाप तोल कर लगाए।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a vast green forest in flat farmland\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کبھی یہ دنیا کا سب سے بڑا انسان کا لگایا ہوا جنگل کہلاتا تھا۔",
+       "hi": "कभी यह दुनिया का सबसे बड़ा इंसान का लगाया हुआ जंगल कहलाता था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old town street with brick houses and wooden balconies, afternoon\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور اس جنگل کے پاس ایک پرانا شہر ہے، جس کے نام کے پیچھے ایک لڑکی کی کہانی سنائی جاتی ہے۔",
+       "hi": "और इस जंगल के पास एक पुराना शहर है, जिसके नाम के पीछे एक लड़की की कहानी सुनाई जाती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town among green fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے چونیاں کی سیر پر۔",
+       "hi": "आज हम चलेंगे चूनियाँ की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.96,73.98",
+       "چونیاں",
+       "PAK",
+       "لاہور@31.55,74.34",
+       "قصور@31.12,74.45",
+       "چھانگا مانگا@31.08,73.97"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "چونیاں پنجاب کے ضلع قصور کی چار تحصیلوں میں سے ایک کا صدر مقام ہے۔",
+       "hi": "चूनियाँ पंजाब के ज़िले क़सूर की चार तहसीलों में से एक का सदर मक़ाम है।"
+      },
+      {
+       "ur": "یہ لاہور سے تقریباً ستر کلومیٹر جنوب میں ہے۔",
+       "hi": "यह लाहौर से तक़रीबन सत्तर किलोमीटर दक्षिण में है।"
+      },
+      {
+       "ur": "قصور ضلع کی باقی تحصیلیں قصور، پتوکی اور کوٹ رادھا کشن ہیں۔",
+       "hi": "क़सूर ज़िले की बाक़ी तहसीलें क़सूर, पत्तोकी और कोट राधा किशन हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"canals crossing flat green farmland, aerial, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ علاقہ ہموار، زرخیز میدانوں پر مشتمل ہے، جہاں نہروں کا جال بچھا ہے۔",
+       "hi": "यह इलाक़ा हमवार, ज़रख़ेज़ मैदानों पर मुश्तमिल है, जहाँ नहरों का जाल बिछा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar with shops and carts, people seen from far\", \"people\": true, \"stamp\": \"162,708\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سترہ کی مردم شماری میں تحصیل کی شہری آبادی تقریباً ایک لاکھ تریسٹھ ہزار تھی۔",
+       "hi": "दो हज़ार सत्रह की मर्दुम शुमारी में तहसील की शहरी आबादी तक़रीबन एक लाख तिरसठ हज़ार थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among wheat fields, aerial\", \"people\": false, \"stamp\": \"~663,000\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور دیہات میں اس سے کہیں زیادہ، تقریباً چھ لاکھ تریسٹھ ہزار لوگ رہتے تھے۔",
+       "hi": "और देहात में इससे कहीं ज़्यादा, तक़रीबन छह लाख तिरसठ हज़ार लोग रहते थे।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.96,73.98",
+       "چونیاں",
+       "PAK",
+       "لاہور@31.55,74.34",
+       "قصور@31.12,74.45",
+       "چھانگا مانگا@31.08,73.97"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تحصیل ستائیس یونین کونسلوں میں بٹی ہوئی ہے۔",
+       "hi": "तहसील सत्ताईस यूनियन कौंसिलों में बटी हुई है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"new houses being built at the edge of a town, daylight\", \"people\": false, \"stamp\": \"1998: 47,600\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو اٹھانوے میں شہر کی آبادی صرف تقریباً سینتالیس ہزار تھی، یعنی شہر تیزی سے بڑھا ہے۔",
+       "hi": "उन्नीस सौ अट्ठानवे में शहर की आबादी सिर्फ़ तक़रीबन सैंतालीस हज़ार थी, यानी शहर तेज़ी से बढ़ा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"commuter bus on a highway at dawn, people seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں پنجابی بولی جاتی ہے، اور لاہور قریب ہونے کی وجہ سے بہت سے لوگ روز وہاں کام کرنے جاتے ہیں۔",
+       "hi": "यहाँ पंजाबी बोली जाती है, और लाहौर क़रीब होने की वजह से बहुत से लोग रोज़ वहाँ काम करने जाते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "چُنّی کی کہانی",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old storyteller seen from behind with listeners at dusk, warm light\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "چونیاں کے نام کے بارے میں ایک مشہور کہانی ہے۔",
+       "hi": "चूनियाँ के नाम के बारे में एक मशहूर कहानी है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mughal court painting with ministers, no face detail, rich colors\", \"people\": false, \"label\": \"چُنّی\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ مغل بادشاہ اکبر کے وزیر مال، راجہ ٹوڈر مل، کی ایک بیٹی کا نام چُنّی تھا۔",
+       "hi": "कहा जाता है कि मुग़ल बादशाह अकबर के वज़ीर ए माल, राजा टोडर मल, की एक बेटी का नाम चुन्नी था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town name written on an old gate arch, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور اسی نام سے شہر کا نام چونیاں پڑا۔",
+       "hi": "और इसी नाम से शहर का नाम चूनियाँ पड़ा।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old manuscript pages with question marks of light, concept\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر سچ یہ ہے کہ اس کہانی کا کوئی پکا تاریخی ثبوت نہیں ملتا۔ یہ ایک روایت ہی ہے۔",
+       "hi": "मगर सच यह है कि इस कहानी का कोई पक्का तारीख़ी सुबूत नहीं मिलता। यह एक रिवायत ही है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"blacksmiths seen from far forging metal in an old workshop, painting style\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ مغل دور میں یہاں شاہی فوج کے لیے ہتھیار اور گولہ بارود بنتا تھا، اور اسی دور میں شہر نے اپنی شکل پائی۔",
+       "hi": "कहा जाता है कि मुग़ल दौर में यहाँ शाही फ़ौज के लिए हथियार और गोला बारूद बनता था, और इसी दौर में शहर ने अपनी शक्ल पाई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old brick walls and narrow lanes of a historic town\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کچھ لوگ کہتے ہیں کہ شہر پانچ سو سال سے بھی پرانا ہے۔",
+       "hi": "कुछ लोग कहते हैं कि शहर पाँच सौ साल से भी पुराना है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"narrow lane with old brick houses and a wooden door, warm light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پرانے شہر کی تنگ گلیوں اور اینٹوں کے مکانوں میں آج بھی اس پرانے دور کی جھلک ملتی ہے۔",
+       "hi": "पुराने शहर की तंग गलियों और ईंटों के मकानों में आज भी उस पुराने दौर की झलक मिलती है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "چھانگا مانگا",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"forest entrance gate with tall trees, morning\", \"people\": false, \"label\": \"چھانگا مانگا\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "چونیاں تحصیل کی سب سے بڑی پہچان چھانگا مانگا کا جنگل ہے۔",
+       "hi": "चूनियाँ तहसील की सबसे बड़ी पहचान छाँगा माँगा का जंगल है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"workers seen from far planting saplings in rows, sepia painting style\", \"people\": true, \"stamp\": \"1866\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسے لگانے کا کام اٹھارہ سو چھیاسٹھ میں شروع ہوا۔",
+       "hi": "इसे लगाने का काम अठारह सौ छियासठ में शुरू हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"wooden railway sleepers stacked beside a track, sepia\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مقصد تھا ریلوے کے لیے لکڑی اور ایندھن پیدا کرنا۔ اس وقت ریل کے انجن لکڑی بھی جلاتے تھے، اور پٹریوں کے نیچے لکڑی کے سلیپر لگتے تھے۔",
+       "hi": "मक़सद था रेलवे के लिए लकड़ी और ईंधन पैदा करना। उस वक़्त रेल के इंजन लकड़ी भी जलाते थे, और पटरियों के नीचे लकड़ी के स्लीपर लगते थे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.96,73.98",
+       "چونیاں",
+       "PAK",
+       "لاہور@31.55,74.34",
+       "قصور@31.12,74.45",
+       "چھانگا مانگا@31.08,73.97"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جنگل کا رقبہ تقریباً بارہ ہزار ایکڑ رکھا گیا۔",
+       "hi": "जंगल का रक़बा तक़रीबन बारह हज़ार एकड़ रखा गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"close up of tree bark and leaves in a forest, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں شیشم، توت اور سفیدے جیسے درخت لگائے گئے۔",
+       "hi": "यहाँ शीशम, तूत और सफ़ेदे जैसे दरख़्त लगाए गए।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small narrow gauge train among forest trees, afternoon\", \"people\": false, \"label\": \"Forest Railway\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جنگل کے اندر لکڑی ڈھونے کے لیے ایک چھوٹی تنگ پٹری والی ریل بھی بنائی گئی۔",
+       "hi": "जंगल के अंदर लकड़ी ढोने के लिए एक छोटी तंग पटरी वाली रेल भी बनाई गई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"narrow railway track disappearing into dense trees\", \"people\": false, \"stamp\": \"~25 km\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے کے مطابق اس کی پٹری تقریباً پچیس کلومیٹر لمبی تھی۔",
+       "hi": "एक ज़रिये के मुताबिक़ इसकी पटरी तक़रीबन पच्चीस किलोमीटर लंबी थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"families seen from far riding a small open train through a forest\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج یہی چھوٹی ریل سیاحوں کو جنگل کی سیر کراتی ہے۔",
+       "hi": "आज यही छोटी रेल सय्याहों को जंगल की सैर कराती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small lake with paddle boats surrounded by trees, sunny\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جنگل میں ایک جھیل، باغ اور بچوں کے لیے پارک بھی ہے، اور چھٹی کے دن یہاں لاہور سے بہت لوگ آتے ہیں۔",
+       "hi": "जंगल में एक झील, बाग़ और बच्चों के लिए पार्क भी है, और छुट्टी के दिन यहाँ लाहौर से बहुत लोग आते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tree stumps in a cleared forest patch, grey light, sad\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر بڑے پیمانے پر درخت کٹنے سے آج یہ جنگل اپنے اصل سائز کے آدھے سے بھی کم رہ گیا ہے۔",
+       "hi": "मगर बड़े पैमाने पर दरख़्त कटने से आज यह जंगल अपने असल साइज़ के आधे से भी कम रह गया है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "آج کا چونیاں",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"industrial estate with factories along a road, aerial\", \"people\": false, \"label\": \"Industrial Estate\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "چونیاں کے باہر ایک بڑا صنعتی علاقہ ہے، جسے ملک میں کارخانوں کے بڑے مراکز میں گنا جاتا ہے۔",
+       "hi": "चूनियाँ के बाहर एक बड़ा सनअती इलाक़ा है, जिसे मुल्क में कारख़ानों के बड़े मराकिज़ में गिना जाता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"new factory buildings with workers seen from far\", \"people\": true, \"stamp\": \"2016\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سولہ میں حکومت نے شہر کے کنارے ایک صنعتی زون بھی بنایا۔",
+       "hi": "दो हज़ार सोलह में हुकूमत ने शहर के किनारे एक सनअती ज़ोन भी बनाया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"farmer seen from behind in a green rice field, morning\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر آج بھی زیادہ تر لوگ کھیتوں سے جڑے ہیں، اور یہاں گندم، چاول اور سبزیاں خوب اگتی ہیں۔",
+       "hi": "मगर आज भी ज़्यादा तर लोग खेतों से जुड़े हैं, और यहाँ गेहूँ, चावल और सब्ज़ियाँ ख़ूब उगती हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"vegetable market with crates and traders seen from far, morning\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "چونیاں کی منڈی میں آس پاس کے دیہات سے اناج اور سبزیاں آتی ہیں، اور یہاں سے لاہور تک جاتی ہیں۔",
+       "hi": "चूनियाँ की मंडी में आस पास के देहात से अनाज और सब्ज़ियाँ आती हैं, और यहाँ से लाहौर तक जाती हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ چونیاں",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"sunset through tall forest trees\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جس کے نام میں ایک کہانی چھپی ہے، اور جس کے پاس انسان کے ہاتھوں لگایا گیا ایک پورا جنگل ہے۔",
+       "hi": "एक शहर जिसके नाम में एक कहानी छिपी है, और जिसके पास इंसान के हाथों लगाया गया एक पूरा जंगल है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk with fields around, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا چونیاں۔",
+       "hi": "यह था चूनियाँ।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"forest road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

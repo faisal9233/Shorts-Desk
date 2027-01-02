@@ -1,0 +1,279 @@
+{
+ "title": "Choa Saidan Shah ki Sair: Namak ke Paharon mein Mandir | چوآ سیدن شاہ کی سیر: نمک کے پہاڑوں میں مندر",
+ "title_ur": "چوآ سیدن شاہ کی سیر: نمک کے پہاڑوں میں مندر",
+ "thumb_ur": "چوآ سیدن شاہ",
+ "place": "Choa Saidan Shah, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Choa Saidan Shah Tehsil (1993; 2023: 167,537)",
+   "url": "https://en.wikipedia.org/wiki/Choa_Saidan_Shah_Tehsil"
+  },
+  {
+   "name": "CityPopulation.de, Choa Saidan Shah",
+   "url": "https://www.citypopulation.de/en/pakistan/punjab/admin/chakwal/70502__choa_saidan_shah"
+  },
+  {
+   "name": "Wikipedia, Katas Raj Temples (M-2 Kallar Kahar; 7th–10th c.)",
+   "url": "https://en.wikipedia.org/wiki/Katas_Raj_Temples"
+  },
+  {
+   "name": "World History Encyclopedia, Katas Raj",
+   "url": "https://www.worldhistory.org/Katas_Raj/"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "نمک کے پہاڑوں میں مندر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient stone temples around a green pond in rocky hills, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "نمک کے پہاڑوں کی چٹانیں، ایک سبز تالاب، اور اس کے گرد صدیوں پرانے پتھر کے مندر۔",
+       "hi": "नमक के पहाड़ों की चट्टानें, एक सब्ज़ तालाब, और उसके गिर्द सदियों पुराने पत्थर के मंदिर।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"temple towers against hills\", \"people\": false, \"label\": \"Katas Raj\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ کٹاس راج ہے۔ اور اس کے پاس ایک قصبہ۔",
+       "hi": "यह कटास राज है। और उसके पास एक क़स्बा।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town in green hills, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے چوآ سیدن شاہ کی سیر پر۔",
+       "hi": "आज हम चलेंगे चोआ सैदन शाह की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.72,72.99",
+       "چوآ سیدن شاہ",
+       "PAK",
+       "کٹاس راج@32.72,72.95",
+       "چکوال@32.93,72.86",
+       "کھیوڑہ@32.65,73.01"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "چوآ سیدن شاہ پنجاب کے ضلع چکوال کا ایک قصبہ اور تحصیل کا صدر مقام ہے۔ انیس سو ترانوے میں اسے سب ڈویژن کا درجہ ملا۔",
+       "hi": "चोआ सैदन शाह पंजाब के ज़िले चकवाल का एक क़स्बा और तहसील का सदर मक़ाम है। उन्नीस सौ तिरानवे में इसे सब डिवीज़न का दर्जा मिला।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small hill town bazaar, people seen from far\", \"people\": true, \"stamp\": \"167,537 · urban 41,074\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں تحصیل کی آبادی تقریباً ایک لاکھ ساڑھے سڑسٹھ ہزار تھی۔ اس میں سے تقریباً اکتالیس ہزار شہری ہیں۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में तहसील की आबादी तक़रीबन एक लाख साढ़े सड़सठ हज़ार थी। इसमें से तक़रीबन इकतालीस हज़ार शहरी हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.72,72.99",
+       "چوآ سیدن شاہ",
+       "PAK",
+       "کٹاس راج@32.72,72.95",
+       "چکوال@32.93,72.86",
+       "کھیوڑہ@32.65,73.01"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، چکوال، کھیوڑہ اور تلہ گنگ کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, चकवाल, खेवड़ा और तला गंग की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کٹاس راج",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.72,72.99",
+       "چوآ سیدن شاہ",
+       "PAK",
+       "کٹاس راج@32.72,72.95",
+       "چکوال@32.93,72.86",
+       "کھیوڑہ@32.65,73.01"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کٹاس راج کے مندر ایم ٹو موٹروے کے کلر کہار انٹرچینج کے پاس ہیں۔",
+       "hi": "कटास राज के मंदिर एम टू मोटरवे के कलर कहार इंटरचेंज के पास हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"carved stone temple wall close up\", \"people\": false, \"stamp\": \"7th–10th century\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے کے مطابق یہاں کے مندر ساتویں سے دسویں صدی کے بیچ ہندو شاہی حکمرانوں نے بنوائے۔",
+       "hi": "एक ज़रिये के मुताबिक़ यहाँ के मंदिर सातवीं से दसवीं सदी के बीच हिंदू शाही हुक्मरानों ने बनवाए।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"pilgrims seen from behind near a temple pond\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ ہندو عقیدے کا ایک اہم مقام ہے، اور آج بھی یہاں زائرین آتے ہیں۔",
+       "hi": "यह हिंदू अक़ीदे का एक अहम मक़ाम है, और आज भी यहाँ ज़ाइरीन आते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پوٹھوہار کی پہاڑیاں",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green hills with terraced fields\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "چوآ سیدن شاہ نمک کے پہاڑوں کی پہاڑیوں کے بیچ بسا ہے۔",
+       "hi": "चोआ सैदन शाह नमक के पहाड़ों की पहाड़ियों के बीच बसा है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"village houses on a hillside\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پوری تحصیل کے پچھتر فیصد سے زیادہ لوگ گاؤں میں رہتے ہیں۔",
+       "hi": "और पूरी तहसील के पचहत्तर फ़ीसद से ज़्यादा लोग गाँव में रहते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ چوآ سیدن شاہ",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"temples silhouetted at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک قصبہ، جس کے پڑوس میں صدیوں پرانی عبادت گاہیں ہیں۔",
+       "hi": "एक क़स्बा, जिसके पड़ोस में सदियों पुरानी इबादतगाहें हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hill town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا چوآ سیدن شاہ۔",
+       "hi": "यह था चोआ सैदन शाह।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hill road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

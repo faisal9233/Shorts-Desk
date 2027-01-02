@@ -1,0 +1,173 @@
+{
+ "title": "Tarin Kot ki Sair: Uruzgan ki Wadi | ترین کوٹ کی سیر: ارزگان کی وادی",
+ "title_ur": "ترین کوٹ کی سیر: ارزگان کی وادی",
+ "thumb_ur": "ترین کوٹ",
+ "place": "Tarin Kowt, Afghanistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Tarinkot (Uruzgan capital)",
+   "url": "https://en.wikipedia.org/wiki/Tarinkot"
+  },
+  {
+   "name": "Wikipedia, Uruzgan Province (mountains; farming)",
+   "url": "https://en.wikipedia.org/wiki/Uruzgan_Province"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "ارزگان کی وادی",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small town in a green valley between high mountains, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اونچے پہاڑوں کے بیچ ایک سبز وادی، اور اس میں ایک چھوٹا شہر۔",
+       "hi": "ऊँचे पहाड़ों के बीच एक सब्ज़ वादी, और उसमें एक छोटा शहर।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a small town among hills, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے ترین کوٹ کی سیر پر۔",
+       "hi": "आज हम चलेंगे तरीन कोट की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.63,65.87",
+       "ترین کوٹ",
+       "AFG",
+       "قندھار@31.61,65.70",
+       "قلات@32.11,66.90",
+       "لشکر گاہ@31.58,64.36"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ترین کوٹ افغانستان کے بیچ جنوب میں صوبہ ارزگان کا صدر مقام ہے۔",
+       "hi": "तरीन कोट अफ़ग़ानिस्तान के बीच दक्षिण में सूबा उरुज़गान का सदर मक़ाम है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small bazaar, people seen from behind\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ ایک چھوٹا شہر ہے، اور اس کی آبادی کے پکے اعداد نہیں ملتے۔",
+       "hi": "यह एक छोटा शहर है, और इसकी आबादी के पक्के अदद नहीं मिलते।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پہاڑی زندگی",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fields along a river in a mountain valley, farmers seen from a distance\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ارزگان پہاڑی صوبہ ہے، اور اس کی وادیوں میں دریاؤں کے کنارے کھیتی ہوتی ہے۔",
+       "hi": "उरुज़गान पहाड़ी सूबा है, और इसकी वादियों में दरियाओं के किनारे खेती होती है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.63,65.87",
+       "ترین کوٹ",
+       "AFG",
+       "قندھار@31.61,65.70",
+       "قلات@32.11,66.90",
+       "لشکر گاہ@31.58,64.36"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ قندھار کے شمال میں ہے، جس کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "यह कंधार के उत्तर में है, जिसकी सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ ترین کوٹ",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hills at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پہاڑ، وادی، اور دریا کے کنارے کھیت۔",
+       "hi": "पहाड़, वादी, और दरिया के किनारे खेत।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا ترین کوٹ۔",
+       "hi": "यह था तरीन कोट।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

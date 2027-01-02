@@ -324,7 +324,7 @@ export async function publishStudioRun(input: {
   shortFile?: string | null;
   chapters?: Chapter[];
   fetchImpl?: typeof fetch;
-  /** The desk's worker routes for this studio: /api/studio/worker (kids) or /api/why/worker (Everyday Why). */
+  /** The desk's worker routes for this studio: /api/studio/worker (kids) or /api/why/worker (Dunya Ki Sair). */
   api?: string;
 }) {
   const fetchImpl = input.fetchImpl || fetch;

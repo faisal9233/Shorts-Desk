@@ -1,0 +1,279 @@
+{
+ "title": "Akora Khattak ki Sair: GT Road ka Qasba | اکوڑہ خٹک کی سیر: جی ٹی روڈ کا قصبہ",
+ "title_ur": "اکوڑہ خٹک کی سیر: جی ٹی روڈ کا قصبہ",
+ "thumb_ur": "اکوڑہ خٹک",
+ "place": "Akora Khattak, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Akora Khattak (14 km east of Nowshera; GT Road; name)",
+   "url": "https://en.wikipedia.org/wiki/Akora_Khattak"
+  },
+  {
+   "name": "Pakistan Bureau of Statistics, 2023 KP table (29,750; 2017: 33,013)",
+   "url": "https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_2_kp_districts.pdf"
+  },
+  {
+   "name": "CityPopulation.de, Akora Khattak",
+   "url": "https://citypopulation.de/en/pakistan/khyberpakhtunkhwa/nowshera/6180201__akora_khāttak/"
+  },
+  {
+   "name": "Wikipedia, Khushal Khan Khattak",
+   "url": "https://en.wikipedia.org/wiki/Khushal_Khan_Khattak"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "جی ٹی روڈ کا قصبہ",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old highway beside a river, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پشاور سے اٹک کی طرف جاتی پرانی جرنیلی سڑک، اور دریائے کابل کے کنارے ایک قصبہ۔",
+       "hi": "पेशावर से अटक की तरफ़ जाती पुरानी जरनैली सड़क, और दरियाए काबुल के किनारे एक क़स्बा।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old manuscript of poetry\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ ایک مشہور پشتو شاعر کے خاندان کا وطن ہے۔",
+       "hi": "यह एक मशहूर पश्तो शायर के ख़ानदान का वतन है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town on a highway near a river, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے اکوڑہ خٹک کی سیر پر۔",
+       "hi": "आज हम चलेंगे अकोड़ा ख़टक की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.00,72.13",
+       "اکوڑہ خٹک",
+       "PAK",
+       "نوشہرہ@34.02,71.98",
+       "جہانگیرہ@34.05,72.27",
+       "اٹک@33.77,72.36"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اکوڑہ خٹک خیبر پختونخوا کے ضلع نوشہرہ کا ایک قصبہ ہے، نوشہرہ شہر سے تقریباً چودہ کلومیٹر مشرق میں، جی ٹی روڈ پر۔",
+       "hi": "अकोड़ा ख़टक ख़ैबर पख़्तूनख़्वा के ज़िले नौशहरा का एक क़स्बा है, नौशहरा शहर से तक़रीबन चौदह किलोमीटर मशरिक़ में, जी टी रोड पर।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small town bazaar, people seen from far\", \"people\": true, \"stamp\": \"29,750\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً پونے تیس ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन पौने तीस हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.00,72.13",
+       "اکوڑہ خٹک",
+       "PAK",
+       "نوشہرہ@34.02,71.98",
+       "جہانگیرہ@34.05,72.27",
+       "اٹک@33.77,72.36"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دلچسپ بات یہ ہے کہ دو ہزار سترہ میں یہ تقریباً تینتیس ہزار تھی، یعنی سرکاری اعداد میں آبادی کم ہوئی ہے۔",
+       "hi": "दिलचस्प बात यह है कि दो हज़ार सत्रह में यह तक़रीबन तैंतीस हज़ार थी, यानी सरकारी आदाद में आबादी कम हुई है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "نام کی کہانی",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old caravanserai ruins, sepia\", \"people\": false, \"label\": \"Sarai Akora\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے کے مطابق اس کا پرانا نام سرائے اکوڑہ تھا۔",
+       "hi": "एक ज़रिये के मुताबिक़ इसका पुराना नाम सराय अकोड़ा था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old book of Pashto poetry on a wooden stand\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کا نام ملک اکوڑ خان خٹک کے نام پر ہے، جو مشہور پشتو شاعر اور جنگجو خوشحال خان خٹک کے پردادا تھے۔",
+       "hi": "इसका नाम मलिक अकोड़ ख़ान ख़टक के नाम पर है, जो मशहूर पश्तो शायर और जंगजू ख़ुशहाल ख़ान ख़टक के परदादा थे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"calligraphy on paper, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "خوشحال خان خٹک کی شاعری آج بھی پشتو ادب کا بڑا خزانہ مانی جاتی ہے۔",
+       "hi": "ख़ुशहाल ख़ान ख़टक की शायरी आज भी पश्तो अदब का बड़ा ख़ज़ाना मानी जाती है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "سڑک اور دریا",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"trucks on a highway past roadside shops\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جی ٹی روڈ پر ہونے کی وجہ سے یہاں سے دن رات ٹریفک گزرتا ہے، اور سڑک کے کنارے بازار چلتے رہتے ہیں۔",
+       "hi": "जी टी रोड पर होने की वजह से यहाँ से दिन रात ट्रैफ़िक गुज़रता है, और सड़क के किनारे बाज़ार चलते रहते हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.00,72.13",
+       "اکوڑہ خٹک",
+       "PAK",
+       "نوشہرہ@34.02,71.98",
+       "جہانگیرہ@34.05,72.27",
+       "اٹک@33.77,72.36"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، نوشہرہ، پبی اور جہانگیرہ کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, नौशहरा, पब्बी और जहाँगीरा की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ اکوڑہ خٹک",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"river at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جرنیلی سڑک پر ایک قصبہ، جس کے نام میں ایک شاعر کی کہانی ہے۔",
+       "hi": "जरनैली सड़क पर एक क़स्बा, जिसके नाम में एक शायर की कहानी है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا اکوڑہ خٹک۔",
+       "hi": "यह था अकोड़ा ख़टक।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"highway at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,327 @@
+{
+ "title": "Khewra ki Sair: Namak ka Pahar | کھیوڑہ کی سیر: نمک کا پہاڑ",
+ "title_ur": "کھیوڑہ کی سیر: نمک کا پہاڑ",
+ "thumb_ur": "کھیوڑہ",
+ "place": "Khewra, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Khewra Salt Mine (legend; 1872 Warth; 50% pillars; 250,000 visitors)",
+   "url": "https://en.wikipedia.org/wiki/Khewra_Salt_Mine"
+  },
+  {
+   "name": "Atlas Obscura, Khewra Salt Mines (mining recorded from the 1200s)",
+   "url": "https://atlasobscura.com/places/khewra-salt-mines"
+  },
+  {
+   "name": "Jhelum District Government, Khewra Salt Mines",
+   "url": "https://jhelum.punjab.gov.pk/node/54"
+  },
+  {
+   "name": "Dawn, Khewra: above the salt",
+   "url": "https://www.dawn.com/news/590455/khewra-above-the-salt"
+  },
+  {
+   "name": "Wikipedia, Khewra (town)",
+   "url": "https://en.wikipedia.org/wiki/Khewra"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "نمک کا پہاڑ",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tunnel inside a pink salt mine with glowing walls\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک پہاڑ کے اندر سرنگ۔ دیواریں گلابی، سرخ اور سفید۔ اور ہر دیوار نمک کی بنی ہوئی۔",
+       "hi": "एक पहाड़ के अंदर सुरंग। दीवारें गुलाबी, सुर्ख़ और सफ़ेद। और हर दीवार नमक की बनी हुई।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"huge chamber inside a salt mine with pillars\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ دنیا کی پرانی اور بڑی نمک کی کانوں میں سے ایک ہے۔",
+       "hi": "यह दुनिया की पुरानी और बड़ी नमक की खानों में से एक है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town at the foot of brown salt range hills, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے کھیوڑہ کی سیر پر۔",
+       "hi": "आज हम चलेंगे खेवड़ा की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.65,73.01",
+       "کھیوڑہ",
+       "PAK",
+       "جہلم@32.94,73.73",
+       "چکوال@32.93,72.86",
+       "پنڈ دادن خان@32.59,73.05"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کھیوڑہ پنجاب کے ضلع جہلم میں، نمک کے پہاڑوں کے دامن میں ایک قصبہ ہے۔",
+       "hi": "खेवड़ा पंजाब के ज़िले जेहलम में, नमक के पहाड़ों के दामन में एक क़स्बा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small town street, people seen from far\", \"people\": true, \"stamp\": \"~80,000\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے کے مطابق اس قصبے کی آبادی تقریباً اسی ہزار ہے۔",
+       "hi": "एक ज़रिये के मुताबिक़ इस क़स्बे की आबादी तक़रीबन अस्सी हज़ार है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.65,73.01",
+       "کھیوڑہ",
+       "PAK",
+       "جہلم@32.94,73.73",
+       "چکوال@32.93,72.86",
+       "پنڈ دادن خان@32.59,73.05"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، اسی نمک کے پہاڑی سلسلے کے چکوال کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, इसी नमक के पहाड़ी सिलसिले के चकवाल की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "گھوڑوں کی کہانی",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"horses licking pink rocks, painting style\", \"people\": false, \"stamp\": \"~2,300 سال\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک مشہور کہانی ہے کہ تقریباً تئیس سو سال پہلے سکندر کی فوج یہاں رکی، اور اس کے گھوڑے پتھر چاٹنے لگے۔",
+       "hi": "एक मशहूर कहानी है कि तक़रीबन तेईस सौ साल पहले सिकंदर की फ़ौज यहाँ रुकी, और उसके घोड़े पत्थर चाटने लगे।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"pink salt rock close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تب پتہ چلا کہ یہ پتھر نہیں، نمک ہے۔",
+       "hi": "तब पता चला कि यह पत्थर नहीं, नमक है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old miners with picks, painting style\", \"people\": false, \"stamp\": \"1200s\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لیکن یہ ایک روایت ہے۔ لکھی ہوئی تاریخ میں یہاں نمک نکالنے کا ذکر تیرہویں صدی سے ملتا ہے۔",
+       "hi": "लेकिन यह एक रिवायत है। लिखी हुई तारीख़ में यहाँ नमक निकालने का ज़िक्र तेरहवीं सदी से मिलता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "وارتھ کی سرنگ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old mine entrance with rail tracks, sepia\", \"people\": false, \"stamp\": \"1872\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اٹھارہ سو بہتر میں ایک مائننگ انجینئر، ایچ وارتھ، نے یہاں زمین کی سطح پر بڑی سرنگ بنائی۔",
+       "hi": "अठारह सौ बहत्तर में एक माइनिंग इंजीनियर, एच वार्थ, ने यहाँ ज़मीन की सतह पर बड़ी सुरंग बनाई।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"salt pillars holding up a mine ceiling\", \"people\": false, \"label\": \"50% · 50%\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کا اصول تھا: آدھا نمک نکالو، اور آدھا ستونوں کی شکل میں چھوڑ دو، تاکہ پہاڑ کھڑا رہے۔",
+       "hi": "उसका उसूल था: आधा नमक निकालो, और आधा सुतूनों की शक्ल में छोड़ दो, ताकि पहाड़ खड़ा रहे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small mine train carrying visitors seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ طریقہ آج تک استعمال ہوتا ہے۔",
+       "hi": "यह तरीक़ा आज तक इस्तेमाल होता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "سیاحوں کی جگہ",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"visitors seen from far walking in a lit salt tunnel\", \"people\": true, \"stamp\": \"~250,000\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج کھیوڑہ کی کان پاکستان کی بڑی سیاحتی جگہوں میں سے ہے۔ ایک ذریعے کے مطابق ہر سال تقریباً ڈھائی لاکھ لوگ یہاں آتے ہیں۔",
+       "hi": "आज खेवड़ा की खान पाकिस्तान की बड़ी सियाहती जगहों में से है। एक ज़रिये के मुताबिक़ हर साल तक़रीबन ढाई लाख लोग यहाँ आते हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small mosque made of glowing salt bricks inside a mine\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اندر نمک کی اینٹوں سے بنی ایک چھوٹی مسجد، اور روشنیوں سے چمکتے کمرے ہیں۔",
+       "hi": "अंदर नमक की ईंटों से बनी एक छोटी मस्जिद, और रौशनियों से चमकते कमरे हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ کھیوڑہ",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"salt range hills at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک پہاڑ جو اندر سے نمک کا بنا ہے، اور ایک قصبہ جو اسی کے ساتھ جیتا ہے۔",
+       "hi": "एक पहाड़ जो अंदर से नमक का बना है, और एक क़स्बा जो उसी के साथ जीता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا کھیوڑہ۔",
+       "hi": "यह था खेवड़ा।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hill road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

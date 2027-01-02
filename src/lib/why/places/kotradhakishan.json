@@ -1,0 +1,321 @@
+{
+ "title": "Kot Radha Kishan ki Sair: Purana Naam, Naya Shehar | کوٹ رادھا کشن کی سیر: پرانا نام، نیا شہر",
+ "title_ur": "کوٹ رادھا کشن کی سیر: پرانا نام، نیا شہر",
+ "thumb_ur": "کوٹ رادھا کشن",
+ "place": "Kot Radha Kishan, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Kot Radha Kishan (2023: 102,057; leather)",
+   "url": "https://en.wikipedia.org/wiki/Kot_Radha_Kishan"
+  },
+  {
+   "name": "Wikipedia, Kot Radha Kishan Tehsil (2023: 424,875)",
+   "url": "https://en.wikipedia.org/wiki/Kot_Radha_Kishan_Tehsil"
+  },
+  {
+   "name": "CityPopulation.de, Kot Radha Kishan (2017–2023)",
+   "url": "https://www.citypopulation.de/en/pakistan/punjab/kasur/7130405__kot_radha_kishan"
+  },
+  {
+   "name": "Wikipedia, Kasur District",
+   "url": "https://en.wikipedia.org/wiki/Kasur_District"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "پرانا نام",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old town gate with faded paint, sepia\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پنجاب میں بہت سے شہروں کے نام آج بھی تقسیم سے پہلے کے دور کی یاد دلاتے ہیں۔",
+       "hi": "पंजाब में बहुत से शहरों के नाम आज भी तक़सीम से पहले के दौर की याद दिलाते हैं।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town signboard beside a road, afternoon\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ بھی انہی میں سے ایک ہے۔",
+       "hi": "यह भी उन्हीं में से एक है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a punjab town among green fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے کوٹ رادھا کشن کی سیر پر۔",
+       "hi": "आज हम चलेंगे कोट राधा किशन की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.17,74.10",
+       "کوٹ رادھا کشن",
+       "PAK",
+       "لاہور@31.55,74.34",
+       "قصور@31.12,74.45",
+       "پھول نگر@31.20,73.94"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کوٹ رادھا کشن پنجاب کے ضلع قصور کا ایک شہر ہے، اور اب ایک الگ تحصیل کا صدر مقام بھی۔",
+       "hi": "कोट राधा किशन पंजाब के ज़िले क़सूर का एक शहर है, और अब एक अलग तहसील का सदर मक़ाम भी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"102,057\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ دو ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख दो हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.17,74.10",
+       "کوٹ رادھا کشن",
+       "PAK",
+       "لاہور@31.55,74.34",
+       "قصور@31.12,74.45",
+       "پھول نگر@31.20,73.94"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سترہ میں یہ صرف تقریباً انسٹھ ہزار تھی۔ یعنی چھ سال میں تقریباً پونے دو گنا۔",
+       "hi": "दो हज़ार सत्रह में यह सिर्फ़ तक़रीबन उनसठ हज़ार थी। यानी छह साल में तक़रीबन पौने दो गुना।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among fields, aerial\", \"people\": false, \"stamp\": \"424,875\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پوری تحصیل کی آبادی تقریباً چار لاکھ پچیس ہزار ہے۔",
+       "hi": "और पूरी तहसील की आबादी तक़रीबन चार लाख पच्चीस हज़ार है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "نام کی کہانی",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old temple style carvings on a wall, sepia\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ اس شہر کا نام ہندو روایت کے دو کرداروں، رادھا اور کشن، سے جڑا ہے۔",
+       "hi": "कहा जाता है कि इस शहर का नाम हिंदू रिवायत के दो किरदारों, राधा और किशन, से जुड़ा है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old mud walls of a small fortified village, painting style\", \"people\": false, \"label\": \"کوٹ = قلعہ بند بستی\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کوٹ کا مطلب ہے قلعہ بند بستی۔",
+       "hi": "कोट का मतलब है क़िलाबंद बस्ती।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "31.17,74.10",
+       "کوٹ رادھا کشن",
+       "PAK",
+       "لاہور@31.55,74.34",
+       "قصور@31.12,74.45",
+       "پھول نگر@31.20,73.94"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آبادی بڑھنے کی وجہ سے اسے قصور ضلع کی ایک الگ تحصیل بنا دیا گیا۔",
+       "hi": "आबादी बढ़ने की वजह से इसे क़सूर ज़िले की एक अलग तहसील बना दिया गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"flower nursery rows\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، قصور ضلع کے پتوکی اور پھول نگر کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, क़सूर ज़िले के पत्तोकी और फूल नगर की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کام کاج",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"leather hides drying in a workshop yard\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے کے مطابق یہ شہر چمڑے کے کام کے لیے بھی جانا جاتا ہے۔",
+       "hi": "एक ज़रिये के मुताबिक़ यह शहर चमड़े के काम के लिए भी जाना जाता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"new houses being built at the edge of a town\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لاہور کے قریب ہونے کی وجہ سے یہاں تیزی سے نئی آبادیاں بن رہی ہیں۔",
+       "hi": "लाहौर के क़रीब होने की वजह से यहाँ तेज़ी से नई आबादियाँ बन रही हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"vegetable fields with farmers seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آس پاس کے کھیتوں میں گندم، چاول اور سبزیاں اگتی ہیں۔",
+       "hi": "आस पास के खेतों में गेहूँ, चावल और सब्ज़ियाँ उगती हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ کوٹ رادھا کشن",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جس کا نام پرانا ہے، لیکن جس کی آبادی نئی رفتار سے بڑھ رہی ہے۔",
+       "hi": "एक शहर जिसका नाम पुराना है, लेकिन जिसकी आबादी नई रफ़्तार से बढ़ रही है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا کوٹ رادھا کشن۔",
+       "hi": "यह था कोट राधा किशन।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

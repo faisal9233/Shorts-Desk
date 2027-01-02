@@ -1,0 +1,437 @@
+{
+ "title": "Muzaffargarh ki Sair: Do Daryaon ke Beech | مظفرگڑھ کی سیر: دو دریاؤں کے بیچ",
+ "title_ur": "مظفرگڑھ کی سیر: دو دریاؤں کے بیچ",
+ "thumb_ur": "مظفرگڑھ: مظفر کا قلعہ",
+ "place": "Muzaffargarh, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Muzaffargarh (1794; Fort of Muzaffar; 2023: 235,541; Chenab)",
+   "url": "https://en.wikipedia.org/wiki/Muzaffargarh"
+  },
+  {
+   "name": "Wikipedia, Muzaffargarh District (Chenab and Indus borders)",
+   "url": "https://en.wikipedia.org/wiki/Muzaffargarh_District"
+  },
+  {
+   "name": "Wikipedia, Muzaffar Khan Sadozai (1818 siege of Multan)",
+   "url": "https://en.wikipedia.org/wiki/Muzaffar_Khan_Sadozai"
+  },
+  {
+   "name": "District Government Muzaffargarh, District history",
+   "url": "https://muzaffargarh.punjab.gov.pk/district_history"
+  },
+  {
+   "name": "Wikipedia, Kot Addu Power Plant",
+   "url": "https://en.wikipedia.org/wiki/Kot_Addu_Power_Plant"
+  },
+  {
+   "name": "Wikipedia, Pak-Arab Refinery",
+   "url": "https://en.wikipedia.org/wiki/Pak-Arab_Refinery"
+  },
+  {
+   "name": "Wikipedia, 2010 Pakistan floods",
+   "url": "https://en.wikipedia.org/wiki/2010_Pakistan_floods"
+  },
+  {
+   "name": "Dawn, Muzaffargarh town gives a haunted look (2010)",
+   "url": "https://www.dawn.com/news/857604"
+  },
+  {
+   "name": "PreventionWeb, Impacts of flood on livelihoods: southern Punjab (323 villages)",
+   "url": "https://www.preventionweb.net/go/72593"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "دو دریاؤں کے بیچ",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.07,71.19",
+       "مظفرگڑھ",
+       "PAK",
+       "ملتان@30.20,71.47",
+       "کوٹ ادو@30.47,70.97",
+       "ڈیرہ غازی خان@30.05,70.63"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "نقشے پر دیکھیں تو ایک لمبی سی زمین ہے، جس کے ایک طرف دریائے چناب بہتا ہے اور دوسری طرف دریائے سندھ۔",
+       "hi": "नक़्शे पर देखें तो एक लंबी सी ज़मीन है, जिसके एक तरफ़ दरियाए चनाब बहता है और दूसरी तरफ़ दरियाए सिंध।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old mud brick fort walls beside a river, painting style\", \"people\": false, \"stamp\": \"1794\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی زمین پر، چناب کے کنارے، سترہ سو چورانوے میں ایک نواب نے ایک قلعہ بنوایا۔",
+       "hi": "इसी ज़मीन पर, चनाब के किनारे, सत्रह सौ चौरानवे में एक नवाब ने एक क़िला बनवाया।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"narrow old town lanes inside fort walls, warm light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور اس قلعے کے اندر ایک شہر نے جنم لیا۔",
+       "hi": "और इस क़िले के अंदर एक शहर ने जन्म लिया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a city near a wide river, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے مظفرگڑھ کی سیر پر۔",
+       "hi": "आज हम चलेंगे मुज़फ़्फ़रगढ़ की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.07,71.19",
+       "مظفرگڑھ",
+       "PAK",
+       "ملتان@30.20,71.47",
+       "کوٹ ادو@30.47,70.97",
+       "ڈیرہ غازی خان@30.05,70.63"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مظفرگڑھ جنوبی پنجاب میں ضلع مظفرگڑھ کا صدر مقام ہے، ملتان کے بالکل مغرب میں۔",
+       "hi": "मुज़फ़्फ़रगढ़ दक्षिणी पंजाब में ज़िला मुज़फ़्फ़रगढ़ का सदर मक़ाम है, मुल्तान के बिल्कुल मग़रिब में।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy city bazaar with shops and rickshaws, people seen from far\", \"people\": true, \"stamp\": \"235,541\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً دو لاکھ چھتیس ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन दो लाख छत्तीस हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.07,71.19",
+       "مظفرگڑھ",
+       "PAK",
+       "ملتان@30.20,71.47",
+       "کوٹ ادو@30.47,70.97",
+       "ڈیرہ غازی خان@30.05,70.63"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ضلع کے مشرق میں چناب کے پار ملتان اور خانیوال ہیں، اور مغرب میں سندھ کے پار ڈیرہ غازی خان اور راجن پور۔",
+       "hi": "ज़िले के पूरब में चनाब के पार मुल्तान और ख़ानेवाल हैं, और मग़रिब में सिंध के पार डेरा ग़ाज़ी ख़ान और राजनपुर।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"two rivers seen from high above with farmland between\", \"people\": false, \"label\": \"چناب ↔ سندھ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یعنی یہ ضلع دو بڑے دریاؤں کے بیچ ایک لمبی پٹی ہے۔",
+       "hi": "यानी यह ज़िला दो बड़े दरियाओं के बीच एक लंबी पट्टी है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "مظفر کا قلعہ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"nawab on horseback seen from far with soldiers, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر کو ملتان کے گورنر نواب مظفر خان نے بسایا۔",
+       "hi": "शहर को मुल्तान के गवर्नर नवाब मुज़फ़्फ़र ख़ान ने बसाया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old fort gate with heavy wooden doors, close up\", \"people\": false, \"label\": \"مظفر + گڑھ = قلعہ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مظفرگڑھ کا مطلب ہے، مظفر کا قلعہ۔ پرانا شہر اسی قلعے کی دیواروں کے اندر بسا تھا۔",
+       "hi": "मुज़फ़्फ़रगढ़ का मतलब है, मुज़फ़्फ़र का क़िला। पुराना शहर इसी क़िले की दीवारों के अंदर बसा था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old persian manuscript page, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "نواب مظفر خان کے خاندانی نام پر ذرائع میں فرق ہے، کچھ سدوزئی لکھتے ہیں اور کچھ خیشگی۔",
+       "hi": "नवाब मुज़फ़्फ़र ख़ान के ख़ानदानी नाम पर ज़राए में फ़र्क़ है, कुछ सदोज़ई लिखते हैं और कुछ ख़ेशगी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old fort under siege with smoke, painting style, no gore\", \"people\": false, \"stamp\": \"1818\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اٹھارہ سو اٹھارہ میں سکھ فوج نے ملتان کا محاصرہ کیا۔ نواب مظفر خان اپنے شہر کا دفاع کرتے ہوئے مارے گئے۔",
+       "hi": "अठारह सौ अठारह में सिख फ़ौज ने मुल्तान का मुहासरा किया। नवाब मुज़फ़्फ़र ख़ान अपने शहर का दिफ़ा करते हुए मारे गए।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "بجلی اور تیل",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"power plant chimneys at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج مظفرگڑھ کا ضلع پاکستان کی توانائی کے لیے بہت اہم ہے۔",
+       "hi": "आज मुज़फ़्फ़रगढ़ का ज़िला पाकिस्तान की तवानाई के लिए बहुत अहम है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"thermal power station with cooling towers, daylight\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کوٹ ادو میں ایک بڑا بجلی گھر ہے، اور مظفرگڑھ میں بھی ایک تھرمل پاور سٹیشن ہے۔",
+       "hi": "यहाँ कोट अद्दू में एक बड़ा बिजली घर है, और मुज़फ़्फ़रगढ़ में भी एक थर्मल पावर स्टेशन है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"oil refinery towers and pipes, evening lights\", \"people\": false, \"label\": \"PARCO\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور قریب ہی پاک عرب ریفائنری ہے، جہاں خام تیل صاف کیا جاتا ہے۔",
+       "hi": "और क़रीब ही पाक अरब रिफ़ाइनरी है, जहाँ ख़ाम तेल साफ़ किया जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green fields along a canal, aerial\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور زمین زرخیز ہے، کیونکہ دونوں دریاؤں کا پانی اسے سیراب کرتا ہے۔",
+       "hi": "और ज़मीन ज़रख़ेज़ है, क्योंकि दोनों दरियाओं का पानी इसे सैराब करता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "سیلاب",
+   "mood": "sad",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"river overflowing into fields, grey sky\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو دریاؤں کے بیچ ہونا نعمت بھی ہے اور خطرہ بھی۔",
+       "hi": "दो दरियाओं के बीच होना नेमत भी है और ख़तरा भी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"flooded village with water up to rooftops, aerial\", \"people\": false, \"stamp\": \"2010\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار دس کے بڑے سیلاب میں مظفرگڑھ ضلع سب سے زیادہ متاثر ہونے والے علاقوں میں سے تھا۔",
+       "hi": "दो हज़ार दस के बड़े सैलाब में मुज़फ़्फ़रगढ़ ज़िला सबसे ज़्यादा मुतास्सिर होने वाले इलाक़ों में से था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.07,71.19",
+       "مظفرگڑھ",
+       "PAK",
+       "ملتان@30.20,71.47",
+       "کوٹ ادو@30.47,70.97",
+       "ڈیرہ غازی خان@30.05,70.63"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پنجاب میں سب سے زیادہ متاثرہ گاؤں، تین سو تئیس، اسی ضلع میں تھے۔ مظفرگڑھ اور کوٹ ادو کی تحصیلیں پانی میں ڈوب گئیں۔",
+       "hi": "पंजाब में सबसे ज़्यादा मुतास्सिरा गाँव, तीन सौ तेईस, इसी ज़िले में थे। मुज़फ़्फ़रगढ़ और कोट अद्दू की तहसीलें पानी में डूब गईं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villagers seen from far rebuilding mud houses after a flood\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے کے مطابق ضلع میں سات لاکھ سے زیادہ لوگوں کو گھر چھوڑنے پڑے، مگر انہوں نے پھر سے اپنے گاؤں بسائے۔",
+       "hi": "एक ज़रिये के मुताबिक़ ज़िले में सात लाख से ज़्यादा लोगों को घर छोड़ने पड़े, मगर उन्होंने फिर से अपने गाँव बसाए।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ مظفرگڑھ",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"river at sunset with a city in the distance\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جو ایک نواب کے قلعے میں پیدا ہوا، اور دو دریاؤں کے بیچ آج بھی ملک کو بجلی اور تیل دیتا ہے۔",
+       "hi": "एक शहर जो एक नवाब के क़िले में पैदा हुआ, और दो दरियाओं के बीच आज भी मुल्क को बिजली और तेल देता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"city at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا مظفرگڑھ۔",
+       "hi": "यह था मुज़फ़्फ़रगढ़।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"river road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "title": "Andkhoy ki Sair: Qaleenon ka Qasba | اندخوئی کی سیر: قالینوں کا قصبہ",
+ "title_ur": "اندخوئی کی سیر: قالینوں کا قصبہ",
+ "thumb_ur": "اندخوئی",
+ "place": "Andkhvoy, Afghanistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Andkhoy (Faryab; near Turkmenistan; karakul and carpets)",
+   "url": "https://en.wikipedia.org/wiki/Andkhoy"
+  },
+  {
+   "name": "Wikipedia, Karakul hat (Jinnah cap)",
+   "url": "https://en.wikipedia.org/wiki/Karakul_hat"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "قالینوں کا قصبہ",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"red handmade carpets hanging in a market\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سرخ قالین، قراقلی ٹوپیاں، اور سرحد کے پاس ایک پرانا بازار۔",
+       "hi": "सुर्ख़ क़ालीन, क़राक़ुली टोपियाँ, और सरहद के पास एक पुराना बाज़ार।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a flat town on a plain, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے اندخوئی کی سیر پر۔",
+       "hi": "आज हम चलेंगे अंदख़ुई की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "36.93,65.10",
+       "اندخوئی",
+       "AFG",
+       "شبرغان@36.66,65.74",
+       "میمنہ@35.93,64.77",
+       "مزار شریف@36.70,67.11"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اندخوئی افغانستان کے شمال میں، صوبہ فاریاب میں، ترکمانستان کی سرحد کے قریب ہے۔",
+       "hi": "अंदख़ुई अफ़ग़ानिस्तान के उत्तर में, सूबा फ़ारयाब में, तुर्कमानिस्तान की सरहद के क़रीब है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small bazaar, people seen from behind\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آبادی کے پکے اعداد نہیں ملتے۔",
+       "hi": "आबादी के पक्के अदद नहीं मिलते।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "قراقلی",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"curly grey karakul fur, close-up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ قصبہ قراقلی کھال کی تجارت کے لیے مشہور رہا ہے۔",
+       "hi": "यह क़स्बा क़राक़ुली खाल की तिजारत के लिए मशहूर रहा है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"grey karakul hat on a wooden stand\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی کھال سے وہ ٹوپی بنتی ہے جسے ہم جناح کیپ یا قراقلی ٹوپی کہتے ہیں۔",
+       "hi": "इसी खाल से वह टोपी बनती है जिसे हम जिन्ना कैप या क़राक़ुली टोपी कहते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hands weaving a carpet on a loom, close-up\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور یہاں کے ترکمن قالین بھی دور دور تک جاتے ہیں۔",
+       "hi": "और यहाँ के तुर्कमन क़ालीन भी दूर दूर तक जाते हैं।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ اندخوئی",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"plain at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سرحد کے پاس، قالینوں اور کھالوں کا بازار۔",
+       "hi": "सरहद के पास, क़ालीनों और खालों का बाज़ार।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا اندخوئی۔",
+       "hi": "यह था अंदख़ुई।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,303 @@
+{
+ "title": "Jauharabad ki Sair: Naqshay par Bana Shehar | جوہرآباد کی سیر: نقشے پر بنا شہر",
+ "title_ur": "جوہرآباد کی سیر: نقشے پر بنا شہر",
+ "thumb_ur": "جوہرآباد: 1953",
+ "place": "Jauharabad, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Jauharabad (1953 planned city; district HQ; 2023: 113,188)",
+   "url": "https://en.wikipedia.org/wiki/Jauharabad"
+  },
+  {
+   "name": "Khushab District Government, Our History",
+   "url": "https://khushab.punjab.gov.pk/node/66"
+  },
+  {
+   "name": "Graana, All you need to know about Jauharabad",
+   "url": "https://graana.com/blog/all-you-need-to-know-about-jauharabad"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "نقشے پر بنا شہر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old town planning map on a desk with straight roads, sepia\", \"people\": false, \"stamp\": \"1953\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو ترپن۔ کاغذ پر سیدھی سڑکیں، کھلے میدان اور چوڑے راستے کھینچے جاتے ہیں۔",
+       "hi": "उन्नीस सौ तिरपन। काग़ज़ पर सीधी सड़कें, खुले मैदान और चौड़े रास्ते खींचे जाते हैं।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"planned town with wide avenues and trees, aerial\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پھر وہ نقشہ زمین پر ایک شہر بن جاتا ہے۔",
+       "hi": "और फिर वह नक़्शा ज़मीन पर एक शहर बन जाता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a neat planned town between desert and forest, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے جوہرآباد کی سیر پر۔",
+       "hi": "आज हम चलेंगे जौहराबाद की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.29,72.28",
+       "جوہرآباد",
+       "PAK",
+       "خوشاب@32.30,72.35",
+       "سرگودھا@32.08,72.67",
+       "میانوالی@32.58,71.54"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جوہرآباد پنجاب کے ضلع خوشاب کا ایک منصوبہ بند شہر ہے، اور ضلع کا صدر مقام بھی۔",
+       "hi": "जौहराबाद पंजाब के ज़िले ख़ुशाब का एक मंसूबा बंद शहर है, और ज़िले का सदर मक़ाम भी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town street with trees, people seen from far\", \"people\": true, \"stamp\": \"113,188\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً ایک لاکھ تیرہ ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन एक लाख तेरह हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.29,72.28",
+       "جوہرآباد",
+       "PAK",
+       "خوشاب@32.30,72.35",
+       "سرگودھا@32.08,72.67",
+       "میانوالی@32.58,71.54"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سترہ میں یہ تقریباً اکانوے ہزار تھی۔",
+       "hi": "दो हज़ार सत्रह में यह तक़रीबन इक्यानवे हज़ार थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"sand dunes with green fields\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، تھل کے لیہ اور بھکر کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, थल के लैया और भक्कर की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "جوہر کے نام پر",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"workers seen from far building houses in a new town, sepia\", \"people\": true, \"stamp\": \"1953\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ شہر انیس سو ترپن میں ایک منصوبہ بند شہر کے طور پر بسایا گیا۔",
+       "hi": "यह शहर उन्नीस सौ तिरपन में एक मंसूबा बंद शहर के तौर पर बसाया गया।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old newspaper and pen on a desk, sepia\", \"people\": false, \"label\": \"جوہر + آباد\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کا نام تحریک آزادی کے ایک مشہور رہنما، مولانا جوہر، کے نام پر رکھا گیا۔",
+       "hi": "इसका नाम तहरीक ए आज़ादी के एक मशहूर रहनुमा, मौलाना जौहर, के नाम पर रखा गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"government office buildings with lawns\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کے کھلے میدانوں اور چوڑی سڑکوں کی وجہ سے، جب خوشاب کو سرگودھا سے الگ ضلع بنایا گیا، تو ضلعی دفاتر یہیں آ گئے۔",
+       "hi": "इसके खुले मैदानों और चौड़ी सड़कों की वजह से, जब ख़ुशाब को सरगोधा से अलग ज़िला बनाया गया, तो ज़िलई दफ़्तर यहीं आ गए।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "صحرا اور جنگل کے بیچ",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.29,72.28",
+       "جوہرآباد",
+       "PAK",
+       "خوشاب@32.30,72.35",
+       "سرگودھا@32.08,72.67",
+       "میانوالی@32.58,71.54"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جوہرآباد کے مغرب میں تھل کا صحرا ہے، اور مشرق میں خوشاب کا محفوظ جنگل۔",
+       "hi": "जौहराबाद के मग़रिब में थल का सहरा है, और मशरिक़ में ख़ुशाब का महफ़ूज़ जंगल।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"sand dunes meeting a green forest edge, aerial\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک طرف ریت کے ٹیلے، اور دوسری طرف درختوں کی ہریالی۔",
+       "hi": "एक तरफ़ रेत के टीले, और दूसरी तरफ़ दरख़्तों की हरियाली।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"sugarcane trucks near a mill\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں ایک شوگر مل بھی ہے، اور آس پاس کے کسان گنا اور گندم اگاتے ہیں۔",
+       "hi": "यहाँ एक शुगर मिल भी है, और आस पास के किसान गन्ना और गेहूँ उगाते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ جوہرآباد",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at sunset between desert and forest\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جو نقشے پر پیدا ہوا، اور صحرا اور جنگل کے بیچ بس گیا۔",
+       "hi": "एक शहर जो नक़्शे पर पैदा हुआ, और सहरा और जंगल के बीच बस गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا جوہرآباد۔",
+       "hi": "यह था जौहराबाद।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tree lined road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

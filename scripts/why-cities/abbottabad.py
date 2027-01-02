@@ -1,0 +1,105 @@
+from make import build
+
+S = {"speed": 0.88, "pause": 0.5}
+chapters = [
+ ("سبز پہاڑیوں کا شہر", "mystery", [
+  ("صبح کی ٹھنڈی ہوا میں، چیڑ کے درختوں کی خوشبو ہے۔", "सुबह की ठंडी हवा में, चीड़ के दरख़्तों की ख़ुशबू है।", "pine trees on green hills in morning mist, soft sunlight through branches", 0, S),
+  ("چاروں طرف سبز پہاڑیاں ہیں، اور بیچ میں ایک صاف ستھرا سا شہر۔", "चारों तरफ़ सब्ज़ पहाड़ियाँ हैं, और बीच में एक साफ़ सुथरा सा शहर।", "small town in a green bowl shaped valley surrounded by hills, aerial, morning", 0, {"b": "quiet tree lined road with old colonial bungalows, morning light"}),
+  ("کہیں کیڈٹ قدم سے قدم ملا کر چل رہے ہیں، اور کہیں بچے اسکول جا رہے ہیں۔", "कहीं कैडेट क़दम से क़दम मिला कर चल रहे हैं, और कहीं बच्चे स्कूल जा रहे हैं।", "row of cadets seen from far behind marching on a parade ground, green hills behind", 1, {"hit": True}),
+  ("آج ہم چلیں گے ایک ایسے شہر کی سیر پر جو ایک انگریز افسر کے نام پر ہے۔ ایبٹ آباد۔", "आज हम चलेंगे एक ऐसे शहर की सैर पर जो एक अंग्रेज़ अफ़सर के नाम पर है। एबटाबाद।", "aerial view of a hill town with red roofs and pine forest at golden hour", 0, {"pause": 0.6}),
+ ]),
+ ("ایک نظر میں", "modern", [
+  ("ایبٹ آباد خیبر پختونخوا کے ہزارہ علاقے میں ہے، اسلام آباد کے شمال میں۔", "एबटाबाद ख़ैबर पख़्तूनख़्वा के हज़ारा इलाक़े में है, इस्लामाबाद के उत्तर में।", "MAP", 0, {}),
+  ("یہ سطح سمندر سے تقریباً ساڑھے بارہ سو میٹر اونچا ہے، اسی لیے گرمیوں میں بھی یہاں کا موسم خوشگوار رہتا ہے۔", "यह सतह ए समुंदर से तक़रीबन साढ़े बारह सौ मीटर ऊँचा है, इसी लिए गर्मियों में भी यहाँ का मौसम ख़ुशगवार रहता है।", "MAP", 0, {"stamp": "1250 m"}),
+  ("دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً دو لاکھ چونتیس ہزار تھی، اور ضلع کی تقریباً چودہ لاکھ۔", "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन दो लाख चौंतीस हज़ार थी, और ज़िले की तक़रीबन चौदह लाख।", "MAP", 0, {}),
+  ("یہاں زیادہ تر ہندکو زبان بولی جاتی ہے۔", "यहाँ ज़्यादा तर हिंदको ज़बान बोली जाती है।", "busy hill town bazaar with shops and people in sweaters seen from behind, afternoon", 1, {}),
+ ]),
+ ("میجر ایبٹ کا شہر", "epic", [
+  ("اٹھارہ سو پینتالیس میں ایک انگریز افسر، جیمز ایبٹ، ہزارہ کا پہلا ڈپٹی کمشنر بنا۔", "अठारह सौ पैंतालीस में एक अंग्रेज़ अफ़सर, जेम्स एबट, हज़ारा का पहला डिप्टी कमिश्नर बना।", "colonial officer on horseback seen from far behind riding into a green valley, painting style", 1, {"stamp": "1845"}),
+  ("جنوری اٹھارہ سو ترپن میں اس نے یہاں ایک نیا شہر بسایا، اور اسی کے نام پر اس کا نام ایبٹ آباد پڑا۔", "जनवरी अठारह सौ तिरपन में उसने यहाँ एक नया शहर बसाया, और उसी के नाम पर इसका नाम एबटाबाद पड़ा।", "small new colonial town with a few buildings and tents in a green valley, sepia painting", 0, {"stamp": "1853", "label": "ایبٹ آباد", "hit": True}),
+  ("اسی سال اپریل میں ایبٹ یہاں سے رخصت ہوا۔", "उसी साल अप्रैल में एबट यहाँ से रुख़्सत हुआ।", "dusty road leading out of a hill valley at sunset, lone horse cart far away, painting style", 0, {}),
+  ("ایبٹ اٹھارہ سو پینتالیس سے اٹھارہ سو ترپن تک، یعنی تقریباً آٹھ سال ہزارہ کا ڈپٹی کمشنر رہا۔", "एबट अठारह सौ पैंतालीस से अठारह सौ तिरपन तक, यानी तक़रीबन आठ साल हज़ारा का डिप्टी कमिश्नर रहा।", "old colonial office building with a veranda and a flag, sepia photograph look", 0, {}),
+  ("کہا جاتا ہے کہ جانے سے پہلے اس نے اس شہر کی یاد میں ایک نظم لکھی، جس کا نام بھی ایبٹ آباد تھا۔", "कहा जाता है कि जाने से पहले उसने इस शहर की याद में एक नज़्म लिखी, जिसका नाम भी एबटाबाद था।", "old handwritten poem on yellowed paper with a quill pen, candle light, close up", 0, {}),
+  ("اس نظم میں وہ اس شہر سے بچھڑنے کا دکھ بیان کرتا ہے۔", "इस नज़्म में वह इस शहर से बिछड़ने का दुख बयान करता है।", "view of green hills from an old window with rain on the glass, nostalgic mood", 0, {}),
+ ]),
+ ("چھاؤنی اور گرجا گھر", "warm", [
+  ("انگریزوں نے یہاں ایک بڑی فوجی چھاؤنی بنائی، کیونکہ موسم ٹھنڈا اور جگہ محفوظ تھی۔", "अंग्रेज़ों ने यहाँ एक बड़ी फ़ौजी छावनी बनाई, क्योंकि मौसम ठंडा और जगह महफ़ूज़ थी।", "old colonial barracks with long verandas and pine trees, sepia photograph look", 0, {}),
+  ("چھاؤنی میں سینٹ لیوک کا گرجا گھر ہے، جو اٹھارہ سو چونسٹھ میں مکمل ہوا۔", "छावनी में सेंट ल्यूक का गिरजा घर है, जो अठारह सौ चौंसठ में मुकम्मल हुआ।", "small old stone church with a pointed tower among pine trees, soft morning light", 0, {"stamp": "1864", "label": "سینٹ لیوک"}),
+  ("ایک رپورٹ کے مطابق اس کی زمین اس وقت کی ملکہ وکٹوریہ کی طرف سے دی گئی تھی۔", "एक रिपोर्ट के मुताबिक़ इसकी ज़मीन उस वक़्त की मलिका विक्टोरिया की तरफ़ से दी गई थी।", "old land deed paper with a royal seal on a wooden table, close up, warm light", 0, {}),
+  ("اس کی تعمیر اٹھارہ سو چون پچپن میں شروع ہوئی، مگر چندہ کم ہونے اور اٹھارہ سو ستاون کی بغاوت کی وجہ سے رک رک کر چلی۔", "इसकी तामीर अठारह सौ चौवन पचपन में शुरू हुई, मगर चंदा कम होने और अठारह सौ सत्तावन की बग़ावत की वजह से रुक रुक कर चली।", "inside of an old church with wooden pews and light through tall windows, no people", 0, {}),
+  ("آج یہ پشاور ڈایوسیز کا حصہ ہے، اور شہر کے پرانے ورثے کی ایک نشانی ہے۔", "आज यह पेशावर डायोसीज़ का हिस्सा है, और शहर के पुराने विरसे की एक निशानी है।", "old church garden with gravestones and tall pines, quiet afternoon", 0, {}),
+  ("اسی شہر میں انیس سو بتیس میں مکمل ہونے والی ایک بڑی پرانی مسجد بھی ہے، جس میں تقریباً دس ہزار لوگ نماز پڑھ سکتے ہیں۔", "इसी शहर में उन्नीस सौ बत्तीस में मुकम्मल होने वाली एक बड़ी पुरानी मस्जिद भी है, जिसमें तक़रीबन दस हज़ार लोग नमाज़ पढ़ सकते हैं।", "large old mosque with white domes on a hillside with trees, morning, no people close", 0, {"stamp": "1932"}),
+  ("یہ مسجد ایک پہاڑی کے دامن میں ہے، جہاں قدرتی چشمے بہتے ہیں، اور مسجد انہی چشموں کا پانی استعمال کرتی ہے۔", "यह मस्जिद एक पहाड़ी के दामन में है, जहाँ क़ुदरती चश्मे बहते हैं, और मस्जिद इन्हीं चश्मों का पानी इस्तेमाल करती है।", "clear spring water flowing from stone spouts into a pool at the foot of a green hill, close up", 0, {}),
+ ]),
+ ("کاکول کی اکیڈمی", "epic", [
+  ("شہر کے پاس کاکول میں پاکستان ملٹری اکیڈمی ہے۔", "शहर के पास काकोल में पाकिस्तान मिलिट्री अकेडमी है।", "grand military academy building with a clock tower and wide parade ground, green hills behind", 0, {"label": "پی ایم اے کاکول"}),
+  ("آزادی کے بعد پاکستان کو اپنے فوجی افسر تیار کرنے کے لیے ایک اکیڈمی چاہیے تھی۔ یہ انیس سو اڑتالیس میں یہاں قائم ہوئی۔", "आज़ादी के बाद पाकिस्तान को अपने फ़ौजी अफ़सर तैयार करने के लिए एक अकेडमी चाहिए थी। यह उन्नीस सौ अड़तालीस में यहाँ क़ायम हुई।", "vintage black and white look of cadets seen from far on an early parade ground, 1948", 1, {"stamp": "1948", "hit": True}),
+  ("آج بھی ہر سال یہاں سے نوجوان پاس آؤٹ ہو کر فوج کے افسر بنتے ہیں۔", "आज भी हर साल यहाँ से नौजवान पास आउट हो कर फ़ौज के अफ़सर बनते हैं।", "cadets seen from behind throwing caps in the air at a passing out parade, sunny", 1, {}),
+  ("اسی لیے ایبٹ آباد کو ایک فوجی شہر بھی کہا جاتا ہے۔", "इसी लिए एबटाबाद को एक फ़ौजी शहर भी कहा जाता है।", "neat cantonment road with white painted kerbs and tall trees, morning", 0, {}),
+ ]),
+ ("علم کا شہر", "warm", [
+  ("ایبٹ آباد اپنے اسکولوں اور کالجوں کے لیے بھی مشہور ہے۔", "एबटाबाद अपने स्कूलों और कॉलेजों के लिए भी मशहूर है।", "school children seen from behind walking up a hill road with bags, morning sun", 1, {}),
+  ("آرمی برن ہال اسکول اینڈ کالج جیسے پرانے ادارے یہاں ہیں۔", "आर्मी बर्न हॉल स्कूल एंड कॉलेज जैसे पुराने इदारे यहाँ हैं।", "old stone school building with arches and a playground, pine trees, afternoon", 0, {}),
+  ("اسی لیے یہ شہر تعلیم کا ایک بڑا مرکز مانا جاتا ہے۔", "इसी लिए यह शहर तालीम का एक बड़ा मरकज़ माना जाता है।", "rows of neat beds in an old school dormitory with windows facing hills, soft light", 0, {}),
+  ("اور یہاں کا ٹھنڈا موسم، پڑھنے والوں کو بھی بہت راس آتا ہے۔", "साफ़ मौसम और पुरसुकून माहौल, पढ़ाई के लिए अच्छा माना जाता है।", "student's hands writing in a notebook at a desk by a window with green hills outside", 1, {}),
+ ]),
+ ("ٹھنڈیانی اور ہرنوئی", "upbeat", [
+  ("شہر سے تقریباً ساڑھے سینتیس کلومیٹر دور، ٹھنڈیانی کا پہاڑی مقام ہے۔", "शहर से तक़रीबन साढ़े सैंतीस किलोमीटर दूर, ठंडियानी का पहाड़ी मक़ाम है।", "MAP", 0, {"stamp": "37.5 km"}),
+  ("یہ تقریباً ستائیس سو میٹر اونچا ہے، اور اس کا نام ہی بتاتا ہے کہ یہاں ٹھنڈ ہے۔", "यह तक़रीबन सत्ताईस सौ मीटर ऊँचा है, और इसका नाम ही बताता है कि यहाँ ठंड है।", "high mountain meadow with pine forest and distant snowy peaks, cool blue light", 0, {"label": "ٹھنڈیانی"}),
+  ("اسلام آباد سے یہ تقریباً ایک سو سینتالیس کلومیٹر دور ہے، اور راستہ گھنے جنگلوں سے گزرتا ہے۔", "इस्लामाबाद से यह तक़रीबन एक सौ सैंतालीस किलोमीटर दूर है, और रास्ता घने जंगलों से गुज़रता है।", "narrow mountain road winding through dense pine forest, car far away, aerial", 0, {"stamp": "147 km"}),
+  ("انگریزوں کے زمانے میں یہاں ایک سینیٹوریم تھا، جہاں فوجی افسر اور مشنری آرام کرنے آتے تھے۔", "अंग्रेज़ों के ज़माने में यहाँ एक सैनेटोरियम था, जहाँ फ़ौजी अफ़सर और मिशनरी आराम करने आते थे।", "old stone rest house with a red roof on a forested ridge, sepia look", 0, {}),
+  ("سردیوں میں ٹھنڈیانی کی پہاڑیاں برف سے ڈھک جاتی ہیں۔", "सर्दियों में ठंडियानी की पहाड़ियाँ बर्फ़ से ढक जाती हैं।", "snow covered pine forest on a mountain ridge, bright winter sun", 0, {}),
+  ("اور شہر سے صرف سات آٹھ کلومیٹر پر ہرنوئی ہے، جسے گلیات کا دروازہ بھی کہا جاتا ہے۔", "और शहर से सिर्फ़ सात आठ किलोमीटर पर हरनोई है, जिसे गलियात का दरवाज़ा भी कहा जाता है।", "small mountain stream with a footbridge and families seen from far, summer afternoon", 1, {"label": "ہرنوئی"}),
+ ]),
+ ("شملہ پہاڑی اور گلیات", "upbeat", [
+  ("شہر کے بیچ ایک سبز پہاڑی ہے، شملہ پہاڑی۔", "शहर के बीच एक सब्ज़ पहाड़ी है, शिमला पहाड़ी।", "green wooded hill rising above a town with a walking path, afternoon light", 0, {"label": "شملہ پہاڑی"}),
+  ("اس کی چوٹی سے پورا شہر نظر آتا ہے، اور شام کو لوگ یہاں سیر کرنے آتے ہیں۔", "इसकी चोटी से पूरा शहर नज़र आता है, और शाम को लोग यहाँ सैर करने आते हैं।", "view from a hilltop over a town at sunset, people seen from behind on a bench", 1, {}),
+  ("دو ہزار پچیس میں یہاں مزید درخت لگانے، پیدل راستے اور روشنیاں لگانے کا منصوبہ پیش کیا گیا۔", "दो हज़ार पच्चीस में यहाँ मज़ीद दरख़्त लगाने, पैदल रास्ते और रोशनियाँ लगाने का मंसूबा पेश किया गया।", "new walking trail with lamp posts through pine trees on a hill, evening", 0, {"stamp": "2025"}),
+  ("ضلع ایبٹ آباد میں ہی گلیات کا مشہور علاقہ ہے، جہاں نتھیا گلی تقریباً چوبیس سو میٹر کی اونچائی پر ہے۔", "ज़िला एबटाबाद में ही गलियात का मशहूर इलाक़ा है, जहाँ नथिया गली तक़रीबन चौबीस सौ मीटर की ऊँचाई पर है।", "hill resort town with wooden houses among tall pines, misty morning, wide shot", 0, {"label": "نتھیا گلی", "stamp": "2410 m"}),
+  ("یہاں سے مکشپوری کی چوٹی تک پیدل راستہ جاتا ہے، جو تقریباً اٹھائیس سو میٹر اونچی ہے۔", "यहाँ से मुकशपुरी की चोटी तक पैदल रास्ता जाता है, जो तक़रीबन अट्ठाईस सौ मीटर ऊँची है।", "hikers seen from far behind on a forest trail climbing to a grassy summit, blue sky", 1, {}),
+  ("اور گلیات کی سب سے اونچی چوٹی میران جانی ہے، تقریباً تین ہزار میٹر۔", "और गलियात की सबसे ऊँची चोटी मीरान जानी है, तक़रीबन तीन हज़ार मीटर।", "high forested mountain peak above clouds at sunrise, golden light", 0, {"stamp": "~3000 m", "hit": True}),
+  ("سردیوں میں یہ سب چوٹیاں برف سے سفید ہو جاتی ہیں، اور گرمیوں میں ملک بھر سے سیاح یہاں آتے ہیں۔", "सर्दियों में यह सब चोटियाँ बर्फ़ से सफ़ेद हो जाती हैं, और गर्मियों में मुल्क भर से सय्याह यहाँ आते हैं।", "snowy pine forest with a winding road and cars far away, bright winter day", 0, {}),
+ ]),
+ ("مشکل دن", "sad", [
+  ("آٹھ اکتوبر دو ہزار پانچ کو ہزارہ اور کشمیر میں ایک بڑا زلزلہ آیا۔", "आठ अक्तूबर दो हज़ार पाँच को हज़ारा और कश्मीर में एक बड़ा ज़लज़ला आया।", "cracked mountain road with fallen rocks after an earthquake, grey sky, no people", 0, {"stamp": "2005"}),
+  ("ایبٹ آباد میں بھی نقصان ہوا، مگر پاس کے بالاکوٹ اور مانسہرہ جیسے علاقوں میں تباہی کہیں زیادہ تھی۔", "एबटाबाद में भी नुक़सान हुआ, मगर पास के बालाकोट और मानसहरा जैसे इलाक़ों में तबाही कहीं ज़्यादा थी।", "damaged houses on a hillside with tents nearby, aerial, sad mood", 0, {}),
+  ("اس زلزلے میں پورے علاقے میں اسی ہزار سے زیادہ لوگ جان سے گئے، اور برسوں تک اسکولوں کی دوبارہ تعمیر چلتی رہی۔", "इस ज़लज़ले में पूरे इलाक़े में अस्सी हज़ार से ज़्यादा लोग जान से गए, और बरसों तक स्कूलों की दोबारा तामीर चलती रही।", "single small school bag lying on rubble, soft light, close up", 0, {}),
+  ("اور مئی دو ہزار گیارہ میں، یہ شہر اچانک ایک امریکی کارروائی کی وجہ سے دنیا بھر کی خبروں میں آ گیا۔", "और मई दो हज़ार ग्यारह में, यह शहर अचानक एक अमरीकी कार्रवाई की वजह से दुनिया भर की ख़बरों में आ गया।", "night sky over quiet hills with distant city lights, still, no people", 0, {"stamp": "2011"}),
+ ]),
+ ("خدا حافظ ایبٹ آباد", "emotional", [
+  ("ایک شہر جو ایک انگریز کی یاد سے بنا، اور آج پاکستان کے افسروں اور طالب علموں کا گھر ہے۔", "एक शहर जो एक अंग्रेज़ की याद से बना, और आज पाकिस्तान के अफ़सरों और तालिब इल्मों का घर है।", "academy clock tower at sunset with green hills behind, golden light", 0, {}),
+  ("جہاں پہاڑ قریب ہیں، اور ہوا ہمیشہ ٹھنڈی۔", "जहाँ पहाड़ क़रीब हैं, और हवा हमेशा ठंडी।", "wind moving through tall pine trees at dusk, slow, peaceful", 0, {}),
+  ("یہ تھا ایبٹ آباد۔", "यह था एबटाबाद।", "town lights glowing in a valley at night under stars, slow push in", 0, {"pause": 0.6}),
+  ("پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔", "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।", "winding hill road through pine forest at dawn with mist, slow drone forward", 0, {"pause": 0.8}),
+ ]),
+]
+
+sources = [
+ ("Graana, All you need to know about the 1932 mosque and its springs", "https://graana.com/blog/all-you-need-to-know-about-ilyasi-masjid"),
+ ("Wikipedia, Shimla Hill (2025 green-area plan)", "https://en.wikipedia.org/wiki/Shimla_Hill"),
+ ("Wikipedia, Nathia Gali (2,410 m)", "https://en.wikipedia.org/wiki/Nathia_Gali"),
+ ("Wikipedia, Mushkpuri Top (about 2,800 m)", "https://en.wikipedia.org/wiki/Mushkpuri_Top"),
+ ("Wikipedia, Miranjani (2,992 m)", "https://en.wikipedia.org/wiki/Miranjani"),
+ ("Wikipedia, Abbottabad (founded January 1853; 2023: 234,395; 1,250 m)", "https://en.wikipedia.org/wiki/Abbottabad"),
+ ("Wikipedia, James Abbott (deputy commissioner of Hazara 1845–1853; poem)", "https://en.wikipedia.org/wiki/James_Abbott_(Indian_Army_officer)"),
+ ("Wikipedia, Abbottabad District (2023: 1,419,072)", "https://en.wikipedia.org/wiki/Abbottabad_District"),
+ ("FIBIS, Abbottabad", "https://wiki.fibis.org/w/Abbottabad"),
+ ("Wikipedia, St. Luke's Church, Abbottabad (completed 1864)", "https://en.wikipedia.org/wiki/St._Luke%27s_Church,_Abbottabad"),
+ ("Arab News, In scenic Abbottabad, an old church tells a tale of unity and heritage", "https://www.arabnews.pk/node/2503361"),
+ ("Wikipedia, mosque in Abbottabad completed 1932 (capacity about 10,000)", "https://en.wikipedia.org/wiki/Ilyasi_Masjid"),
+ ("Wikipedia, Kakol, Abbottabad (Pakistan Military Academy, 1948)", "https://en.wikipedia.org/wiki/Kakol,_Abbottabad"),
+ ("Wikipedia, Pakistan Military Academy", "https://en.wikipedia.org/wiki/Pakistan_Military_Academy"),
+ ("Wikipedia, Army Burn Hall College", "https://en.wikipedia.org/wiki/Army_Burn_Hall_College"),
+ ("Wikipedia, Thandiani (about 2,700 m; 37.5 km from Abbottabad)", "https://en.wikipedia.org/wiki/Thandiani"),
+ ("Graana, A complete guide to Thandiani", "https://graana.com/blog/a-complete-guide-to-thandiani"),
+ ("Wikipedia, Harnoi", "https://en.wikipedia.org/wiki/Harnoi"),
+ ("Wikipedia, 2005 Kashmir earthquake", "https://en.wikipedia.org/wiki/2005_Kashmir_earthquake"),
+ ("Dawn, Earthquake damage in Abbottabad, Mansehra and Balakot (2005)", "https://www.dawn.com/news/160359"),
+ ("The News, The learnt and unlearnt lessons of the 2005 earthquake", "https://thenews.com.pk/print/70038-the-learnt-and-unlearnt-lessons-of-2005-earthquake"),
+ ("Wikipedia, Killing of Osama bin Laden (Abbottabad, May 2011)", "https://en.wikipedia.org/wiki/Killing_of_Osama_bin_Laden"),
+]
+
+build({"title": "Abbottabad ki Sair: Sabz Paharon ka Shehar | ایبٹ آباد کی سیر: سبز پہاڑیوں کا شہر",
+       "title_ur": "ایبٹ آباد کی سیر: سبز پہاڑیوں کا شہر", "thumb_ur": "ایبٹ آباد: ٹھنڈی ہوا کا شہر", "place": "Abbottabad, Pakistan"},
+      ['34.17,73.22', 'ایبٹ آباد', 'PAK', 'اسلام آباد@33.69,73.05', 'پشاور@34.01,71.58', 'ٹھنڈیانی@34.23,73.36'],
+      chapters, sources, 'abbottabad.json')

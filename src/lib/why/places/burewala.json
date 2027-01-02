@@ -1,0 +1,357 @@
+{
+ "title": "Burewala ki Sair: Safed Sona | بورے والا کی سیر: سفید سونا",
+ "title_ur": "بورے والا کی سیر: سفید سونا",
+ "thumb_ur": "بورے والا: کپاس کا شہر",
+ "place": "Burewala, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Burewala (Delhi–Multan Road; Sukh Bias; mills; seed cake)",
+   "url": "https://en.wikipedia.org/wiki/Burewala"
+  },
+  {
+   "name": "Wikipedia, Burewala Tehsil (2017: 1,015,385)",
+   "url": "https://en.wikipedia.org/wiki/Burewala_Tehsil"
+  },
+  {
+   "name": "MC Burewala, Annual Report 2022–23 (2017 provisional 231,797; 50+ ginning units)",
+   "url": "https://mcburewala.lgpunjab.org.pk/wp-content/uploads/2023/09/Annual_Report_MC-Burewala_2022-23-1.pdf"
+  },
+  {
+   "name": "Graana, Exploring Burewala",
+   "url": "https://graana.com/blog/exploring-burewala-a-vibrant-town-in-punjab-pakistan"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "سفید سونا",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"white cotton bolls glowing in morning sun, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کپاس کو پنجاب میں سفید سونا کہا جاتا ہے۔",
+       "hi": "कपास को पंजाब में सफ़ेद सोना कहा जाता है।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"endless cotton fields with pickers seen from far, golden hour\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور ایک شہر ایسا ہے جس کی پوری کہانی اسی سفید سونے کے گرد گھومتی ہے۔",
+       "hi": "और एक शहर ऐसा है जिसकी पूरी कहानी इसी सफ़ेद सोने के गिर्द घूमती है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cotton ginning factory with heaps of white cotton, workers seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کبھی ملک کی بڑی ٹیکسٹائل ملوں میں سے ایک چلتی تھی، اور آج بھی پچاس سے زیادہ جننگ فیکٹریاں ہیں۔",
+       "hi": "यहाँ कभी मुल्क की बड़ी टेक्सटाइल मिलों में से एक चलती थी, और आज भी पचास से ज़्यादा जिनिंग फ़ैक्ट्रियाँ हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a farm town with factories among fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے بورے والا کی سیر پر۔",
+       "hi": "आज हम चलेंगे बूरेवाला की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.16,72.68",
+       "بورے والا",
+       "PAK",
+       "وہاڑی@30.04,72.35",
+       "عارف والا@30.29,73.07",
+       "ملتان@30.20,71.47"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بورے والا پنجاب کے ضلع وہاڑی کی ایک تحصیل اور شہر ہے۔",
+       "hi": "बूरेवाला पंजाब के ज़िले वहाड़ी की एक तहसील और शहर है।"
+      },
+      {
+       "ur": "یہ دہلی ملتان روڈ پر ہے، اور دریائے ستلج اس کے قریب سے گزرتا ہے۔",
+       "hi": "यह देहली मुल्तान रोड पर है, और दरियाए सतलज इसके क़रीब से गुज़रता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar with rickshaws and shops, people seen from far\", \"people\": true, \"stamp\": \"~231,797\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سترہ کی مردم شماری کے عارضی اعداد کے مطابق شہر کی آبادی تقریباً دو لاکھ اکتیس ہزار تھی۔",
+       "hi": "दो हज़ार सत्रह की मर्दुम शुमारी के आरज़ी आदाद के मुताबिक़ शहर की आबादी तक़रीबन दो लाख इकतीस हज़ार थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among cotton and wheat fields, aerial\", \"people\": false, \"stamp\": \"1,015,385\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پوری تحصیل کی آبادی دس لاکھ سے زیادہ تھی۔",
+       "hi": "और पूरी तहसील की आबादी दस लाख से ज़्यादा थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"men seen from far chatting at a roadside tea stall\", \"people\": true, \"stamp\": \"94% پنجابی\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کے تقریباً چورانوے فیصد لوگ پنجابی بولتے ہیں۔",
+       "hi": "यहाँ के तक़रीबन चौरानवे फ़ीसद लोग पंजाबी बोलते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "نہر اور کھیت",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"canal flowing through newly cultivated fields, sepia painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بورے والا کی کہانی بیسویں صدی کے شروع میں اس علاقے میں نہری کاشتکاری کے پھیلاؤ سے جڑی ہے۔",
+       "hi": "बूरेवाला की कहानी बीसवीं सदी के शुरू में इस इलाक़े में नहरी काश्तकारी के फैलाव से जुड़ी है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dry old canal bed overgrown with grass, afternoon\", \"people\": false, \"label\": \"سُکھ بیاس\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تحصیل کے شمال میں آج بھی ایک پرانی نہر کے نشان ملتے ہیں، جسے سُکھ بیاس کہا جاتا ہے۔",
+       "hi": "तहसील के उत्तर में आज भी एक पुरानी नहर के निशान मिलते हैं, जिसे सुख ब्यास कहा जाता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green cotton plants in long rows, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "نہروں کے آنے کے بعد یہاں کی بنجر زمین کپاس اور گندم کے کھیتوں میں بدل گئی۔",
+       "hi": "नहरों के आने के बाद यहाँ की बंजर ज़मीन कपास और गेहूँ के खेतों में बदल गई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rural sufi shrine with a green dome and visitors seen from far\", \"people\": true, \"stamp\": \"~18 km\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر سے تقریباً اٹھارہ کلومیٹر دور دیوان صاحب میں بابا حاجی شیر دیوان کا مزار ہے، جہاں بہت لوگ زیارت کو آتے ہیں۔",
+       "hi": "शहर से तक़रीबन अठारह किलोमीटर दूर दीवान साहब में बाबा हाजी शेर दीवान का मज़ार है, जहाँ बहुत लोग ज़ियारत को आते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کپاس کا کاروبار",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cotton bales stacked in a warehouse, warm light\", \"people\": false, \"label\": \"کپاس\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بورے والا کی سب سے بڑی پہچان کپاس ہے۔",
+       "hi": "बूरेवाला की सबसे बड़ी पहचान कपास है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"large textile mill with spinning machines, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کبھی بورے والا ٹیکسٹائل ملز چلتی تھی، جو ملک کی بڑی ملوں میں سے ایک تھی۔ آج یہ لارنس پور لمیٹڈ کہلاتی ہے۔",
+       "hi": "यहाँ कभी बूरेवाला टेक्सटाइल मिल्स चलती थी, जो मुल्क की बड़ी मिलों में से एक थी। आज यह लॉरेंसपुर लिमिटेड कहलाती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rows of spinning spindles in a mill, close up\", \"people\": false, \"stamp\": \"216,000 spindles\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے کے مطابق اس کی کتائی کی صلاحیت دو لاکھ سولہ ہزار تکلوں کی تھی۔",
+       "hi": "एक ज़रिये के मुताबिक़ इसकी कताई की सलाहियत दो लाख सोलह हज़ार तकलों की थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ginning machine separating seeds from cotton, close up\", \"people\": false, \"stamp\": \"50+\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر میں پچاس سے زیادہ کاٹن جننگ فیکٹریاں ہیں، جہاں کپاس سے بیج الگ کیے جاتے ہیں۔",
+       "hi": "शहर में पचास से ज़्यादा कॉटन जिनिंग फ़ैक्ट्रियाँ हैं, जहाँ कपास से बीज अलग किए जाते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"sacks of cotton seed cake in a market, close up\", \"people\": false, \"label\": \"کھل\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور بنولے سے کھل بنتی ہے۔ رحیم یار خان کے بعد بورے والا ملک میں کھل بنانے والا دوسرا بڑا شہر ہے۔",
+       "hi": "और बिनौले से खल बनती है। रहीम यार ख़ान के बाद बूरेवाला मुल्क में खल बनाने वाला दूसरा बड़ा शहर है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ بورے والا",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cotton field at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جو نہروں سے پیدا ہوا، اور کپاس کے سفید سونے سے پلا۔",
+       "hi": "एक शहर जो नहरों से पैदा हुआ, और कपास के सफ़ेद सोने से पला।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk with factory lights, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا بورے والا۔",
+       "hi": "यह था बूरेवाला।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"country road through cotton fields at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

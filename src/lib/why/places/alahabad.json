@@ -1,0 +1,279 @@
+{
+ "title": "Alahabad ki Sair: Qasur ka Qasba | الہ آباد کی سیر: قصور کا قصبہ",
+ "title_ur": "الہ آباد کی سیر: قصور کا قصبہ",
+ "thumb_ur": "الہ آباد",
+ "place": "Alahabad, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "CityPopulation.de, Allahabad, Kasur (2017: 61,935; 2023: 80,097)",
+   "url": "https://www.citypopulation.de/en/pakistan/punjab/kasur/7130201__allahabad"
+  },
+  {
+   "name": "CityPopulation.de, Kasur District",
+   "url": "https://www.citypopulation.de/en/pakistan/punjab/713__kasur"
+  },
+  {
+   "name": "Wikipedia, Kasur District",
+   "url": "https://en.wikipedia.org/wiki/Kasur_District"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "ایک ہی نام کے دو شہر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"map with two pins far apart, morning light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ نام سن کر اکثر لوگوں کے ذہن میں سرحد پار کا ایک بڑا شہر آتا ہے۔",
+       "hi": "यह नाम सुन कर अक्सर लोगों के ज़ेहन में सरहद पार का एक बड़ा शहर आता है।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small punjab town among fields\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لیکن پنجاب میں بھی اسی نام کا ایک قصبہ ہے۔",
+       "hi": "लेकिन पंजाब में भी इसी नाम का एक क़स्बा है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a small town among green fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے الہ آباد کی سیر پر، ضلع قصور میں۔",
+       "hi": "आज हम चलेंगे इलाहाबाद की सैर पर, ज़िला क़सूर में।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.98,73.99",
+       "الہ آباد",
+       "PAK",
+       "قصور@31.12,74.45",
+       "چونیاں@30.96,73.98",
+       "پتوکی@31.02,73.85"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "الہ آباد مشرقی پنجاب کے ضلع قصور کا ایک قصبہ ہے، اور اسے میونسپل کمیٹی کا درجہ حاصل ہے۔",
+       "hi": "इलाहाबाद मशरिक़ी पंजाब के ज़िले क़सूर का एक क़स्बा है, और इसे म्युनिसिपल कमेटी का दर्जा हासिल है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"80,097\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً اسی ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन अस्सी हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.98,73.99",
+       "الہ آباد",
+       "PAK",
+       "قصور@31.12,74.45",
+       "چونیاں@30.96,73.98",
+       "پتوکی@31.02,73.85"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سترہ میں یہ تقریباً باسٹھ ہزار تھی۔",
+       "hi": "दो हज़ार सत्रह में यह तक़रीबन बासठ हज़ार थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"new houses at the edge of a town\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یعنی چھ سال میں تقریباً اٹھارہ ہزار نئے لوگ۔",
+       "hi": "यानी छह साल में तक़रीबन अठारह हज़ार नए लोग।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "قصور کا علاقہ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.98,73.99",
+       "الہ آباد",
+       "PAK",
+       "قصور@31.12,74.45",
+       "چونیاں@30.96,73.98",
+       "پتوکی@31.02,73.85"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "قصور ضلع لاہور کے جنوب میں، ستلج اور راوی کے بیچ کا علاقہ ہے۔",
+       "hi": "क़सूर ज़िला लाहौर के जुनूब में, सतलज और रावी के बीच का इलाक़ा है।",
+       "hit": true
+      },
+      {
+       "ur": "یاد رہے، اسی ضلع کے پتوکی، پھول نگر، کوٹ رادھا کشن اور راجہ جنگ کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, इसी ज़िले के पत्तोकी, फूल नगर, कोट राधा किशन और राजा जंग की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"vegetable and rice fields, farmers seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس پورے علاقے کی طرح الہ آباد کے آس پاس بھی گندم، چاول اور سبزیاں اگتی ہیں۔",
+       "hi": "इस पूरे इलाक़े की तरह इलाहाबाद के आस पास भी गेहूँ, चावल और सब्ज़ियाँ उगती हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "قصبے کی زندگی",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"morning market with vegetables, people seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "صبح بازار کھلتے ہیں، اور آس پاس کے گاؤں سے لوگ سودا لینے آتے ہیں۔",
+       "hi": "सुबह बाज़ार खुलते हैं, और आस पास के गाँव से लोग सौदा लेने आते हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"school children seen from far walking on a road\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "چھوٹا قصبہ، لیکن آبادی ہر سال بڑھ رہی ہے۔",
+       "hi": "छोटा क़स्बा, लेकिन आबादी हर साल बढ़ रही है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ الہ آباد",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fields at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک چھوٹا سا قصبہ، جس کا نام بڑا ہے۔",
+       "hi": "एक छोटा सा क़स्बा, जिसका नाम बड़ा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا الہ آباد۔",
+       "hi": "यह था इलाहाबाद।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

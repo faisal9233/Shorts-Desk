@@ -1,0 +1,294 @@
+{
+ "title": "Moro ki Sair: Sindh ka Darmiyan | مورو کی سیر: سندھ کا درمیان",
+ "title_ur": "مورو کی سیر: سندھ کا درمیان",
+ "thumb_ur": "مورو",
+ "place": "Moro, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Moro, Pakistan (N-5; ~12 km from Indus; 2023: 142,685)",
+   "url": "https://en.wikipedia.org/wiki/Moro,_Pakistan"
+  },
+  {
+   "name": "CityPopulation.de, Moro (1998–2023)",
+   "url": "https://citypopulation.de/en/pakistan/sindh/naushahro_feroze/8140403__moro"
+  },
+  {
+   "name": "Wikipedia, Naushahro Feroze District",
+   "url": "https://en.wikipedia.org/wiki/Naushahro_Feroze_District"
+  },
+  {
+   "name": "Sindh Courier, Point of View (Dadu-Moro bridge)",
+   "url": "https://sindhcourier.com/?p=68370"
+  },
+  {
+   "name": "Graana, Exploring Moro, Sindh",
+   "url": "https://graana.com/blog/exploring-moro-sindh"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "سندھ کا درمیان",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"long highway through green sindh farmland with trucks, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سکھر سے حیدرآباد کی طرف قومی شاہراہ پر چلیں، تو تقریباً آدھے راستے پر ایک شہر آتا ہے۔",
+       "hi": "सक्खर से हैदराबाद की तरफ़ क़ौमी शाहराह पर चलें, तो तक़रीबन आधे रास्ते पर एक शहर आता है।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"roadside tea stall with buses at night, people seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں بسیں رکتی ہیں، مسافر چائے پیتے ہیں، اور بازار رات گئے تک جاگتا ہے۔",
+       "hi": "यहाँ बसें रुकती हैं, मुसाफ़िर चाय पीते हैं, और बाज़ार रात गए तक जागता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a sindh town along a highway, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے مورو کی سیر پر۔",
+       "hi": "आज हम चलेंगे मोरो की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "26.66,68.00",
+       "مورو",
+       "PAK",
+       "نوشہرو فیروز@26.84,68.12",
+       "دادو@26.73,67.78",
+       "نواب شاہ@26.25,68.41"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مورو سندھ کے ضلع نوشہرو فیروز کا ایک شہر اور تعلقہ ہے، قومی شاہراہ این فائیو پر۔",
+       "hi": "मोरो सिंध के ज़िले नौशहरो फ़िरोज़ का एक शहर और तअल्लुक़ा है, क़ौमी शाहराह एन फ़ाइव पर।"
+      },
+      {
+       "ur": "دریائے سندھ یہاں سے صرف تقریباً بارہ کلومیٹر دور ہے۔",
+       "hi": "दरियाए सिंध यहाँ से सिर्फ़ तक़रीबन बारह किलोमीटर दूर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"142,685\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں مورو کی آبادی تقریباً ایک لاکھ تینتالیس ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में मोरो की आबादी तक़रीबन एक लाख तैंतालीस हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "26.66,68.00",
+       "مورو",
+       "PAK",
+       "نوشہرو فیروز@26.84,68.12",
+       "دادو@26.73,67.78",
+       "نواب شاہ@26.25,68.41"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ ضلع کا سب سے بڑا شہر ہے، ضلع کے صدر مقام نوشہرو فیروز سے بھی بڑا۔",
+       "hi": "यह ज़िले का सबसे बड़ा शहर है, ज़िले के सदर मक़ाम नौशहरो फ़िरोज़ से भी बड़ा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"new houses at the edge of a town, aerial\", \"people\": false, \"stamp\": \"1998: 61,033\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو اٹھانوے میں یہ تقریباً اکسٹھ ہزار تھا، یعنی پچیس سال میں دو گنا سے بھی زیادہ۔",
+       "hi": "उन्नीस सौ अट्ठानवे में यह तक़रीबन इकसठ हज़ार था, यानी पच्चीस साल में दो गुना से भी ज़्यादा।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "راستوں کا شہر",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy bus stand with colorful buses\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مورو کی پہچان اس کا مقام ہے۔ یہ مسافروں کا ایک بڑا پڑاؤ اور تجارت کا مصروف مرکز ہے۔",
+       "hi": "मोरो की पहचान इसका मक़ाम है। यह मुसाफ़िरों का एक बड़ा पड़ाव और तिजारत का मसरूफ़ मरकज़ है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small old railway station in sindh, afternoon\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں ایک ریلوے اسٹیشن بھی ہے۔",
+       "hi": "यहाँ एक रेलवे स्टेशन भी है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"long road bridge over a wide river\", \"people\": false, \"label\": \"دادو مورو پل\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دادو مورو پل دریائے سندھ کے پار، اس شہر کو مغربی کنارے کے شہروں سے جوڑتا ہے۔",
+       "hi": "दादू मोरो पुल दरियाए सिंध के पार, इस शहर को मग़रिबी किनारे के शहरों से जोड़ता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "26.66,68.00",
+       "مورو",
+       "PAK",
+       "نوشہرو فیروز@26.84,68.12",
+       "دادو@26.73,67.78",
+       "نواب شاہ@26.25,68.41"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، دادو کی سیر ہم پہلے کر چکے ہیں۔ دریا کے دوسرے کنارے والا شہر۔",
+       "hi": "याद रहे, दादू की सैर हम पहले कर चुके हैं। दरिया के दूसरे किनारे वाला शहर।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"farmers seen from far in a green field near a canal\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آس پاس زرخیز زمین ہے، اور یہاں کے زیادہ تر لوگ سندھی بولتے ہیں۔",
+       "hi": "आस पास ज़रख़ेज़ ज़मीन है, और यहाँ के ज़्यादा तर लोग सिंधी बोलते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ مورو",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"highway at sunset with trucks\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سندھ کے بیچ و بیچ، ایک شہر جو راستوں کے ملنے سے بڑا ہوا۔",
+       "hi": "सिंध के बीच ओ बीच, एक शहर जो रास्तों के मिलने से बड़ा हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا مورو۔",
+       "hi": "यह था मोरो।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"highway at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

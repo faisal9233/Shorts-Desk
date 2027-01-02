@@ -1,0 +1,391 @@
+{
+ "title": "Dadu ki Sair: Garmi, Pani aur Pahar | دادو کی سیر: گرمی، پانی اور پہاڑ",
+ "title_ur": "دادو کی سیر: گرمی، پانی اور پہاڑ",
+ "thumb_ur": "دادو: 51.5°C",
+ "place": "Dadu, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Dadu, Sindh (2023: 188,317)",
+   "url": "https://en.wikipedia.org/wiki/Dadu,_Sindh"
+  },
+  {
+   "name": "Wikipedia, Dadu District (2023: 1,742,307)",
+   "url": "https://en.wikipedia.org/wiki/Dadu_District"
+  },
+  {
+   "name": "Dawn, Dadu sets new maximum temperature record as mercury climbs to 51.5C",
+   "url": "https://www.dawn.com/news/2003568"
+  },
+  {
+   "name": "NASA Earth Observatory, Lake Manchar is overflowing",
+   "url": "https://science.nasa.gov/earth/earth-observatory/lake-manchar-is-overflowing-150306/"
+  },
+  {
+   "name": "Dawn, Parts of Dadu's Mehar submerged in 10-12ft of floodwater",
+   "url": "https://www.dawn.com/news/1710067"
+  },
+  {
+   "name": "Wikipedia, Gorakh Hill (~94 km NW of Dadu; new road)",
+   "url": "https://en.wikipedia.org/wiki/Gorakh_Hill"
+  },
+  {
+   "name": "Dawn, The 'Murree' of Sindh: the magical Gorakh Hills",
+   "url": "https://www.dawn.com/news/1237814"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "آگ اور برف",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"thermometer at extreme temperature under a blazing sun, close up\", \"people\": false, \"stamp\": \"51.5°C\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مئی دو ہزار چھبیس۔ ایک شہر میں پارہ اکیاون اعشاریہ پانچ ڈگری تک پہنچ گیا، اور دس سال پرانا ریکارڈ ٹوٹ گیا۔",
+       "hi": "मई दो हज़ार छब्बीस। एक शहर में पारा इक्यावन दशमलव पाँच डिग्री तक पहुँच गया, और दस साल पुराना रिकॉर्ड टूट गया।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"light snow on a rocky mountain top with a lone tree\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر اسی ضلع کے پہاڑوں پر سردیوں میں کبھی کبھی برف بھی گرتی ہے۔",
+       "hi": "मगर इसी ज़िले के पहाड़ों पर सर्दियों में कभी कभी बर्फ़ भी गिरती है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a city in flat land with mountains far away, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے دادو کی سیر پر۔",
+       "hi": "आज हम चलेंगे दादू की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "26.73,67.78",
+       "دادو",
+       "PAK",
+       "گورکھ ہل@26.86,67.14",
+       "منچھر@26.42,67.67",
+       "لاڑکانہ@27.56,68.21"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دادو سندھ میں دریائے سندھ کے مغربی کنارے کے قریب، ضلع دادو کا صدر مقام ہے۔",
+       "hi": "दादू सिंध में दरियाए सिंध के मग़रिबी किनारे के क़रीब, ज़िला दादू का सदर मक़ाम है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar with shops, people seen from far\", \"people\": true, \"stamp\": \"188,317\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ اٹھاسی ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख अठासी हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages and fields between a river and mountains, aerial\", \"people\": false, \"stamp\": \"1,742,307\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پورے ضلع کی آبادی تقریباً سترہ لاکھ بیالیس ہزار۔",
+       "hi": "और पूरे ज़िले की आबादी तक़रीबन सत्रह लाख बयालीस हज़ार।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"long brown mountain range rising from a flat plain\", \"people\": false, \"label\": \"کھیرتھر\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ضلع کے مغرب میں کھیرتھر کے پہاڑ ہیں، جو سندھ اور بلوچستان کے بیچ دیوار کی طرح کھڑے ہیں۔",
+       "hi": "ज़िले के मग़रिब में खीरथर के पहाड़ हैं, जो सिंध और बलूचिस्तान के बीच दीवार की तरह खड़े हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "گرمی کا ریکارڈ",
+   "mood": "sad",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"heat haze over an empty road at noon\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دادو کا شمار پاکستان کے سب سے گرم شہروں میں ہوتا ہے۔",
+       "hi": "दादू का शुमार पाकिस्तान के सबसे गर्म शहरों में होता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"weather station instruments in harsh sunlight\", \"people\": false, \"stamp\": \"05.2026: 51.5°C\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "محکمہ موسمیات کے مطابق مئی دو ہزار چھبیس میں یہاں اکیاون اعشاریہ پانچ ڈگری درجہ حرارت ریکارڈ ہوا۔",
+       "hi": "महकमा ए मौसमियात के मुताबिक़ मई दो हज़ार छब्बीस में यहाँ इक्यावन दशमलव पाँच डिग्री दर्जा ए हरारत रिकॉर्ड हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "26.73,67.78",
+       "دادو",
+       "PAK",
+       "گورکھ ہل@26.86,67.14",
+       "منچھر@26.42,67.67",
+       "لاڑکانہ@27.56,68.21"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس سے پہلے کا ریکارڈ اٹھارہ مئی دو ہزار سولہ کا تھا، اکیاون اعشاریہ چار ڈگری۔",
+       "hi": "इससे पहले का रिकॉर्ड अठारह मई दो हज़ार सोलह का था, इक्यावन दशमलव चार डिग्री।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "دو ہزار بائیس کا سیلاب",
+   "mood": "sad",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town surrounded by floodwater, aerial\", \"people\": false, \"stamp\": \"2022\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار بائیس کے بڑے سیلاب میں دادو شہر چاروں طرف سے پانی میں گھر گیا۔",
+       "hi": "दो हज़ार बाईस के बड़े सैलाब में दादू शहर चारों तरफ़ से पानी में घिर गया।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"huge lake overflowing into farmland, aerial\", \"people\": false, \"label\": \"منچھر\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک طرف دریائے سندھ تھا، اور دوسری طرف منچھر جھیل، جو پاکستان کی سب سے بڑی میٹھے پانی کی جھیل ہے۔",
+       "hi": "एक तरफ़ दरियाए सिंध था, और दूसरी तरफ़ मंछर झील, जो पाकिस्तान की सबसे बड़ी मीठे पानी की झील है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"water rushing through a breach in an earthen embankment\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "منچھر جھیل بھر کر بہنے لگی، اور اس کے پشتوں میں کٹ لگانے پڑے۔",
+       "hi": "मंछर झील भर कर बहने लगी, और इसके पुश्तों में कट लगाने पड़े।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villagers seen from far on a raised road surrounded by flood water\", \"people\": true, \"stamp\": \"10–12 ft\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "میہڑ کے آس پاس کئی ہفتے بعد بھی دس سے بارہ فٹ پانی کھڑا تھا۔",
+       "hi": "मेहड़ के आस पास कई हफ़्ते बाद भी दस से बारह फ़ुट पानी खड़ा था।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "سندھ کا مری",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"winding mountain road up to a plateau with clouds\", \"people\": false, \"label\": \"گورکھ ہل\", \"stamp\": \"~94 km\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دادو شہر سے تقریباً چورانوے کلومیٹر شمال مغرب میں، کھیرتھر کے پہاڑوں پر گورکھ ہل ہے۔",
+       "hi": "दादू शहर से तक़रीबन चौरानवे किलोमीटर उत्तर पच्छिम में, खीरथर के पहाड़ों पर गोरख हिल है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cool mountain plateau with mist at sunrise\", \"people\": false, \"label\": \"سندھ کا مری\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسے سندھ کا مری کہا جاتا ہے۔ یہ پانچ ہزار فٹ سے زیادہ اونچا ہے، اور گرمیوں میں بھی یہاں ٹھنڈک ہوتی ہے۔",
+       "hi": "इसे सिंध का मरी कहा जाता है। यह पाँच हज़ार फ़ुट से ज़्यादा ऊँचा है, और गर्मियों में भी यहाँ ठंडक होती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"view from a mountain edge over endless plains below\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ پہاڑ سندھ اور بلوچستان کی سرحد پر ہے، اور یہاں سے دور تک پھیلے میدان نظر آتے ہیں۔",
+       "hi": "यह पहाड़ सिंध और बलूचिस्तान की सरहद पर है, और यहाँ से दूर तक फैले मैदान नज़र आते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"new mountain road with hairpin bends\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سندھ حکومت دادو سے گورکھ ہل تک نئی سڑک بنا رہی ہے، تاکہ سیاح آسانی سے پہنچ سکیں۔",
+       "hi": "सिंध हुकूमत दादू से गोरख हिल तक नई सड़क बना रही है, ताकि सय्याह आसानी से पहुँच सकें।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ دادو",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"sunset over a plain with mountains behind\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جو گرمی کے ریکارڈ بھی توڑتا ہے، سیلاب بھی جھیلتا ہے، اور جس کے پہاڑوں پر برف بھی گرتی ہے۔",
+       "hi": "एक शहर जो गर्मी के रिकॉर्ड भी तोड़ता है, सैलाब भी झेलता है, और जिसके पहाड़ों पर बर्फ़ भी गिरती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا دادو۔",
+       "hi": "यह था दादू।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"road toward mountains at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,377 @@
+{
+ "title": "Tando Allahyar ki Sair: Aam ke Baagh | ٹنڈو الہ یار کی سیر: آم کے باغ",
+ "title_ur": "ٹنڈو الہ یار کی سیر: آم کے باغ",
+ "thumb_ur": "ٹنڈو الہ یار: سندھڑی آم",
+ "place": "Tando Allahyar, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Tando Allahyar (Talpur era; 1709; 2023: 171,185; mangoes)",
+   "url": "https://en.wikipedia.org/wiki/Tando_Allahyar"
+  },
+  {
+   "name": "Wikipedia, Tando Allahyar District (2023: 922,012)",
+   "url": "https://en.wikipedia.org/wiki/Tando_Allahyar_District"
+  },
+  {
+   "name": "Wikipedia, Tando Allahyar Tehsil",
+   "url": "https://en.wikipedia.org/wiki/Tando_Allahyar_Tehsil"
+  },
+  {
+   "name": "Dawn, Tando Allahyar mango farm",
+   "url": "https://www.dawn.com/news/1626536"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "آم کے باغ",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mango orchard with ripe fruit hanging, morning light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گرمیوں کی ایک صبح۔ آم کے گھنے باغوں میں درختوں سے پیلے اور سبز آم لٹک رہے ہیں۔",
+       "hi": "गर्मियों की एक सुबह। आम के घने बाग़ों में दरख़्तों से पीले और सब्ज़ आम लटक रहे हैं।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"different mango varieties arranged on a wooden table, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سندھڑی، دسہری، لنگڑا۔ ہر قسم کی اپنی خوشبو اور اپنا ذائقہ۔",
+       "hi": "सिंधड़ी, दसहरी, लंगड़ा। हर क़िस्म की अपनी ख़ुशबू और अपना ज़ायक़ा।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old sindhi town gate with arches, afternoon\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ باغ ایک ایسے شہر کے پاس ہیں جس کا نام کبھی اللہ یار جو ٹنڈو تھا۔",
+       "hi": "यह बाग़ एक ऐसे शहर के पास हैं जिसका नाम कभी अल्लाह यार जो टंडो था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town surrounded by orchards, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے ٹنڈو الہ یار کی سیر پر۔",
+       "hi": "आज हम चलेंगे टंडो अल्लाह यार की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "25.46,68.72",
+       "ٹنڈو الہ یار",
+       "PAK",
+       "حیدرآباد@25.40,68.37",
+       "میرپور خاص@25.53,69.01",
+       "مٹیاری@25.60,68.45"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ٹنڈو الہ یار سندھ میں حیدرآباد کے شمال مشرق میں ایک ضلع اور شہر ہے۔",
+       "hi": "टंडो अल्लाह यार सिंध में हैदराबाद के उत्तर पूरब में एक ज़िला और शहर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar with shops and rickshaws, people seen from far\", \"people\": true, \"stamp\": \"171,185\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ اکہتر ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख इकहत्तर हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages and orchards in flat green land, aerial\", \"people\": false, \"stamp\": \"922,012\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پورے ضلع کی آبادی تقریباً نو لاکھ بائیس ہزار۔",
+       "hi": "और पूरे ज़िले की आबादी तक़रीबन नौ लाख बाईस हज़ार।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"men seen from far in sindhi caps and ajrak at a tea stall\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں سندھی زبان سب سے زیادہ بولی جاتی ہے، اور اردو بھی عام ہے۔",
+       "hi": "यहाँ सिंधी ज़बान सबसे ज़्यादा बोली जाती है, और उर्दू भी आम है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "نام کی کہانی",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old sindhi haveli with wooden balconies, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ شہر سندھ میں تالپور دور میں آباد ہوا۔",
+       "hi": "यह शहर सिंध में तालपुर दौर में आबाद हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "25.46,68.72",
+       "ٹنڈو الہ یار",
+       "PAK",
+       "حیدرآباد@25.40,68.37",
+       "میرپور خاص@25.53,69.01",
+       "مٹیاری@25.60,68.45"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعہ اس کے قیام کا سال سترہ سو نو بتاتا ہے۔",
+       "hi": "एक ज़रिया इसके क़याम का साल सत्रह सौ नौ बताता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old signboard with sindhi script on a wall, close up\", \"people\": false, \"label\": \"اللہ یار جو ٹنڈو\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پہلے اسے اللہ یار جو ٹنڈو کہا جاتا تھا، یعنی اللہ یار کا ٹنڈو۔ بعد میں یہ ٹنڈو الہ یار بن گیا۔",
+       "hi": "पहले इसे अल्लाह यार जो टंडो कहा जाता था, यानी अल्लाह यार का टंडो। बाद में यह टंडो अल्लाह यार बन गया।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hand writing sindhi letters on paper, close up\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سندھی میں جو کا مطلب ہے کا۔ اسی لیے سندھ کے بہت سے پرانے نام اسی طرح بنتے ہیں۔",
+       "hi": "सिंधी में जो का मतलब है का। इसी लिए सिंध के बहुत से पुराने नाम इसी तरह बनते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "25.46,68.72",
+       "ٹنڈو الہ یار",
+       "PAK",
+       "حیدرآباد@25.40,68.37",
+       "میرپور خاص@25.53,69.01",
+       "مٹیاری@25.60,68.45"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بعد میں یہ حیدرآباد ضلع کا حصہ رہا، اور پھر دو ہزار پانچ میں اسے الگ ضلع بنا دیا گیا۔",
+       "hi": "बाद में यह हैदराबाद ज़िले का हिस्सा रहा, और फिर दो हज़ार पाँच में इसे अलग ज़िला बना दिया गया।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پھلوں کا ضلع",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"piles of mangoes in wooden crates at a farm, warm light\", \"people\": false, \"label\": \"آم\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ٹنڈو الہ یار کی سب سے مشہور فصل آم ہے۔",
+       "hi": "टंडो अल्लाह यार की सबसे मशहूर फ़सल आम है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"workers seen from far picking mangoes with long poles\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کے بڑے باغوں میں سندھڑی، دسہری اور لنگڑا جیسی قسمیں اگائی جاتی ہیں۔",
+       "hi": "यहाँ के बड़े बाग़ों में सिंधड़ी, दसहरी और लंगड़ा जैसी क़िस्में उगाई जाती हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"a large yellow sindhri mango cut open, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سندھڑی آم بڑا، لمبا اور بہت میٹھا ہوتا ہے، اور سندھ کی پہچان سمجھا جاتا ہے۔",
+       "hi": "सिंधड़ी आम बड़ा, लंबा और बहुत मीठा होता है, और सिंध की पहचान समझा जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"banana plantation with large green leaves, afternoon\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آم کے علاوہ یہاں کیلا، گنا، گندم اور کپاس بھی اگتی ہے۔",
+       "hi": "आम के अलावा यहाँ केला, गन्ना, गेहूँ और कपास भी उगती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"truck loaded with mango crates on a highway, sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آم کے موسم میں یہاں سے ٹرکوں میں بھر بھر کر آم کراچی اور ملک کے دوسرے شہروں کو جاتے ہیں۔",
+       "hi": "आम के मौसम में यहाँ से ट्रकों में भर भर कर आम कराची और मुल्क के दूसरे शहरों को जाते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ ٹنڈو الہ یار",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mango orchard at sunset with golden light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جو اللہ یار کا ٹنڈو تھا، اور آج آم کے باغوں کی خوشبو سے پہچانا جاتا ہے۔",
+       "hi": "एक शहर जो अल्लाह यार का टंडो था, और आज आम के बाग़ों की ख़ुशबू से पहचाना जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا ٹنڈو الہ یار۔",
+       "hi": "यह था टंडो अल्लाह यार।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"orchard road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

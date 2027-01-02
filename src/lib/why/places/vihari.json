@@ -1,0 +1,321 @@
+{
+ "title": "Vihari ki Sair: Kapas ka Shehar | وہاڑی کی سیر: کپاس کا شہر",
+ "title_ur": "وہاڑی کی سیر: کپاس کا شہر",
+ "thumb_ur": "وہاڑی",
+ "place": "Vihari, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Vehari (Multan-Delhi road; cotton; 2023: 210,288)",
+   "url": "https://en.wikipedia.org/wiki/Vehari"
+  },
+  {
+   "name": "Wikipedia, Vehari District (1976; Nili Bar 1925; 2023: 3,430,421)",
+   "url": "https://en.wikipedia.org/wiki/Vehari_District"
+  },
+  {
+   "name": "Vehari District Government, Our History",
+   "url": "https://vehari.punjab.gov.pk/node/67"
+  },
+  {
+   "name": "CityPopulation.de, Vehari",
+   "url": "https://citypopulation.de/en/pakistan/punjab/vehari/7340108__vehāri"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "کپاس کی سفیدی",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"vast cotton fields with white bolls, morning light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اکتوبر میں کھیت سفید ہو جاتے ہیں، جیسے زمین پر برف گری ہو۔",
+       "hi": "अक्टूबर में खेत सफ़ेद हो जाते हैं, जैसे ज़मीन पर बर्फ़ गिरी हो।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cotton bolls close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لیکن یہ برف نہیں، کپاس ہے۔ اور اس سے ایک پورے شہر کی روزی چلتی ہے۔",
+       "hi": "लेकिन यह बर्फ़ नहीं, कपास है। और इससे एक पूरे शहर की रोज़ी चलती है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a punjab city among cotton fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے وہاڑی کی سیر پر۔",
+       "hi": "आज हम चलेंगे वहाड़ी की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.04,72.35",
+       "وہاڑی",
+       "PAK",
+       "ملتان@30.20,71.47",
+       "میلسی@29.80,72.18",
+       "بورےوالا@30.07,72.68"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "وہاڑی جنوبی پنجاب میں ضلع وہاڑی کا صدر مقام ہے۔",
+       "hi": "वहाड़ी दक्षिणी पंजाब में ज़िला वहाड़ी का सदर मक़ाम है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy city bazaar, people seen from far\", \"people\": true, \"stamp\": \"210,288\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً دو لاکھ دس ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन दो लाख दस हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among cotton fields, aerial\", \"people\": false, \"stamp\": \"3,430,421\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پورے ضلع کی آبادی تقریباً چونتیس لاکھ تیس ہزار۔",
+       "hi": "और पूरे ज़िले की आबादी तक़रीबन चौंतीस लाख तीस हज़ार।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"concrete siphon over a river\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، اسی ضلع کے میلسی کی سیر ہم پہلے کر چکے ہیں۔ دریا کے نیچے نہر والا شہر۔",
+       "hi": "याद रहे, इसी ज़िले के मैलसी की सैर हम पहले कर चुके हैं। दरिया के नीचे नहर वाला शहर।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پرانی سڑک، نئی نہر",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old caravan road with trees, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "وہاڑی اس پرانی ملتان دہلی سڑک پر ہے، جو شیر شاہ سوری نے بنوائی تھی۔",
+       "hi": "वहाड़ी उस पुरानी मुल्तान दिल्ली सड़क पर है, जो शेर शाह सूरी ने बनवाई थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.04,72.35",
+       "وہاڑی",
+       "PAK",
+       "ملتان@30.20,71.47",
+       "میلسی@29.80,72.18",
+       "بورےوالا@30.07,72.68"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ علاقہ دہلی سلطنت، مغلوں اور پھر سکھ سلطنت کے زیر حکومت رہا۔",
+       "hi": "यह इलाक़ा दिल्ली सल्तनत, मुग़लों और फिर सिख सल्तनत के ज़ेर ए हुकूमत रहा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"canal through new farmland, sepia\", \"people\": false, \"stamp\": \"1925\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو پچیس میں نیلی بار کالونی کا منصوبہ شروع ہوا، اور پاکپتن نہر نے یہاں کی بنجر زمین کو کھیتوں میں بدل دیا۔",
+       "hi": "उन्नीस सौ पच्चीस में नीली बार कॉलोनी का मंसूबा शुरू हुआ, और पाकपत्तन नहर ने यहाँ की बंजर ज़मीन को खेतों में बदल दिया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.04,72.35",
+       "وہاڑی",
+       "PAK",
+       "ملتان@30.20,71.47",
+       "میلسی@29.80,72.18",
+       "بورےوالا@30.07,72.68"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو سینتالیس کے بعد بھارت سے آنے والے مسلمان مہاجرین یہاں آباد ہوئے، اور انیس سو چھہتر میں وہاڑی ملتان سے الگ ضلع بنا۔",
+       "hi": "उन्नीस सौ सैंतालीस के बाद भारत से आने वाले मुसलमान मुहाजिरीन यहाँ आबाद हुए, और उन्नीस सौ छिहत्तर में वहाड़ी मुल्तान से अलग ज़िला बना।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کپاس کا شہر",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cotton ginning factory with bales, workers seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "وہاڑی کپاس کی پروسیسنگ کے لیے جانا جاتا ہے۔",
+       "hi": "वहाड़ी कपास की प्रोसेसिंग के लिए जाना जाता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cotton bales stacked in a warehouse\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں جننگ فیکٹریوں میں کپاس سے بیج الگ کر کے گانٹھیں بنائی جاتی ہیں، جو ملک بھر کی ٹیکسٹائل ملوں کو جاتی ہیں۔",
+       "hi": "यहाँ जिनिंग फ़ैक्ट्रियों में कपास से बीज अलग कर के गाँठें बनाई जाती हैं, जो मुल्क भर की टेक्सटाइल मिलों को जाती हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green wheat field in winter\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کپاس کے بعد سردیوں میں یہی کھیت گندم سے ہرے ہو جاتے ہیں۔",
+       "hi": "कपास के बाद सर्दियों में यही खेत गेहूँ से हरे हो जाते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ وہاڑی",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cotton field at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جو نہر کے ساتھ پیدا ہوا، اور کپاس کے ساتھ بڑا ہوا۔",
+       "hi": "एक शहर जो नहर के साथ पैदा हुआ, और कपास के साथ बड़ा हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"city at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا وہاڑی۔",
+       "hi": "यह था वहाड़ी।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"canal road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

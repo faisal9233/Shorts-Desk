@@ -1,0 +1,280 @@
+{
+ "title": "Jalalabad ki Sair: Sardiyon ka Garm Shehar | جلال آباد کی سیر: سردیوں کا گرم شہر",
+ "title_ur": "جلال آباد کی سیر: سردیوں کا گرم شہر",
+ "thumb_ur": "جلال آباد",
+ "place": "Jalalabad, Afghanistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Jalalabad (Nangarhar capital; Mughal founding; named after Akbar; winter capital; crops)",
+   "url": "https://en.wikipedia.org/wiki/Jalalabad"
+  },
+  {
+   "name": "Wikipedia, Hadda (Greco-Buddhist site south of Jalalabad)",
+   "url": "https://en.wikipedia.org/wiki/Hadda,_Afghanistan"
+  },
+  {
+   "name": "Wikipedia, Kunar River (joins the Kabul River near Jalalabad)",
+   "url": "https://en.wikipedia.org/wiki/Kunar_River"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "سردیوں کا گرم شہر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"orange trees with ripe fruit in winter sunshine\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کابل میں برف پڑ رہی ہوتی ہے، اور یہاں مالٹے پک رہے ہوتے ہیں۔",
+       "hi": "काबुल में बर्फ़ पड़ रही होती है, और यहाँ माल्टे पक रहे होते हैं।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"two rivers meeting in a green valley\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو دریاؤں کے پاس بسا یہ شہر ایک مغل بادشاہ کے نام پر ہے۔",
+       "hi": "दो दरियाओं के पास बसा यह शहर एक मुग़ल बादशाह के नाम पर है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a green valley city, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے جلال آباد کی سیر پر۔",
+       "hi": "आज हम चलेंगे जलालाबाद की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.44,70.44",
+       "جلال آباد",
+       "AFG",
+       "کابل@34.53,69.17",
+       "طورخم@34.10,71.09",
+       "پشاور@34.01,71.58"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جلال آباد افغانستان کے مشرق میں صوبہ ننگرہار کا صدر مقام ہے۔",
+       "hi": "जलालाबाद अफ़ग़ानिस्तान के मशरिक़ में सूबा नंगरहार का सदर मक़ाम है।"
+      },
+      {
+       "ur": "یہ دریائے کابل اور دریائے کنڑ کے ملنے کی جگہ کے قریب ہے۔",
+       "hi": "यह दरिया-ए-काबुल और दरिया-ए-कुनड़ के मिलने की जगह के क़रीब है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"market street, people seen from behind\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آبادی کے پکے اعداد نہیں ملتے، اس لیے ہم کوئی عدد نہیں بتا رہے۔",
+       "hi": "आबादी के पक्के अदद नहीं मिलते, इसलिए हम कोई अदद नहीं बता रहे।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "اکبر کا شہر",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old mughal style garden walls, morning\", \"people\": false, \"stamp\": \"16th century\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ شہر سولہویں صدی میں مغل دور میں بسایا گیا۔",
+       "hi": "यह शहर सोलहवीं सदी में मुग़ल दौर में बसाया गया।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ornate mughal arch, close-up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کا نام بادشاہ اکبر کے نام، جلال الدین، سے لیا گیا ہے۔",
+       "hi": "इसका नाम बादशाह अकबर के नाम, जलालुद्दीन, से लिया गया है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"palm trees and gardens in soft winter light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گرم سردیوں کی وجہ سے افغان بادشاہ سردیاں یہاں گزارا کرتے تھے۔",
+       "hi": "गर्म सर्दियों की वजह से अफ़ग़ान बादशाह सर्दियाँ यहाँ गुज़ारा करते थे।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ہڈہ",
+   "mood": "suspense",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient stupa ruins on a dry hillside\", \"people\": false, \"label\": \"Hadda\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر کے جنوب میں ہڈہ ہے، جہاں قدیم بدھ خانقاہوں کے کھنڈر ملے۔",
+       "hi": "शहर के दक्षिण में हड्डा है, जहाँ क़दीम बुद्ध ख़ानक़ाहों के खंडहर मिले।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"weathered stone sculpture heads in a museum, close-up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں سے ملنے والے مجسموں میں یونانی اور ہندوستانی فن ایک ساتھ نظر آتا ہے، بالکل ٹیکسلا کی طرح۔",
+       "hi": "यहाँ से मिलने वाले मुजस्समों में यूनानी और हिंदुस्तानी फ़न एक साथ नज़र आता है, बिल्कुल टैक्सिला की तरह।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "طورخم کا راستہ",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.44,70.44",
+       "جلال آباد",
+       "AFG",
+       "کابل@34.53,69.17",
+       "طورخم@34.10,71.09",
+       "پشاور@34.01,71.58"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جلال آباد سے طورخم اور پھر درہ خیبر کے راستے پشاور، یہ صدیوں پرانا راستہ ہے۔",
+       "hi": "जलालाबाद से तोरख़म और फिर दर्रा-ए-ख़ैबर के रास्ते पेशावर, यह सदियों पुराना रास्ता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"sugarcane fields beside a river, farmers seen from a distance\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کے کھیتوں میں گنا، مالٹے اور چاول اگائے جاتے ہیں۔",
+       "hi": "इसके खेतों में गन्ना, माल्टे और चावल उगाए जाते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ جلال آباد",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"river valley at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو دریا، مالٹوں کے باغ، اور سردیوں کی دھوپ۔",
+       "hi": "दो दरिया, माल्टों के बाग़, और सर्दियों की धूप।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"valley city at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا جلال آباد۔",
+       "hi": "यह था जलालाबाद।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

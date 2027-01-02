@@ -1,0 +1,279 @@
+{
+ "title": "Kahror Pakka ki Sair: Garm Maidan ka Qasba | کہروڑ پکا کی سیر: گرم میدان کا قصبہ",
+ "title_ur": "کہروڑ پکا کی سیر: گرم میدان کا قصبہ",
+ "thumb_ur": "کہروڑ پکا",
+ "place": "Kahror Pakka, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "CityPopulation.de, Kahror Pacca town (2017–2023)",
+   "url": "https://www.citypopulation.de/en/pakistan/punjab/lodhran/7180204__kahror_pacca"
+  },
+  {
+   "name": "Wikipedia, Kahror Pacca Tehsil (2023: 547,761; 23 UCs; climate)",
+   "url": "https://en.wikipedia.org/wiki/Kahror_Pacca_Tehsil"
+  },
+  {
+   "name": "Wikipedia, Lodhran District",
+   "url": "https://en.wikipedia.org/wiki/Lodhran_District"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "گرم میدان کا قصبہ",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cotton fields under a hot sun, heat haze, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جنوبی پنجاب کی تپتی دوپہر۔ کپاس کے کھیت، اور دور تک پھیلا ہوا ہموار میدان۔",
+       "hi": "दक्षिणी पंजाब की तपती दोपहर। कपास के खेत, और दूर तक फैला हुआ हमवार मैदान।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dusty road under bright sun\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گرمیوں میں یہاں بہت گرمی اور خشکی ہوتی ہے، اور سردیوں میں ٹھنڈک۔",
+       "hi": "गर्मियों में यहाँ बहुत गर्मी और ख़ुश्की होती है, और सर्दियों में ठंडक।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town among cotton fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے کہروڑ پکا کی سیر پر۔",
+       "hi": "आज हम चलेंगे कहरोड़ पक्का की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "29.62,71.92",
+       "کہروڑ پکا",
+       "PAK",
+       "لودھراں@29.54,71.63",
+       "دنیاپور@29.80,71.74",
+       "میلسی@29.80,72.18"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہروڑ پکا پنجاب کے ضلع لودھراں کی ایک تحصیل اور شہر ہے، لودھراں سے تقریباً چھبیس ستائیس کلومیٹر مشرق میں۔",
+       "hi": "कहरोड़ पक्का पंजाब के ज़िले लोधराँ की एक तहसील और शहर है, लोधराँ से तक़रीबन छब्बीस सत्ताईस किलोमीटर मशरिक़ में।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"98,325\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً اٹھانوے ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन अट्ठानवे हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "29.62,71.92",
+       "کہروڑ پکا",
+       "PAK",
+       "لودھراں@29.54,71.63",
+       "دنیاپور@29.80,71.74",
+       "میلسی@29.80,72.18"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سترہ میں یہ تقریباً بیاسی ہزار تھی۔",
+       "hi": "दो हज़ार सत्रह में यह तक़रीबन बयासी हज़ार थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among fields, aerial\", \"people\": false, \"stamp\": \"547,761\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پوری تحصیل کی آبادی تقریباً پانچ لاکھ اڑتالیس ہزار ہے، جس میں سے تقریباً چار لاکھ انیس ہزار دیہات میں رہتے ہیں۔",
+       "hi": "और पूरी तहसील की आबादी तक़रीबन पाँच लाख अड़तालीस हज़ार है, जिसमें से तक़रीबन चार लाख उन्नीस हज़ार देहात में रहते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "گاؤں کا علاقہ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"farmers seen from far working in a cotton field\", \"people\": true, \"stamp\": \"23 UCs\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تحصیل میں تئیس یونین کونسلیں ہیں، اور زیادہ تر لوگ کھیتی باڑی سے جڑے ہیں۔",
+       "hi": "तहसील में तेईस यूनियन काउंसिलें हैं, और ज़्यादा तर लोग खेती बाड़ी से जुड़े हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "29.62,71.92",
+       "کہروڑ پکا",
+       "PAK",
+       "لودھراں@29.54,71.63",
+       "دنیاپور@29.80,71.74",
+       "میلسی@29.80,72.18"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو اٹھانوے میں تحصیل کی آبادی تقریباً تین لاکھ باسٹھ ہزار تھی۔",
+       "hi": "उन्नीस सौ अट्ठानवे में तहसील की आबादी तक़रीबन तीन लाख बासठ हज़ार थी।"
+      },
+      {
+       "ur": "یاد رہے، لودھراں کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, लोधराँ की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کپاس اور گندم",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cotton bales at a market, people seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کی بڑی فصلیں کپاس اور گندم ہیں، اور شہر ان کی منڈی ہے۔",
+       "hi": "यहाँ की बड़ी फ़सलें कपास और गेहूँ हैं, और शहर इनकी मंडी है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tractor trolleys loaded with cotton on a road\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "فصل کے موسم میں ٹرالیوں کی قطاریں منڈی کی طرف آتی ہیں۔",
+       "hi": "फ़सल के मौसम में ट्रॉलियों की क़तारें मंडी की तरफ़ आती हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ کہروڑ پکا",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cotton field at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک قصبہ جو گرم دھوپ میں سفید کپاس اگاتا ہے۔",
+       "hi": "एक क़स्बा जो गर्म धूप में सफ़ेद कपास उगाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا کہروڑ پکا۔",
+       "hi": "यह था कहरोड़ पक्का।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

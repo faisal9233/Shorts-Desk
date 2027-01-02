@@ -52,7 +52,7 @@ describe("daily video target and reset", () => {
     writeFileSync(outside, "leave");
     const store = ShortsStore.open(join(root, "desk.sqlite"), "test-secret-value");
     stores.push(store);
-    const created = store.createChannel({ name: "Everyday Why", niche: "science", dailyTarget: 3 });
+    const created = store.createChannel({ name: "Dunya Ki Sair", niche: "science", dailyTarget: 3 });
     if (!created.ok) throw new Error(created.reason);
     store.setConnection(created.channel.id, "connected", "UC-everyday-why");
     store.saveToken(created.channel.id, { accessToken: "access-token-value", refreshToken: "refresh-token-value", expiry: "2026-12-03T00:00:00.000Z", scope: "youtube" });
@@ -133,7 +133,7 @@ function openStore() {
   const dir = mkdtempSync(join(tmpdir(), "shorts-target-"));
   const store = ShortsStore.open(join(dir, "desk.sqlite"), "test-secret-value");
   stores.push(store);
-  const created = store.createChannel({ name: "Everyday Why", niche: "science", dailyTarget: 3 });
+  const created = store.createChannel({ name: "Dunya Ki Sair", niche: "science", dailyTarget: 3 });
   if (!created.ok) throw new Error(created.reason);
   return { store, channel: created.channel };
 }

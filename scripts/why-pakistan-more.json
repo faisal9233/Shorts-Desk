@@ -1,0 +1,1790 @@
+[
+{
+"name": "Arifwala",
+"lat": 30.291,
+"lon": 73.066,
+"pop": 854462
+},
+{
+"name": "Muzaffarabad",
+"lat": 34.37,
+"lon": 73.471,
+"pop": 725000
+},
+{
+"name": "Battagram",
+"lat": 34.677,
+"lon": 73.023,
+"pop": 700000
+},
+{
+"name": "Chunian",
+"lat": 30.966,
+"lon": 73.979,
+"pop": 634236
+},
+{
+"name": "Sahiwal (Sargodha)",
+"lat": 31.974,
+"lon": 72.331,
+"pop": 538344
+},
+{
+"name": "Jalalpur Pirwala",
+"lat": 29.505,
+"lon": 71.222,
+"pop": 500000
+},
+{
+"name": "Pindi Bhattian",
+"lat": 31.898,
+"lon": 73.273,
+"pop": 493222
+},
+{
+"name": "Tando Bago",
+"lat": 24.789,
+"lon": 68.965,
+"pop": 426535
+},
+{
+"name": "Tando Allahyar",
+"lat": 25.46,
+"lon": 68.717,
+"pop": 421923
+},
+{
+"name": "Wah Cantt",
+"lat": 33.771,
+"lon": 72.751,
+"pop": 400733
+},
+{
+"name": "Chak Jhumra",
+"lat": 31.568,
+"lon": 73.183,
+"pop": 385169
+},
+{
+"name": "Bhawana",
+"lat": 31.569,
+"lon": 72.649,
+"pop": 373841
+},
+{
+"name": "Burewala",
+"lat": 30.167,
+"lon": 72.65,
+"pop": 361664
+},
+{
+"name": "Sinjhoro",
+"lat": 26.03,
+"lon": 68.809,
+"pop": 354709
+},
+{
+"name": "Hafizabad",
+"lat": 32.071,
+"lon": 73.688,
+"pop": 318621
+},
+{
+"name": "Kamoke",
+"lat": 31.975,
+"lon": 74.223,
+"pop": 292023
+},
+{
+"name": "Skardu",
+"lat": 35.298,
+"lon": 75.634,
+"pop": 260000
+},
+{
+"name": "Muridke",
+"lat": 31.803,
+"lon": 74.258,
+"pop": 254291
+},
+{
+"name": "Shahkot",
+"lat": 31.571,
+"lon": 73.485,
+"pop": 244868
+},
+{
+"name": "Bahawalnagar",
+"lat": 29.998,
+"lon": 73.253,
+"pop": 241873
+},
+{
+"name": "Kunri",
+"lat": 25.179,
+"lon": 69.566,
+"pop": 237063
+},
+{
+"name": "Muzaffargarh",
+"lat": 30.073,
+"lon": 71.194,
+"pop": 235541
+},
+{
+"name": "Digri",
+"lat": 25.157,
+"lon": 69.111,
+"pop": 234578
+},
+{
+"name": "Jacobabad",
+"lat": 28.282,
+"lon": 68.438,
+"pop": 219315
+},
+{
+"name": "Khuzdar",
+"lat": 27.812,
+"lon": 66.611,
+"pop": 218112
+},
+{
+"name": "Gojra",
+"lat": 31.149,
+"lon": 72.683,
+"pop": 214000
+},
+{
+"name": "Shikarpur",
+"lat": 27.956,
+"lon": 68.638,
+"pop": 204938
+},
+{
+"name": "Dadu",
+"lat": 26.73,
+"lon": 67.777,
+"pop": 201017
+},
+{
+"name": "Talhar",
+"lat": 24.885,
+"lon": 68.814,
+"pop": 200014
+},
+{
+"name": "Qadirpur Ran",
+"lat": 30.292,
+"lon": 71.672,
+"pop": 200000
+},
+{
+"name": "Dajal",
+"lat": 29.558,
+"lon": 70.376,
+"pop": 200000
+},
+{
+"name": "Ahmadpur East",
+"lat": 29.143,
+"lon": 71.258,
+"pop": 196718
+},
+{
+"name": "Hub",
+"lat": 25.026,
+"lon": 66.885,
+"pop": 195661
+},
+{
+"name": "Dhirkot",
+"lat": 34.039,
+"lon": 73.577,
+"pop": 195000
+},
+{
+"name": "Garhi Khairo",
+"lat": 28.057,
+"lon": 67.979,
+"pop": 193297
+},
+{
+"name": "Khairpur",
+"lat": 27.529,
+"lon": 68.759,
+"pop": 191044
+},
+{
+"name": "Jhelum",
+"lat": 32.934,
+"lon": 73.731,
+"pop": 190425
+},
+{
+"name": "Tando Adam",
+"lat": 25.768,
+"lon": 68.662,
+"pop": 174291
+},
+{
+"name": "Hasilpur",
+"lat": 29.692,
+"lon": 72.546,
+"pop": 168146
+},
+{
+"name": "Kamalia",
+"lat": 30.727,
+"lon": 72.646,
+"pop": 166617
+},
+{
+"name": "Jampur",
+"lat": 29.642,
+"lon": 70.595,
+"pop": 155243
+},
+{
+"name": "Wazirabad",
+"lat": 32.443,
+"lon": 74.12,
+"pop": 152624
+},
+{
+"name": "Layyah",
+"lat": 30.961,
+"lon": 70.939,
+"pop": 151274
+},
+{
+"name": "Shujaabad",
+"lat": 29.881,
+"lon": 71.293,
+"pop": 151115
+},
+{
+"name": "Eminabad",
+"lat": 32.042,
+"lon": 74.26,
+"pop": 150646
+},
+{
+"name": "Jaranwala",
+"lat": 31.333,
+"lon": 73.419,
+"pop": 150380
+},
+{
+"name": "Tordher",
+"lat": 33.99,
+"lon": 72.286,
+"pop": 150000
+},
+{
+"name": "Chishtian",
+"lat": 29.797,
+"lon": 72.858,
+"pop": 149939
+},
+{
+"name": "Harunabad",
+"lat": 29.612,
+"lon": 73.138,
+"pop": 149679
+},
+{
+"name": "Jalalpur Jattan",
+"lat": 32.641,
+"lon": 74.206,
+"pop": 146743
+},
+{
+"name": "Umarkot",
+"lat": 25.363,
+"lon": 69.742,
+"pop": 144558
+},
+{
+"name": "Lodhran",
+"lat": 29.534,
+"lon": 71.632,
+"pop": 144512
+},
+{
+"name": "Moro",
+"lat": 26.663,
+"lon": 68.0,
+"pop": 142685
+},
+{
+"name": "Khanpur",
+"lat": 28.647,
+"lon": 70.657,
+"pop": 142426
+},
+{
+"name": "Attock",
+"lat": 33.767,
+"lon": 72.36,
+"pop": 141945
+},
+{
+"name": "Manjhand",
+"lat": 25.908,
+"lon": 68.237,
+"pop": 140766
+},
+{
+"name": "Mian Channun",
+"lat": 30.441,
+"lon": 72.357,
+"pop": 140112
+},
+{
+"name": "Bhakkar",
+"lat": 31.627,
+"lon": 71.065,
+"pop": 131658
+},
+{
+"name": "Narowal",
+"lat": 32.102,
+"lon": 74.873,
+"pop": 130692
+},
+{
+"name": "Nankana Sahib",
+"lat": 31.45,
+"lon": 73.707,
+"pop": 130041
+},
+{
+"name": "Mandi Bahauddin",
+"lat": 32.587,
+"lon": 73.491,
+"pop": 129733
+},
+{
+"name": "Mianwali",
+"lat": 32.578,
+"lon": 71.528,
+"pop": 129500
+},
+{
+"name": "Daur",
+"lat": 26.455,
+"lon": 68.318,
+"pop": 128958
+},
+{
+"name": "Daska",
+"lat": 32.324,
+"lon": 74.35,
+"pop": 126924
+},
+{
+"name": "Shakargarh",
+"lat": 32.264,
+"lon": 75.16,
+"pop": 126742
+},
+{
+"name": "Mailsi",
+"lat": 29.801,
+"lon": 72.174,
+"pop": 125431
+},
+{
+"name": "Dokri",
+"lat": 27.374,
+"lon": 68.097,
+"pop": 125000
+},
+{
+"name": "Mirpur (AJK)",
+"lat": 33.148,
+"lon": 73.752,
+"pop": 124352
+},
+{
+"name": "Toba Tek Singh",
+"lat": 30.971,
+"lon": 72.483,
+"pop": 123102
+},
+{
+"name": "Haveli Lakha",
+"lat": 30.451,
+"lon": 73.694,
+"pop": 122389
+},
+{
+"name": "Shahdad Kot",
+"lat": 27.847,
+"lon": 67.907,
+"pop": 120687
+},
+{
+"name": "Charsadda",
+"lat": 34.148,
+"lon": 71.741,
+"pop": 120170
+},
+{
+"name": "Ghotki",
+"lat": 28.004,
+"lon": 69.316,
+"pop": 119879
+},
+{
+"name": "Sambrial",
+"lat": 32.478,
+"lon": 74.353,
+"pop": 119571
+},
+{
+"name": "Badin",
+"lat": 24.656,
+"lon": 68.837,
+"pop": 117455
+},
+{
+"name": "Taunsa",
+"lat": 30.704,
+"lon": 70.651,
+"pop": 115704
+},
+{
+"name": "Phool Nagar",
+"lat": 31.202,
+"lon": 73.949,
+"pop": 114530
+},
+{
+"name": "Tando Muhammad Khan",
+"lat": 25.124,
+"lon": 68.537,
+"pop": 114406
+},
+{
+"name": "Pattoki",
+"lat": 31.02,
+"lon": 73.853,
+"pop": 113735
+},
+{
+"name": "Shahdadpur",
+"lat": 25.925,
+"lon": 68.623,
+"pop": 113342
+},
+{
+"name": "Jauharabad",
+"lat": 32.29,
+"lon": 72.282,
+"pop": 113188
+},
+{
+"name": "Vihari",
+"lat": 30.044,
+"lon": 72.356,
+"pop": 112840
+},
+{
+"name": "Chichawatni",
+"lat": 30.53,
+"lon": 72.692,
+"pop": 112191
+},
+{
+"name": "Dera Murad Jamali",
+"lat": 28.547,
+"lon": 68.223,
+"pop": 106952
+},
+{
+"name": "Kot Addu",
+"lat": 30.469,
+"lon": 70.967,
+"pop": 104217
+},
+{
+"name": "Sangla Hill",
+"lat": 31.717,
+"lon": 73.383,
+"pop": 103709
+},
+{
+"name": "Kharian",
+"lat": 32.816,
+"lon": 73.887,
+"pop": 103036
+},
+{
+"name": "Khushab",
+"lat": 32.297,
+"lon": 72.353,
+"pop": 102793
+},
+{
+"name": "Pasrur",
+"lat": 32.263,
+"lon": 74.663,
+"pop": 102717
+},
+{
+"name": "Pano Aqil",
+"lat": 27.856,
+"lon": 69.111,
+"pop": 102701
+},
+{
+"name": "Shabqadar",
+"lat": 34.216,
+"lon": 71.555,
+"pop": 102340
+},
+{
+"name": "Kot Radha Kishan",
+"lat": 31.171,
+"lon": 74.101,
+"pop": 102057
+},
+{
+"name": "Chakwal",
+"lat": 32.933,
+"lon": 72.854,
+"pop": 101200
+},
+{
+"name": "Renala Khurd",
+"lat": 30.879,
+"lon": 73.599,
+"pop": 100054
+},
+{
+"name": "Raja Jang",
+"lat": 31.221,
+"lon": 74.255,
+"pop": 100000
+},
+{
+"name": "Dipalpur",
+"lat": 30.67,
+"lon": 73.653,
+"pop": 99858
+},
+{
+"name": "Qubo Saeed Khan",
+"lat": 27.874,
+"lon": 67.709,
+"pop": 99308
+},
+{
+"name": "Kandhkot",
+"lat": 28.246,
+"lon": 69.18,
+"pop": 99155
+},
+{
+"name": "Swabi",
+"lat": 34.12,
+"lon": 72.47,
+"pop": 97363
+},
+{
+"name": "Dijkot",
+"lat": 31.217,
+"lon": 72.996,
+"pop": 96934
+},
+{
+"name": "Khurarianwala",
+"lat": 31.499,
+"lon": 73.268,
+"pop": 96743
+},
+{
+"name": "Gambat",
+"lat": 27.352,
+"lon": 68.522,
+"pop": 93884
+},
+{
+"name": "Kabirwala",
+"lat": 30.405,
+"lon": 71.863,
+"pop": 91932
+},
+{
+"name": "Kunjah",
+"lat": 32.53,
+"lon": 73.975,
+"pop": 90905
+},
+{
+"name": "Daharki",
+"lat": 28.054,
+"lon": 69.702,
+"pop": 90177
+},
+{
+"name": "Dinga",
+"lat": 32.641,
+"lon": 73.72,
+"pop": 89922
+},
+{
+"name": "Thul",
+"lat": 28.24,
+"lon": 68.775,
+"pop": 88554
+},
+{
+"name": "Nowshera",
+"lat": 34.019,
+"lon": 71.974,
+"pop": 88003
+},
+{
+"name": "Fort Abbas",
+"lat": 29.193,
+"lon": 72.855,
+"pop": 83192
+},
+{
+"name": "Ratodero",
+"lat": 27.802,
+"lon": 68.289,
+"pop": 81935
+},
+{
+"name": "Fatehjang",
+"lat": 33.565,
+"lon": 72.643,
+"pop": 81321
+},
+{
+"name": "Alahabad",
+"lat": 30.877,
+"lon": 74.055,
+"pop": 80084
+},
+{
+"name": "Khewra",
+"lat": 32.649,
+"lon": 73.011,
+"pop": 80000
+},
+{
+"name": "Talagang",
+"lat": 32.928,
+"lon": 72.416,
+"pop": 79431
+},
+{
+"name": "Kahna Nau",
+"lat": 31.367,
+"lon": 74.369,
+"pop": 79301
+},
+{
+"name": "Kambar",
+"lat": 27.588,
+"lon": 68.001,
+"pop": 77481
+},
+{
+"name": "Zahir Pir",
+"lat": 28.813,
+"lon": 70.523,
+"pop": 76979
+},
+{
+"name": "Hujra Shah Muqim",
+"lat": 30.742,
+"lon": 73.823,
+"pop": 76462
+},
+{
+"name": "Paharpur",
+"lat": 32.105,
+"lon": 70.971,
+"pop": 76027
+},
+{
+"name": "Topi",
+"lat": 34.07,
+"lon": 72.621,
+"pop": 74867
+},
+{
+"name": "Bhalwal",
+"lat": 32.266,
+"lon": 72.898,
+"pop": 74744
+},
+{
+"name": "Mirpur Mathelo",
+"lat": 28.021,
+"lon": 69.549,
+"pop": 74651
+},
+{
+"name": "Batkhela",
+"lat": 34.618,
+"lon": 71.972,
+"pop": 73525
+},
+{
+"name": "Sakrand",
+"lat": 26.138,
+"lon": 68.274,
+"pop": 72040
+},
+{
+"name": "Tando Jam",
+"lat": 25.428,
+"lon": 68.529,
+"pop": 71760
+},
+{
+"name": "Hala",
+"lat": 25.815,
+"lon": 68.422,
+"pop": 71094
+},
+{
+"name": "Kahror Pakka",
+"lat": 29.624,
+"lon": 71.914,
+"pop": 69743
+},
+{
+"name": "Gujar Khan",
+"lat": 33.254,
+"lon": 73.304,
+"pop": 69374
+},
+{
+"name": "Chuhar Kana",
+"lat": 31.75,
+"lon": 73.8,
+"pop": 69321
+},
+{
+"name": "Darya Khan",
+"lat": 31.784,
+"lon": 71.102,
+"pop": 68622
+},
+{
+"name": "Minchinabad",
+"lat": 30.164,
+"lon": 73.569,
+"pop": 67164
+},
+{
+"name": "Basirpur",
+"lat": 30.578,
+"lon": 73.839,
+"pop": 65541
+},
+{
+"name": "Lala Musa",
+"lat": 32.701,
+"lon": 73.957,
+"pop": 65197
+},
+{
+"name": "Usta Muhammad",
+"lat": 28.177,
+"lon": 68.044,
+"pop": 64632
+},
+{
+"name": "Sibi",
+"lat": 29.543,
+"lon": 67.877,
+"pop": 64069
+},
+{
+"name": "Pindi Gheb",
+"lat": 33.241,
+"lon": 72.265,
+"pop": 63810
+},
+{
+"name": "Phalia",
+"lat": 32.431,
+"lon": 73.579,
+"pop": 62453
+},
+{
+"name": "Sanghar",
+"lat": 26.047,
+"lon": 68.949,
+"pop": 62033
+},
+{
+"name": "Faqirwali",
+"lat": 29.468,
+"lon": 73.035,
+"pop": 61586
+},
+{
+"name": "Yazman",
+"lat": 29.121,
+"lon": 71.745,
+"pop": 60738
+},
+{
+"name": "Faruka",
+"lat": 31.886,
+"lon": 72.414,
+"pop": 60000
+},
+{
+"name": "Chitral",
+"lat": 35.852,
+"lon": 71.786,
+"pop": 57157
+},
+{
+"name": "Jahangira",
+"lat": 33.964,
+"lon": 72.221,
+"pop": 57011
+},
+{
+"name": "Haripur",
+"lat": 33.998,
+"lon": 72.935,
+"pop": 56977
+},
+{
+"name": "Jamrud",
+"lat": 34.002,
+"lon": 71.38,
+"pop": 56642
+},
+{
+"name": "Sharifabad",
+"lat": 33.434,
+"lon": 73.363,
+"pop": 55027
+},
+{
+"name": "Dullewala",
+"lat": 31.834,
+"lon": 71.436,
+"pop": 54277
+},
+{
+"name": "Pir Jo Goth",
+"lat": 27.592,
+"lon": 68.618,
+"pop": 54266
+},
+{
+"name": "Pabbi",
+"lat": 34.01,
+"lon": 71.794,
+"pop": 52701
+},
+{
+"name": "Lalian",
+"lat": 31.825,
+"lon": 72.801,
+"pop": 52542
+},
+{
+"name": "Qabula",
+"lat": 30.178,
+"lon": 73.065,
+"pop": 52495
+},
+{
+"name": "Pir Mahal",
+"lat": 30.767,
+"lon": 72.435,
+"pop": 52476
+},
+{
+"name": "Mithi",
+"lat": 24.737,
+"lon": 69.797,
+"pop": 52376
+},
+{
+"name": "Kot Mumin",
+"lat": 32.188,
+"lon": 73.03,
+"pop": 51021
+},
+{
+"name": "Ubauro",
+"lat": 28.164,
+"lon": 69.731,
+"pop": 50981
+},
+{
+"name": "Rajanpur",
+"lat": 29.104,
+"lon": 70.33,
+"pop": 50682
+},
+{
+"name": "Matli",
+"lat": 25.043,
+"lon": 68.656,
+"pop": 50398
+},
+{
+"name": "Jahanian",
+"lat": 30.039,
+"lon": 71.817,
+"pop": 50318
+},
+{
+"name": "Rawalakot",
+"lat": 33.858,
+"lon": 73.76,
+"pop": 50000
+},
+{
+"name": "Buni",
+"lat": 36.273,
+"lon": 72.259,
+"pop": 50000
+},
+{
+"name": "Hadali",
+"lat": 32.64,
+"lon": 74.569,
+"pop": 49663
+},
+{
+"name": "Sillanwali",
+"lat": 31.825,
+"lon": 72.541,
+"pop": 49311
+},
+{
+"name": "Nushki",
+"lat": 29.552,
+"lon": 66.023,
+"pop": 48572
+},
+{
+"name": "Jatoi",
+"lat": 29.518,
+"lon": 70.845,
+"pop": 47144
+},
+{
+"name": "Kotli",
+"lat": 33.518,
+"lon": 73.902,
+"pop": 46907
+},
+{
+"name": "Mustafabad",
+"lat": 30.892,
+"lon": 73.499,
+"pop": 45795
+},
+{
+"name": "Kamra",
+"lat": 33.855,
+"lon": 72.394,
+"pop": 45738
+},
+{
+"name": "Kanganpur",
+"lat": 30.765,
+"lon": 74.123,
+"pop": 45000
+},
+{
+"name": "Mach",
+"lat": 29.864,
+"lon": 67.33,
+"pop": 44542
+},
+{
+"name": "Kandiaro",
+"lat": 27.059,
+"lon": 68.21,
+"pop": 44382
+},
+{
+"name": "Thatta",
+"lat": 24.747,
+"lon": 67.924,
+"pop": 44302
+},
+{
+"name": "Fatehpur",
+"lat": 31.178,
+"lon": 71.205,
+"pop": 44084
+},
+{
+"name": "Pasni",
+"lat": 25.263,
+"lon": 63.469,
+"pop": 43494
+},
+{
+"name": "Sukheke Mandi",
+"lat": 31.865,
+"lon": 73.509,
+"pop": 42626
+},
+{
+"name": "Dunyapur",
+"lat": 29.803,
+"lon": 71.743,
+"pop": 41575
+},
+{
+"name": "Sehwan",
+"lat": 26.425,
+"lon": 67.861,
+"pop": 41150
+},
+{
+"name": "Washuk",
+"lat": 27.727,
+"lon": 64.81,
+"pop": 41107
+},
+{
+"name": "Naushahra Virkan",
+"lat": 31.963,
+"lon": 73.971,
+"pop": 40853
+},
+{
+"name": "Choa Saidan Shah",
+"lat": 32.72,
+"lon": 72.986,
+"pop": 40000
+},
+{
+"name": "Khalabat",
+"lat": 34.06,
+"lon": 72.89,
+"pop": 39148
+},
+{
+"name": "Kamar Mushani",
+"lat": 32.843,
+"lon": 71.362,
+"pop": 39013
+},
+{
+"name": "New Badah",
+"lat": 27.342,
+"lon": 68.032,
+"pop": 38855
+},
+{
+"name": "Tank",
+"lat": 32.217,
+"lon": 70.383,
+"pop": 38488
+},
+{
+"name": "Tandlianwala",
+"lat": 31.034,
+"lon": 73.133,
+"pop": 38285
+},
+{
+"name": "Chak Azam Sahu",
+"lat": 30.752,
+"lon": 73.028,
+"pop": 38216
+},
+{
+"name": "Loralai",
+"lat": 30.371,
+"lon": 68.598,
+"pop": 37787
+},
+{
+"name": "Havelian",
+"lat": 34.053,
+"lon": 73.16,
+"pop": 37509
+},
+{
+"name": "Lakki Marwat",
+"lat": 32.607,
+"lon": 70.912,
+"pop": 36391
+},
+{
+"name": "Hangu",
+"lat": 33.532,
+"lon": 71.059,
+"pop": 36150
+},
+{
+"name": "Tangi",
+"lat": 34.301,
+"lon": 71.652,
+"pop": 35659
+},
+{
+"name": "Mehrabpur",
+"lat": 28.108,
+"lon": 68.026,
+"pop": 35263
+},
+{
+"name": "Malakwal",
+"lat": 32.555,
+"lon": 73.212,
+"pop": 35000
+},
+{
+"name": "Khangah Dogran",
+"lat": 31.833,
+"lon": 73.622,
+"pop": 34949
+},
+{
+"name": "Narang Mandi",
+"lat": 31.904,
+"lon": 74.516,
+"pop": 34778
+},
+{
+"name": "Ranipur",
+"lat": 27.287,
+"lon": 68.506,
+"pop": 34337
+},
+{
+"name": "Zaida",
+"lat": 34.059,
+"lon": 72.467,
+"pop": 34200
+},
+{
+"name": "Kashmor",
+"lat": 28.433,
+"lon": 69.584,
+"pop": 33732
+},
+{
+"name": "Alipur",
+"lat": 29.382,
+"lon": 70.911,
+"pop": 33601
+},
+{
+"name": "Bagh",
+"lat": 33.981,
+"lon": 73.776,
+"pop": 33548
+},
+{
+"name": "Naudero",
+"lat": 27.667,
+"lon": 68.361,
+"pop": 33455
+},
+{
+"name": "Setharja",
+"lat": 27.213,
+"lon": 68.469,
+"pop": 32651
+},
+{
+"name": "Mamu Kanjan",
+"lat": 30.83,
+"lon": 72.799,
+"pop": 31914
+},
+{
+"name": "Sharqpur Sharif",
+"lat": 31.461,
+"lon": 74.101,
+"pop": 31855
+},
+{
+"name": "Bhera",
+"lat": 32.482,
+"lon": 72.909,
+"pop": 31781
+},
+{
+"name": "Dursh Khela",
+"lat": 35.0,
+"lon": 72.452,
+"pop": 31732
+},
+{
+"name": "Khairpur Tamewah",
+"lat": 29.581,
+"lon": 72.238,
+"pop": 30967
+},
+{
+"name": "Kharan",
+"lat": 28.585,
+"lon": 65.415,
+"pop": 30841
+},
+{
+"name": "Nok Kundi",
+"lat": 28.827,
+"lon": 62.75,
+"pop": 30621
+},
+{
+"name": "Mehar",
+"lat": 27.18,
+"lon": 67.821,
+"pop": 30429
+},
+{
+"name": "Khairpur Nathan Shah",
+"lat": 27.091,
+"lon": 67.735,
+"pop": 30286
+},
+{
+"name": "Pind Dadan Khan",
+"lat": 32.587,
+"lon": 73.045,
+"pop": 29935
+},
+{
+"name": "Dir",
+"lat": 35.207,
+"lon": 71.877,
+"pop": 29869
+},
+{
+"name": "Ghauspur",
+"lat": 28.139,
+"lon": 69.082,
+"pop": 29767
+},
+{
+"name": "Akora Khattak",
+"lat": 34.003,
+"lon": 72.126,
+"pop": 29750
+},
+{
+"name": "Kallur Kot",
+"lat": 32.155,
+"lon": 71.266,
+"pop": 29578
+},
+{
+"name": "Bela",
+"lat": 26.227,
+"lon": 66.312,
+"pop": 29380
+},
+{
+"name": "Thal",
+"lat": 35.478,
+"lon": 72.244,
+"pop": 29331
+},
+{
+"name": "Garh Maharaja",
+"lat": 30.834,
+"lon": 71.905,
+"pop": 29153
+},
+{
+"name": "Jahanian Shah",
+"lat": 31.805,
+"lon": 72.277,
+"pop": 29095
+},
+{
+"name": "Mastung",
+"lat": 29.8,
+"lon": 66.846,
+"pop": 29082
+},
+{
+"name": "Manhala",
+"lat": 31.533,
+"lon": 74.55,
+"pop": 29000
+},
+{
+"name": "Hajira",
+"lat": 33.774,
+"lon": 73.894,
+"pop": 28953
+},
+{
+"name": "Mananwala",
+"lat": 31.588,
+"lon": 73.689,
+"pop": 28432
+},
+{
+"name": "Fazilpur",
+"lat": 32.176,
+"lon": 75.066,
+"pop": 28213
+},
+{
+"name": "Talamba",
+"lat": 30.527,
+"lon": 72.241,
+"pop": 28151
+},
+{
+"name": "Jhawarian",
+"lat": 32.362,
+"lon": 72.623,
+"pop": 27893
+},
+{
+"name": "Nasirabad",
+"lat": 27.381,
+"lon": 67.916,
+"pop": 27809
+},
+{
+"name": "Bhimber",
+"lat": 32.975,
+"lon": 74.078,
+"pop": 27636
+},
+{
+"name": "Sita Road",
+"lat": 27.033,
+"lon": 67.85,
+"pop": 27587
+},
+{
+"name": "Jaglot",
+"lat": 35.688,
+"lon": 74.624,
+"pop": 27000
+},
+{
+"name": "Chawinda",
+"lat": 32.344,
+"lon": 74.705,
+"pop": 26906
+},
+{
+"name": "Kalat",
+"lat": 29.027,
+"lon": 66.594,
+"pop": 26701
+},
+{
+"name": "Daud Khel",
+"lat": 32.875,
+"lon": 71.571,
+"pop": 26395
+},
+{
+"name": "Mitha Tiwana",
+"lat": 32.245,
+"lon": 72.106,
+"pop": 26390
+},
+{
+"name": "Hazro",
+"lat": 33.91,
+"lon": 72.492,
+"pop": 26309
+},
+{
+"name": "Dunga Bunga",
+"lat": 29.75,
+"lon": 73.243,
+"pop": 25893
+},
+{
+"name": "Karor",
+"lat": 31.225,
+"lon": 70.952,
+"pop": 25634
+},
+{
+"name": "Kot Diji",
+"lat": 27.342,
+"lon": 68.708,
+"pop": 25616
+},
+{
+"name": "Jiwani",
+"lat": 25.049,
+"lon": 61.746,
+"pop": 25332
+},
+{
+"name": "Murree",
+"lat": 33.908,
+"lon": 73.39,
+"pop": 25186
+},
+{
+"name": "Mian Sahib",
+"lat": 28.153,
+"lon": 68.642,
+"pop": 25000
+},
+{
+"name": "Ahmadpur Sial",
+"lat": 30.678,
+"lon": 71.743,
+"pop": 24889
+},
+{
+"name": "Kulachi",
+"lat": 31.931,
+"lon": 70.46,
+"pop": 24481
+},
+{
+"name": "Pishin",
+"lat": 30.582,
+"lon": 66.994,
+"pop": 24239
+},
+{
+"name": "Harappa",
+"lat": 30.633,
+"lon": 72.87,
+"pop": 23500
+},
+{
+"name": "Pallandri",
+"lat": 33.715,
+"lon": 73.684,
+"pop": 23243
+},
+{
+"name": "Zafarwal",
+"lat": 32.345,
+"lon": 74.9,
+"pop": 23078
+},
+{
+"name": "Kot Samaba",
+"lat": 28.552,
+"lon": 70.468,
+"pop": 22953
+},
+{
+"name": "Kahuta",
+"lat": 33.592,
+"lon": 73.387,
+"pop": 22551
+},
+{
+"name": "Khanpur Mahar",
+"lat": 27.841,
+"lon": 69.413,
+"pop": 22273
+},
+{
+"name": "Hingorja",
+"lat": 27.211,
+"lon": 68.416,
+"pop": 22263
+},
+{
+"name": "Naukot",
+"lat": 24.858,
+"lon": 69.402,
+"pop": 22081
+},
+{
+"name": "Kuri Dulal",
+"lat": 33.384,
+"lon": 73.264,
+"pop": 22000
+},
+{
+"name": "Bhaun",
+"lat": 32.86,
+"lon": 72.757,
+"pop": 21711
+},
+{
+"name": "Chaksawari",
+"lat": 33.264,
+"lon": 73.785,
+"pop": 21475
+},
+{
+"name": "Shahpur Chakar",
+"lat": 26.154,
+"lon": 68.65,
+"pop": 21446
+},
+{
+"name": "Chhor",
+"lat": 25.513,
+"lon": 69.784,
+"pop": 21178
+},
+{
+"name": "Oghi",
+"lat": 34.498,
+"lon": 73.014,
+"pop": 21129
+},
+{
+"name": "Pad Idan",
+"lat": 26.775,
+"lon": 68.301,
+"pop": 20919
+},
+{
+"name": "Kot Ghulam Muhammad",
+"lat": 32.333,
+"lon": 74.547,
+"pop": 20897
+},
+{
+"name": "Lawa",
+"lat": 32.697,
+"lon": 71.933,
+"pop": 20619
+},
+{
+"name": "Surkhpur",
+"lat": 32.718,
+"lon": 74.448,
+"pop": 20000
+},
+{
+"name": "Dhoro Naro",
+"lat": 25.505,
+"lon": 69.571,
+"pop": 19907
+},
+{
+"name": "Khangarh",
+"lat": 29.914,
+"lon": 71.161,
+"pop": 19698
+},
+{
+"name": "Sarai Naurang",
+"lat": 32.826,
+"lon": 70.781,
+"pop": 19694
+},
+{
+"name": "Gharo",
+"lat": 24.742,
+"lon": 67.585,
+"pop": 19524
+},
+{
+"name": "Jhol",
+"lat": 25.955,
+"lon": 68.889,
+"pop": 19363
+},
+{
+"name": "Baddomalhi",
+"lat": 31.99,
+"lon": 74.664,
+"pop": 19351
+},
+{
+"name": "Bhit Shah",
+"lat": 25.806,
+"lon": 68.491,
+"pop": 19325
+},
+{
+"name": "Dayal",
+"lat": 33.312,
+"lon": 73.703,
+"pop": 19290
+},
+{
+"name": "Khai Gala",
+"lat": 33.846,
+"lon": 73.827,
+"pop": 19119
+},
+{
+"name": "Matiari",
+"lat": 25.597,
+"lon": 68.447,
+"pop": 18929
+},
+{
+"name": "Warah",
+"lat": 27.448,
+"lon": 67.797,
+"pop": 18724
+},
+{
+"name": "Chuhar Jamali",
+"lat": 24.394,
+"lon": 67.993,
+"pop": 18721
+},
+{
+"name": "Lachi",
+"lat": 33.383,
+"lon": 71.337,
+"pop": 18537
+},
+{
+"name": "Taftan",
+"lat": 28.947,
+"lon": 61.587,
+"pop": 18510
+},
+{
+"name": "Jand",
+"lat": 33.433,
+"lon": 72.019,
+"pop": 18170
+},
+{
+"name": "Dera Bugti",
+"lat": 29.036,
+"lon": 69.158,
+"pop": 18120
+},
+{
+"name": "Tharu Shah",
+"lat": 26.942,
+"lon": 68.118,
+"pop": 17698
+},
+{
+"name": "Naushahro Firoz",
+"lat": 26.84,
+"lon": 68.123,
+"pop": 17631
+},
+{
+"name": "Baffa",
+"lat": 34.438,
+"lon": 73.224,
+"pop": 17556
+},
+{
+"name": "Gadani",
+"lat": 25.119,
+"lon": 66.732,
+"pop": 17540
+},
+{
+"name": "Bhopalwala",
+"lat": 32.43,
+"lon": 74.364,
+"pop": 17341
+},
+{
+"name": "Dadhar",
+"lat": 29.475,
+"lon": 67.652,
+"pop": 17276
+},
+{
+"name": "Bhan",
+"lat": 26.558,
+"lon": 67.721,
+"pop": 16961
+},
+{
+"name": "Goth Radhan",
+"lat": 27.198,
+"lon": 67.953,
+"pop": 16786
+},
+{
+"name": "Islamgarh",
+"lat": 33.19,
+"lon": 73.838,
+"pop": 16651
+},
+{
+"name": "Uthal",
+"lat": 25.807,
+"lon": 66.622,
+"pop": 16483
+},
+{
+"name": "Kaleke Mandi",
+"lat": 31.976,
+"lon": 73.6,
+"pop": 16361
+},
+{
+"name": "Johi",
+"lat": 26.692,
+"lon": 67.614,
+"pop": 16311
+},
+{
+"name": "Shehr Sultan",
+"lat": 29.575,
+"lon": 71.022,
+"pop": 16166
+},
+{
+"name": "Karimabad",
+"lat": 36.327,
+"lon": 74.661,
+"pop": 16000
+},
+{
+"name": "Sodhri",
+"lat": 32.462,
+"lon": 74.182,
+"pop": 15977
+},
+{
+"name": "Kalabagh",
+"lat": 32.962,
+"lon": 71.546,
+"pop": 15976
+},
+{
+"name": "Kallar Kahar",
+"lat": 32.78,
+"lon": 72.698,
+"pop": 15800
+},
+{
+"name": "Dhanot",
+"lat": 29.58,
+"lon": 71.752,
+"pop": 15672
+},
+{
+"name": "Harnoli",
+"lat": 32.279,
+"lon": 71.554,
+"pop": 15669
+},
+{
+"name": "Sarai Sidhu",
+"lat": 30.595,
+"lon": 71.97,
+"pop": 15632
+}
+]

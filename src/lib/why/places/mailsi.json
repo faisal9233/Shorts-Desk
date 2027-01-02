@@ -1,0 +1,326 @@
+{
+ "title": "Mailsi ki Sair: Darya ke Neeche Nehar | میلسی کی سیر: دریا کے نیچے نہر",
+ "title_ur": "میلسی کی سیر: دریا کے نیچے نہر",
+ "thumb_ur": "میلسی سائفن",
+ "place": "Mailsi, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Mailsi (siphon 1964; cotton; library; 2023: 125,431)",
+   "url": "https://en.wikipedia.org/wiki/Mailsi"
+  },
+  {
+   "name": "CityPopulation.de, Mailsi (1998–2023)",
+   "url": "https://citypopulation.de/en/pakistan/punjab/vehari/7340310__mailsi"
+  },
+  {
+   "name": "Wikipedia, Vehari District (1976; Nili Bar 1925)",
+   "url": "https://en.wikipedia.org/wiki/Vehari_District"
+  },
+  {
+   "name": "Wikipedia, Mailsi Tehsil",
+   "url": "https://en.wikipedia.org/wiki/Mailsi_Tehsil"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "پانی کے نیچے پانی",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"large concrete canal structure crossing a river, aerial, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک نہر دریا تک پہنچتی ہے، لیکن دریا میں گرتی نہیں۔ وہ دریا کے نیچے سے گزر کر دوسری طرف نکل جاتی ہے۔",
+       "hi": "एक नहर दरिया तक पहुँचती है, लेकिन दरिया में गिरती नहीं। वह दरिया के नीचे से गुज़र कर दूसरी तरफ़ निकल जाती है।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"water flowing through concrete gates, close up\", \"people\": false, \"label\": \"سائفن\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس ڈھانچے کو سائفن کہتے ہیں، اور یہ ایک شہر کی پہچان ہے۔",
+       "hi": "इस ढाँचे को साइफ़न कहते हैं, और यह एक शहर की पहचान है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town among cotton fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے میلسی کی سیر پر۔",
+       "hi": "आज हम चलेंगे मैलसी की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "29.80,72.18",
+       "میلسی",
+       "PAK",
+       "وہاڑی@30.04,72.35",
+       "ملتان@30.20,71.47",
+       "حاصل پور@29.69,72.55"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "میلسی جنوبی پنجاب کے ضلع وہاڑی کی ایک تحصیل اور شہر ہے۔",
+       "hi": "मैलसी दक्षिणी पंजाब के ज़िले वहाड़ी की एक तहसील और शहर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"125,431\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ پچیس ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख पच्चीस हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "29.80,72.18",
+       "میلسی",
+       "PAK",
+       "وہاڑی@30.04,72.35",
+       "ملتان@30.20,71.47",
+       "حاصل پور@29.69,72.55"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سترہ میں یہ تقریباً بیاسی ہزار تھی۔ یعنی چھ سال میں تقریباً پچاس فیصد اضافہ۔",
+       "hi": "दो हज़ार सत्रह में यह तक़रीबन बयासी हज़ार थी। यानी छह साल में तक़रीबन पचास फ़ीसद इज़ाफ़ा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among fields, aerial\", \"people\": false, \"stamp\": \"1,120,407\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پوری تحصیل کی آبادی تقریباً گیارہ لاکھ بیس ہزار۔",
+       "hi": "और पूरी तहसील की आबादी तक़रीबन ग्यारह लाख बीस हज़ार।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "نہروں کی کہانی",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "29.80,72.18",
+       "میلسی",
+       "PAK",
+       "وہاڑی@30.04,72.35",
+       "ملتان@30.20,71.47",
+       "حاصل پور@29.69,72.55"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ علاقہ پہلے ملتان ضلع کا حصہ تھا۔ انیس سو چھہتر میں وہاڑی الگ ضلع بنا۔",
+       "hi": "यह इलाक़ा पहले मुल्तान ज़िले का हिस्सा था। उन्नीस सौ छिहत्तर में वहाड़ी अलग ज़िला बना।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"canal flowing through new farmland, sepia\", \"people\": false, \"label\": \"نیلی بار\", \"stamp\": \"1925\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو پچیس میں نیلی بار کالونی کا منصوبہ شروع ہوا، اور پاکپتن نہر نے بنجر زمین کو کھیتوں میں بدل دیا۔",
+       "hi": "उन्नीस सौ पच्चीस में नीली बार कॉलोनी का मंसूबा शुरू हुआ, और पाकपत्तन नहर ने बंजर ज़मीन को खेतों में बदल दिया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old shrine town at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، ہماری پہلی سیر پاکپتن کی تھی۔ وہی پاکپتن جس کے نام پر یہ نہر ہے۔",
+       "hi": "याद रहे, हमारी पहली सैर पाकपत्तन की थी। वही पाकपत्तन जिसके नाम पर यह नहर है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "میلسی سائفن",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"large concrete hydraulic structure over a river\", \"people\": false, \"stamp\": \"1964\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "میلسی سائفن انیس سو چونسٹھ میں بنا۔",
+       "hi": "मैलसी साइफ़न उन्नीस सौ चौंसठ में बना।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "29.80,72.18",
+       "میلسی",
+       "PAK",
+       "وہاڑی@30.04,72.35",
+       "ملتان@30.20,71.47",
+       "حاصل پور@29.69,72.55"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ دریائے ستلج اور سدھنائی لنک نہر کے بیچ پانی کے بہاؤ کو سنبھالتا ہے۔",
+       "hi": "यह दरियाए सतलज और सिधनाई लिंक नहर के बीच पानी के बहाव को सँभालता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"families seen from far having a picnic by a canal\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج یہ شہر کے قریب ایک مشہور پکنک کی جگہ بھی ہے۔",
+       "hi": "आज यह शहर के क़रीब एक मशहूर पिकनिक की जगह भी है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old library with shelves of manuscripts\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "میلسی کپاس کے لیے بھی جانا جاتا ہے، اور یہاں کی ایک پرانی لائبریری محققین کو بھی کھینچ لاتی ہے۔",
+       "hi": "मैलसी कपास के लिए भी जाना जाता है, और यहाँ की एक पुरानी लाइब्रेरी मुहक़्क़िक़ीन को भी खींच लाती है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ میلسی",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cotton fields at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جہاں نہر دریا کے نیچے سے گزرتی ہے، اور کپاس کے کھیت دور تک پھیلے ہیں۔",
+       "hi": "एक शहर जहाँ नहर दरिया के नीचे से गुज़रती है, और कपास के खेत दूर तक फैले हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا میلسی۔",
+       "hi": "यह था मैलसी।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"canal road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

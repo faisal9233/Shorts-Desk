@@ -1,3 +1,4 @@
+import { whyFacebookPageId } from "@/lib/why/channel";
 import { workerPresence } from "../shorts/connection-status";
 import { getStore } from "../shorts/runtime";
 import { openStudioDb, type StudioDb } from "./db";
@@ -59,7 +60,7 @@ export function readSocial(db: StudioDb, now = new Date()) {
     youtubeChannelName: channel?.name || null,
     googleReady: Boolean(googleClientId() && googleClientSecret()),
     facebookMissing: facebookSetup({ appId: metaAppId(), appSecret: metaAppSecret() }).missing,
-    facebookPages: fb?.status === "connected" ? fb.pages.filter((page) => page.id !== process.env.EVERYDAY_WHY_FACEBOOK_PAGE_ID?.trim() && !/everyday\s*why/i.test(page.name)) : [],
+    facebookPages: fb?.status === "connected" ? fb.pages.filter((page) => page.id !== whyFacebookPageId() && !/everyday\s*why|dunya\s*ki\s*sair|دنیا کی سیر/i.test(page.name)) : [],
     facebookPageId: fb?.status === "connected" ? fb.pageId : null,
     uploadsArmed: store.uploadArmed(),
     youtubeMarketing,

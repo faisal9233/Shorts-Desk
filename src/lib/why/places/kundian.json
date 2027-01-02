@@ -1,0 +1,680 @@
+{
+ "title": "Kundian ki Sair: Rail, Darya aur Parinde | کندیاں کی سیر: ریل، دریا اور پرندے",
+ "title_ur": "کندیاں کی سیر: ریل، دریا اور پرندے",
+ "thumb_ur": "کندیاں: چشمہ کے پرندے",
+ "place": "Kundian, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Kundian (1878; railway hub)",
+   "url": "https://en.wikipedia.org/wiki/Kundian"
+  },
+  {
+   "name": "CityPopulation.de, Kundian (2017: 45,647; 2023: 48,658)",
+   "url": "https://citypopulation.de/en/pakistan/punjab/mianwali/7200205__kundiān/"
+  },
+  {
+   "name": "Wikipedia, Kundian Junction railway station",
+   "url": "https://en.wikipedia.org/wiki/Kundian_Junction_railway_station"
+  },
+  {
+   "name": "Wikipedia, Kundian Nuclear Fuel Complex (1978)",
+   "url": "https://en.wikipedia.org/wiki/Kundian_Nuclear_Fuel_Complex"
+  },
+  {
+   "name": "Wikipedia, Chashma Barrage (1967–1971)",
+   "url": "https://en.wikipedia.org/wiki/Chashma_Barrage"
+  },
+  {
+   "name": "WAPDA, Chashma Hydel Power (2001)",
+   "url": "https://wapda.gov.pk/chashma-hydel-power/"
+  },
+  {
+   "name": "Ramsar, Chashma Barrage (1996; 34,099 ha; 200,000 waterbirds)",
+   "url": "https://rsis.ramsar.org/ris/816"
+  },
+  {
+   "name": "Wikipedia, Chashma, Mianwali",
+   "url": "https://en.wikipedia.org/wiki/Chashma,_Mianwali"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "ریل کا چوراہا",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"railway junction with tracks meeting from several directions, aerial, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک چھوٹا سا قصبہ، مگر اس کے ریلوے سٹیشن پر کئی سمتوں سے پٹریاں آ کر ملتی ہیں۔",
+       "hi": "एक छोटा सा क़स्बा, मगर इसके रेलवे स्टेशन पर कई सम्तों से पटरियाँ आ कर मिलती हैं।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old steam locomotive at a brick station platform, sepia look\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انگریز دور میں یہ شمال مغرب کی ریلوے کا ایک اہم مرکز تھا۔",
+       "hi": "अंग्रेज़ दौर में यह उत्तर पच्छिम की रेलवे का एक अहम मरकज़ था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"flocks of waterbirds over a wide river lake at dawn\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور اس کے پاس دریائے سندھ پر ایک بڑا بیراج ہے، جہاں ہر سردی میں لاکھوں پرندے اترتے ہیں۔",
+       "hi": "और इसके पास दरियाए सिंध पर एक बड़ा बैराज है, जहाँ हर सर्दी में लाखों परिंदे उतरते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a small town with railway lines and fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے کندیاں کی سیر پر۔",
+       "hi": "आज हम चलेंगे कुंदियाँ की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.46,71.48",
+       "کندیاں",
+       "PAK",
+       "میانوالی@32.58,71.54",
+       "چشمہ@32.43,71.38",
+       "بھکر@31.63,71.06"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کندیاں پنجاب کے ضلع میانوالی کی تحصیل پپلاں کا ایک قصبہ ہے۔",
+       "hi": "कुंदियाँ पंजाब के ज़िले मियाँवाली की तहसील पिप्लाँ का एक क़स्बा है।"
+      },
+      {
+       "ur": "یہ دریائے سندھ کے مشرقی کنارے کے قریب ہے۔",
+       "hi": "यह दरियाए सिंध के मशरिक़ी किनारे के क़रीब है।"
+      },
+      {
+       "ur": "ضلعی صدر مقام میانوالی یہاں سے تھوڑا ہی شمال میں ہے۔",
+       "hi": "ज़िलई सदर मक़ाम मियाँवाली यहाँ से थोड़ा ही उत्तर में है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"flat farmland with distant low hills across a river, morning haze\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آس پاس کا علاقہ ہموار ہے، اور مغرب میں دریا کے پار پہاڑیاں نظر آتی ہیں۔",
+       "hi": "आस पास का इलाक़ा हमवार है, और मग़रिब में दरिया के पार पहाड़ियाँ नज़र आती हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small town bazaar with shops and people seen from far, afternoon\", \"people\": true, \"stamp\": \"48,658\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں اس کی آبادی تقریباً اڑتالیس ہزار سات سو تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इसकी आबादी तक़रीबन अड़तालीस हज़ार सात सौ थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.46,71.48",
+       "کندیاں",
+       "PAK",
+       "میانوالی@32.58,71.54",
+       "چشمہ@32.43,71.38",
+       "بھکر@31.63,71.06"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سترہ میں یہ تقریباً پینتالیس ہزار چھ سو تھی۔",
+       "hi": "दो हज़ार सत्रह में यह तक़रीबन पैंतालीस हज़ार छह सौ थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old village of mud houses near a river, painting style\", \"people\": false, \"stamp\": \"1878\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے کے مطابق یہاں پہلی باقاعدہ بستی اٹھارہ سو اٹھہتر میں بسی۔",
+       "hi": "एक ज़रिये के मुताबिक़ यहाँ पहली बाक़ायदा बस्ती अठारह सौ अठहत्तर में बसी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small houses growing around a railway station, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یعنی یہ قصبہ ریل کے آنے کے ساتھ ساتھ بڑھا۔",
+       "hi": "यानी यह क़स्बा रेल के आने के साथ साथ बढ़ा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"farmer seen from behind in a wheat field with a train far away\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں سرائیکی اور پنجابی بولی جاتی ہے، اور زیادہ تر لوگ کھیتی باڑی، ریلوے اور قریبی کارخانوں سے روزی کماتے ہیں۔",
+       "hi": "यहाँ सराइकी और पंजाबी बोली जाती है, और ज़्यादा तर लोग खेती बाड़ी, रेलवे और क़रीबी कारख़ानों से रोज़ी कमाते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کندیاں جنکشن",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"station signboard reading kundian junction, close up\", \"people\": false, \"label\": \"Kundian Junction\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کندیاں کی سب سے بڑی پہچان اس کا ریلوے جنکشن ہے۔",
+       "hi": "कुंदियाँ की सबसे बड़ी पहचान इसका रेलवे जंक्शन है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old brick station building with arches, sepia\", \"people\": false, \"stamp\": \"1887 / 1892\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سٹیشن کب بنا، اس پر ذرائع میں فرق ہے۔ کچھ اٹھارہ سو ستاسی بتاتے ہیں، اور کچھ اٹھارہ سو بانوے۔",
+       "hi": "स्टेशन कब बना, इस पर ज़राए में फ़र्क़ है। कुछ अठारह सौ सत्तासी बताते हैं, और कुछ अठारह सौ बानवे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"railway workers seen from far beside steam engines, sepia\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انگریز دور میں یہ نارتھ ویسٹرن ریلوے کا ایک اہم مرکز سمجھا جاتا تھا۔",
+       "hi": "अंग्रेज़ दौर में यह नॉर्थ वेस्टर्न रेलवे का एक अहम मरकज़ समझा जाता था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"steam engine taking water from a tall water tower, sepia\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بھاپ کے انجنوں کے دور میں یہاں انجنوں میں پانی اور کوئلہ بھرا جاتا تھا، اور گاڑیاں رک کر نئی سمت لیتی تھیں۔",
+       "hi": "भाप के इंजनों के दौर में यहाँ इंजनों में पानी और कोयला भरा जाता था, और गाड़ियाँ रुक कर नई सम्त लेती थीं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.46,71.48",
+       "کندیاں",
+       "PAK",
+       "میانوالی@32.58,71.54",
+       "چشمہ@32.43,71.38",
+       "بھکر@31.63,71.06"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج یہ راولپنڈی سے ملتان جانے والی لائن کے بیچ میں ہے۔",
+       "hi": "आज यह रावलपिंडी से मुल्तान जाने वाली लाइन के बीच में है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"train passing through flat fields toward distant hills, afternoon\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں سے ایک لائن میانوالی کی طرف بھی جاتی ہے۔",
+       "hi": "यहाँ से एक लाइन मियाँवाली की तरफ़ भी जाती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tea vendor and porters seen from far on a railway platform, evening\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سٹیشن پر چائے والے، پکوڑے بیچنے والے اور قلی آج بھی ہر گاڑی کا انتظار کرتے ہیں۔",
+       "hi": "स्टेशन पर चाय वाले, पकौड़े बेचने वाले और क़ुली आज भी हर गाड़ी का इंतज़ार करते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "چشمہ بیراج",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"long barrage with many gates across a wide river, aerial\", \"people\": false, \"label\": \"چشمہ بیراج\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کندیاں کے پاس دریائے سندھ پر چشمہ بیراج ہے۔",
+       "hi": "कुंदियाँ के पास दरियाए सिंध पर चश्मा बैराज है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"construction of a large concrete barrage, sepia photograph look\", \"people\": true, \"stamp\": \"1967–1971\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کا ٹھیکہ فروری انیس سو سڑسٹھ میں ایک فرانسیسی کمپنی کو ملا، اور یہ مارچ انیس سو اکہتر میں مکمل ہوا۔",
+       "hi": "इसका ठेका फ़रवरी उन्नीस सौ सड़सठ में एक फ़्रांसीसी कंपनी को मिला, और यह मार्च उन्नीस सौ इकहत्तर में मुकम्मल हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"water rushing through barrage gates, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ آبپاشی، سیلاب سے بچاؤ اور بجلی بنانے کے کام آتا ہے۔",
+       "hi": "यह आबपाशी, सैलाब से बचाव और बिजली बनाने के काम आता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"road running on top of a long barrage with vehicles, afternoon\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بیراج کے اوپر سے ایک سڑک بھی گزرتی ہے، جو دریا کے دونوں کناروں کو جوڑتی ہے۔",
+       "hi": "बैराज के ऊपर से एक सड़क भी गुज़रती है, जो दरिया के दोनों किनारों को जोड़ती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hydropower station building beside a river, daylight\", \"people\": false, \"stamp\": \"2001\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں بجلی بنانے کا کام دو ہزار ایک میں شروع ہوا۔",
+       "hi": "यहाँ बिजली बनाने का काम दो हज़ार एक में शुरू हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.46,71.48",
+       "کندیاں",
+       "PAK",
+       "میانوالی@32.58,71.54",
+       "چشمہ@32.43,71.38",
+       "بھکر@31.63,71.06"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بیراج سے دائیں طرف چشمہ رائٹ بینک کینال نکلتی ہے، اور بائیں طرف سی جے لنک کینال۔",
+       "hi": "बैराज से दाएँ तरफ़ चश्मा राइट बैंक कैनाल निकलती है, और बाएँ तरफ़ सी जे लिंक कैनाल।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"wide canal running straight through green fields, aerial\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ان نہروں کا پانی دور دور تک کھیتوں کو سیراب کرتا ہے۔",
+       "hi": "इन नहरों का पानी दूर दूर तक खेतों को सैराब करता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پرندوں کی جھیل",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"wide shallow lake with reeds and islands, morning mist\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بیراج کے پیچھے پانی رکنے سے ایک بڑی جھیل بن گئی ہے۔",
+       "hi": "बैराज के पीछे पानी रुकने से एक बड़ी झील बन गई है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"reeds and small islands in a shallow lake with ducks, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جھیل میں چھوٹے جزیرے، سرکنڈے اور کم گہرا پانی ہے، جو پرندوں کو بہت پسند ہے۔",
+       "hi": "झील में छोटे जज़ीरे, सरकंडे और कम गहरा पानी है, जो परिंदों को बहुत पसंद है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"wetland with birds and water plants, golden light\", \"people\": false, \"stamp\": \"1996 · Ramsar\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو چھیانوے میں اسے رامسر سائٹ، یعنی عالمی اہمیت کی آب گاہ قرار دیا گیا۔",
+       "hi": "उन्नीस सौ छियानवे में इसे रामसर साइट, यानी आलमी अहमियत की आबगाह क़रार दिया गया।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.46,71.48",
+       "کندیاں",
+       "PAK",
+       "میانوالی@32.58,71.54",
+       "چشمہ@32.43,71.38",
+       "بھکر@31.63,71.06"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ علاقہ تقریباً چونتیس ہزار ہیکٹر پر پھیلا ہوا ہے۔",
+       "hi": "यह इलाक़ा तक़रीबन चौंतीस हज़ार हेक्टेयर पर फैला हुआ है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"huge flock of ducks taking off from a lake, sunrise\", \"people\": false, \"stamp\": \"200,000\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سردیوں میں یہاں دو لاکھ تک آبی پرندے رکتے اور رہتے ہیں۔",
+       "hi": "सर्दियों में यहाँ दो लाख तक आबी परिंदे रुकते और रहते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cranes flying in a v formation over a river at dusk\", \"people\": false, \"label\": \"کونج\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بہار اور خزاں میں یہ کونجوں کے لیے ایک خاص پڑاؤ ہے۔",
+       "hi": "बहार और ख़िज़ाँ में यह कूँजों के लिए एक ख़ास पड़ाव है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.46,71.48",
+       "کندیاں",
+       "PAK",
+       "میانوالی@32.58,71.54",
+       "چشمہ@32.43,71.38",
+       "بھکر@31.63,71.06"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ پرندے سائبیریا اور وسطی ایشیا کی ٹھنڈ سے بچ کر یہاں آتے ہیں۔",
+       "hi": "यह परिंदे साइबेरिया और वुस्ती एशिया की ठंड से बच कर यहाँ आते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"birdwatcher seen from behind with binoculars at a lake shore, dawn\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پرندوں کو دیکھنے والوں کے لیے یہ جگہ پنجاب کے بہترین مقامات میں سے ایک ہے۔",
+       "hi": "परिंदों को देखने वालों के लिए यह जगह पंजाब के बेहतरीन मक़ामात में से एक है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "بجلی کے کارخانے",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"industrial complex behind a fence in flat land, wide shot\", \"people\": false, \"stamp\": \"1978\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کندیاں کے پاس ایٹمی ایندھن بنانے کا ایک کمپلیکس ہے، جو انیس سو اٹھہتر میں قائم ہوا۔",
+       "hi": "कुंदियाँ के पास एटमी ईंधन बनाने का एक कॉम्प्लेक्स है, जो उन्नीस सौ अठहत्तर में क़ायम हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"power plant domes near a river with power lines, daylight\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور چشمہ میں پاکستان اٹامک انرجی کمیشن کا بجلی گھر بھی ہے، جو ملک کو بجلی دیتا ہے۔",
+       "hi": "और चश्मा में पाकिस्तान अटॉमिक एनर्जी कमीशन का बिजली घर भी है, जो मुल्क को बिजली देता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"power lines crossing fields with a train passing, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یوں ایک چھوٹا سا قصبہ ریل، پانی اور بجلی، تینوں کا مرکز بن گیا ہے۔",
+       "hi": "यूँ एक छोटा सा क़स्बा रेल, पानी और बिजली, तीनों का मरकज़ बन गया है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ کندیاں",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"birds flying over a river at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک قصبہ جہاں پٹریاں ملتی ہیں، جہاں دریا رک کر جھیل بن جاتا ہے، اور جہاں سردیوں میں آسمان پرندوں سے بھر جاتا ہے۔",
+       "hi": "एक क़स्बा जहाँ पटरियाँ मिलती हैं, जहाँ दरिया रुक कर झील बन जाता है, और जहाँ सर्दियों में आसमान परिंदों से भर जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"railway junction lights at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا کندیاں۔",
+       "hi": "यह था कुंदियाँ।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"railway track at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

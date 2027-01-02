@@ -1,0 +1,990 @@
+{
+ "title": "Bannu ki Sair: Sau Gayon ka Des | بنوں کی سیر: سو گایوں کا دیس",
+ "title_ur": "بنوں کی سیر: سو گایوں کا دیس",
+ "thumb_ur": "بنوں: دو دریاؤں کے بیچ",
+ "place": "Bannu, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "WAPDA, Kurram Tangi Dam Project",
+   "url": "https://wapda.gov.pk/?p=2867"
+  },
+  {
+   "name": "Wikipedia, Kurram Tangi Dam (32 km north of Bannu)",
+   "url": "https://en.wikipedia.org/wiki/Kurram_Tangi_Dam"
+  },
+  {
+   "name": "Dawn, Phase 1 of Kurram Tangi dam to be completed by June 2023",
+   "url": "https://www.dawn.com/news/1659887"
+  },
+  {
+   "name": "Express Tribune, WAPDA inks contract for Kurram Tangi Stage-II",
+   "url": "https://tribune.com.pk/story/2433661/entertainment"
+  },
+  {
+   "name": "The News (TNS), The spirit of Bannu",
+   "url": "https://thenews.com.pk/tns/detail/936650-the-spirit-of-bannu"
+  },
+  {
+   "name": "Wikipedia, Bannu pulao",
+   "url": "https://en.wikipedia.org/wiki/Bannu_pulao"
+  },
+  {
+   "name": "Graana, Discovering Bannu: history, culture and people",
+   "url": "https://www.graana.com/blog/discovering-bannu-history-culture-and-people"
+  },
+  {
+   "name": "Wikipedia, Bannu (founded 1848; Dhulipnagar, Edwardesabad, Bannu 1903; Akra)",
+   "url": "https://en.wikipedia.org/wiki/Bannu"
+  },
+  {
+   "name": "Wikipedia, Bannu District (rivers; 2023: 1,357,890)",
+   "url": "https://en.wikipedia.org/wiki/Bannu_District"
+  },
+  {
+   "name": "Wikipedia, Sattagydia ('land of a hundred cows'; Behistun inscription)",
+   "url": "https://en.wikipedia.org/wiki/Sattagydia"
+  },
+  {
+   "name": "Wikipedia, Banuchi (Shitak Pashtuns; pushed by the Wazirs in the 14th century)",
+   "url": "https://en.wikipedia.org/wiki/Banuchi"
+  },
+  {
+   "name": "Wikipedia, Herbert Benjamin Edwardes",
+   "url": "https://en.wikipedia.org/wiki/Herbert_Benjamin_Edwardes"
+  },
+  {
+   "name": "Wikipedia, Bannu Cantonment",
+   "url": "https://en.wikipedia.org/wiki/Bannu_Cantonment"
+  },
+  {
+   "name": "History of Pashtuns, Bannu fort: Edwardes and Duleep Garh",
+   "url": "https://historyofpashtuns.blogspot.com/2025/03/bannu-fort-edwardes-duleep-garh.html"
+  },
+  {
+   "name": "The Friday Times, Bani Gul: building a new town in the Kurram valley",
+   "url": "https://thefridaytimes.com/20-Feb-2022/bani-gul-building-a-new-town-in-the-kurram-valley"
+  },
+  {
+   "name": "FIBIS, Bannu",
+   "url": "https://wiki.fibis.org/w/Bannu"
+  },
+  {
+   "name": "Wikipedia, Bannu–Tank Branch Line (1913; Tank 1916; 762 mm; dismantled 1995)",
+   "url": "https://en.wikipedia.org/wiki/Bannu%E2%80%93Tank_Branch_Line"
+  },
+  {
+   "name": "Dawn, Heritage: the rise and fall of a railway junction",
+   "url": "https://www.dawn.com/news/1571997"
+  },
+  {
+   "name": "The Friday Times, Bannu railway station circa 1920",
+   "url": "https://thefridaytimes.com/17-Apr-2015/bannu-railway-station-circa-1920"
+  },
+  {
+   "name": "Wikipedia, Kurram Garhi Hydropower Plant (February 1958, 4 MW)",
+   "url": "https://en.wikipedia.org/wiki/Kurram_Garhi_Hydropower_Plant"
+  },
+  {
+   "name": "Wikipedia, Baran Dam (1962)",
+   "url": "https://en.wikipedia.org/wiki/Baran_Dam"
+  },
+  {
+   "name": "Dawn, Raising of Baran dam for the Marwat canal",
+   "url": "https://www.dawn.com/news/1785398"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "دو دریاؤں کے بیچ",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"two rivers flowing out of brown mountains into a flat green basin, aerial, morning haze\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دور مغرب میں وزیرستان کے بھورے پہاڑ ہیں، اور ان سے دو دریا نکل کر نیچے آتے ہیں۔",
+       "hi": "दूर मग़रिब में वज़ीरिस्तान के भूरे पहाड़ हैं, और उनसे दो दरिया निकल कर नीचे आते हैं।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green wheat fields with mud walled farm houses and trees, soft morning light\", \"people\": false, \"prompt2\": \"farmer's hands holding fresh wheat ears, close up\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ان دو دریاؤں کے بیچ ایک سبز میدان ہے، جہاں ہزاروں سال سے لوگ کھیتی کرتے آئے ہیں۔",
+       "hi": "इन दो दरियाओं के बीच एक सब्ज़ मैदान है, जहाँ हज़ारों साल से लोग खेती करते आए हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small town with low buildings and a fort in a green plain, aerial, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور اسی میدان کے بیچ ایک شہر ہے، جس کی کہانی ڈھائی ہزار سال پرانی ہے۔",
+       "hi": "और इसी मैदान के बीच एक शहर है, जिसकी कहानी ढाई हज़ार साल पुरानी है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dusty road leading into a town with trees and mountains far behind, golden light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے بنوں کی سیر پر۔",
+       "hi": "आज हम चलेंगे बन्नू की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.99,70.60",
+       "بنوں",
+       "PAK",
+       "پشاور@34.01,71.58",
+       "کوہاٹ@33.59,71.44",
+       "~کرم@32.90,70.80"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بنوں خیبر پختونخوا کے جنوب میں ہے، وزیرستان کے پاس۔",
+       "hi": "बन्नू ख़ैबर पख़्तूनख़्वा के जुनूब में है, वज़ीरिस्तान के पास।"
+      },
+      {
+       "ur": "اس علاقے سے دو دریا گزرتے ہیں، کرم اور گمبیلا، جسے ٹوچی بھی کہتے ہیں۔",
+       "hi": "इस इलाक़े से दो दरिया गुज़रते हैं, कुर्रम और गम्बीला, जिसे टोची भी कहते हैं।"
+      },
+      {
+       "ur": "یہ دونوں آگے جا کر لکی کے پاس ملتے ہیں، اور کالا باغ کے نیچے دریائے سندھ میں جا گرتے ہیں۔",
+       "hi": "यह दोनों आगे जा कर लक्की के पास मिलते हैं, और कालाबाग़ के नीचे दरियाए सिंध में जा गिरते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy small town bazaar with fruit carts and people in turbans seen from behind, afternoon\", \"people\": true, \"stamp\": \"1,357,890\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں ضلع بنوں کی آبادی تقریباً ساڑھے تیرہ لاکھ تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में ज़िला बन्नू की आबादी तक़रीबन साढ़े तेरह लाख थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"group of men seen from far sitting on charpais under a big tree, village, evening\", \"people\": true, \"label\": \"بنوچی\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں پشتو بولی جاتی ہے، اور یہاں کے لوگ بنوچی کہلاتے ہیں۔",
+       "hi": "यहाँ पश्तो बोली जाती है, और यहाँ के लोग बन्नूची कहलाते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "سو گایوں کا دیس",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient fertile valley with grazing cattle and simple mud houses, painting style, golden light\", \"people\": false, \"label\": \"ستاگیدیا\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تقریباً ڈھائی ہزار سال پہلے، بنوں کے آس پاس کے علاقے کو ستاگیدیا کہا جاتا تھا۔",
+       "hi": "तक़रीबन ढाई हज़ार साल पहले, बन्नू के आस पास के इलाक़े को सत्तागीदिया कहा जाता था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"herd of cattle grazing in green fields by a river at sunset, wide shot\", \"people\": false, \"stamp\": \"100\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس نام کا مطلب ہے، سو گایوں کا دیس۔",
+       "hi": "इस नाम का मतलब है, सौ गायों का देस।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.99,70.60",
+       "بنوں",
+       "PAK",
+       "پشاور@34.01,71.58",
+       "کوہاٹ@33.59,71.44",
+       "~کرم@32.90,70.80"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس وقت یہ علاقہ ایران کی ہخامنشی سلطنت کا حصہ تھا، اور اس کے ساتویں ٹیکس ضلع میں آتا تھا۔",
+       "hi": "उस वक़्त यह इलाक़ा ईरान की हख़ामनशी सल्तनत का हिस्सा था, और इसके सातवें टैक्स ज़िले में आता था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"huge ancient rock carving with cuneiform writing on a cliff face, side light, no people\", \"people\": false, \"label\": \"بیستون\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایران کے بادشاہ دارا کے مشہور بیستون کے کتبے میں بھی اس کا نام ملتا ہے۔",
+       "hi": "ईरान के बादशाह दारा के मशहूर बेसतून के कतबे में भी इसका नाम मिलता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient soldiers with spears seen from far on a dusty plain, painting style\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کتبے کے مطابق ایک وقت یہ علاقہ بادشاہ کے خلاف بغاوت میں شامل تھا۔",
+       "hi": "कतबे के मुताबिक़ एक वक़्त यह इलाक़ा बादशाह के ख़िलाफ़ बग़ावत में शामिल था।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "اکرا کا ٹیلہ",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"large earth mounds in a flat field with a few trees, morning haze, no people\", \"people\": false, \"label\": \"اکرا\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر کے باہر اکرا نام کی ایک جگہ ہے، جہاں مٹی کے بڑے بڑے ٹیلے ہیں۔",
+       "hi": "शहर के बाहर अकरा नाम की एक जगह है, जहाँ मिट्टी के बड़े बड़े टीले हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"archaeologists' hands brushing dirt from old pottery shards at a dig, close up\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کھدائی سے پتہ چلا کہ یہاں لوہے کے دور میں ایک بڑا شہر آباد تھا۔",
+       "hi": "खुदाई से पता चला कि यहाँ लोहे के दौर में एक बड़ा शहर आबाद था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.99,70.60",
+       "بنوں",
+       "PAK",
+       "پشاور@34.01,71.58",
+       "کوہاٹ@33.59,71.44",
+       "~کرم@32.90,70.80"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور اس شہر کے وسطی ایشیا تک تجارتی تعلقات تھے۔",
+       "hi": "और इस शहर के वस्ती एशिया तक तिजारती तअल्लुक़ात थे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"broken ancient clay pots and beads laid out on a cloth beside a dig, soft light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کچھ ماہرین اس ٹیلے کو اسی ہخامنشی دور سے جوڑتے ہیں، جب یہ علاقہ ستاگیدیا کہلاتا تھا۔",
+       "hi": "कुछ माहिरीन इस टीले को इसी हख़ामनशी दौर से जोड़ते हैं, जब यह इलाक़ा सत्तागीदिया कहलाता था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient coin with a greek style king's head on a museum cloth, macro, soft light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کچھ ماہرین کے مطابق یہاں یونانی باختری دور کے آثار بھی ملے ہیں۔",
+       "hi": "कुछ माहिरीन के मुताबिक़ यहाँ यूनानी बाख़्तरी दौर के आसार भी मिले हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cross section of an excavation trench showing many soil layers, daylight\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یعنی بنوں کی مٹی کے نیچے، کئی تہذیبیں ایک کے اوپر ایک دبی ہوئی ہیں۔",
+       "hi": "यानी बन्नू की मिट्टी के नीचे, कई तहज़ीबें एक के ऊपर एक दबी हुई हैं।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "بنوچی لوگ",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"village elders seen from behind walking through green fields, morning\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بنوچی لوگ شیتک قبیلے کے پشتون ہیں۔",
+       "hi": "बन्नूची लोग शीतक क़बीले के पश्तून हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"families with camels and goats seen from far moving through a river valley, painting style\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "روایت کے مطابق چودہویں صدی میں وزیر قبیلے نے انہیں ٹوچی اور کرم دریاؤں کے بیچ کی زمین کی طرف دھکیلا۔",
+       "hi": "रिवायत के मुताबिक़ चौदहवीं सदी में वज़ीर क़बीले ने इन्हें टोची और कुर्रम दरियाओं के बीच की ज़मीन की तरफ़ धकेला।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old village with mud walls and watchtowers among fields, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں پہلے سے منگل، ہونی اور خٹک قبیلے بھی آباد تھے۔",
+       "hi": "यहाँ पहले से मंगल, होनी और ख़टक क़बीले भी आबाद थे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small irrigation channel running between green fields with a farmer seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بنوچیوں نے دریاؤں کا پانی نہروں میں موڑ کر اس زمین کو سرسبز بنایا۔",
+       "hi": "बन्नूचियों ने दरियाओं का पानी नहरों में मोड़ कर इस ज़मीन को सरसब्ज़ बनाया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"thick mud wall around an old village with a wooden gate, warm afternoon light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور ہر گاؤں کے گرد مٹی کی موٹی دیواریں ہوتی تھیں۔",
+       "hi": "और हर गाँव के गिर्द मिट्टी की मोटी दीवारें होती थीं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایڈورڈز اور دلیپ گڑھ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"colonial officer on horseback seen from far behind with soldiers entering a green valley, painting style\", \"people\": true, \"stamp\": \"1848\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر اٹھارہ سو اڑتالیس میں ایک انگریز افسر ہربرٹ ایڈورڈز یہاں آیا۔",
+       "hi": "फिर अठारह सौ अड़तालीस में एक अंग्रेज़ अफ़सर हर्बर्ट एडवर्ड्स यहाँ आया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"workers seen from far building a square fort with thick walls, dust, sepia painting\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس نے گاؤں کی مٹی کی دیواریں گروا دیں، اور یہاں ایک نیا قلعہ بنوایا۔",
+       "hi": "उसने गाँव की मिट्टी की दीवारें गिरवा दीं, और यहाँ एक नया क़िला बनवाया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old fort gate with a flag and guards seen from far, sepia photograph look\", \"people\": false, \"label\": \"دلیپ گڑھ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "قلعے کا نام لاہور کے مہاراجہ دلیپ سنگھ کے نام پر دلیپ گڑھ رکھا گیا، اور شہر کا نام دلیپ نگر۔",
+       "hi": "क़िले का नाम लाहौर के महाराजा दलीप सिंह के नाम पर दलीप गढ़ रखा गया, और शहर का नाम दलीप नगर।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old signboard with english lettering on a colonial building, sepia, close up\", \"people\": false, \"stamp\": \"1869\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایڈورڈز کی موت کے بعد اٹھارہ سو اڑسٹھ انہتر میں شہر کا نام ایڈورڈز آباد رکھا گیا۔",
+       "hi": "एडवर्ड्स की मौत के बाद अठारह सौ अड़सठ उनहत्तर में शहर का नाम एडवर्ड्साबाद रखा गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town gate at sunrise with people seen from far walking through, warm light\", \"people\": true, \"stamp\": \"1903\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور انیس سو تین میں آخر کار اسے اس کا پرانا نام ملا، بنوں۔",
+       "hi": "और उन्नीस सौ तीन में आख़िरकार इसे इसका पुराना नाम मिला, बन्नू।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"neat old cantonment road with tall trees and white painted kerbs, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انگریزوں نے یہاں ایک بڑی چھاؤنی بھی بنائی، جو آج بھی بنوں کینٹ کے نام سے موجود ہے۔",
+       "hi": "अंग्रेज़ों ने यहाँ एक बड़ी छावनी भी बनाई, जो आज भी बन्नू कैंट के नाम से मौजूद है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "دیواریں، دروازے اور شام کی رونق",
+   "mood": "festive",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old city wall with an arched gate and busy road passing through, afternoon, people seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بنوں شہر کے گرد کبھی ایک موٹی دیوار تھی، جس میں کئی دروازے تھے۔",
+       "hi": "बन्नू शहर के गिर्द कभी एक मोटी दीवार थी, जिसमें कई दरवाज़े थे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old brick gateway with a painted name board over a bazaar street, warm light\", \"people\": false, \"label\": \"لکی گیٹ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لکی گیٹ، میریان گیٹ اور منڈان گیٹ جیسے کئی دروازوں کے نام آج بھی شہر کی پہچان ہیں۔",
+       "hi": "लक्की गेट, मीरयान गेट और मंडान गेट जैसे कई दरवाज़ों के नाम आज भी शहर की पहचान हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"close up of hands playing a shehnai and a dhol at dusk, warm street lights, no faces\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور شام کے وقت شہر کے بیچ شہنائی کی دھن اور ڈھول کی تھاپ گونجتی ہے۔",
+       "hi": "और शाम के वक़्त शहर के बीच शहनाई की धुन और ढोल की थाप गूँजती है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy evening bazaar with lights and crowds seen from far, lively mood\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک اخبار کے مطابق مشکل برسوں میں بھی بنوں کی یہ رونق ختم نہیں ہوئی۔",
+       "hi": "एक अख़बार के मुताबिक़ मुश्किल बरसों में भी बन्नू की यह रौनक़ ख़त्म नहीं हुई।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "بنوں کا پلاؤ",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"big steaming pot of beef pulao with large pieces of meat, close up, steam rising\", \"people\": false, \"label\": \"بنوں پلاؤ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور اب بات کرتے ہیں اس چیز کی جو بنوں کا نام پورے پاکستان میں لے گئی۔ بنوں پلاؤ۔",
+       "hi": "और अब बात करते हैं उस चीज़ की जो बन्नू का नाम पूरे पाकिस्तान में ले गई। बन्नू पुलाव।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rice cooking in a rich meat stock with whole spices in a large pot, top down\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ گائے کے گوشت والا پلاؤ ہے، جس میں چاول گوشت کی یخنی اور مصالحوں میں پکتے ہیں۔",
+       "hi": "यह गाय के गोश्त वाला पुलाव है, जिसमें चावल गोश्त की यख़नी और मसालों में पकते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"plate of pulao topped with a beef marrow bone, salad and raita on the side, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اوپر اکثر ہڈی والا گوشت رکھا جاتا ہے، جس کا گودا بہت شوق سے کھایا جاتا ہے۔",
+       "hi": "ऊपर अक्सर हड्डी वाला गोश्त रखा जाता है, जिसका गूदा बहुत शौक़ से खाया जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"roadside restaurant with large pots of rice and a cook's hands serving, evening lights\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج کراچی سے پشاور تک بنوں پلاؤ کے نام سے دکانیں ملتی ہیں۔",
+       "hi": "आज कराची से पेशावर तक बन्नू पुलाव के नाम से दुकानें मिलती हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tray of glossy brown halwa squares and a bowl of meat stew, close up, warm light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کے ساتھ یہاں کا پینڈا اور حلوہ بھی بہت پسند کیا جاتا ہے۔",
+       "hi": "इसके साथ यहाँ का पैंडा और हलवा भी बहुत पसंद किया जाता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "چھوٹی ریل",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tiny narrow gauge steam train with small coaches on a track through fields, vintage look\", \"people\": false, \"label\": \"چھوٹی ریل\", \"stamp\": \"1913\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو تیرہ میں بنوں تک ایک بہت تنگ پٹری والی ریل آئی، جسے لوگ چھوٹی ریل کہتے تھے۔",
+       "hi": "उन्नीस सौ तेरह में बन्नू तक एक बहुत तंग पटरी वाली रेल आई, जिसे लोग छोटी रेल कहते थे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"close up of a very narrow old railway track with wooden sleepers and grass\", \"people\": false, \"stamp\": \"762 mm\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کی پٹری صرف ڈھائی فٹ چوڑی تھی، اور یہ پاکستان کی اپنی طرز کی واحد لائن تھی۔",
+       "hi": "इसकी पटरी सिर्फ़ ढाई फ़ुट चौड़ी थी, और यह पाकिस्तान की अपनी तर्ज़ की वाहिद लाइन थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.99,70.60",
+       "بنوں",
+       "PAK",
+       "پشاور@34.01,71.58",
+       "کوہاٹ@33.59,71.44",
+       "~کرم@32.90,70.80"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو سولہ میں یہ لائن ٹانک تک بڑھا دی گئی۔",
+       "hi": "उन्नीस सौ सोलह में यह लाइन टांक तक बढ़ा दी गई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"abandoned old railway station with an empty platform and weeds, evening, sad mood\", \"people\": false, \"stamp\": \"1995\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر برسوں بعد یہ ریل بند ہو گئی، اور انیس سو پچانوے کے قریب اس کی پٹری اکھاڑ دی گئی۔",
+       "hi": "मगर बरसों बाद यह रेल बंद हो गई, और उन्नीस सौ पचानवे के क़रीब इसकी पटरी उखाड़ दी गई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old black and white photo of a small train at a station, held in hands, close up\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج پرانے لوگ اس چھوٹی ریل کو بڑے پیار سے یاد کرتے ہیں۔",
+       "hi": "आज पुराने लोग इस छोटी रेल को बड़े प्यार से याद करते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پانی اور بجلی",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small old hydropower station by a canal with water rushing through gates, daylight\", \"people\": false, \"stamp\": \"1958\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بنوں کے پاس کرم گڑھی میں فروری انیس سو اٹھاون میں ایک چھوٹا پن بجلی گھر شروع ہوا۔",
+       "hi": "बन्नू के पास कुर्रम गढ़ी में फ़रवरी उन्नीस सौ अट्ठावन में एक छोटा पन बिजली घर शुरू हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"close up of old turbine machinery and dials inside a power house, industrial light\", \"people\": false, \"stamp\": \"4 MW\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ چار میگاواٹ بجلی بناتا ہے۔",
+       "hi": "यह चार मेगावाट बिजली बनाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small earth dam with a reservoir among dry hills, blue water, aerial\", \"people\": false, \"label\": \"باران ڈیم\", \"stamp\": \"1962\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور انیس سو باسٹھ میں یہاں باران ڈیم بنا۔",
+       "hi": "और उन्नीस सौ बासठ में यहाँ बारान डैम बना।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"construction machines working on a dam wall, dust, sunny day, no faces\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بعد میں اسے اونچا کرنے کا منصوبہ بنا، تاکہ مروت نہر کے لیے زیادہ پانی جمع ہو سکے۔",
+       "hi": "बाद में इसे ऊँचा करने का मंसूबा बना, ताकि मरवत नहर के लिए ज़्यादा पानी जमा हो सके।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"water flowing from a canal into green fields at sunset, reflections\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کیونکہ اس علاقے میں کھیتی کا سارا دار و مدار پانی پر ہے۔",
+       "hi": "क्योंकि इस इलाक़े में खेती का सारा दार ओ मदार पानी पर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"large dam construction site in a rocky river gorge with cranes, aerial, daylight\", \"people\": false, \"label\": \"کرم تنگی\", \"stamp\": \"32 km\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اب بنوں شہر سے تقریباً بتیس کلومیٹر شمال میں، کرم دریا پر ایک نیا ڈیم بن رہا ہے، کرم تنگی ڈیم۔",
+       "hi": "अब बन्नू शहर से तक़रीबन बत्तीस किलोमीटर उत्तर में, कुर्रम दरिया पर एक नया डैम बन रहा है, कुर्रम तंगी डैम।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"new canal carrying water through dry land towards green fields, aerial, sunny\", \"people\": false, \"stamp\": \"~16,000 acres\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کے پہلے مرحلے سے تقریباً سولہ ہزار ایکڑ زمین کو پانی، اور تقریباً اٹھارہ میگاواٹ بجلی ملنی ہے۔",
+       "hi": "इसके पहले मरहले से तक़रीबन सोलह हज़ार एकड़ ज़मीन को पानी, और तक़रीबन अठारह मेगावाट बिजली मिलनी है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"farmer seen from far opening a small water gate into a field at sunrise\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور اگلے مرحلے میں مزید ہزاروں ایکڑ پرانی زمین کو بھی زیادہ پانی دینے کا منصوبہ ہے۔",
+       "hi": "और अगले मरहले में मज़ीद हज़ारों एकड़ पुरानी ज़मीन को भी ज़्यादा पानी देने का मंसूबा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"calendar pages turning in the wind on a desk at a construction office, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر اس منصوبے کی تکمیل کی تاریخ کئی بار آگے بڑھ چکی ہے۔",
+       "hi": "मगर इस मंसूबे की तकमील की तारीख़ कई बार आगे बढ़ चुकी है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ بنوں",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green basin between mountains at sunset with cattle and a river, aerial\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جو سو گایوں کے دیس میں بسا، جس نے ایرانی بادشاہ اور انگریز افسر دونوں دیکھے۔",
+       "hi": "एक शहर जो सौ गायों के देस में बसा, जिसने ईरानी बादशाह और अंग्रेज़ अफ़सर दोनों देखे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"clear river flowing over stones out of a mountain gorge, slow shutter\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جہاں دریا پہاڑوں سے اتر کر کھیتوں کو زندگی دیتے ہیں۔",
+       "hi": "जहाँ दरिया पहाड़ों से उतर कर खेतों को ज़िंदगी देते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old fort walls glowing in the last light of evening, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا بنوں۔",
+       "hi": "यह था बन्नू।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"road through green fields towards mountains at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

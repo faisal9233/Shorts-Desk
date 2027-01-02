@@ -105,7 +105,7 @@ export default async function SocialPage({ searchParams }: { searchParams: Promi
 
       <section className="space-y-4 rounded-3xl border border-line bg-white p-6">
         <div className="flex items-center justify-between">
-          <h2 className="text-xl font-semibold">Everyday Why (second channel)</h2>
+          <h2 className="text-xl font-semibold">Dunya Ki Sair (second channel)</h2>
           <Badge tone={why.ready ? "good" : why.connected ? "warn" : "bad"}>{why.label}</Badge>
         </div>
         <p className="text-sm leading-6 text-muted">{why.detail}</p>
@@ -124,18 +124,18 @@ export default async function SocialPage({ searchParams }: { searchParams: Promi
           </div>
           <div>
             <dt className="text-muted">Facebook Page</dt>
-            <dd>{whyPage ? `${whyPage.pageName} (shared)` : why.facebookPageId ? "Not shared yet: click Connect again on Facebook above and tick the Everyday Why Page too." : "Set the Page id first."}</dd>
+            <dd>{whyPage ? `${whyPage.pageName} (shared)` : why.facebookPageId ? "Not shared yet: click Connect again on Facebook above and tick the Dunya Ki Sair Page too." : "Set the Page id first."}</dd>
           </div>
         </dl>
         {!setup.googleReady ? (
           <p className="text-sm text-bad">GOOGLE_OAUTH_CLIENT_ID and GOOGLE_OAUTH_CLIENT_SECRET are not set on Render.</p>
         ) : (
           <a href="/api/why/connect" className={why.connected ? "inline-flex rounded-full border border-line px-4 py-2 text-sm hover:bg-[#f6f4ef]" : linkClass}>
-            {why.connected ? "Connect Everyday Why again" : "Connect Everyday Why YouTube"}
+            {why.connected ? "Connect Dunya Ki Sair again" : "Connect Dunya Ki Sair YouTube"}
           </a>
         )}
         <p className="text-xs leading-5 text-muted">
-          Google asks which account and channel to use: pick Everyday Why. The desk checks the id and forgets any other channel at once, so Faisal &amp; Bunny videos never go to Everyday Why, and Everyday Why videos never go to Faisal &amp; Bunny. Nothing is uploaded to Everyday Why until you approve its first video.
+          Google asks which account and channel to use: pick Dunya Ki Sair. The desk checks the id and forgets any other channel at once, so Faisal &amp; Bunny videos never go to Dunya Ki Sair, and Dunya Ki Sair videos never go to Faisal &amp; Bunny. Nothing is uploaded to Dunya Ki Sair until you approve its first video.
         </p>
       </section>
 

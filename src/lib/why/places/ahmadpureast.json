@@ -1,0 +1,337 @@
+{
+ "title": "Ahmadpur East ki Sair: Nawabon ka Shehar | احمد پور شرقیہ کی سیر: نوابوں کا شہر",
+ "title_ur": "احمد پور شرقیہ کی سیر: نوابوں کا شہر",
+ "thumb_ur": "احمد پور شرقیہ: صادق گڑھ محل",
+ "place": "Ahmadpur East, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Ahmedpur East (former capital; Head Panjnad)",
+   "url": "https://en.wikipedia.org/wiki/Ahmedpur_East"
+  },
+  {
+   "name": "Wikipedia, Ahmadpur East Tehsil (2023: 1,307,578)",
+   "url": "https://en.wikipedia.org/wiki/Ahmadpur_East_Tehsil"
+  },
+  {
+   "name": "Pakistan Bureau of Statistics, 2023 census table 2, Punjab (196,618)",
+   "url": "https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_2_punjab_province.pdf"
+  },
+  {
+   "name": "Wikipedia, Sadiq Garh Palace (1882; 126 acres)",
+   "url": "https://en.wikipedia.org/wiki/Sadiq_Garh_Palace"
+  },
+  {
+   "name": "Express Tribune, Sadiq Garh Palace; abandoned but not forgotten",
+   "url": "https://tribune.com.pk/story/1874719/entertainment"
+  },
+  {
+   "name": "Wikipedia, Tomb of Bibi Jawindi (UNESCO tentative list)",
+   "url": "https://en.wikipedia.org/wiki/Tomb_of_Bibi_Jawindi"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "سفید محل",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"grand white palace with domes and towers, wide shot, soft morning light\", \"people\": false, \"stamp\": \"126 acres\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک سو چھبیس ایکڑ میں پھیلا ایک سفید محل۔ گنبد، برج، اور لمبے برآمدے۔",
+       "hi": "एक सौ छब्बीस एकड़ में फैला एक सफ़ेद महल। गुंबद, बुर्ज, और लंबे बरामदे।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"royal hall with chandeliers and empty chairs, dusty light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ کبھی ایک ریاست کے نوابوں کا سردیوں کا ٹھکانہ تھا۔",
+       "hi": "यह कभी एक रियासत के नवाबों का सर्दियों का ठिकाना था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old town with narrow streets near a palace, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور اس محل سے کچھ ہی فاصلے پر ایک شہر ہے، جو کبھی اسی ریاست کا دارالحکومت رہا۔",
+       "hi": "और इस महल से कुछ ही फ़ासले पर एक शहर है, जो कभी इसी रियासत का दारुल हुकूमत रहा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a city in flat land with a white palace nearby, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے احمد پور شرقیہ کی سیر پر۔",
+       "hi": "आज हम चलेंगे अहमदपुर शर्क़िया की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "29.14,71.26",
+       "احمد پور شرقیہ",
+       "PAK",
+       "بہاولپور@29.39,71.68",
+       "اوچ شریف@29.24,71.06",
+       "پنجند@29.35,71.02"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "احمد پور شرقیہ جنوبی پنجاب میں ضلع بہاولپور کی ایک تحصیل اور شہر ہے۔",
+       "hi": "अहमदपुर शर्क़िया दक्षिणी पंजाब में ज़िला बहावलपुर की एक तहसील और शहर है।"
+      },
+      {
+       "ur": "یہ پنجند ہیڈ کے جنوب مشرق میں ہے، جہاں پنجاب کے پانچ دریا آپس میں ملتے ہیں۔",
+       "hi": "यह पंजनद हेड के दक्षिण पूरब में है, जहाँ पंजाब के पाँच दरिया आपस में मिलते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy city bazaar with shops and rickshaws, people seen from far\", \"people\": true, \"stamp\": \"196,618\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ ستانوے ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख सत्तानवे हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among cotton fields, aerial\", \"people\": false, \"stamp\": \"1,307,578\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پوری تحصیل کی آبادی تیرہ لاکھ سے زیادہ، جن میں سے تقریباً تہتر فیصد دیہات میں رہتے ہیں۔",
+       "hi": "और पूरी तहसील की आबादी तेरह लाख से ज़्यादा, जिनमें से तक़रीबन तिहत्तर फ़ीसद देहात में रहते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ریاست کا دارالحکومت",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old royal procession with elephants and flags, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "احمد پور شرقیہ کبھی ریاست بہاولپور کا دارالحکومت تھا۔",
+       "hi": "अहमदपुर शर्क़िया कभी रियासत बहावलपुर का दारुल हुकूमत था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town built on a raised mound with walls, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے کے مطابق پرانے شہر کی جگہ چھوڑ کر، آدھا میل جنوب میں ایک ٹیلے پر نیا شہر بسایا گیا۔",
+       "hi": "एक ज़रिये के मुताबिक़ पुराने शहर की जगह छोड़ कर, आधा मील दक्षिण में एक टीले पर नया शहर बसाया गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"white palace facade with arches and a central dome\", \"people\": false, \"label\": \"صادق گڑھ محل\", \"stamp\": \"1882\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "قریب ہی ڈیرہ نواب صاحب میں صادق گڑھ محل ہے، جس کی تعمیر اٹھارہ سو بیاسی میں شروع ہوئی۔",
+       "hi": "क़रीब ही डेरा नवाब साहब में सादिक़ गढ़ महल है, जिसकी तामीर अठारह सौ बयासी में शुरू हुई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ornate painted ceiling of a palace, close up\", \"people\": false, \"stamp\": \"Rs 15 lakh\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ اس پر اس زمانے میں تقریباً پندرہ لاکھ روپے خرچ ہوئے۔",
+       "hi": "कहा जाता है कि इस पर उस ज़माने में तक़रीबन पंद्रह लाख रुपये ख़र्च हुए।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"empty palace corridor with peeling paint, quiet\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ محل بہاولپور کے عباسی نوابوں کا سردیوں کا ٹھکانہ رہا۔ آج یہ زیادہ تر خالی اور ویران ہے۔",
+       "hi": "यह महल बहावलपुर के अब्बासी नवाबों का सर्दियों का ठिकाना रहा। आज यह ज़्यादा तर ख़ाली और वीरान है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "اوچ شریف",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"blue tiled ancient tombs on a mound at sunset\", \"people\": false, \"label\": \"اوچ شریف\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "احمد پور شرقیہ کے قریب اوچ شریف ہے، برصغیر کے سب سے پرانے صوفی مراکز میں سے ایک۔",
+       "hi": "अहमदपुर शर्क़िया के क़रीब ऊच शरीफ़ है, बर्रे सग़ीर के सबसे पुराने सूफ़ी मराकिज़ में से एक।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"half ruined octagonal tomb with blue and white tiles\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں بی بی جیوندی کا مقبرہ ہے، جو پندرہویں صدی کا بتایا جاتا ہے۔ اس کی دیواروں پر نیلی اور سفید ٹائلیں ہیں۔",
+       "hi": "यहाँ बीबी जीवंदी का मक़बरा है, जो पंद्रहवीं सदी का बताया जाता है। इसकी दीवारों पर नीली और सफ़ेद टाइलें हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"close up of glazed blue tiles on an old wall\", \"people\": false, \"label\": \"UNESCO tentative\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ مقبرہ اوچ کی ان پانچ عمارتوں میں سے ہے جو یونیسکو کی عالمی ورثے کی عارضی فہرست میں ہیں۔",
+       "hi": "यह मक़बरा ऊच की उन पाँच इमारतों में से है जो यूनेस्को की आलमी विरसे की आरज़ी फ़ेहरिस्त में हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ احمد پور شرقیہ",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"white palace at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جو کبھی ریاست کا دارالحکومت تھا، جس کے پاس ایک سفید محل ہے، اور جس کے قریب صدیوں پرانے صوفی مقبرے۔",
+       "hi": "एक शहर जो कभी रियासत का दारुल हुकूमत था, जिसके पास एक सफ़ेद महल है, और जिसके क़रीब सदियों पुराने सूफ़ी मक़बरे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"city at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا احمد پور شرقیہ۔",
+       "hi": "यह था अहमदपुर शर्क़िया।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"road through fields at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

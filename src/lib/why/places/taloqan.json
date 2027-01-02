@@ -1,0 +1,212 @@
+{
+ "title": "Taloqan ki Sair: Yunani Shehar ka Padosi | تالقان کی سیر: یونانی شہر کا پڑوسی",
+ "title_ur": "تالقان کی سیر: یونانی شہر کا پڑوسی",
+ "thumb_ur": "تالقان",
+ "place": "Taloqan, Afghanistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Taloqan (Takhar capital)",
+   "url": "https://en.wikipedia.org/wiki/Taloqan"
+  },
+  {
+   "name": "Wikipedia, Ai-Khanoum (Greek city in Takhar; theatre and gymnasium)",
+   "url": "https://en.wikipedia.org/wiki/Ai-Khanoum"
+  },
+  {
+   "name": "Wikipedia, Takhar Province (agriculture; salt mines)",
+   "url": "https://en.wikipedia.org/wiki/Takhar_Province"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "یونانی شہر کا پڑوسی",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient greek column capitals lying in grass by a river\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دریا کے کنارے پتھر کے ستون، یونانی تھیٹر کی سیڑھیاں، اور ایک بھولا ہوا شہر۔",
+       "hi": "दरिया के किनारे पत्थर के सुतून, यूनानी थिएटर की सीढ़ियाँ, और एक भूला हुआ शहर।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"river plain with low hills, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ کھنڈر اسی صوبے میں ملے۔",
+       "hi": "यह खंडहर इसी सूबे में मिले।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town in a green valley, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے تالقان کی سیر پر۔",
+       "hi": "आज हम चलेंगे तालक़ान की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "36.73,69.54",
+       "تالقان",
+       "AFG",
+       "آئی خانم@37.17,69.41",
+       "قندوز@36.73,68.87",
+       "فیض آباد@37.12,70.58"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تالقان افغانستان کے شمال مشرق میں صوبہ تخار کا صدر مقام ہے۔",
+       "hi": "तालक़ान अफ़ग़ानिस्तान के उत्तर पूर्व में सूबा तख़ार का सदर मक़ाम है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town market, people seen from behind\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آبادی کے پکے اعداد نہیں ملتے۔",
+       "hi": "आबादी के पक्के अदद नहीं मिलते।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "آئی خانم",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "36.73,69.54",
+       "تالقان",
+       "AFG",
+       "آئی خانم@37.17,69.41",
+       "قندوز@36.73,68.87",
+       "فیض آباد@37.12,70.58"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تخار میں، دریائے آمو اور کوکچہ کے سنگم پر، آئی خانم کا قدیم یونانی شہر ملا۔",
+       "hi": "तख़ार में, दरिया-ए-आमू और कोकचा के संगम पर, आई ख़ानम का क़दीम यूनानी शहर मिला।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ruins of a stone amphitheater on a hillside\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ سکندر کے بعد کے یونانی حکمرانوں کا شہر تھا، جس میں تھیٹر اور ورزش گاہ بھی تھی۔",
+       "hi": "यह सिकंदर के बाद के यूनानी हुक्मरानों का शहर था, जिसमें थिएटर और वरज़िश गाह भी थी।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کھیت اور نمک",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green fields with poplar trees, farmers seen from a distance\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تالقان کے آس پاس کھیتی ہوتی ہے، اور صوبے کے پہاڑوں میں نمک کی کانیں ہیں۔",
+       "hi": "तालक़ान के आस पास खेती होती है, और सूबे के पहाड़ों में नमक की कानें हैं।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ تالقان",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"valley at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سبز وادی، اور پاس ہی ایک بھولا ہوا یونانی شہر۔",
+       "hi": "सब्ज़ वादी, और पास ही एक भूला हुआ यूनानी शहर।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا تالقان۔",
+       "hi": "यह था तालक़ान।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

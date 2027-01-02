@@ -1,0 +1,913 @@
+{
+ "title": "Sialkot ki Sair: Duniya ko Football Dene Wala Shehar | سیالکوٹ کی سیر: دنیا کو فٹ بال دینے والا شہر",
+ "title_ur": "سیالکوٹ کی سیر: دنیا کو فٹ بال دینے والا شہر",
+ "thumb_ur": "سیالکوٹ: ورلڈ کپ کی گیند",
+ "place": "Sialkot, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Sialkot Fort (folklore: Raja Salban)",
+   "url": "https://en.wikipedia.org/wiki/Sialkot_Fort"
+  },
+  {
+   "name": "Dawn, Sialkot: historic fort in a shambles",
+   "url": "https://dawn.com/news/395739"
+  },
+  {
+   "name": "Bangkok Post, Brazuca bonanza (95% of Pakistan's footballs)",
+   "url": "https://www.bangkokpost.com/business/general/419330/brazuca-bonanza"
+  },
+  {
+   "name": "Profit, Sialkot Dry Port becomes TIR hub (2025)",
+   "url": "https://profit.pakistantoday.com.pk/2025/02/13/sialkot-dry-port-becomes-tir-hub-expanding-trade-routes-to-central-asia-and-russia/"
+  },
+  {
+   "name": "Dawn, Air Sial to operate flights to Saudi Arabia (March 2023)",
+   "url": "https://www.dawn.com/news/1744716"
+  },
+  {
+   "name": "Wikipedia, Marala Headworks (1906–1912; Upper Chenab Canal 1912; new barrage 1968)",
+   "url": "https://en.wikipedia.org/wiki/Marala_Headworks"
+  },
+  {
+   "name": "Wikipedia, Sialkot",
+   "url": "https://en.wikipedia.org/wiki/Sialkot"
+  },
+  {
+   "name": "CityPopulation.de, Sialkot (2023 census: 835,337)",
+   "url": "https://www.citypopulation.de/en/pakistan/punjab/admin/sialkot/73201__sialkot"
+  },
+  {
+   "name": "Wikipedia, Sialkot District (2023: 4,499,394)",
+   "url": "https://en.wikipedia.org/wiki/Sialkot_District"
+  },
+  {
+   "name": "Wikipedia, Sagala (Madra capital; Menander I)",
+   "url": "https://en.wikipedia.org/wiki/Sagala"
+  },
+  {
+   "name": "Wikipedia, Menander I",
+   "url": "https://en.wikipedia.org/wiki/Menander_I"
+  },
+  {
+   "name": "Dawn, Sialkot: a city with many feathers in its cap",
+   "url": "https://www.dawn.com/news/1625404/sialkot-a-city-with-many-feathers-in-its-cap"
+  },
+  {
+   "name": "Dawn, Footprints: Made in Pakistan (Brazuca, 2014)",
+   "url": "https://dawn.com/news/1109449/footprints-made-in-pakistan"
+  },
+  {
+   "name": "Aurora, Sialkot and about 70% of hand-stitched balls",
+   "url": "https://aurora.dawn.com/news/1144629"
+  },
+  {
+   "name": "The News (TNS), Of Sialkot and the Brazuca",
+   "url": "https://www.thenews.com.pk/tns/detail/556709-sialkot-brazuca"
+  },
+  {
+   "name": "APP, Sialkot: Pakistan's export powerhouse (surgical exports 2024)",
+   "url": "https://www.app.com.pk/?p=1272400"
+  },
+  {
+   "name": "Dawn, Knives, footballs and riches",
+   "url": "https://dawn.com/news/1584618"
+  },
+  {
+   "name": "Wikipedia, Sialkot Dry Port (16 May 1984)",
+   "url": "https://en.wikipedia.org/wiki/Sialkot_Dry_Port"
+  },
+  {
+   "name": "Wikipedia, Sialkot International Airport (2007, private sector)",
+   "url": "https://en.wikipedia.org/wiki/Sialkot_International_Airport"
+  },
+  {
+   "name": "Wikipedia, AirSial (first flight 25 December 2020)",
+   "url": "https://en.wikipedia.org/wiki/AirSial"
+  },
+  {
+   "name": "Wikipedia, Lahore–Sialkot Motorway (91.5 km)",
+   "url": "https://en.wikipedia.org/wiki/M-11_motorway_(Pakistan)"
+  },
+  {
+   "name": "Wikipedia, Iqbal Manzil (born 1877; museum 1977)",
+   "url": "https://en.wikipedia.org/wiki/Iqbal_Manzil"
+  },
+  {
+   "name": "Dawn, Faiz's birthplace Kala Qader",
+   "url": "https://www.dawn.com/news/1737563"
+  },
+  {
+   "name": "Wikipedia, Clock Tower, Sialkot (1922)",
+   "url": "https://en.wikipedia.org/wiki/Clock_Tower,_Sialkot"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "ہاتھ کی سلائی",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"close up of hands stitching panels of a football with needle and thread, warm window light\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک چھوٹے سے کمرے میں، دو ہاتھ سوئی اور دھاگے سے چمڑے کے ٹکڑے جوڑ رہے ہیں۔",
+       "hi": "एक छोटे से कमरे में, दो हाथ सूई और धागे से चमड़े के टुकड़े जोड़ रहे हैं।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"half stitched football on a wooden clamp with thread, macro, soft light\", \"people\": false, \"prompt2\": \"finished white footballs stacked in a pile, close up\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ٹانکا، ٹانکا، ٹانکا۔ اور آہستہ آہستہ ایک فٹ بال بنتا ہے۔",
+       "hi": "टाँका, टाँका, टाँका। और आहिस्ता आहिस्ता एक फ़ुटबॉल बनता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"empty huge football stadium with bright floodlights at night, wide shot\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ فٹ بال شاید کبھی دنیا کے سب سے بڑے میدان تک پہنچے۔",
+       "hi": "यह फ़ुटबॉल शायद कभी दुनिया के सबसे बड़े मैदान तक पहुँचे।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a busy industrial city with factories and green fields around, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے اس شہر کی سیر پر جو دنیا کو فٹ بال دیتا ہے۔ سیالکوٹ۔",
+       "hi": "आज हम चलेंगे उस शहर की सैर पर जो दुनिया को फ़ुटबॉल देता है। सियालकोट।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.49,74.53",
+       "سیالکوٹ",
+       "PAK",
+       "لاہور@31.55,74.34",
+       "گوجرانوالہ@32.16,74.19",
+       "جموں@32.73,74.86"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سیالکوٹ پنجاب کے شمال مشرق میں ہے، دریائے چناب کے پاس، اور کشمیر کے پہاڑوں کے دامن کے قریب۔",
+       "hi": "सियालकोट पंजाब के उत्तर पूरब में है, दरियाए चनाब के पास, और कश्मीर के पहाड़ों के दामन के क़रीब।"
+      },
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً آٹھ لاکھ پینتیس ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन आठ लाख पैंतीस हज़ार थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy old bazaar street with shops and people seen from far, afternoon\", \"people\": true, \"stamp\": \"4,499,394\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پورے ضلع میں تقریباً پینتالیس لاکھ لوگ رہتے ہیں۔",
+       "hi": "और पूरे ज़िले में तक़रीबन पैंतालीस लाख लोग रहते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"shipping boxes with export labels stacked in a warehouse, workers seen from behind\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ شہر چھوٹا ہے، مگر اس کا نام دنیا بھر کی فیکٹریوں اور دکانوں تک جاتا ہے۔",
+       "hi": "यह शहर छोटा है, मगर इसका नाम दुनिया भर की फ़ैक्ट्रियों और दुकानों तक जाता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ساگالا کا شہر",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient walled city on a mound with a river nearby, painting style, golden light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سیالکوٹ کی کہانی ہزاروں سال پرانی ہے۔",
+       "hi": "सियालकोट की कहानी हज़ारों साल पुरानी है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old map of ancient punjab with a marked city, parchment texture, close up\", \"people\": false, \"label\": \"ساگالا\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مانا جاتا ہے کہ یہ پرانے شہر ساگالا کی جگہ پر ہے، جو مدرا نام کی ایک بادشاہت کا دارالحکومت تھا۔",
+       "hi": "माना जाता है कि यह पुराने शहर सागला की जगह पर है, जो मद्रा नाम की एक बादशाहत का दारुल हुकूमत था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient army with horses and spears outside burning city walls, painting style, dramatic sky\", \"people\": true, \"stamp\": \"~2300 saal\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ تقریباً تئیس سو سال پہلے سکندر کی فوج نے اس شہر کو تباہ کیا۔",
+       "hi": "कहा जाता है कि तक़रीबन तेईस सौ साल पहले सिकंदर की फ़ौज ने इस शहर को तबाह किया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient bustling market with traders, horses and goods, painting style, warm light\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر یونانی بادشاہ مینینڈر نے ساگالا کو اپنی راجدھانی بنایا، اور یہ شہر تجارت کا بڑا مرکز بن گیا۔",
+       "hi": "फिर यूनानी बादशाह मिनांडर ने सागला को अपनी राजधानी बनाया, और यह शहर तिजारत का बड़ा मरकज़ बन गया।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient palm leaf manuscript with faded script on a wooden table, candle light, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک مشہور پرانی کتاب میں اس بادشاہ اور ایک بدھ راہب کے سوال جواب لکھے ہیں، اور ان کی کہانی اسی شہر سے جڑی ہے۔",
+       "hi": "एक मशहूर पुरानी किताब में इस बादशाह और एक बुद्ध राहिब के सवाल जवाब लिखे हैं, और उनकी कहानी इसी शहर से जुड़ी है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient stone stupa with monks seen from far walking around it, misty morning, painting style\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس دور میں ساگالا بدھ مت کی سوچ اور علم کا بھی ایک بڑا مرکز تھا۔",
+       "hi": "उस दौर में सागला बुद्ध मत की सोच और इल्म का भी एक बड़ा मरकज़ था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mughal cavalry riding across a plain toward a fort, painting style\", \"people\": true, \"stamp\": \"1520\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بعد میں پندرہ سو بیس میں مغل بادشاہ بابر نے سیالکوٹ فتح کیا۔",
+       "hi": "बाद में पंद्रह सौ बीस में मुग़ल बादशाह बाबर ने सियालकोट फ़तह किया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"crumbling old brick fort walls on a mound in the middle of a city, afternoon light\", \"people\": false, \"label\": \"سیالکوٹ قلعہ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر میں ایک بہت پرانے قلعے کے کھنڈر بھی ہیں۔ لوک کہانیوں کے مطابق اسے راجہ سالبان نے بنوایا تھا۔",
+       "hi": "शहर में एक बहुत पुराने क़िले के खंडर भी हैं। लोक कहानियों के मुताबिक़ इसे राजा सालबान ने बनवाया था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small shops crowded against old ruined walls, street level, daylight, no faces\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر آج اس قلعے کے گرد دکانیں اور کھوکھے بن گئے ہیں، اور اسے بچانے کی ضرورت ہے۔",
+       "hi": "मगर आज इस क़िले के गिर्द दुकानें और खोखे बन गए हैं, और इसे बचाने की ज़रूरत है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "فٹ بال کا شہر",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"shelves of footballs, hockey sticks and cricket gloves in a workshop, warm light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج سیالکوٹ کی سب سے بڑی پہچان ہے، کھیل کا سامان۔",
+       "hi": "आज सियालकोट की सबसे बड़ी पहचान है, खेल का सामान।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rows of workers seen from behind stitching footballs in a large hall, daylight\", \"people\": true, \"stamp\": \"~70%\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک اندازے کے مطابق دنیا میں ہاتھ سے سلے فٹ بالوں کی تقریباً ستر فیصد مانگ یہی شہر پوری کرتا ہے۔",
+       "hi": "एक अंदाज़े के मुताबिक़ दुनिया में हाथ से सिले फ़ुटबॉलों की तक़रीबन सत्तर फ़ीसद माँग यही शहर पूरी करता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.49,74.53",
+       "سیالکوٹ",
+       "PAK",
+       "لاہور@31.55,74.34",
+       "گوجرانوالہ@32.16,74.19",
+       "جموں@32.73,74.86"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پاکستان میں بننے والے فٹ بالوں کا تقریباً پچانوے فیصد اسی ضلع میں بنتا ہے۔",
+       "hi": "और पाकिस्तान में बनने वाले फ़ुटबॉलों का तक़रीबन पचानवे फ़ीसद इसी ज़िले में बनता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"colorful modern football on green grass in a stadium, close up, bright light\", \"people\": false, \"label\": \"برازوکا\", \"stamp\": \"2014\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار چودہ کے فٹ بال ورلڈ کپ کی آفیشل گیند برازوکا بھی سیالکوٹ کی ایک فیکٹری میں بنی۔",
+       "hi": "दो हज़ार चौदह के फ़ुटबॉल वर्ल्ड कप की ऑफ़िशियल गेंद ब्राज़ूका भी सियालकोट की एक फ़ैक्ट्री में बनी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"modern factory floor with machines pressing football panels, bright light, no faces\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ گیند سیالکوٹ کی ایک مقامی کمپنی نے بنائی، جس نے یہ بڑا ٹھیکہ جیتا تھا۔",
+       "hi": "यह गेंद सियालकोट की एक मक़ामी कंपनी ने बनाई, जिसने यह बड़ा ठेका जीता था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"football flying into a goal net in slow motion, stadium lights\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یعنی دنیا کے سب سے بڑے میچ میں جو گیند استعمال ہوئی، وہ پاکستانی ہاتھوں سے نکلی تھی۔",
+       "hi": "यानी दुनिया के सबसे बड़े मैच में जो गेंद इस्तेमाल हुई, वह पाकिस्तानी हाथों से निकली थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"leather gloves and sports jerseys laid neatly on a workshop table, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "فٹ بال کے علاوہ یہاں دستانے، کھیلوں کے کپڑے اور چمڑے کی بہت سی چیزیں بنتی ہیں۔",
+       "hi": "फ़ुटबॉल के अलावा यहाँ दस्ताने, खेलों के कपड़े और चमड़े की बहुत सी चीज़ें बनती हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "سرجری کے اوزار",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"shiny stainless steel surgical scissors and forceps laid out on a blue cloth, macro\", \"people\": false, \"label\": \"سرجیکل\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سیالکوٹ کی دوسری بڑی صنعت ہے، سرجری کے اوزار۔",
+       "hi": "सियालकोट की दूसरी बड़ी सनअत है, सर्जरी के औज़ार।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"craftsman's hands polishing a small steel instrument on a grinding wheel, sparks, close up\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "قینچیاں، چمٹیاں، اور بہت باریک اوزار، جو دنیا بھر کے اسپتالوں میں جاتے ہیں۔",
+       "hi": "क़ैंचियाँ, चिमटियाँ, और बहुत बारीक औज़ार, जो दुनिया भर के अस्पतालों में जाते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"neatly packed boxes of instruments on a factory shelf, soft light\", \"people\": false, \"stamp\": \"$449m\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک رپورٹ کے مطابق دو ہزار چوبیس میں صرف سرجیکل سامان کی برآمد تقریباً پینتالیس کروڑ ڈالر تھی۔",
+       "hi": "एक रिपोर्ट के मुताबिक़ दो हज़ार चौबीस में सिर्फ़ सर्जिकल सामान की बरामद तक़रीबन पैंतालीस करोड़ डॉलर थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"older and younger hands working together at a small metal workshop bench, close up\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ ہنر یہاں نسلوں سے چلا آ رہا ہے، باپ سے بیٹے تک۔",
+       "hi": "यह हुनर यहाँ नस्लों से चला आ रहा है, बाप से बेटे तक।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "اپنا ہوائی اڈہ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"businessmen seen from behind looking at a large plan on a table, office, daylight\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سیالکوٹ کے تاجروں نے ایک ایسا کام کیا جو پوری دنیا میں کم ہی ہوا ہے۔",
+       "hi": "सियालकोट के ताजिरों ने एक ऐसा काम किया जो पूरी दुनिया में कम ही हुआ है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"inland container yard with cranes and stacked containers, aerial, daylight\", \"people\": false, \"label\": \"ڈرائی پورٹ\", \"stamp\": \"1984\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو چوراسی میں انہوں نے مل کر ایک ڈرائی پورٹ بنایا، تاکہ سامان یہیں سے کسٹم ہو کر باہر جا سکے۔",
+       "hi": "उन्नीस सौ चौरासी में उन्होंने मिल कर एक ड्राई पोर्ट बनाया, ताकि सामान यहीं से कस्टम हो कर बाहर जा सके।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"trucks with containers lined up at an inland port gate, aerial, morning\", \"people\": false, \"stamp\": \"2025\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ ڈرائی پورٹ شہر سے تقریباً پندرہ کلومیٹر دور سمبڑیال میں ہے، اور دو ہزار پچیس میں اسے وسطی ایشیا اور روس تک سڑک کے راستے تجارت کا مرکز بنایا گیا۔",
+       "hi": "यह ड्राई पोर्ट शहर से तक़रीबन पंद्रह किलोमीटर दूर सम्बड़ियाल में है, और दो हज़ार पच्चीस में इसे वस्ती एशिया और रूस तक सड़क के रास्ते तिजारत का मरकज़ बनाया गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"modern airport terminal with a plane on the tarmac at sunset, wide\", \"people\": false, \"stamp\": \"2007\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر انہوں نے اپنے پیسوں سے ایک بین الاقوامی ہوائی اڈہ بنایا، جو دو ہزار سات میں چلنا شروع ہوا۔",
+       "hi": "फिर उन्होंने अपने पैसों से एक बैनुल अक़वामी हवाई अड्डा बनाया, जो दो हज़ार सात में चलना शुरू हुआ।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"airplane taking off over green fields, slow motion\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسے جنوبی ایشیا کے پہلے نجی ہوائی اڈوں میں گنا جاتا ہے۔",
+       "hi": "इसे जुनूबी एशिया के पहले निजी हवाई अड्डों में गिना जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"passenger jet in the sky above clouds at sunrise, side view, no logos\", \"people\": false, \"stamp\": \"2020\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور دسمبر دو ہزار بیس میں اسی شہر کے نام پر ایک ایئرلائن نے بھی اڑان بھری، ایئر سیال۔",
+       "hi": "और दिसंबर दो हज़ार बीस में इसी शहर के नाम पर एक एयरलाइन ने भी उड़ान भरी, एयर सियाल।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"airplane window view of clouds and a wing at sunrise\", \"people\": false, \"stamp\": \"2023\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مارچ دو ہزار تئیس میں ایئر سیال نے اپنی پہلی بین الاقوامی پرواز بھی شروع کی۔",
+       "hi": "मार्च दो हज़ार तेईस में एयर सियाल ने अपनी पहली बैनुल अक़वामी परवाज़ भी शुरू की।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.49,74.53",
+       "سیالکوٹ",
+       "PAK",
+       "لاہور@31.55,74.34",
+       "گوجرانوالہ@32.16,74.19",
+       "جموں@32.73,74.86"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور لاہور سے سیالکوٹ تک اب تقریباً اکانوے کلومیٹر لمبی موٹر وے بھی ہے۔",
+       "hi": "और लाहौर से सियालकोट तक अब तक़रीबन इक्यानवे किलोमीटर लंबी मोटरवे भी है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "اقبال کا گھر",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old brick house with wooden balconies in a narrow street, warm afternoon light\", \"people\": false, \"label\": \"اقبال منزل\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سیالکوٹ کی گلیوں میں ایک پرانا گھر ہے، اقبال منزل۔",
+       "hi": "सियालकोट की गलियों में एक पुराना घर है, इक़बाल मंज़िल।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old wooden desk with an inkpot, a pen and a book of poetry, soft window light\", \"people\": false, \"stamp\": \"1877\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی گھر میں اٹھارہ سو ستتر میں علامہ اقبال پیدا ہوئے، جنہوں نے پاکستان کا خواب دیکھا۔",
+       "hi": "इसी घर में अठारह सौ सतत्तर में अल्लामा इक़बाल पैदा हुए, जिन्होंने पाकिस्तान का ख़्वाब देखा।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"museum room with old furniture, framed photos and glass cases, soft light\", \"people\": false, \"stamp\": \"1977\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو ستتر میں یہ گھر ایک لائبریری اور میوزیم بنا دیا گیا۔",
+       "hi": "उन्नीस सौ सतत्तर में यह घर एक लाइब्रेरी और म्यूज़ियम बना दिया गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old school building with arches and a bell, sepia photograph look\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی ضلع کے ایک گاؤں سے ایک اور بڑے شاعر فیض بھی آئے، جنہوں نے سیالکوٹ کے ایک اسکول میں پڑھا۔",
+       "hi": "इसी ज़िले के एक गाँव से एक और बड़े शायर फ़ैज़ भी आए, जिन्होंने सियालकोट के एक स्कूल में पढ़ा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fountain pen writing urdu calligraphy on paper, close up, warm light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یعنی یہ شہر صرف ہاتھ کا ہنر نہیں، قلم کا ہنر بھی جانتا ہے۔",
+       "hi": "यानी यह शहर सिर्फ़ हाथ का हुनर नहीं, क़लम का हुनर भी जानता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "مرالہ کا پانی",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"wide river barrage with many gates and rushing water, aerial, sunny day\", \"people\": false, \"label\": \"مرالہ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سیالکوٹ کے پاس دریائے چناب پر مرالہ ہیڈ ورکس ہے۔",
+       "hi": "सियालकोट के पास दरियाए चनाब पर मराला हेड वर्क्स है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old canal head with stone arches and water flowing, sepia photograph look\", \"people\": false, \"stamp\": \"1912\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ انیس سو چھ سے انیس سو بارہ کے بیچ بنا، اور یہاں سے اپر چناب نہر نکلی، جو انیس سو بارہ میں کھلی۔",
+       "hi": "यह उन्नीस सौ छह से उन्नीस सौ बारह के बीच बना, और यहाँ से अपर चनाब नहर निकली, जो उन्नीस सौ बारह में खुली।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"concrete barrage with gates and a road on top, river flowing, daylight\", \"people\": false, \"stamp\": \"1968\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو اڑسٹھ میں یہاں ایک نیا بیراج بنایا گیا۔",
+       "hi": "उन्नीस सौ अड़सठ में यहाँ एक नया बैराज बनाया गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"families seen from far by a river bank at sunset, birds over water\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج یہاں سے نکلنے والی نہریں پنجاب کے لاکھوں ایکڑ کھیتوں کو پانی دیتی ہیں، اور یہ جگہ سیر کے لیے بھی مشہور ہے۔",
+       "hi": "आज यहाँ से निकलने वाली नहरें पंजाब के लाखों एकड़ खेतों को पानी देती हैं, और यह जगह सैर के लिए भी मशहूर है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "گھنٹہ گھر",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old clock tower in a busy bazaar square with rickshaws around, afternoon\", \"people\": false, \"label\": \"گھنٹہ گھر\", \"stamp\": \"1922\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر کے صدر بازار میں ایک پرانا گھنٹہ گھر ہے، جو انیس سو بائیس میں مکمل ہوا۔",
+       "hi": "शहर के सदर बाज़ार में एक पुराना घंटा घर है, जो उन्नीस सौ बाईस में मुकम्मल हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"close up of an old clock face with roman numerals, blue sky behind\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کی بنیاد شہر کے مقامی مخیر لوگوں نے مل کر رکھی تھی۔",
+       "hi": "इसकी बुनियाद शहर के मक़ामी मुख़य्यर लोगों ने मिल कर रखी थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy evening market lanes with lights and shoppers seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج بھی یہ گھنٹہ گھر شہر کی سب سے مشہور نشانی ہے، اور آس پاس کے بازاروں میں ہر وقت رونق رہتی ہے۔",
+       "hi": "आज भी यह घंटा घर शहर की सबसे मशहूर निशानी है, और आस पास के बाज़ारों में हर वक़्त रौनक़ रहती है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ سیالکوٹ",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old city skyline at sunset with a clock tower and factory chimneys\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جو ہزاروں سال پرانا ہے، مگر آج بھی دنیا کے ساتھ قدم ملا کر چلتا ہے۔",
+       "hi": "एक शहर जो हज़ारों साल पुराना है, मगर आज भी दुनिया के साथ क़दम मिला कर चलता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hands holding a finished football up to the light, close up\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جہاں ہاتھوں کی محنت دنیا کے میدانوں اور اسپتالوں تک پہنچتی ہے۔",
+       "hi": "जहाँ हाथों की मेहनत दुनिया के मैदानों और अस्पतालों तक पहुँचती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"city lights at dusk with a plane flying overhead, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا سیالکوٹ۔",
+       "hi": "यह था सियालकोट।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"road leading out of a city between green fields at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+ "title": "Ratodero ki Sair: Mithai se Chawal Tak | رتوڈیرو کی سیر: مٹھائی سے چاول تک",
+ "title_ur": "رتوڈیرو کی سیر: مٹھائی سے چاول تک",
+ "thumb_ur": "رتوڈیرو",
+ "place": "Ratodero, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Ratodero (sweets; rice mills; Imperial Gazetteer 4,281; 2023: 81,935)",
+   "url": "https://en.wikipedia.org/wiki/Ratodero"
+  },
+  {
+   "name": "CityPopulation.de, Ratodero (1972–2023)",
+   "url": "https://citypopulation.de/en/pakistan/sindh/larkana/8110404__ratodero"
+  },
+  {
+   "name": "Wikipedia, Ratodero Tehsil",
+   "url": "https://en.wikipedia.org/wiki/Ratodero_Tehsil"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "مٹھائی کا قصبہ",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old sweet shop with trays of sweets, sepia\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تقسیم سے پہلے سندھ کا ایک قصبہ اپنی مٹھائیوں کے لیے مشہور تھا۔",
+       "hi": "तक़सीम से पहले सिंध का एक क़स्बा अपनी मिठाइयों के लिए मशहूर था।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rice paddies with green shoots\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج اس کی پہچان دھان اور چاول ہیں۔",
+       "hi": "आज इसकी पहचान धान और चावल हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town among rice fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے رتوڈیرو کی سیر پر۔",
+       "hi": "आज हम चलेंगे रतोडेरो की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "27.80,68.29",
+       "رتوڈیرو",
+       "PAK",
+       "لاڑکانہ@27.56,68.21",
+       "شکارپور@27.96,68.64",
+       "شہدادکوٹ@27.85,67.91"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "رتوڈیرو سندھ کے ضلع لاڑکانہ کا ایک شہر اور تعلقہ ہے، لاڑکانہ شہر سے تقریباً اٹھائیس کلومیٹر دور۔",
+       "hi": "रतोडेरो सिंध के ज़िले लाड़काना का एक शहर और तअल्लुक़ा है, लाड़काना शहर से तक़रीबन अट्ठाईस किलोमीटर दूर।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"81,935\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً بیاسی ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन बयासी हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old gazetteer pages, sepia\", \"people\": false, \"stamp\": \"4,281\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بیسویں صدی کے شروع میں انگریزوں کے گزیٹیئر میں یہاں کی آبادی صرف تقریباً چار ہزار تین سو لکھی گئی۔",
+       "hi": "बीसवीं सदी के शुरू में अंग्रेज़ों के गज़ेटियर में यहाँ की आबादी सिर्फ़ तक़रीबन चार हज़ार तीन सौ लिखी गई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among rice fields, aerial\", \"people\": false, \"stamp\": \"377,923\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پورے تعلقے کی آبادی تقریباً تین لاکھ اٹھہتر ہزار ہے۔",
+       "hi": "और पूरे तअल्लुक़े की आबादी तक़रीबन तीन लाख अठहत्तर हज़ार है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "بڑھتا قصبہ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "27.80,68.29",
+       "رتوڈیرو",
+       "PAK",
+       "لاڑکانہ@27.56,68.21",
+       "شکارپور@27.96,68.64",
+       "شہدادکوٹ@27.85,67.91"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو بہتر میں یہاں تقریباً تیرہ ہزار لوگ تھے۔ انیس سو اٹھانوے میں تقریباً چالیس ہزار۔",
+       "hi": "उन्नीस सौ बहत्तर में यहाँ तक़रीबन तेरह हज़ार लोग थे। उन्नीस सौ अट्ठानवे में तक़रीबन चालीस हज़ार।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"new houses at the edge of a town\", \"people\": false, \"stamp\": \"2017: 67,502\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور دو ہزار سترہ میں تقریباً ساڑھے سڑسٹھ ہزار۔",
+       "hi": "और दो हज़ार सत्रह में तक़रीबन साढ़े सड़सठ हज़ार।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient brick ruins\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، اسی علاقے کے ڈوکری کی سیر ہم پہلے کر چکے ہیں۔ موہنجو داڑو والا تعلقہ۔",
+       "hi": "याद रहे, इसी इलाक़े के डोकरी की सैर हम पहले कर चुके हैं। मोहनजोदड़ो वाला तअल्लुक़ा।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "چاول کی ملیں",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rice mill with sacks being loaded, people seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کا بڑا کاروبار دھان اور چاول ہے، اور شہر میں بہت سی چاول کی ملیں ہیں۔",
+       "hi": "यहाँ का बड़ा कारोबार धान और चावल है, और शहर में बहुत सी चावल की मिलें हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tractor trolleys loaded with paddy on a road\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "فصل کے موسم میں ٹریکٹر ٹرالیاں دھان سے لدی شہر کی طرف آتی ہیں۔",
+       "hi": "फ़सल के मौसम में ट्रैक्टर ट्रॉलियाँ धान से लदी शहर की तरफ़ आती हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ رتوڈیرو",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rice fields at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک قصبہ جو کبھی مٹھائی سے میٹھا تھا، اور آج چاول سے بھرا ہے۔",
+       "hi": "एक क़स्बा जो कभी मिठाई से मीठा था, और आज चावल से भरा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا رتوڈیرو۔",
+       "hi": "यह था रतोडेरो।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"canal road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

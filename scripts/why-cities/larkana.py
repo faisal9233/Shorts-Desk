@@ -1,0 +1,107 @@
+from make import build
+
+S = {"speed": 0.88, "pause": 0.5}
+chapters = [
+ ("مٹی کے نیچے ایک شہر", "mystery", [
+  ("سندھ کے میدان میں، کھیتوں کے بیچ، اینٹوں کا ایک خاموش شہر کھڑا ہے۔", "सिंध के मैदान में, खेतों के बीच, ईंटों का एक ख़ामोश शहर खड़ा है।", "ancient brick ruins with straight streets in a flat plain, aerial, soft morning haze", 0, S),
+  ("اس کی گلیوں میں نہ کوئی دکان کھلی ہے، نہ کوئی بچہ کھیلتا ہے۔", "इसकी गलियों में न कोई दुकान खुली है, न कोई बच्चा खेलता है।", "empty narrow ancient brick lane with walls on both sides, quiet afternoon light", 0, {"b": "close up of very old weathered bricks with cracks"}),
+  ("مگر ساڑھے چار ہزار سال پہلے، یہاں دنیا کا ایک بڑا شہر بستا تھا۔", "मगर साढ़े चार हज़ार साल पहले, यहाँ दुनिया का एक बड़ा शहर बसता था।", "reconstruction painting of a busy ancient brick city with people and carts, warm light", 1, {"hit": True}),
+  ("اور اس شہر سے صرف اٹھائیس کلومیٹر دور، آج ایک زندہ شہر ہے۔ لاڑکانہ۔", "और इस शहर से सिर्फ़ अट्ठाईस किलोमीटर दूर, आज एक ज़िंदा शहर है। लाड़काना।", "busy modern town with green fields around, aerial, golden hour", 0, {"pause": 0.6}),
+ ]),
+ ("ایک نظر میں", "modern", [
+  ("لاڑکانہ سندھ کے شمال مغرب میں، دریائے سندھ کے دائیں جانب ہے۔", "लाड़काना सिंध के उत्तर पच्छिम में, दरियाए सिंध के दाएँ जानिब है।", "MAP", 0, {}),
+  ("یہ سکھر کے جنوب مغرب میں ہے، اور دونوں شہروں کے بیچ زرخیز کھیت ہیں۔", "यह सक्खर के जुनूब पच्छिम में है, और दोनों शहरों के बीच ज़रख़ेज़ खेत हैं।", "MAP", 0, {}),
+  ("دو ہزار سترہ کی مردم شماری میں اس کی آبادی تقریباً چار لاکھ نوے ہزار تھی۔", "दो हज़ार सत्रह की मर्दुम शुमारी में इसकी आबादी तक़रीबन चार लाख नब्बे हज़ार थी।", "busy town bazaar with rickshaws and fruit stalls, people seen from far, afternoon", 1, {"stamp": "490,508"}),
+  ("اس شہر کا پرانا نام چانڈکا تھا، اور آج بھی یہ نام کئی جگہوں پر ملتا ہے۔", "इस शहर का पुराना नाम चांडका था, और आज भी यह नाम कई जगहों पर मिलता है।", "old signboard with sindhi lettering on a brick building, close up", 0, {"label": "چانڈکا"}),
+  ("اس کے سرسبز کھیتوں کی وجہ سے، اسے کبھی کبھی سندھ کا باغ بھی کہا جاتا ہے۔", "इसके सरसब्ज़ खेतों की वजह से, इसे कभी कभी सिंध का बाग़ भी कहा जाता है।", "lush green rice fields with canals and palm trees, morning light", 0, {}),
+ ]),
+ ("نام کی کہانی", "warm", [
+  ("لاڑکانہ نام کہاں سے آیا؟ اس پر کئی کہانیاں ہیں۔", "लाड़काना नाम कहाँ से आया? इस पर कई कहानियाँ हैं।", "old hand drawn map of sindh with a river and small towns, parchment, close up", 0, {}),
+  ("ایک روایت کے مطابق یہ شہر تقریباً تین سو سال پہلے لاڑک نام کے ایک قبیلے نے بسایا۔", "एक रिवायत के मुताबिक़ यह शहर तक़रीबन तीन सौ साल पहले लाड़क नाम के एक क़बीले ने बसाया।", "small mud brick village by a canal with fishermen's boats, painting style, morning", 1, {"label": "لاڑک"}),
+  ("کچھ کہتے ہیں کہ یہ لاڑ کے علاقے سے آنے والے مچھیرے تھے، اور کچھ انہیں سمہ قبیلے کی ایک شاخ بتاتے ہیں۔", "कुछ कहते हैं कि यह लाड़ के इलाक़े से आने वाले मछेरे थे, और कुछ इन्हें सम्मा क़बीले की एक शाख़ बताते हैं।", "fishermen seen from far pulling nets from a river at dawn, painting style", 1, {}),
+  ("یہ بستی غاڑ واہ نام کی ایک نہر کے کنارے بسی، جو کلہوڑا حکمرانوں کے دور میں کھودی گئی تھی۔", "यह बस्ती ग़ाड़ वाह नाम की एक नहर के किनारे बसी, जो कल्होड़ा हुक्मरानों के दौर में खोदी गई थी।", "old narrow canal lined with trees and a small village beside it, painting style", 0, {}),
+  ("کلہوڑا خاندان نے اٹھارہویں صدی میں سندھ پر حکومت کی، اور اسی دور کی ایک کتاب میں لاڑکانہ کا پہلی بار ذکر ملتا ہے۔", "कल्होड़ा ख़ानदान ने अठारहवीं सदी में सिंध पर हुकूमत की, और इसी दौर की एक किताब में लाड़काना का पहली बार ज़िक्र मिलता है।", "old persian manuscript page with ornate border, candle light, close up", 0, {"stamp": "1701–1783"}),
+  ("اسی دور میں یہاں کئی باغ بھی لگائے گئے، جن میں سے کچھ آج بھی باقی ہیں۔", "इसी दौर में यहाँ कई बाग़ भी लगाए गए, जिनमें से कुछ आज भी बाक़ी हैं।", "old garden with tall trees and a brick path, dappled sunlight", 0, {}),
+ ]),
+ ("موئن جو دڑو", "epic", [
+  ("لاڑکانہ کی سب سے بڑی پہچان ہے، موئن جو دڑو۔", "लाड़काना की सबसे बड़ी पहचान है, मोहन जो दड़ो।", "wide view of mohenjo daro style brick ruins with a stupa mound, blue sky", 0, {"label": "موئن جو دڑو", "hit": True}),
+  ("یہ شہر تقریباً ساڑھے چار ہزار سال پہلے، وادیٔ سندھ کی تہذیب کے دور میں بسایا گیا۔", "यह शहर तक़रीबन साढ़े चार हज़ार साल पहले, वादी ए सिंध की तहज़ीब के दौर में बसाया गया।", "MAP", 0, {"stamp": "~4500 saal"}),
+  ("یہ دریائے سندھ کے سیلابی میدان میں ایک اونچی قدرتی جگہ پر بنایا گیا تھا، تاکہ سیلاب سے بچا رہے۔", "यह दरियाए सिंध के सैलाबी मैदान में एक ऊँची क़ुदरती जगह पर बनाया गया था, ताकि सैलाब से बचा रहे।", "ancient city on a raised mound with a wide river plain around it, painting style, aerial", 0, {}),
+  ("ایک اندازے کے مطابق، اپنے عروج پر یہاں تقریباً چالیس ہزار لوگ رہتے تھے۔", "एक अंदाज़े के मुताबिक़, अपने उरूज पर यहाँ तक़रीबन चालीस हज़ार लोग रहते थे।", "painting of an ancient city street with houses, wells and people seen from far", 1, {"stamp": "~40,000"}),
+  ("اس کی گلیاں سیدھی تھیں، گھروں میں کنویں تھے، اور گندے پانی کے لیے نالیاں بنی تھیں۔", "इसकी गलियाँ सीधी थीं, घरों में कुएँ थे, और गंदे पानी के लिए नालियाँ बनी थीं।", "ancient brick drain running along a street with covered sections, close up", 0, {}),
+  ("یہاں کے لوگ پکی اینٹیں استعمال کرتے تھے، اور تقریباً ہر اینٹ ایک ہی ناپ کی ہوتی تھی۔", "यहाँ के लोग पक्की ईंटें इस्तेमाल करते थे, और तक़रीबन हर ईंट एक ही नाप की होती थी।", "neat rows of ancient fired bricks in a wall, close up, side light", 0, {}),
+  ("سوچیں، اس زمانے میں دنیا کے بہت سے حصوں میں ایسا انتظام کسی نے سوچا بھی نہیں تھا۔", "सोचें, उस ज़माने में दुनिया के बहुत से हिस्सों में ऐसा इंतज़ाम किसी ने सोचा भी नहीं था।", "ancient round brick well with worn edges, top down view, soft light", 0, {}),
+ ]),
+ ("بڑا تالاب", "warm", [
+  ("یہاں ایک مشہور تالاب ہے، جسے گریٹ باتھ کہا جاتا ہے۔", "यहाँ एक मशहूर तालाब है, जिसे ग्रेट बाथ कहा जाता है।", "large rectangular ancient brick pool with steps going down, sunlight, no people", 0, {"label": "گریٹ باتھ"}),
+  ("یہ تقریباً بارہ میٹر لمبا، سات میٹر چوڑا، اور ڈھائی میٹر گہرا ہے۔", "यह तक़रीबन बारह मीटर लंबा, सात मीटर चौड़ा, और ढाई मीटर गहरा है।", "MAP", 0, {"stamp": "12 × 7 × 2.4 m"}),
+  ("پانی نہ رسے، اس کے لیے اینٹوں کے نیچے تارکول کی تہہ لگائی گئی تھی۔", "पानी न रिसे, इसके लिए ईंटों के नीचे तारकोल की तह लगाई गई थी।", "close up of tightly laid ancient bricks with dark sealing layer between them", 0, {"hit": True}),
+  ("ماہرین کا خیال ہے کہ یہ شاید رسمی غسل کے لیے استعمال ہوتا تھا، مگر یہ بات پکی نہیں۔", "माहिरीन का ख़याल है कि यह शायद रस्मी ग़ुस्ल के लिए इस्तेमाल होता था, मगर यह बात पक्की नहीं।", "ancient pool steps with long shadows at sunset, quiet mood", 0, {}),
+  ("اس کے دونوں طرف اینٹوں کی سیڑھیاں نیچے پانی تک جاتی ہیں۔", "इसके दोनों तरफ़ ईंटों की सीढ़ियाँ नीचे पानी तक जाती हैं।", "ancient brick steps leading down into an empty pool, low angle, warm light", 0, {}),
+  ("پاس ہی اٹھہتر کمروں کی ایک عمارت ہے، جسے کالج ہال کہا جاتا ہے۔", "पास ही अठहत्तर कमरों की एक इमारत है, जिसे कॉलेज हॉल कहा जाता है।", "maze of ancient brick room foundations seen from above, aerial", 0, {"stamp": "78 rooms"}),
+ ]),
+ ("دریافت کی کہانی", "epic", [
+  ("ہزاروں سال تک یہ شہر مٹی کے نیچے دبا رہا۔", "हज़ारों साल तक यह शहर मिट्टी के नीचे दबा रहा।", "large earthen mound in a flat plain with a small ruin on top, morning haze", 0, {}),
+  ("پھر انیس سو بائیس میں ایک ماہر آثار آر ڈی بینرجی نے یہاں اس کے آثار پہچانے۔", "फिर उन्नीस सौ बाईस में एक माहिर ए आसार आर डी बैनर्जी ने यहाँ इसके आसार पहचाने।", "1920s archaeologist seen from behind with a hat looking at a mound, sepia photograph look", 1, {"stamp": "1922"}),
+  ("وہ آرکیالوجیکل سروے آف انڈیا کے لیے کام کر رہے تھے، مگر جلد ہی ان کا تبادلہ ہو گیا، اور کام دوسروں کو سونپ دیا گیا۔", "वह आर्कियोलॉजिकल सर्वे ऑफ़ इंडिया के लिए काम कर रहे थे, मगर जल्द ही उनका तबादला हो गया, और काम दूसरों को सौंप दिया गया।", "old office desk with maps, a typewriter and survey reports, sepia, close up", 0, {}),
+  ("بعد میں انیس سو چھبیس سے انیس سو اکتیس تک یہاں بڑی کھدائی ہوئی۔", "बाद में उन्नीस सौ छब्बीस से उन्नीस सौ इकत्तीस तक यहाँ बड़ी खुदाई हुई।", "old photograph look of workers seen from far digging long trenches at a ruin", 1, {"stamp": "1926–1931"}),
+  ("انیس سو چھبیس میں یہاں سے کانسی کی ایک چھوٹی سی مورت ملی، جسے ڈانسنگ گرل کہا جاتا ہے۔ یہ صرف ساڑھے دس سینٹی میٹر اونچی ہے۔", "उन्नीस सौ छब्बीस में यहाँ से काँसे की एक छोटी सी मूरत मिली, जिसे डांसिंग गर्ल कहा जाता है। यह सिर्फ़ साढ़े दस सेंटीमीटर ऊँची है।", "museum glass case with small ancient bronze and clay artifacts under soft spotlight", 0, {"stamp": "10.5 cm"}),
+  ("آج یہ مورت سرحد پار دہلی کے نیشنل میوزیم میں رکھی ہے۔", "आज यह मूरत सरहद पार दिल्ली के नेशनल म्यूज़ियम में रखी है।", "grand museum hall with display cases and soft lighting, no people", 0, {}),
+  ("انیس سو اسی میں یونیسکو نے موئن جو دڑو کو عالمی ورثہ قرار دیا۔", "उन्नीस सौ अस्सी में यूनेस्को ने मोहन जो दड़ो को आलमी विरसा क़रार दिया।", "ancient ruins with a heritage plaque in the foreground, daylight", 0, {"stamp": "1980", "label": "UNESCO", "hit": True}),
+  ("آج ان اینٹوں کو نمک، بارش اور وقت سے بچانا ایک بڑا چیلنج ہے۔", "आज इन ईंटों को नमक, बारिश और वक़्त से बचाना एक बड़ा चैलेंज है।", "white salt crust on old crumbling bricks, macro, side light", 0, {}),
+ ]),
+ ("نہریں اور چاول", "upbeat", [
+  ("لاڑکانہ کی زندگی پانی سے جڑی ہے۔", "लाड़काना की ज़िंदगी पानी से जुड़ी है।", "canal water flowing between green rice paddies, aerial, morning", 0, {}),
+  ("انیس سو اکتیس بتیس میں سکھر بیراج بننے کے بعد، شہر کے مغرب میں دادو کینال اور مشرق میں رائس کینال بہنے لگی۔", "उन्नीस सौ इकत्तीस बत्तीस में सक्खर बैराज बनने के बाद, शहर के मग़रिब में दादू कैनाल और मशरिक़ में राइस कैनाल बहने लगी।", "MAP", 0, {"label": "رائس کینال"}),
+  ("رائس کینال کا پانی گرمیوں میں چاول کے کھیتوں کو جاتا ہے۔", "राइस कैनाल का पानी गर्मियों में चावल के खेतों को जाता है।", "farmers seen from far planting rice seedlings in flooded fields, sunny", 1, {}),
+  ("یہ شہر اپنے چاول کے لیے مشہور رہا ہے۔ پرانی کتابوں میں یہاں کے سگداسی چاول کا ذکر ملتا ہے۔", "यह शहर अपने चावल के लिए मशहूर रहा है। पुरानी किताबों में यहाँ के सुगदासी चावल का ज़िक्र मिलता है।", "close up of long rice grains pouring from hands into a basket", 1, {}),
+  ("مگر ایک رپورٹ کے مطابق آج شہر کا گندا پانی بھی اس نہر میں جا رہا ہے، جو صحت کے لیے خطرہ ہے۔", "मगर एक रिपोर्ट के मुताबिक़ आज शहर का गंदा पानी भी इस नहर में जा रहा है, जो सेहत के लिए ख़तरा है।", "polluted canal with foam and plastic near a town edge, grey light", 0, {}),
+ ]),
+ ("امرود کا شہر", "festive", [
+  ("اور لاڑکانہ کی ایک اور میٹھی پہچان ہے، امرود۔", "और लाड़काना की एक और मीठी पहचान है, अमरूद।", "pile of green and yellow guavas in a market basket, close up, warm light", 0, {"label": "امرود", "hit": True}),
+  ("یہاں کے امرود اور بیر ملک بھر میں مشہور ہیں، اور ضلع ہر سال ہزاروں ٹن پھل اگاتا ہے۔", "यहाँ के अमरूद और बेर मुल्क भर में मशहूर हैं, और ज़िला हर साल हज़ारों टन फल उगाता है।", "guava orchard with fruit hanging on branches, morning sun", 0, {}),
+  ("سردیوں میں سڑک کنارے ٹھیلوں پر امرود نمک اور مرچ کے ساتھ بکتے ہیں۔", "सर्दियों में सड़क किनारे ठेलों पर अमरूद नमक और मिर्च के साथ बिकते हैं।", "roadside cart with sliced guavas sprinkled with red chili and salt, close up", 0, {}),
+  ("بہت سے گھرانوں کا روزگار انہی باغوں سے جڑا ہے، توڑنے والوں سے لے کر منڈی تک۔", "बहुत से घरानों का रोज़गार इन्हीं बाग़ों से जुड़ा है, तोड़ने वालों से ले कर मंडी तक।", "workers seen from behind carrying crates of guavas out of an orchard, morning", 1, {}),
+  ("مگر حالیہ برسوں میں پھل کی مکھی نے باغوں کو کافی نقصان پہنچایا ہے، اور کسان پریشان ہیں۔", "मगर हालिया बरसों में फल की मक्खी ने बाग़ों को काफ़ी नुक़सान पहुँचाया है, और किसान परेशान हैं।", "close up of a damaged guava with small holes on a branch", 0, {}),
+ ]),
+ ("آج کا لاڑکانہ", "modern", [
+  ("بیسویں صدی میں لاڑکانہ ملکی سیاست کا ایک اہم مرکز بنا، کیونکہ کئی بڑے سیاسی رہنماؤں کا تعلق اسی ضلع سے رہا ہے۔", "बीसवीं सदी में लाड़काना मुल्की सियासत का एक अहम मरकज़ बना, क्योंकि कई बड़े सियासी रहनुमाओं का तअल्लुक़ इसी ज़िले से रहा है।", "town square with flags on poles and buildings, afternoon, people seen from far", 1, {}),
+  ("بیس اپریل انیس سو تہتر کو یہاں چانڈکا میڈیکل کالج کھلا، جو سندھ کا چوتھا میڈیکل کالج تھا۔", "बीस अप्रैल उन्नीस सौ तिहत्तर को यहाँ चांडका मेडिकल कॉलेज खुला, जो सिंध का चौथा मेडिकल कॉलेज था।", "old medical college building with arches and trees, morning", 0, {"stamp": "1973"}),
+  ("دو ہزار آٹھ میں اسے میڈیکل یونیورسٹی کا درجہ مل گیا۔", "दो हज़ार आठ में इसे मेडिकल यूनिवर्सिटी का दर्जा मिल गया।", "medical students seen from behind walking into a university building with white coats", 1, {"stamp": "2008"}),
+  ("دو ہزار پانچ میں ضلع لاڑکانہ کو تقسیم کر کے قمبر شہدادکوٹ کا نیا ضلع بنایا گیا۔", "दो हज़ार पाँच में ज़िला लाड़काना को तक़सीम कर के क़म्बर शहदादकोट का नया ज़िला बनाया गया।", "MAP", 0, {"stamp": "2005"}),
+  ("آج یہاں سندھ کے بہت سے علاقوں سے طالب علم ڈاکٹر بننے آتے ہیں۔", "आज यहाँ सिंध के बहुत से इलाक़ों से तालिब इल्म डॉक्टर बनने आते हैं।", "stethoscope and textbooks on a desk by a window, soft light", 0, {}),
+  ("اور شہر کے پاس ہی موئن جو دڑو کا ہوائی اڈہ ہے، جہاں سے سیاح اس پرانے شہر کو دیکھنے آتے ہیں۔", "और शहर के पास ही मोहन जो दड़ो का हवाई अड्डा है, जहाँ से सय्याह इस पुराने शहर को देखने आते हैं।", "small airport runway in a flat green plain with a plane landing, sunny", 0, {}),
+ ]),
+ ("خدا حافظ لاڑکانہ", "emotional", [
+  ("ایک شہر جو دنیا کے سب سے پرانے شہروں میں سے ایک کا پڑوسی ہے۔", "एक शहर जो दुनिया के सबसे पुराने शहरों में से एक का पड़ोसी है।", "ancient ruins at golden hour with long shadows and a modern town far behind", 0, {}),
+  ("جہاں نہریں چاول اگاتی ہیں، اور باغوں میں امرود پکتے ہیں۔", "जहाँ नहरें चावल उगाती हैं, और बाग़ों में अमरूद पकते हैं।", "rice fields glowing at sunset with a canal reflecting the sky", 0, {}),
+  ("یہ تھا لاڑکانہ۔", "यह था लाड़काना।", "town lights at dusk with palm trees silhouetted, slow push in", 0, {"pause": 0.6}),
+  ("پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔", "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।", "road between rice fields at dawn, slow drone forward", 0, {"pause": 0.8}),
+ ]),
+]
+
+sources = [
+ ("Dawn, History of 'Larkano' highlighted at conference", "https://www.dawn.com/news/1380181"),
+ ("The Friday Times, The lost Bagi forest (Larak tribe)", "https://thefridaytimes.com/21-Dec-2025/lost-bagi-forest-green-shield-hid-ancient-civilization"),
+ ("Sindh Courier, Larkana's Kalhora-era gardens", "https://sindhcourier.com/?p=11439"),
+ ("Wikipedia, Larkana (Chandka; 2017: 490,508; 28 km to Mohenjo-daro)", "https://en.wikipedia.org/wiki/Larkana"),
+ ("Wikipedia, Larkana District", "https://en.wikipedia.org/wiki/Larkana_District"),
+ ("Wikipedia, History of Larkana (canals after the Sukkur Barrage; sugdasi rice)", "https://en.wikipedia.org/wiki/History_of_Larkana"),
+ ("Wikipedia, Mohenjo-daro (about 4,500 years old; about 40,000; UNESCO 1980)", "https://en.wikipedia.org/wiki/Mohenjo-daro"),
+ ("Wikipedia, Great Bath, Mohenjo-daro", "https://en.wikipedia.org/wiki/Great_Bath,_Mohenjo-daro"),
+ ("National Geographic, Rediscovering the lost city of Mohenjo Daro", "https://www.nationalgeographic.com/history/article/mohenjo-daro"),
+ ("Linda Hall Library, R. D. Banerji (1922)", "https://www.lindahall.org/about/news/scientist-of-the-day/r-d-banerji/"),
+ ("Linda Hall Library, Ernest Mackay (1926–1931)", "https://www.lindahall.org/about/news/scientist-of-the-day/ernest-mackay"),
+ ("Wikipedia, Dancing Girl (sculpture)", "https://en.wikipedia.org/wiki/Dancing_Girl_(sculpture)"),
+ ("Harappa.com, Mohenjo-daro", "https://www.harappa.com/mohenjodaroessay.html"),
+ ("Dawn, Rice Canal and Larkana's kharif rice", "https://www.dawn.com/news/1600791"),
+ ("Daily Times, Sewage into Rice Canal posing health threats", "https://dailytimes.com.pk/323620/sewage-into-rice-canal-posing-health-threats/"),
+ ("Dawn, Larkana's guava growers and fruit fly", "https://www.dawn.com/news/2038858"),
+ ("Wikipedia, Chandka Medical College (20 April 1973; university 2008)", "https://en.wikipedia.org/wiki/Chandka_Medical_College"),
+ ("Wikipedia, Moenjodaro Airport", "https://en.wikipedia.org/wiki/Moenjodaro_Airport"),
+]
+
+build({"title": "Larkana ki Sair: Mohenjo-daro ka Padosi | لاڑکانہ کی سیر: موئن جو دڑو کا پڑوسی",
+       "title_ur": "لاڑکانہ کی سیر: موئن جو دڑو کا پڑوسی", "thumb_ur": "لاڑکانہ: ساڑھے چار ہزار سال", "place": "Larkana, Pakistan"},
+      ['27.56,68.21', 'لاڑکانہ', 'PAK', 'سکھر@27.70,68.86', 'کراچی@24.86,67.01', 'موئن جو دڑو@27.33,68.14'],
+      chapters, sources, 'larkana.json')

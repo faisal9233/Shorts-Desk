@@ -1,0 +1,411 @@
+{
+ "title": "Jacobabad ki Sair: Garmi ki Hadd | جیکب آباد کی سیر: گرمی کی حد",
+ "title_ur": "جیکب آباد کی سیر: گرمی کی حد",
+ "thumb_ur": "جیکب آباد: 50°C+",
+ "place": "Jacobabad, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Jacobabad (Khangarh 1847; 2023: 219,315; heat)",
+   "url": "https://en.wikipedia.org/wiki/Jacobabad"
+  },
+  {
+   "name": "Wikipedia, Jacobabad District (2023: 1,174,097)",
+   "url": "https://en.wikipedia.org/wiki/Jacobabad_District"
+  },
+  {
+   "name": "Dawn, Sizzling heat and water-logging of Jacobabad",
+   "url": "https://dawn.com/news/1608621"
+  },
+  {
+   "name": "Inside Climate News, One of the hottest cities on the planet (wet-bulb)",
+   "url": "https://insideclimatenews.org/?p=63134"
+  },
+  {
+   "name": "FIBIS Wiki, Jacobabad (founder 1847; died 1858)",
+   "url": "https://wiki.fibis.org/w/Jacobabad"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "آگ کا شہر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"empty sunbaked street with heat haze, harsh midday sun\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جون کی ایک دوپہر۔ سڑکیں خالی ہیں، ہوا جیسے بھٹی سے نکل رہی ہو۔",
+       "hi": "जून की एक दोपहर। सड़कें ख़ाली हैं, हवा जैसे भट्टी से निकल रही हो।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"thermometer showing over 50 degrees in bright sun, close up\", \"people\": false, \"stamp\": \"50°C+\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تھرمامیٹر پچاس ڈگری سے اوپر جا رہا ہے۔",
+       "hi": "थर्मामीटर पचास डिग्री से ऊपर जा रहा है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"man seen from far pouring water over his head at a hand pump\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ دنیا کے سب سے گرم شہروں میں سے ایک ہے۔",
+       "hi": "यह दुनिया के सबसे गर्म शहरों में से एक है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a flat hot city with heat haze, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے جیکب آباد کی سیر پر۔",
+       "hi": "आज हम चलेंगे जैकबाबाद की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "28.28,68.44",
+       "جیکب آباد",
+       "PAK",
+       "شکارپور@27.96,68.64",
+       "سکھر@27.71,68.86",
+       "سبی@29.54,67.88"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جیکب آباد شمالی سندھ میں ضلع جیکب آباد کا صدر مقام ہے، بلوچستان کی سرحد کے قریب۔",
+       "hi": "जैकबाबाद उत्तरी सिंध में ज़िला जैकबाबाद का सदर मक़ाम है, बलूचिस्तान की सरहद के क़रीब।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy city bazaar, people seen from far under shade cloths\", \"people\": true, \"stamp\": \"219,315\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً دو لاکھ انیس ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन दो लाख उन्नीस हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among rice fields, aerial\", \"people\": false, \"stamp\": \"1,174,097\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پورے ضلع کی آبادی تقریباً گیارہ لاکھ چوہتر ہزار۔",
+       "hi": "और पूरे ज़िले की आबादी तक़रीबन ग्यारह लाख चौहत्तर हज़ार।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خان گڑھ سے جیکب آباد",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small desert village with mud houses, sepia painting style\", \"people\": false, \"label\": \"خان گڑھ\", \"stamp\": \"1847\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اٹھارہ سو سینتالیس میں یہاں خان گڑھ نام کا ایک گاؤں تھا۔",
+       "hi": "अठारह सौ सैंतालीस में यहाँ ख़ान गढ़ नाम का एक गाँव था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"colonial officer seen from far on horseback in a desert, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایسٹ انڈیا کمپنی کے ایک انگریز فوجی افسر نے اسی گاؤں کی جگہ ایک نیا شہر بسایا۔",
+       "hi": "ईस्ट इंडिया कंपनी के एक अंग्रेज़ फ़ौजी अफ़सर ने इसी गाँव की जगह एक नया शहर बसाया।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old colonial building with arches, afternoon\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر کا نام اسی افسر کے نام پر رکھا گیا، اور آج تک وہی نام چلا آ رہا ہے۔",
+       "hi": "शहर का नाम इसी अफ़सर के नाम पर रखा गया, और आज तक वही नाम चला आ रहा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"barren land turning into a green garden, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ اس نے کہا تھا، میں اس ویرانے کو باغ بناؤں گا اور یہیں مروں گا۔",
+       "hi": "कहा जाता है कि उसने कहा था, मैं इस वीराने को बाग़ बनाऊँगा और यहीं मरूँगा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old colonial cemetery with stone graves, quiet morning\", \"people\": false, \"stamp\": \"1858\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور اٹھارہ سو اٹھاون میں وہ واقعی یہیں فوت ہوا۔",
+       "hi": "और अठारह सौ अट्ठावन में वह वाक़ई यहीं फ़ौत हुआ।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "گرمی کی حد",
+   "mood": "sad",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"sun blazing over a dusty city, heat haze\", \"people\": false, \"stamp\": \"49–53°C\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جون میں یہاں درجہ حرارت انچاس سے ترپن ڈگری تک پہنچ جاتا ہے۔",
+       "hi": "जून में यहाँ दर्जा ए हरारत उनचास से तिरपन डिग्री तक पहुँच जाता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"sweating workers seen from far resting in shade\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور مسئلہ صرف گرمی نہیں۔ نمی کے ساتھ مل کر یہ گرمی انسانی جسم کی برداشت کی حد کو چھونے لگتی ہے۔",
+       "hi": "और मसला सिर्फ़ गर्मी नहीं। नमी के साथ मिल कर यह गर्मी इंसानी जिस्म की बर्दाश्त की हद को छूने लगती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"simple diagram of a thermometer with a wet cloth bulb, illustration\", \"people\": false, \"label\": \"Wet-bulb\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سائنسدان اسے ویٹ بلب درجہ حرارت کہتے ہیں۔ اس کی ایک خاص حد کے بعد جسم پسینے سے خود کو ٹھنڈا نہیں کر پاتا۔",
+       "hi": "साइंसदान इसे वेट बल्ब दर्जा ए हरारत कहते हैं। इसकी एक ख़ास हद के बाद जिस्म पसीने से ख़ुद को ठंडा नहीं कर पाता।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "28.28,68.44",
+       "جیکب آباد",
+       "PAK",
+       "شکارپور@27.96,68.64",
+       "سکھر@27.71,68.86",
+       "سبی@29.54,67.88"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جیکب آباد ان چند جگہوں میں سے ہے جہاں یہ خطرناک حد کئی بار پار ہو چکی ہے۔",
+       "hi": "जैकबाबाद उन चंद जगहों में से है जहाँ यह ख़तरनाक हद कई बार पार हो चुकी है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"people seen from far filling water containers at a tap\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بجلی کی کمی اور پانی کی قلت اس گرمی کو اور بھی مشکل بنا دیتی ہے۔",
+       "hi": "बिजली की कमी और पानी की क़िल्लत इस गर्मी को और भी मुश्किल बना देती है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "زندگی چلتی رہتی ہے",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy market at early morning with soft light, people seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر بھی یہاں کے لوگ ہمت نہیں ہارتے۔ وہ صبح سویرے اور شام کو کام کرتے ہیں، اور دوپہر سائے میں گزارتے ہیں۔",
+       "hi": "फिर भी यहाँ के लोग हिम्मत नहीं हारते। वह सुबह सवेरे और शाम को काम करते हैं, और दोपहर साए में गुज़ारते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"roadside stall serving cold drinks from clay pots\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سڑکوں پر ٹھنڈے پانی اور شربت کی سبیلیں لگتی ہیں۔",
+       "hi": "सड़कों पर ठंडे पानी और शरबत की सबीलें लगती हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green paddy field under a hot sky\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور آس پاس کے کھیتوں میں چاول اور گندم اگائی جاتی ہے۔",
+       "hi": "और आस पास के खेतों में चावल और गेहूँ उगाई जाती है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ جیکب آباد",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"red sunset over a flat hot city\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جو ایک ویران گاؤں کی جگہ بسا، اور آج دنیا کو بتاتا ہے کہ بڑھتی گرمی کا مطلب کیا ہے۔",
+       "hi": "एक शहर जो एक वीरान गाँव की जगह बसा, और आज दुनिया को बताता है कि बढ़ती गर्मी का मतलब क्या है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"city at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا جیکب آباد۔",
+       "hi": "यह था जैकबाबाद।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"road at dawn through flat fields, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

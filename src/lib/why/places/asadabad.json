@@ -1,0 +1,177 @@
+{
+ "title": "Asadabad ki Sair: Do Darya, Ghane Jangal | اسد آباد کی سیر: دو دریا، گھنے جنگل",
+ "title_ur": "اسد آباد کی سیر: دو دریا، گھنے جنگل",
+ "thumb_ur": "اسد آباد",
+ "place": "Asadabad, Afghanistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Asadabad, Kunar (capital; Kunar and Pech confluence)",
+   "url": "https://en.wikipedia.org/wiki/Asadabad,_Kunar"
+  },
+  {
+   "name": "Wikipedia, Kunar Province (forests; border with Pakistan)",
+   "url": "https://en.wikipedia.org/wiki/Kunar_Province"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "دو دریا، گھنے جنگل",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"forested mountains with two rivers meeting in a valley, morning mist\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سبز پہاڑ، دیودار کے جنگل، اور دو دریا جو یہاں آ کر ملتے ہیں۔",
+       "hi": "सब्ज़ पहाड़, देवदार के जंगल, और दो दरिया जो यहाँ आ कर मिलते हैं।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town at a river junction in green mountains, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے اسد آباد کی سیر پر۔",
+       "hi": "आज हम चलेंगे असदाबाद की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.87,71.15",
+       "اسد آباد",
+       "AFG",
+       "جلال آباد@34.44,70.44",
+       "چترال@35.85,71.79",
+       "باجوڑ@34.78,71.52"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسد آباد افغانستان کے مشرق میں صوبہ کنڑ کا صدر مقام ہے۔",
+       "hi": "असदाबाद अफ़ग़ानिस्तान के मशरिक़ में सूबा कुनड़ का सदर मक़ाम है।"
+      },
+      {
+       "ur": "یہ دریائے کنڑ اور دریائے پیچ کے سنگم پر ہے۔",
+       "hi": "यह दरिया-ए-कुनड़ और दरिया-ए-पेच के संगम पर है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small town street, people seen from behind\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آبادی کے پکے اعداد نہیں ملتے۔",
+       "hi": "आबादी के पक्के अदद नहीं मिलते।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "جنگلوں کا صوبہ",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dense cedar forest on steep slopes\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کنڑ افغانستان کے ان چند علاقوں میں ہے جہاں گھنے جنگل ہیں۔",
+       "hi": "कुनड़ अफ़ग़ानिस्तान के उन चंद इलाक़ों में है जहाँ घने जंगल हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.87,71.15",
+       "اسد آباد",
+       "AFG",
+       "جلال آباد@34.44,70.44",
+       "چترال@35.85,71.79",
+       "باجوڑ@34.78,71.52"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مشرق میں پہاڑوں کے پار پاکستان ہے، اور دریائے کنڑ آگے جا کر جلال آباد کے پاس دریائے کابل سے ملتا ہے۔",
+       "hi": "मशरिक़ में पहाड़ों के पार पाकिस्तान है, और दरिया-ए-कुनड़ आगे जा कर जलालाबाद के पास दरिया-ए-काबुल से मिलता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ اسد آباد",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"river valley at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو دریا، اور دیودار کے جنگل۔",
+       "hi": "दो दरिया, और देवदार के जंगल।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا اسد آباد۔",
+       "hi": "यह था असदाबाद।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

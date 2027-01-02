@@ -1,0 +1,246 @@
+{
+ "title": "Matiari ki Sair: Naye Zile ka Purana Shehar | مٹیاری کی سیر: نئے ضلع کا پرانا شہر",
+ "title_ur": "مٹیاری کی سیر: نئے ضلع کا پرانا شہر",
+ "thumb_ur": "مٹیاری",
+ "place": "Matiari, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Matiari District (2023: 849,383; 23.9% urban)",
+   "url": "https://en.wikipedia.org/wiki/Matiari_District"
+  },
+  {
+   "name": "District Matiari, Government of Sindh (4 April 2005)",
+   "url": "https://matiari.gos.pk/?p=1860"
+  },
+  {
+   "name": "Wikipedia, Matiari",
+   "url": "https://en.wikipedia.org/wiki/Matiari"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "نئے ضلع کا پرانا شہر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green plain with old town near river, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "حیدرآباد کے شمال میں، دریائے سندھ کے مشرقی میدان میں ایک پرانا شہر۔",
+       "hi": "हैदराबाद के शुमाल में, दरियाए सिंध के मशरिक़ी मैदान में एक पुराना शहर।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"government building in a small town\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار پانچ میں یہ ایک نئے ضلع کا صدر مقام بنا۔",
+       "hi": "दो हज़ार पाँच में यह एक नए ज़िले का सदर मक़ाम बना।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town among fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے مٹیاری کی سیر پر۔",
+       "hi": "आज हम चलेंगे मटियारी की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "25.60,68.45",
+       "مٹیاری",
+       "PAK",
+       "حیدرآباد@25.40,68.37",
+       "ہالا@25.81,68.42",
+       "بھٹ شاہ@25.81,68.49"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مٹیاری سندھ کا ایک شہر، اور ضلع مٹیاری کا صدر مقام ہے۔",
+       "hi": "मटियारी सिंध का एक शहर, और ज़िला मटियारी का सदर मक़ाम है।"
+      },
+      {
+       "ur": "پہلے یہ ضلع حیدرآباد کا ایک تعلقہ تھا۔ سندھ حکومت کے مطابق چار اپریل دو ہزار پانچ کو یہ الگ ضلع بنا۔",
+       "hi": "पहले यह ज़िला हैदराबाद का एक तअल्लुक़ा था। सिंध हुकूमत के मुताबिक़ चार अप्रैल दो हज़ार पाँच को यह अलग ज़िला बना।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among fields, aerial\", \"people\": false, \"stamp\": \"849,383 · 24% urban\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس میں پورے ضلع کی آبادی تقریباً ساڑھے آٹھ لاکھ تھی، جن میں تقریباً چوبیس فیصد لوگ شہروں میں رہتے ہیں۔",
+       "hi": "दो हज़ार तेईस में पूरे ज़िले की आबादी तक़रीबन साढ़े आठ लाख थी, जिनमें तक़रीबन चौबीस फ़ीसद लोग शहरों में रहते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پرانا شہر",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old havelis with wooden balconies, sepia\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک مقامی ذریعے کے مطابق مٹیاری کو ہرات سے آئے سید خاندانوں نے بسایا، جہاں پہلے ایک چھوٹا سا گاؤں تھا۔",
+       "hi": "एक मक़ामी ज़रिये के मुताबिक़ मटियारी को हेरात से आए सैयद ख़ानदानों ने बसाया, जहाँ पहले एक छोटा सा गाँव था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old manuscript\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ بات مقامی روایت پر مبنی ہے، اور اس کا کوئی سرکاری ذریعہ ہمیں نہیں ملا۔",
+       "hi": "यह बात मक़ामी रिवायत पर मबनी है, और इसका कोई सरकारी ज़रिया हमें नहीं मिला।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "25.60,68.45",
+       "مٹیاری",
+       "PAK",
+       "حیدرآباد@25.40,68.37",
+       "ہالا@25.81,68.42",
+       "بھٹ شاہ@25.81,68.49"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، بھٹ شاہ، ہالا اور حیدرآباد کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, भिट शाह, हाला और हैदराबाद की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "آج کا مٹیاری",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"highway traffic near a town, seen from far\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج مٹیاری ایک چھوٹے ضلع کا مرکز ہے، اور قومی شاہراہ بھی اس کے قریب سے گزرتی ہے۔",
+       "hi": "आज मटियारी एक छोटे ज़िले का मरकज़ है, और क़ौमी शाहराह भी इसके क़रीब से गुज़रती है।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ مٹیاری",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fields at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک پرانا شہر، جو نئے ضلع کا دل بنا۔",
+       "hi": "एक पुराना शहर, जो नए ज़िले का दिल बना।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا مٹیاری۔",
+       "hi": "यह था मटियारी।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"country road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

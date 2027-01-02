@@ -1,0 +1,1198 @@
+{
+ "title": "Islamabad ki Sair: Kaghaz Par Bana Shehar | اسلام آباد کی سیر: کاغذ پر بنا شہر",
+ "title_ur": "اسلام آباد کی سیر: کاغذ پر بنا شہر",
+ "thumb_ur": "اسلام آباد: جو شہر کاغذ پر بنا",
+ "place": "Islamabad, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Rawal Lake (dam completed 1962 on the Korang River)",
+   "url": "https://en.wikipedia.org/wiki/Rawal_Dam"
+  },
+  {
+   "name": "Wikipedia, Islamabad (planned in the 1960s, capital from 1967)",
+   "url": "https://en.wikipedia.org/wiki/Islamabad"
+  },
+  {
+   "name": "CDA, About Islamabad (CDA from 24 February 1960; triangular grid towards the Margallas)",
+   "url": "https://cda.gov.pk/aboutIslamabad"
+  },
+  {
+   "name": "Wikipedia, Constantinos Apostolou Doxiadis",
+   "url": "https://en.wikipedia.org/wiki/Constantinos_Apostolou_Doxiadis"
+  },
+  {
+   "name": "Pakistan Bureau of Statistics, 2023 census, Islamabad (2,363,863)",
+   "url": "https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_islamabad.pdf"
+  },
+  {
+   "name": "Wikipedia, Faisal Mosque (Vedat Dalokay, 1969 competition, completed 1986)",
+   "url": "https://en.wikipedia.org/wiki/Faisal_Mosque"
+  },
+  {
+   "name": "Wikipedia, Pakistan Monument",
+   "url": "https://en.wikipedia.org/wiki/Pakistan_Monument"
+  },
+  {
+   "name": "The Express Tribune, National Monument: structure reflects history of Pakistan",
+   "url": "https://tribune.com.pk/story/596791/national-monument-structure-reflects-history-of-pakistan"
+  },
+  {
+   "name": "Wikipedia, Saidpur, Islamabad",
+   "url": "https://en.wikipedia.org/wiki/Saidpur,_Islamabad"
+  },
+  {
+   "name": "Dawn, The leopard princess of Islamabad (about 10 leopards in the park)",
+   "url": "https://www.dawn.com/news/2009152"
+  },
+  {
+   "name": "Dawn, IWMB confirms presence of common leopard at International Islamic University (Dec 2025)",
+   "url": "https://www.dawn.com/news/1964925"
+  },
+  {
+   "name": "Dawn, Margalla Towers' victims remembered",
+   "url": "https://dawn.com/news/1437708"
+  },
+  {
+   "name": "Dawn, PM opens country's largest airport after years of delay (May 2018)",
+   "url": "https://www.dawn.com/news/1405136"
+  },
+  {
+   "name": "Wikipedia, Rawalpindi–Islamabad Metrobus (Red Line 4 June 2015; Orange Line April 2022)",
+   "url": "https://en.wikipedia.org/wiki/Rawalpindi%E2%80%93Islamabad_Metrobus"
+  },
+  {
+   "name": "Profit, Islamabad inducts new electric buses, fleet of 160 (Feb 2026)",
+   "url": "https://profit.pakistantoday.com.pk/2026/02/20/islamabad-inducts-new-electric-buses-lifts-fleet-to-160-as-depot-goes-live"
+  },
+  {
+   "name": "The Express Tribune, All electric bus routes go live in Islamabad",
+   "url": "https://tribune.com.pk/story/2585058/all-electric-bus-routes-go-live-in-islamabad"
+  },
+  {
+   "name": "Dawn, Residents cautioned against rising pollen allergy in capital",
+   "url": "https://www.dawn.com/news/1822228"
+  },
+  {
+   "name": "Dawn, Pollen count in Islamabad (March 2026)",
+   "url": "https://www.dawn.com/news/1983157"
+  },
+  {
+   "name": "Wikipedia, Simly Dam (completed 1983)",
+   "url": "https://en.wikipedia.org/wiki/Simly_Dam"
+  },
+  {
+   "name": "CRSS, The Thirsting Capital (2026)",
+   "url": "https://crss.pk/wp-content/uploads/2026/05/The-Thirsting-Capital.pdf"
+  },
+  {
+   "name": "Graana, A guide to Melody Food Park, Islamabad",
+   "url": "https://www.graana.com/blog/a-guide-to-melody-food-park-islamabad"
+  },
+  {
+   "name": "Wikipedia, Kohsar Market",
+   "url": "https://en.wikipedia.org/wiki/Kohsar_Market"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "سبز پہاڑوں کا شہر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"first light over green forested hills, mist in the valleys, a quiet planned city below, slow drone shot\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "صبح کی پہلی روشنی ہے۔",
+       "hi": "सुबह की पहली रोशनी है।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a green city at the foot of hills, straight wide avenues lined with trees, morning haze\", \"people\": false, \"prompt2\": \"wide tree lined avenue in islamabad at sunrise, few cars, green hills behind\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پہاڑوں کے دامن میں ایک شہر جاگ رہا ہے، جہاں سڑکیں سیدھی ہیں اور درخت ہر طرف۔",
+       "hi": "पहाड़ों के दामन में एक शहर जाग रहा है, जहाँ सड़कें सीधी हैं और दरख़्त हर तरफ़।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old architect drawing table with a city master plan, pencils and rulers, warm lamp light, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ شہر کسی بادشاہ نے نہیں بسایا، اور نہ ہی یہ صدیوں میں خود بخود بڑھا۔",
+       "hi": "यह शहर किसी बादशाह ने नहीं बसाया, और न ही यह सदियों में ख़ुद बख़ुद बढ़ा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"empty land at the foot of green hills in the 1960s, surveyors with instruments seen from far, dust, vintage film look\", \"people\": true, \"prompt2\": \"blueprint of a grid city being unrolled on a table, hands only visible\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسے کاغذ پر بنایا گیا، لکیر بہ لکیر، اور پھر خالی زمین پر کھڑا کیا گیا۔",
+       "hi": "इसे काग़ज़ पर बनाया गया, लकीर ब लकीर, और फिर ख़ाली ज़मीन पर खड़ा किया गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"panoramic view of islamabad with a large white modern mosque with four tall minarets in front of green hills, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے پاکستان کے دارالحکومت کی سیر پر۔ اسلام آباد۔",
+       "hi": "आज हम चलेंगे पाकिस्तान के दारुल हुकूमत की सैर पर। इस्लामाबाद।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "33.69,73.05",
+       "اسلام آباد",
+       "PAK",
+       "لاہور@31.55,74.34",
+       "کراچی@24.86,67.01",
+       "~مارگلہ@33.80,73.00"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسلام آباد پاکستان کے شمال میں، مارگلہ کی پہاڑیوں کے دامن میں ہے۔",
+       "hi": "इस्लामाबाद पाकिस्तान के उत्तर में, मारगला की पहाड़ियों के दामन में है।"
+      },
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں اسلام آباد کے پورے علاقے کی آبادی تقریباً تئیس لاکھ ساٹھ ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में इस्लामाबाद के पूरे इलाक़े की आबादी तक़रीबन तेईस लाख साठ हज़ार थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"a highway connecting two cities at dusk, traffic light trails, one side dense old city, other side green planned city, aerial\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کے ساتھ ہی راولپنڈی ہے، اسی لیے دونوں کو جڑواں شہر کہا جاتا ہے۔",
+       "hi": "इसके साथ ही रावलपिंडी है, इसी लिए दोनों को जुड़वाँ शहर कहा जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy old bazaar street in rawalpindi, pakistani men in shalwar kameez seen from behind, shop signs, rickshaws\", \"people\": true, \"prompt2\": \"quiet green residential street in islamabad, trees, houses with gardens, soft morning light\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک طرف پرانے بازاروں کی رونق، اور دوسری طرف سبزے میں ڈوبا ہوا نیا شہر۔",
+       "hi": "एक तरफ़ पुराने बाज़ारों की रौनक़, और दूसरी तरफ़ सब्ज़े में डूबा हुआ नया शहर।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نئے شہر کا خواب",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old harbour city in the 1940s, colonial buildings, vintage black and white film look, wide shot\", \"people\": false, \"stamp\": \"1947\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو سینتالیس میں پاکستان بنا، تو کراچی اس کا دارالحکومت تھا۔",
+       "hi": "उन्नीस सौ सैंतालीस में पाकिस्तान बना, तो कराची उसका दारुल हुकूमत था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"vintage government meeting room, a large map of a country on the wall, documents on a table, no faces, sepia\", \"people\": false, \"prompt2\": \"rolling empty plateau at the foot of green hills, wild grass, clouds moving, 1960s look\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر فیصلہ ہوا کہ ملک کے لیے ایک بالکل نیا دارالحکومت بنایا جائے، شمال میں، پہاڑوں کے قریب۔",
+       "hi": "फिर फ़ैसला हुआ कि मुल्क के लिए एक बिलकुल नया दारुल हुकूमत बनाया जाए, उत्तर में, पहाड़ों के क़रीब।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"architect's hand drawing a grid city plan with a pencil on large paper, close up, only hand visible, warm light\", \"people\": false, \"label\": \"ڈوکسیاڈس\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "نقشہ بنانے کا کام یونان کے مشہور شہری منصوبہ ساز، کونسٹنٹینوس ڈوکسیاڈس کو دیا گیا۔",
+       "hi": "नक़्शा बनाने का काम यूनान के मशहूर शहरी मंसूबा साज़, कॉन्स्टैंटिनोस डॉक्सियाडिस को दिया गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"construction of a new city in the 1960s, bulldozers and workers seen from far, dust, wide shot, vintage film\", \"people\": true, \"stamp\": \"1960\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "فروری انیس سو ساٹھ میں شہر بنانے کے لیے کیپیٹل ڈیویلپمنٹ اتھارٹی، یعنی سی ڈی اے، نے کام سنبھالا۔",
+       "hi": "फ़रवरी उन्नीस सौ साठ में शहर बनाने के लिए कैपिटल डेवलपमेंट अथॉरिटी, यानी सी डी ए, ने काम संभाला।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"white concrete government buildings rising among trees, hills behind, 1960s colour film look\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر کا نام رکھا گیا، اسلام آباد۔",
+       "hi": "शहर का नाम रखा गया, इस्लामाबाद।",
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old colonial era government building in rawalpindi with arches, vintage look, wide shot, no people\", \"people\": false, \"prompt2\": \"vintage typewriter and files on a desk in an old government office, sunlight through window\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جب تک نیا شہر تیار ہو رہا تھا، پاس کے راولپنڈی نے کچھ عرصہ دارالحکومت کا بوجھ اٹھایا۔",
+       "hi": "जब तक नया शहर तैयार हो रहा था, पास के रावलपिंडी ने कुछ अरसा दारुल हुकूमत का बोझ उठाया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"pakistani green and white flag waving on a tall pole in front of white government buildings, blue sky\", \"people\": false, \"stamp\": \"1967\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور انیس سو سڑسٹھ میں، اسلام آباد باقاعدہ ملک کا دارالحکومت بن گیا۔",
+       "hi": "और उन्नीस सौ सड़सठ में, इस्लामाबाद बाक़ायदा मुल्क का दारुल हुकूमत बन गया।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "حروف اور نمبروں کا شہر",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"top down aerial view of a city divided into neat square blocks with green belts between them\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسلام آباد کی سب سے انوکھی بات، اس کے سیکٹر ہیں۔",
+       "hi": "इस्लामाबाद की सबसे अनोखी बात, उसके सेक्टर हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"street sign on a green road in a planned city, trees, cars passing slowly, daytime\", \"people\": false, \"prompt2\": \"aerial view of residential sectors with houses, parks and a market in the middle\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر کو چوکور حصوں میں بانٹا گیا، اور ہر حصے کا نام ایک حرف اور ایک نمبر ہے، جیسے ایف سکس، جی ٹین، آئی ایٹ۔",
+       "hi": "शहर को चौकोर हिस्सों में बाँटा गया, और हर हिस्से का नाम एक हर्फ़ और एक नंबर है, जैसे एफ़ सिक्स, जी टेन, आई एट।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small neighbourhood market with shops and parked cars in islamabad, people seen from behind walking, afternoon\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ہر سیکٹر کے بیچ میں اپنا بازار ہے، جسے مرکز کہتے ہیں، اور ساتھ اسکول، پارک اور مسجد۔",
+       "hi": "हर सेक्टर के बीच में अपना बाज़ार है, जिसे मरकज़ कहते हैं, और साथ स्कूल, पार्क और मस्जिद।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "33.69,73.05",
+       "اسلام آباد",
+       "PAK",
+       "لاہور@31.55,74.34",
+       "کراچی@24.86,67.01",
+       "~مارگلہ@33.80,73.00"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "نقشے میں شہر ایک تکون جیسا ہے، جس کی نوک مارگلہ کی پہاڑیوں کی طرف ہے۔",
+       "hi": "नक़्शे में शहर एक तिकोन जैसा है, जिसकी नोक मारगला की पहाड़ियों की तरफ़ है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"long straight avenue with modern office towers with blue glass on one side, traffic, daytime\", \"people\": false, \"label\": \"بلیو ایریا\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر کے بیچ سے ایک لمبی سڑک گزرتی ہے، جناح ایونیو، اور اس کے ساتھ بلیو ایریا، جہاں بڑے دفتر اور بینک ہیں۔",
+       "hi": "शहर के बीच से एक लंबी सड़क गुज़रती है, जिन्ना एवेन्यू, और उसके साथ ब्लू एरिया, जहाँ बड़े दफ़्तर और बैंक हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"car driving along a straight green avenue with mountains ahead, dashboard view, sunny\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی لیے یہاں گھر ڈھونڈنا آسان ہے۔ بس حرف اور نمبر یاد رکھیے۔",
+       "hi": "इसी लिए यहाँ घर ढूँढना आसान है। बस हर्फ़ और नंबर याद रखिए।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "فیصل مسجد",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"large white modern mosque shaped like a desert tent with four tall pencil minarets at the foot of green hills, morning mist\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مارگلہ کے دامن میں، ایک سفید عمارت دور سے نظر آتی ہے۔",
+       "hi": "मारगला के दामन में, एक सफ़ेद इमारत दूर से नज़र आती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"close view of a modern mosque roof shaped like a tent with sharp angled white surfaces, blue sky\", \"people\": false, \"label\": \"فیصل مسجد\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ فیصل مسجد ہے، اور اس کا گنبد کسی عام مسجد جیسا نہیں۔",
+       "hi": "यह फ़ैसल मस्जिद है, और इसका गुंबद किसी आम मस्जिद जैसा नहीं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"architect's model of a tent shaped mosque on a table, soft light, close up\", \"people\": false, \"stamp\": \"1969\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کا ڈیزائن ترکی کے معمار ویدات دالوقے نے بنایا، جو انیس سو انہتر کے ایک مقابلے میں جیتا۔",
+       "hi": "इसका डिज़ाइन तुर्की के मेमार वेदात दालोकाय ने बनाया, जो उन्नीस सौ उनहत्तर के एक मुक़ाबले में जीता।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"many architectural drawings pinned on a wall in an old office, sepia tone, no people\", \"people\": false, \"stamp\": \"43\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس مقابلے میں سترہ ملکوں سے تینتالیس ڈیزائن آئے تھے۔",
+       "hi": "इस मुक़ाबले में सत्रह मुल्कों से तैंतालीस डिज़ाइन आए थे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"white marble courtyard of a large modern mosque with a fountain, evening light, wide shot\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مسجد کا نام سعودی عرب کے شاہ فیصل کے نام پر رکھا گیا، جن کی حکومت نے اس کے لیے پیسہ دیا۔",
+       "hi": "मस्जिद का नाम सऊदी अरब के शाह फ़ैसल के नाम पर रखा गया, जिनकी हुकूमत ने इसके लिए पैसा दिया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a huge white mosque with four minarets surrounded by green lawns and hills, sunset\", \"people\": false, \"prompt2\": \"rows of pakistani worshippers in white seen from behind in a vast marble courtyard, evening\", \"stamp\": \"1986\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ انیس سو چھیاسی میں مکمل ہوئی، اور سات سال تک دنیا کی سب سے بڑی مسجد رہی۔",
+       "hi": "यह उन्नीस सौ छियासी में मुकम्मल हुई, और सात साल तक दुनिया की सबसे बड़ी मस्जिद रही।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"white modern mosque lit up at night in front of dark hills, minarets glowing, long exposure\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شام کو جب روشنیاں جلتی ہیں، تو پوری مسجد جیسے پہاڑ کے سامنے چمکنے لگتی ہے۔",
+       "hi": "शाम को जब रोशनियाँ जलती हैं, तो पूरी मस्जिद जैसे पहाड़ के सामने चमकने लगती है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پاکستان مونومنٹ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"huge granite monument shaped like an opening flower with curved petals on a hilltop, blue sky, wide shot\", \"people\": false, \"label\": \"پاکستان مونومنٹ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر کی ایک اونچی پہاڑی شکرپڑیاں پر، ایک بڑا سا کھلا ہوا پھول ہے۔",
+       "hi": "शहर की एक ऊँची पहाड़ी शकरपड़ियाँ पर, एक बड़ा सा खिला हुआ फूल है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"walking between tall curved granite petals of a monument, looking up, carvings on the walls\", \"people\": false, \"stamp\": \"4\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ پاکستان مونومنٹ ہے۔ اس کی چار بڑی پنکھڑیاں ملک کے چار صوبوں کی نشانی ہیں۔",
+       "hi": "यह पाकिस्तान मॉन्यूमेंट है। इसकी चार बड़ी पंखुड़ियाँ मुल्क के चार सूबों की निशानी हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"close up of carved granite panels on a monument, relief art of mountains and people, side light\", \"people\": false, \"stamp\": \"3\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور تین چھوٹی پنکھڑیاں گلگت بلتستان، آزاد کشمیر اور قبائلی علاقوں کی۔",
+       "hi": "और तीन छोटी पंखुड़ियाँ गिलगित बल्तिस्तान, आज़ाद कश्मीर और क़बाइली इलाक़ों की।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"top down drone view of a star and crescent shaped monument on a green hill, evening\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اوپر سے دیکھیں تو یہ پنکھڑیاں مل کر ایک چاند اور ستارہ بناتی ہیں، بالکل جھنڈے کی طرح۔",
+       "hi": "ऊपर से देखें तो यह पंखुड़ियाँ मिलकर एक चाँद और सितारा बनाती हैं, बिलकुल झंडे की तरह।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "سید پور گاؤں",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old stone village with narrow cobbled lanes at the foot of a green hill, warm afternoon light, no people\", \"people\": false, \"label\": \"سید پور\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر سے بہت پرانا ایک گاؤں، پہاڑ کے دامن میں چھپا ہوا ہے۔",
+       "hi": "शहर से बहुत पुराना एक गाँव, पहाड़ के दामन में छुपा हुआ है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mughal era painting style scene of a royal court, ornate carpets and pillars, no faces visible, warm candle light\", \"people\": false, \"prompt2\": \"old stone houses with wooden doors in a hillside village, warm light\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہتے ہیں مغل بادشاہ اکبر نے یہ گاؤں گکھڑ سردار سید خان کو انعام میں دیا، اور اسی سے اس کا نام سید پور پڑا۔",
+       "hi": "कहते हैं मुग़ल बादशाह अकबर ने यह गाँव गक्खड़ सरदार सईद ख़ान को इनाम में दिया, और इसी से इसका नाम सईदपुर पड़ा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small old stone temple with a pointed top in a village courtyard, trees, soft light, no people\", \"people\": false, \"prompt2\": \"small white sufi shrine with a green dome in a village, flags, afternoon\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں ایک پرانا مندر، ایک گوردوارہ اور ایک صوفی بزرگ کا مزار، سب ایک ہی گاؤں میں ہیں۔",
+       "hi": "यहाँ एक पुराना मंदिर, एक गुरुद्वारा और एक सूफ़ी बुज़ुर्ग का मज़ार, सब एक ही गाँव में हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"restored cobblestone lane with lanterns in an old village at dusk, restaurants with warm lights\", \"people\": false, \"stamp\": \"2008\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار آٹھ میں سی ڈی اے نے اس گاؤں کو سنوارا، پتھر کی گلیاں بچھائیں اور پرانی عمارتیں بحال کیں۔",
+       "hi": "दो हज़ार आठ में सी डी ए ने इस गाँव को सँवारा, पत्थर की गलियाँ बिछाईं और पुरानी इमारतें बहाल कीं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"pakistani family seen from behind sitting at an outdoor restaurant table in an old village at dusk, hills behind\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج یہاں لوگ شام کو کھانا کھانے اور پہاڑ کو دیکھنے آتے ہیں۔",
+       "hi": "आज यहाँ लोग शाम को खाना खाने और पहाड़ को देखने आते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "مارگلہ کی پہاڑیاں",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green forested hills behind a city, clouds drifting over the ridges, slow drone push\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسلام آباد کی اصل خوبصورتی اس کے پیچھے کھڑی ہے، مارگلہ کی پہاڑیاں۔",
+       "hi": "इस्लामाबाद की असल ख़ूबसूरती उसके पीछे खड़ी है, मारगला की पहाड़ियाँ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"forest trail in green hills with sunlight through trees, stone steps, no people\", \"people\": false, \"label\": \"مارگلہ ہلز\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ مارگلہ ہلز نیشنل پارک ہے، جس کے جنگل شہر کی گلیوں تک آ جاتے ہیں۔",
+       "hi": "यह मारगला हिल्स नेशनल पार्क है, जिसके जंगल शहर की गलियों तक आ जाते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hikers seen from behind climbing a forest trail on a green hill at sunrise, pakistani clothes, backpacks\", \"people\": true, \"prompt2\": \"view from a hilltop over a green planned city at sunrise, haze\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "صبح سویرے لوگ پہاڑی راستوں پر چڑھتے ہیں، اور اوپر سے پورا شہر نظر آتا ہے۔",
+       "hi": "सुबह सवेरे लोग पहाड़ी रास्तों पर चढ़ते हैं, और ऊपर से पूरा शहर नज़र आता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"viewpoint terrace on a green hill overlooking a planned city spread below, visitors seen from behind at the railing\", \"people\": true, \"label\": \"دامنِ کوہ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پہاڑی پر دامنِ کوہ نام کی ایک جگہ ہے، جہاں سے پورا شہر ایک نقشے کی طرح نیچے بچھا نظر آتا ہے۔",
+       "hi": "पहाड़ी पर दामन ए कोह नाम की एक जगह है, जहाँ से पूरा शहर एक नक़्शे की तरह नीचे बिछा नज़र आता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dark forest at night, glowing eyes between leaves, mysterious, moonlight\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور ان جنگلوں میں ایک خاموش شکاری بھی رہتا ہے۔",
+       "hi": "और इन जंगलों में एक ख़ामोश शिकारी भी रहता है।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"common leopard walking on a rocky forest slope at dusk, wildlife camera trap look\", \"people\": false, \"stamp\": \"10\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تیندوا۔ جنگلی حیات کے ادارے کے مطابق اس پارک میں اب تقریباً دس تیندوے ہیں۔",
+       "hi": "तेंदुआ। जंगली हयात के इदारे के मुताबिक़ इस पार्क में अब तक़रीबन दस तेंदुए हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"leopard walking through a concrete storm drain at night, grainy security camera look\", \"people\": false, \"stamp\": \"2025\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دسمبر دو ہزار پچیس میں ایک تیندوا تو پانی کی نالیوں کے راستے ایک یونیورسٹی تک پہنچ گیا تھا۔",
+       "hi": "दिसंबर दो हज़ार पच्चीस में एक तेंदुआ तो पानी की नालियों के रास्ते एक यूनिवर्सिटी तक पहुँच गया था।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "وہ دن جب زمین ہلی",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"shaking camera view of a quiet residential street in the morning, dust falling, dramatic\", \"people\": false, \"stamp\": \"08.10.2005\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آٹھ اکتوبر دو ہزار پانچ۔ صبح کا وقت تھا، جب زمین زور سے ہلنے لگی۔",
+       "hi": "आठ अक्तूबर दो हज़ार पाँच। सुबह का वक़्त था, जब ज़मीन ज़ोर से हिलने लगी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"collapsed houses on a mountain slope after an earthquake, dust in the air, wide shot, no people\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ وہ بڑا زلزلہ تھا جس نے کشمیر اور شمالی علاقوں میں بہت تباہی مچائی۔",
+       "hi": "यह वह बड़ा ज़लज़ला था जिसने कश्मीर और शुमाली इलाक़ों में बहुत तबाही मचाई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rubble of a collapsed apartment building, rescue workers seen from far behind, dust, grey sky\", \"people\": true, \"prompt2\": \"candles burning at a memorial at night, flowers, no people\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسلام آباد میں مارگلہ ٹاورز کی ایک عمارت چند سیکنڈ میں گر گئی، اور تقریباً ستر لوگ جان سے گئے۔",
+       "hi": "इस्लामाबाद में मारगला टावर्ज़ की एक इमारत चंद सेकंड में गिर गई, और तक़रीबन सत्तर लोग जान से गए।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hands placing a white flower and a candle at a memorial, close up, only hands visible\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج بھی ہر سال اس دن لوگ ان کو یاد کرتے ہیں۔",
+       "hi": "आज भी हर साल उस दिन लोग उनको याद करते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "آج کا اسلام آباد",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"modern glass office towers and a highway in islamabad at blue hour, light trails, hills behind\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اب چلتے ہیں آج کے اسلام آباد کی طرف۔",
+       "hi": "अब चलते हैं आज के इस्लामाबाद की तरफ़।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"modern airport terminal with a curved roof at sunset, a plane taxiing, wide shot\", \"people\": false, \"prompt2\": \"inside a bright modern airport hall, travellers seen from behind with luggage\", \"stamp\": \"2018\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مئی دو ہزار اٹھارہ میں نیا اسلام آباد انٹرنیشنل ایئرپورٹ کھلا، جو ملک کا پہلا بالکل نیا بنایا گیا ایئرپورٹ تھا۔",
+       "hi": "मई दो हज़ार अठारह में नया इस्लामाबाद इंटरनेशनल एयरपोर्ट खुला, जो मुल्क का पहला बिलकुल नया बनाया गया एयरपोर्ट था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"red metro bus on an elevated dedicated lane above city traffic, evening light\", \"people\": false, \"prompt2\": \"orange metro bus at a modern station, passengers seen from behind boarding\", \"stamp\": \"2015\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "چار جون دو ہزار پندرہ کو راولپنڈی اسلام آباد میٹرو بس چلی، اور دو ہزار بائیس میں اس کی ایک لائن ایئرپورٹ تک پہنچ گئی۔",
+       "hi": "चार जून दो हज़ार पंद्रह को रावलपिंडी इस्लामाबाद मेट्रो बस चली, और दो हज़ार बाईस में उसकी एक लाइन एयरपोर्ट तक पहुँच गई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green electric city bus driving on a tree lined road, quiet, daytime\", \"people\": false, \"stamp\": \"2024\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جولائی دو ہزار چوبیس سے شہر میں بجلی سے چلنے والی بسیں بھی آ گئیں۔",
+       "hi": "जुलाई दो हज़ार चौबीस से शहर में बिजली से चलने वाली बसें भी आ गईं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"row of green electric buses parked at a charging depot, aerial view\", \"people\": false, \"stamp\": \"160\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار چھبیس کے شروع تک ایسی ایک سو ساٹھ بسیں اکیس راستوں پر چل رہی تھیں۔",
+       "hi": "दो हज़ार छब्बीस के शुरू तक ऐसी एक सौ साठ बसें इक्कीस रास्तों पर चल रही थीं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"passengers seen from behind sitting inside a clean electric bus, city passing by the windows\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور خبروں کے مطابق ان میں روزانہ سوا لاکھ تک لوگ سفر کرتے ہیں۔",
+       "hi": "और ख़बरों के मुताबिक़ इनमें रोज़ाना सवा लाख तक लोग सफ़र करते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "شہر کی مشکلیں",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"grey overcast sky over a green city, wind moving trees, moody\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لیکن یہ خوبصورت شہر بھی کچھ مشکلوں سے گزرتا ہے۔",
+       "hi": "लेकिन यह ख़ूबसूरत शहर भी कुछ मुश्किलों से गुज़रता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"macro shot of yellow pollen dust floating in sunlight near tree branches, slow motion\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ہر سال مارچ اور اپریل میں ہوا میں ایک نظر نہ آنے والا دشمن آ جاتا ہے۔ پولن۔",
+       "hi": "हर साल मार्च और अप्रैल में हवा में एक नज़र न आने वाला दुश्मन आ जाता है। पोलन।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"paper mulberry tree with fuzzy catkins releasing pollen in the wind, close up\", \"people\": false, \"label\": \"جنگلی شہتوت\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کی بڑی وجہ جنگلی شہتوت کا درخت ہے، جو انیس سو اسی کی دہائی میں یہاں لگایا گیا۔",
+       "hi": "इसकी बड़ी वजह जंगली शहतूत का दरख़्त है, जो उन्नीस सौ अस्सी की दहाई में यहाँ लगाया गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"pakistani man seen from the side wearing a face mask walking on a tree lined road in spring\", \"people\": true, \"stamp\": \"40,000\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "عروج کے دنوں میں ایک مکعب میٹر ہوا میں چالیس ہزار تک پولن کے ذرے ہو سکتے ہیں، اور بہت سے لوگوں کو الرجی ہو جاتی ہے۔",
+       "hi": "उरूज के दिनों में एक मुकअब मीटर हवा में चालीस हज़ार तक पोलन के ज़र्रे हो सकते हैं, और बहुत से लोगों को एलर्जी हो जाती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"lake with a dam among green hills, small boats, calm water, afternoon\", \"people\": false, \"stamp\": \"1962\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر کا پہلا پانی کا ذخیرہ راول ڈیم تھا، جو انیس سو باسٹھ میں کورنگ دریا پر بنا۔",
+       "hi": "शहर का पहला पानी का ज़ख़ीरा रावल डैम था, जो उन्नीस सौ बासठ में कोरंग दरिया पर बना।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"a calm reservoir lake between green hills with a dam wall, aerial, cloudy\", \"people\": false, \"stamp\": \"1983\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دوسری مشکل پانی ہے۔ شہر کے پینے کے پانی کا سب سے بڑا ذخیرہ سملی ڈیم ہے، جو انیس سو تراسی میں مکمل ہوا۔",
+       "hi": "दूसरी मुश्किल पानी है। शहर के पीने के पानी का सबसे बड़ा ज़ख़ीरा सिमली डैम है, जो उन्नीस सौ तिरासी में मुकम्मल हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"blue water tanker truck in a residential street on a hot day, plastic water tanks on roofs, no people\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر شہر بڑھتا جا رہا ہے، اور گرمیوں میں کئی علاقوں میں لوگ ٹینکر کا انتظار کرتے ہیں۔",
+       "hi": "मगर शहर बढ़ता जा रहा है, और गर्मियों में कई इलाक़ों में लोग टैंकर का इंतज़ार करते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "اسلام آباد کے ذائقے",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"sizzling tawa chicken on a big iron griddle at a street restaurant at night, steam, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور اب، وہ بات جس کا سب کو انتظار ہوتا ہے۔ کھانا۔",
+       "hi": "और अब, वह बात जिसका सबको इंतज़ार होता है। खाना।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy outdoor food court at night with many small restaurants and plastic chairs, people seen from behind\", \"people\": true, \"prompt2\": \"chicken sajji roasting on skewers around a fire, close up\", \"label\": \"میلوڈی\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جی سکس میں میلوڈی فوڈ پارک ہے، جہاں بیس سے زیادہ دیسی ہوٹل ایک ہی جگہ ہیں۔",
+       "hi": "जी सिक्स में मेलोडी फ़ूड पार्क है, जहाँ बीस से ज़्यादा देसी होटल एक ही जगह हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"orange jalebis being fried in a big pan of hot oil, then lifted out, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں سجی، تکے، کٹا کٹ اور گرم گرم جلیبیاں ملتی ہیں۔",
+       "hi": "यहाँ सज्जी, तिक्के, कटा कट और गर्म गर्म जलेबियाँ मिलती हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cozy outdoor cafe tables under trees with string lights in the evening, cups of tea, hands only\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور کوہسار مارکیٹ میں چھوٹے چھوٹے کیفے، جہاں شام کو چائے اور کافی کے ساتھ لمبی گپ شپ ہوتی ہے۔",
+       "hi": "और कोहसार मार्केट में छोटे छोटे कैफ़े, जहाँ शाम को चाय और कॉफ़ी के साथ लंबी गपशप होती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cup of milky pakistani chai steaming on a wooden railing with green hills behind, misty evening\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پہاڑ کی ٹھنڈی ہوا میں، ایک کپ چائے، اسلام آباد کی سب سے سادہ خوشی ہے۔",
+       "hi": "पहाड़ की ठंडी हवा में, एक कप चाय, इस्लामाबाद की सबसे सादा ख़ुशी है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ اسلام آباد",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of islamabad at sunset, green sectors, white mosque and hills, golden light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جو کاغذ پر بنا، اور اب لاکھوں لوگوں کا گھر ہے۔",
+       "hi": "एक शहर जो काग़ज़ पर बना, और अब लाखों लोगों का घर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"sun setting behind green hills, birds flying across the orange sky, silhouette of trees\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جہاں صبح پرندوں کی آواز سے ہوتی ہے، اور شام پہاڑ کے پیچھے ڈوبتے سورج کے ساتھ۔",
+       "hi": "जहाँ सुबह परिंदों की आवाज़ से होती है, और शाम पहाड़ के पीछे डूबते सूरज के साथ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"night view from a hilltop over city lights spread across a plain, long exposure, stars above\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "رات کو جب پہاڑی سے شہر کی بتیاں دیکھیں، تو لگتا ہے ستارے زمین پر اتر آئے ہیں۔",
+       "hi": "रात को जब पहाड़ी से शहर की बत्तियाँ देखें, तो लगता है सितारे ज़मीन पर उतर आए हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"white modern mosque glowing at night in front of dark hills, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا اسلام آباد۔",
+       "hi": "यह था इस्लामाबाद।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"road winding into green hills at dawn, mist, slow drone forward, hopeful\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -3,12 +3,17 @@ import type { VideoMeta } from "@/lib/studio/content";
 import type { WhyEpisode, WhyTopic } from "./catalog";
 import { WHY_CHANNEL_NAME } from "./channel";
 
-/** Title, description, tags and hashtags for an Everyday Why video. The words come from the written script. */
+/** Title, description, tags and hashtags for an Dunya Ki Sair video. The words come from the written script. */
 
-export const WHY_HASHTAGS = ["#EverydayWhy", "#UrduDocumentary", "#History"];
+export const WHY_HASHTAGS = ["#EverydayWhy", "#UrduDocumentary", "#CityTour"];
 
 function hashtag(text: string) {
   return `#${text.replace(/[^A-Za-z0-9]+/g, "")}`;
+}
+
+/** "Karachi, Pakistan" -> "Karachi". */
+function cityOf(topic: WhyTopic) {
+  return topic.title.split(",")[0].trim();
 }
 
 function firstSentences(episode: WhyEpisode, count: number) {
@@ -28,10 +33,17 @@ export function whyMeta(topic: WhyTopic, episode: WhyEpisode): VideoMeta {
     "",
     "ذرائع (Sources):",
     ...episode.sources.map((source) => `• ${source.name}: ${source.url}`),
+    ...(episode.checked ? [`معلومات کی آخری جانچ (Facts checked): ${checkedText(episode.checked)}`] : []),
     "",
-    `${WHY_CHANNEL_NAME}: دنیا کے شہروں اور جگہوں کی کہانیاں اور راز، اردو میں۔ ہر روز ایک نئی جگہ۔`,
-    "آواز کمپیوٹر سے بنائی گئی ہے (Kokoro text-to-speech)۔ موسیقی، نقشے اور گرافکس اسی چینل کے اپنے بنائے ہوئے ہیں۔ تصویریں Wikimedia Commons سے، آزاد لائسنس کے ساتھ؛ ہر تصویر کا کریڈٹ اسکرین پر اور نیچے دیا گیا ہے۔",
-    `${topic.title}: history, mysteries and landmarks, a documentary in Urdu.`,
+    `${WHY_CHANNEL_NAME}: دنیا کے شہروں کی سیر، ان کی تاریخ، آج کے حالات اور دلچسپ باتیں، اردو میں۔`,
+    ...(episode.ai
+      ? [
+          "یہ ویڈیو کیسے بنی: اس کے تمام ویڈیو کلپس AI سے بنائے گئے ہیں، یہ اصل فوٹیج نہیں بلکہ مناظر کی تصویری عکاسی ہیں۔ آواز کمپیوٹر کی ہے (Kokoro text-to-speech)۔ اسکرپٹ اور حقائق اوپر دیے گئے ذرائع سے لیے گئے ہیں۔ موسیقی آزاد لائسنس کی ہے، کریڈٹ نیچے ہیں۔",
+          "About this video: all video clips are AI-generated illustrations, not real footage. The narration is computer-generated. Facts come from the sources listed above.",
+        ]
+      : ["آواز کمپیوٹر سے بنائی گئی ہے (Kokoro text-to-speech)۔ موسیقی، نقشے اور گرافکس اسی چینل کے اپنے بنائے ہوئے ہیں۔ تصویریں Wikimedia Commons سے، آزاد لائسنس کے ساتھ؛ ہر تصویر کا کریڈٹ اسکرین پر اور نیچے دیا گیا ہے۔"]),
+    `${topic.title}: history, today and the best things to see and eat, a city tour documentary in Urdu.`,
+    `${cityOf(topic)} ki sair, ${cityOf(topic)} ki tareekh aur aaj ka ${cityOf(topic)}.`,
     "",
     hashtags.join(" "),
   ].join("\n");
@@ -40,15 +52,23 @@ export function whyMeta(topic: WhyTopic, episode: WhyEpisode): VideoMeta {
     .toLowerCase()
     .split(/\s+/)
     .filter((word) => word.length > 3 && !["does", "what", "when", "where", "which", "there", "their", "they", "have", "with", "from", "into", "that", "this"].includes(word));
+  const city = cityOf(topic).toLowerCase();
   const tags = [
     WHY_CHANNEL_NAME,
+    `${city} documentary`,
+    `${city} history`,
+    `${city} tour`,
+    `${city} in urdu`,
+    `${city} ki sair`,
     "urdu documentary",
     "history in urdu",
     "تاریخ",
     topic.category.toLowerCase(),
+    `${topic.category.toLowerCase()} cities`,
     topic.title.toLowerCase().replace(/[?]/g, ""),
     ...words,
     "travel documentary",
+    "city tour",
     "city history",
   ].filter((tag, index, all) => all.indexOf(tag) === index);
   const kept = youtubeTags(tags);
@@ -79,9 +99,9 @@ export function whyShortMeta(topic: WhyTopic, episode: WhyEpisode, meta: VideoMe
 
 export const WHY_LABELS = { chaptersLabel: "ابواب:", moreLabel: "اسی طرح کی مزید ویڈیوز:", shortLabel: "⏱ ایک منٹ میں:" };
 
-/** The photo credits the laptop found, added once to the description (YouTube allows 5,000 characters). */
+/** The music and photo credits the laptop sends, added once to the description (YouTube allows 5,000 characters). */
 export function withPhotoCredits(meta: VideoMeta, credits: string[]): VideoMeta {
-  const label = "تصویروں کے کریڈٹ (Photo credits):";
+  const label = "کریڈٹس (Credits):";
   const unique = credits.filter((line, index, all) => line.trim() && all.indexOf(line) === index);
   if (!unique.length || meta.description.includes(label)) return meta;
   let description = `${meta.description}\n\n${label}`;
@@ -100,4 +120,11 @@ export function whyFacebookCaption(meta: VideoMeta, youtubeUrl?: string) {
   if (youtubeUrl) parts.push("", `یوٹیوب پر دیکھیں اور سبسکرائب کیجیے: ${youtubeUrl}`);
   parts.push("", meta.hashtags.join(" "));
   return parts.join("\n").slice(0, 5000);
+}
+
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+
+function checkedText(checked: string) {
+  const [year, month] = checked.split("-").map(Number);
+  return MONTHS[month - 1] ? `${MONTHS[month - 1]} ${year}` : checked;
 }

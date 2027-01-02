@@ -3,22 +3,24 @@ import type { OauthMirror } from "@/lib/shorts/oauth-backup";
 import { canManageYoutube } from "@/lib/studio/marketing";
 
 /**
- * Everyday Why has its own YouTube channel and Facebook Page, kept apart from Faisal & Bunny.
+ * Dunya Ki Sair has its own YouTube channel and Facebook Page, kept apart from Faisal & Bunny.
  * The owner writes the real ids on Render; the desk refuses a connection that does not match them.
  */
-export const WHY_CHANNEL_NAME = "Everyday Why";
+export const WHY_CHANNEL_NAME = "Dunya Ki Sair";
 export const WHY_ENV = {
-  youtube: "EVERYDAY_WHY_YOUTUBE_CHANNEL_ID",
-  facebook: "EVERYDAY_WHY_FACEBOOK_PAGE_ID",
+  youtube: "DUNYA_KI_SAIR_YOUTUBE_CHANNEL_ID",
+  facebook: "DUNYA_KI_SAIR_FACEBOOK_PAGE_ID",
   kidsYoutube: "KIDS_YOUTUBE_CHANNEL_ID",
 } as const;
 
 const read = (name: string) => process.env[name]?.trim() || null;
-export const whyYoutubeId = () => read(WHY_ENV.youtube);
-export const whyFacebookPageId = () => read(WHY_ENV.facebook);
+/** The channel's earlier names, still read if a desk was set up with them. */
+const OLD_ENV = { youtube: "EVERYDAY_WHY_YOUTUBE_CHANNEL_ID", facebook: "EVERYDAY_WHY_FACEBOOK_PAGE_ID" } as const;
+export const whyYoutubeId = () => read(WHY_ENV.youtube) || read(OLD_ENV.youtube);
+export const whyFacebookPageId = () => read(WHY_ENV.facebook) || read(OLD_ENV.facebook);
 export const kidsYoutubeId = () => read(WHY_ENV.kidsYoutube);
 
-/** The desk's record for the Everyday Why channel. Made once; never the kids pilot. */
+/** The desk's record for the Dunya Ki Sair channel. Made once; never the kids pilot. */
 export function ensureWhyChannel(store: ShortsStore) {
   const found = store.listChannels().find((channel) => channel.name === WHY_CHANNEL_NAME);
   if (found) return found;
@@ -40,7 +42,7 @@ export function expectedYoutubeId(store: ShortsStore, deskChannelId: string) {
 
 /**
  * Checks a fresh connection. The YouTube channel that Google gave must be the one written on Render,
- * and the kids channel may never hold the Everyday Why channel (or the other way round).
+ * and the kids channel may never hold the Dunya Ki Sair channel (or the other way round).
  */
 export function checkConnectedChannel(store: ShortsStore, deskChannelId: string, youtubeChannelId: string | null) {
   const channel = store.getChannel(deskChannelId);
@@ -63,7 +65,7 @@ export function checkConnectedChannel(store: ShortsStore, deskChannelId: string,
 
 /**
  * The laptop's saved connections come back after Render restarts with new desk ids.
- * Send the Everyday Why connection to the Everyday Why record, so it can never land on the kids channel.
+ * Send the Dunya Ki Sair connection to the Dunya Ki Sair record, so it can never land on the kids channel.
  */
 export function routeMirror(store: ShortsStore, item: OauthMirror): OauthMirror | null {
   const why = whyYoutubeId();
@@ -71,7 +73,7 @@ export function routeMirror(store: ShortsStore, item: OauthMirror): OauthMirror 
   const target = store.getChannel(item.deskChannelId);
   const forWhy = item.deskChannelName === WHY_CHANNEL_NAME || target?.name === WHY_CHANNEL_NAME || Boolean(why && item.youtubeChannelId === why);
   if (forWhy) {
-    // An Everyday Why connection only ever goes back to the Everyday Why record, and only if it is the right channel.
+    // An Dunya Ki Sair connection only ever goes back to the Dunya Ki Sair record, and only if it is the right channel.
     if (why && item.youtubeChannelId !== why) return null;
     if (kids && item.youtubeChannelId === kids) return null;
     return { ...item, deskChannelId: ensureWhyChannel(store).id };
@@ -81,7 +83,7 @@ export function routeMirror(store: ShortsStore, item: OauthMirror): OauthMirror 
   return item;
 }
 
-/** What the Social tab shows for Everyday Why. */
+/** What the Social tab shows for Dunya Ki Sair. */
 export function readWhySocial(store: ShortsStore) {
   const channel = findWhyChannel(store);
   const connected = Boolean(channel && store.hasToken(channel.id));
@@ -90,9 +92,9 @@ export function readWhySocial(store: ShortsStore) {
   const actual = channel?.youtubeChannelId || null;
   const matches = Boolean(connected && actual && (!expected || actual === expected));
   let detail: string;
-  if (!expected) detail = `Write the Everyday Why channel id (it starts with UC) on Render as ${WHY_ENV.youtube}. Then connect.`;
-  else if (!connected) detail = "Not connected yet. Click Connect, sign in with the Gmail that owns Everyday Why, and pick the Everyday Why channel.";
-  else if (!matches) detail = `The connected channel (${actual || "unknown"}) is not ${expected}. Connect again and pick Everyday Why.`;
+  if (!expected) detail = `Write the Dunya Ki Sair channel id (it starts with UC) on Render as ${WHY_ENV.youtube}. Then connect.`;
+  else if (!connected) detail = "Not connected yet. Click Connect, sign in with the Gmail that owns Dunya Ki Sair, and pick the Dunya Ki Sair channel.";
+  else if (!matches) detail = `The connected channel (${actual || "unknown"}) is not ${expected}. Connect again and pick Dunya Ki Sair.`;
   else if (!canManageYoutube(scope)) detail = "Connected, but without the full YouTube permission. Connect again once and allow every box.";
   else detail = `Connected to ${actual}. Videos go only to this channel, after you approve the first one.`;
   return {
@@ -107,7 +109,7 @@ export function readWhySocial(store: ShortsStore) {
   };
 }
 
-/** The Faisal & Bunny record: the pilot, and never the Everyday Why record. */
+/** The Faisal & Bunny record: the pilot, and never the Dunya Ki Sair record. */
 export function kidsChannel(store: ShortsStore) {
   const channels = store.listChannels().filter((channel) => channel.name !== WHY_CHANNEL_NAME);
   return channels.find((channel) => channel.activation === "pilot") || channels[0] || null;
@@ -124,6 +126,6 @@ export function uploadRefusal(store: ShortsStore, deskChannelId: string) {
   const label = isWhy ? WHY_CHANNEL_NAME : "Faisal & Bunny";
   if (actual && forbidden && actual === forbidden) return `The ${label} connection points at the other channel. Nothing was uploaded. Connect ${label} again and pick the right channel.`;
   if (actual && expected && actual !== expected) return `The ${label} connection is not the channel written on Render (${expected}). Nothing was uploaded. Connect again and pick ${label}.`;
-  if (isWhy && !actual) return "Google has not said which channel Everyday Why is connected to. Nothing was uploaded. Connect Everyday Why again.";
+  if (isWhy && !actual) return "Google has not said which channel Dunya Ki Sair is connected to. Nothing was uploaded. Connect Dunya Ki Sair again.";
   return null;
 }

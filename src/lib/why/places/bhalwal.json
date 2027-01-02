@@ -1,0 +1,316 @@
+{
+ "title": "Bhalwal ki Sair: Kinnow ka Dil | بھلوال کی سیر: کینو کا دل",
+ "title_ur": "بھلوال کی سیر: کینو کا دل",
+ "thumb_ur": "بھلوال",
+ "place": "Bhalwal, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Bhalwal (2017: 100,135; 2023)",
+   "url": "https://en.wikipedia.org/wiki/Bhalwal"
+  },
+  {
+   "name": "Dawn, Sargodha's citrus claim to fame (60%+; 200+ units)",
+   "url": "https://www.dawn.com/news/1596833/sarghodas-citrus-claim-to-fame"
+  },
+  {
+   "name": "Dawn, Agriculture: running out of juice (2022 drop)",
+   "url": "https://www.dawn.com/news/1670982"
+  },
+  {
+   "name": "Herald (Dawn), Bhalwal heart of citrus",
+   "url": "https://herald.dawn.com/news/1153950"
+  },
+  {
+   "name": "Wikipedia, Sargodha District (2023: 4,334,448)",
+   "url": "https://en.wikipedia.org/wiki/Sargodha_District"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "کینو کا دل",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"kinnow orchard with orange fruits in winter sun, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سردیوں کی دھوپ۔ ہرے پتوں کے بیچ لٹکتے ہزاروں نارنجی کینو۔",
+       "hi": "सर्दियों की धूप। हरे पत्तों के बीच लटकते हज़ारों नारंजी किन्नू।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"crates of oranges being stacked\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پاکستان کا زیادہ تر کینو اسی علاقے سے آتا ہے۔",
+       "hi": "पाकिस्तान का ज़्यादा तर किन्नू इसी इलाक़े से आता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town surrounded by citrus orchards, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے بھلوال کی سیر پر۔",
+       "hi": "आज हम चलेंगे भलवाल की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.27,72.90",
+       "بھلوال",
+       "PAK",
+       "سرگودھا@32.08,72.67",
+       "منڈی بہاؤالدین@32.59,73.49",
+       "خوشاب@32.30,72.35"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بھلوال پنجاب کے ضلع سرگودھا کی ایک تحصیل اور شہر ہے۔",
+       "hi": "भलवाल पंजाब के ज़िले सरगोधा की एक तहसील और शहर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"~117,982\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے کے مطابق دو ہزار تئیس میں شہر کی آبادی تقریباً ایک لاکھ اٹھارہ ہزار تھی۔",
+       "hi": "एक ज़रिये के मुताबिक़ दो हज़ार तेईस में शहर की आबादी तक़रीबन एक लाख अठारह हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.27,72.90",
+       "بھلوال",
+       "PAK",
+       "سرگودھا@32.08,72.67",
+       "منڈی بہاؤالدین@32.59,73.49",
+       "خوشاب@32.30,72.35"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سترہ میں یہ تقریباً ایک لاکھ تھی۔",
+       "hi": "दो हज़ार सत्रह में यह तक़रीबन एक लाख थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among orchards, aerial\", \"people\": false, \"stamp\": \"4,334,448\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پورے سرگودھا ضلع کی آبادی تقریباً تینتالیس لاکھ چونتیس ہزار ہے۔",
+       "hi": "और पूरे सरगोधा ज़िले की आबादी तक़रीबन तैंतालीस लाख चौंतीस हज़ार है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کینو کی صنعت",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"orchard rows with workers seen from far picking fruit\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ڈان کے مطابق بھلوال کو پاکستان میں کینو اور مالٹے کی پیداوار کا دل کہا جاتا ہے۔",
+       "hi": "डॉन के मुताबिक़ भलवाल को पाकिस्तान में किन्नू और माल्टे की पैदावार का दिल कहा जाता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.27,72.90",
+       "بھلوال",
+       "PAK",
+       "سرگودھا@32.08,72.67",
+       "منڈی بہاؤالدین@32.59,73.49",
+       "خوشاب@32.30,72.35"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سرگودھا ضلع ملک کے ساٹھ فیصد سے زیادہ ترش پھل پیدا کرتا ہے۔",
+       "hi": "सरगोधा ज़िला मुल्क के साठ फ़ीसद से ज़्यादा तुर्श फल पैदा करता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fruit grading line with oranges on rollers\", \"people\": false, \"stamp\": \"200+\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو نوے کی دہائی میں یہاں کینو کو صاف کرنے، چمکانے اور موم لگانے کے کارخانے بننے لگے۔ آج ضلع میں ایسے دو سو سے زیادہ یونٹ ہیں۔",
+       "hi": "उन्नीस सौ नब्बे की दहाई में यहाँ किन्नू को साफ़ करने, चमकाने और मोम लगाने के कारख़ाने बनने लगे। आज ज़िले में ऐसे दो सौ से ज़्यादा यूनिट हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"shipping containers being loaded with fruit boxes\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں سے کینو دوسرے ملکوں کو بھی جاتا ہے۔",
+       "hi": "यहाँ से किन्नू दूसरे मुल्कों को भी जाता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "موسم کی مشکل",
+   "mood": "sad",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"farmer seen from behind looking at a thin orchard\", \"people\": true, \"stamp\": \"-25% to -35%\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لیکن کھیتی موسم پر چلتی ہے۔ دو ہزار بائیس کی ایک رپورٹ میں بھلوال کے کسانوں نے کینو کی پیداوار میں پچیس سے پینتیس فیصد کمی بتائی۔",
+       "hi": "लेकिन खेती मौसम पर चलती है। दो हज़ार बाईस की एक रिपोर्ट में भलवाल के किसानों ने किन्नू की पैदावार में पच्चीस से पैंतीस फ़ीसद कमी बताई।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.27,72.90",
+       "بھلوال",
+       "PAK",
+       "سرگودھا@32.08,72.67",
+       "منڈی بہاؤالدین@32.59,73.49",
+       "خوشاب@32.30,72.35"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، اسی علاقے کے خوشاب کی سیر ہم پہلے کر چکے ہیں۔ ڈھوڈے والا شہر۔",
+       "hi": "याद रहे, इसी इलाक़े के ख़ुशाब की सैर हम पहले कर चुके हैं। ढोढे वाला शहर।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ بھلوال",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"orchard at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جو ہر سردی میں نارنجی رنگ میں رنگ جاتا ہے۔",
+       "hi": "एक शहर जो हर सर्दी में नारंजी रंग में रंग जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا بھلوال۔",
+       "hi": "यह था भलवाल।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"orchard road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

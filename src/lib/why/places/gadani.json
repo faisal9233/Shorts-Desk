@@ -1,0 +1,260 @@
+{
+ "title": "Gadani ki Sair: Jahazon ka Aakhri Sahil | گڈانی کی سیر: جہازوں کا آخری ساحل",
+ "title_ur": "گڈانی کی سیر: جہازوں کا آخری ساحل",
+ "thumb_ur": "گڈانی",
+ "place": "Gadani, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Gadani (location; ~10,000 estimate; Hub District 2022)",
+   "url": "https://en.wikipedia.org/wiki/Gadani"
+  },
+  {
+   "name": "Wikipedia, Gadani ship-breaking yard (1960s growth; 1980s largest; 30,000 workers)",
+   "url": "https://en.wikipedia.org/wiki/Gadani_ship-breaking_yard"
+  },
+  {
+   "name": "Dawn, Ship-breaking at Gadani",
+   "url": "https://www.dawn.com/news/668410"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "جہازوں کا آخری ساحل",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"huge old ships beached on a sandy shore, morning haze\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک لمبا ریتلا ساحل، اور اس پر کھڑے بڑے بڑے جہاز، جو اب کبھی سمندر میں واپس نہیں جائیں گے۔",
+       "hi": "एक लंबा रेतीला साहिल, और उस पर खड़े बड़े बड़े जहाज़, जो अब कभी समंदर में वापस नहीं जाएँगे।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"steel plates and ship parts on a beach\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں جہازوں کو توڑ کر ان کا لوہا نکالا جاتا ہے۔",
+       "hi": "यहाँ जहाज़ों को तोड़ कर उनका लोहा निकाला जाता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a coastal town and ship yard, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے گڈانی کی سیر پر۔",
+       "hi": "आज हम चलेंगे गडानी की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "25.12,66.73",
+       "گڈانی",
+       "PAK",
+       "کراچی@24.86,67.01",
+       "حب@25.05,66.91",
+       "بیلہ@26.23,66.31"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گڈانی بلوچستان کا ایک ساحلی قصبہ ہے، کراچی سے تقریباً چالیس سے پچاس کلومیٹر شمال مغرب میں۔",
+       "hi": "गडानी बलूचिस्तान का एक साहिली क़स्बा है, कराची से तक़रीबन चालीस से पचास किलोमीटर शुमाल मग़रिब में।"
+      },
+      {
+       "ur": "یہ پہلے ضلع لسبیلہ میں تھا۔ دو ہزار بائیس میں نیا ضلع حب بنا، اور گڈانی اس کا حصہ ہو گیا۔",
+       "hi": "यह पहले ज़िला लसबेला में था। दो हज़ार बाईस में नया ज़िला हब बना, और गडानी इसका हिस्सा हो गया।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fishing village street, people seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پرانے اندازوں کے مطابق قصبے کی آبادی تقریباً دس ہزار تھی۔ نئی مردم شماری کا پکا عدد ہمیں نہیں ملا۔",
+       "hi": "पुराने अंदाज़ों के मुताबिक़ क़स्बे की आबादी तक़रीबन दस हज़ार थी। नई मर्दुम शुमारी का पक्का अदद हमें नहीं मिला।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "جہاز توڑنے کا کام",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old photo of ships on a beach, sepia\", \"people\": false, \"stamp\": \"1960s\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گڈانی میں جہاز توڑنے کا کام انیس سو ساٹھ کی دہائی میں بہت بڑھا۔",
+       "hi": "गडानी में जहाज़ तोड़ने का काम उन्नीस सौ साठ की दहाई में बहुत बढ़ा।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"workers seen from far cutting a ship hull\", \"people\": true, \"stamp\": \"30,000+ workers\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو اسی کی دہائی میں یہ دنیا کا سب سے بڑا جہاز توڑنے کا یارڈ تھا، جہاں تیس ہزار سے زیادہ لوگ کام کرتے تھے۔",
+       "hi": "उन्नीस सौ अस्सी की दहाई में यह दुनिया का सबसे बड़ा जहाज़ तोड़ने का यार्ड था, जहाँ तीस हज़ार से ज़्यादा लोग काम करते थे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"quiet beach with fewer ships\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بعد میں دوسرے ملکوں کے یارڈز سے مقابلے کی وجہ سے یہاں کا کام کم ہو گیا۔",
+       "hi": "बाद में दूसरे मुल्कों के यार्डों से मुक़ाबले की वजह से यहाँ का काम कम हो गया।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "سمندر کی زندگی",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"calm blue sea and sandy beach, people seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جہازوں کے علاوہ یہاں کا صاف ساحل بھی لوگوں کو اپنی طرف کھینچتا ہے۔",
+       "hi": "जहाज़ों के अलावा यहाँ का साफ़ साहिल भी लोगों को अपनी तरफ़ खींचता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "25.12,66.73",
+       "گڈانی",
+       "PAK",
+       "کراچی@24.86,67.01",
+       "حب@25.05,66.91",
+       "بیلہ@26.23,66.31"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، حب اور کراچی کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, हब और कराची की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ گڈانی",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"beached ship at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جہاں بڑے بڑے جہاز اپنا آخری سفر ختم کرتے ہیں۔",
+       "hi": "जहाँ बड़े बड़े जहाज़ अपना आख़िरी सफ़र ख़त्म करते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"coastal town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا گڈانی۔",
+       "hi": "यह था गडानी।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"coastal road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

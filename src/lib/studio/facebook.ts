@@ -1,3 +1,4 @@
+import { whyFacebookPageId } from "@/lib/why/channel";
 import type { ShortsStore } from "../shorts/db";
 
 /** Facebook Page connection for the kids studio. The desk never asks for a Facebook password. */
@@ -136,15 +137,15 @@ export function readFacebook(store: ShortsStore) {
   return parseFacebookRecord(store.setting(FACEBOOK_SETTING) || null);
 }
 
-/** The Everyday Why Page (written on Render) is never used for Faisal & Bunny videos. */
-const whyPageId = () => process.env.EVERYDAY_WHY_FACEBOOK_PAGE_ID?.trim() || null;
+/** The Dunya Ki Sair Page (written on Render) is never used for Faisal & Bunny videos. */
+const whyPageId = () => whyFacebookPageId();
 
 function choosePage(pages: Array<{ id: string; name: string }>, preferred?: string | null) {
   const kids = pages.filter((page) => page.id !== whyPageId() && !/everyday\s*why/i.test(page.name));
   return kids.find((page) => page.id === preferred) || kids.find((page) => /faisal/i.test(page.name) && /bunny/i.test(page.name)) || kids[0] || pages[0];
 }
 
-/** The Everyday Why Page and its token, if Facebook shared it. */
+/** The Dunya Ki Sair Page and its token, if Facebook shared it. */
 export function whyFacebookPage(store: ShortsStore) {
   const record = readFacebook(store);
   const id = whyPageId();

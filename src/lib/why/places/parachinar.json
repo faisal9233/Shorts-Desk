@@ -1,0 +1,620 @@
+{
+ "title": "Parachinar ki Sair: Chinar ka Shehar | پاراچنار کی سیر: چنار کا شہر",
+ "title_ur": "پاراچنار کی سیر: چنار کا شہر",
+ "thumb_ur": "پاراچنار: سفید پہاڑ کے سائے میں",
+ "place": "Parachinar, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Parachinar (1,705 m; 2023: 5,583; name origins; Tutki)",
+   "url": "https://en.wikipedia.org/wiki/Parachinar"
+  },
+  {
+   "name": "Wikipedia, Kurram District (2023: 785,434)",
+   "url": "https://en.wikipedia.org/wiki/Kurram_District"
+  },
+  {
+   "name": "Wikipedia, Peiwar Pass (~20 km west; closed up to five months)",
+   "url": "https://en.wikipedia.org/wiki/Peiwar_Pass"
+  },
+  {
+   "name": "Wikipedia, Pewar",
+   "url": "https://en.wikipedia.org/wiki/Pewar"
+  },
+  {
+   "name": "Jatland Wiki, Parachinar (Kurram valley gazetteer text)",
+   "url": "https://www.jatland.com/home/Parachinar"
+  },
+  {
+   "name": "The News (TNS), Where chinars whisper",
+   "url": "https://www.thenews.com.pk/tns/detail/1204471-where-chinars-whisper"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "چنار کے نیچے",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"huge chinar tree with village elders seen from far sitting in its shade, autumn\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک بہت بڑا چنار کا درخت۔ اس کے سائے میں گاؤں کے بزرگ بیٹھے ہیں، اور فیصلے ہو رہے ہیں۔",
+       "hi": "एक बहुत बड़ा चिनार का दरख़्त। इसके साये में गाँव के बुज़ुर्ग बैठे हैं, और फ़ैसले हो रहे हैं।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"golden red chinar leaves falling slowly, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ ایک پورے شہر کا نام اسی طرح کے ایک چنار سے پڑا۔",
+       "hi": "कहा जाता है कि एक पूरे शहर का नाम इसी तरह के एक चिनार से पड़ा।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"snow capped mountain range above a green valley, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ شہر برف پوش پہاڑوں کے دامن میں ہے، اور افغانستان کی سرحد سے بہت قریب۔",
+       "hi": "यह शहर बर्फ़ पोश पहाड़ों के दामन में है, और अफ़ग़ानिस्तान की सरहद से बहुत क़रीब।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a small town in a green valley under white peaks, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے پاراچنار کی سیر پر۔",
+       "hi": "आज हम चलेंगे पाराचिनार की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "33.90,70.10",
+       "پاراچنار",
+       "PAK",
+       "پشاور@34.01,71.58",
+       "کوہاٹ@33.58,71.44",
+       "پیواڑ کوتل@33.88,69.92"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پاراچنار خیبر پختونخوا کے ضلع کرم کا صدر مقام ہے۔",
+       "hi": "पाराचिनार ख़ैबर पख़्तूनख़्वा के ज़िले कुर्रम का सदर मक़ाम है।"
+      },
+      {
+       "ur": "یہ پشاور کے مغرب میں، افغانستان کی سرحد کی طرف نکلی ہوئی ایک وادی میں ہے۔",
+       "hi": "यह पेशावर के मग़रिब में, अफ़ग़ानिस्तान की सरहद की तरफ़ निकली हुई एक वादी में है।"
+      },
+      {
+       "ur": "نقشے پر یہ وادی ایک انگلی کی طرح افغانستان کے اندر کی طرف بڑھی ہوئی نظر آتی ہے۔",
+       "hi": "नक़्शे पर यह वादी एक उँगली की तरह अफ़ग़ानिस्तान के अंदर की तरफ़ बढ़ी हुई नज़र आती है।"
+      },
+      {
+       "ur": "شہر سمندر سے تقریباً سترہ سو پانچ میٹر اونچا ہے۔",
+       "hi": "शहर समुंदर से तक़रीबन सत्रह सौ पाँच मीटर ऊँचा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small town main street with few shops, people seen from far, morning\", \"people\": true, \"stamp\": \"5,583\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی صرف تقریباً پانچ ہزار چھ سو تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी सिर्फ़ तक़रीबन पाँच हज़ार छह सौ थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old black and white photo style of a busy bazaar, sepia\", \"people\": false, \"stamp\": \"1961: 22,000+\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "حیرت کی بات یہ ہے کہ انیس سو اکسٹھ میں یہاں بائیس ہزار سے زیادہ لوگ رہتے تھے۔",
+       "hi": "हैरत की बात यह है कि उन्नीस सौ इकसठ में यहाँ बाईस हज़ार से ज़्यादा लोग रहते थे।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages scattered across a wide green valley, aerial\", \"people\": false, \"stamp\": \"785,434\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر پورے ضلع کرم کی آبادی تقریباً سات لاکھ پچاسی ہزار ہے۔",
+       "hi": "मगर पूरे ज़िले कुर्रम की आबादी तक़रीबन सात लाख पचासी हज़ार है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"many small villages among fields and trees in a valley, aerial\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یعنی شہر چھوٹا ہے، مگر اس کے آس پاس کی وادی میں سینکڑوں گاؤں بسے ہیں۔",
+       "hi": "यानी शहर छोटा है, मगर इसके आस पास की वादी में सैकड़ों गाँव बसे हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"host seen from behind pouring green tea for guests in a guest room\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں پشتو بولی جاتی ہے، اور مہمان نوازی یہاں کی پہچان ہے۔",
+       "hi": "यहाँ पश्तो बोली जाती है, और मेहमान नवाज़ी यहाँ की पहचान है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "نام کی کہانی",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old village with mud houses and trees, painting style\", \"people\": false, \"label\": \"ٹوٹکی\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پرانے زمانے میں اس جگہ کو ٹوٹکی کہا جاتا تھا، جب کرم کا علاقہ افغانستان کا حصہ تھا۔",
+       "hi": "पुराने ज़माने में इस जगह को टूटकी कहा जाता था, जब कुर्रम का इलाक़ा अफ़ग़ानिस्तान का हिस्सा था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"single giant chinar tree in a meadow, golden light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پاراچنار کے نام کی دو کہانیاں ہیں، اور دونوں ایک چنار کے درخت سے جڑی ہیں۔",
+       "hi": "पाराचिनार के नाम की दो कहानियाँ हैं, और दोनों एक चिनार के दरख़्त से जुड़ी हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"men seen from far gathered under a large tree, painting style\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک کہانی کہتی ہے کہ پارے خیل قبیلے کے ایک سردار، ملک پارے، نے یہاں درخت لگائے، اور لوگ ایک بڑے چنار کے نیچے جمع ہوتے تھے۔",
+       "hi": "एक कहानी कहती है कि पारे ख़ैल क़बीले के एक सरदार, मलिक पारे, ने यहाँ दरख़्त लगाए, और लोग एक बड़े चिनार के नीचे जमा होते थे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old tree trunk with thick bark, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ یہ بات تقریباً دو سو سال پرانی ہے۔",
+       "hi": "कहा जाता है कि यह बात तक़रीबन दो सौ साल पुरानी है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tribal council seen from far sitting in a circle under a tree\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دوسری کہانی کہتی ہے کہ پاراچمکنی قبیلہ ایک چنار کے نیچے اپنے جرگے کرتا تھا۔",
+       "hi": "दूसरी कहानी कहती है कि पाराचमकनी क़बीला एक चिनार के नीचे अपने जिरगे करता था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town name painted on a wooden board under a chinar tree\", \"people\": false, \"label\": \"پارا + چنار\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یوں نام بنا۔ پارا، اور چنار۔ پاراچنار۔",
+       "hi": "यूँ नाम बना। पारा, और चिनार। पाराचिनार।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ground covered with red chinar leaves under trees, autumn light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "چنار کا درخت خزاں میں سرخ اور سنہرا ہو جاتا ہے، اور اس کے پتے زمین پر قالین بچھا دیتے ہیں۔",
+       "hi": "चिनार का दरख़्त ख़िज़ाँ में सुर्ख़ और सुनहरा हो जाता है, और इसके पत्ते ज़मीन पर क़ालीन बिछा देते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "سفید پہاڑ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"long snow covered mountain range above green fields, wide shot\", \"people\": false, \"label\": \"سپین غر\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "وادی کے شمال میں کوہ سفید کا سلسلہ ہے، جسے پشتو میں سپین غر کہتے ہیں۔ یعنی سفید پہاڑ۔",
+       "hi": "वादी के उत्तर में कोह ए सफ़ेद का सिलसिला है, जिसे पश्तो में स्पीन ग़र कहते हैं। यानी सफ़ेद पहाड़।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"snow covered village roofs with smoke from chimneys, cold morning\", \"people\": false, \"stamp\": \"−10°C\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سردیوں میں یہاں برف باری عام ہے، اور کبھی کبھی پارہ منفی دس ڈگری سے بھی نیچے چلا جاتا ہے۔",
+       "hi": "सर्दियों में यहाँ बर्फ़ बारी आम है, और कभी कभी पारा मनफ़ी दस डिग्री से भी नीचे चला जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rain clouds over green mountain meadows, soft light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پاکستان کے زیادہ تر حصوں کے مقابلے میں یہاں بارش بھی کافی زیادہ ہوتی ہے۔",
+       "hi": "पाकिस्तान के ज़्यादा तर हिस्सों के मुक़ाबले में यहाँ बारिश भी काफ़ी ज़्यादा होती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"river winding through a green valley with poplar trees, afternoon\", \"people\": false, \"label\": \"دریائے کرم\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "وادی میں دریائے کرم بہتا ہے، اور اسی دریا کے نام پر پورے ضلع کا نام کرم ہے۔",
+       "hi": "वादी में दरियाए कुर्रम बहता है, और इसी दरिया के नाम पर पूरे ज़िले का नाम कुर्रम है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"terraced rice paddies with water channels in a mountain valley\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لوگ اسی پانی سے کھیت سیراب کرتے ہیں، اور یہاں دھان کی کاشت پرانے زمانے سے ہوتی آئی ہے۔",
+       "hi": "लोग इसी पानी से खेत सैराब करते हैं, और यहाँ धान की काश्त पुराने ज़माने से होती आई है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green meadow with wildflowers and a cool breeze, mountains behind\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گرمیوں میں جب میدان تپ رہے ہوتے ہیں، تو یہاں کا موسم ٹھنڈا اور خوشگوار رہتا ہے۔",
+       "hi": "गर्मियों में जब मैदान तप रहे होते हैं, तो यहाँ का मौसम ठंडा और ख़ुशगवार रहता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پیواڑ کوتل",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"high mountain pass road among pine trees, morning mist\", \"people\": false, \"label\": \"پیواڑ کوتل\", \"stamp\": \"~20 km\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پاراچنار سے تقریباً بیس کلومیٹر مغرب میں پیواڑ کوتل کا درہ ہے۔",
+       "hi": "पाराचिनार से तक़रीबन बीस किलोमीटर मग़रिब में पैवाड़ कोतल का दर्रा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "33.90,70.10",
+       "پاراچنار",
+       "PAK",
+       "پشاور@34.01,71.58",
+       "کوہاٹ@33.58,71.44",
+       "پیواڑ کوتل@33.88,69.92"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ درہ کرم کو افغانستان کے صوبہ پکتیا سے جوڑتا ہے۔",
+       "hi": "यह दर्रा कुर्रम को अफ़ग़ानिस्तान के सूबा पक्तिया से जोड़ता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dense conifer forest on mountain slopes, morning light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "درے کے آس پاس پہاڑوں پر گھنے جنگل ہیں۔",
+       "hi": "दर्रे के आस पास पहाड़ों पर घने जंगल हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountain pass buried under deep snow, overcast\", \"people\": false, \"stamp\": \"5 ماہ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سردیوں میں برف کی وجہ سے یہ درہ پانچ مہینے تک بند رہ سکتا ہے۔",
+       "hi": "सर्दियों में बर्फ़ की वजह से यह दर्रा पाँच महीने तक बंद रह सकता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient caravan with camels crossing a mountain pass, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پرانے زمانے میں وادی کرم کابل اور گردیز جانے کا سب سے سیدھا راستہ سمجھی جاتی تھی۔",
+       "hi": "पुराने ज़माने में वादी ए कुर्रम काबुल और गर्देज़ जाने का सबसे सीधा रास्ता समझी जाती थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "33.90,70.10",
+       "پاراچنار",
+       "PAK",
+       "پشاور@34.01,71.58",
+       "کوہاٹ@33.58,71.44",
+       "پیواڑ کوتل@33.88,69.92"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ وادی ٹل سے شروع ہو کر پیواڑ کوتل تک پھیلی ہوئی ہے۔",
+       "hi": "यह वादी टल से शुरू हो कर पैवाड़ कोतल तक फैली हुई है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "آج کا پاراچنار",
+   "mood": "sad",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small propeller plane on a mountain airstrip, sepia look\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پہلے پشاور اور پاراچنار کے بیچ ہوائی جہاز کی سروس بھی چلتی تھی۔",
+       "hi": "पहले पेशावर और पाराचिनार के बीच हवाई जहाज़ की सर्विस भी चलती थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"quiet empty mountain road with a checkpost far away, cloudy\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر سرحد کے قریب ہونے کی وجہ سے پچھلے برسوں میں یہاں کی معیشت متاثر ہوئی، اور سیاحت بہت کم ہو گئی۔",
+       "hi": "मगर सरहद के क़रीब होने की वजह से पिछले बरसों में यहाँ की मईशत मुतास्सिर हुई, और सियाहत बहुत कम हो गई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"farmer seen from behind walking through a rice field at dawn\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کے لوگوں کی بڑی تعداد کھیتی باڑی اور چھوٹے کاروبار سے روزی کماتی ہے۔",
+       "hi": "यहाँ के लोगों की बड़ी तादाद खेती बाड़ी और छोटे कारोबार से रोज़ी कमाती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"autumn chinar trees glowing red in a valley with snowy peaks behind\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر بھی یہ وادی اپنی ہریالی، چناروں اور برف پوش چوٹیوں کی وجہ سے پاکستان کی خوبصورت ترین وادیوں میں گنی جاتی ہے۔",
+       "hi": "फिर भी यह वादी अपनी हरियाली, चिनारों और बर्फ़ पोश चोटियों की वजह से पाकिस्तान की ख़ूबसूरत तरीन वादियों में गिनी जाती है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ پاراچنار",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"chinar tree silhouette at sunset with mountains\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جس کا نام ایک درخت سے پڑا، جو سفید پہاڑوں کے سائے میں بسا ہے، اور جو سرحد کے بالکل پاس کھڑا ہے۔",
+       "hi": "एक शहर जिसका नाम एक दरख़्त से पड़ा, जो सफ़ेद पहाड़ों के साये में बसा है, और जो सरहद के बिल्कुल पास खड़ा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"valley town at dusk under white peaks, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا پاراچنار۔",
+       "hi": "यह था पाराचिनार।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountain road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

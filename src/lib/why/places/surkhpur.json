@@ -1,0 +1,256 @@
+{
+ "title": "Surkhpur ki Sair: Do Shehron ke Beech | سرخ پور کی سیر: دو شہروں کے بیچ",
+ "title_ur": "سرخ پور کی سیر: دو شہروں کے بیچ",
+ "thumb_ur": "سرخ پور",
+ "place": "Surkhpur, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Entfernungsrechner, Surkhpur (distances to Sialkot and Gujrat)",
+   "url": "https://www.entfernungsrechner.net/en/city/1164245"
+  },
+  {
+   "name": "PostalZipCode, Surkhpur (50812)",
+   "url": "https://postalzipcode.co/pakistan/punjab/surkhpur"
+  },
+  {
+   "name": "GeoNames, Surkhpur (population estimate)",
+   "url": "https://www.geonames.org/1164245"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "دو شہروں کے بیچ",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green wheat fields with canals and villages, morning haze\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سیالکوٹ اور گجرات کے بیچ ہرے کھیت، نہریں اور چھوٹے چھوٹے گاؤں۔",
+       "hi": "सियालकोट और गुजरात के बीच हरे खेत, नहरें और छोटे छोटे गाँव।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"quiet village lane\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ان میں ایک قصبہ ہے، جس کے بارے میں بہت کم لکھا گیا ہے۔",
+       "hi": "इनमें एक क़स्बा है, जिसके बारे में बहुत कम लिखा गया है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a village town among fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے سرخ پور کی سیر پر۔",
+       "hi": "आज हम चलेंगे सुर्ख़पुर की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.72,74.45",
+       "سرخ پور",
+       "PAK",
+       "سیالکوٹ@32.49,74.53",
+       "گجرات@32.57,74.08",
+       "سمبڑیال@32.48,74.35"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سرخ پور پنجاب کا ایک قصبہ ہے۔ ایک جغرافیائی فہرست کے مطابق یہ سیالکوٹ سے تقریباً چھبیس کلومیٹر اور گجرات سے تقریباً چونتیس کلومیٹر دور ہے۔",
+       "hi": "सुर्ख़पुर पंजाब का एक क़स्बा है। एक जुग़राफ़ियाई फ़ेहरिस्त के मुताबिक़ यह सियालकोट से तक़रीबन छब्बीस किलोमीटर और गुजरात से तक़रीबन चौंतीस किलोमीटर दूर है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small post office, no people\", \"people\": false, \"stamp\": \"50812\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کا ڈاک خانے کا کوڈ پچاس ہزار آٹھ سو بارہ ہے۔",
+       "hi": "इसका डाक ख़ाने का कोड पचास हज़ार आठ सौ बारह है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"village street, people seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک جغرافیائی ڈیٹا بیس اس کی آبادی تقریباً بیس ہزار بتاتا ہے، لیکن مردم شماری کا پکا عدد ہمیں نہیں ملا۔",
+       "hi": "एक जुग़राफ़ियाई डेटा बेस इसकी आबादी तक़रीबन बीस हज़ार बताता है, लेकिन मर्दुम शुमारी का पक्का अदद हमें नहीं मिला।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "سچی بات",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old map with question marks, sepia\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سچ یہ ہے کہ سرخ پور کی تاریخ کے بارے میں ہمیں کوئی پکا ذریعہ نہیں ملا۔ ذرائع یہ بھی نہیں بتاتے کہ یہ کس ضلع میں ہے۔",
+       "hi": "सच यह है कि सुर्ख़पुर की तारीख़ के बारे में हमें कोई पक्का ज़रिया नहीं मिला। ज़राए यह भी नहीं बताते कि यह किस ज़िले में है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"open notebook on a table\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس لیے ہم آپ کو صرف وہی بتا رہے ہیں جو پکا ہے۔",
+       "hi": "इसलिए हम आपको सिर्फ़ वही बता रहे हैं जो पक्का है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.72,74.45",
+       "سرخ پور",
+       "PAK",
+       "سیالکوٹ@32.49,74.53",
+       "گجرات@32.57,74.08",
+       "سمبڑیال@32.48,74.35"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، سیالکوٹ، گجرات اور سمبڑیال کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, सियालकोट, गुजरात और सम्बड़ियाल की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کھیتوں کی زندگی",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"farmers seen from far by a canal\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس علاقے کی زندگی کھیتوں اور نہروں کے ساتھ چلتی ہے، اور سیالکوٹ کی صنعتیں بھی زیادہ دور نہیں۔",
+       "hi": "इस इलाक़े की ज़िंदगी खेतों और नहरों के साथ चलती है, और सियालकोट की सनअतें भी ज़्यादा दूर नहीं।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ سرخ پور",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fields at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو بڑے شہروں کے بیچ ایک خاموش قصبہ۔",
+       "hi": "दो बड़े शहरों के बीच एक ख़ामोश क़स्बा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"village at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا سرخ پور۔",
+       "hi": "यह था सुर्ख़पुर।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"canal road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

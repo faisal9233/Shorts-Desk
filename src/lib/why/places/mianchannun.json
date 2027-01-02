@@ -1,0 +1,317 @@
+{
+ "title": "Mian Channun ki Sair: Buzurg ka Shehar | میاں چنوں کی سیر: بزرگ کا شہر",
+ "title_ur": "میاں چنوں کی سیر: بزرگ کا شہر",
+ "thumb_ur": "میاں چنوں",
+ "place": "Mian Channun, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Mian Channu (Baba Mian Channu; 1985; 2023: 140,112)",
+   "url": "https://en.wikipedia.org/wiki/Mian_Channu"
+  },
+  {
+   "name": "CityPopulation.de, Mian Channu (1998–2023)",
+   "url": "https://citypopulation.de/en/pakistan/punjab/khanewal/7140302__miān_channū"
+  },
+  {
+   "name": "CityPopulation.de, Tulamba (2023: 35,069)",
+   "url": "https://www.citypopulation.de/en/pakistan/punjab/khanewal/7140306__tulamba"
+  },
+  {
+   "name": "Dawn, Khanewal: Sweet Waters II",
+   "url": "https://www.dawn.com/news/1050807/khanewal-sweet-waters-ii"
+  },
+  {
+   "name": "Wikipedia, Mian Channu Tehsil",
+   "url": "https://en.wikipedia.org/wiki/Mian_Channu_Tehsil"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "ایک بزرگ کا نام",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"long highway through green punjab fields with a small shrine, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جی ٹی روڈ پر ملتان کی طرف چلتے ہوئے ایک شہر آتا ہے، جس کا نام ایک صوفی بزرگ کے نام پر ہے۔",
+       "hi": "जी टी रोड पर मुल्तान की तरफ़ चलते हुए एक शहर आता है, जिसका नाम एक सूफ़ी बुज़ुर्ग के नाम पर है।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small old shrine with a green dome under trees\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "وہ بزرگ یہیں رہے، اور یہیں دفن ہوئے۔",
+       "hi": "वह बुज़ुर्ग यहीं रहे, और यहीं दफ़न हुए।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town among green fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے میاں چنوں کی سیر پر۔",
+       "hi": "आज हम चलेंगे मियाँ चन्नूँ की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.44,72.35",
+       "میاں چنوں",
+       "PAK",
+       "خانیوال@30.30,71.93",
+       "ملتان@30.20,71.47",
+       "تلمبہ@30.53,72.24"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "میاں چنوں پنجاب کے ضلع خانیوال کی ایک تحصیل اور شہر ہے۔",
+       "hi": "मियाँ चन्नूँ पंजाब के ज़िले ख़ानेवाल की एक तहसील और शहर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"140,112\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ چالیس ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख चालीस हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"new houses at the edge of a town, aerial\", \"people\": false, \"stamp\": \"2017: 90,157\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سترہ میں یہ صرف تقریباً نوے ہزار تھی۔ یعنی چھ سال میں پچاس ہزار کا اضافہ۔",
+       "hi": "दो हज़ार सत्रह में यह सिर्फ़ तक़रीबन नब्बे हज़ार थी। यानी छह साल में पचास हज़ार का इज़ाफ़ा।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "بابا میاں چنوں",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"quiet shrine courtyard with lamps at dusk\", \"people\": false, \"label\": \"بابا میاں چنوں\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ شہر بابا میاں چنوں کے نام پر ہے، جو ایک صوفی بزرگ تھے، اور اسی علاقے میں رہتے تھے۔",
+       "hi": "यह शहर बाबा मियाँ चन्नूँ के नाम पर है, जो एक सूफ़ी बुज़ुर्ग थे, और इसी इलाक़े में रहते थे।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old storyteller seen from behind sitting under a tree with listeners\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ان کے بارے میں کئی لوک کہانیاں بھی سنائی جاتی ہیں، جو تاریخ سے زیادہ روایت ہیں۔",
+       "hi": "उनके बारे में कई लोक कहानियाँ भी सुनाई जाती हैं, जो तारीख़ से ज़्यादा रिवायत हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ملتان سے خانیوال تک",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.44,72.35",
+       "میاں چنوں",
+       "PAK",
+       "خانیوال@30.30,71.93",
+       "ملتان@30.20,71.47",
+       "تلمبہ@30.53,72.24"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک صدی سے زیادہ میاں چنوں ضلع ملتان کا حصہ رہا۔",
+       "hi": "एक सदी से ज़्यादा मियाँ चन्नूँ ज़िला मुल्तान का हिस्सा रहा।",
+       "hit": true
+      },
+      {
+       "ur": "یکم جولائی انیس سو پچاسی کو خانیوال نیا ضلع بنا، اور میاں چنوں تحصیل اس کا حصہ بن گئی۔",
+       "hi": "पहली जुलाई उन्नीस सौ पचासी को ख़ानेवाल नया ज़िला बना, और मियाँ चन्नूँ तहसील उसका हिस्सा बन गई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old mud mound with ruins near a small town\", \"people\": false, \"label\": \"تلمبہ\", \"stamp\": \"35,069\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی تحصیل میں تلمبہ کا قدیم قصبہ بھی ہے، جس کی آبادی تقریباً پینتیس ہزار ہے۔",
+       "hi": "इसी तहसील में तुलंबा का क़दीम क़स्बा भी है, जिसकी आबादी तक़रीबन पैंतीस हज़ार है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old shrine domes in multan at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، ملتان کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, मुल्तान की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کھیتوں کی منڈی",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cotton field with workers seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "میاں چنوں کے آس پاس کپاس اور گندم کے کھیت ہیں، اور شہر ان کی منڈی ہے۔",
+       "hi": "मियाँ चन्नूँ के आस पास कपास और गेहूँ के खेत हैं, और शहर इनकी मंडी है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"train and trucks on parallel lines through fields\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جی ٹی روڈ اور ریل پر ہونے کی وجہ سے یہاں سے مال آسانی سے دوسرے شہروں تک جاتا ہے۔",
+       "hi": "जी टी रोड और रेल पर होने की वजह से यहाँ से माल आसानी से दूसरे शहरों तक जाता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ میاں چنوں",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"shrine and fields at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جو ایک بزرگ کے نام سے پہچانا جاتا ہے، اور تیزی سے بڑھ رہا ہے۔",
+       "hi": "एक शहर जो एक बुज़ुर्ग के नाम से पहचाना जाता है, और तेज़ी से बढ़ रहा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا میاں چنوں۔",
+       "hi": "यह था मियाँ चन्नूँ।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"highway at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

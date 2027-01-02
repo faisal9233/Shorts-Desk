@@ -1,0 +1,422 @@
+{
+ "title": "Khairpur ki Sair: Khajoor ki Riyasat | خیرپور کی سیر: کھجور کی ریاست",
+ "title_ur": "خیرپور کی سیر: کھجور کی ریاست",
+ "thumb_ur": "خیرپور: کھجور",
+ "place": "Khairpur, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Khairpur (1783; 2023: 191,044)",
+   "url": "https://en.wikipedia.org/wiki/Khairpur"
+  },
+  {
+   "name": "Wikipedia, Khairpur (princely state) (1843; 1955)",
+   "url": "https://en.wikipedia.org/wiki/Khairpur_(princely_state)"
+  },
+  {
+   "name": "Wikipedia, Khairpur District (2023: 2,597,535)",
+   "url": "https://en.wikipedia.org/wiki/Khairpur_District"
+  },
+  {
+   "name": "Daily Times, History of Khairpur and the royal Talpurs of Sindh",
+   "url": "https://dailytimes.com.pk/230879/history-of-khairpur-and-the-royal-talpurs-of-sindh/"
+  },
+  {
+   "name": "Dawn, Kot Diji Fort: a symbol of the Talpur dynasty",
+   "url": "https://www.dawn.com/news/1177325"
+  },
+  {
+   "name": "Wikipedia, Kot Diji (Kot Diji culture)",
+   "url": "https://en.wikipedia.org/wiki/Kot_Diji"
+  },
+  {
+   "name": "Dawn, Khairpur's story of dates and the SEZ",
+   "url": "https://www.dawn.com/news/1603376"
+  },
+  {
+   "name": "Dawn, Dynamics of date farming in Khairpur (Aseel)",
+   "url": "https://www.dawn.com/news/1354359"
+  },
+  {
+   "name": "Express Tribune, Experts call for boosting date palm industry",
+   "url": "https://tribune.com.pk/story/2487102/entertainment"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "کھجوروں کی ریاست",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"date palm grove with heavy golden date bunches, morning light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گرمیوں کے آخر میں کھجور کے لاکھوں درختوں پر سنہری گچھے لٹکتے ہیں۔",
+       "hi": "गर्मियों के आख़िर में खजूर के लाखों दरख़्तों पर सुनहरे गुच्छे लटकते हैं।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"workers seen from far climbing date palms to harvest\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پاکستان کی آدھی سے زیادہ کھجور اسی ایک ضلع میں اگتی ہے۔",
+       "hi": "पाकिस्तान की आधी से ज़्यादा खजूर इसी एक ज़िले में उगती है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old fort on a rocky hill above palm trees, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور یہ ضلع کبھی ایک الگ ریاست تھا، جس کے اپنے نواب، اپنے محل اور اپنے قلعے تھے۔",
+       "hi": "और यह ज़िला कभी एक अलग रियासत था, जिसके अपने नवाब, अपने महल और अपने क़िले थे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a city surrounded by date palm groves, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے خیرپور کی سیر پر۔",
+       "hi": "आज हम चलेंगे ख़ैरपुर की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "27.53,68.76",
+       "خیرپور",
+       "PAK",
+       "سکھر@27.71,68.86",
+       "کوٹ ڈیجی@27.34,68.71",
+       "نواب شاہ@26.24,68.41"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "خیرپور سندھ میں ضلع خیرپور کا صدر مقام ہے، سکھر کے بالکل جنوب میں۔",
+       "hi": "ख़ैरपुर सिंध में ज़िला ख़ैरपुर का सदर मक़ाम है, सक्खर के बिल्कुल दक्षिण में।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy city bazaar with shops, people seen from far\", \"people\": true, \"stamp\": \"191,044\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ اکانوے ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख इक्यानवे हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages and palm groves stretching far, aerial\", \"people\": false, \"stamp\": \"2,597,535\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پورے ضلع کی آبادی تقریباً پچیس لاکھ ستانوے ہزار۔",
+       "hi": "और पूरे ज़िले की आबादी तक़रीबन पच्चीस लाख सत्तानवे हज़ार।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "تالپوروں کا خیرپور",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"historic court scene with nobles, painting style\", \"people\": false, \"stamp\": \"1783\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سترہ سو تراسی میں تالپوروں نے کلہوڑا حکمرانوں کو ہٹا کر سندھ پر حکومت سنبھالی۔",
+       "hi": "सत्रह सौ तिरासी में तालपुरों ने कल्होड़ा हुक्मरानों को हटा कर सिंध पर हुकूमत सँभाली।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"nobleman seen from far on horseback with a banner, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی سال میر سہراب خان تالپور نے خیرپور کو اپنا مرکز بنایا۔",
+       "hi": "इसी साल मीर सोहराब ख़ान तालपुर ने ख़ैरपुर को अपना मरकज़ बनाया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "27.53,68.76",
+       "خیرپور",
+       "PAK",
+       "سکھر@27.71,68.86",
+       "کوٹ ڈیجی@27.34,68.71",
+       "نواب شاہ@26.24,68.41"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اٹھارہ سو تینتالیس میں انگریزوں نے باقی سندھ فتح کر لیا، مگر خیرپور ایک نوابی ریاست کے طور پر بچ گیا۔",
+       "hi": "अठारह सौ तैंतालीस में अंग्रेज़ों ने बाक़ी सिंध फ़तह कर लिया, मगर ख़ैरपुर एक नवाबी रियासत के तौर पर बच गया।"
+      },
+      {
+       "ur": "پاکستان بننے کے بعد بھی یہ ریاست رہی، اور انیس سو پچپن میں مغربی پاکستان میں ضم ہوئی۔",
+       "hi": "पाकिस्तान बनने के बाद भी यह रियासत रही, और उन्नीस सौ पचपन में मग़रिबी पाकिस्तान में ज़म हुई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"elegant palace with yellow walls and arches, garden in front\", \"people\": false, \"label\": \"فیض محل\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تالپوروں کا محل، فیض محل، آج بھی شہر میں کھڑا ہے۔",
+       "hi": "तालपुरों का महल, फ़ैज़ महल, आज भी शहर में खड़ा है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کوٹ ڈیجی",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"massive brick fort with round bastions on a rocky ridge\", \"people\": false, \"label\": \"کوٹ ڈیجی قلعہ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "خیرپور سے کچھ دور ایک چٹانی پہاڑی پر کوٹ ڈیجی کا قلعہ ہے، جو تالپور دور میں بنا۔",
+       "hi": "ख़ैरपुर से कुछ दूर एक चट्टानी पहाड़ी पर कोट डीजी का क़िला है, जो तालपुर दौर में बना।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fort walls with zigzag battlements, afternoon\", \"people\": false, \"stamp\": \"1785–1795\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک ذریعے کے مطابق یہ سترہ سو پچاسی سے سترہ سو پچانوے کے بیچ بنایا گیا۔",
+       "hi": "एक ज़रिये के मुताबिक़ यह सत्रह सौ पचासी से सत्रह सौ पचानवे के बीच बनाया गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"archaeological trench with ancient brick layers\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر اسی جگہ اس سے کہیں پرانا راز بھی چھپا ہے۔",
+       "hi": "मगर इसी जगह इससे कहीं पुराना राज़ भी छुपा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient pottery shards with painted patterns, close up\", \"people\": false, \"label\": \"Kot Diji culture\", \"stamp\": \"~5,000 سال\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کوٹ ڈیجی کی کھدائی میں ہڑپہ سے بھی پہلے کی ایک بستی ملی۔ یہ تہذیب تقریباً پانچ ہزار تین سو سے چار ہزار چھ سو سال پرانی بتائی جاتی ہے۔",
+       "hi": "कोट डीजी की खुदाई में हड़प्पा से भी पहले की एक बस्ती मिली। यह तहज़ीब तक़रीबन पाँच हज़ार तीन सौ से चार हज़ार छह सौ साल पुरानी बताई जाती है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "سنہری فصل",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fresh yellow aseel dates in a basket, close up\", \"people\": false, \"label\": \"اصیل\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "خیرپور کی سب سے مشہور کھجور اصیل ہے۔",
+       "hi": "ख़ैरपुर की सबसे मशहूर खजूर असील है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dates drying on mats in the sun\", \"people\": false, \"label\": \"چھوہارا\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کا بڑا حصہ سکھا کر چھوہارا بنایا جاتا ہے، جو ملک کے اندر اور باہر جاتا ہے۔",
+       "hi": "इसका बड़ा हिस्सा सुखा कर छुहारा बनाया जाता है, जो मुल्क के अंदर और बाहर जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "27.53,68.76",
+       "خیرپور",
+       "PAK",
+       "سکھر@27.71,68.86",
+       "کوٹ ڈیجی@27.34,68.71",
+       "نواب شاہ@26.24,68.41"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مختلف رپورٹوں کے مطابق پاکستان کی ساٹھ سے پچاسی فیصد کھجور خیرپور میں پیدا ہوتی ہے۔",
+       "hi": "मुख़्तलिफ़ रिपोर्टों के मुताबिक़ पाकिस्तान की साठ से पचासी फ़ीसद खजूर ख़ैरपुर में पैदा होती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"workers seen from far sorting dates into crates\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کھجور کے موسم میں ہزاروں لوگوں کو یہاں روزگار ملتا ہے۔",
+       "hi": "खजूर के मौसम में हज़ारों लोगों को यहाँ रोज़गार मिलता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ خیرپور",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"date palms at sunset with a fort silhouette\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جو کبھی ریاست تھا، جس کے پاس پانچ ہزار سال پرانی تاریخ ہے، اور جو پاکستان کو کھجور کھلاتا ہے۔",
+       "hi": "एक शहर जो कभी रियासत था, जिसके पास पाँच हज़ार साल पुरानी तारीख़ है, और जो पाकिस्तान को खजूर खिलाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"city at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا خیرپور۔",
+       "hi": "यह था ख़ैरपुर।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"road through palm groves at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

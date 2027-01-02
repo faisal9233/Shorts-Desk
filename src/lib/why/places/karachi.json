@@ -1,0 +1,1451 @@
+{
+ "title": "Karachi ki Sair: Samandar, Roshniyan aur Do Crore Log | کراچی کی سیر: سمندر، روشنیاں اور دو کروڑ لوگ",
+ "title_ur": "کراچی کی سیر: سمندر، روشنیاں اور دو کروڑ لوگ",
+ "thumb_ur": "کراچی: سمندر، بندرگاہ، بریانی اور روشنیاں",
+ "place": "Karachi, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Karachi Division (2023 census: 20,382,881)",
+   "url": "https://en.wikipedia.org/wiki/Karachi_Division"
+  },
+  {
+   "name": "Wikipedia, History of Karachi (Kolachi, Talpur fort at Manora, British capture 1839, port 1854)",
+   "url": "https://en.wikipedia.org/wiki/History_of_Karachi"
+  },
+  {
+   "name": "Wikipedia, Manora Fort, Karachi",
+   "url": "https://en.wikipedia.org/wiki/Manora_Fort,_Karachi"
+  },
+  {
+   "name": "Wikipedia, Federal Capital Territory (Karachi), 1947–1959",
+   "url": "https://en.wikipedia.org/wiki/Federal_Capital_Territory_(Pakistan)"
+  },
+  {
+   "name": "Wikipedia, Mazar-e-Quaid",
+   "url": "https://en.wikipedia.org/wiki/Mazar-e-Quaid"
+  },
+  {
+   "name": "Wikipedia, Frere Hall (opened 1865; Sadequain's work)",
+   "url": "https://en.wikipedia.org/wiki/Frere_Hall"
+  },
+  {
+   "name": "Wikipedia, Mohatta Palace (1927)",
+   "url": "https://en.wikipedia.org/wiki/Mohatta_Palace"
+  },
+  {
+   "name": "Arab News, Karachi Port handles record 54.7 million tons in FY26",
+   "url": "https://www.arabnews.com/node/2648874/pakistan"
+  },
+  {
+   "name": "Dawn, Karachi's coastline about 70km",
+   "url": "https://www.dawn.com/news/357925"
+  },
+  {
+   "name": "Wikipedia, Churna Island",
+   "url": "https://en.wikipedia.org/wiki/Churna_Island"
+  },
+  {
+   "name": "Guinness World Records, Largest volunteer ambulance organisation",
+   "url": "https://www.guinnessworldrecords.com/world-records/72849-largest-volunteer-ambulance-organisation"
+  },
+  {
+   "name": "Wikipedia, Abdul Sattar Edhi (died 8 July 2016)",
+   "url": "https://en.wikipedia.org/wiki/Abdul_Sattar_Edhi"
+  },
+  {
+   "name": "Wikipedia, 2020 Pakistan Super League final",
+   "url": "https://en.wikipedia.org/wiki/2020_Pakistan_Super_League_final"
+  },
+  {
+   "name": "Dawn, CM inaugurates renovated National Stadium (11 Feb 2025)",
+   "url": "https://www.dawn.com/news/1891303"
+  },
+  {
+   "name": "Wikipedia, Karachi Literature Festival (since 2010; 17th edition Feb 2026)",
+   "url": "https://en.wikipedia.org/wiki/Karachi_Literature_Festival"
+  },
+  {
+   "name": "Dawn, Green bus ferries over 5.8m Karachiites in six months",
+   "url": "https://www.dawn.com/news/1701201"
+  },
+  {
+   "name": "Business Recorder, Green Line daily ridership (2025)",
+   "url": "https://www.brecorder.com/news/40388388"
+  },
+  {
+   "name": "Dawn, Connection between BRT Orange and Green lines inaugurated (Dec 2025)",
+   "url": "https://www.dawn.com/news/1964159"
+  },
+  {
+   "name": "ProPakistani, Karachi BRT Red Line gets new completion date (Oct 2026)",
+   "url": "https://propakistani.pk/2026/10/12/karachi-brt-red-line-gets-new-completion-date/"
+  },
+  {
+   "name": "Wikipedia, Karachi Circular Railway",
+   "url": "https://en.wikipedia.org/wiki/Karachi_Circular_Railway"
+  },
+  {
+   "name": "Dawn, 2,662 challans generated within six hours of the launch of TRACS (Oct 2025)",
+   "url": "https://www.dawn.com/news/1951822"
+  },
+  {
+   "name": "Dawn, K-IV completion pushed to 2029",
+   "url": "https://www.dawn.com/news/2013662"
+  },
+  {
+   "name": "Wikipedia, Climate of Karachi (47.8 °C on 9 May 1938)",
+   "url": "https://en.wikipedia.org/wiki/Climate_of_Karachi"
+  },
+  {
+   "name": "Wikipedia, 2015 Pakistan heat wave",
+   "url": "https://en.wikipedia.org/wiki/2015_Pakistan_heat_wave"
+  },
+  {
+   "name": "Pakistan Meteorological Department, Monsoon 2020 report (231 mm on 28 Aug at Faisal)",
+   "url": "https://cdpc.pmd.gov.pk/Monsoon%202020%20Rainfall%20Report.pdf"
+  },
+  {
+   "name": "Wikipedia, Burns Road",
+   "url": "https://en.wikipedia.org/wiki/Burns_Road"
+  },
+  {
+   "name": "Map data: Natural Earth (public domain)",
+   "url": "https://www.naturalearthdata.com/"
+  },
+  {
+   "name": "All clips are AI-generated (not real footage), made with AnimateDiff-Lightning and epiCRealism",
+   "url": "https://huggingface.co/ByteDance/AnimateDiff-Lightning"
+  },
+  {
+   "name": "Music: Free Music Archive tracks released under CC0",
+   "url": "https://huggingface.co/datasets/Lucasgitguy-co/FMA-CC0-Text-to-Music"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "سمندر کا شہر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dark blue dawn over a calm sea, fishing boats with small lights far away, mist\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "صبح کے پانچ بجے ہیں۔",
+       "hi": "सुबह के पाँच बजे हैं।",
+       "speed": 0.86,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"colourful wooden fishing boats returning to a harbour at sunrise, seagulls, pakistani fishermen on deck\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سمندر سے مچھیروں کی کشتیاں واپس آ رہی ہیں۔",
+       "hi": "समंदर से मछेरों की कश्तियाँ वापस आ रही हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a huge coastal city at sunrise, endless buildings to the horizon, sea on one side, haze\", \"people\": false, \"prompt2\": \"aerial view of a huge coastal city at sunrise, endless buildings to the horizon, sea on one side, haze, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور ساحل کے پیچھے، ایک شہر جاگ رہا ہے، جس میں دو کروڑ سے زیادہ لوگ رہتے ہیں۔",
+       "hi": "और साहिल के पीछे, एक शहर जाग रहा है, जिसमें दो करोड़ से ज़्यादा लोग रहते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"pakistani men in white shalwar kameez walking away from camera on a busy karachi street in the morning, seen from behind, buses and rickshaws, wide shot\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کوئی کسی سے نہیں پوچھتا کہ تم کہاں سے آئے ہو۔",
+       "hi": "यहाँ कोई किसी से नहीं पूछता कि तुम कहाँ से आए हो।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"crowded old railway platform in pakistan, travellers with luggage arriving, seen from behind, warm morning light\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کیونکہ یہاں ہر کوئی، کہیں نہ کہیں سے آیا ہے۔",
+       "hi": "क्योंकि यहाँ हर कोई, कहीं न कहीं से आया है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"drone flying low along a seaside road with palm trees and city towers at golden hour\", \"people\": false, \"prompt2\": \"drone flying low along a seaside road with palm trees and city towers at golden hour, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم اسی شہر کی سیر کو چلتے ہیں۔ اس کی تاریخ، اس کا سمندر، اس کا کھانا، اور اس کی مشکلیں بھی۔",
+       "hi": "आज हम इसी शहर की सैर को चलते हैं। इसकी तारीख़, इसका समंदर, इसका खाना, और इसकी मुश्किलें भी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial night view of a big coastal city full of lights, highways glowing, slow drone push\", \"people\": false, \"stamp\": \"KARACHI\", \"at\": \"کراچی\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "چلیے... کراچی چلتے ہیں۔",
+       "hi": "चलिए... कराची चलते हैं।",
+       "speed": 0.86,
+       "hit": true,
+       "pause": 1.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "24.86,67.01",
+       "کراچی",
+       "PAK",
+       "لاہور@31.55,74.34",
+       "اسلام آباد@33.69,73.05",
+       "~بحیرۂ عرب@23.4,65.6"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "نقشے پر دیکھیں تو کراچی پاکستان کے بالکل جنوب میں ہے، بحیرۂ عرب کے کنارے۔",
+       "hi": "नक़्शे पर देखें तो कराची पाकिस्तान के बिल्कुल जुनूब में है, बहीरा-ए-अरब के किनारे।"
+      },
+      {
+       "ur": "یہ سندھ کا دارالحکومت ہے، اور پاکستان کا سب سے بڑا شہر۔",
+       "hi": "यह सिंध का दारुलहुकूमत है, और पाकिस्तान का सबसे बड़ा शहर।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a giant dense south asian city with highways and flyovers, traffic, hazy afternoon\", \"people\": false, \"prompt2\": \"aerial view of a giant dense south asian city with highways and flyovers, traffic, hazy afternoon, a different angle, closer view\", \"label\": \"مردم شماری 2023\", \"stamp\": \"20,382,881\", \"at\": \"لوگ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری کے مطابق، کراچی ڈویژن میں دو کروڑ تین لاکھ سے زیادہ لوگ رہتے ہیں۔",
+       "hi": "दो हज़ार तेईस की मर्दुमशुमारी के मुताबिक़, कराची डिवीज़न में दो करोड़ तीन लाख से ज़्यादा लोग रहते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"pakistani shopkeepers and customers talking at a small market stall in karachi, medium shot, candid\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں اردو، سندھی، پشتو، پنجابی، بلوچی، سب زبانیں ایک ہی گلی میں سنائی دیتی ہیں۔",
+       "hi": "यहाँ उर्दू, सिंधी, पश्तो, पंजाबी, बलोची, सब ज़बानें एक ही गली में सुनाई देती हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"wide shot of a busy karachi road at dusk, colourful decorated buses and trucks, motorbikes\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی لیے لوگ اسے کہتے ہیں: منی پاکستان۔",
+       "hi": "इसी लिए लोग इसे कहते हैं: मिनी पाकिस्तान।",
+       "pause": 0.4
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"time lapse of a city at night with streams of car lights on flyovers and lit towers\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور ایک پرانا نام بھی ہے: روشنیوں کا شہر۔",
+       "hi": "और एक पुराना नाम भी है: रौशनियों का शहर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "مچھیروں کی بستی",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small 18th century fishing village of mud huts on a sandy shore, wooden boats, nets drying, golden light\", \"people\": false, \"prompt2\": \"small 18th century fishing village of mud huts on a sandy shore, wooden boats, nets drying, golden light, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کراچی کی کہانی ایک چھوٹی سی ماہی گیر بستی سے شروع ہوتی ہے۔",
+       "hi": "कराची की कहानी एक छोटी सी माहीगीर बस्ती से शुरू होती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"south asian fisherwoman in a long dress and headscarf mending a fishing net on a beach, seen from the side, 18th century, soft light\", \"people\": true, \"prompt2\": \"south asian fisherwoman in a long dress and headscarf mending a fishing net on a beach, seen from the side, 18th century, soft light, a different angle, closer view\", \"label\": \"روایت\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "روایت کہتی ہے کہ یہاں مائی کولاچی نام کی ایک مچھیرن رہتی تھی، اور اسی کے نام پر یہ بستی کولاچی کہلائی۔",
+       "hi": "रिवायत कहती है कि यहाँ माई कोलाची नाम की एक मछेरन रहती थी, और उसी के नाम पर यह बस्ती कोलाची कहलाई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small stone fort with cannons on a rocky island at the mouth of a harbour, waves, 18th century\", \"people\": false, \"prompt2\": \"small stone fort with cannons on a rocky island at the mouth of a harbour, waves, 18th century, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اٹھارویں صدی میں سندھ کے تالپور حکمرانوں نے منوڑہ کے جزیرے پر ایک قلعہ بنایا، توپوں کے ساتھ۔",
+       "hi": "अठारहवीं सदी में सिंध के तालपुर हुक्मरानों ने मनोड़ा के जज़ीरे पर एक क़िला बनाया, तोपों के साथ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old wooden sailing warship firing cannons at a stone fort, smoke over the sea, 19th century\", \"people\": false, \"prompt2\": \"old wooden sailing warship firing cannons at a stone fort, smoke over the sea, 19th century, a different angle, closer view\", \"stamp\": \"1839\", \"at\": \"انتالیس\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر فروری اٹھارہ سو انتالیس میں، ایک برطانوی جنگی جہاز نے اس قلعے پر گولے برسائے۔",
+       "hi": "फिर फ़रवरी अठारह सौ उनतालीस में, एक बरतानवी जंगी जहाज़ ने इस क़िले पर गोले बरसाए।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"british union jack flag raised over a small harbour town, 19th century, wind\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور کراچی انگریزوں کے ہاتھ آ گیا۔",
+       "hi": "और कराची अंग्रेज़ों के हाथ आ गया।",
+       "pause": 0.4
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"19th century harbour construction, stone piers, steam ships, workers carrying sacks\", \"people\": false, \"prompt2\": \"19th century harbour construction, stone piers, steam ships, workers carrying sacks, a different angle, closer view\", \"stamp\": \"1854\", \"at\": \"چون\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انگریزوں نے اٹھارہ سو چون میں یہاں بندرگاہ کی بنیاد رکھی۔",
+       "hi": "अंग्रेज़ों ने अठारह सौ चौवन में यहाँ बंदरगाह की बुनियाद रखी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"steam ship sailing through a narrow canal in the desert, 19th century, sunlight\", \"people\": false, \"prompt2\": \"steam ship sailing through a narrow canal in the desert, 19th century, sunlight, a different angle, closer view\", \"stamp\": \"1869\", \"at\": \"انہتر\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور جب اٹھارہ سو انہتر میں نہرِ سویز کھلی، تو کراچی یورپ کے اور قریب آ گیا۔",
+       "hi": "और जब अठारह सौ उनहत्तर में नहर-ए-स्वेज़ खुली, तो कराची यूरोप के और क़रीब आ गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old sepia city street with horse carriages and colonial stone buildings, early 1900s\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مچھیروں کی بستی، ایک بڑا شہر بننے لگی۔",
+       "hi": "मछेरों की बस्ती, एक बड़ा शहर बनने लगी।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پہلا دارالحکومت",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old three storey yellow stone townhouse with wooden balconies in a narrow street, 19th century\", \"people\": false, \"prompt2\": \"old three storey yellow stone townhouse with wooden balconies in a narrow street, 19th century, a different angle, closer view\", \"stamp\": \"25.12.1876\", \"at\": \"چھہتر\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پچیس دسمبر اٹھارہ سو چھہتر کو، اسی شہر میں ایک بچہ پیدا ہوا۔",
+       "hi": "पच्चीस दिसंबर अठारह सौ छिहत्तर को, इसी शहर में एक बच्चा पैदा हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old leather books, a pair of round spectacles and a fountain pen on a wooden desk, warm lamp light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس بچے کو آج پوری قوم قائدِ اعظم کے نام سے جانتی ہے۔",
+       "hi": "उस बच्चे को आज पूरी क़ौम क़ायद ए आज़म के नाम से जानती है।",
+       "speed": 0.86,
+       "hit": true,
+       "pause": 0.4
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"restored old stone townhouse museum with arched windows and balconies, morning light, quiet street\", \"people\": false, \"prompt2\": \"restored old stone townhouse museum with arched windows and balconies, morning light, quiet street, a different angle, closer view\", \"label\": \"وزیر مینشن\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جس گھر میں وہ پیدا ہوئے، وزیر مینشن، وہ آج ایک میوزیم ہے۔",
+       "hi": "जिस घर में वो पैदा हुए, वज़ीर मैन्शन, वो आज एक म्यूज़ियम है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green and white pakistani flags on old colonial government buildings, 1940s, crowds below seen from behind\", \"people\": true, \"prompt2\": \"green and white pakistani flags on old colonial government buildings, 1940s, crowds below seen from behind, a different angle, closer view\", \"stamp\": \"1947\", \"at\": \"سینتالیس\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو سینتالیس میں پاکستان بنا، تو کراچی اس کا پہلا دارالحکومت بنا۔",
+       "hi": "उन्नीस सौ सैंतालीस में पाकिस्तान बना, तो कराची उसका पहला दारुलहुकूमत बना।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old typewriters and files in an empty colonial office with ceiling fans, dust in sunlight\", \"people\": false, \"prompt2\": \"old typewriters and files in an empty colonial office with ceiling fans, dust in sunlight, a different angle, closer view\", \"stamp\": \"1947 – 1959\", \"at\": \"انسٹھ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو انسٹھ تک حکومت یہیں سے چلتی رہی۔ پھر دارالحکومت شمال کی طرف چلا گیا۔",
+       "hi": "उन्नीस सौ उनसठ तक हुकूमत यहीं से चलती रही। फिर दारुलहुकूमत शिमाल की तरफ़ चला गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"huge white marble mausoleum with a single smooth dome on a square base with tall arched windows, on a raised platform, wide lawns, at sunset, slow push in\", \"people\": false, \"label\": \"مزارِ قائد\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج قائدِ اعظم کا مزار شہر کے بیچ کھڑا ہے۔",
+       "hi": "आज क़ायद-ए-आज़म का मज़ार शहर के बीच खड़ा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"huge white marble mausoleum with a single smooth dome on a square base with tall arched windows, on a raised platform, wide lawns, lit at night, fountains in front\", \"people\": false, \"prompt2\": \"huge white marble mausoleum with a single smooth dome on a square base with tall arched windows, on a raised platform, wide lawns, lit at night, fountains in front, a different angle, closer view\", \"stamp\": \"1970\", \"at\": \"ستر\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ سفید سنگِ مرمر کی عمارت انیس سو ستر میں مکمل ہوئی۔",
+       "hi": "यह सफ़ेद संग-ए-मरमर की इमारत उन्नीस सौ सत्तर में मुकम्मल हुई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"quiet green lawns and marble paths of a mausoleum complex at dawn, nobody, birds\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی احاطے میں ان کی بہن فاطمہ جناح بھی دفن ہیں۔",
+       "hi": "इसी अहाते में उनकी बहन फ़ातिमा जिन्ना भी दफ़न हैं।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پرانا کراچی",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old colonial stone buildings with domes and arches on a busy street in karachi, afternoon light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پرانے کراچی میں آج بھی انگریز دور کی عمارتیں کھڑی ہیں۔",
+       "hi": "पुराने कराची में आज भी अंग्रेज़ दौर की इमारतें खड़ी हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"victorian gothic sandstone hall with a tall square tower and pointed arches, surrounded by a green park, golden afternoon light\", \"people\": false, \"prompt2\": \"victorian gothic sandstone hall with a tall square tower and pointed arches, surrounded by a green park, golden afternoon light, a different angle, closer view\", \"label\": \"فریئر ہال\", \"stamp\": \"1865\", \"at\": \"پینسٹھ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "فریئر ہال اٹھارہ سو پینسٹھ میں کھلا، شہر کے ٹاؤن ہال کے طور پر۔",
+       "hi": "फ़्रेयर हॉल अठारह सौ पैंसठ में खुला, शहर के टाउन हॉल के तौर पर।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"large dramatic mural painting with calligraphy-like black lines and human figures on a hall ceiling, slow pan\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کی چھت پر مشہور مصور صادقین کا کام ہے۔",
+       "hi": "इसकी छत पर मशहूर मुसव्विर सादक़ैन का काम है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old stone market building with a tall clock tower, busy street in front, rickshaws, karachi\", \"people\": false, \"prompt2\": \"old stone market building with a tall clock tower, busy street in front, rickshaws, karachi, a different angle, closer view\", \"label\": \"ایمپریس مارکیٹ\", \"stamp\": \"1889\", \"at\": \"نواسی\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایمپریس مارکیٹ اٹھارہ سو نواسی میں کھلی، اور آج بھی شہر کا سب سے مصروف بازار ہے۔",
+       "hi": "एम्प्रेस मार्केट अठारह सौ नवासी में खुली, और आज भी शहर का सबसे मसरूफ़ बाज़ार है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"heaps of colourful spices and dry fruits in a market stall, close up, hands of a pakistani seller weighing on a scale\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اندر مصالحوں کے ڈھیر، خشک میوے، اور سودے بازی کی آوازیں۔",
+       "hi": "अंदर मसालों के ढेर, ख़ुश्क मेवे, और सौदेबाज़ी की आवाज़ें।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"pink stone palace with domes and turrets in rajasthani style, garden in front, soft light\", \"people\": false, \"prompt2\": \"pink stone palace with domes and turrets in rajasthani style, garden in front, soft light, a different angle, closer view\", \"label\": \"موہٹہ پیلس\", \"stamp\": \"1927\", \"at\": \"ستائیس\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور کلفٹن میں موہٹہ پیلس، جو انیس سو ستائیس میں ایک تاجر کا گرمیوں کا گھر بنا۔",
+       "hi": "और क्लिफ़्टन में मोहटा पैलेस, जो उन्नीस सौ सत्ताईस में एक ताजिर का गर्मियों का घर बना।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"empty museum hall with old paintings and soft spotlights, polished floor\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج یہ ایک میوزیم ہے۔",
+       "hi": "आज यह एक म्यूज़ियम है।",
+       "pause": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "بندرگاہ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"huge container ship entering a harbour at sunrise, tug boats, seagulls\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کراچی کی اصل طاقت، اس کا سمندر ہے۔",
+       "hi": "कराची की असल ताक़त, इसका समंदर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"giant cranes loading colourful shipping containers onto a cargo ship at a port, aerial view\", \"people\": false, \"prompt2\": \"giant cranes loading colourful shipping containers onto a cargo ship at a port, aerial view, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پاکستان آنے جانے والا زیادہ تر سامان، یہیں کی بندرگاہوں سے گزرتا ہے۔",
+       "hi": "पाकिस्तान आने जाने वाला ज़्यादातर सामान, यहीं की बंदरगाहों से गुज़रता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a large container terminal with stacked containers and ships, evening light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کراچی پورٹ اور پورٹ قاسم، دو بڑی بندرگاہیں۔",
+       "hi": "कराची पोर्ट और पोर्ट क़ासिम, दो बड़ी बंदरगाहें।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rows of trucks with containers leaving a port gate, dusty road, cranes behind\", \"people\": false, \"prompt2\": \"rows of trucks with containers leaving a port gate, dusty road, cranes behind, a different angle, closer view\", \"label\": \"مالی سال 2026\", \"stamp\": \"54.7M TONS\", \"at\": \"ٹن\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مالی سال دو ہزار چھبیس میں، صرف کراچی پورٹ نے پچپن ملین ٹن کے قریب سامان سنبھالا، اپنا نیا ریکارڈ۔",
+       "hi": "माली साल दो हज़ार छब्बीस में, सिर्फ़ कराची पोर्ट ने पचपन मिलियन टन के क़रीब सामान संभाला, अपना नया रिकॉर्ड।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"port at night with bright floodlights, cranes moving containers, reflections on water\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "رات کو بھی یہاں کام نہیں رکتا۔",
+       "hi": "रात को भी यहाँ काम नहीं रुकता।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"pakistani fishermen unloading baskets of fresh fish at a busy wharf in the morning, seen from the side\", \"people\": true, \"prompt2\": \"pakistani fishermen unloading baskets of fresh fish at a busy wharf in the morning, seen from the side, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور اسی سمندر کے کنارے، ایک بہت پرانی روزی بھی چلتی ہے: مچھلی۔",
+       "hi": "और इसी समंदर के किनारे, एक बहुत पुरानी रोज़ी भी चलती है: मछली।",
+       "pause": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "سمندر کنارے",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"long empty sandy beach with waves at sunset, aerial view following the coastline\", \"people\": false, \"stamp\": \"~70 KM\", \"at\": \"لمبا\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کراچی کا ساحل تقریباً ستر کلومیٹر لمبا ہے۔",
+       "hi": "कराची का साहिल तक़रीबन सत्तर किलोमीटर लंबा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"pakistani families walking on a wide beach at sunset, seen from behind, waves, warm light\", \"people\": true, \"label\": \"سی ویو\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شام ہوتے ہی کلفٹن اور سی ویو پر لوگ امڈ آتے ہیں۔",
+       "hi": "शाम होते ही क्लिफ़्टन और सी व्यू पर लोग उमड़ आते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"decorated camel walking along the beach at sunset, a small boy riding it, seen from far away as dark silhouettes against the orange sky, very wide shot\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اونٹ کی سواری، بھٹے، اور گیلی ریت میں بھاگتے بچے۔",
+       "hi": "ऊँट की सवारी, भुट्टे, और गीली रेत में भागते बच्चे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"clear blue sea next to a rocky island, a small boat, a diver jumping into the water, sunny\", \"people\": false, \"prompt2\": \"clear blue sea next to a rocky island, a small boat, a diver jumping into the water, sunny, a different angle, closer view\", \"label\": \"چرنا جزیرہ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر سے کچھ دور، چرنا جزیرے کے پاس صاف نیلا پانی ہے، جہاں لوگ غوطہ خوری سیکھتے ہیں۔",
+       "hi": "शहर से कुछ दूर, चरना जज़ीरे के पास साफ़ नीला पानी है, जहाँ लोग ग़ोताख़ोरी सीखते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dense green mangrove forest growing in shallow sea water, small boat passing, aerial view\", \"people\": false, \"prompt2\": \"dense green mangrove forest growing in shallow sea water, small boat passing, aerial view, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور سمندر کے کنارے مینگرووز کے جنگل ہیں، جو طوفانوں سے شہر کو بچاتے ہیں۔",
+       "hi": "और समंदर के किनारे मैंग्रोव्ज़ के जंगल हैं, जो तूफ़ानों से शहर को बचाते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cut mangrove stumps in mud next to new construction and sand fill, bulldozer, grey sky\", \"people\": false, \"prompt2\": \"cut mangrove stumps in mud next to new construction and sand fill, bulldozer, grey sky, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لیکن یہ جنگل، شہر کے پھیلتے ہوئے نئے منصوبوں کی وجہ سے کٹ رہے ہیں۔",
+       "hi": "लेकिन यह जंगल, शहर के फैलते हुए नए मंसूबों की वजह से कट रहे हैं।",
+       "pause": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "انسانیت کی مثال",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"white ambulance van with red lights driving through a busy city street at night, motion\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کراچی کی ایک پہچان، ایک سفید ایمبولینس بھی ہے۔",
+       "hi": "कराची की एक पहचान, एक सफ़ेद एम्बुलेंस भी है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tiny old pharmacy shop with medicine bottles on wooden shelves in a narrow karachi street, 1950s\", \"people\": false, \"prompt2\": \"tiny old pharmacy shop with medicine bottles on wooden shelves in a narrow karachi street, 1950s, a different angle, closer view\", \"label\": \"عبدالستار ایدھی\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "عبدالستار ایدھی نے یہیں سے ایک چھوٹی سی ڈسپنسری شروع کی تھی۔",
+       "hi": "अब्दुस्सत्तार ईधी ने यहीं से एक छोटी सी डिस्पेंसरी शुरू की थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"long row of white ambulances parked side by side in the morning, aerial view\", \"people\": false, \"prompt2\": \"long row of white ambulances parked side by side in the morning, aerial view, a different angle, closer view\", \"stamp\": \"GUINNESS\", \"at\": \"ریکارڈز\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ان کی ایدھی فاؤنڈیشن کو گنیز ورلڈ ریکارڈز نے دنیا کی سب سے بڑی رضاکار ایمبولینس سروس مانا۔",
+       "hi": "उनकी ईधी फ़ाउंडेशन को गिनीज़ वर्ल्ड रिकॉर्ड्स ने दुनिया की सबसे बड़ी रज़ाकार एम्बुलेंस सर्विस माना।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"elderly pakistani volunteer in simple grey shalwar kameez handing a food packet to a poor man, hands close up\", \"people\": true, \"prompt2\": \"elderly pakistani volunteer in simple grey shalwar kameez handing a food packet to a poor man, hands close up, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "وہ ساری زندگی سادہ کپڑوں میں رہے، اور ہر کسی کی مدد کی، چاہے وہ کوئی بھی ہو۔",
+       "hi": "वो सारी ज़िंदगी सादा कपड़ों में रहे, और हर किसी की मदद की, चाहे वो कोई भी हो।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"empty wooden chair next to a window with soft light and a simple grey cloth on it, quiet\", \"people\": false, \"stamp\": \"08.07.2016\", \"at\": \"سولہ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آٹھ جولائی دو ہزار سولہ کو وہ دنیا سے چلے گئے۔",
+       "hi": "आठ जुलाई दो हज़ार सोलह को वो दुनिया से चले गए।",
+       "speed": 0.86
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"white ambulance driving away along a coastal road at dawn, slow\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لیکن ان کی ایمبولینس آج بھی چلتی ہے۔",
+       "hi": "लेकिन उनकी एम्बुलेंस आज भी चलती है।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کھیل اور میلے",
+   "mood": "festive",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"pakistani boys playing tape ball cricket on a street at night under one street light, seen from far behind the batsman, very wide shot, small distant figures\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کراچی والوں کو کرکٹ سے عشق ہے۔",
+       "hi": "कराची वालों को क्रिकेट से इश्क़ है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cricket stadium at night under bright floodlights, green pitch, wide shot\", \"people\": false, \"prompt2\": \"cricket stadium at night under bright floodlights, green pitch, wide shot, a different angle, closer view\", \"stamp\": \"17.11.2020\", \"at\": \"فائنل\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سترہ نومبر دو ہزار بیس کو، نیشنل اسٹیڈیم میں پی ایس ایل کا فائنل ہوا۔",
+       "hi": "सत्रह नवंबर दो हज़ार बीस को, नेशनल स्टेडियम में पी एस एल का फ़ाइनल हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fireworks bursting over a cricket stadium at night, players celebrating on the field from far away\", \"people\": false, \"prompt2\": \"fireworks bursting over a cricket stadium at night, players celebrating on the field from far away, a different angle, closer view\", \"stamp\": \"PSL 2020\", \"at\": \"ٹائٹل\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کراچی کنگز نے لاہور قلندرز کو پانچ وکٹوں سے ہرا کر اپنا پہلا ٹائٹل جیتا۔",
+       "hi": "कराची किंग्स ने लाहौर क़लंदर्स को पाँच विकेटों से हरा कर अपना पहला टाइटल जीता।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"modern renovated cricket stadium with new white roof canopies and floodlights, aerial view at dusk\", \"people\": false, \"prompt2\": \"modern renovated cricket stadium with new white roof canopies and floodlights, aerial view at dusk, a different angle, closer view\", \"stamp\": \"11.02.2025\", \"at\": \"افتتاح\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر چیمپئنز ٹرافی کے لیے اسٹیڈیم کو نئے سرے سے بنایا گیا، اور گیارہ فروری دو ہزار پچیس کو اس کا افتتاح ہوا۔",
+       "hi": "फिर चैंपियंस ट्रॉफ़ी के लिए स्टेडियम को नए सिरे से बनाया गया, और ग्यारह फ़रवरी दो हज़ार पच्चीस को इसका इफ़्तिताह हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"book festival in a hotel garden by the sea, white tents and long tables full of urdu books, pakistani visitors in shalwar kameez seen from behind browsing, wide shot\", \"people\": true, \"prompt2\": \"close-up of the hands of a pakistani man turning the pages of an urdu book at a book stall, only hands visible\", \"stamp\": \"2010\", \"at\": \"دس\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور کراچی لٹریچر فیسٹیول، جو مارچ دو ہزار دس سے چل رہا ہے، شہر کا مشہور ادبی میلہ ہے۔",
+       "hi": "और कराची लिटरेचर फ़ेस्टिवल, जो मार्च दो हज़ार दस से चल रहा है, शहर का मशहूर अदबी मेला है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"close up of hands turning the pages of an urdu book at a book stall, piles of books, warm light\", \"people\": false, \"stamp\": \"17th KLF\", \"at\": \"سترھواں\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "فروری دو ہزار چھبیس میں اس کا سترھواں میلہ لگا۔",
+       "hi": "फ़रवरी दो हज़ार छब्बीस में इसका सत्रहवाँ मेला लगा।",
+       "pause": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "آج کا کراچی",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"massive traffic jam on a wide road in karachi at evening, buses, rickshaws, motorbikes, horns, haze\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو کروڑ لوگوں کا شہر، اور سب سے بڑا مسئلہ: سفر۔",
+       "hi": "दो करोड़ लोगों का शहर, और सबसे बड़ा मसला: सफ़र।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green articulated bus driving on a dedicated elevated bus lane in a city, morning\", \"people\": false, \"prompt2\": \"green articulated bus driving on a dedicated elevated bus lane in a city, morning, a different angle, closer view\", \"label\": \"گرین لائن\", \"stamp\": \"2022\", \"at\": \"بائیس\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جنوری دو ہزار بائیس میں گرین لائن بس سروس باقاعدہ شروع ہوئی۔",
+       "hi": "जनवरी दो हज़ार बाईस में ग्रीन लाइन बस सर्विस बाक़ायदा शुरू हुई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"pakistani commuters waiting on a modern bus station platform seen from behind, green bus arriving\", \"people\": true, \"prompt2\": \"pakistani commuters waiting on a modern bus station platform seen from behind, green bus arriving, a different angle, closer view\", \"stamp\": \"~80,000 / DAY\", \"at\": \"ہزار\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار پچیس میں، روزانہ تقریباً اسی ہزار لوگ اس میں سفر کر رہے تھے۔",
+       "hi": "दो हज़ार पच्चीस में, रोज़ाना तक़रीबन अस्सी हज़ार लोग इसमें सफ़र कर रहे थे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"an orange bus and a green bus side by side at a modern bus station, evening lights\", \"people\": false, \"prompt2\": \"an orange bus and a green bus side by side at a modern bus station, evening lights, a different angle, closer view\", \"stamp\": \"DEC 2025\", \"at\": \"جوڑ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور دسمبر دو ہزار پچیس میں، اورنج لائن اور گرین لائن آپس میں جوڑ دی گئیں۔",
+       "hi": "और दिसंबर दो हज़ार पच्चीस में, ऑरेंज लाइन और ग्रीन लाइन आपस में जोड़ दी गईं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"road construction with concrete pillars and barriers in a city, dust, workers in helmets far away\", \"people\": false, \"prompt2\": \"road construction with concrete pillars and barriers in a city, dust, workers in helmets far away, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ریڈ لائن پر ابھی کام جاری ہے، اور کراچی سرکلر ریلوے کی بحالی کا انتظار ابھی ختم نہیں ہوا۔",
+       "hi": "रेड लाइन पर अभी काम जारी है, और कराची सर्कुलर रेलवे की बहाली का इंतज़ार अभी ख़त्म नहीं हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"traffic surveillance cameras on a pole above a busy city road, close up, cars passing below\", \"people\": false, \"prompt2\": \"traffic surveillance cameras on a pole above a busy city road, close up, cars passing below, a different angle, closer view\", \"stamp\": \"E-CHALLAN\", \"at\": \"چالان\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اکتوبر دو ہزار پچیس میں شہر کی سڑکوں پر اے آئی والے کیمرے لگے، اور ای چالان شروع ہوئے۔",
+       "hi": "अक्टूबर दो हज़ार पच्चीस में शहर की सड़कों पर ए आई वाले कैमरे लगे, और ई चालान शुरू हुए।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"close up of a smartphone screen in hands showing a traffic fine message, street behind blurred\", \"people\": false, \"stamp\": \"2,600+\", \"at\": \"چالان\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پہلے چھ گھنٹوں میں ہی چھبیس سو سے زیادہ چالان ہو گئے۔",
+       "hi": "पहले छह घंटों में ही छब्बीस सौ से ज़्यादा चालान हो गए।",
+       "pause": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "شہر کی مشکلیں",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dusty narrow street in a poor neighbourhood of karachi, tangled electric wires overhead, afternoon\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "لیکن کراچی کی زندگی آسان نہیں۔",
+       "hi": "लेकिन कराची की ज़िंदगी आसान नहीं।",
+       "speed": 0.86
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"long line of plastic water cans on a street in a dry neighbourhood, hot sun\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سب سے بڑا سوال ہے: پانی۔",
+       "hi": "सबसे बड़ा सवाल है: पानी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"blue water tanker truck parked in a narrow street of a karachi neighbourhood, a hose pouring water into blue plastic drums by a house door, no people, wide shot\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بہت سے محلوں میں لوگ ٹینکر سے پانی خریدتے ہیں۔",
+       "hi": "बहुत से मोहल्लों में लोग टैंकर से पानी ख़रीदते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"half built large concrete water canal in a dry landscape, construction machines, dust\", \"people\": false, \"prompt2\": \"half built large concrete water canal in a dry landscape, construction machines, dust, a different angle, closer view\", \"stamp\": \"K-IV → 2029\", \"at\": \"انتیس\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کے فور منصوبہ دو ہزار سولہ میں شروع ہوا تھا، مگر اب اس کا پہلا حصہ دو ہزار انتیس تک مکمل ہونے کی امید ہے۔",
+       "hi": "के फ़ोर मंसूबा दो हज़ार सोलह में शुरू हुआ था, मगर अब इसका पहला हिस्सा दो हज़ार उनतीस तक मुकम्मल होने की उम्मीद है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"heat haze shimmering over a city road in harsh midday sun, empty street\", \"people\": false, \"prompt2\": \"heat haze shimmering over a city road in harsh midday sun, empty street, a different angle, closer view\", \"label\": \"9 مئی 1938\", \"stamp\": \"47.8°C\", \"at\": \"ڈگری\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر گرمی۔ نو مئی انیس سو اڑتیس کو، کراچی کا درجۂ حرارت سینتالیس اعشاریہ آٹھ ڈگری تک گیا۔",
+       "hi": "फिर गर्मी। नौ मई उन्नीस सौ अड़तीस को, कराची का दर्जा-ए-हरारत सैंतालीस अशारिया आठ डिग्री तक गया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"empty hospital corridor with ceiling fans and harsh light, quiet, dim\", \"people\": false, \"prompt2\": \"empty hospital corridor with ceiling fans and harsh light, quiet, dim, a different angle, closer view\", \"stamp\": \"JUNE 2015\", \"at\": \"ہیٹ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور جون دو ہزار پندرہ کی ہیٹ ویو میں، بارہ سو سے زیادہ لوگوں کی جان گئی۔",
+       "hi": "और जून दो हज़ार पंद्रह की हीट वेव में, बारह सौ से ज़्यादा लोगों की जान गई।",
+       "speed": 0.86
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"flooded city street with cars half under water, heavy rain, people wading seen from behind\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور جب بارش آتی ہے، تو سڑکیں دریا بن جاتی ہیں۔",
+       "hi": "और जब बारिश आती है, तो सड़कें दरिया बन जाती हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"torrential rain over a city at dusk, dark clouds, water pouring from roofs\", \"people\": false, \"prompt2\": \"torrential rain over a city at dusk, dark clouds, water pouring from roofs, a different angle, closer view\", \"stamp\": \"231 MM\", \"at\": \"بارش\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اٹھائیس اگست دو ہزار بیس کو، ایک ہی دن میں دو سو اکتیس ملی میٹر بارش ہوئی، ریکارڈ میں سب سے زیادہ۔",
+       "hi": "अट्ठाईस अगस्त दो हज़ार बीस को, एक ही दिन में दो सौ इकत्तीस मिलीमीटर बारिश हुई, रिकॉर्ड में सबसे ज़्यादा।",
+       "pause": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کراچی کے ذائقے",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"steam rising from a huge pot of biryani as the lid is lifted, close up, warm light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اب بات کرتے ہیں، کراچی کی سب سے میٹھی چیز کی: اس کا کھانا۔",
+       "hi": "अब बात करते हैं, कराची की सबसे मीठी चीज़ की: इसका खाना।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"plate of spicy orange biryani with potato and chicken, steam, close up, served on a table\", \"people\": false, \"prompt2\": \"plate of spicy orange biryani with potato and chicken, steam, close up, served on a table, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کراچی کی بریانی، تیز مصالحے اور آلو کے ساتھ، پورے ملک میں مشہور ہے۔",
+       "hi": "कराची की बिरयानी, तेज़ मसाले और आलू के साथ, पूरे मुल्क में मशहूर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"bowl of rich dark nihari with ginger and green chillies, naan beside it, close up\", \"people\": false, \"label\": \"برنس روڈ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "برنس روڈ پر صبح نہاری، اور رات کو کباب۔",
+       "hi": "बर्न्स रोड पर सुबह नहारी, और रात को कबाब।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"street vendor frying patties and eggs on a big flat griddle at night, buns, hands close up\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سڑک کنارے بن کباب، انڈے اور چٹنی کے ساتھ۔",
+       "hi": "सड़क किनारे बन कबाब, अंडे और चटनी के साथ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"prawns and whole fish grilling on glowing charcoal, smoke, night, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کیماڑی کے پاس تازہ مچھلی اور جھینگے، کوئلوں پر۔",
+       "hi": "कीमाड़ी के पास ताज़ा मछली और झींगे, कोयलों पर।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"two pakistani men sitting on a wooden bench at a roadside tea stall at night drinking tea from small cups, side view\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور آخر میں ایک کڑک چائے، ڈھابے کی بینچ پر بیٹھ کر۔",
+       "hi": "और आख़िर में एक कड़क चाय, ढाबे की बेंच पर बैठ कर।",
+       "pause": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "روشنیوں کا شہر",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"pakistani man riding a motorbike through city traffic at sunset, seen from behind, golden light\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کراچی تھکا دیتا ہے، لیکن کبھی ہار نہیں مانتا۔",
+       "hi": "कराची थका देता है, लेकिन कभी हार नहीं मानता।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"pakistani workers walking to work across a bridge at dawn, seen from behind, wide shot\", \"people\": true, \"prompt2\": \"pakistani workers walking to work across a bridge at dawn, seen from behind, wide shot, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں ہر روز لاکھوں لوگ، ایک بہتر کل کا خواب لے کر آتے ہیں۔",
+       "hi": "यहाँ हर रोज़ लाखों लोग, एक बेहतर कल का ख़्वाब ले कर आते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"slow aerial shot over a huge coastal city at sunset, sea shining, towers in golden light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "تو یہ ہے کراچی۔",
+       "hi": "तो यह है कराची।",
+       "speed": 0.86
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"a small wooden fishing boat at sea at dusk with a big lit city skyline behind it\", \"people\": false, \"prompt2\": \"a small wooden fishing boat at sea at dusk with a big lit city skyline behind it, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر، جو مچھیروں کی بستی تھا، اور آج پاکستان کا سب سے بڑا شہر ہے۔",
+       "hi": "एक शहर, जो मछेरों की बस्ती था, और आज पाकिस्तान का सबसे बड़ा शहर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"city lights reflecting on the sea at night, slow pan along the waterfront\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جہاں سمندر بھی ہے، شور بھی، اور بے شمار روشنیاں بھی۔",
+       "hi": "जहाँ समंदर भी है, शोर भी, और बेशुमार रौशनियाँ भी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"waves rolling gently onto a dark beach at night, city lights far away, calm\", \"people\": false, \"prompt2\": \"waves rolling gently onto a dark beach at night, city lights far away, calm, a different angle, closer view\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ تب تک کے لیے... خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। तब तक के लिए... ख़ुदा हाफ़िज़।",
+       "speed": 0.86,
+       "pause": 1.5
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

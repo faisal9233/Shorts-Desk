@@ -55,7 +55,7 @@ export default async function VideosPage() {
             })}
           </ul>
         ) : (
-          <p className="rounded-2xl border border-line bg-white p-4 text-sm text-muted">No videos yet. Press Start Today Work on Home.</p>
+          <p className="rounded-2xl border border-line bg-white p-4 text-sm text-muted">No videos yet. Press 1. Start Kids Channel on Home.</p>
         )}
       </section>
     </div>

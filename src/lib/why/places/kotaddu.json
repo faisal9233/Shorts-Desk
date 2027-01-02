@@ -1,0 +1,306 @@
+{
+ "title": "Kot Addu ki Sair: Bijli ka Shehar | کوٹ ادو کی سیر: بجلی کا شہر",
+ "title_ur": "کوٹ ادو کی سیر: بجلی کا شہر",
+ "thumb_ur": "کوٹ ادو",
+ "place": "Kot Addu, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Kot Addu Power Company (WAPDA 1985–1996; 1996 privatisation)",
+   "url": "https://en.wikipedia.org/wiki/Kot_Addu_Power_Company"
+  },
+  {
+   "name": "PPIB, Kot Addu Power Company Limited",
+   "url": "https://ppib.gov.pk/kotaddu.html"
+  },
+  {
+   "name": "Wikipedia, Kot Addu (2023: 142,161)",
+   "url": "https://en.wikipedia.org/wiki/Kot_Addu"
+  },
+  {
+   "name": "Wikipedia, Kot Addu District (2023: 1,486,758)",
+   "url": "https://en.wikipedia.org/wiki/Kot_Addu_District"
+  },
+  {
+   "name": "MC Kot Addu, Brief",
+   "url": "https://mckotaddu.lgpunjab.org.pk/?p=629"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "بجلی کا شہر",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"large power plant with chimneys among green fields, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کھیتوں کے بیچ اونچی چمنیاں، ٹربائنوں کی گونج، اور دور تک جاتے بجلی کے تار۔",
+       "hi": "खेतों के बीच ऊँची चिमनियाँ, टर्बाइनों की गूँज, और दूर तक जाते बिजली के तार।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"high voltage transmission towers stretching into the distance\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ پاکستان کے بڑے بجلی گھروں میں سے ایک ہے۔",
+       "hi": "यह पाकिस्तान के बड़े बिजली घरों में से एक है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town near a river and a power plant, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے کوٹ ادو کی سیر پر۔",
+       "hi": "आज हम चलेंगे कोट अद्दू की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.47,70.97",
+       "کوٹ ادو",
+       "PAK",
+       "مظفرگڑھ@30.07,71.19",
+       "لیہ@30.96,70.94",
+       "ملتان@30.20,71.47"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کوٹ ادو جنوبی پنجاب میں دریائے سندھ کے قریب ہے، اور اب ضلع کوٹ ادو کا صدر مقام ہے۔",
+       "hi": "कोट अद्दू दक्षिणी पंजाब में दरियाए सिंध के क़रीब है, और अब ज़िला कोट अद्दू का सदर मक़ाम है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"142,161\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ بیالیس ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख बयालीस हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among fields, aerial\", \"people\": false, \"stamp\": \"1,486,758\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پورے ضلع کی آبادی تقریباً چودہ لاکھ ستاسی ہزار۔",
+       "hi": "और पूरे ज़िले की आबादी तक़रीबन चौदह लाख सत्तासी हज़ार।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "30.47,70.97",
+       "کوٹ ادو",
+       "PAK",
+       "مظفرگڑھ@30.07,71.19",
+       "لیہ@30.96,70.94",
+       "ملتان@30.20,71.47"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، مظفرگڑھ کی سیر ہم پہلے کر چکے ہیں۔ کوٹ ادو پہلے اسی ضلع کا حصہ تھا۔",
+       "hi": "याद रहे, मुज़फ़्फ़रगढ़ की सैर हम पहले कर चुके हैं। कोट अद्दू पहले इसी ज़िले का हिस्सा था।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کوٹ ادو پاور پلانٹ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"power plant under construction, sepia\", \"people\": false, \"stamp\": \"1985–1996\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "واپڈا نے یہاں انیس سو پچاسی سے انیس سو چھیانوے کے بیچ پانچ مرحلوں میں ایک بڑا بجلی گھر بنایا۔",
+       "hi": "वापडा ने यहाँ उन्नीस सौ पचासी से उन्नीस सौ छियानवे के बीच पाँच मरहलों में एक बड़ा बिजली घर बनाया।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rows of gas turbines inside a power hall\", \"people\": false, \"stamp\": \"~1,600 MW\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کی صلاحیت تقریباً سولہ سو میگاواٹ ہے، اور اس میں پندرہ یونٹ ہیں۔",
+       "hi": "इसकी सलाहियत तक़रीबन सोलह सौ मेगावाट है, और इसमें पंद्रह यूनिट हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"corporate building with a logo-free sign\", \"people\": false, \"label\": \"KAPCO\", \"stamp\": \"1996\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو چھیانوے میں اسے نجکاری کے تحت ایک کمپنی کے حوالے کیا گیا، جو کیپکو کہلاتی ہے۔",
+       "hi": "उन्नीस सौ छियानवे में इसे निजकारी के तहत एक कंपनी के हवाले किया गया, जो केपको कहलाती है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "دریا اور کھیت",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cotton and wheat fields near a river, aerial\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بجلی گھر کے علاوہ کوٹ ادو کھیتوں کا علاقہ ہے۔",
+       "hi": "बिजली घर के अलावा कोट अद्दू खेतों का इलाक़ा है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"farmers seen from far picking cotton\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دریائے سندھ کے کنارے کی زمین پر کپاس، گندم اور گنا اگتا ہے۔",
+       "hi": "दरियाए सिंध के किनारे की ज़मीन पर कपास, गेहूँ और गन्ना उगता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"railway junction with tracks branching\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر آس پاس کے گاؤں کا بازار اور ایک ریلوے جنکشن بھی ہے۔",
+       "hi": "शहर आस पास के गाँव का बाज़ार और एक रेलवे जंक्शन भी है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ کوٹ ادو",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"power plant lights at dusk\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جو کھیتوں کے بیچ سے ملک کے گھروں کو روشنی دیتا ہے۔",
+       "hi": "एक शहर जो खेतों के बीच से मुल्क के घरों को रौशनी देता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا کوٹ ادو۔",
+       "hi": "यह था कोट अद्दू।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"river road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,320 @@
+{
+ "title": "Sambrial ki Sair: Khushk Bandargah | سمبڑیال کی سیر: خشک بندرگاہ",
+ "title_ur": "سمبڑیال کی سیر: خشک بندرگاہ",
+ "thumb_ur": "سمبڑیال",
+ "place": "Sambrial, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Sambrial (2023: 119,571)",
+   "url": "https://en.wikipedia.org/wiki/Sambrial"
+  },
+  {
+   "name": "Wikipedia, Sialkot Dry Port (16 May 1984 trust; 1986; 15 km W of Sialkot; 4 km S of airport)",
+   "url": "https://en.wikipedia.org/wiki/Sialkot_Dry_Port"
+  },
+  {
+   "name": "Wikipedia, Sambrial Tehsil",
+   "url": "https://en.wikipedia.org/wiki/Sambrial_Tehsil"
+  },
+  {
+   "name": "FBR, Dry Port Sialkot history",
+   "url": "https://www.fbr.gov.pk/DisplayDocs/123"
+  },
+  {
+   "name": "Wikipedia, Sialkot International Airport",
+   "url": "https://en.wikipedia.org/wiki/Sialkot_International_Airport"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "تاجروں کا خواب",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"shipping containers stacked in an inland yard, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر کے تاجروں نے سوچا: ہمارا مال سمندر تک کیوں جائے؟ سمندر کی بندرگاہ ہمارے پاس کیوں نہ آئے؟",
+       "hi": "एक शहर के ताजिरों ने सोचा: हमारा माल समंदर तक क्यों जाए? समंदर की बंदरगाह हमारे पास क्यों न आए?",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"trucks loading containers at a dry port\", \"people\": false, \"label\": \"Dry Port\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور انہوں نے مل کر ملک کی پہلی خشک بندرگاہوں میں سے ایک بنا ڈالی۔",
+       "hi": "और उन्होंने मिल कर मुल्क की पहली ख़ुश्क बंदरगाहों में से एक बना डाली।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a punjab town with green fields, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "وہ بندرگاہ ایک چھوٹے سے شہر میں ہے۔ آج ہم چلیں گے سمبڑیال کی سیر پر۔",
+       "hi": "वह बंदरगाह एक छोटे से शहर में है। आज हम चलेंगे सम्बड़ियाल की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.47,74.35",
+       "سمبڑیال",
+       "PAK",
+       "سیالکوٹ@32.49,74.53",
+       "ڈسکہ@32.32,74.35",
+       "وزیرآباد@32.44,74.12"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سمبڑیال پنجاب کے ضلع سیالکوٹ کی ایک تحصیل اور شہر ہے۔",
+       "hi": "सम्बड़ियाल पंजाब के ज़िले सियालकोट की एक तहसील और शहर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"119,571\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی تقریباً ایک لاکھ بیس ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी तक़रीबन एक लाख बीस हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among green fields, aerial\", \"people\": false, \"stamp\": \"~460,280\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پوری تحصیل کی آبادی تقریباً چار لاکھ ساٹھ ہزار۔",
+       "hi": "और पूरी तहसील की आबादी तक़रीबन चार लाख साठ हज़ार।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"farm machinery outside a workshop\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، اسی ضلع کے ڈسکہ کی سیر ہم پہلے کر چکے ہیں۔ کسانوں کے اوزار والا شہر۔",
+       "hi": "याद रहे, इसी ज़िले के डसका की सैर हम पहले कर चुके हैं। किसानों के औज़ार वाला शहर।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "سیالکوٹ ڈرائی پورٹ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.47,74.35",
+       "سمبڑیال",
+       "PAK",
+       "سیالکوٹ@32.49,74.53",
+       "ڈسکہ@32.32,74.35",
+       "وزیرآباد@32.44,74.12"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سیالکوٹ ڈرائی پورٹ سمبڑیال میں ہے، سیالکوٹ سے تقریباً پندرہ کلومیٹر مغرب میں۔",
+       "hi": "सियालकोट ड्राई पोर्ट सम्बड़ियाल में है, सियालकोट से तक़रीबन पंद्रह किलोमीटर मग़रिब में।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"business meeting seen from far around a table, sepia\", \"people\": true, \"stamp\": \"16 May 1984\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سولہ مئی انیس سو چوراسی کو سیالکوٹ کے تاجروں نے سیالکوٹ ڈرائی پورٹ ٹرسٹ بنایا۔",
+       "hi": "सोलह मई उन्नीस सौ चौरासी को सियालकोट के ताजिरों ने सियालकोट ड्राई पोर्ट ट्रस्ट बनाया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"containers and customs office at a dry port\", \"people\": false, \"stamp\": \"1986\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ بندرگاہ انیس سو چھیاسی میں باقاعدہ طور پر کھلی۔",
+       "hi": "यह बंदरगाह उन्नीस सौ छियासी में बाक़ायदा तौर पर खुली।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"footballs and surgical instruments packed in boxes\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں سیالکوٹ کا سامان، جیسے کھیلوں کا سامان اور سرجیکل آلات، کسٹم ہو کر سیدھا دنیا بھر کو جاتا ہے۔",
+       "hi": "यहाँ सियालकोट का सामान, जैसे खेलों का सामान और सर्जिकल आलात, कस्टम हो कर सीधा दुनिया भर को जाता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ہوائی اڈہ",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"airport runway with a plane landing, aerial\", \"people\": false, \"stamp\": \"~4 km\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ڈرائی پورٹ سے صرف تقریباً چار کلومیٹر شمال میں سیالکوٹ انٹرنیشنل ایئرپورٹ ہے۔",
+       "hi": "ड्राई पोर्ट से सिर्फ़ तक़रीबन चार किलोमीटर शुमाल में सियालकोट इंटरनेशनल एयरपोर्ट है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"airport terminal building, afternoon\", \"people\": false, \"label\": \"Sialkot International Airport\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ ہوائی اڈہ بھی بڑی حد تک سیالکوٹ کے تاجروں کے پیسے سے بنا، اور اسے پاکستان کا پہلا نجی ہوائی اڈہ کہا جاتا ہے۔",
+       "hi": "यह हवाई अड्डा भी बड़ी हद तक सियालकोट के ताजिरों के पैसे से बना, और इसे पाकिस्तान का पहला निजी हवाई अड्डा कहा जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cargo plane being loaded\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یوں سمبڑیال ایک چھوٹا شہر ہو کر بھی دنیا سے جڑا ہوا ہے۔",
+       "hi": "यूँ सम्बड़ियाल एक छोटा शहर हो कर भी दुनिया से जुड़ा हुआ है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ سمبڑیال",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"containers and fields at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک چھوٹا سا شہر، جہاں تاجروں کے خواب نے بندرگاہ اور ہوائی اڈہ دونوں بنا دیے۔",
+       "hi": "एक छोटा सा शहर, जहाँ ताजिरों के ख़्वाब ने बंदरगाह और हवाई अड्डा दोनों बना दिए।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا سمبڑیال۔",
+       "hi": "यह था सम्बड़ियाल।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

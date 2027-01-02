@@ -1,0 +1,260 @@
+{
+ "title": "Kalabagh ki Sair: Namak ke Pahar | کالا باغ کی سیر: نمک کے پہاڑ",
+ "title_ur": "کالا باغ کی سیر: نمک کے پہاڑ",
+ "thumb_ur": "کالا باغ",
+ "place": "Kalabagh, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Kalabagh (Mianwali; Indus west bank)",
+   "url": "https://en.wikipedia.org/wiki/Kalabagh"
+  },
+  {
+   "name": "The News (TNS), Once upon a time in Kalabagh",
+   "url": "https://www.thenews.com.pk/tns/detail/560485-upon-time-kalabagh"
+  },
+  {
+   "name": "Lok Sujag, Salt mine workers of Kalabagh (~100 mines; 2,500+ workers)",
+   "url": "https://loksujag.com/story/salt-mine-workers-kalabagh-eng"
+  },
+  {
+   "name": "PMDC, Mines (Kalabagh; room-and-pillar)",
+   "url": "https://pmdc.gov.pk/mines/"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "نمک کے پہاڑ",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"wide river leaving reddish mountains, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دریائے سندھ پہاڑوں سے نکل کر میدان میں آتا ہے، اور اس کے کنارے سرخی مائل پہاڑ کھڑے ہیں۔",
+       "hi": "दरियाए सिंध पहाड़ों से निकल कर मैदान में आता है, और उसके किनारे सुर्ख़ी माइल पहाड़ खड़े हैं।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"pink rock salt wall inside a mine, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ان پہاڑوں کے اندر نمک ہے۔",
+       "hi": "इन पहाड़ों के अंदर नमक है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town on a river below hills, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے کالا باغ کی سیر پر۔",
+       "hi": "आज हम चलेंगे काला बाग़ की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.96,71.55",
+       "کالا باغ",
+       "PAK",
+       "میانوالی@32.58,71.54",
+       "کندیاں@32.46,71.48",
+       "داؤد خیل@32.88,71.57"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کالا باغ پنجاب کے ضلع میانوالی کا ایک قصبہ ہے، جو دریائے سندھ کے مغربی کنارے پر ہے۔",
+       "hi": "काला बाग़ पंजाब के ज़िले मियाँवाली का एक क़स्बा है, जो दरियाए सिंध के मग़रिबी किनारे पर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town houses on a hillside by the river\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سچ یہ ہے کہ اس قصبے کی نئی آبادی کا پکا عدد ہمیں نہیں ملا۔",
+       "hi": "सच यह है कि इस क़स्बे की नई आबादी का पक्का अदद हमें नहीं मिला।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "نمک کی کانیں",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old salt caravan, painting style\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ سولہویں صدی سے یہاں کے سردار نمک کی کانوں پر ٹیکس لیتے تھے۔",
+       "hi": "कहा जाता है कि सोलहवीं सदी से यहाँ के सरदार नमक की कानों पर टैक्स लेते थे।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"miners seen from behind in a salt tunnel\", \"people\": true, \"stamp\": \"~100 mines · 2,500+ workers\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج یہ کانیں ایک سرکاری ادارہ چلاتا ہے۔ ایک رپورٹ کے مطابق یہاں تقریباً سو کانیں ہیں، اور ڈھائی ہزار سے زیادہ لوگ کام کرتے ہیں۔",
+       "hi": "आज यह कानें एक सरकारी इदारा चलाता है। एक रिपोर्ट के मुताबिक़ यहाँ तक़रीबन सौ कानें हैं, और ढाई हज़ार से ज़्यादा लोग काम करते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"salt blocks loaded on a cart\", \"people\": false, \"stamp\": \"400–500 t/day\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی رپورٹ کے مطابق یہاں سے روزانہ چار سے پانچ سو ٹن نمک نکلتا ہے، اور یہ پرانے طریقے سے، کمرے اور ستون چھوڑ کر کھودا جاتا ہے۔",
+       "hi": "इसी रिपोर्ट के मुताबिक़ यहाँ से रोज़ाना चार से पाँच सौ टन नमक निकलता है, और यह पुराने तरीक़े से, कमरे और सुतून छोड़ कर खोदा जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "32.96,71.55",
+       "کالا باغ",
+       "PAK",
+       "میانوالی@32.58,71.54",
+       "کندیاں@32.46,71.48",
+       "داؤد خیل@32.88,71.57"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، میانوالی، کندیاں اور کھیوڑہ کی سیر ہم پہلے کر چکے ہیں۔ کھیوڑہ بھی اسی نمک کے پہاڑی سلسلے میں ہے۔",
+       "hi": "याद रहे, मियाँवाली, कुंडियाँ और खेवड़ा की सैर हम पहले कर चुके हैं। खेवड़ा भी इसी नमक के पहाड़ी सिलसिले में है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کام کی مشکل",
+   "mood": "sad",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"dim mine tunnel with a single lamp\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مقامی رپورٹوں کے مطابق نمک کی کانوں میں کام کرنے والوں کی زندگی آسان نہیں، اور ان کی حفاظت پر سوال اٹھتے رہے ہیں۔",
+       "hi": "मक़ामी रिपोर्टों के मुताबिक़ नमक की कानों में काम करने वालों की ज़िंदगी आसान नहीं, और उनकी हिफ़ाज़त पर सवाल उठते रहे हैं।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ کالا باغ",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"river and hills at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دریا کے کنارے، نمک کے پہاڑوں والا قصبہ۔",
+       "hi": "दरिया के किनारे, नमक के पहाड़ों वाला क़स्बा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا کالا باغ۔",
+       "hi": "यह था काला बाग़।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"river road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

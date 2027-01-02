@@ -1,0 +1,294 @@
+{
+ "title": "Jamrud ki Sair: Khyber ka Darwaza | جمرود کی سیر: خیبر کا دروازہ",
+ "title_ur": "جمرود کی سیر: خیبر کا دروازہ",
+ "thumb_ur": "جمرود",
+ "place": "Jamrud, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Jamrud (2023: 56,642)",
+   "url": "https://en.wikipedia.org/wiki/Jamrud"
+  },
+  {
+   "name": "CityPopulation.de, Jamrud tehsil (2023: 243,290)",
+   "url": "https://www.citypopulation.de/en/pakistan/khyberpakhtunkhwa/admin/khyber/40202__jamrud"
+  },
+  {
+   "name": "Dawn, Jamrud fort — a valued heritage site (Fatehgarh)",
+   "url": "https://dawn.com/news/1496621/jamrud-fort-a-valued-heritage-site"
+  },
+  {
+   "name": "Wikipedia, Jamrud Fort (1849; Khyber Rifles; tolls)",
+   "url": "https://en.wikipedia.org/wiki/Jamrud_Fort"
+  },
+  {
+   "name": "Lonely Planet, Jamrud Fort (built 1823)",
+   "url": "https://www.lonelyplanet.com/points-of-interest/jamrud-fort/502210"
+  },
+  {
+   "name": "Wikipedia (simple), Bab-e-Khyber",
+   "url": "https://simple.wikipedia.org/wiki/Bab-e-Khyber"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "درہ خیبر کا دروازہ",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"road leading toward rugged brown mountains, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پشاور سے مغرب کی طرف ایک سڑک۔ آگے پہاڑ، اور پہاڑوں کے بیچ دنیا کا ایک مشہور درہ۔",
+       "hi": "पेशावर से मग़रिब की तरफ़ एक सड़क। आगे पहाड़, और पहाड़ों के बीच दुनिया का एक मशहूर दर्रा।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"large stone gateway arch across a road\", \"people\": false, \"label\": \"باب خیبر\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور اس درے کے منہ پر ایک بڑا پتھر کا دروازہ۔",
+       "hi": "और इस दर्रे के मुँह पर एक बड़ा पत्थर का दरवाज़ा।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town at the foot of mountains, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے جمرود کی سیر پر۔",
+       "hi": "आज हम चलेंगे जमरूद की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.00,71.38",
+       "جمرود",
+       "PAK",
+       "پشاور@34.01,71.58",
+       "لنڈی کوتل@34.10,71.15"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جمرود خیبر پختونخوا کے ضلع خیبر کا ایک قصبہ ہے، پشاور کے بالکل مغرب میں، درہ خیبر کے منہ پر۔",
+       "hi": "जमरूद ख़ैबर पख़्तूनख़्वा के ज़िले ख़ैबर का एक क़स्बा है, पेशावर के बिल्कुल मग़रिब में, दर्रा ख़ैबर के मुँह पर।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy town bazaar, people seen from far\", \"people\": true, \"stamp\": \"56,642\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں قصبے کی آبادی تقریباً ساڑھے چھپن ہزار تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में क़स्बे की आबादी तक़रीबन साढ़े छप्पन हज़ार थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages among dry hills, aerial\", \"people\": false, \"stamp\": \"243,290\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور پوری تحصیل کی آبادی تقریباً دو لاکھ تینتالیس ہزار۔",
+       "hi": "और पूरी तहसील की आबादी तक़रीबन दो लाख तैंतालीस हज़ार।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.00,71.38",
+       "جمرود",
+       "PAK",
+       "پشاور@34.01,71.58",
+       "لنڈی کوتل@34.10,71.15"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یاد رہے، پشاور کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, पेशावर की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "جمرود کا قلعہ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old fort shaped like a ship on a hill, painting style\", \"people\": false, \"label\": \"Jamrud Fort\", \"stamp\": \"1823?\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں ایک پرانا قلعہ ہے۔ ایک ذریعے کے مطابق اسے اٹھارہ سو تئیس میں سکھ حکومت نے اپنی مغربی سرحد پر بنایا۔",
+       "hi": "यहाँ एक पुराना क़िला है। एक ज़रिये के मुताबिक़ इसे अठारह सौ तेईस में सिख हुकूमत ने अपनी मग़रिबी सरहद पर बनाया।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fort walls at dusk\", \"people\": false, \"label\": \"Fatehgarh\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ڈان اخبار کے مطابق اس کا نام فتح گڑھ رکھا گیا تھا۔",
+       "hi": "डॉन अख़बार के मुताबिक़ इसका नाम फ़तहगढ़ रखा गया था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old colonial frontier post, sepia\", \"people\": false, \"stamp\": \"1849\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اٹھارہ سو انچاس میں یہ انگریزوں کے پاس آیا۔ بعد میں یہاں خیبر رائفلز کا مرکز رہا، اور خیبر کا محصول بھی یہیں جمع ہوتا تھا۔",
+       "hi": "अठारह सौ उनचास में यह अंग्रेज़ों के पास आया। बाद में यहाँ ख़ैबर राइफ़ल्ज़ का मरकज़ रहा, और ख़ैबर का महसूल भी यहीं जमा होता था।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "باب خیبر",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"stone gate with trucks passing seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "قلعے کے بالکل ساتھ باب خیبر ہے، درہ خیبر کے داخلے کی یادگار۔",
+       "hi": "क़िले के बिल्कुल साथ बाब-ए-ख़ैबर है, दर्रा ख़ैबर के दाख़िले की यादगार।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"decorated trucks on a mountain road\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس سڑک سے آج بھی پاکستان اور افغانستان کے بیچ تجارت کے ٹرک گزرتے ہیں۔",
+       "hi": "इस सड़क से आज भी पाकिस्तान और अफ़ग़ानिस्तान के बीच तिजारत के ट्रक गुज़रते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ جمرود",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountains at sunset beyond a stone gate\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک قصبہ جو صدیوں سے ایک دروازے کا پہرے دار ہے۔",
+       "hi": "एक क़स्बा जो सदियों से एक दरवाज़े का पहरेदार है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا جمرود۔",
+       "hi": "यह था जमरूद।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountain road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

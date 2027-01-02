@@ -4,7 +4,7 @@ import { setAutoPublish, whyTodayView, withWhy } from "@/lib/why/engine";
 
 const Body = z.object({ on: z.boolean() });
 
-/** Turns Everyday Why's automatic publishing on (only after one approved video) or off. */
+/** Turns Dunya Ki Sair's automatic publishing on (only after one approved video) or off. */
 export async function POST(request: Request) {
   const access = await guardAction(request);
   if (access instanceof Response) return access;

@@ -1,0 +1,172 @@
+{
+ "title": "Baraki Barak ki Sair: Logar ki Wadi | برکی برک کی سیر: لوگر کی وادی",
+ "title_ur": "برکی برک کی سیر: لوگر کی وادی",
+ "thumb_ur": "برکی برک",
+ "place": "Baraki Barak, Afghanistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Baraki Barak District (Logar)",
+   "url": "https://en.wikipedia.org/wiki/Baraki_Barak_District"
+  },
+  {
+   "name": "Wikipedia, Logar Province (Logar River)",
+   "url": "https://en.wikipedia.org/wiki/Logar_Province"
+  },
+  {
+   "name": "Wikipedia, Mes Aynak (copper deposit; Buddhist city)",
+   "url": "https://en.wikipedia.org/wiki/Mes_Aynak"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "لوگر کی وادی",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green farming valley with a river and poplar trees, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کابل کے جنوب میں ایک سبز وادی، اور اس کے بیچ دریائے لوگر۔",
+       "hi": "काबुल के दक्षिण में एक सब्ज़ वादी, और उसके बीच दरिया-ए-लोगर।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of villages in a green valley, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے برکی برک کی سیر پر۔",
+       "hi": "आज हम चलेंगे बरकी बरक की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "33.97,68.97",
+       "برکی برک",
+       "AFG",
+       "کابل@34.53,69.17",
+       "پل علم@33.98,69.03",
+       "میس عینک@34.26,69.31"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "برکی برک صوبہ لوگر کا ایک ضلع اور قصبہ ہے، کابل سے جنوب میں۔",
+       "hi": "बरकी बरक सूबा लोगर का एक ज़िला और क़स्बा है, काबुल से दक्षिण में।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"village lane with mud walls, people seen from behind\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ ایک چھوٹا قصبہ ہے، اور اس کے بارے میں بہت زیادہ معلومات نہیں ملتیں۔",
+       "hi": "यह एक छोटा क़स्बा है, और इसके बारे में बहुत ज़्यादा मालूमात नहीं मिलतीं।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "تانبے کا پہاڑ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"copper colored rocky hills\", \"people\": false, \"label\": \"Mes Aynak\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی صوبے میں میس عینک ہے، جہاں تانبے کا بہت بڑا ذخیرہ ہے۔",
+       "hi": "इसी सूबे में मेस ऐनक है, जहाँ ताँबे का बहुत बड़ा ज़ख़ीरा है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"excavated ancient monastery walls and stupas\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور وہیں ایک قدیم بدھ شہر کے کھنڈر بھی ملے، جو تقریباً دو ہزار سال پرانے ہیں۔",
+       "hi": "और वहीं एक क़दीम बुद्ध शहर के खंडहर भी मिले, जो तक़रीबन दो हज़ार साल पुराने हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ برکی برک",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"valley at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سبز وادی، اور پہاڑوں میں چھپا تانبا۔",
+       "hi": "सब्ज़ वादी, और पहाड़ों में छुपा ताँबा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا برکی برک۔",
+       "hi": "यह था बरकी बरक।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1122 @@
+{
+ "title": "Peshawar ki Sair: Qisse, Qila aur Qahwa | پشاور کی سیر: قصے، قلعہ اور قہوہ",
+ "title_ur": "پشاور کی سیر: قصے، قلعہ اور قہوہ",
+ "thumb_ur": "پشاور: جنوبی ایشیا کا پرانا زندہ شہر",
+ "place": "Peshawar, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Sunehri Mosque, Peshawar (foundation 1946)",
+   "url": "https://en.wikipedia.org/wiki/Sunehri_Mosque,_Peshawar"
+  },
+  {
+   "name": "Arab News, Peshawar's iconic Sunehri Mosque (about 6,000 worshippers)",
+   "url": "https://www.arabnews.pk/node/2594656/pakistan"
+  },
+  {
+   "name": "Dawn, BRT daily commuters surge to 345,000",
+   "url": "https://dawn.com/news/1882303/brt-daily-commuters-surge-to-345000"
+  },
+  {
+   "name": "World Archaeology, Peshawar: Gor Khuttree",
+   "url": "https://www.world-archaeology.com/features/peshawar-gor-khuttree/"
+  },
+  {
+   "name": "Wikipedia, Peshawar (2023 census, languages)",
+   "url": "https://en.wikipedia.org/wiki/Peshawar"
+  },
+  {
+   "name": "Wikipedia, Peshawar District (2023 census: 4,758,762)",
+   "url": "https://en.wikipedia.org/wiki/Peshawar_District"
+  },
+  {
+   "name": "Wikipedia, History of Peshawar (Purushapura, Kanishka)",
+   "url": "https://en.wikipedia.org/wiki/History_of_Peshawar"
+  },
+  {
+   "name": "Dawn, Peshawar: oldest living city in South Asia",
+   "url": "https://www.dawn.com/news/880603/peshawar-oldest-living-city-in-south-asia"
+  },
+  {
+   "name": "The Express Tribune, Uncovering past: Peshawar may be 2,500 years old",
+   "url": "https://tribune.com.pk/story/186029/entertainment"
+  },
+  {
+   "name": "Wikipedia, Gor Khatri (Jahan Ara Begum, 1641)",
+   "url": "https://en.wikipedia.org/wiki/Gor_Khatri"
+  },
+  {
+   "name": "Wikipedia, Bala Hissar, Peshawar",
+   "url": "https://en.wikipedia.org/wiki/Bala_Hissar,_Peshawar"
+  },
+  {
+   "name": "The Express Tribune, Bala Hissar: the red keep",
+   "url": "https://tribune.com.pk/story/665511/bala-hissar-the-red-keep"
+  },
+  {
+   "name": "Wikipedia, Qissa Khwani Bazaar (23 April 1930)",
+   "url": "https://en.wikipedia.org/wiki/Qissa_Khwani_Bazaar"
+  },
+  {
+   "name": "Dawn, Peshawar's heritage sites",
+   "url": "https://www.dawn.com/news/1447769"
+  },
+  {
+   "name": "The Express Tribune, Echoes of empires in the city of flowers",
+   "url": "https://tribune.com.pk/story/2470483/echoes-of-empires-in-the-city-of-flowers"
+  },
+  {
+   "name": "The Express Tribune, Untying the myth of Mahabat, Qasim, Gunj and Dilawar",
+   "url": "https://tribune.com.pk/story/771928/rewind-untying-the-myth-of-mahabat-qasim-gunj-and-dilawar"
+  },
+  {
+   "name": "Atlas Obscura, Sethi House",
+   "url": "https://www.atlasobscura.com/places/sethi-house"
+  },
+  {
+   "name": "Wikipedia, Kapoor Haveli (restoration approved July 2025)",
+   "url": "https://en.wikipedia.org/wiki/Kapoor_Haveli"
+  },
+  {
+   "name": "Wikipedia, Peshawar Museum (November 1907)",
+   "url": "https://en.wikipedia.org/wiki/Peshawar_Museum"
+  },
+  {
+   "name": "Wikipedia, Islamia College University (1913)",
+   "url": "https://en.wikipedia.org/wiki/Islamia_College_University"
+  },
+  {
+   "name": "Wikipedia, Bab-e-Khyber (1963)",
+   "url": "https://en.wikipedia.org/wiki/Bab-e-Khyber"
+  },
+  {
+   "name": "Wikipedia, Jamrud Fort (17 km west of Peshawar)",
+   "url": "https://en.wikipedia.org/wiki/Jamrud_Fort"
+  },
+  {
+   "name": "Wikipedia, TransPeshawar (BRT from August 2020)",
+   "url": "https://en.wikipedia.org/wiki/TransPeshawar"
+  },
+  {
+   "name": "UrduPoint/APP, 80 million commuters used BRT Peshawar in 2023",
+   "url": "https://www.urdupoint.com/en/business/80mn-commuters-utilizes-brt-peshawar-during-t-1780459.html"
+  },
+  {
+   "name": "Dawn, A taste of Peshawar's Namak Mandi",
+   "url": "https://www.dawn.com/news/1246919"
+  },
+  {
+   "name": "Arab News, Peshawar: home to unique culinary gems",
+   "url": "https://www.arabnews.pk/pakistan/peshawar-home-to-unique-culinary-gems-1203096"
+  },
+  {
+   "name": "SOCH / Google Arts & Culture, Flavors of the Frontier",
+   "url": "https://artsandculture.google.com/story/WgXR7l3Qjqqpxg"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "سرحد کا دروازہ",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"massive old red brick fort on a high mound above an old city at sunrise, warm light, wide shot\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "صبح کی دھوپ ایک پرانے قلعے کی سرخ دیواروں پر پڑ رہی ہے۔",
+       "hi": "सुबह की धूप एक पुराने क़िले की सुर्ख़ दीवारों पर पड़ रही है।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small brass kettles of green tea boiling on coals at an old tea shop, steam, close up\", \"people\": false, \"prompt2\": \"narrow old city lane with wooden balconies at dawn, shutters opening, no faces\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "نیچے تنگ گلیاں جاگ رہی ہیں، قہوے کی کیتلیاں ابل رہی ہیں۔",
+       "hi": "नीचे तंग गलियाँ जाग रही हैं, क़हवे की केतलियाँ उबल रही हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"caravan of camels crossing dry mountains towards a city, ancient times, dust, painting style, wide\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ شہر ہزاروں سال سے مسافروں، تاجروں اور فوجوں کا پڑاؤ رہا ہے۔",
+       "hi": "यह शहर हज़ारों साल से मुसाफ़िरों, ताजिरों और फ़ौजों का पड़ाव रहा है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of an old dense city with domes and minarets, mountains on the horizon, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے خیبر کے دامن میں بسے شہر کی سیر پر۔ پشاور۔",
+       "hi": "आज हम चलेंगे ख़ैबर के दामन में बसे शहर की सैर पर। पेशावर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.01,71.58",
+       "پشاور",
+       "PAK",
+       "لاہور@31.55,74.34",
+       "اسلام آباد@33.69,73.05",
+       "~درۂ خیبر@34.08,71.20"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پشاور خیبر پختونخوا کا دارالحکومت ہے، اور افغانستان کی سرحد کے قریب ہے۔",
+       "hi": "पेशावर ख़ैबर पख़्तूनख़्वा का दारुल हुकूमत है, और अफ़ग़ानिस्तान की सरहद के क़रीब है।"
+      },
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں شہر کی آبادی انیس لاکھ سے زیادہ، اور پورے ضلع کی سینتالیس لاکھ سے زیادہ تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में शहर की आबादी उन्नीस लाख से ज़्यादा, और पूरे ज़िले की सैंतालीस लाख से ज़्यादा थी।"
+      },
+      {
+       "ur": "آبادی کے لحاظ سے یہ پاکستان کا آٹھواں بڑا شہر ہے۔",
+       "hi": "आबादी के लिहाज़ से यह पाकिस्तान का आठवाँ बड़ा शहर है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"two pashtun men in shalwar kameez and peshawari caps seen from behind talking in a bazaar, warm light\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں زیادہ تر لوگ پشتو بولتے ہیں، مگر پرانے شہر میں ہندکو بھی بہت بولی جاتی ہے۔",
+       "hi": "यहाँ ज़्यादा तर लोग पश्तो बोलते हैं, मगर पुराने शहर में हिंदको भी बहुत बोली जाती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green fields and orchards on a plain with bare mountains on the horizon, morning haze, aerial\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مغرب میں خیبر کے پہاڑ ہیں، اور مشرق میں دریائے سندھ کی طرف جاتا ہوا سرسبز میدان۔",
+       "hi": "पश्चिम में ख़ैबर के पहाड़ हैं, और पूरब में दरियाए सिंध की तरफ़ जाता हुआ सरसब्ज़ मैदान।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "34.01,71.58",
+       "پشاور",
+       "PAK",
+       "لاہور@31.55,74.34",
+       "اسلام آباد@33.69,73.05",
+       "~درۂ خیبر@34.08,71.20"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "صدیوں سے وسطی ایشیا اور برصغیر کے بیچ آنے جانے والا ہر قافلہ، یہیں رکتا تھا۔",
+       "hi": "सदियों से वस्ती एशिया और बर्रे सग़ीर के बीच आने जाने वाला हर क़ाफ़िला, यहीं रुकता था।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "جنوبی ایشیا کا پرانا زندہ شہر",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"layers of ancient walls and pottery exposed in an archaeological dig in the middle of an old city, soft light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پشاور کو جنوبی ایشیا کا سب سے پرانا زندہ شہر کہا جاتا ہے، یعنی وہ شہر جو کبھی خالی نہیں ہوا۔",
+       "hi": "पेशावर को जुनूबी एशिया का सबसे पुराना ज़िंदा शहर कहा जाता है, यानी वह शहर जो कभी ख़ाली नहीं हुआ।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient city of stone and wood on a plain, buddhist stupa in the distance, painting style, morning haze\", \"people\": false, \"label\": \"پرش پور\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پرانے زمانے میں اس کا نام پرش پور تھا۔",
+       "hi": "पुराने ज़माने में इसका नाम पुरुषपुर था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient royal procession with elephants and banners entering a city gate, painting style, no faces visible\", \"people\": true, \"prompt2\": \"ancient gold coin with a king's figure lying on dark cloth, macro close up\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سال پہلے، کُشان بادشاہ کنشک نے اسے اپنی سلطنت کا بڑا دارالحکومت بنایا۔",
+       "hi": "दो हज़ार साल पहले, कुषाण बादशाह कनिष्क ने इसे अपनी सल्तनत का बड़ा दारुल हुकूमत बनाया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"royal tents and horses crossing high mountains, ancient times, painting style, wide shot, no faces\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گرمیوں میں بادشاہ کا دربار پہاڑوں کے پار کاپیسا چلا جاتا، مگر سلطنت کا اصل مرکز یہی شہر تھا۔",
+       "hi": "गर्मियों में बादशाह का दरबार पहाड़ों के पार कापिसा चला जाता, मगर सल्तनत का असल मरकज़ यही शहर था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"very tall ancient buddhist stupa tower with many tiers rising above a city, painting style, clouds\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں ایک بہت اونچا اسٹوپا بنا، جس کی تعریف چین سے آنے والے مسافر ہیوئن سانگ نے بھی لکھی۔",
+       "hi": "यहाँ एक बहुत ऊँचा स्तूपा बना, जिसकी तारीफ़ चीन से आने वाले मुसाफ़िर ह्वेनसांग ने भी लिखी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"low ruined brick foundation in a field near a city, grass growing, overcast, wide shot\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ماہرین کا خیال ہے کہ یہ اسٹوپا شہر کے پاس ہی کہیں تھا، مگر آج اس کے صرف نشان باقی ہیں۔",
+       "hi": "माहिरीन का ख़याल है कि यह स्तूपा शहर के पास ही कहीं था, मगर आज इसके सिर्फ़ निशान बाक़ी हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"archaeologists seen from behind with brushes working in a deep excavation trench, layers of earth\", \"people\": true, \"label\": \"گور کھٹڑی\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "گور کھٹڑی کی کھدائی میں ملی چیزوں سے پتہ چلتا ہے کہ یہاں ڈھائی ہزار سال سے زیادہ پہلے بھی لوگ رہتے تھے۔",
+       "hi": "गोर खतड़ी की खुदाई में मिली चीज़ों से पता चलता है कि यहाँ ढाई हज़ार साल से ज़्यादा पहले भी लोग रहते थे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"abandoned excavation trench covered with a plastic sheet, tools left behind, dusk\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر پیسوں کی کمی کی وجہ سے کھدائی سب سے نچلی تہہ تک پہنچنے سے پہلے ہی رک گئی۔",
+       "hi": "मगर पैसों की कमी की वजह से खुदाई सबसे निचली तह तक पहुँचने से पहले ही रुक गई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"large old mughal caravanserai courtyard with arched rooms around it and a big gate, afternoon, no people\", \"people\": false, \"stamp\": \"1641\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج جو گور کھٹڑی نظر آتی ہے، وہ سولہ سو اکتالیس میں مغل شہزادی جہاں آرا بیگم نے مسافروں کی سرائے کے طور پر بنوائی۔",
+       "hi": "आज जो गोर खतड़ी नज़र आती है, वह सोलह सौ इकतालीस में मुग़ल शहज़ादी जहाँ आरा बेगम ने मुसाफ़िरों की सराय के तौर पर बनवाई।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "بالا حصار",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tall red brick fort walls with round bastions on a high mound, city around it, blue sky\", \"people\": false, \"label\": \"بالا حصار\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر کے شمال مغرب میں ایک اونچے ٹیلے پر بالا حصار کا قلعہ ہے۔",
+       "hi": "शहर के उत्तर पश्चिम में एक ऊँचे टीले पर बाला हिसार का क़िला है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old fort gate with heavy wooden doors and iron spikes, dusty light, painting style\", \"people\": false, \"stamp\": \"1526\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کہا جاتا ہے کہ مغل بادشاہ بابر نے پندرہ سو چھبیس میں یہاں قلعہ بنوایا۔",
+       "hi": "कहा जाता है कि मुग़ल बादशाह बाबर ने पंद्रह सौ छब्बीस में यहाँ क़िला बनवाया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old handwritten persian manuscript pages with a quill and ink pot on a wooden desk, candle light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بابر نے اپنی یادداشتوں میں اس جگہ کا ذکر بگرام کے نام سے کیا تھا۔",
+       "hi": "बाबर ने अपनी याददाश्तों में इस जगह का ज़िक्र बगराम के नाम से किया था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"workers rebuilding a brick fort wall in the 19th century, seen from far, sepia photograph look\", \"people\": true, \"stamp\": \"1849\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سکھوں نے اس کا نام بدلا، پھر انگریزوں نے اٹھارہ سو انچاس میں اس کی دیواریں دوبارہ بنائیں۔",
+       "hi": "सिखों ने इसका नाम बदला, फिर अंग्रेज़ों ने अठारह सौ उनचास में इसकी दीवारें दोबारा बनाईं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"view from the top of an old fort wall over a crowded city, minarets and rooftops, afternoon haze\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج یہ فرنٹیئر کور کا صدر دفتر ہے، اور اس کے اندر ایک چھوٹا عجائب گھر بھی ہے۔",
+       "hi": "आज यह फ़्रंटियर कोर का सदर दफ़्तर है, और इसके अंदर एक छोटा अजायब घर भी है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"panoramic view from a fort over a sea of old rooftops and minarets, pigeons flying, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کی دیواروں سے پورا پرانا شہر، چھتوں اور میناروں کا ایک سمندر نظر آتا ہے۔",
+       "hi": "इसकी दीवारों से पूरा पुराना शहर, छतों और मीनारों का एक समंदर नज़र आता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "قصہ خوانی بازار",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy old bazaar street with tall buildings, wooden balconies, hanging signs and crowds seen from above\", \"people\": true, \"label\": \"قصہ خوانی\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پشاور کا سب سے مشہور بازار، قصہ خوانی۔ یعنی قصے سنانے والوں کا بازار۔",
+       "hi": "पेशावर का सबसे मशहूर बाज़ार, क़िस्सा ख़्वानी। यानी क़िस्से सुनाने वालों का बाज़ार।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old storyteller seen from behind sitting on a wooden platform surrounded by listeners in an old bazaar, lantern light, painting style\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پرانے وقتوں میں قافلوں کے ساتھ آنے والے مسافر یہاں بیٹھ کر دور دیسوں کی کہانیاں سناتے تھے۔",
+       "hi": "पुराने वक़्तों में क़ाफ़िलों के साथ आने वाले मुसाफ़िर यहाँ बैठ कर दूर देसों की कहानियाँ सुनाते थे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"vintage sepia photograph look of a busy 19th century bazaar street with horse carts\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک انگریز افسر نے اسے وسطی ایشیا کا پکاڈلی کہا تھا۔",
+       "hi": "एक अंग्रेज़ अफ़सर ने इसे वस्ती एशिया का पिकाडिली कहा था।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"empty old bazaar street in black and white, scattered caps on the ground, sombre\", \"people\": false, \"stamp\": \"1930\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر تئیس اپریل انیس سو تیس کو، یہاں ایک دکھ بھرا دن آیا۔",
+       "hi": "मगर तेईस अप्रैल उन्नीस सौ तीस को, यहाँ एक दुख भरा दिन आया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"smoke drifting over an empty old street, black and white, dramatic, no people\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انگریز فوج نے آزادی کے لیے نکلے نہتے لوگوں پر گولی چلا دی، اور بہت سے لوگ مارے گئے۔",
+       "hi": "अंग्रेज़ फ़ौज ने आज़ादी के लिए निकले निहत्थे लोगों पर गोली चला दी, और बहुत से लोग मारे गए।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"white flowers placed on old stone steps in a bazaar, soft light, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج بھی اس بازار میں ان لوگوں کی یاد باقی ہے۔",
+       "hi": "आज भी इस बाज़ार में उन लोगों की याद बाक़ी है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy old city square with a memorial in the middle, money changers' stalls and pigeons, afternoon\", \"people\": true, \"label\": \"چوک یادگار\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پاس ہی چوک یادگار ہے، جو پہلے ایک انگریز افسر کی یادگار تھا، اور بعد میں انیس سو تیس کے شہیدوں کے نام کر دیا گیا۔",
+       "hi": "पास ही चौक यादगार है, जो पहले एक अंग्रेज़ अफ़सर की यादगार था, और बाद में उन्नीस सौ तीस के शहीदों के नाम कर दिया गया।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پرانے شہر کی سیر",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old city gate made of brick with an arch, traffic passing through, afternoon\", \"people\": false, \"stamp\": \"16\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پرانا پشاور کبھی ایک فصیل کے اندر تھا، جس کے سولہ دروازے تھے۔",
+       "hi": "पुराना पेशावर कभी एक फ़सील के अंदर था, जिसके सोलह दरवाज़े थे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old brick clock tower in a crowded old city square, pigeons flying, morning\", \"people\": false, \"label\": \"گھنٹہ گھر\", \"stamp\": \"1900\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انگریز دور میں، انیس سو میں یہاں گھنٹہ گھر بنا۔",
+       "hi": "अंग्रेज़ दौर में, उन्नीस सौ में यहाँ घंटा घर बना।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"white marble mughal mosque with domes and two minarets in an old city, courtyard with a pool, soft light\", \"people\": false, \"label\": \"مسجد مہابت خان\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پاس ہی مسجد مہابت خان ہے، جو مغل دور میں سترہویں صدی میں بنی۔",
+       "hi": "पास ही मस्जिद महाबत ख़ान है, जो मुग़ल दौर में सत्रहवीं सदी में बनी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"courtyard of an old haveli with carved wooden doors, stained glass windows and balconies, empty\", \"people\": false, \"prompt2\": \"close up of colourful stained glass in a carved wooden window, sunlight\", \"label\": \"سیٹھی ہاؤس\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور سیٹھی محلے میں لکڑی کے کام والی پرانی حویلیاں ہیں، جیسے سیٹھی ہاؤس۔",
+       "hi": "और सेठी मोहल्ले में लकड़ी के काम वाली पुरानी हवेलियाँ हैं, जैसे सेठी हाउस।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cool dim underground room of an old haveli with brick arches and light from a small window\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ان حویلیوں میں رنگین شیشے، نقش دار دروازے اور ٹھنڈے تہہ خانے ہوتے تھے، گرمیوں سے بچنے کے لیے۔",
+       "hi": "इन हवेलियों में रंगीन शीशे, नक़्शदार दरवाज़े और ठंडे तहख़ाने होते थे, गर्मियों से बचने के लिए।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tall old haveli with a damaged carved wooden facade in a narrow lane, overcast, no people\", \"people\": false, \"stamp\": \"2025\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "قصہ خوانی کے پاس ہی کپور حویلی ہے، جس کی بحالی کی منظوری دو ہزار پچیس میں دی گئی۔",
+       "hi": "क़िस्सा ख़्वानी के पास ही कपूर हवेली है, जिसकी बहाली की मंज़ूरी दो हज़ार पच्चीस में दी गई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mosque with many golden domes and a tall minaret in a busy market street, blue sky\", \"people\": false, \"label\": \"سنہری مسجد\", \"stamp\": \"1946\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور صدر بازار میں سنہری مسجد ہے، جس کی بنیاد انیس سو چھیالیس میں رکھی گئی، اور جس میں تقریباً چھ ہزار لوگ ایک ساتھ نماز پڑھ سکتے ہیں۔",
+       "hi": "और सदर बाज़ार में सुनहरी मस्जिद है, जिसकी बुनियाद उन्नीस सौ छियालीस में रखी गई, और जिसमें तक़रीबन छह हज़ार लोग एक साथ नमाज़ पढ़ सकते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "گندھارا کا خزانہ",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"red brick colonial museum building with towers and arches surrounded by lawns, sunny\", \"people\": false, \"label\": \"پشاور میوزیم\", \"stamp\": \"1907\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "نومبر انیس سو سات میں یہاں پشاور میوزیم کھلا۔",
+       "hi": "नवंबर उन्नीस सौ सात में यहाँ पेशावर म्यूज़ियम खुला।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"high wooden ceiling and arched windows of a colonial hall, dust in sunlight beams, empty\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ عمارت پہلے ملکہ وکٹوریہ کی یاد میں ایک ہال کے طور پر بنی تھی۔",
+       "hi": "यह इमारत पहले मलिका विक्टोरिया की याद में एक हॉल के तौर पर बनी थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"museum hall with rows of ancient grey stone gandhara sculptures and carved panels, soft spotlights, no people\", \"people\": false, \"prompt2\": \"close up of an ancient carved stone panel with small figures and floral patterns, side light\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کا گندھارا آرٹ کا ذخیرہ دنیا کے سب سے بڑے ذخیروں میں گنا جاتا ہے۔",
+       "hi": "इसका गंधारा आर्ट का ज़ख़ीरा दुनिया के सबसे बड़े ज़ख़ीरों में गिना जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"visitor seen from behind looking at a large ancient stone relief in a quiet museum\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پتھر پر کھدی یہ کہانیاں، دو ہزار سال پرانی ہیں۔",
+       "hi": "पत्थर पर खुदी यह कहानियाँ, दो हज़ार साल पुरानी हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"grand red brick college building with white domes and arches, green lawn, students far away seen from behind\", \"people\": true, \"label\": \"اسلامیہ کالج\", \"stamp\": \"1913\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور انیس سو تیرہ میں اسلامیہ کالج بنا، جس کی سرخ عمارت آج بھی شہر کی شان ہے۔",
+       "hi": "और उन्नीस सौ तेरह में इस्लामिया कॉलेज बना, जिसकी सुर्ख़ इमारत आज भी शहर की शान है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"students seen from behind walking under the arches of an old red brick college corridor, afternoon light\", \"people\": true, \"stamp\": \"2008\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار آٹھ میں اسے یونیورسٹی کا درجہ مل گیا، مگر پرانی یاد میں نام کے ساتھ کالج کا لفظ آج بھی ہے۔",
+       "hi": "दो हज़ार आठ में इसे यूनिवर्सिटी का दर्जा मिल गया, मगर पुरानी याद में नाम के साथ कॉलेज का लफ़्ज़ आज भी है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "درۂ خیبر",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"road winding between bare brown mountains, dramatic clouds, aerial\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پشاور سے کوئی سترہ کلومیٹر مغرب میں، پہاڑوں کے بیچ ایک مشہور راستہ شروع ہوتا ہے۔",
+       "hi": "पेशावर से कोई सत्रह किलोमीटर पश्चिम में, पहाड़ों के बीच एक मशहूर रास्ता शुरू होता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"narrow mountain pass with a winding road and old stone forts on the ridges, golden hour\", \"people\": false, \"label\": \"درۂ خیبر\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "درۂ خیبر۔ صدیوں تک فوجیں، تاجر اور مسافر اسی راستے سے گزرے۔",
+       "hi": "दर्रा ए ख़ैबर। सदियों तक फ़ौजें, ताजिर और मुसाफ़िर इसी रास्ते से गुज़रे।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"large stone gateway arch over a road at the entrance of a mountain pass, old fort nearby, blue sky\", \"people\": false, \"stamp\": \"1963\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کے شروع میں باب خیبر کا دروازہ ہے، جو انیس سو تریسٹھ میں بنا۔",
+       "hi": "इसके शुरू में बाब ए ख़ैबर का दरवाज़ा है, जो उन्नीस सौ तिरसठ में बना।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tourists seen from behind taking photos in front of a large stone gateway on a road, sunny\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس دروازے کے ساتھ تصویر بنوانا، یہاں آنے والے ہر سیاح کا شوق ہوتا ہے۔",
+       "hi": "इस दरवाज़े के साथ तस्वीर बनवाना, यहाँ आने वाले हर सय्याह का शौक़ होता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old mud and stone fort shaped like a ship on a hill near a mountain road, afternoon\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور اس کے ساتھ ہی جمرود کا پرانا قلعہ کھڑا ہے۔",
+       "hi": "और इसके साथ ही जमरूद का पुराना क़िला खड़ा है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "آج کا پشاور",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"modern road in a city with a dedicated bus lane and stations, traffic, evening light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اب چلتے ہیں آج کے پشاور کی طرف۔",
+       "hi": "अब चलते हैं आज के पेशावर की तरफ़।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"modern articulated bus at a glass bus station on an elevated corridor, daytime\", \"people\": false, \"prompt2\": \"passengers seen from behind boarding a bus at a modern station\", \"stamp\": \"2020\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اگست دو ہزار بیس میں یہاں بی آر ٹی بس سروس شروع ہوئی، جسے زُو پشاور کہتے ہیں۔",
+       "hi": "अगस्त दो हज़ार बीस में यहाँ बी आर टी बस सर्विस शुरू हुई, जिसे ज़ू पेशावर कहते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"bus moving along a dedicated lane through a busy city, aerial, sunset\", \"people\": false, \"stamp\": \"80,000,000\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس میں تقریباً آٹھ کروڑ بار لوگوں نے اس میں سفر کیا۔",
+       "hi": "दो हज़ार तेईस में तक़रीबन आठ करोड़ बार लोगों ने इसमें सफ़र किया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"crowded modern bus station platform at rush hour, people seen from behind, glass roof\", \"people\": true, \"stamp\": \"300,000+\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور ایک دن میں تین لاکھ سے زیادہ مسافروں کا ریکارڈ بھی بن چکا ہے۔",
+       "hi": "और एक दिन में तीन लाख से ज़्यादा मुसाफ़िरों का रिकॉर्ड भी बन चुका है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"contrast of a crumbling old wooden haveli next to a new concrete building, overcast\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر بڑھ رہا ہے، اور ساتھ ہی اس کی پرانی عمارتوں کو بچانے کا سوال بھی۔",
+       "hi": "शहर बढ़ रहा है, और साथ ही उसकी पुरानी इमारतों को बचाने का सवाल भी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old mughal style garden with flower beds, fountains and tall trees, morning light, no people\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کبھی پشاور کو باغوں اور پھولوں کا شہر کہا جاتا تھا۔ آج بھی کچھ باغ اس یاد کو زندہ رکھتے ہیں۔",
+       "hi": "कभी पेशावर को बाग़ों और फूलों का शहर कहा जाता था। आज भी कुछ बाग़ उस याद को ज़िंदा रखते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پشاور کے ذائقے",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"big iron wok of mutton karahi sizzling with tomatoes and green chillies, steam, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور اب، پشاور کی سب سے بڑی پہچان۔ کھانا۔",
+       "hi": "और अब, पेशावर की सबसे बड़ी पहचान। खाना।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old food street at night with grills smoking and meat hanging, cooks seen from the side, warm bulbs\", \"people\": true, \"prompt2\": \"lamb tikka pieces on skewers over glowing charcoal, smoke, close up\", \"label\": \"نمک منڈی\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "نمک منڈی کی گلیاں بکرے کی کڑاہی اور تکوں کے لیے پورے ملک میں مشہور ہیں۔",
+       "hi": "नमक मंडी की गलियाँ बकरे की कड़ाही और तिक्कों के लिए पूरे मुल्क में मशहूर हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"large flat chapli kebabs frying in a huge shallow pan of oil, close up, sizzling\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر چپلی کباب۔ بڑا، چپٹا، اور بڑے سے توے پر تلا ہوا۔",
+       "hi": "फिर चपली कबाब। बड़ा, चपटा, और बड़े से तवे पर तला हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hands shaping minced meat kebabs with spices on a wooden board, close up\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کچھ دکانیں نسلوں سے ایک ہی ترکیب سے یہ کباب بنا رہی ہیں۔",
+       "hi": "कुछ दुकानें नस्लों से एक ही तरकीब से यह कबाब बना रही हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"green kahwa being poured from a small kettle into small cups on a low table, cardamom, steam\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور کھانے کے بعد، چھوٹی کیتلی سے سبز قہوہ، جو یہاں کی مہمان نوازی کی پہچان ہے۔",
+       "hi": "और खाने के बाद, छोटी केतली से सब्ज़ क़हवा, जो यहाँ की मेहमान नवाज़ी की पहचान है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"row of small blue enamel kettles on a charcoal stove at a tea shop, steam, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "قہوہ تازہ پتی سے چھوٹی کیتلیوں میں بنتا ہے، اور اکثر چینی اور الائچی کے ساتھ پیش کیا جاتا ہے۔",
+       "hi": "क़हवा ताज़ा पत्ती से छोटी केतलियों में बनता है, और अक्सर चीनी और इलायची के साथ पेश किया जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hands offering a small cup of green tea across a low table with a carpet, warm light\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں مہمان سے پہلے نہیں پوچھا جاتا کہ وہ کیا پیے گا۔ قہوہ خود ہی آ جاتا ہے۔",
+       "hi": "यहाँ मेहमान से पहले नहीं पूछा जाता कि वह क्या पिएगा। क़हवा ख़ुद ही आ जाता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ پشاور",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of an old city at sunset with a fort, domes and mountains behind, golden light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جس نے کُشانوں، مغلوں، سکھوں اور انگریزوں، سب کو آتے جاتے دیکھا۔",
+       "hi": "एक शहर जिसने कुषाणों, मुग़लों, सिखों और अंग्रेज़ों, सबको आते जाते देखा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old men seen from behind sitting on a wooden bench outside a tea shop in the evening, lantern light\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جس کی گلیوں میں آج بھی قصے سنائے جاتے ہیں، اور ہر مہمان کو قہوہ ملتا ہے۔",
+       "hi": "जिसकी गलियों में आज भी क़िस्से सुनाए जाते हैं, और हर मेहमान को क़हवा मिलता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old fort lit up at night above a city, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا پشاور۔",
+       "hi": "यह था पेशावर।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"road leading into mountains at dawn with mist, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

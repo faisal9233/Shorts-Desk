@@ -1,0 +1,262 @@
+{
+ "title": "Buni ki Sair: Ek Naye Zile ka Markaz | بونی کی سیر: ایک نئے ضلع کا مرکز",
+ "title_ur": "بونی کی سیر: ایک نئے ضلع کا مرکز",
+ "thumb_ur": "بونی",
+ "place": "Buni, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Buni (Upper Chitral headquarters)",
+   "url": "https://en.wikipedia.org/wiki/Buni"
+  },
+  {
+   "name": "Wikipedia, Upper Chitral District (2018; 2017 and 2023 census)",
+   "url": "https://en.wikipedia.org/wiki/Upper_Chitral_District"
+  },
+  {
+   "name": "Dawn, Upper Chitral district notified with headquarters in Booni",
+   "url": "https://www.dawn.com/news/1446854"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "ایک نئے ضلع کا مرکز",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"high mountain valley with a river, morning\", \"people\": false, \"stamp\": \"20 Nov 2018\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بیس نومبر دو ہزار اٹھارہ۔ ملک کا ایک بڑا ضلع دو حصوں میں بٹتا ہے۔",
+       "hi": "बीस नवंबर दो हज़ार अठारह। मुल्क का एक बड़ा ज़िला दो हिस्सों में बंटता है।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"village with poplar trees on a green terrace above a river\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور ایک پہاڑی گاؤں نئے ضلع کا صدر مقام بن جاتا ہے۔",
+       "hi": "और एक पहाड़ी गाँव नए ज़िले का सदर मक़ाम बन जाता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a mountain village among snow peaks, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے بونی کی سیر پر۔",
+       "hi": "आज हम चलेंगे बूनी की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "36.27,72.25",
+       "بونی",
+       "PAK",
+       "چترال@35.85,71.79",
+       "مستوج@36.28,72.52"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "بونی خیبر پختونخوا کا ایک قصبہ، اور اپر چترال ضلع کا صدر مقام ہے۔",
+       "hi": "बूनी ख़ैबर पख़्तूनख़्वा का एक क़स्बा, और अपर चित्राल ज़िले का सदर मक़ाम है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"scattered mountain villages, aerial\", \"people\": false, \"stamp\": \"195,528\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں اپر چترال کی آبادی تقریباً ایک لاکھ پچانوے ہزار تھی، اور سب کی سب دیہی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में अपर चित्राल की आबादी तक़रीबन एक लाख पचानवे हज़ार थी, और सब की सब देही।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "36.27,72.25",
+       "بونی",
+       "PAK",
+       "چترال@35.85,71.79",
+       "مستوج@36.28,72.52"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سترہ میں یہ تقریباً ایک لاکھ انہتر ہزار تھی۔",
+       "hi": "दो हज़ार सत्रह में यह तक़रीबन एक लाख उनहत्तर हज़ार थी।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "چترال کی تقسیم",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"vast mountain ranges, aerial\", \"people\": false, \"stamp\": \"14,850 km²\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پہلے پورا چترال ایک ضلع تھا، اور صوبے کا سب سے بڑا ضلع، تقریباً چودہ ہزار آٹھ سو مربع کلومیٹر۔",
+       "hi": "पहले पूरा चित्राल एक ज़िला था, और सूबे का सबसे बड़ा ज़िला, तक़रीबन चौदह हज़ार आठ सौ मुरब्बा किलोमीटर।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "36.27,72.25",
+       "بونی",
+       "PAK",
+       "چترال@35.85,71.79",
+       "مستوج@36.28,72.52"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار اٹھارہ میں اسے اپر اور لوئر چترال میں بانٹ دیا گیا۔ اپر چترال میں مستوج اور تورکہو موڑکہو کے علاقے آئے۔",
+       "hi": "दो हज़ार अठारह में इसे अपर और लोअर चित्राल में बाँट दिया गया। अपर चित्राल में मस्तूज और तोरखो मोड़खो के इलाक़े आए।"
+      },
+      {
+       "ur": "یاد رہے، چترال شہر کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, चित्राल शहर की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پہاڑوں کی زندگی",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"terraced fields with tall poplars, farmers seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پہاڑوں میں کھیتی آسان نہیں۔ یہاں کھیت پہاڑ کی ڈھلانوں پر چھوٹے چھوٹے ٹکڑوں میں ہیں۔",
+       "hi": "पहाड़ों में खेती आसान नहीं। यहाँ खेत पहाड़ की ढलानों पर छोटे छोटे टुकड़ों में हैं।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"snow covered mountain village\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سردیوں میں یہ پورا علاقہ برف سے ڈھک جاتا ہے۔",
+       "hi": "सर्दियों में यह पूरा इलाक़ा बर्फ़ से ढक जाता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ بونی",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"snow peaks at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک پہاڑی گاؤں، جو اب ایک پورے ضلع کا دل ہے۔",
+       "hi": "एक पहाड़ी गाँव, जो अब एक पूरे ज़िले का दिल है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountain village at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا بونی۔",
+       "hi": "यह था बूनी।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountain road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,264 @@
+{
+ "title": "Mastung ki Sair: Oonchi Wadi | مستونگ کی سیر: اونچی وادی",
+ "title_ur": "مستونگ کی سیر: اونچی وادی",
+ "thumb_ur": "مستونگ",
+ "place": "Mastung, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Mastung, Pakistan (1951–2023; Sarawan; 1,701 m)",
+   "url": "https://en.wikipedia.org/wiki/Mastung,_Pakistan"
+  },
+  {
+   "name": "CityPopulation.de, Mastung town",
+   "url": "https://citypopulation.de/en/pakistan/balochistan/mastung/2170102__mastung"
+  },
+  {
+   "name": "Wikipedia, Mastung Tehsil (2023: 162,319)",
+   "url": "https://en.wikipedia.org/wiki/Mastung_Tehsil"
+  },
+  {
+   "name": "Wikipedia, Mastung District (2023: 313,271)",
+   "url": "https://en.wikipedia.org/wiki/Mastung_District"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "پہاڑوں کی اونچی وادی",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"high valley surrounded by brown mountains, morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کوئٹہ کے جنوب میں، بھورے پہاڑوں سے گھری ایک اونچی وادی۔ سمندر سے تقریباً سترہ سو میٹر اوپر۔",
+       "hi": "क्वेटा के जुनूब में, भूरे पहाड़ों से घिरी एक ऊँची वादी। समंदर से तक़रीबन सत्रह सौ मीटर ऊपर।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town growing in a valley\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو اکاون میں یہاں تقریباً تین ہزار لوگ تھے۔ آج چالیس ہزار سے زیادہ۔",
+       "hi": "उन्नीस सौ इक्यावन में यहाँ तक़रीबन तीन हज़ार लोग थे। आज चालीस हज़ार से ज़्यादा।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town in a mountain valley, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے مستونگ کی سیر پر۔",
+       "hi": "आज हम चलेंगे मस्तूँग की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "29.80,66.85",
+       "مستونگ",
+       "PAK",
+       "کوئٹہ@30.18,67.00",
+       "قلات@29.03,66.59",
+       "منگچر@29.43,66.62"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مستونگ بلوچستان کا ایک قصبہ، اور ضلع مستونگ کا صدر مقام ہے۔",
+       "hi": "मस्तूँग बलूचिस्तान का एक क़स्बा, और ज़िला मस्तूँग का सदर मक़ाम है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"town bazaar, people seen from far\", \"people\": true, \"stamp\": \"1951: 2,792 → 2023: 40,374\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار تئیس کی مردم شماری میں قصبے کی آبادی تقریباً چالیس ہزار چار سو تھی۔ انیس سو اکاون میں یہ تقریباً دو ہزار آٹھ سو تھی۔",
+       "hi": "दो हज़ार तेईस की मर्दुम शुमारी में क़स्बे की आबादी तक़रीबन चालीस हज़ार चार सौ थी। उन्नीस सौ इक्यावन में यह तक़रीबन दो हज़ार आठ सौ थी।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"villages in a valley, aerial\", \"people\": false, \"stamp\": \"tehsil 162,319 · district 313,271\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پوری تحصیل کی آبادی تقریباً ایک لاکھ باسٹھ ہزار ہے، جس میں سے زیادہ تر گاؤں میں رہتے ہیں۔ اور پورے ضلع کی آبادی تقریباً تین لاکھ تیرہ ہزار۔",
+       "hi": "पूरी तहसील की आबादी तक़रीबन एक लाख बासठ हज़ार है, जिसमें से ज़्यादातर गाँव में रहते हैं। और पूरे ज़िले की आबादी तक़रीबन तीन लाख तेरह हज़ार।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "سراوان کا علاقہ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old mud-brick fort, sepia\", \"people\": false, \"label\": \"Sarawan\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مستونگ سراوان کے علاقے میں ہے، جو پرانی ریاست قلات کا ایک حصہ تھا۔",
+       "hi": "मस्तूँग सरावान के इलाक़े में है, जो पुरानी रियासत क़लात का एक हिस्सा था।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "29.80,66.85",
+       "مستونگ",
+       "PAK",
+       "کوئٹہ@30.18,67.00",
+       "قلات@29.03,66.59",
+       "منگچر@29.43,66.62"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "نقشے پر مستونگ، قلات کے شمال میں اور کوئٹہ کے جنوب میں ہے۔",
+       "hi": "नक़्शे पर मस्तूँग, क़लात के शुमाल में और क्वेटा के जुनूब में है।"
+      },
+      {
+       "ur": "یاد رہے، کوئٹہ کی سیر ہم پہلے کر چکے ہیں۔",
+       "hi": "याद रहे, क्वेटा की सैर हम पहले कर चुके हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "وادی کی زندگی",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"frost on a valley field at dawn\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اونچائی کی وجہ سے یہاں کا موسم میدانوں سے کافی ٹھنڈا رہتا ہے۔",
+       "hi": "ऊँचाई की वजह से यहाँ का मौसम मैदानों से काफ़ी ठंडा रहता है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"orchards in a valley, farmers seen from far\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "وادی میں کھیت ہیں، اور قصبے کا بازار آس پاس کے گاؤں کا مرکز ہے۔",
+       "hi": "वादी में खेत हैं, और क़स्बे का बाज़ार आस पास के गाँव का मरकज़ है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ مستونگ",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountains at sunset\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پہاڑوں سے گھری ایک اونچی وادی کا قصبہ۔",
+       "hi": "पहाड़ों से घिरी एक ऊँची वादी का क़स्बा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"valley town at dusk, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا مستونگ۔",
+       "hi": "यह था मस्तूँग।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountain road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

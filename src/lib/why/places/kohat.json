@@ -1,0 +1,828 @@
+{
+ "title": "Kohat ki Sair: Darra, Surang aur Amrood | کوہاٹ کی سیر: درہ، سرنگ اور امرود",
+ "title_ur": "کوہاٹ کی سیر: درہ، سرنگ اور امرود",
+ "thumb_ur": "کوہاٹ: پہاڑ کے اندر سرنگ",
+ "place": "Kohat, Pakistan",
+ "style": "documentary",
+ "ai": true,
+ "sources": [
+  {
+   "name": "Wikipedia, Kohat Division",
+   "url": "https://en.wikipedia.org/wiki/Kohat_Division"
+  },
+  {
+   "name": "Research Article, Comparative analysis of guava varieties (Kohat)",
+   "url": "https://researcherslinks.com/current-issues/Decoding-the-Nutritional-Mystique-A-Comparative/41/1/7574"
+  },
+  {
+   "name": "Wikipedia, Bahadur Khel (salt deposits)",
+   "url": "https://en.wikipedia.org/wiki/Bahadur_Khel"
+  },
+  {
+   "name": "Wikipedia, Kohat (2017 city: 228,779; Raja Kohat tradition; tribes)",
+   "url": "https://en.wikipedia.org/wiki/Kohat"
+  },
+  {
+   "name": "Wikipedia, Kohat District (2023: 1,234,661)",
+   "url": "https://en.wikipedia.org/wiki/Kohat_District"
+  },
+  {
+   "name": "Wikipedia, Kohat Cantonment",
+   "url": "https://en.wikipedia.org/wiki/Kohat_Cantonment"
+  },
+  {
+   "name": "Wikipedia, Operations in the Kohat Pass (1850)",
+   "url": "https://en.wikipedia.org/wiki/Operations_in_the_Kohat_Pass_(1850)"
+  },
+  {
+   "name": "FIBIS, Kohat Pass Expedition 1850",
+   "url": "https://wiki.fibis.org/w/Kohat_Pass_Expedition"
+  },
+  {
+   "name": "Wikipedia, Kohat Tunnel (1.89 km; 1999–2003; Japan)",
+   "url": "https://en.wikipedia.org/wiki/Kohat_Tunnel"
+  },
+  {
+   "name": "Dawn, Kohat guava harvest (3,500 acres; Kaghazai; Laal Dana)",
+   "url": "https://www.dawn.com/news/1710994"
+  },
+  {
+   "name": "Sarhad Journal of Agriculture, Production constraints of guava in District Kohat",
+   "url": "https://sja.aup.edu.pk/sj_pdf/PRODUCTION%20CONSTRAINTS%20OF%20GUAVA%20IN%20DISTRICT%20KOHAT.pdf"
+  },
+  {
+   "name": "Wikipedia, Kohat Subdivision (Tanda Dam)",
+   "url": "https://en.wikipedia.org/wiki/Kohat_Subdivision"
+  },
+  {
+   "name": "Wikipedia, Darra Adam Khel (since 1897)",
+   "url": "https://en.wikipedia.org/wiki/Darra_Adam_Khel"
+  }
+ ],
+ "checked": "2026-12",
+ "chapters": [
+  {
+   "name": "پہاڑ کے اندر سے",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"highway tunnel entrance cut into a rocky brown mountain, trucks entering, morning light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک پہاڑ کھڑا ہے، اور اس کے اندر سے ایک لمبی سرنگ گزرتی ہے۔",
+       "hi": "एक पहाड़ खड़ा है, और उसके अंदर से एक लंबी सुरंग गुज़रती है।",
+       "speed": 0.88,
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"narrow winding mountain pass road with steep rocky sides, aerial, dramatic\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پہلے یہاں سے گزرنے کے لیے ایک تنگ پہاڑی درہ پار کرنا پڑتا تھا، جو صدیوں سے مسافروں اور فوجوں کا راستہ رہا۔",
+       "hi": "पहले यहाँ से गुज़रने के लिए एक तंग पहाड़ी दर्रा पार करना पड़ता था, जो सदियों से मुसाफ़िरों और फ़ौजों का रास्ता रहा।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"guava orchard with green fruits on branches in a valley, soft morning light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور درے کے نیچے، سبز وادی میں امرود کے باغ ہیں، جن کی خوشبو دور تک جاتی ہے۔",
+       "hi": "और दर्रे के नीचे, सब्ज़ वादी में अमरूद के बाग़ हैं, जिनकी ख़ुशबू दूर तक जाती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"aerial view of a town in a valley surrounded by brown hills, golden hour\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج ہم چلیں گے کوہاٹ کی سیر پر۔",
+       "hi": "आज हम चलेंगे कोहाट की सैर पर।",
+       "pause": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ایک نظر میں",
+   "mood": "modern",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "33.58,71.44",
+       "کوہاٹ",
+       "PAK",
+       "پشاور@34.01,71.58",
+       "بنوں@32.99,70.60",
+       "ہنگو@33.53,71.06"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کوہاٹ خیبر پختونخوا میں، پشاور سے جنوب کی طرف ہے۔",
+       "hi": "कोहाट ख़ैबर पख़्तूनख़्वा में, पेशावर से दक्षिण की तरफ़ है।"
+      },
+      {
+       "ur": "یہ کوہاٹ ڈویژن کا صدر مقام ہے، اور یہاں ایک بڑی چھاؤنی بھی ہے۔",
+       "hi": "यह कोहाट डिवीज़न का सदर मक़ाम है, और यहाँ एक बड़ी छावनी भी है।"
+      },
+      {
+       "ur": "اس ڈویژن میں کوہاٹ کے ساتھ ہنگو، کرک، کرم اور اورکزئی کے اضلاع بھی آتے ہیں۔",
+       "hi": "इस डिवीज़न में कोहाट के साथ हंगू, करक, कुर्रम और औरकज़ई के ज़िले भी आते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"busy bazaar street in a frontier town with shops and people seen from far\", \"people\": true, \"stamp\": \"228,779\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "دو ہزار سترہ کی مردم شماری میں شہر کی آبادی تقریباً دو لاکھ انتیس ہزار تھی۔",
+       "hi": "दो हज़ार सत्रह की मर्दुम शुमारी में शहर की आबादी तक़रीबन दो लाख उनतीस हज़ार थी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"village houses on a hillside with terraced fields, afternoon\", \"people\": false, \"stamp\": \"1,234,661\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور دو ہزار تئیس میں پورے ضلع کی آبادی تقریباً بارہ لاکھ پینتیس ہزار گنی گئی۔",
+       "hi": "और दो हज़ार तेईस में पूरे ज़िले की आबादी तक़रीबन बारह लाख पैंतीस हज़ार गिनी गई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mud houses of a mountain village with smoke from chimneys, morning\", \"people\": false, \"stamp\": \"22.6%\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ان میں سے تقریباً بائیس فیصد لوگ شہروں میں رہتے ہیں، باقی گاؤں اور پہاڑی بستیوں میں۔",
+       "hi": "इनमें से तक़रीबन बाईस फ़ीसद लोग शहरों में रहते हैं, बाक़ी गाँव और पहाड़ी बस्तियों में।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"brown barren hills around a green valley at sunset, wide shot\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں زیادہ تر لوگ پشتو بولتے ہیں، اور شہر کے چاروں طرف بھورے پہاڑ ہیں۔",
+       "hi": "यहाँ ज़्यादा तर लोग पश्तो बोलते हैं, और शहर के चारों तरफ़ भूरे पहाड़ हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "پرانی کہانیاں",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old dusty map of the frontier region on a wooden table, candle light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کوہاٹ کی پرانی تاریخ کے بارے میں بہت کم معلوم ہے۔",
+       "hi": "कोहाट की पुरानी तारीख़ के बारे में बहुत कम मालूम है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ancient king seen from far behind on a hill overlooking a valley, painting style\", \"people\": true, \"label\": \"راجہ کوہاٹ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک مقامی روایت کہتی ہے کہ اس شہر کو راجہ کوہاٹ نام کے ایک بدھ بادشاہ نے بسایا تھا، اور اسی کے نام پر یہ کوہاٹ کہلایا۔",
+       "hi": "एक मक़ामी रिवायत कहती है कि इस शहर को राजा कोहाट नाम के एक बुद्ध बादशाह ने बसाया था, और उसी के नाम पर यह कोहाट कहलाया।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"faded ruins of stone walls on a hilltop, misty morning\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر اس روایت کا کوئی پکا ثبوت نہیں ملا۔",
+       "hi": "मगर इस रिवायत का कोई पक्का सुबूत नहीं मिला।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tribal elders seen from far sitting in a circle under a large tree, painting style\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سولہویں صدی کے شروع سے یہاں کی تاریخ تین بڑے قبیلوں کے گرد گھومتی ہے۔ بنگش، بنوری اور آفریدی۔",
+       "hi": "सोलहवीं सदी के शुरू से यहाँ की तारीख़ तीन बड़े क़बीलों के गिर्द घूमती है। बंगश, बनूरी और आफ़रीदी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"traditional hujra guest house with charpais and tea, warm evening light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ قبیلے اپنی بہادری اور مہمان نوازی کے لیے مشہور تھے۔",
+       "hi": "यह क़बीले अपनी बहादुरी और मेहमान नवाज़ी के लिए मशहूर थे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"men seen from far sitting on charpais in a courtyard with tea, evening\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "آج بھی یہاں حجرے کی روایت زندہ ہے، جہاں گاؤں کے لوگ بیٹھ کر چائے پیتے اور مسئلے سلجھاتے ہیں۔",
+       "hi": "आज भी यहाँ हुजरे की रिवायत ज़िंदा है, जहाँ गाँव के लोग बैठ कर चाय पीते और मसले सुलझाते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "کوہاٹ کا درہ",
+   "mood": "epic",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "33.58,71.44",
+       "کوہاٹ",
+       "PAK",
+       "پشاور@34.01,71.58",
+       "بنوں@32.99,70.60",
+       "ہنگو@33.53,71.06"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کوہاٹ اور پشاور کے بیچ ایک پہاڑی راستہ ہے، کوہاٹ کا درہ۔",
+       "hi": "कोहाट और पेशावर के बीच एक पहाड़ी रास्ता है, कोहाट का दर्रा।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"painting style of colonial soldiers on a rocky mountain path with smoke, dramatic\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیسویں صدی میں انگریز اس علاقے میں آئے، اور یہاں قبیلوں سے کئی بار جھڑپیں ہوئیں۔",
+       "hi": "उन्नीसवीं सदी में अंग्रेज़ इस इलाक़े में आए, और यहाँ क़बीलों से कई बार झड़पें हुईं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"column of soldiers and mules seen from far moving through a narrow pass, painting style\", \"people\": true, \"stamp\": \"1850\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اٹھارہ سو پچاس میں انگریز فوج نے سر کولن کیمبل کی قیادت میں اس درے میں کارروائی کی۔",
+       "hi": "अठारह सौ पचास में अंग्रेज़ फ़ौज ने सर कॉलिन कैम्बल की क़यादत में इस दर्रे में कार्रवाई की।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old colonial style cantonment buildings with tree lined roads, afternoon\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اس کے بعد کوہاٹ میں ایک بڑی فوجی چھاؤنی بنی، جو آج بھی موجود ہے۔",
+       "hi": "इसके बाद कोहाट में एक बड़ी फ़ौजी छावनी बनी, जो आज भी मौजूद है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old iron bridge over a wide river between rocky banks, afternoon\", \"people\": false, \"label\": \"خوشحال گڑھ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انگریز دور میں دریائے سندھ پر خوشحال گڑھ کا پل بھی بنا، جو کوہاٹ کو پنجاب سے جوڑتا ہے۔",
+       "hi": "अंग्रेज़ दौर में दरियाए सिंध पर ख़ुशहाल गढ़ का पुल भी बना, जो कोहाट को पंजाब से जोड़ता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"old truck climbing a steep hairpin mountain road, dust, afternoon\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "صدیوں تک یہ درہ سفر کا مشکل راستہ رہا۔ تنگ موڑ، اونچی چڑھائی، اور خطرناک ڈھلانیں۔",
+       "hi": "सदियों तक यह दर्रा सफ़र का मुश्किल रास्ता रहा। तंग मोड़, ऊँची चढ़ाई, और ख़तरनाक ढलानें।",
+       "hit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "دوستی کی سرنگ",
+   "mood": "upbeat",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"inside a long lit highway tunnel with cars, symmetric view\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر اس مشکل کا ایک حل نکالا گیا۔ پہاڑ کے نیچے سے ایک سرنگ۔",
+       "hi": "फिर इस मुश्किल का एक हल निकाला गया। पहाड़ के नीचे से एक सुरंग।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"workers seen from far with machines drilling a tunnel in a mountain, dust and lights\", \"people\": true, \"stamp\": \"2003\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "انیس سو ننانوے میں اس پر کام شروع ہوا، اور جون دو ہزار تین میں یہ ٹریفک کے لیے کھول دی گئی۔",
+       "hi": "उन्नीस सौ निन्यानवे में इस पर काम शुरू हुआ, और जून दो हज़ार तीन में यह ट्रैफ़िक के लिए खोल दी गई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "33.58,71.44",
+       "کوہاٹ",
+       "PAK",
+       "پشاور@34.01,71.58",
+       "بنوں@32.99,70.60",
+       "ہنگو@33.53,71.06"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ سرنگ تقریباً ایک اعشاریہ نو کلومیٹر لمبی ہے۔",
+       "hi": "यह सुरंग तक़रीबन एक दशमलव नौ किलोमीटर लंबी है।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tunnel portal with a plaque and flags, blue sky\", \"people\": false, \"label\": \"Pak–Japan Friendship Tunnel\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ جاپان کی مدد سے بنی، اس لیے اسے پاک جاپان دوستی سرنگ بھی کہتے ہیں۔",
+       "hi": "यह जापान की मदद से बनी, इसलिए इसे पाक जापान दोस्ती सुरंग भी कहते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"ventilation fans on the ceiling of a highway tunnel, lights passing\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سرنگ کے اندر روشنیاں اور ہوا کا نظام لگا ہے، تاکہ گاڑیاں محفوظ طریقے سے گزر سکیں۔",
+       "hi": "सुरंग के अंदर रोशनियाँ और हवा का निज़ाम लगा है, ताकि गाड़ियाँ महफ़ूज़ तरीक़े से गुज़र सकें।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "33.58,71.44",
+       "کوہاٹ",
+       "PAK",
+       "پشاور@34.01,71.58",
+       "بنوں@32.99,70.60",
+       "ہنگو@33.53,71.06"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ انڈس ہائی وے کا حصہ ہے، جو کراچی کو پشاور سے دریائے سندھ کے مغربی کنارے کے ساتھ ساتھ ملاتی ہے۔",
+       "hi": "यह इंडस हाईवे का हिस्सा है, जो कराची को पेशावर से दरियाए सिंध के मग़रिबी किनारे के साथ साथ मिलाती है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"pinkish salt rock exposed on a hillside beside a road, afternoon\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اسی سڑک پر کوہاٹ سے بنوں کی طرف جاتے ہوئے کرک کا علاقہ آتا ہے، جہاں نمک کے بڑے ذخیرے ہیں۔",
+       "hi": "इसी सड़क पर कोहाट से बन्नूं की तरफ़ जाते हुए करक का इलाक़ा आता है, जहाँ नमक के बड़े ज़ख़ीरे हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"cars exiting a tunnel into bright sunlight with a valley view, slow motion\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اب جو سفر گھنٹوں میں ہوتا تھا، وہ بہت کم وقت میں ہو جاتا ہے۔",
+       "hi": "अब जो सफ़र घंटों में होता था, वह बहुत कम वक़्त में हो जाता है।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "امرود کا شہر",
+   "mood": "warm",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"basket full of fresh green guavas, close up, warm light\", \"people\": false, \"label\": \"امرود\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کوہاٹ کی ایک اور پہچان ہے، اس کے امرود۔",
+       "hi": "कोहाट की एक और पहचान है, इसके अमरूद।",
+       "hit": true
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"rows of guava trees in a large orchard, aerial, morning\", \"people\": false, \"stamp\": \"3,500 acres\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک سرکاری افسر کے مطابق یہاں تقریباً ساڑھے تین ہزار ایکڑ پر امرود کے باغ ہیں۔",
+       "hi": "एक सरकारी अफ़सर के मुताबिक़ यहाँ तक़रीबन साढ़े तीन हज़ार एकड़ पर अमरूद के बाग़ हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"roadside orchard with a small fruit stall by a mountain road, afternoon\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ہنگو روڈ پر کاغذئی کے باغ سب سے مشہور ہیں۔",
+       "hi": "हंगू रोड पर काग़ज़ई के बाग़ सबसे मशहूर हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"guava sliced with chaat masala on a plate, close up\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کوہاٹ کا امرود اپنی مٹھاس اور خوشبو کی وجہ سے پسند کیا جاتا ہے۔",
+       "hi": "कोहाट का अमरूद अपनी मिठास और ख़ुशबू की वजह से पसंद किया जाता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"guava cut in half showing pink flesh, macro, soft light\", \"people\": false, \"label\": \"لال دانہ\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "اور وہاں ایک نایاب گلابی رنگ کا امرود بھی ملتا ہے، جسے لال دانہ کہتے ہیں۔",
+       "hi": "और वहाँ एक नायाब गुलाबी रंग का अमरूद भी मिलता है, जिसे लाल दाना कहते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"crates of guavas being loaded on a truck, workers seen from behind\", \"people\": true, \"stamp\": \"33%\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک تحقیق کے مطابق دو ہزار چار پانچ میں صوبے کے تقریباً ایک تہائی امرود اکیلے کوہاٹ میں اگے۔",
+       "hi": "एक तहक़ीक़ के मुताबिक़ दो हज़ार चार पाँच में सूबे के तक़रीबन एक तिहाई अमरूद अकेले कोहाट में उगे।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"lab table with sliced guava and test tubes, soft light\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک اور تحقیق کے مطابق کوہاٹ کے امرود میں پوٹاشیم اور مینگنیز کی مقدار زیادہ پائی گئی۔",
+       "hi": "एक और तहक़ीक़ के मुताबिक़ कोहाट के अमरूद में पोटैशियम और मैंगनीज़ की मिक़दार ज़्यादा पाई गई।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"fruit market with piles of guavas and buyers seen from far, morning\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "سردیوں میں یہاں کے امرود صوبے بھر کی منڈیوں میں جاتے ہیں۔",
+       "hi": "सर्दियों में यहाँ के अमरूद सूबे भर की मंडियों में जाते हैं।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "تانڈہ ڈیم اور درہ آدم خیل",
+   "mood": "mystery",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"calm lake behind a small earth dam with hills around, sunset reflection\", \"people\": false, \"label\": \"تانڈہ ڈیم\", \"stamp\": \"10 km\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "شہر سے تقریباً دس کلومیٹر دور تانڈہ ڈیم ہے، جو آس پاس کے کھیتوں کو پانی دیتا ہے۔",
+       "hi": "शहर से तक़रीबन दस किलोमीटर दूर तांडा डैम है, जो आस पास के खेतों को पानी देता है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"wooded hills around a lake with birds flying, morning mist\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جھیل کے گرد پہاڑیوں کو جنگلی حیات کی محفوظ پناہ گاہ بنا دیا گیا ہے۔",
+       "hi": "झील के गिर्द पहाड़ियों को जंगली हयात की महफ़ूज़ पनाह गाह बना दिया गया है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small boat on a calm lake with families seen from far on the shore\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "چھٹی کے دن لوگ یہاں پکنک منانے اور کشتی کی سیر کرنے آتے ہیں۔",
+       "hi": "छुट्टी के दिन लोग यहाँ पिकनिक मनाने और कश्ती की सैर करने आते हैं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "args": [
+       "33.58,71.44",
+       "کوہاٹ",
+       "PAK",
+       "پشاور@34.01,71.58",
+       "بنوں@32.99,70.60",
+       "ہنگو@33.53,71.06"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "کوہاٹ اور پشاور کے بیچ درہ آدم خیل ہے، جو اب کوہاٹ ضلع کی ایک تحصیل ہے۔",
+       "hi": "कोहाट और पेशावर के बीच दर्रा आदम ख़ैल है, जो अब कोहाट ज़िले की एक तहसील है।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"small workshop with metal tools and lathes, sparks, close up of hands\", \"people\": true, \"stamp\": \"1897\"}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ جگہ صدی سے زیادہ عرصے سے ہاتھ سے ہتھیار بنانے والے کاریگروں کے لیے مشہور رہی ہے۔ یہ کام اٹھارہ سو ستانوے کے قریب شروع ہوا۔",
+       "hi": "यह जगह सदी से ज़्यादा अरसे से हाथ से हथियार बनाने वाले कारीगरों के लिए मशहूर रही है। यह काम अठारह सौ सत्तानवे के क़रीब शुरू हुआ।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"craftsman's hands filing a metal part at a workbench, sparks, close up\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہاں کے کاریگر سادہ اوزاروں سے لوہے کو کاٹ کر نئی چیزیں بنا لیتے تھے، اور ان کے ہنر کی کہانیاں دور دور تک مشہور ہوئیں۔",
+       "hi": "यहाँ के कारीगर सादा औज़ारों से लोहे को काट कर नई चीज़ें बना लेते थे, और उनके हुनर की कहानियाँ दूर दूर तक मशहूर हुईं।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"quiet empty bazaar street with closed shutters, grey sky\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "مگر بعد کے برسوں میں حالات بدلے، اور یہ کاروبار پہلے جیسا کھلا نہیں رہا۔",
+       "hi": "मगर बाद के बरसों में हालात बदले, और यह कारोबार पहले जैसा खुला नहीं रहा।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "خدا حافظ کوہاٹ",
+   "mood": "emotional",
+   "scenes": [
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"winding road through brown mountains at sunset, wide shot\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "ایک شہر جو پہاڑوں کے بیچ ہے، اور جس نے صدیوں تک مسافروں کو راستہ دیا۔",
+       "hi": "एक शहर जो पहाड़ों के बीच है, और जिसने सदियों तक मुसाफ़िरों को रास्ता दिया।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"hands holding a fresh guava with orchard behind, golden light\", \"people\": true}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "جہاں پرانا درہ بھی ہے، نئی سرنگ بھی، اور میٹھے امرود بھی۔",
+       "hi": "जहाँ पुराना दर्रा भी है, नई सुरंग भी, और मीठे अमरूद भी।"
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"tunnel lights glowing at night with car light trails, slow push in\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "یہ تھا کوہاٹ۔",
+       "hi": "यह था कोहाट।",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "cine",
+      "args": [
+       "[{\"prompt\": \"mountain road at dawn, slow drone forward\", \"people\": false}]"
+      ]
+     },
+     "lines": [
+      {
+       "ur": "پھر ملیں گے، ایک نئے شہر کی سیر پر۔ خدا حافظ۔",
+       "hi": "फिर मिलेंगे, एक नए शहर की सैर पर। ख़ुदा हाफ़िज़।",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
