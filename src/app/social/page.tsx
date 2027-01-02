@@ -10,7 +10,7 @@ import { FACEBOOK_CALLBACK_PATH } from "@/lib/studio/facebook";
 import { studioContext, withStudio } from "@/lib/studio/service";
 import { getStore } from "@/lib/shorts/runtime";
 import { WHY_ENV, readWhySocial } from "@/lib/why/channel";
-import { whyFacebookPage } from "@/lib/studio/facebook";
+import { readFacebook, whyFacebookPage } from "@/lib/studio/facebook";
 
 export const dynamic = "force-dynamic";
 
@@ -35,6 +35,7 @@ export default async function SocialPage({ searchParams }: { searchParams: Promi
   const store = getStore();
   const why = readWhySocial(store);
   const whyPage = whyFacebookPage(store);
+  const sharedPages = readFacebook(store)?.pages || [];
   const connectNote = (() => {
     try {
       return JSON.parse(store.setting("youtube_connect_note") || "null") as { at: string; ok: boolean; message: string } | null;
@@ -125,6 +126,9 @@ export default async function SocialPage({ searchParams }: { searchParams: Promi
           <div>
             <dt className="text-muted">Facebook Page</dt>
             <dd>{whyPage ? `${whyPage.pageName} (shared)` : why.facebookPageId ? "Not shared yet: click Connect again on Facebook above and tick the Dunya Ki Sair Page too." : "Set the Page id first."}</dd>
+            {!whyPage && sharedPages.length ? (
+              <dd className="mt-1 text-xs text-muted">Facebook shared: {sharedPages.map((page) => `${page.name} (${page.id})`).join(", ")}</dd>
+            ) : null}
           </div>
         </dl>
         {!setup.googleReady ? (

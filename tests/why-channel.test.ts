@@ -99,4 +99,13 @@ describe("Dunya Ki Sair channel", () => {
     saveFacebookPages(store, [{ id: "333", name: "Dunya Ki Sair", token: "WHY-TOKEN" }]);
     expect(facebookPageToken(store)).toBeNull();
   });
+
+  it("finds the Dunya Ki Sair Page by its name when Facebook gives it another id", () => {
+    saveFacebookPages(store, [
+      { id: "999", name: "Dunya Ki Sair", token: "WHY-TOKEN" },
+      { id: "222", name: "Faisal & Bunny", token: "FB-TOKEN" },
+    ]);
+    expect(whyFacebookPage(store)?.pageId).toBe("999");
+    expect(facebookPageToken(store)?.pageId).toBe("222");
+  });
 });
