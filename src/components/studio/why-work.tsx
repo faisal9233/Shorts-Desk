@@ -59,12 +59,12 @@ export function WhyWork({ initial, kidsBusy }: { initial: WhyTodayView; kidsBusy
             <input
               type="checkbox"
               checked={why.autoPublish}
-              disabled={pending || (!why.autoPublish && why.approvedCount < 1)}
+              disabled={pending}
               onChange={(event) => post("/api/why/auto", { on: event.target.checked })}
             />
             Publish by itself
           </label>
-          <span className="text-xs text-muted">{why.approvedCount < 1 ? "Approve the first video to unlock this." : `${why.approvedCount} video(s) approved so far.`}</span>
+          <span className="text-xs text-muted">{why.autoPublish ? "Each finished video uploads after the quality check." : "Each video waits for your OK."}</span>
         </div>
       </div>
       {notice ? <p className="text-sm text-muted">{notice}</p> : null}

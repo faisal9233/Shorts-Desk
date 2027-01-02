@@ -136,10 +136,11 @@ describe("Dunya Ki Sair daily run", () => {
     }
   });
 
-  it("holds the first finished video for the owner's OK, then allows automatic publishing", () => {
+  it("uploads by itself by default, and holds a video for the owner's OK when Publish by itself is off", () => {
+    expect(whyTodayView(db, DAY1).autoPublish).toBe(true);
+    expect(setAutoPublish(db, false).ok).toBe(true);
     const run = startWhyToday(db, ENV, DAY1).run!;
     claimWhyJob(db, DAY1);
-    expect(setAutoPublish(db, true).ok).toBe(false);
     for (const agent of ["voice", "animation", "quality"] as const) applyWhyUpdate(db, ENV, { runId: run.id, agent, status: "done" }, DAY1);
     expect(getWhyRun(db, run.id)!.status).toBe("made");
     expect(step(run.id, "review")?.status).toBe("blocked");

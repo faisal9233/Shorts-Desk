@@ -30,11 +30,42 @@ def ensure_packages(log=print):
     if still: raise RuntimeError("Installed, but Python still cannot load " + ", ".join(still) + ". It will try again in a few minutes.")
 
 
+# Pillow's Windows wheels carry raqm but not FriBiDi (LGPL), which raqm needs to join Urdu letters. This is the
+# conda-forge build of FriBiDi 1.0.10 for 64-bit Windows; its fribidi-0.dll is kept in data/bin and put on PATH.
+FRIBIDI_URL = "https://conda.anaconda.org/conda-forge/win-64/fribidi-1.0.10-h8d14728_0.tar.bz2"
+FRIBIDI_SHA256 = "e0323e6d7b6047042970812ee810c6b1e1a11a3af4025db26d0965ae5d206104"
+FRIBIDI_DLL = "fribidi-0.dll"
+
+
+def ensure_fribidi(root, log=print):
+    """On Windows, makes sure fribidi-0.dll is on PATH before Pillow loads its text layout. Must run before PIL.ImageFont."""
+    if os.name != "nt": return
+    folder = os.path.join(root, "data", "bin")
+    dll = os.path.join(folder, FRIBIDI_DLL)
+    if not os.path.isfile(dll):
+        import hashlib, io, tarfile
+        log("Downloading the Urdu letter-joining library (FriBiDi, one time, about 100 KB).")
+        req = urllib.request.Request(FRIBIDI_URL, headers={"User-Agent": "ShortsDesk/1.0"})
+        with urllib.request.urlopen(req, timeout=120) as resp: data = resp.read()
+        if hashlib.sha256(data).hexdigest() != FRIBIDI_SHA256:
+            raise RuntimeError("The FriBiDi download did not match its checksum, so it was not used. It will try again later.")
+        with tarfile.open(fileobj=io.BytesIO(data), mode="r:bz2") as tar:
+            member = tar.getmember("Library/bin/" + FRIBIDI_DLL)
+            blob = tar.extractfile(member).read()
+        os.makedirs(folder, exist_ok=True)
+        with open(dll + ".part", "wb") as fh: fh.write(blob)
+        os.replace(dll + ".part", dll)
+    if folder.lower() not in os.environ.get("PATH", "").lower().split(os.pathsep):
+        os.environ["PATH"] = folder + os.pathsep + os.environ.get("PATH", "")
+    if hasattr(os, "add_dll_directory"): os.add_dll_directory(folder)
+
+
 def check_text_layout():
     """Urdu captions need Pillow's complex text layout (raqm); without it the letters would not join."""
     from PIL import features
     if not features.check("raqm"):
-        raise RuntimeError("Pillow on this laptop cannot join Urdu letters (raqm is missing). Run: py -3 -m pip install --user --upgrade pillow")
+        extra = " The FriBiDi library is in data\\bin; a Visual C++ runtime update may be needed." if os.name == "nt" else ""
+        raise RuntimeError("Pillow on this laptop cannot join Urdu letters (raqm is missing). Run: py -3 -m pip install --user --upgrade pillow." + extra)
 
 
 class Reporter:
@@ -76,6 +107,7 @@ def main(argv=None):
         if not job.get("episode", {}).get("chapters"): raise RuntimeError("The job has no written script.")
         rep.send("voice", "active", "Python started on the laptop. Getting the Urdu voice ready.")
         tell = lambda message: rep.send("voice", "active", message)
+        ensure_fribidi(args.root, log=tell)
         ensure_packages(log=lambda message: tell(message + " The first time this can take 5-10 minutes."))
         check_text_layout()
         from .episode import WhyEpisode, quality_check, with_closing

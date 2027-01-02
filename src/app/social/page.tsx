@@ -139,7 +139,7 @@ export default async function SocialPage({ searchParams }: { searchParams: Promi
           </a>
         )}
         <p className="text-xs leading-5 text-muted">
-          Google asks which account and channel to use: pick Dunya Ki Sair. The desk checks the id and forgets any other channel at once, so Faisal &amp; Bunny videos never go to Dunya Ki Sair, and Dunya Ki Sair videos never go to Faisal &amp; Bunny. Nothing is uploaded to Dunya Ki Sair until you approve its first video.
+          Google asks which account and channel to use: pick Dunya Ki Sair. The desk checks the id and forgets any other channel at once, so Faisal &amp; Bunny videos never go to Dunya Ki Sair, and Dunya Ki Sair videos never go to Faisal &amp; Bunny. Each finished video uploads by itself after the quality check (switch off &quot;Publish by itself&quot; on the Studio page to approve each one).
         </p>
       </section>
 

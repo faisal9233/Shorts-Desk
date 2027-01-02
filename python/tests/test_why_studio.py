@@ -237,6 +237,44 @@ class CityLookTest(unittest.TestCase):
         self.assertLess(np.median(band), 40)           # on a dark strip
 
 
+class FribidiTest(unittest.TestCase):
+    def test_windows_gets_fribidi_from_the_pinned_download(self):
+        import io, tarfile, tempfile, hashlib
+        from unittest import mock
+        from shorts_worker.why_studio import run
+        buf = io.BytesIO()
+        with tarfile.open(fileobj=buf, mode="w:bz2") as tar:
+            data = b"MZ fake dll"
+            info = tarfile.TarInfo("Library/bin/fribidi-0.dll"); info.size = len(data)
+            tar.addfile(info, io.BytesIO(data))
+        blob = buf.getvalue()
+        class Resp(io.BytesIO):
+            def __enter__(self): return self
+            def __exit__(self, *a): return False
+        root = tempfile.mkdtemp()
+        env = {"PATH": "/usr/bin"}
+        with mock.patch.object(run.os, "name", "nt"), mock.patch.dict(run.os.environ, env, clear=True), \
+             mock.patch.object(run, "FRIBIDI_SHA256", hashlib.sha256(blob).hexdigest()), \
+             mock.patch.object(run.urllib.request, "urlopen", return_value=Resp(blob)), \
+             mock.patch.object(run.os, "add_dll_directory", create=True):
+            run.ensure_fribidi(root, log=lambda m: None)
+            folder = os.path.join(root, "data", "bin")
+            self.assertTrue(run.os.environ["PATH"].startswith(folder))
+        self.assertEqual(open(os.path.join(root, "data", "bin", "fribidi-0.dll"), "rb").read(), b"MZ fake dll")
+
+    def test_a_download_with_the_wrong_checksum_is_refused(self):
+        import io, tempfile
+        from unittest import mock
+        from shorts_worker.why_studio import run
+        class Resp(io.BytesIO):
+            def __enter__(self): return self
+            def __exit__(self, *a): return False
+        root = tempfile.mkdtemp()
+        with mock.patch.object(run.os, "name", "nt"), mock.patch.object(run.urllib.request, "urlopen", return_value=Resp(b"not it")):
+            with self.assertRaises(RuntimeError): run.ensure_fribidi(root, log=lambda m: None)
+        self.assertFalse(os.path.exists(os.path.join(root, "data", "bin", "fribidi-0.dll")))
+
+
 class ClosingAndSharpnessTest(unittest.TestCase):
     def test_city_film_ends_with_next_city_and_subscribe(self):
         from shorts_worker.why_studio.episode import with_closing
