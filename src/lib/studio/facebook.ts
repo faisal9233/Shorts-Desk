@@ -137,11 +137,14 @@ export function readFacebook(store: ShortsStore) {
   return parseFacebookRecord(store.setting(FACEBOOK_SETTING) || null);
 }
 
+/** A Page with one of these names is Dunya Ki Sair's, whatever its id. */
+export const WHY_PAGE_NAME = /everyday\s*why|dunya\s*ki\s*sair|دنیا کی سیر/i;
+
 /** The Dunya Ki Sair Page (written on Render) is never used for Faisal & Bunny videos. */
 const whyPageId = () => whyFacebookPageId();
 
 function choosePage(pages: Array<{ id: string; name: string }>, preferred?: string | null) {
-  const kids = pages.filter((page) => page.id !== whyPageId() && !/everyday\s*why/i.test(page.name));
+  const kids = pages.filter((page) => page.id !== whyPageId() && !WHY_PAGE_NAME.test(page.name));
   return kids.find((page) => page.id === preferred) || kids.find((page) => /faisal/i.test(page.name) && /bunny/i.test(page.name)) || kids[0] || pages[0];
 }
 
@@ -153,7 +156,9 @@ export function whyFacebookPage(store: ShortsStore) {
   const opened = store.openSecret(record.payload);
   if (!opened) return null;
   try {
-    const page = (JSON.parse(opened) as FacebookPage[]).find((item) => item.id === id);
+    // Facebook can give a Page a different id than the one shown on its About page, so the name is checked too.
+    const pages = JSON.parse(opened) as FacebookPage[];
+    const page = pages.find((item) => item.id === id) || pages.find((item) => WHY_PAGE_NAME.test(item.name));
     return page ? { pageId: page.id, pageName: page.name, token: page.token } : null;
   } catch {
     return null;
