@@ -96,7 +96,7 @@ export function readWhySocial(store: ShortsStore) {
   else if (!connected) detail = "Not connected yet. Click Connect, sign in with the Gmail that owns Dunya Ki Sair, and pick the Dunya Ki Sair channel.";
   else if (!matches) detail = `The connected channel (${actual || "unknown"}) is not ${expected}. Connect again and pick Dunya Ki Sair.`;
   else if (!canManageYoutube(scope)) detail = "Connected, but without the full YouTube permission. Connect again once and allow every box.";
-  else detail = `Connected to ${actual}. Videos go only to this channel, after you approve the first one.`;
+  else detail = `Connected to ${actual}. Videos go only to this channel, by themselves after the quality check.`;
   return {
     channelId: channel?.id || null,
     connected,

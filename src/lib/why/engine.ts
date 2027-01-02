@@ -24,7 +24,7 @@ export const WHY_AGENTS: readonly WhyAgent[] = [
   { id: "voice", name: "Voice Agent", role: "Records the Urdu narration with the Alpha voice (Kokoro).", minutes: 20 },
   { id: "animation", name: "Animation Agent", role: "Draws the diagrams and Urdu captions and renders 1920x1080.", minutes: 45 },
   { id: "quality", name: "Quality Agent", role: "Checks length (8+ minutes), sound level and picture; cuts the Short.", minutes: 3 },
-  { id: "review", name: "Owner Review", role: "Waits for your OK before the upload, until auto-publish is on.", minutes: 1 },
+  { id: "review", name: "Owner Review", role: "Uploads by itself after the quality check; waits for your OK only if Publish by itself is off.", minutes: 1 },
   { id: "youtube", name: "YouTube Agent", role: "Uploads to the Dunya Ki Sair channel (not made for kids).", minutes: 5 },
   { id: "facebook", name: "Facebook Agent", role: "Posts the video on the Dunya Ki Sair page.", minutes: 5 },
   { id: "marketing", name: "Marketing Agent", role: "Adds the playlist, the Short and the real chapters.", minutes: 5 },
@@ -149,17 +149,17 @@ function saveSetting(db: StudioDb, key: string, value: string) {
   db.prepare("INSERT INTO settings (key, value) VALUES (?, ?) ON CONFLICT(key) DO UPDATE SET value = excluded.value").run(key, value);
 }
 
+/** On unless the owner switched it off: a finished video that passed the quality check uploads by itself. */
 export function autoPublish(db: StudioDb) {
-  return setting(db, "auto_publish") === "on";
+  return setting(db, "auto_publish") !== "off";
 }
 
 export function approvedCount(db: StudioDb) {
   return Number(setting(db, "approved_count") || "0");
 }
 
-/** Automatic publishing can only be turned on after the owner approved at least one finished video. */
+/** The owner asked for no approval step: automatic publishing can be switched on or off at any time. */
 export function setAutoPublish(db: StudioDb, on: boolean) {
-  if (on && approvedCount(db) < 1) return { ok: false as const, message: "Approve the first finished video first. Then automatic publishing can be turned on." };
   saveSetting(db, "auto_publish", on ? "on" : "off");
   return { ok: true as const, message: on ? "Automatic publishing is on: each finished video uploads by itself." : "Automatic publishing is off: each video waits for your OK." };
 }
